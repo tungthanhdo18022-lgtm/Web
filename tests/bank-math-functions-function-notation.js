@@ -1586,11 +1586,11 @@ Explanation: Choice C is correct. $f(x) = 0$ where the graph meets the $x$-axis.
 5.
 
 The function $f$ is defined by $f(x) = \frac{1}{8x}$. What is the value of $f(x)$ when $x = 9$?
-Answer: 0.0138
+Answer: 1/72; .0138; .0139
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 0.0138. Substitute $x = 9$: $f(9) = \frac{1}{8 \cdot 9} = \frac{1}{72} = 0.013888\ldots$. Truncated to four decimal places, this is 0.0138.
+Explanation: The correct answer is 1/72 (or .0138 or .0139). Substitute $x = 9$: $f(9) = \frac{1}{8 \cdot 9} = \frac{1}{72} = 0.013888\ldots$. In the answer box, enter 1/72, or the decimal cut off or rounded to fit: .0138 or .0139.
 
 
 6.

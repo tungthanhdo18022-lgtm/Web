@@ -456,7 +456,7 @@ Explanation: Choice C is correct. In $f(x) = 98(1.4)^{x - 1}$, substituting $x =
 30.
 
 For the exponential function $f$, the value of $f(1)$ is $k$, where $k$ is a constant. Which of the following equivalent forms of the function $f$ shows the value of $k$ as the coefficient or the base?
-A. $f(x)=49(1.7)^{x+1}$
+A. $f(x)=50(1.7)^{x+1}$
 B. $f(x)=85(1.7)^{x}$
 C. $f(x)=144.5(1.7)^{x−1}$
 D. $f(x)=245.65(1.7)^{x−2}$
@@ -464,7 +464,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Choice C is correct. In $f(x) = 144.5(1.7)^{x - 1}$, substituting $x = 1$ gives $144.5(1.7)^0 = 144.5$, so $k = 144.5$ appears as the coefficient. (Check with choice B: $85(1.7)^1 = 144.5$.) In choices B and D the coefficient is $f(0) = 85$ and $f(2) = 245.65$, and the base 1.7 is not $f(1)$ either.
+Explanation: Choice C is correct. In $f(x) = 144.5(1.7)^{x - 1}$, substituting $x = 1$ gives $144.5(1.7)^0 = 144.5$, so $k = 144.5$ appears as the coefficient. (Check with choice B: $85(1.7)^1 = 144.5$.) In choices A, B and D the coefficients are $f(-1) = 50$, $f(0) = 85$ and $f(2) = 245.65$, and the base 1.7 is not $f(1)$ either.
 
 
 31.
@@ -1346,7 +1346,7 @@ Going from $x = 8$ to $x = 10$ multiplies by $3^2 = 9$: $f(10) = 189 \cdot 9 = 1
 
 87.
 
-A sample of a certain isotope takes 29 years to decay to half its original mass. The function $s(t) = 184$ gives the approximate mass of this isotope, in grams, that remains $t$ years after a 184-gram sample starts to decay. Which statement is the best interpretation of $s(58) = 46$ in this context?
+A sample of a certain isotope takes 29 years to decay to half its original mass. The function $s(t) = 184(0.5)^{t/29}$ gives the approximate mass of this isotope, in grams, that remains $t$ years after a 184-gram sample starts to decay. Which statement is the best interpretation of $s(58) = 46$ in this context?
 A. Approximately 46 grams of the sample remains 58 years after the sample starts to decay.
 B. The mass of the sample has decreased by approximately 46 grams 58 years after the sample starts to decay.
 C. The mass of the sample has decreased by approximately 58 grams 46 years after the sample starts to decay.
@@ -2176,7 +2176,7 @@ Explanation: Choice A is correct. The $y$-intercept is $f(0) = 4^{-5} = \frac{1}
 
 15.
 
-A sum of 9,000 dollars was invested in a certificate of deposit (CD) that earns interest, and no other deposits or withdrawals were made after that. The function $f(x) = 9{,}000(1 + 0.03)^x$ gives the value of the CD, in dollars, $x$ years after the investment was initially made, where $x \le 5$. Which of the following is the best interpretation of the statement “$f(2)$ is approximately equal to 9,474.08” in this context?
+A sum of 9,000 dollars was invested in a certificate of deposit (CD) that earns interest, and no other deposits or withdrawals were made after that. The function $f(x) = 9{,}000(1 + 0.026)^x$ gives the value of the CD, in dollars, $x$ years after the investment was initially made, where $x \le 5$. Which of the following is the best interpretation of the statement “$f(2)$ is approximately equal to 9,474.08” in this context?
 A. The value of the CD would be approximately 9,474.08 dollars if invested at 2% interest.
 B. 9,474.08 days after the investment was made, the value of the CD was approximately 2 times greater than its initial value.
 C. 2 years after the investment was made, the value of the CD was approximately 9,474.08 dollars.

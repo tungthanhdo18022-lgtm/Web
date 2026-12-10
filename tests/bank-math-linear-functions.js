@@ -453,14 +453,14 @@ Explanation: Choice A is correct. $f(7) = 5\cdot 7 + b = 35 + b = 35$, so $b = 0
 
 ![Graph in the xy-plane|420](tests/images/bank-math-linear-functions/fig-292.svg)
 
-A certain open star cluster contains M-type stars and K-type stars. The estimated total mass of M-type and K-type stars in this open star cluster is 132,778 quettagrams. The graph shown models the possible combinations of the number of M-type stars, $x$, and K-type stars, $y$, that could be in this open star cluster if all the M-type stars have the same estimated mass and all the K-type stars have the same estimated mass. Based on the graph, which of the following is closest to the estimated mass, in quettagrams, of each M-type star in this cluster?
+A certain open star cluster contains M-type stars and K-type stars. The estimated total mass of M-type and K-type stars in this open star cluster is 132,778 quettagrams. The graph shown models the possible combinations of the number of M-type stars, $x$, and K-type stars, $y$, that could be in this open star cluster if all the M-type stars have the same estimated mass and all the K-type stars have the same estimated mass. Based on the graph, what is the estimated mass, in quettagrams, of each M-type star in this cluster, rounded to the nearest whole number?
 Answer: 830
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
 Explanation: The correct answer is 830. In the figure, the line crosses the $x$-axis at $(160, 0)$: 160 M-type stars and no K-type stars.
 
-Then the 160 M-type stars make up the whole mass, so each has mass $\frac{132{,}778}{160} \approx 829.9$, which is closest to 830 quettagrams.
+Then the 160 M-type stars make up the whole mass, so each has mass $\frac{132{,}778}{160} \approx 829.9$, which rounds to 830 quettagrams.
 
 
 33.
@@ -739,7 +739,7 @@ Explanation: Choice D is correct. $y$ is the number of visits and each visit ear
 | −2 | $n + 71$ |
 | 0 | $n$ |
 
-The table shows three values of $x$ and their corresponding values of $y$, where $n$ is a constant, for the linear relationship between $s$ and $y$. What is the slope of the line that represents this relationship in the $xy$-plane?
+The table shows three values of $x$ and their corresponding values of $y$, where $n$ is a constant, for the linear relationship between $x$ and $y$. What is the slope of the line that represents this relationship in the $xy$-plane?
 A. $−\frac{71}{2}$
 B. $−\frac{2}{71}$
 C. $\frac{n + 71}{−2}$
@@ -767,7 +767,7 @@ Line $t$ is perpendicular, so its slope is $-\frac{4}{3}$. Write $y = -\frac{4}{
 
 54.
 
-Sarah used wax to make candles. The function $f(x) = −12x + 60$ approximates the weight, in ounces, of wax Sarah had remaining after making a candles. Which statement is the best interpretation of the $y$-intercept of the graph of $y = f(x)$ in the $xy$-plane in this context?
+Sarah used wax to make candles. The function $f(x) = −12x + 60$ approximates the weight, in ounces, of wax Sarah had remaining after making $x$ candles. Which statement is the best interpretation of the $y$-intercept of the graph of $y = f(x)$ in the $xy$-plane in this context?
 A. Sarah used approximately 12 ounces of wax for each candle.
 B. Sarah had approximately 12 ounces of wax when she began to make the candles.
 C. Sarah had approximately 60 ounces of wax when she began to make the candles.
@@ -3354,7 +3354,7 @@ Explanation: The correct answer is 4.41. After 10 years the population is $4 + 0
 
 109.
 
-For the linear function $f$, $f(x) = 0$ and $f(42) = 6$. Which equation defines $f$?
+For the linear function $f$, $f(0) = 0$ and $f(42) = 6$. Which equation defines $f$?
 A. $f(x) = \frac{x}{7}$
 B. $f(x) = \frac{x}{6}$
 C. $f(x) = x + 7$
@@ -5314,7 +5314,11 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, line $k$ passes through $(0, -7)$ and $(4, -4)$, so its slope is $\frac{-4 - (-7)}{4 - 0} = \frac{3}{4}$.
+
+A perpendicular line has the negative reciprocal slope, $-\frac{4}{3}$. So line $n$ is $y = -\frac{4}{3}x + b$. Substitute $(3, 7)$: $7 = -\frac{4}{3}(3) + b = -4 + b$, so $b = 11$.
+
+Line $n$ is $y = -\frac{4}{3}x + 11$. Choice A has the wrong $y$-intercept, and choices C and D use the slope $\frac{4}{3}$, which is not perpendicular to line $k$.
 
 
 14.

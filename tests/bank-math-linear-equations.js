@@ -158,7 +158,7 @@ Explanation: The correct answer is 6500. Let $a$ be the number who voted against
 
 12.
 
-$9(x + 4) = 81$, what is the value of $x + 4$?
+If $9(x + 4) = 81$, what is the value of $x + 4$?
 A. 5
 B. 9
 C. 68
@@ -540,7 +540,7 @@ There is no solution when the coefficient of $x$ is 0 (then $0 = -39$): $8c = 20
 41.
 
 $\frac{2}{c} − \frac{7}{d} = 5$
-The given equation relates the variables $c$ and $d$, where $c$ and $d$ are greater than 1. Which equation correctly expresses $d$ in terms of $c$?
+The given equation relates the variables $c$ and $d$, where $c$ and $d$ are positive. Which equation correctly expresses $d$ in terms of $c$?
 A. $d = \frac{c}{7(2 − 5c)}$
 B. $d = \frac{7c}{2 − 5c}$
 C. $d = \frac{7(2 − 5c)}{c}$
@@ -1203,11 +1203,11 @@ Explanation: The correct answer is 21. Substitute $p = 69$: $6(69) + 6w = 540$, 
 
 $|8 − x| = 2$
 What is a possible solution to the given equation?
-Answer: 6
+Answer: 6; 10
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 6. Either $8 - x = 2$ or $8 - x = -2$, so $x = 6$ or $x = 10$. Either value is a possible solution.
+Explanation: The correct answer is 6 (or 10). Either $8 - x = 2$ or $8 - x = -2$, so $x = 6$ or $x = 10$. Both values are solutions, and either one is accepted.
 
 
 90.
@@ -2565,8 +2565,9 @@ Explanation: Choice C is correct. Distribute: $5(7x - 5) = 35x - 25$, which is i
 
 81.
 
-The given equation relates the resistance $R$, in ohms, of a wire to its length $l$, in meters, and its cross-sectional area $A$, in square meters. Which equation correctly expresses the length, in meters, of the wire in terms of its resistance, in ohms, and its cross-sectional area, in square meters?
 $R = \frac{0.36l}{A}$
+
+The given equation relates the resistance $R$, in ohms, of a wire to its length $l$, in meters, and its cross-sectional area $A$, in square meters. Which equation correctly expresses the length, in meters, of the wire in terms of its resistance, in ohms, and its cross-sectional area, in square meters?
 A. $l = \frac{R − A}{0.36}$
 B. $l = \frac{R + A}{0.36}$
 C. $l = \frac{0.36R}{A}$

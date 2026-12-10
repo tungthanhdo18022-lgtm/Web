@@ -332,7 +332,7 @@ Explanation: Choice B is correct. Magazines bring in $5m$ dollars and newspapers
 
 19.
 
-A biologist is designing a study to observe the behavior of male and female amethyst-throated hummingbirds. According to the study’s design, at least 91 hummingbirds will be observed, and the positive difference between the number of males, $x$, and the number females, $y$, will not exceed 8. Which of the following systems of inequalities represents this situation?
+A biologist is designing a study to observe the behavior of male and female amethyst-throated hummingbirds. According to the study’s design, at least 91 hummingbirds will be observed, and the positive difference between the number of males, $x$, and the number of females, $y$, will not exceed 8. Which of the following systems of inequalities represents this situation?
 A. $x + y \geq 91$ $|x − y| \leq 8$
 B. $x + y \geq 91$ $x − y \leq 8$
 C. $x + y \leq 91$ $x − y \leq 8$

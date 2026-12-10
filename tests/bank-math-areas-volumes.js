@@ -398,11 +398,11 @@ Explanation: Choice C is correct. The volume $\pi R^2 H$ is multiplied by (radiu
 27.
 
 The length of each edge of a box is 79 centimeters. Each side of the box is in the shape of a square. The box does not have a lid. What is the exterior surface area, in square meters, of this box without a lid? (1 meter = 100 centimeters)
-Answer: 3.120
+Answer: 3.120; 3.121
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The correct answer is 3.120. Without a lid the box has 5 square faces, so the surface area is $5 \cdot 79^2 = 5 \cdot 6{,}241 = 31{,}205$ square centimeters. Since $1 \text{ m}^2 = 100^2 = 10{,}000 \text{ cm}^2$, this is $\frac{31{,}205}{10{,}000} = 3.1205$ square meters, which is entered in the answer box as 3.120. A common error is dividing by 100 instead of 10,000.
+Explanation: The correct answer is 3.120 (or 3.121). Without a lid the box has 5 square faces, so the surface area is $5 \cdot 79^2 = 5 \cdot 6{,}241 = 31{,}205$ square centimeters. Since $1 \text{ m}^2 = 100^2 = 10{,}000 \text{ cm}^2$, this is $\frac{31{,}205}{10{,}000} = 3.1205$ square meters. That has too many digits for the answer box, so enter it cut off or rounded: 3.120 or 3.121. A common error is dividing by 100 instead of 10,000.
 
 
 28.
