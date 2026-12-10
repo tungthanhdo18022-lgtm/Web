@@ -177,21 +177,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 12.
 
-In a 2022 analysis, researchers applied a statistical model to a set of words to infer the rate of cognate replacement—the rate at which a word will be replaced over time with a noncognate form—in Indo-European languages. The researchers found that negative adjectives like “sick” evolve most rapidly; ______ negative nouns evolve most slowly.
-
-Which choice completes the text with the most logical transition?
-A. hence,
-B. subsequently,
-C. similarly,
-D. meanwhile,
-Answer: D
-Domain: Expression of Ideas
-Skill: Transitions
-Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-13.
-
 At 13 meters high, the Selfoss waterfall in Iceland would be well over the head of anyone standing near its base. ______ Kaieteur Falls in Guyana is a towering colossus of a waterfall, with a dramatic 226-meter drop.
 
 Which choice completes the text with the most logical transition?
@@ -205,7 +190,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-14.
+13.
 
 Around the world, the minimum voting age varies. ______ citizens in Ireland must be at least 18 years old to vote, whereas in Brazil, they can do so at the age of 16.
 
@@ -220,7 +205,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-15.
+14.
 
 In eastern Mexico, Monument 5 and Monument 2 are the names given to two massive human head statues that were left behind by the ancient Olmec civilization. Both statues are made of stone and are extremely heavy. ______ they each weigh more than 5 tons!
 
@@ -235,7 +220,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-16.
+15.
 
 Ecologists, such as Gerardo R. Camilo, use trophic pyramids to illustrate the food chain within a given ecosystem. At a typical pyramid's base are primary producers, like phytoplankton, followed by herbivores at the second trophic level, then omnivores and carnivores at the third. ______ at the fourth, highest trophic level are apex predators, like sharks, that feed on the animals below.
 
@@ -250,7 +235,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-17.
+16.
 
 Stephaney Smith has worked at NASA’s famed Jet Propulsion Laboratory (JPL), one of the world's leading facilities for robotic space exploration. ______ Smith worked as a hardware quality assurance engineer on the JPL's Mars 2020 Perseverance rover team, which improved upon the 2011 Curiosity rover design by adding a coring drill to the robot that could collect rock samples for later analysis.
 
@@ -265,7 +250,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-18.
+17.
 
 Humans inherit specific physical traits (like having brown or green eyes) from their parents. ______ dogs inherit specific physical traits (like having long or short tails) from their parents.
 
@@ -280,7 +265,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-19.
+18.
 
 In Laurie Ann Guerrero’s 2016 poem “Last Meal: Breakfast Tacos, San Antonio, Tejas,” the poet contemplates a photograph that has inspired her: Chuck Ramirez’s 2003 work Breakfast Tacos. The photograph, which depicts an array of breakfast foods, fuels the poem’s exploration of love and cultural identity. ______ in responding to Ramirez's artwork, Guerrero’s poem reflects on the relationship between poetry and other art forms.
 
@@ -295,7 +280,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-20.
+19.
 
 Broadcasting from the Cheyenne River Sioux Tribe's lands in South Dakota, the Native-run radio station KIPI 93.5 FM serves its local Lakota-speaking community in several ways. ______ it broadcasts local news and music and also hosts programming in the Lakota language.
 
@@ -310,7 +295,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-21.
+20.
 
 In eastern Mexico, Monument 31 and Monument 3 are the names given to two massive human head statues that were left behind by the ancient Olmec civilization. Both statues are made of stone and are extremely heavy. ______ they each weigh more than 5 tons!
 
@@ -325,7 +310,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-22.
+21.
 
 A recent survey found that the share of teens between the ages of 13 and 17 who claim to be “almost constantly” on social media has nearly doubled from 24% in 2015 to 46% today. ______ most of the survey responders believe they spend an appropriate amount of time online; only 36% reported that they believe they spend too much time on the internet.
 
@@ -340,7 +325,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-23.
+22.
 
 Genetive Yang has worked at NASA’s famed Jet Propulsion Laboratory (JPL), one of the world's leading facilities for robotic space exploration. ______ Yang worked as an uplink lead on the JPL's Mars 2020 Perseverance rover team, which improved upon the 2011 Curiosity Rover design by adding a coring drill to the robot that could collect rock samples for later analysis.
 
@@ -355,7 +340,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-24.
+23.
 
 Space scientist Julie van Campen is excited about the potential of the new James Webb Space Telescope (JWST). Unlike its predecessor, the Hubble Telescope, the JWST is primarily an infrared telescope. Most light from distant galaxies is infrared; ______ the JWST can provide van Campen and her team much more information about these galaxies than the Hubble could.
 

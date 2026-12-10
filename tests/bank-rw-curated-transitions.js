@@ -5791,22 +5791,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 366.
 
-In Annie Dillard’s Pilgrim at Tinker Creek—where, early on, the author marvels at a single goldfish’s delicate fins but later winces when imagining a horde of goldfish laying and eating their own eggs—Dillard struggles to reconcile the complicated juxtapositions of the natural world. ______ nature’s mesmerizing intricacy and pitiless harshness prove inextricably linked for Dillard, like “two branches of the same creek.”
-
-Which choice completes the text with the most logical transition?
-
-A. To that end,
-B. Ultimately,
-C. Moreover,
-D. Hence,
-Answer: B
-Domain: Expression of Ideas
-Skill: Transitions
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-367.
-
 If the formation of Earth’s mantle had been purely a product of core differentiation—whereby heavier elements sink toward the core and lighter elements rise—the upper mantle would be depleted of heavy siderophile elements. Siderophiles are much more abundant in the mantle than predicted in that model, however. ______ extraterrestrial material containing siderophiles, likely from asteroid or comet impacts, almost certainly accreted to Earth following core differentiation.
 
 Which choice completes the text with the most logical transition?
@@ -5821,7 +5805,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-368.
+367.
 
 In response to adverse environmental conditions, many plants produce abscisic acid (ABA), a stress hormone. ABA triggers a slowdown in the biological processes of most plants. ______ when the mustard plant Schrenkiella parvula produces ABA in response to an environmental stressor, the hormone triggers accelerated growth.
 
@@ -5837,7 +5821,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-369.
+368.
 
 With its clichéd imagery of suburban lawns and power lines, John Ashbery’s 2004 poem “Ignorance of the Law Is No Excuse” may seem barren terrain for critical analysis. ______ cultural critic Lauren Berlant finds fertile ground in just its first two stanzas, devoting most of a book chapter to deciphering the “weight of the default space” Ashbery creates in this poem.
 
@@ -5853,23 +5837,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-370.
-
-When printing paper money for the colony of Pennsylvania in the 1730s, Benjamin Franklin—then a Philadelphia shop owner—took steps to combat the circulation of counterfeit notes, such as weaving blue threads and muscovite (a reflective mineral) into the paper he used. ______ he stamped the notes with detailed imprints of sage leaves that proved difficult for forgers to replicate.
-
-Which choice completes the text with the most logical transition?
-
-A. Specifically,
-B. That said,
-C. For example,
-D. Moreover,
-Answer: D
-Domain: Expression of Ideas
-Skill: Transitions
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-371.
+369.
 
 Seismologists Kaiqing Yuan and Barbara Romanowicz have proposed that the magma fueling Iceland’s more than 30 active volcano systems emerges from deep within Earth. The great depths involved—nearly 3,000 km—mark Iceland’s volcanoes as extreme outliers; ______ many of Earth’s volcanoes are fed by shallow pockets of magma found less than 15 km below the surface.
 
@@ -5885,7 +5853,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-372.
+370.
 
 To perform a quad axel, a figure skater must leap into the air and complete four and a half rotations before landing, an extreme feat. ______ in 2022, when 17-year-old Ilia Malinin landed the first quad axel—considered the most difficult quad jump—in a high-level competition, the audience was left awestruck.
 
@@ -5901,23 +5869,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-373.
-
-The Madison is a type of line dance that involves neat rows of dancers performing a repeated sequence of steps in unison. ______ many other dances are also defined by order, repetition, and synchronicity, but the Madison is distinguished by its extreme uniformity; when an auditorium full of dancers performs the Madison, one almost gets the impression of a military march.
-
-Which choice completes the text with the most logical transition?
-
-A. However,
-B. Of course,
-C. Specifically,
-D. Moreover,
-Answer: B
-Domain: Expression of Ideas
-Skill: Transitions
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-374.
+371.
 
 In the late twentieth century, scholars directed much discussion toward issues of spatiality. Adherents to quantitative analytical approaches delineated space with the use of GIS spatial technologies; ______ cultural geographer Doreen Massey defined space as the product of “an ever-shifting social geometry of power and signification,” focusing instead on socio-political forces.
 
@@ -5933,7 +5885,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-375.
+372.
 
 Economist Elinor Ostrom’s studies of communities around the world have empirically demonstrated that common pool resources, such as grazing lands, can be sustainably managed by the people who use them (rather than through private entities or centralized governments). ______ Ostrom’s work is a repudiation of the “tragedy of the commons,” the view that individuals will inevitably overexploit a finite shared resource if given unfettered access to it.
 
@@ -5949,23 +5901,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-376.
-
-A 2017 study of sign language learners tested the role of iconicity—the similarity of a sign to the thing it represents —in language acquisition. The study found that the greater the iconicity of a sign, the more likely it was to have been learned. ______ the correlation between acquisition and iconicity was lower than that between acquisition and another factor studied: sign frequency.
-
-Which choice completes the text with the most logical transition?
-
-A. In fact,
-B. In other words,
-C. Granted,
-D. As a result,
-Answer: C
-Domain: Expression of Ideas
-Skill: Transitions
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-377.
+373.
 
 Magnetic levitation (maglev) trains are suspended above a track by powerful electromagnets, reducing friction and thus allowing for much faster speeds. Though maglev advocates in the US have long imagined these trains crisscrossing the country, their dream remains unrealized. ______ of the handful of maglev trains currently in operation, all are in Asia.
 
@@ -5981,7 +5917,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-378.
+374.
 
 In retrospect, one of the lessons of the 2003 Human Genome Project is that a gene is affected by many factors, not the least of which is its interactions with the protein products of other genes. ______ rather than just focusing on the human genome, efforts to better understand gene mutations related to disease have begun to consider the human proteome, the complete set of proteins expressed by human genes.
 
@@ -5997,7 +5933,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-379.
+375.
 
 Plato believed material objects to be crude representations of unseen ideal forms. In his view, such abstract, nonmaterial forms are the ultimate source of knowledge. Aristotle disagreed, positing that knowledge is best obtained through direct engagement with the material world; ______ sensory experience of the material is the ultimate source of knowledge.
 
@@ -6013,7 +5949,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-380.
+376.
 
 When soil becomes contaminated by toxic metals, it can be removed from the ground and disposed of in a landfill. ______ contaminated soil can be detoxified via phytoremediation: plants that can withstand high concentrations of metals absorb the pollutants and store them in their shoots, which are then cut off and safely disposed of, preserving the health of the plants.
 
@@ -6029,7 +5965,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-381.
+377.
 
 Upper-atmospheric jets—phenomena whereby electrical discharges cause narrow cones of blue light to briefly burst upward from the tops of thunderclouds—have been observed reaching the ionosphere. The extreme altitudes involved (the ionosphere begins about 80 km above Earth) mark these gigantic jets as outliers; ______ the majority of jets reach heights of only 20 to 50 km.
 
@@ -6045,7 +5981,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-382.
+378.
 
 The mineral mtorolite is most commonly found in Zimbabwe. Mtorolite is cryptocrystalline, meaning that its crystalline structure is so fine that the individual crystals cannot be distinguished by the naked eye or even under a microscope. The crystals in microcrystalline minerals are also not visible to the naked eye; ______ they can usually be seen under a microscope.
 
@@ -6061,7 +5997,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-383.
+379.
 
 When one looks at the dark craggy vistas in Hitoshi Fugo’s evocative photo series, one’s mind might wander off to the cratered surfaces of faraway planets. ______ it’s the series’ title, Flying Frying Pan, that brings one back to Earth, reminding the viewer that each photo is actually a close-up view of a familiar household object: a frying pan.
 
@@ -6077,7 +6013,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-384.
+380.
 
 Modernista architects championed nature in their designs. ______ the wavy staircase and ornate floral tilework of Hospital de Sant Pau, a Modernista hospital designed by Lluís Domènech i Montaner, couldn’t exactly grow in a forest. Still, one sees natural influences in Domènech i Montaner’s penchant for curves (rather than right angles) and plant- and animal-inspired flourishes.
 
@@ -6093,7 +6029,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-385.
+381.
 
 Mountain climbing routes that incorporate metal rungs and cables are known as via ferratas, from the Italian phrase for “iron path.” As climbing these routes has shifted from a mode of travel to a sporting activity, modern via ferratas are rarely designed to simply reach a summit. ______ new routes favor recreation over utility, aiming to provide a challenging climb or showcase dramatic scenery.
 
@@ -6109,7 +6045,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-386.
+382.
 
 In Asiya Wadud’s 2022 poem “Shorn, Treaded Red,” the poet contemplates a painting that has inspired her: Etel Adnan’s 2020 work Satellites 27. The painting, which features overlapping geometric shapes, fuels the poem’s exploration of temporality and identity. ______ in responding to Adnan’s artwork, Wadud’s poem reflects on the relationship between poetry and other art forms.
 
@@ -6125,7 +6061,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-387.
+383.
 
 In 1815, while in exile in Jamaica, Venezuelan revolutionary Simón Bolívar penned a letter praising England’s republican government and expressing hope that Latin American nations seeking independence from Spain might achieve something similar. The letter was addressed to a local merchant, Henry Cullen; ______ though, Bolívar’s goal was to persuade political leaders from England and Europe to support his cause.
 
@@ -6141,7 +6077,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-388.
+384.
 
 In her poetry collection Thomas and Beulah, Rita Dove interweaves the titular characters’ personal stories with broader historical narratives. She places Thomas’s journey from the American South to the Midwest in the early 1900s within the larger context of the Great Migration. ______ Dove sets events from Beulah’s personal life against the backdrop of the US Civil Rights Movement.
 
@@ -6157,7 +6093,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-389.
+385.
 
 Christopher Pissarides was born in Nicosia, Cyprus, to a family that came from a small village in the Agaros mountains. It might be expected that someone with that humble background would have a modest career, _____ Pissarides went on to earn the 2010 Nobel Prize in Economics for his theories governing search frictions and macroeconomics.
 
@@ -6173,7 +6109,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-390.
+386.
 
 In 1785, French scientist Charles Coulomb developed a law detailing the force between two stationary charged objects. He found that the force between the charges was directly proportional to the product of their charges and inversely proportional to the square of the distance between their centers. _______ this observation led to the development of Coulomb's Law, a foundational concept in electromagnetism.
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -6188,7 +6124,7 @@ Skill: Transitions
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-391.
+387.
 
 In tropical regions, many plants have evolved broad, flat leaves to maximize photosynthesis. These expansive surfaces, however, also expose the plants to more pests and diseases. _______ many of these plants release natural insecticides or develop tough textures to deter herbivores and pathogens.
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -6203,7 +6139,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-392.
+388.
 
 The Shinkansen, or bullet train, revolutionized rail travel in Japan when it was introduced in the 1960s. Not only did it reduce the travel time between Tokyo and Osaka by hours, but it also set an impeccable standard for punctuality and safety in train services worldwide. _______ prior to the Shinkansen's debut, most long-distance train journeys in Japan were considerably slower and less predictable in terms of arrival times.
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -6218,7 +6154,7 @@ Skill: Transitions
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-393.
+389.
 
 “Tulip mania”—the rapid rise and sudden fall of the price of tulip bulbs in seventeenth-century Amsterdam—is often cited as an example of the perils of rampant market speculation. However, recent research has demonstrated that the episode was neither as frenzied nor as disastrous as has been thought. The popular myth surrounding it, ______ should be regarded with some skepticism.
 
@@ -6234,7 +6170,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-394.
+390.
 
 Historically, most conductors of major orchestras and opera companies have been European men, but a new, more diverse generation of artists is stepping up to the podium. Mexico’s Alondra de la Parra took over as conductor for the Queensland Symphony Orchestra in 2017, ______ and Colombia’s Lina Gonzalez-Granados did the same for the Los Angeles Opera in 2022.
 
@@ -6250,23 +6186,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-395.
-
-In astrophysics, a ring of debris orbiting a larger object within the object’s Roche limit is expected to persist as a ring, whereas a ring of debris orbiting outside this limit would likely accrete into a satellite (e.g., a moon). Bruno Morgado and colleagues, ______ detected a dense ring of material orbiting the trans-Neptunian object Quaoar at a distance of 2,500 miles, well outside the calculated Roche limit of 1,100 miles, that has remained intact.
-
-Which choice completes the text with the most logical transition?
-
-A. though,
-B. for example,
-C. fittingly,
-D. likewise,
-Answer: A
-Domain: Standard English Conventions
-Skill: Transitions
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-396.
+391.
 
 Iraqi artist Nazik Al-Malaika, celebrated as the first Arabic poet to write in free verse, didn’t reject traditional forms entirely; her poem “Elegy for a Woman of No Importance” consists of two ten-line stanzas and a standard number of syllables. Even in this superficially traditional work, ______ Al-Malaika was breaking new ground by memorializing an anonymous woman rather than a famous man.
 
@@ -6282,7 +6202,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-397.
+392.
 
 A staunch supporter of women’s voting rights, Wilhelmina Kekelaokalaninui Widemann Dowsett sought to coordinate the efforts of suffragists in her native Hawai‘i. ______ in 1912, she founded the National Women’s Equal Suffrage Association of Hawai‘i, an organization that lobbied for women’s voting rights in the US territory.
 
@@ -6298,7 +6218,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-398.
+393.
 
 In 2009, the Craft and Folk Art Museum in Los Angeles hosted a special exhibition, Sueños/Yume, showcasing the works of local sculptor Dora de Larios. As suggested by the show’s title (sueños and yume mean “dreams” in Spanish and Japanese, respectively), de Larios’s art reflects a mix of cultural influences. ______ her work is grounded in the artistic traditions of both Mexico and Japan.
 
@@ -6314,55 +6234,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-399.
-
-Ugandan American professor Peter Nazareth believed that Elvis Presley’s music is best understood not as a homogeneous collection but as an anthology (because Elvis showcased the contributions of a wide range of gospel, blues, and rock artists). ______ Nazareth entitled his college course on Elvis and his music, which focused on Elvis’s many musical influences, “Elvis as Anthology.”
-
-Which choice completes the text with the most logical transition?
-
-A. To that end,
-B. In sum,
-C. That is,
-D. In addition,
-Answer: A
-Domain: Standard English Conventions
-Skill: Transitions
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-400.
-
-Long thought to be sessile (immobile), adult Chelonibia testudinaria, barnacles that adhere to sea turtle shells, have been observed to shift slightly in position over time—a phenomenon that has been attributed to the barnacles’ passive displacement by water currents. ______ a research team found that adult C. testudinaria moved toward the heads of their sea turtle hosts and thus against the prevailing water flow, behavior consistent with self-initiated locomotion.
-
-Which choice completes the text with the most logical transition?
-
-A. Contrary to this phenomenon,
-B. Undermining this explanation,
-C. Drawing a similar conclusion,
-D. Confirming this hypothesis,
-Answer: B
-Domain: Standard English Conventions
-Skill: Transitions
-Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-401.
-
-In hindsight, given the ideas about the natural world circulating among British scientists in the 1800s, the theory of natural selection was an obvious next step. It may not have been a coincidence, ______ that Charles Darwin and Alfred Wallace arrived at the concept independently. Indeed, contrary to the popular myth of the lone genius, theirs is not the first paradigm-shifting theory to have emerged from multiple scholars working in parallel.
-
-Which choice completes the text with the most logical transition?
-
-A. however,
-B. then,
-C. moreover,
-D. for example,
-Answer: B
-Domain: Standard English Conventions
-Skill: Transitions
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-402.
+394.
 
 Many historical accounts of the 1930s focus on the widespread movement of people from dust bowl–ravaged Great Plains states to faraway California. However, a 2016 study of 1940 census data complicates this popular narrative; ______ researchers determined, migrants in states hardest hit by prolonged droughts and dust storms—Colorado, Kansas, Oklahoma, and Texas—merely relocated within the region.
 

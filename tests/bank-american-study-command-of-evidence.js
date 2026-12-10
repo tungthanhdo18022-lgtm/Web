@@ -7516,31 +7516,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 276.
 
-Although it’s clear that Mars once had liquid water on its surface, astronomers have debated whether the evidence of ancient water reflects a prolonged phase of warm, wet conditions—the so-called wet and warm scenario—or a brief period of melting in an otherwise consistently frozen environment. Researchers Benjamin T. Cardenas and Michael P. Lamb recently added to this debate by using data from NASA and the Mars Orbiter Laser Altimeter to map the topography of what is now a large basin in Mars’s northern hemisphere. Cardenas and Lamb concluded that the wet and warm scenario is likely correct.
-
-Which finding about the basin, if true, would most directly support Cardenas and Lamb’s conclusion?
-
-A. Its physical characteristics are most consistent with it having formed as a result of a massive but short lived influx of liquid water.
-
-B. It is surrounded by channels that could have been formed either by running water or by flowing lava.
-
-C. It has features suggesting that it once held an ocean that underwent gradual sea-level changes over an extended time.
-
-D. Its dimensions and shape indicate that it is unlikely to have formed as the result of an asteroid or comet impact.
-
-Answer: C
-
-Domain: Information and Ideas
-
-Skill: Command of Evidence
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-277.
-
 "Left-digit" bias, in which people focus on the first digit of a number and ignore the last, is a well-documented phenomenon that explains why prices tend to end in "9". According to a recent study by researchers in California and Sweden, it also influences journalists' coverage of unemployment rates. Even when jobless levels and the amount of change in unemployment rates are similar in two regions, crossing a round number informs reporters' assessment of the story's newsworthiness-even when both figures fall within the same margin of error.
 
 Which finding, if true, would most directly support the researchers' finding?
@@ -7564,7 +7539,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-278.
+277.
 
 “Rashomon” is a 1915 short story by Ryūnosuke Akutagawa.
 
@@ -7589,7 +7564,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-279.
+278.
 
 In parts of South America, vitamin-A deficiency is a serious health problem, especially among children. In one region, agriculturists are attempting to improve nutrition by encouraging farmers to plant a new variety of sweet potato called SPK004 that is rich in beta-carotene, which the body converts into vitamin A. The plan has good chances of success, since sweet potato is a staple of the region's diet and agriculture, and the varieties currently grown contain little beta-carotene.
 
@@ -7614,7 +7589,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-280.
+279.
 
 By analyzing the genomes of different honeybee subspecies from different regions, scientists can identify the genetic diversity and variations within the species. If the genetic diversity of honeybees is highest in a particular region, it suggests that the honeybee population in that region has been around for a longer period of time, allowing for more genetic mutations and variations to accumulate. Based on this concept, apiologists have concluded that the honeybee likely originated from Asia.
 
@@ -7639,7 +7614,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-281.
+280.
 
 | Water source | Lead/Pb (mg/L) | Copper/Cu (mg/L) | Cadmium/Cd (mg/L) | Nickel/Ni (mg/L) |
 | --- | --- | --- | --- | --- |
@@ -7669,7 +7644,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-282.
+281.
 
 The Sea Wolf is a 1904 novel by Jack London. In the novel, Humphrey van Weyden describes his time aboard a ship called the Ghost, explaining how the other crew members assisted him after he rose to a position of leadership: ______
 
@@ -7694,7 +7669,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-283.
+282.
 
 Middlemarch is an 1871 novel by George Eliot. In the story, a young woman named Dorothea Brooke becomes engaged to a scholar named Mr. Casaubon. In describing Dorothea's motives for marriage, Eliot emphasizes her belief that she and Mr. Casaubon have a great deal in common.
 
@@ -7719,7 +7694,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-284.
+283.
 
 ![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B005079-0-rw-m1-q12-health-expenditure.svg)
 
@@ -7746,7 +7721,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-285.
+284.
 
 A team of researchers is developing a new medication that targets a specific enzyme called cyclooxygenase-2 (COX-2), which plays a key role in the production of prostaglandin, a hormone-like substance that contributes to inflammation and pain. Previous studies have suggested inhibiting the enzyme can potentially reduce the severity of these symptoms, so researchers have hypothesized that this new medication can help alleviate many of the inflammatory symptoms associated with fibromyalgia. Researchers conducted a randomized, double-blind, placebo-controlled clinical trial in which patients with this chronic condition were treated with the new medication for 12 weeks, after which point blood samples were taken.
 
@@ -7771,7 +7746,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-286.
+285.
 
 Born in the French colony of Senegal, Ousmane Sembène is considered the grandfather of African cinema and African feminism. In a paper for a film studies class, a student claims that Sembène navigated the balance between appeasing movie investors and his own artistic vision, striving to create visceral anti-colonialist films with poignant critiques of existing power structures.
 
@@ -7796,7 +7771,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-287.
+286.
 
 ![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B005694-0-test4-rw-m2-q12-tourists.svg)
 

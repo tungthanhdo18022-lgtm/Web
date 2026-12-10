@@ -6615,54 +6615,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 276.
 
-When they were first discovered in Australia in 1798, duck-billed, beaver-tailed platypuses so defied categorization that one scientist assigned them the name Ornithorhynchus paradoxus: "paradoxical bird-snout." The animal, which lays eggs but also nurses ______ young with milk, has since been classified as belonging to the monotremes group.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. it's
-
-B. their
-
-C. they're
-
-D. its
-
-Answer: D
-
-Domain: Standard English Conventions
-
-Skill: Form, Structure, and Sense
-
-Difficulty: Hard
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-277.
-
-Earth is not a perfect circle. Due to the ______ gravitational pull, Earth bulges out on the sides closest to and farthest from the Moon. This distorting pull is known as a tidal force, and it is responsible for the changes in water levels that are called high and low tides.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. Moons’
-
-B. Moons
-
-C. Moon’s
-
-D. Moon
-
-Answer: C
-
-Domain: Standard English Conventions
-
-Skill: Form, Structure, and Sense
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-278.
-
 According to Darshana Z. Narayanan of Princeton University and colleagues, fetal marmoset monkeys practice the face and mouth movements they will use to vocalize after birth, ______ that humans may do the same
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -6685,7 +6637,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-279.
+277.
 
 According to several recent studies, it was found that the herbal tea known as yerba mate, if consumed in moderation, ______ several potential health benefits. These benefits may include boosted energy levels, heightened mental clarity, and improved digestion.
 
@@ -6709,7 +6661,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-280.
+278.
 
 In recent years, the amount of time and money devoted to books by publishing companies has been reduced by both financial constraints and ______
 
@@ -6733,7 +6685,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-281.
+279.
 
 Scientists have long been uncertain whether dogs can read human emotions, but evidence is growing that canines can accurately “read” what people feel. In fact, a recent study found that dogs are able to distinguish between expressions that indicate happiness and ______
 
@@ -6757,7 +6709,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-282.
+280.
 
 By 1897, the city of Boston had a congestion problem. A rich tapestry of streetcars spread out all over the city. The problem, however, was that the streets remained ______ streetcars, pedestrians, horses, and the new automobile. Boston’s residents needed the streetcars to get where they needed to go, and if this incredible convenience were removed, the city’s economic generators would shut down.
 
@@ -6781,7 +6733,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-283.
+281.
 
 As political seasons heat up, voters listen to many speeches by the candidates or those who support them. The president, it seems, gives a new speech every day. How is it possible, then, that these candidates and officeholders have the time amid all their other duties to craft elegant speeches? The answer is simple: a team of speechwriters. Just as these writers can convey the intended message ______ the written copy on the ready for whenever the politician is ready to say it out loud.
 
@@ -6805,7 +6757,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-284.
+282.
 
 Many speechwriters for politicians start as creative writers, but urged by political passions, they turn to speechwriting as a way to use their talents in support of causes they care about. Whether a speechwriter is a Democrat or a Republican, that speechwriter knows the value of the written word. As a result, some of the most elegant prose in American (and world) history ______ from the pens of those whose names very few know.
 
@@ -6829,7 +6781,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-285.
+283.
 
 The median salary for a political speechwriter is about \$115,000 per year. Speechwriting is also unique in that it draws on such a wide variety of skill sets that it needs people from many different backgrounds. Certainly a ______ to put the final rhetorical touches on a speech and can choose the perfect metaphor, but those with specialties in economics, politics, and history need to be involved as well. It is well-known, therefore, that those in high-powered offices who have to give new speeches frequently employ teams of speechwriters, some of whom write as much as 25,000 words a month.
 
@@ -6853,7 +6805,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-286.
+284.
 
 For the aspiring writer, political speechwriting may be a less-than-glamorous profession. Every clever turn of phrase that is born in the writer’s mind comes out of someone else’s mouth. The glory may not go to precisely the right person, but there are larger rewards to speechwriting than personal ______ can be difficult to obtain and fleeting once achieved. Speechwriting provides the opportunity to use rare skills in an arena that can actually make a huge difference in people’s lives.
 
@@ -6877,7 +6829,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-287.
+285.
 
 Pastoral poetry, with pleasant country landscapes as its key settings and depictions of idealistic shepherds as its key ______ flourished in eras defined by urban growth and cosmopolitan thought. Perhaps the denizens of ancient Rome and Renaissance Italy—two civilizations that gravitated to pastoral writing—saw pastoral writing as an escape from the worries of city life.
 
@@ -6901,7 +6853,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-288.
+286.
 
 Korean American costume designer Willa Kim was a master of her craft. Having studied painting and illustration in college, she initially pursued work as a designer in the film industry in Hollywood before being inspired to relocate to New York City to create costumes for the stage. Costumes for film and television can be constructed with wide allowances for fit and comfort because actors can adjust their costumes between periods of filming. But Kim primarily designed for theater, where live performers execute complex movements in the staging of a play or musical, and for dance, where they regularly spin, leap, and run. In both cases, the garments Kim created had to work in tandem with ______ without requiring adjustments or causing undue discomfort.
 
@@ -6925,7 +6877,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-289.
+287.
 
 The National Endowment for the Humanities (NEH) is an independent federal agency that was created in 1965 to provide grants to humanities projects throughout the United States. Funding for the agency has been the subject of debate for many years. Some critics ______ the money that goes to the NEH would be better spent on infrastructure or job creation, while others object to the nature of some of the projects that receive funding. However, the agency provides important services in all fifty states and has had a notable impact on American culture over the last fifty years.
 
@@ -6949,7 +6901,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-290.
+288.
 
 As traditionally defined, the discipline of geography explores the physical properties of Earth's surface and the human societies spread across it. In his 2010 address to the Association of American Geographers (AAG), Thomas J. Baerwald of the National Science Foundation lauded geography's embrace of "diversity, adaptability, multiple perspectives, and an ever-growing range of approaches." Geographers routinely collaborate with scholars and professionals in other fields- ______ sociologists, epidemiologists, and political scientists, to name a few. While interdisciplinarity can raise concerns about geography's survival as a distinct discipline, it's the key to the field's continued success.
 
@@ -6973,7 +6925,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-291.
+289.
 
 Relying on information from calendars, chronologies, and geographies, Joseph Priestley created Chart of Biography, which ______ the life stories of approximately two thousand men, covering a timeline ranging from 1200 BCE to 1750 CE. A team of literary scholars led by Richard Khulusi had described the work as a “masterpiece of hand-drawn data visualization.”
 
@@ -6997,7 +6949,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-292.
+290.
 
 The Audubon Society was named after John James Audubon, one of the most prominent early American ornithologists. While Audubon was known for his illustrations of both live and extinct birds, the organization that bears his name ______ to conserving live birds and their habitats today.
 
@@ -7021,7 +6973,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-293.
+291.
 
 In 2011, women who were full-time wage and salary workers had median usual weekly earnings of \$684, about 82 percent of median earnings for male full-time wage and salary workers (\$832). In 1979, the first year for which comparable earnings data are available, women earned 62 percent of what men earned. ______ full time in management, business, and financial operations jobs had median weekly earnings of \$977 in 2011, which is more than women earned in any other major occupational category.
 
@@ -7045,7 +6997,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-294.
+292.
 
 Nowhere else is ice and snow in all its forms—sea ice, glaciers, permafrost, river and lake ice—as widespread and diverse as in the Arctic. Alaska is an ideal laboratory for studying these ice forms, from individual ice crystals under a microscope to the millions of square kilometers of sea ice as seen by a satellite. The solution of practical problems associated with avalanches, building roads and houses on permafrost, extracting petroleum from ice-covered waters, numerous others, ______ fundamental research that can be conducted in the Alaska setting.
 
@@ -7069,7 +7021,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-295.
+293.
 
 A major ocean covers a large area around the pole in the Northern Hemisphere. This ocean is largely ice covered and exhibits a wide range of dynamic behavior of its ice and water masses. Since from 5 to 7% of the world's potentially most devastating earthquakes occur in Alaska, this is an ideal location for the study of the Earth's structure and its often violent surface movements. Alaska is also part of the Pacific “Rim of ______ tectonic activity has created a unique and dangerous environment.
 
@@ -7093,7 +7045,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-296.
+294.
 
 Writers on the question of the origin of woman's subjection to man differ as to the cause of the universal corruption of woman in all periods and nations. One of the greatest minds of the century ______ a ray of light on this gloomy picture by tracing the origin of woman's slavery to the same principle of selfishness and love of power in man that has thus far dominated all weaker nations and classes.
 
@@ -7117,7 +7069,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-297.
+295.
 
 Patients who participate in clinical trials hope to gain access to experimental treatments that would not otherwise be available to them. Every clinical drug trial conducted today randomly assigns patients to one of two ______ receives the actual medication.
 
@@ -7141,7 +7093,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-298.
+296.
 
 Many major historical inventions occurred simultaneously in multiple places. Writing, in contrast, had only a few independent origins, and the alphabet ______ only once in history.
 
@@ -7165,7 +7117,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-299.
+297.
 
 Retrieval practice is an approach to studying that involves recalling previously learned information. The method, which can take forms including flash cards, practice tests and open-ended writing prompts, _________ learners recognize what they do and don’t know.
 
@@ -7189,7 +7141,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-300.
+298.
 
 Although Moby Dick has long been considered a classic work of literature, it was published to middling reviews in 1851. Its author, Herman Melville, worked as a customs inspector for most of his ______
 
@@ -7213,7 +7165,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-301.
+299.
 
 After a disaster like a forest fire or a volcanic eruption, the first plants to come back are the fastest colonizers—particularly ferns. Unlike other types of flora, ferns sprout from minuscule spores _________
 
@@ -7237,7 +7189,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-302.
+300.
 
 The illegal clearing of Mexican forests once caused the Monarch butterfly to come close to losing its habitat. In recent years, however, ______
 
@@ -7261,7 +7213,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-303.
+301.
 
 Throughout the Edo period (1603-1867), the Samurai were the highest-ranking group in Japan. After the Meiji Restoration of 1868, however, the Japanese imperial family reasserted rule. The samurai caste faded away, with many of its members becoming ______.
 
@@ -7285,7 +7237,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-304.
+302.
 
 Throughout his 1986 novel-in-verse, The Golden Gate, Vikram Seth maintains a stubborn resistance to traditional structure. The narrator does not hesitate to interrupt the ______ in order to explain a shift in the plot or to comment on the structure of the book.
 
@@ -7309,7 +7261,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-305.
+303.
 
 Jane and Maria Porter, who move fascinating tales out of accounts drawn from history books, are often credited with the invention of the historical novel. ________ certainly the first to achieve critical acclaim with best-selling novels such Jane’s Thaddeus of Warsaw (1803), Maria’s The Hungarian Brothers (1807) and Jane’s The Scottish Chiefs (1810)—books whose protagonists included a mix of real figures and invented characters.
 
@@ -7333,7 +7285,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-306.
+304.
 
 Although many people feel that the court system is too complicated and takes too long to bring a criminal to justice, it is an essential part of a democratic government. Imagine a world in which a ______ guilty person is condemned to death without a trial or any method of recourse.
 
@@ -7357,7 +7309,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-307.
+305.
 
 Recently, astronomers discovered two new rocky planets approximately the size of Earth. Smaller than our Sun, ______ making the two planets orbiting it potentially close enough to study their atmospheres in detail. Since the cooler of the two is estimated to be 543 degrees Fahrenheit (284 degrees Celsius), there is little chance of life as we know it, though.
 
@@ -7381,7 +7333,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-308.
+306.
 
 Carbon emission credit programs are designed to reduce the overall amount of pollution released into the environment by limiting greenhouse gas emissions, encouraging technological innovation, and ______
 
@@ -7405,7 +7357,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-309.
+307.
 
 Pablo Picasso, a renowned Spanish painter, had a significant impact on 20th-century art. His ______ are widely studied by art enthusiasts.
 
@@ -7429,7 +7381,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-310.
+308.
 
 The exact ______ for US television remain unclear, though many assume they trace back to the rise of the American sitcom in the 1950s. The concept of writers working together to produce a script, which researchers Joseph Sweet and David Carlson refer to as “collaborative authorship,” has potential advantages not only in the realm of television but also in academic contexts.
 
@@ -7453,7 +7405,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-311.
+309.
 
 Marketing teams often find that the most effective endorsements come from individuals with a significant social media following. When these influencers promote products, they often use images and narratives that align with their own ______, attracting their audience's attention.
 
@@ -7477,7 +7429,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-312.
+310.
 
 Editors work closely with authors to refine their manuscripts. Their collaboration is essential for ensuring that the narrative's flow is smooth and that the ______ are accurately conveyed to engage the reader.
 
@@ -7501,7 +7453,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-313.
+311.
 
 Professional photographers must carefully consider their subjects' surroundings to capture compelling images. They often adjust their camera settings to ensure that the ______ are highlighted in the final photograph.
 
@@ -7525,7 +7477,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-314.
+312.
 
 The Pacific Ocean, the largest and deepest of Earth's oceanic divisions, spans from the Arctic in the north to the Southern Ocean in the south. ______ water cycle, influencing everything from weather patterns to marine biodiversity.
 
@@ -7549,7 +7501,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-315.
+313.
 
 In 1955, Elvis Presley, dubbed the "King of Rock and Roll", released his first hit single That's All Right, captivating audiences nationwide. His dynamic stage presence and his unique blending of various musical styles, ranging from blues to ______ establish him as a major influence in the popular music scene.
 
@@ -7573,7 +7525,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-316.
+314.
 
 As antibiotic resistance is becoming an increasingly urgent global health issue, microbiologist Charles Wu and his team at the University of California, Berkeley, recently investigated how the genetic mutations of certain bacteria ______ influence their resistance to antibiotics.
 
@@ -7597,7 +7549,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-317.
+315.
 
 The Grand Canyon, one of the most iconic natural landmarks in the United States, has been shaped over millions of years by the Colorado River. ______ crust, creating the majestic views we see today.
 
@@ -7621,7 +7573,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-318.
+316.
 
 The album The Dark Side of the Moon by the band Pink Floyd is renowned worldwide. The elements of ______ are iconic, featuring deep lyrics and intricate musical compositions.
 
@@ -7645,7 +7597,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-319.
+317.
 
 In the 1960s, the US witnessed a significant counterculture movement. The messages from ______ drew attention from across the world.
 
@@ -7669,7 +7621,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-320.
+318.
 
 Italy’s Tower of Pisa has been leaning southward since the initial ______ construction over 800 years ago.
 
@@ -7693,7 +7645,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-321.
+319.
 
 Often misunderstood by novice photographers, megapixels indicate a ______ image quality. The quality of an
 image is actually determined by factors such as lens quality, sensor size, and ISO sensitivity.
@@ -7718,7 +7670,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-322.
+320.
 
 Acupuncture, a traditional Chinese practice, has gained recognition in numerous Western nations as a viable alternative for addressing various health ailments such as back pain and headaches. How does acupuncture relieve pain? Are the acupoints the main factor? In an attempt to answer these questions, researchers at the University of Michigan evaluated the effects of acupuncture on patients with chronic pain symptoms. Chronic pain is often associated with signaling problems in a patient’s endorphin neurotransmitters, which normally block pain by binding to specific protein receptors found on the surface of neurons in the brain. Over a four-week period, patients were given nine sessions of either a traditional acupuncture treatment, with needles inserted at known acupoints, or a “sham” acupuncture treatment, in which needles were placed in incorrect locations. The researchers compared how the two treatments affected protein ______
 
@@ -7742,7 +7694,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-323.
+321.
 
 Until recently, the polar ice caps on Mars were thought to be frozen solid all the way to their beds due to the cold Martian climate. In 2018, evidence from the European Space Agency's Mars Express satellite challenged this ______ ice-penetrating radar called MARSIS, which can see through the planet's southern ice cap, researchers revealed an area at the base of the ice that was likely to contain liquid water.
 
@@ -7766,7 +7718,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-324.
+322.
 
 Because the lemur, a small animal native to Madagascar, shares some traits with other primates, _______ frequently mistaken for an ancestor of modern monkeys and apes.
 
@@ -7790,30 +7742,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-325.
-
-In the early twentieth century, Joseph Kekuku and other Hawaiian ______ in the mainland United States to the bright and lilting sound of the kīkā kila, or Hawaiian steel guitar. The instrument soon became a fixture in American blues and country music.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. musicians introduced audiences
-
-B. musicians’ introduced audiences’
-
-C. musician’s introduced audience’s
-
-D. musicians’ introduced audiences
-
-Answer: A
-
-Domain: Standard English Conventions
-
-Skill: Form, Structure, and Sense
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-326.
+323.
 
 In bustling urban centers, city planners must take into account the residents' needs when designing public spaces. Their plans should consider the ease of access to these areas, ensuring that the citizens' movements are facilitated and that the ______ are preserved and enhanced.
 
@@ -7837,7 +7766,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-327.
+324.
 
 The widespread adoption of automation technologies in the production of automobiles in the late 20th and early 21st centuries led to significant cost savings for car manufacturers, but those cost savings have been most significant in the assembly process, which occurs after the design, engineering, and prototyping of the vehicle are complete. This suggests that in the late 20th and early 21st centuries, ______
 

@@ -588,30 +588,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 25.
 
-In 1987, chemist Ahmed Zewail devised a novel technique in optical spectroscopy that allowed him to study ultrafast chemical reactions occurring within molecules. Years later, he ______ for his groundbreaking research with the Wolf Prize in Chemistry and the Robert A. Welch Award and hence would become known as the father of femtochemistry.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. is honored
-
-B. would be honored
-
-C. will be honored
-
-D. had been honored
-
-Answer: B
-
-Domain: Standard English Conventions
-
-Skill: Form Structure and Sense
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-26.
-
 Most people want to incorporate more exercise into their daily routine, but is there an optimum time for it? According to sports scientists, exercise performance is closely correlated with body temperature, ______ typically peaks in the early evening
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -634,7 +610,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-27.
+26.
 
 Federico Garcia Lorca was one of Spain's foremost poets and was known for ______ classic Spanish forms, but with modern symbolism and individualistic humor. Unfortunately, his career was abruptly cut short by the Spanish Civil War, but his legacy lives on.
 
@@ -658,7 +634,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-28.
+27.
 
 One example of a successful landfill park is Freshkills, a space on the coast of Staten Island, New York, that was once a 2,200 acre dump. The park offers many recreational opportunities largely unavailable in the city. Coastline restoration introduces water absorbing plants, protecting residential areas from flood damage. ______ design also features a solar station that will produce enough energy to power more than 2,000 homes.
 
@@ -682,7 +658,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-29.
+28.
 
 Given the diversity of cell types and molecules that form the tumor microenvironment, it is necessary to apply a systems biology approach to study it. “Because of the inherent complexity of the tumor microenvironment, changing one thing is going to have ripple ______ Dario A. Vignali, interim chair and distinguished professor of the Department of Immunology at the University of Pittsburgh and the UPMC Hillman Cancer Center.
 
@@ -706,7 +682,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-30.
+29.
 
 In 2011 residents of the Crown Heights neighborhood in Brooklyn, New York, turned a vacant local lot into a garden. They maintained the garden for years, beautifying the landscape and reaping fruits and vegetables — until a real estate company purchased the land and ultimately succeeded in evicting the gardeners. After the ______ forced departure, the land returned to disuse, subject to the slow process of commercial development.
 
@@ -730,31 +706,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-31.
-
-In 2014, actor Keith David voiced the character Old Buzzard in the film Birds of Paradise. David has acted in everything from commercials to Broadway musicals, but his voice acting work is why ______.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. has he become such a celebrated talent?
-
-B. has he become such a celebrated talent.
-
-C. he has become such a celebrated talent?
-
-D. he has become such a celebrated talent.
-
-Answer: D
-
-Domain: Standard English Conventions
-
-Skill: Form Structure and Sense
-
-Difficulty: Hard
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-32.
+30.
 
 Sei Shōnagon composed many ______ ‘Things That Have Lost Their Power,’ which appears in her tenth-century account of Japanese courtly life, Pillow Book, she bemoans boats run aground, toppled trees, and defeated wrestlers.
 
@@ -778,7 +730,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-33.
+31.
 
 The stock market collapse of 1929 had far-reaching consequences for the national economy, causing a nationwide collapse in home values, putting millions out of work, ______ the investment savings of one-fifth of the population.
 
@@ -802,7 +754,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-34.
+32.
 
 Like the power-generating apparatus of a conventional car, ______ a combustible fuel to generate power.
 
@@ -826,7 +778,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-35.
+33.
 
 Schleicher's design is just one application born from Oxman's progressive design philosophy. In fact, Oxman herself is at work developing new ideas at MIT, where she is now a professor. Her recent projects include a 3-D printed garment designed for ______ and a room-sized structural dome spun entirely by silkworms.
 
@@ -850,7 +802,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-36.
+34.
 
 The entire complement of human DNA in our genome is arranged into 24 distinct chromosomes – physically separate molecules that range in length from about 50 million to 250 million base pairs. Our genes, the units of heredity that determine our biological inheritance, ______ of particular sub-sequences of these base pairs.
 
@@ -874,7 +826,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-37.
+35.
 
 On December 2, 1992, the space shuttle Discovery blasted off into space, commencing Mission ______ seven days and seven hours, the mission ended when the shuttle landed at Edwards Air Force Base in California.
 
@@ -898,7 +850,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-38.
+36.
 
 Included in Orlando, a 2020 group exhibition at the McEvoy Foundation for the Arts in San Francisco, California, ______ the works of artist Lorna Simpson, who is best known for her multimedia artworks that juxtapose images of African American women with text fragments
 
@@ -922,7 +874,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-39.
+37.
 
 A region of the Soviet Union encompassing the present-day city of Gorno-Altaysk, Russia, the Alta-speaking Gorno-Altai Autonomous Soviet Socialist Republic was in fact only nominally autonomous. President Mikhail Gorbachev's reforms, by helping the Gorno-Altai Republic and other Soviet republics established along ethnolinguistic lines assert their prerogatives, ______ to the Soviet Union’s breakup.
 
@@ -946,7 +898,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
+38.
 
 Round Rock Chapter is one of the 110 chapters of the Navajo Nation (Naabeehó Bináhásdzo). The chapter, known as Tsé Nikáni in the Navajo language (Diné bizaad), was the subject of a profile ______ in the Navajo Times on February 13, 2014.
 
@@ -970,31 +922,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
-
-Legal scholars James Melton's and Tom Ginsburg's analysis of de jure judicial independence and its growth over decades ______ six constitutional features that enhance such independence, including judicial tenure and selection procedure. Romania's constitution contains one of these features.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. have identified
-
-B. identifies
-
-C. are identifying
-
-D. identify
-
-Answer: B
-
-Domain: Standard English Conventions
-
-Skill: Form Structure and Sense
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-42.
+39.
 
 With his eyes trained on the front gate, ______ Pari to walk through with music books clutched to her chest, he set a garden table with white cloth, silver, and china. She became his lab mouse, sniffing happily at the poached pears with peppercorns and cardamom before running through a labyrinth of delicately assembled snacks.
 
@@ -1018,7 +946,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+40.
 
 Anna Kis at the Hungarian Academy of Sciences in Budapest ________ to explore how what happens after a training session affects how well a dog remembers what he has learned. Kis’s research team began with the notion that, since it is during sleep that memories are consolidated, perhaps the best strategy would be to have a dog take a nap after a training session.
 
@@ -1042,7 +970,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+41.
 
 The lovely Indian dancer Madhavi Mudgal, a member of a family deeply committed to the classical arts, ______
 
@@ -1066,7 +994,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+42.
 
 The beaches of Cape Cod are severely threatened. According to the Massachusetts Office of Coastal Zone Management, 65%-70% of the Massachusetts coastline, particularly in Cape Cod, is eroding and 11% of the Massachusetts shoreline is considered to be “critically eroding.” In fact, the Cape Cod shoreline is retreating by between three and thirteen feet per year. For our children to retain the wondrous beauty and tranquility of ______, something must be done.
 
@@ -1090,7 +1018,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+43.
 
 After much debate, ______ finally made a decision: the judges for the 1974 Nobel Prize in Literature would honor Eyvind Johnson of Sweden with that year's prize "for a narrative art, far-seeing in lands and ages, in the service of freedom."
 
@@ -1114,7 +1042,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+44.
 
 A prestigious journal published by Harvard Law School and that by US Committee Station ______ accused of censorship after having refused to publish an academic article accusing Israel of committing genocide in Gaza, allegedly because editors feared a backlash.
 
@@ -1138,7 +1066,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+45.
 
 A council of ecologists in Hawaii has concluded that much of the currently uncontrolled invasive species on the island chain ______ in the holds of cargo ships.
 
@@ -1162,7 +1090,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+46.
 
 Regarding antibiotics, while it has been argued that large-scale, preemptive use of antibiotics in cattle feed can interfere with the animals’ immune systems and can lead to the proliferation of antibiotic-resistant strains of bacteria, neither of these effects affects the quality of the milk ______ by cattle that are fed antibiotics.
 
@@ -1186,7 +1114,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+47.
 
 The National Gallery of Art in Washington, D.C., is one of the foremost national art museums in the world. Conceived by industrialist and financier Andrew W. Mellon as a gift to the United States, ______
 
@@ -1210,7 +1138,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+48.
 
 Just as travelers taking road trips today may need to take a break for food at a rest area along the highway, settlers traversing the American West by train in the mid-1800s often found themselves in need of refreshment. However, food available on rail lines was generally of terrible quality. To capitalize on the demand for good food, Fred Harvey, an English-born ______ decided to open his own restaurant business to serve rail customers. His “Harvey Houses” constituted the first restaurant chain in the United States.
 
@@ -1234,7 +1162,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+49.
 
 In 1932, Mexican muralist David Alfaro Siqueiros was commissioned to paint a mural that celebrated tropical America; accordingly, he titled it “América Tropical.” He painted the mural’s first two sections, featuring images of a tropical rainforest and a Maya pyramid, during the day. However, to avoid scrutiny, Siqueiros painted the final section of the mural, the centerpiece, at night. The reason for his secrecy became clear when the mural was unveiled. The centerpiece of the work was dominated by images of native people being oppressed and ______ an eagle symbolizing the United States. Siqueiros’s political message did not please the wealthy citizens who had commissioned his work.
 
@@ -1258,7 +1186,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+50.
 
 Lawrence Livermore (LLNL) scientists, in collaboration with researchers at Northeastern University, have developed carbon nanotube pores that can exclude salt from seawater. The team also found that water permeability in carbon nanotubes (CNTs) with diameters smaller than a nanometer (0.8nm) exceeds ____________________ by an order of magnitude.
 
@@ -1282,7 +1210,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+51.
 
 Using the sensitivity as the key methodological advance of the study, the authors measured flow through carbon nanotubes that had different radii. The key metric commonly used to evaluate flow across surfaces and in confinement __________ slip length. Essentially, the larger the slip length, the more slippery the surface and the less friction is exerted on a fluid flowing across it.
 
@@ -1306,7 +1234,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
+52.
 
 Perhaps science isn’t the right tool to gauge where outer space begins. After all, there is no real thing called “space.” There are layers of atmosphere that grow gradually thinner as you move outward, and a giant shell of gravity that does the same, but space is, ultimately, a phenomenological concept. ______ boundary lies wherever humans feel they have crossed a threshold of distance, or protection, or some other radical departure from terrestrial experience.
 
@@ -1330,7 +1258,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-56.
+53.
 
 The cultures of the classical world, around the sixth century B.C.E., leaned heavily on belief in gods. Yet after years of telling themselves that the storms and the sunshine and the seas were all the god's doing, ______ no more divine than those of man.
 
@@ -1354,7 +1282,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+54.
 
 The American author Ernest Hemingway, ______ received the 1954 Nobel Prize for Literature, was famous for a very minimalist writing style that is best exemplified in his short novel, The Old Man and the Sea about a sailor struggling against a blue marlin.
 
@@ -1378,7 +1306,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+55.
 
 Anna realized she needed to add a few final touches to ensure perfection. The room was silent except for the occasional sound of her tools and the steady ticking of an old grandfather clock in the corner. Having stayed up late to complete the intricate model, __________ seemed especially loud.
 
@@ -1402,7 +1330,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+56.
 
 The opening of the Empire State building coincided with the start of the Great Depression. As a result, much of the new ______ office space remained empty for months.
 
@@ -1426,7 +1354,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+57.
 
 Invented in 1851, wet plate photography produces images that are marvelously fine-grained and detailed, and they seem to glow with an ethereal silvery light. One misstep or a speck of dust on the glass plate, though, and flaws appear. Smudges resembling oyster shells ______ around the photo’s edges. Since the film requires long exposures, moving subjects blur.
 
@@ -1450,7 +1378,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+58.
 
 As the United States stood on the brink of a Second World War, the push for aeronautical advancement grew ever greater, spurring an insatiable demand for mathematicians. Ushered into the Langley Memorial Aeronautical Laboratory in 1935 to shoulder the burden of number crunching, ______.
 
@@ -1474,7 +1402,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+59.
 
 The original two series of The Office amounted to only 12 episodes, aired between 2001 and 2002 on BBC Two; but the show became such a national phenomenon that the Christmas specials, which followed in 2003, _______ over to prime festive slots on BBC One.
 
@@ -1498,7 +1426,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+60.
 
 The basic ______ of Mendeleev’s periodic order of elements have remained the same, even as it has grown in size.
 
@@ -1522,31 +1450,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
-
-To coders like Black Girls Code founder Kimberly Bryant, the computer programming languages PHP and S-Lang have a clear difference: the former is an object-oriented language while the latter is not. Because both languages require highly technical knowledge to understand, though, laypeople ______ to distinguish between them.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. struggle
-
-B. were struggling
-
-C. had struggled
-
-D. struggled
-
-Answer: A
-
-Domain: Standard English Conventions
-
-Skill: Form Structure and Sense
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-65.
+61.
 
 Although scientists have always been interested in data, modern biologists are increasingly becoming “information scientists.” Biological information science is the study of how chemical signals govern life processes. The most familiar biomolecular code is of course DNA, __________ the blueprint of life.
 
@@ -1570,7 +1474,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
+62.
 
 A graph of the hive’s weight – which can increase by as much as 35 pounds a day in some parts of the United States during peak nectar flow – reveals the date on which the bees’ foraging was most productive and ______ a direct record of successful pollination.
 
@@ -1594,7 +1498,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-67.
+63.
 
 The marketing campaign success of a company in recruiting employees is reflected by the number of applicant forms. Company X corroborates its preceding program success. However, the number of applicants ______ quite old.
 
@@ -1618,7 +1522,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-68.
+64.
 
 Few people have had as strong an impact on an industry ____________________ had on the world of film. Born in 1889 into an impoverished London family, Chaplin crossed the Atlantic and became a pioneer in silent comedic movies. Early in his film career, Chaplin developed his signature character, the “Little Tramp,” who amused audiences repeatedly with his clever physical comedy and endearing sensitivity.
 
@@ -1642,7 +1546,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-69.
+65.
 
 Trade was vital to the Zhou dynasty, which reigned in China from around 1045 BCE to 221 BCE. Its people ______ bronze, jade, and silk to sell to neighboring societies. In exchange, they received valuable items, such as wood, spices, and textiles.
 
@@ -1666,7 +1570,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-70.
+66.
 
 Topographical prominence is a measure of a mountain’s independence from other mountains. Having 15,118 feet of prominence, ______
 
@@ -1690,7 +1594,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-71.
+67.
 
 Named for the number of hoofed toes they possess, even-toed ungulates, such as the south Andean deer (Hippocamelus bisulcus) ______ to a vast and diverse order of animals.
 
@@ -1714,7 +1618,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
+68.
 
 The clock, then, represents for Einstein the “epitome of our experiences.” It can describe our shared experience, but it can go no further. He states that he is “convinced that the philosophers have had a harmful effect upon the progress of scientific thinking in removing certain fundamental concepts from the domain of empiricism.” Granted, by philosophizing, we lose ______ real and in front of our faces. We rationalize what we find and apply it to our lives.
 
@@ -1738,7 +1642,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-73.
+69.
 
 To discern reality through the mist of time, historians must turn to careful analytical methods. These methods can be organized into three predominant approaches, each with its advantages and ______ the classic narrative approach, the quantitative-positivistic approach, and the cultural criticism approach.
 
@@ -1762,7 +1666,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+70.
 
 There were some strokes in this speech which perhaps would have offended Mr. Allworthy, had he strictly attended to it; but he had now got one of his fingers into the infant's hand, which, by ______ gentle pressure, seeming to implore his assistance, had certainly out-pleaded the eloquence of Mrs. Deborah, had it been ten times greater than it was.
 
@@ -1786,7 +1690,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
+71.
 
 The failure of Silicon Valley Bank (SVB) is a failure of supervision as well as regulation. The two terms are used interchangeably but are different concepts: Regulation is about creating rules,______ Initial reactions to SVB's failure focused on debating whether the Trump era deregulation caused the failure, ignoring the fundamental question of whether the rules that existed were being properly enforced. The answer is that they weren't and that the Federal Reserve failed as a bank supervisor.
 
@@ -1810,7 +1714,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+72.
 
 The first time I visited the Art Institute of Chicago, I expected to be impressed by its famous large paintings. For instance, I couldn't wait to view Georges Seurat's 10-foot-wide A Sunday Afternoon on the Island of La Grande Jatte in its full size. It took me by surprise, then, when my favorite exhibit at the museum was one of ______ the Thorne Miniature Rooms.
 
@@ -1834,7 +1738,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+73.
 
 Although Frances Perkins was not the first government official to advocate for workplace safety, she __________ substantial labor reform through legislation such as the Fair Labor Standards Act of 1938.
 
@@ -1858,7 +1762,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+74.
 
 However strange, however grotesque may be the appearance, which Dante undertakes to describe, he never shrinks from describing __________ us the shape, the colour, the sound, the smell, and the taste.
 
@@ -1882,7 +1786,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+75.
 
 Born in 1914 on a farm in Cresco, Iowa, Borlaug came of age during the heart of the Depression. His grandfather convinced Norman to pursue an education, saying, “You’re wiser to fill your head now if you want to fill your belly later on.” Although he failed the entrance exam for the University of Minnesota, he did gain admittance to its two-year General College, and did well enough there to transfer to the College of Agriculture’s forestry program. He became fascinated by work his professors were doing in breeding food crops to be resistant to parasitic ____________ to pursue research in plant pathology and breeding.
 
@@ -1906,7 +1810,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+76.
 
 Aesthetic experiences are not as rare as you might think. If you have ever felt yourself swept away in the sensuous experience of a sports event, a musical performance, a film, a sunset, or a painting, you have had an aesthetic experience. Look around again. Do any objects in your field of vision provoke an aesthetic experience? Is it skill, beauty, expression, communication, compelling form, or all of the above that make these art for you? Or is it some other quality, such as originality or creativity, __________?
 
@@ -1930,7 +1834,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+77.
 
 Unlike linear accelerators, ____________________ magnets to accelerate subatomic particles in a circular path.
 
@@ -1954,7 +1858,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+78.
 
 In particular, the success of these new biological technologies depends on the ability to translate vast quantities of chemical information into digital form. Specialized software and hardware __________ to turn biochemical data into information that doctors and researchers can use to streamline research and make patients’ lives better. Fortunately, the progress has so far been good.
 
@@ -1978,7 +1882,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+79.
 
 In fact, science has, or should have, nothing to do with ideology. Rather, it is a process of identifying significant natural phenomena, gathering evidence about those phenomena, and __________ that evidence. The preponderance of the evidence suggests that the earth is getting warmer, that the effects of that warming will be problematic, that there are things we can do to prevent or at least mitigate the worst outcomes, and perhaps that many of these things are well worth doing.
 
@@ -2002,55 +1906,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
-
-An emulsifier is a type of compound that ______ to stabilize an emulsion-a mixture of two or more liquids that otherwise would not easily blend together. In the cosmetics industry emulsifiers like cetyl hydroxyethylcellulose are commonly used to blend oil and water into homogeneous formulations, like lotions and perfumes.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. was serving
-
-B. had served
-
-C. serves
-
-D. served
-
-Answer: C
-
-Domain: Standard English Conventions
-
-Skill: Form Structure and Sense
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-85.
-
-Minerals can be classified by how much light passes through them. For example, all (or almost all) light passes through krotite, which is classified as ______ only some light to pass through, beryl is instead classified as translucent.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. transparent, allowing
-
-B. transparent and allowing
-
-C. transparent. Allowing
-
-D. transparent allowing
-
-Answer: C
-
-Domain: Standard English Conventions
-
-Skill: Form Structure and Sense
-
-Difficulty: Hard
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-86.
+80.
 
 The artist Antoine Watteau's painting Ceres (Summer), symbolically ______ to portray the season of summer as a time of anticipation, is a highly regarded example of allegory.
 
@@ -2074,7 +1930,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+81.
 
 It is widely known that New York City's Museum of Modern Art (MoMA) ______ a vast collection of oil paintings, including Alice Neel's Kenneth Fearing and André Derain's Fishing Boats, Collioure.
 
@@ -2098,7 +1954,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+82.
 
 Researchers Fernando Orejuela and Stephanie Shonekan have lent their expertise on Black history and music to an important new project: Carnegie Hall's Timeline of African American Music, a digital resource that, ______ text and music clips, traces the history of specific musical genres (such as soul and ragtime).
 
@@ -2122,7 +1978,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+83.
 
 Research on regional variations in English-language use has not only yielded answers to such intriguing questions as how different people in different parts of the United States refer to carbonated beverages ("soda"? "pop"? "coke"?) ______ how technology can change the very nature of research.
 
@@ -2146,7 +2002,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+84.
 
 The most common forms of professional development provided to employees ______ coaching, mentoring, technical assistance, and workshops. Some employers utilize several approaches simultaneously, developing a framework that suits the particular needs of their employees. Forward-thinking employers recognize the importance of investing in the employees they have rather than hiring new staff when the skills of current workers become obsolete.
 
@@ -2170,7 +2026,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+85.
 
 The National Aeronautics and Space Administration (NASA) is a US government agency whose budget is frequently contested. Many people think of NASA's programs as trivial. In truth, the agency has a widespread positive effect on society by serving as a catalyst for innovation and scientific understanding, ______ and showing humanity its place within the universe.
 
@@ -2194,7 +2050,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+86.
 
 It was a Monday morning in 2006, and I am Kyle Tucker, the politician and intellectual, the defiant liberal embarking on his first day of what would be an illustrious political career. I, with several other interns, were arriving at the “Bermuda Government Offices.” We entered the lobby, dispensing automatic “good mornings” and “hellos” (and the occasional “what’s up,” reserved for the younger, more friendly looking politicians). I approached the bulletin board that held your summer destiny. Jostling amongst other eager students, __________ “Kyle Tucker—Assistant to the Assistant to the Assistant Secretary of Security Services.”
 
@@ -2218,7 +2074,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+87.
 
 Grandma’s procedure for baking cookies has been written in my mind with dough and colored sugar. After the sticks of butter __________, mix with one cup of sugar. Next, crack two eggs over the edge of the bowl and toss the shells into the compost bin. Add one teaspoon of vanilla. Then, one-half cup of brown and white sugars is added, and stir.
 
@@ -2242,7 +2098,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+88.
 
 My grandma begins to flatten the dough with a wooden roller coated with flour. I devote my energies to the cookie cutters. __________ all heaped together in an old plastic shopping bag. I become overwhelmed by my options and lay them all out. I love the simplicity of the star, but am also intrigued by the complexity of the Santa.
 
@@ -2266,7 +2122,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
+89.
 
 For millennia, humans across many hunting cultures have employed dogs as trackers, marveling at their keen sense of smell. Today, scientific research has only confirmed the common knowledge that the domestic dog (Canis familiaris) is endowed with olfactory capabilities more acute than __________ up to 100,000 times more, in fact.
 
@@ -2290,7 +2146,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-96.
+90.
 
 Jean Piaget popularized a theory of intellectual <u>development; he taught that</u> all children moved through a set pattern of development in a fixed order. He called the four stages of development; the sensorimotor, the preoperational, the concrete operational, and the formal operational.
 
@@ -2314,7 +2170,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+91.
 
 The climax of the Christmas specials is, of course, the moment that Tim (Martin Freeman) has been waiting on for years. Across two seasons of The Office's original run, Tim's will-they, won't-they relationship with receptionist Dawn (Lucy Davis) ______ the emotional centre of a show that might otherwise have felt one-note: too cynical, too cringe-inducing.
 
@@ -2338,7 +2194,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+92.
 
 Suella Braverman's backers, such as the Daily Mail, Telegraph and Sun, which 20 years ago seemed to have a direct line to the beating heart of Tory middle ______ now adrift.
 
@@ -2362,7 +2218,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+93.
 
 Yet again the culture warriors lose because the public rejects them, unmoved by their eccentric and malevolent obsessions, irritated by their political weaponising of everything. The Tories should note that the trust has 5 million members, ______ council representing other colossal charities, such as the CPRE (the countryside charity formerly known as the Campaign to Protect Rural England), the RSPB, English Heritage, the Wildlife Trusts, the Woodland Trust and others.
 
@@ -2386,7 +2242,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+94.
 
 While the rapid integration of digital technology in classrooms has been a game-changer, enabling personalized learning experiences and __________ access to vast resources, it also presents significant challenges, such as the digital divide and the need for effective cyber safety measures, particularly in underprivileged areas where access to technology is limited.
 
@@ -2410,7 +2266,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
+95.
 
 Recognized as a National Heritage Area by the United States Congress in 2006, the Northern Rio Grande National Heritage Area ______ a region of New Mexico that has long been known for its unique natural, cultural, and historical attributes.
 
@@ -2434,7 +2290,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-102.
+96.
 
 In the future, companies may develop hybrid models, listing excess capacity (whether vehicles, equipment, or office space) on peer-to-peer rental sites. In the past, new ways of doing things online have not displaced the old ways entirely. However, they have often changed __________. Just as internet shopping forced Walmart and Tesco to adapt, so only sharing will shake up transport, tourism, equipment-hire and more.
 
@@ -2458,7 +2314,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-103.
+97.
 
 Sixty small paintings on boards were the centerpiece of the 2015 exhibit One Way Ticket: Jacob Lawrence’s Migration Series at New York’s Museum of Modern Art (MoMA). Lawrence completed the paintings, which he called panels, in 1941. They feature strong, bold lines; simple, somewhat abstract recurring __________ vibrant primary colors.
 
@@ -2482,7 +2338,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+98.
 
 Note the sharp drop-off in the number of photos between the top few contributors and most of the participants. Notice too that because of the disproportionate contributions of these few photographers, three-quarters of the photographers contributed a below-average number of pictures. This pattern is general to social media: on mailing lists with more than a couple dozen participants, the most active writer is generally much more active than __________ in the number-two slot, and far more active than average.
 
@@ -2506,7 +2362,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+99.
 
 In 1904, the musician James Reese Europe moved from Washington, DC, where he had studied under concert violinist Joseph Douglass, to New York City. Seeking opportunities for himself and fellow jazz musicians to perform for a wider audience, Europe helped found the Clef Club in 1910. This organization for African American musicians provided rehearsal space, booked venues for concerts, and crucially formed a jazz orchestra of more than one hundred members with Europe as __________ conductor.
 
@@ -2530,7 +2386,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+100.
 
 Changes in temperature can significantly disrupt the layer. The researchers demonstrated this using a small greenhouse with a roof that automatically opens when it __________ the greenhouse to create a subnivium while remaining several degrees warmer than the ambient environment. The research found that, finally, subnivean temperatures inside the greenhouse were actually lower than those outside.
 
@@ -2554,7 +2410,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+101.
 
 I select those cookie cutters that we will use and realize I have chosen mostly stars and Santas. My next task is to decorate the newly born shapes with sugar. My grandma takes a step back from the table and watches my eyes widen with excitement. I begin to sprinkle red and green sugar arbitrarily across the top of each cookie. I release the crystals from my hand, and wherever ______ up is fine with me. When I finally finish, my grandma tells me that they are “just perfect” and places them in the oven.
 
@@ -2578,7 +2434,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+102.
 
 For Jackson and her family, who traveled to Catoctin to meet members of the research team and learn about the genetic results on this snowy Saturday, the new information ______ doors to the past.
 
@@ -2602,7 +2458,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+103.
 
 A U.S. senator has thrown a political spotlight on yet another U.S.-Chinese research collaboration that critics suggest ______ dangerous experiments that could create “superviruses” capable of sparking a pandemic. But contrary to assertions raised by Senator Joni Ernst (R-IA), none of the U.S. funding for the project goes to foreign researchers, and scientists who are part of the collaboration challenge other concerns she raised.
 
@@ -2626,7 +2482,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+104.
 
 During the height of the space race, Jordan Baker dedicated countless hours at the observatory as a lead researcher for the National Astronomy Organization. Documenting the phases and anomalies of distant planets ______ of paramount significance to Baker, who later became a pioneer in the field of exoplanetary studies.
 
@@ -2650,7 +2506,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+105.
 
 The first series of six broadsides and the last combo issued by Broadside Press ______ works by well-known African American writers. This debut legitimized Randall's venture while breathing avant-garde life into familiar poems.
 
@@ -2674,7 +2530,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+106.
 
 The clock, then, represents for Einstein the “epitome of our experiences.” It can describe our shared experience, but it can go no further. He states that he is “convinced that the philosophers have had a harmful effect upon the progress of scientific thinking in removing certain fundamental concepts from the domain of empiricism.” Granted, by philosophizing, we lose ______ and in front of our faces. We rationalize what we find and apply it to our lives.
 
@@ -2698,7 +2554,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+107.
 
 Aquino says human influences — through the burning of fossil fuels — ______ also created “frightening” dynamics between the poles and the tropics. Cold wet front from the Antarctic has interacted with record heat and drought in the Amazon to create unprecedented storms in between.
 
@@ -2722,7 +2578,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+108.
 
 In early July, a Chilean team on King George Island, at the northern tip of the Antarctic peninsula, registered an unprecedented event of rainfall in the middle of the austral winter when only snowfalls are expected. In January, a massive ______ about 1,500 sq km, broke off from the Brunt ice shelf in the Weddell Sea. It was the third colossal calving in the same region in three years.
 
@@ -2746,7 +2602,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+109.
 
 On May 6, 1954, a medical student named Roger Bannister stepped onto the track at Iffley Road Stadium in ______ trained rigorously for months under the guidance of coach Franz Stampfl, a mere 3 minutes and 59.4 seconds later, the determined athlete broke the four-minute mile, a feat that had been deemed impossible, setting a record that would inspire generations of runners.
 
@@ -2770,7 +2626,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+110.
 
 Today, the Michelin Guide is widely known as the arbiter of fine dining, with its coveted 3-star rating being awarded to top restaurants like Kashiwaya in ______ when brothers Andre and Edouard Michelin created the guide in 1900, it was little more than a marketing gimmick—a way to increase profits for their tire company by encouraging their customers to drive across France, visiting the guide's recommended hotels and restaurants along the way.
 
@@ -2794,7 +2650,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+111.
 
 Ann Greely of Maine ______ a fierce advocate of women's voting rights in the late 1800s. The dedication of Greely and her fellow activists was rewarded in 1920, when the Nineteenth Amendment to the US Constitution guaranteed American women the right to vote.
 
@@ -2818,7 +2674,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+112.
 
 The way in which the mighty blue whale and the other baleen whales-the finback, gray, humpback, and right whales— ______ careful observation by biologists.
 
@@ -2842,7 +2698,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+113.
 
 Intrigued by the new rules that favored quickness over strength, ______.
 
@@ -2866,7 +2722,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+114.
 
 Dora Maar's 1934 photograph Boy with a Cat is collected in the 2021 exhibition The New Woman ______ the works by artists from over twenty countries, the exhibition showcases the diverse, innovative, often aesthetically daring work of female photographers from the 1920s through the 1950s.
 
@@ -2890,7 +2746,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-121.
+115.
 
 In their 2019 study of butterfly diversity at Rupa Lake in Nepal, researcher Bijaya Neupane and his colleagues counted two broad banded sailor ______ to the Nymphalidae family. The broad banded sailor (Neptis sankara) is known to be very rare.
 
@@ -2914,7 +2770,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-122.
+116.
 
 Throughout the 1960s, Dr. Mae Jemison's comprehensive ethnobotanical research in the Amazon rainforest, which cataloged hundreds of medicinal plants used by indigenous tribes (many of which are now recognized in modern pharmacology), ______ instrumental in shaping the ecological policies of the era. Her work paved the way for sustainable harvesting methods that are still in use today.
 
@@ -2938,7 +2794,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-123.
+117.
 
 What is freedom? It is the right to choose one’s own employment. Certainly, it means that, if it means anything; and when any individual or combination of individuals ______ to decide for any man when he shall work.
 
@@ -2962,7 +2818,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-124.
+118.
 
 Ethiopia emphasized its right to utilize Nile waters for developmental projects, arguing for more flexible, cooperative frameworks. The summit also touched on the broader challenges of climate change and its impact on shared water resources, with experts ______ the need for sustainable management and equitable distribution.
 
@@ -2986,7 +2842,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-125.
+119.
 
 Smart laboratories are highly connected research environments containing instruments that communicate and exchange data with other devices that can be monitored and operated remotely. Smart laboratory instruments, such as the MilliSentialsTM Lab Labeling System, ScepterTM 3.0 Handheld Counter, or the Millicell® DCI Digital Cell Imager, ______ intuitively designed ergonomic tools that support greater connectivity and productivity.
 
@@ -3010,7 +2866,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-126.
+120.
 
 Duke University announced this week that its iconic 100-year-old herbarium will be closing in the next 2 or 3 years, a decision ______ protests from scientists at the university and elsewhere.
 
@@ -3034,7 +2890,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-127.
+121.
 
 Researchers commonly employ lentiviruses to modify cells genetically. However, they must overcome several challenges when ______ these viruses in the laboratory or clinic. In this episode, Charlene Lancaster from The Scientist's Creative Services Team spoke with Filippo Rossignoli, instructor in neurosurgery at the Center for Stem Cell and Translational Immunotherapy at Brigham and Women's Hospital and Harvard Medical School.
 
@@ -3058,7 +2914,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-128.
+122.
 
 Similarly, the team found that epidermal growth factor receptor (EGFR), another RTK oncogene, is also regulated by both genetic and epigenetic drivers. In fact, hypomethylation of EGFR, which ______ to an increase in EGFR transcripts and protein abundance, was common across multiple cancer types.
 
@@ -3082,7 +2938,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-129.
+123.
 
 The researchers turned to TriNetX, a network that ______ electronic health care records from millions of people around the United States.
 
@@ -3106,7 +2962,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-130.
+124.
 
 However, study co-author Jianzhi Zhang, an evolutionary geneticist at the University of Michigan (UM), along with Mary Cooper, a doctor from California State Hospital, ______ that the association between bisexual behavior and risk-taking “is an empirical observation.”
 
@@ -3130,7 +2986,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-131.
+125.
 
 There are a number of reasons for the decline in Japan's rankings, says Masatsura Igami, a science policy researcher at NISTEP. But “crucial factors,” ______ says, including a “stagnation” in research spending and a decline in the size of the nation's scientific workforce relative to other nations.
 
@@ -3154,7 +3010,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-132.
+126.
 
 The government also launched a number of competitive grant programs intended to promote promising areas of research and strengthen top universities. In 2015, for example, ______ created the Japan Agency for Medical Research and Development (AMED) to move basic research discoveries into clinical trials.
 
@@ -3178,7 +3034,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-133.
+127.
 
 Like all treatments, ______ including nausea and other gastrointestinal symptoms, and rare but more serious complications such as pancreatitis. Last year, concern arose that they might also lead to suicidal ideation.
 
@@ -3202,7 +3058,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-134.
+128.
 
 Politically and ethically fraught, research into what leads to bisexual behavior or exclusive homosexuality typically ______ controversy. The latest study, published today in Science Advances, is no exception
 
@@ -3226,55 +3082,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-135.
-
-Sociologist Alton Okinaka sits on the review board tasked with adding new sites to the Hawaii Register of Historic Places, which includes the Pufu'opae Bridge, built in 1915, and the Ma'alaea General Store, built in 1910. Okinaka doesn't make such decisions single-handedly, ______ historical designations must be approved by a group of nine other experts.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. however, all
-
-B. however and all
-
-C. however all
-
-D. however. All
-
-Answer: D
-
-Domain: Standard English Conventions
-
-Skill: Form Structure and Sense
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-136.
-
-Featuring works by the photographers Liselotte Grschebina and Else "Yva" Neulander-Simon, the 2021 exhibition The New Woman Behind the Camera set out to provide a wide-ranging overview of photography by women in the 1920s through the ______ given the collection's breadth of more than 120 photos, its efforts were largely successful.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. 1950s, and
-
-B. 1950s
-
-C. 1950s,
-
-D. 1950s and
-
-Answer: A
-
-Domain: Standard English Conventions
-
-Skill: Form Structure and Sense
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-137.
+129.
 
 Tripoli, with a population of roughly 1.2 million people, ______ home to an impressive 19 percent of Libya's total population.
 
@@ -3298,7 +3106,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-138.
+130.
 
 In her work, Salish/Kootenai artist Jaune Quick-To-See Smith uses large-scale works of acrylic and mixed-media to explore complex issues of Native identity. The Eiteljorg Museum counts pieces by her in ______ impressive collection of Native artworks.
 
@@ -3322,7 +3130,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-139.
+131.
 
 Rabbits and hares look similar and many people use the names interchangeably, but in reality, there are many biological and behavioral differences. For example, the eyes of baby rabbits take about ten days ______ baby hares to be able to focus and process visual information.
 
@@ -3346,7 +3154,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-140.
+132.
 
 When the Erie Canal was opened in 1825, it was 40 feet wide and 4 feet deep. Over half the original canal was taken out of use with the 1918 opening of a 120 feet wide and 12 feet deep section that ______ about ten years earlier to accommodate the larger barges of the modern era.
 
@@ -3370,7 +3178,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-141.
+133.
 
 Unusual additions to a freshwater aquarium include pom-pom crabs, aptly named for the hair-like tufts on their pincers which make the crabs appear to be holding small pom-poms. Growing to about one inch long, ______ but they can be eaten by even small predatory fish.
 
@@ -3394,7 +3202,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-142.
+134.
 
 Pottery and ceramics are interchangeable words. They both refer to objects which are made from clay that is heated to make it harder. Earthenware is pottery that is baked at a low temperature. The result is porous and brittle. Earthenware is often glazed to enhance ______ durability and capacity to hold water
 
@@ -3417,7 +3225,7 @@ Skill: Form Structure and Sense
 Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
-143.
+135.
 
 One cause of age-related infertility is the increased likelihood of 'mitosis errors,' in which the genetic material in a fertilized egg or embryonic cell ______ to distribute itself evenly to daughter cells. (Mitosis is the process by which cells divide to form new cells.)
 

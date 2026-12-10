@@ -8578,31 +8578,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 342.
 
-It is by no means ______ to recognize the influence of Dutch painter Hieronymus Bosch on Ali Banisadr's paintings; indeed, Banisadr himself cites Bosch as an inspiration. However, some scholars have suggested that the ancient Mesopotamian poem Epic of Gilgamesh may have had a far greater impact on Banisadr's work.
-
-Which choice completes the text with the most logical and precise word or phrase?
-
-A. substantial
-
-B. satisfying
-
-C. unimportant
-
-D. appropriate
-
-Answer: C
-
-Domain: Craft and Structure
-
-Skill: Words in Context
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-343.
-
 Sixty miles north of Guam and more than 1,700 feet under the ocean's surface is the summit of NW Rota-1, an undersea volcano discovered in 2003. Surprisingly, the volcano appears to have been continuously active; yet despite the hostile environment created by the constant volcanic activity, life is thriving there. Special adaptations are the key to survival. At that depth, water pressure suppresses the explosive force of the volcano's eruptions, allowing scientists to ______ them up close via remotely operated vehicles.
 
 Which choice completes the text with the most logical and precise word or phrase?
@@ -8626,7 +8601,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-344.
+343.
 
 Bureaucrats tend to ______ their authority jealously. So it is surprising that the European Commission is proposing to hand back some of its antitrust powers to national governments. Such a willingness to devolve power is quite encouraging. Perhaps the commission, so often a byword for meddling, bungling, and even corruption, is starting to put its house in order following the forced resignation of the previous lot of commissioners last year.
 
@@ -8651,7 +8626,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-345.
+344.
 
 While most people are aware of the existence of vestigial structures like the appendix, far fewer realize that humans also retain some reflexes and behaviors that, though superfluous now, would have proven valuable to the organisms from which we evolved. Goosebumps, for example, cause whatever fur an animal has to stand on end, thereby making it appear larger and a more ______ opponent when faced with a potential predator. Which choice completes the text with the most logical and precise word or phrase? 
 A. impassive
@@ -8673,7 +8648,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-346.
+345.
 
 The Wizard of Oz, written by L. Frank Baum and published in 1900, tells the story of a young girl named Dorothy who is swept away by a tornado from her Kansas home to the magical Land of Oz. Accompanied by her dog Toto, she embarks on a journey to find the mysterious Wizard, who she believes can help her return home. Along the way, she meets the Scarecrow, who seeks a brain; the Tin Woodman, who desires a heart; and the Cowardly Lion, who longs for courage. As the four friends travel together, they face various challenges and obstacles, ultimately discovering that they possess the qualities they seek within themselves. The Wizard of Oz is often interpreted as an ______ story, as it highlights the importance of self-discovery and personal growth. Which choice completes the text with the most logical and precise word or phrase? 
 A. allegorical
@@ -8695,7 +8670,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-347.
+346.
 
 In a recent study conducted by a group of scientists, it was discovered that planting trees in urban areas could significantly reduce the heat island effect. This phenomenon occurs when urban areas experience higher temperatures than their rural counterparts due to human activities and the extensive use of heat-absorbing materials, such as concrete and asphalt. By planting trees, cities can create a more pleasant microclimate, provide shade, and improve air quality. Additionally, trees absorb carbon dioxide, a greenhouse gas, and release oxygen, which helps to mitigate climate change. However, the study also emphasized that it is important to choose tree species that are ______ to the specific environment, as not all trees can thrive in every region. Which choice completes the text with the most logical and precise word or phrase? 
 A. adaptable
@@ -8717,7 +8692,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-348.
+347.
 
 World-building—which often involves the construction of imaginary communities and cultures by novelists—is especially prominent in relatively recent fantasy and science fiction, though by no means unique to these genres. The realistic novels of William Faulkner, for instance, ______ ambitions of world-building generations before it became a staple of fantasy writing. Which choice completes the text with the most logical and precise word or phrase? 
 A. revisited
@@ -8739,7 +8714,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-349.
+348.
 
 Anyone interested in a career in business needs superior communications skills. The ability to articulate ideas with precision to colleagues and convey plans with clarity is crucial to ensure efficient and timely completion of tasks. Additionally, these skills are instrumental in presenting ______ proposals to prospective clients and investors. Which choice completes the text with the most logical and precise word or phrase? 
 A. charismatic
@@ -8761,7 +8736,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-350.
+349.
 
 The idea that the schematic figures of medieval art represent a haphazard “loss” of realistic techniques in anatomic modeling and representation of perspective has been ______ by art historians who specialize in the Middle Ages. Such figures, these specialists argue, achieve new expressive and decorative potential through intentional departures from realism. Which choice completes the text with the most logical and precise word or phrase? 
 A. disputed
@@ -8783,7 +8758,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-351.
+350.
 
 Several of the Ottoman Empire's innovations in medicine, particularly in the field of surgery, have achieved a ______ of a remarkable sort. While the Empire itself collapsed in 1922, Ottoman surgeons from centuries earlier had been using scalpels, lancets, and other devices that remain commonplace in current practice. Which choice completes the text with the most logical and precise word or phrase? 
 A. longevity
@@ -8805,7 +8780,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-352.
+351.
 
 Scholars of early modern literature frequently cite Christine de Pizan as an outspoken feminist writer, one whose critique hinged on ______ other Renaissance writers. Her 1402 narrative The Tale of the Rose responded directly to Jean de Meun’s Romance of the Rose, pointedly referencing the earlier text to criticize its demeaning portrayal of women. Which choice completes the text with the most logical and precise word or phrase? 
 A. denial of
@@ -8827,7 +8802,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-353.
+352.
 
 In the years after its 2007 premiere, Mad Men, the acclaimed television drama created by Matthew Weiner, inspired a host of ______ series. Shows such as Boardwalk Empire, Magic City, Vinyl, and Halt and Catch Fire relied on Weiner’s technique of positioning flawed yet innovative central characters in historical settings, often with varying degrees of success. Which choice completes the text with the most logical and precise word or phrase? 
 A. multifaceted
@@ -8849,7 +8824,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-354.
+353.
 
 This passage is taken from Charles Darwin’s natural science writings, The Expression of the Emotions in Man and Animals. Thirdly, Dr. Duchenne <u>galvanized</u>, as we have already seen, certain muscles in the face of an old man, whose skin was little sensitive, and thus produced various expressions which were photographed on a large scale. It fortunately occurred to me to show several of the best plates, without a word of explanation, to above twenty educated persons of various ages and both sexes, asking them, in each case, by what emotion or feeling the old man was supposed to be agitated; and I recorded their answers in the words which they used. Several of the expressions were instantly recognized by almost everyone, though described in not exactly the same terms; and these may, I think, be relied on as truthful, and will hereafter be specified. On the other hand, the most widely different judgments were pronounced in regard to some of them. As used in the text, what does the word “galvanized” most nearly mean? 
 A. surged
@@ -8871,7 +8846,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-355.
+354.
 
 The following text is from William Beckford’s 1786 novel Vathek, An Arabian Tale. It was not long before Vathek discovered abundant reason to regret his precipitation; for, though he could not decipher the characters himself, yet, by constantly pouring upon them, he plainly perceived that they every day changed; and, unfortunately, no other candidate offered to explain them. This perplexing <u>occupation</u> inflamed his blood, dazzled his sight, and brought on such a giddiness and debility that he could hardly support himself. As used in the text, what does the word “occupation” most nearly mean? 
 A. Invasion
@@ -8893,7 +8868,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-356.
+355.
 
 This text is adapted from Jane Austen’s Persuasion, originally published in 1818. Vanity was the beginning and the end of Sir Walter Elliot’s character; vanity of person and of situation. He had been remarkably handsome in his youth; and, at fifty-four, was still a very <u>fine</u> man. Few women could think more of their personal appearance than he did, nor could the valet of any new made lord be more delighted with the place he held in society. He considered the blessing of beauty as inferior only to the blessing of a baronetcy; and the Sir Walter Elliot, who united these gifts, was the constant object of his warmest respect and devotion.
 
@@ -8918,7 +8893,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-357.
+356.
 
 Time use is one way of viewing important commonalties and differences in the experience of growing up. Studies of time use typically focus on one of two issues: how much time adolescents <u>commit</u> to particular activities; or what adolescents do, often without regard to the amount of time spent on each activity. Both styles of research enhance our understanding of the relationship between what adolescents do with their discretionary time and the circumstances—family background, gender, neighborhood environment—which serve as a backdrop to time use decision making.
 
@@ -8943,7 +8918,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-358.
+357.
 
 Organized in Massachusetts in the 1840s, Brook Farm was a short-lived experiment in communal living. Nonetheless, the collective had a few notable ______, including New England authors Margaret Fuller, Ralph Waldo Emerson, and Nathaniel Hawthorne. Which choice completes the text with the most logical and precise word or phrase? 
 A. historians
@@ -8965,7 +8940,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-359.
+358.
 
 The versatile 17th-century Mexican poet and dramatist Sor Juana de la Cruz drew upon her wide-ranging background in literature and language in crafting her writings. During her lifetime, she studied Latin, Greek, and the Aztec-derived Nahuatl, taking guidance from each language; her writings accordingly represent a ______ of European and American cultures. Which choice completes the text with the most logical and precise word or phrase? 
 A. disclosure
@@ -8987,7 +8962,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-360.
+359.
 
 An author’s personal “favoritism” for a specific work is no guarantee of public acceptance, as the case of Nigerian novelist Chinua Achebe demonstrates. Achebe has explained that, upon revisiting his writings, he finds his novel Arrow of God to be the most ______; nevertheless, his most widely-recognized and widely-taught novel is the earlier title Things Fall Apart. Which choice completes the text with the most logical and precise word or phrase? 
 A. embellished
@@ -9009,7 +8984,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-361.
+360.
 
 Although cosmic objects have struck Earth since the planet’s very formation, humanity has only recently become aware of these events; two centuries ago the idea that objects orbiting the Sun could collide with Earth was widely ______ Which choice completes the text with the most logical and precise word or phrase? 
 A. ridiculed
@@ -9031,7 +9006,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-362.
+361.
 
 Britain is attractive to worldwide advertisers because it is ______ market, so there is no need to tailor advertisements for different parts of the country. Which choice completes the text with the most logical and precise word or phrase? 
 A. a uniform
@@ -9053,7 +9028,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-363.
+362.
 
 The following text is from August Strindberg’s 1887 play The Father, translated by Edith and Warner Oland. Laura and the Doctor are discussing Laura’s husband. LAURA: That is just what we fear, too. You see he has sometimes the most <u>extraordinary</u> ideas which, of course, one might expect in a learned man, if they did not have a disastrous effect on the welfare of his whole family. For instance, one of his whims is buying all kinds of things. DOCTOR: That is serious; but what does he buy? LAURA: Whole boxes of books that he never reads. As used in the text, what does the word “extraordinary” most nearly mean? 
 A. Legendary
@@ -9075,7 +9050,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-364.
+363.
 
 The following text is from Augusta Gregory’s 1906 play Hyacinth Halvey. In the scene that follows, the title character arrives at a post office in a small town. SERGEANT: I suppose you are Hyacinth Halvey? I had a letter about you from the resident magistrate. HYACINTH: I heard he was writing. It was my mother got a friend he deals with to ask him. SERGEANT: He gives you a very high <u>character</u>. HYACINTH: It is very kind of him, indeed, and he not knowing me at all. But, indeed, all the neighbors were very friendly. Anything any one could do to help me they did it.
 
@@ -9100,7 +9075,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-365.
+364.
 
 All of the factors that allowed the Great Barrier Reef to ______ are changing at unprecedented rates. Over the next several decades, marine biologists believe, it is likely to decline below a crucial threshold from which it is impossible to recover. Which choice completes the text with the most logical and precise word or phrase? 
 A. flourish
@@ -9122,7 +9097,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-366.
+365.
 
 The idea of a credit card was first proposed in 1887 by Edward Bellamy in a novel titled Looking Backward. Different institutions offered cards for limited purposes after that, but the first modern credit card with revolving payments was ______ in 1958 by Bank of America in Fresno, California. Which choice completes the text with the most logical and precise word or phrase? 
 A. dispatched
@@ -9144,7 +9119,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-367.
+366.
 
 The parents of the first female self-made millionaire, Madam J. Walker, were slaves, but she made a fortune selling cosmetics and hair care products. Throughout her life, she supported Black organizations and artists. Her philanthropy continued after her death, as two-thirds of her legacy was set aside to ______ charities. Which choice completes the text with the most logical and precise word or phrase? 
 A. enforce
@@ -9166,7 +9141,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-368.
+367.
 
 The following text is adapted from Jane Austen’s 1811 novel, Sense and Sensibility. Mr. John Dashwood told his mother again and again how exceedingly sorry he was that she had taken a house at such a distance from Norland as to prevent his being of any service to her in <u>removing</u> her furniture. He really felt conscientiously vexed on the occasion; for the very exertion to which he had limited the performance of his promise to his father was by this arrangement rendered impractical. Instead, the furniture was all sent around by water. As used in the text, what does the word “removing” most nearly mean? 
 A. transferring
@@ -9188,7 +9163,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-369.
+368.
 
 The following text is adapted from Agatha Christie's 1923 novel The Big Four. The narrator is speaking with Hercule Poirot, a notoriously stubborn detective. "Don't go," I urged. "Cancel your passage and come out on the same boat with me." Poirot drew himself up and glanced at me <u>reproachfully</u>. "Ah, it is that you do not understand! I have passed my word, you comprehend—the word of Hercule Poirot. Nothing but a matter of life or death could detain me now." "And that's not likely to occur," I murmured ruefully. As used in the text, what does the word "reproachfully" most nearly mean? 
 A. Disapprovingly
@@ -9210,7 +9185,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-370.
+369.
 
 Salt stress, which is caused by too much salt in the soil for plants to thrive, is one of the major environmental constraints limiting agricultural productivity and influencing the ______ of bioactive compounds of vegetables. In a recent study, researchers assessed the effect of salt stress on flowering, fructification, and fruit nutritional quality of a local cultivar of chili pepper. Which choice completes the text with the most logical and precise word or phrase? 
 A. attentiveness
@@ -9232,7 +9207,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-371.
+370.
 
 The following text is adapted from Amy Lowell’s 1912 poem “Summer”.
 
@@ -9265,7 +9240,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-372.
+371.
 
 Until 2019, the company's previous CEO was known to have ______ relationship with the press, often vilifying media outlets. However, the newly-instated CEO endeavored to mend that fractious relationship, creating an amicable environment instead of an adversarial one.
 
@@ -9290,7 +9265,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-373.
+372.
 
 The 1912 US presidential election featured a disastrous third-place showing for the Republican party. Former president Theodore Roosevelt had run against incumbent president William Taft in the Republican primaries and lost. Angry at the defeat, Roosevelt started a new party called the Progressive Party and ran in the general election as its nominee. Ultimately, Democrat Woodrow Wilson won the election, but Roosevelt received a commendable 88 electoral votes, while Taft received a ______ eight.
 
@@ -9315,7 +9290,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-374.
+373.
 
 In his 2012 book So Good They Can't Ignore You, Cal Newport argues pursuing passions will often lead a job seeker to a disappointing career. He claims the well-intentioned advice given to graduating seniors to follow their passion creates ______, depressed, and indecisive young professionals.
 
@@ -9340,7 +9315,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-375.
+374.
 
 Lynn Margulis's revolutionary theory of eukaryotic cell development was initially met with almost unanimous ______ because it built upon ideas that had largely been discredited. In fact, her groundbreaking 1967 paper, “On the Origin of Mitosing Cells,” was published only after being rejected by fifteen journals.
 
@@ -9365,7 +9340,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-376.
+375.
 
 Neuroscientists and humanists are tackling similar questions—by joining forces, they might vastly <u>refine</u> our understanding of the role that narrative plays in human cognition, for example, or explore with empirical precision the power of literature to represent consciousness.
 
@@ -9390,7 +9365,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-377.
+376.
 
 It is ______ that the writings of Italian poet Dante Alighieri have substantially impacted the work of renowned American-English author T.S. Eliot. As a matter of fact, Eliot had even acknowledged Dante's influence, describing Dante's Divine Comedy as a major inspiration for his own works such as The Waste Land, and even memorized entire sections of Dante's epic poem.
 
@@ -9415,7 +9390,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-378.
+377.
 
 Political advertising may well be the most deceptive kind of advertising: political candidates are usually quite ______, yet their campaign advertisements often hide important differences behind smoke screens of smiles and empty slogans.
 
@@ -9440,7 +9415,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-379.
+378.
 
 Human nature and long distances have made exceeding the speed limit a cherished tradition in the state, so the legislators surprised no one when, acceding to public demand, they ______ increased penalties for speeding.
 
@@ -9465,32 +9440,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-380.
-
-The following text is adapted from Mohsin Hamid's 2017 novel Exit West. Saeed lives with his mother and father. On cloudless nights after a daytime rain, Saeed's father would sometimes bring out the telescope, and the family would sip green tea on their balcony, enjoying a breeze, and take turns to look up at objects whose light, often, had been emitted before any of these three viewers had been born—light from other centuries, only now <u>reaching</u> Earth.
-
-As used in the text, what does the word “reaching” most nearly mean?
-
-A. consulting with
-
-B. arriving at
-
-C. clinging to
-
-D. running to
-
-Answer: B
-
-Domain: Craft and Structure
-
-Skill: Words in Context
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-381.
+379.
 
 Proponents of the Arts and Crafts movement claimed that its simple but refined aesthetics would _______ the new experience of industrial consumerism. Individuals would become more rational and society more harmonious.
 
@@ -9515,7 +9465,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-382.
+380.
 
 The whale is a remarkably __________ navigator, migrating thousands of miles each year without a compass and always arriving in precisely the same spot.
 
@@ -9540,7 +9490,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-383.
+381.
 
 At its peak, roughly corresponding to the Middle Ages, Constantinople was one of the largest and most influential cities in the world. It ___________ a powerful cultural pull and dominated economic life throughout the Mediterranean basin.
 
@@ -9565,7 +9515,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-384.
+382.
 
 Every time a car drives through a major intersection, it becomes a data point. Magnetic coils of wire lie just beneath the pavement, <u>registering</u> each passing car. This starts a cascade of information: Computers tally the number and speed of cars, shoot the data through underground cables to a command center and finally translate it into the colors red, yellow and green.
 
@@ -9590,7 +9540,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-385.
+383.
 
 When Saburo joined the track and field team at Bukkyo High School, the sport was enjoying a popularity it had not known before the war. At the time, few schools could afford baseball bats or gymnastic equipment. And there was something in the simplicity of the sport—the straight path to the goal, the dramatic finish line—that <u>stirred</u> the community to yells and often tears.
 
@@ -9615,7 +9565,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-386.
+384.
 
 Many social studies educators, especially those who are saddled with teaching multiple subject areas, have begun to see the benefits of interdisciplinary instruction and thus are ________ math, language arts, and science into their history and geography curriculum.
 
@@ -9640,29 +9590,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-387.
-
-The following text is from Bram Stokerʼs 1897 novel Dracula. The narrator is being driven in a carriage through a remote region at night. The baying of the wolves sounded nearer and nearer, as though they were closing round on us from every side. I grew dreadfully afraid, and the horses shared my fear. The driver, however, was not in the least <u>disturbed</u>; he kept turning his head to left and right, but I could not see anything through the darkness. As used in the text, what does the word “disturbed” most nearly mean? 
-A. Disorganized
-
-B. Alarmed
-
-C. Offended
-
-D. Interrupted
-
-Answer: B
-
-Domain: Craft and Structure
-
-Skill: Words in Context
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-388.
+385.
 
 Research conducted by engineer Nils Bohlin suggested that a three-point seatbelt could protect both the upper and lower halves of the torso during a collision. This made it superior to the two-point seat belt, which only covered the bottom portion of the torso and often failed to ______ internal damage when in a collision. Which choice completes the text with the most logical and precise word or phrase? 
 A. disrupt
@@ -9684,7 +9612,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-389.
+386.
 
 The effects of climate change are noticeable now: average temperatures are increasing, storms are more severe, and droughts are more common. In order to protect our planet and life as we know it, we ______ must make changes to our daily routines as quickly as possible. If everyone works together, even small alterations such as eating more vegetables or taking public transportation can make a large difference in the long run.
 
@@ -9709,7 +9637,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-390.
+387.
 
 The following text is adapted from Fyodor Dostoevsky’s 1848 novel, White Nights and Other Stories. Suddenly, the inebriated gentleman set off and flew full speed in pursuit of my unknown lady. She was racing like the wind, but the staggering gentleman was overtaking—overtook her. In a flash I was on the other side of the street; in a flash the <u>obtrusive</u> gentleman had taken the position, had fallen back without a word.
 
@@ -9734,7 +9662,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-391.
+388.
 
 Ocean energy, as all other renewable sources of energy, can contribute to a more sustainable energy supply, but it is not environmentally friendly per se. The activities involved in manufacturing, operation, maintenance, and decommissioning of ocean energy devices will have various effects on the environment. Governments and society need a ______ understanding of the environmental implications of ocean energy systems before ocean energy systems are built, and also to reduce or adjust impacts to acceptable levels.
 
@@ -9759,7 +9687,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-392.
+389.
 
 The following text is from Charles Dickens’s novel Oliver Twist, published serially between 1837 and 1839. The donkey was in a state of profound <u>abstraction</u>: wondering, probably, whether he was destined to be regaled with a cabbage-stalk or two when he had disposed of the two sacks of soot with which the little cart was laden; so, without noticing the word of command, he jogged onward.
 
@@ -9783,7 +9711,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-393.
+390.
 
 Many experts argue that fostering a sense of ______ in schools can lead to more engaged students and a stronger learning community. When students feel valued and respected, they are more likely to participate in class and collaborate with their peers.
 
@@ -9808,7 +9736,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-394.
+391.
 
 Scientific evidence suggests that Homo neanderthalensis, better known as Neanderthals, developed complex social structures, with communities that may have even ______ cultural activities such as burials and art.
 
@@ -9832,7 +9760,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-395.
+392.
 
 A significant event in the history of Ancient Rome, the Punic Wars marked a turning point in Roman expansion. While Rome and Carthage battled for control over the Western Mediterranean, Rome's military strategies during these wars ______ their rise as a dominant power in the region.
 

@@ -12390,25 +12390,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 74.
 
 While researching a topic, a student has taken the following notes:
-• Cinematographers work with cameras and lighting.
-• They help translate film directors’ ideas into visual images.
-• Frida (2002) was directed by Julie Taymor.
-• Rodrigo Prieto was the film’s cinematographer.
-
-Which choice most effectively uses information from the given sentences to provide an example of a film Prieto worked on?
-A. Cinematographer Rodrigo Prieto worked with director Julie Taymor.
-B. The 2002 film Frida is one example of Rodrigo Prieto’s work as a cinematographer.
-C. In filmmaking, directors work with others to translate their ideas into the visual images that we encounter on the screen.
-D. As cinematographer, Rodrigo Prieto works with cameras and lighting to translate the film director’s ideas into visual images.
-Answer: B
-Domain: Expression of Ideas
-Skill: Rhetorical Synthesis
-Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-75.
-
-While researching a topic, a student has taken the following notes:
 • Generally, an object will heat up when twisted.
 • The twisting of an object is known as torsion.
 • A 2019 study led by Zunfeng Liu and Ray Baughman tested the torsional heating of various fibers.
@@ -12426,7 +12407,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+75.
 
 While researching a topic, a student has taken the following notes:
 • Body positions are an important part of dance.
@@ -12444,7 +12425,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+76.
 
 While researching a topic, a student has taken the following notes:
 • The nautical mile (6,076 feet) is the measure of distance used in seafaring navigation.
@@ -12464,7 +12445,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+77.
 
 While researching a topic, a student has taken the following notes:
 • The ratio of the total mass of an element to the combined mass of all elements in a given environment is called the mass fraction.
@@ -12485,7 +12466,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: The notes state that both mass fraction and mole fraction express chromium’s “relative abundance” — that shared function is the similarity the student wants to emphasize, so the answer must name it. A is the strongest distractor: it merely lists the two values side by side without identifying what is similar about the measures.
 
-79.
+78.
 
 While researching a topic, a student has taken the following notes:
 • Ursula K. Le Guin was an acclaimed writer.
@@ -12506,7 +12487,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: The stylistic similarity is the “nuanced portrayal of characters’ thoughts,” which the 1962 story showcases and which the notes call “a hallmark” of her later novels — the answer names both sides of the comparison. A is the strongest distractor, but the time-travel plot is a content similarity, not a stylistic one.
 
-80.
+79.
 
 While researching a topic, a student has taken the following notes:
 • The Carnegie Prize is an international art competition.
@@ -12525,7 +12506,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+80.
 
 While researching a topic, a student has taken the following notes:
 • The Bitter Creek National Wildlife Refuge (NWR) is a protected natural area in California.
@@ -12545,7 +12526,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+81.
 
 While researching a topic, a student has taken the following notes:
 • The Rhine River is in Europe.
@@ -12563,7 +12544,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+82.
 
 While researching a topic, a student has taken the following notes:
 • Kale is a vegetable that contains ascorbic acid, an essential nutrient for humans.
@@ -12584,7 +12565,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+83.
 
 While researching a topic, a student has taken the following notes:
 • Louis Ballard was a classical composer and citizen of the Quapaw Tribe.
@@ -12603,7 +12584,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-85.
+84.
 
 While researching a topic, a student has taken the following notes:
 • In 1977, NASA launched the twin probes Voyager 1 and Voyager 2 to explore the outer solar system.
@@ -12624,7 +12605,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-86.
+85.
 
 While researching a topic, a student has taken the following notes:
 • Traditional Japanese yamato-e painting emphasizes flat areas of opaque color, stylized landscape forms, and native Japanese subjects.
@@ -12644,7 +12625,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+86.
 
 While researching a topic, a student has taken the following notes:
 • Physicist Lise Meitner was a key collaborator with chemist Otto Hahn in Berlin for over three decades.
@@ -12664,7 +12645,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+87.
 
 While researching a topic, a student has taken the following notes:
 • Dendrochronology uses the annual growth rings of long-lived trees to construct multi-millennial climate chronologies.
@@ -12684,7 +12665,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+88.
 
 While researching a topic, a student has taken the following notes:
 • The Antikythera mechanism is an ancient Greek hand-powered mechanical device discovered in a shipwreck in 1901.
@@ -12704,7 +12685,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+89.
 
 While researching a topic, a student has taken the following notes:
 • Physicist Chien-Shiung Wu designed the “Wu experiment” in 1956 to test the law of conservation of parity in subatomic physics.
@@ -12724,7 +12705,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+90.
 
 While researching a topic, a student has taken the following notes:
 • Marie Tharp (1920–2006) was a geologist and cartographer.
@@ -12744,7 +12725,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+91.
 
 While researching a topic, a student has taken the following notes:
 • The Library of Alexandria was founded in Egypt around the 3rd century BCE.
@@ -12764,7 +12745,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+92.
 
 While researching a topic, a student has taken the following notes:
 • Octopuses have three hearts and blue blood.
@@ -12784,7 +12765,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+93.
 
 While researching a topic, a student has taken the following notes:
 • The Antikythera mechanism was recovered from a shipwreck near a Greek island in 1901.
@@ -12804,7 +12785,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
+94.
 
 While researching a topic, a student has taken the following notes:
 • The Voynich manuscript is an illustrated codex housed at Yale University.
@@ -12824,7 +12805,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-96.
+95.
 
 While researching a topic, a student has taken the following notes:
 • The Great Barrier Reef stretches over 2,300 kilometers off Australia’s coast.
@@ -12844,7 +12825,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+96.
 
 While researching a topic, a student has taken the following notes:
 • The Rosetta Stone was discovered in 1799 by French soldiers in Egypt.
@@ -12864,7 +12845,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+97.
 
 While researching a topic, a student has taken the following notes:
 • Tardigrades, also called water bears, are tiny animals typically about 1 millimeter long or smaller.
@@ -12884,7 +12865,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+98.
 
 While researching a topic, a student has taken the following notes:
 • A supercontinent is a single landmass made up of most or all of Earth’s continents.
@@ -12904,7 +12885,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+99.
 
 While researching a topic, a student has taken the following notes:
 • Fireflies produce flashing lights.
@@ -12922,7 +12903,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
+100.
 
 While researching a topic, a student has taken the following notes:
 • Letters from a Peruvian Woman (1747) is an epistolary novel by French author Francoise de Graffigny.
@@ -12942,7 +12923,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-102.
+101.
 
 While researching a topic, a student has taken the following notes:
 • Albert Einstein’s theory of general relativity allows for potential shortcuts through spacetime.
@@ -12962,7 +12943,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-103.
+102.
 
 While researching a topic, a student has taken the following notes:
 • The Malawi Congress of Trade Unions (MCTU) is a national union federation for the African nation of Malawi.
@@ -12981,7 +12962,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+103.
 
 While researching a topic, a student has taken the following notes:
 • Manatees eat a diet of only plants.
@@ -12998,7 +12979,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+104.
 
 While researching a topic, a student has taken the following notes:
 • The Ile Aux Galets Lighthouse is in Michigan, on the shore of Lake Michigan.
@@ -13017,7 +12998,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+105.
 
 While researching a topic, a student has taken the following notes:
 • For centuries in Japan, terraced rice fields (tanada in Japanese) were built by shaping steep hillsides into flat steps.
@@ -13038,7 +13019,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+106.
 
 While researching a topic, a student has taken the following notes:
 • Ezshwan Winding is a Hungarian American artist who specializes in encaustic painting, which follows a multistep process.
@@ -13058,7 +13039,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+107.
 
 While researching a topic, a student has taken the following notes:
 • Cinematographers work with cameras and lighting.
@@ -13077,7 +13058,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+108.
 
 While researching a topic, a student has taken the following notes:
 • The A.M. Turing Award is a prestigious award given by the Association for Computing Machinery (ACM).
@@ -13095,7 +13076,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+109.
 
 While researching a topic, a student has taken the following notes:
 • In a 2021 study, researchers showed participants sets of images.
@@ -13115,7 +13096,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+110.
 
 While researching a topic, a student has taken the following notes:
 • Ynés Mexía was a Mexican American botanist.
@@ -13136,7 +13117,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+111.
 
 While researching a topic, a student has taken the following notes:
 • The typical resting viscosity of oobleck (cornstarch mixed with water) is 5–100 centipoise (cP).
@@ -13157,7 +13138,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+112.
 
 While researching a topic, a student has taken the following notes:
 • Material extrusion is a family of 3D printing techniques.
@@ -13177,7 +13158,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+113.
 
 While researching a topic, a student has taken the following notes:
 • Refrigerants are chemical compounds used in cooling technologies, such as freezers.
@@ -13198,7 +13179,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+114.
 
 While researching a topic, a student has taken the following notes:
 • India Arie is an African American singer and songwriter.
@@ -13218,7 +13199,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+115.
 
 While researching a topic, a student has taken the following notes:
 • Save Me is a 2018 sculpture by American artist Olivia Steele.
@@ -13237,7 +13218,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+116.
 
 While researching a topic, a student has taken the following notes:
 • Lighthouses send out crucial light signals to help ships and other watercraft navigate at night.
@@ -13258,7 +13239,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+117.
 
 While researching a topic, a student has taken the following notes:
 • The meter of a poem is the rhythmic structure or pattern of accents in its lines.
@@ -13278,7 +13259,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+118.
 
 While researching a topic, a student has taken the following notes:
 • 1914: British explorer Ernest Shackleton and a small crew embarked on an expedition to Antarctica.
@@ -13299,7 +13280,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+119.
 
 While researching a topic, a student has taken the following notes:
 • A nonnative species is considered invasive if it causes environmental or economic harm in an ecosystem.
@@ -13319,7 +13300,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-121.
+120.
 
 While researching a topic, a student has taken the following notes:
 • An isthmus is a strip of land that connects two larger pieces of land across an expanse of water.
@@ -13338,7 +13319,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-122.
+121.
 
 While researching a topic, a student has taken the following notes:
 • Marrying Mr. Darcy is a board game based on the writing of Jane Austen.
@@ -13357,7 +13338,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-123.
+122.
 
 While researching a topic, a student has taken the following notes:
 • The Leidenfrost effect occurs when liquid touches a solid surface significantly hotter than the liquid’s boiling point, forming a vapor layer that insulates the liquid before eventually collapsing.
@@ -13376,7 +13357,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-124.
+123.
 
 While researching a topic, a student has taken the following notes:
 • Dragonflies live near ponds and lakes.
@@ -13393,7 +13374,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-125.
+124.
 
 While researching a topic, a student has taken the following notes:
 • Raja Chari is a US astronaut.
@@ -13412,7 +13393,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-126.
+125.
 
 While researching a topic, a student has taken the following notes:
 • Sauerkraut has a pH value of approximately 3.5.
@@ -13430,7 +13411,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-127.
+126.
 
 While researching a topic, a student has taken the following notes:
 • Miriam Makeba was a South African singer.
@@ -13450,7 +13431,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-128.
+127.
 
 While researching a topic, a student has taken the following notes:
 • Artes Gráficas Chilavert is a democratically run print shop based in Argentina.
@@ -13471,7 +13452,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-129.
+128.
 
 While researching a topic, a student has taken the following notes:
 • In a 2021 study, researchers showed participants sets of images.
@@ -13491,7 +13472,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-130.
+129.
 
 While researching a topic, a student has taken the following notes:
 • Sarah Hinckley et al.’s 2009 study of planktonic ecosystems used a nutrient-phytoplankton-zooplankton (NPZ) model.
@@ -13513,7 +13494,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-131.
+130.
 
 While researching a topic, a student has taken the following notes:
 • Extravehicular activities (EVAs) are activities performed outside a spacecraft by astronauts in outer space.
@@ -13534,7 +13515,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-132.
+131.
 
 While researching a topic, a student has taken the following notes:
 • The Zambezi River is a major river in Africa.
@@ -13553,7 +13534,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-133.
+132.
 
 While researching a topic, a student has taken the following notes:
 • Birthday Party is a 1957 black-and-white linocut print by Black American artist Margaret Burroughs.
@@ -13573,7 +13554,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-134.
+133.
 
 While researching a topic, a student has taken the following notes:
 • Bert terHart is a Canadian sailor.
@@ -13594,7 +13575,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-135.
+134.
 
 While researching a topic, a student has taken the following notes:
 • The waved albatross is a species of bird found in the Galapagos Islands.
@@ -13613,7 +13594,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-136.
+135.
 
 While researching a topic, a student has taken the following notes:
 • Usually, a country’s capital is also its largest city by population.
@@ -13631,7 +13612,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-137.
+136.
 
 While researching a topic, a student has taken the following notes:
 • In the Electoral College system that determines the outcome of US presidential elections, the winner of Minnesota’s popular vote receives all 10 of Minnesota’s electoral votes.
@@ -13651,7 +13632,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-138.
+137.
 
 While researching a topic, a student has taken the following notes:
 • 1926: The US Congress gave the US Commerce Department authority to regulate safety standards in the fledgling commercial airline industry.
@@ -13673,7 +13654,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-139.
+138.
 
 While researching a topic, a student has taken the following notes:
 • Merle Oberon (1911–1979) was an actress born in Bombay (now Mumbai), India.
@@ -13692,7 +13673,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-140.
+139.
 
 While researching a topic, a student has taken the following notes:
 • Sheepshead Bay is a 1935 color relief print by Japanese American artist Isami Doi.
@@ -13712,7 +13693,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-141.
+140.
 
 While researching a topic, a student has taken the following notes:
 • Most of the plant and bird species in Oahu, Hawaii, are non-native.
@@ -13733,7 +13714,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-142.
+141.
 
 While researching a topic, a student has taken the following notes:
 • An isthmus is a strip of land that connects two larger pieces of land across an expanse of water.
@@ -13754,7 +13735,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-143.
+142.
 
 While researching a topic, a student has taken the following notes:
 • Vexillology is the study of flags.
@@ -13774,7 +13755,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-144.
+143.
 
 While researching a topic, a student has taken the following notes:
 • Emphasis analysis and cultural analysis are two approaches to art criticism.
@@ -13794,7 +13775,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-145.
+144.
 
 While researching a topic, a student has taken the following notes:
 • Truman Capote was an acclaimed American writer.
@@ -13813,7 +13794,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-146.
+145.
 
 While researching a topic, a student has taken the following notes:
 • Hina Hanta is an online archive curated by the Choctaw Nation of Oklahoma.
@@ -13833,7 +13814,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-147.
+146.
 
 While researching a topic, a student has taken the following notes:
 • Ynés Mexia was a Mexican American botanist.
@@ -13854,7 +13835,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-148.
+147.
 
 While researching a topic, a student has taken the following notes:
 • Ynés Mexia was a Mexican American botanist.
@@ -13875,7 +13856,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-149.
+148.
 
 While researching a topic, a student has taken the following notes:
 • Raspberries are fruits that contain ascorbic acid, an essential nutrient for humans.
@@ -13895,7 +13876,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-150.
+149.
 
 While researching a topic, a student has taken the following notes:
 • Reaching the New York Times (NYT) Best Sellers list is a coveted achievement among authors.
@@ -13916,7 +13897,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-151.
+150.
 
 While researching a topic, a student has taken the following notes:
 • The Sydney Opera House was designed by Jorn Utzon.
@@ -13936,7 +13917,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-152.
+151.
 
 While researching a topic, a student has taken the following notes:
 • The French Republican calendar was used in France from 1793 to 1805.
@@ -13956,7 +13937,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-153.
+152.
 
 While researching a topic, a student has taken the following notes:
 • Sue is the nickname of a dinosaur fossil specimen from the Late Cretaceous period.
@@ -13976,7 +13957,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-154.
+153.
 
 While researching a topic, a student has taken the following notes:
 • Lake Baikal is located in the mountains of southern Siberia, in Russia.
@@ -13996,7 +13977,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-155.
+154.
 
 While researching a topic, a student has taken the following notes:
 • The Clovis First hypothesis holds that an ancient people called the Clovis were the first to settle North America.
@@ -14016,7 +13997,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-156.
+155.
 
 While researching a topic, a student has taken the following notes:
 • Canteen Co-op is a democratically run convenience store based in Hong Kong.
@@ -14037,7 +14018,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Diamantopoulos's thesis is that workplaces can regenerate — recover from degeneration by reintroducing democratic practices. D cites exactly that: 10.8% of workplaces recovered from degeneration using democratic practices. B's 52.7% "resisted" degeneration (they never degenerated), which shows resistance, not regeneration. A and C describe degeneration rates without any evidence of recovery.
 
-157.
+156.
 
 While researching a topic, a student has taken the following notes:
 • Merle Oberon (1911–1979) was an actress born in Mumbai (then known as Bombay), India.
@@ -14057,7 +14038,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-158.
+157.
 
 While researching a topic, a student has taken the following notes:
 • Jean-Michel Basquiat was an American artist who produced more than two thousand drawings and paintings.
@@ -14077,7 +14058,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-159.
+158.
 
 While researching a topic, a student has taken the following notes:
 • The Mohs scale of mineral hardness is a ten-point scale that orders minerals by hardness based on their ability to scratch other minerals.
@@ -14098,7 +14079,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-160.
+159.
 
 While researching a topic, a student has taken the following notes:
 • Most of the plant and bird species in Oahu, Hawaii, are non-native.
@@ -14119,7 +14100,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-161.
+160.
 
 While researching a topic, a student has taken the following notes:
 • Antonio Stradivari (1644–1737) made about 1,000 violins in his lifetime.
@@ -14138,7 +14119,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-162.
+161.
 
 While researching a topic, a student has taken the following notes:
 • Calida Garcia Rawles is an African American painter.
@@ -14159,7 +14140,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-163.
+162.
 
 While researching a topic, a student has taken the following notes:
 • The International Center for the Arts of the Americas (ICAA) is directed by Mari Carmen Ramírez.
@@ -14179,7 +14160,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-164.
+163.
 
 While researching a topic, a student has taken the following notes:
 • Vexillology is the study of flags.
@@ -14199,7 +14180,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-165.
+164.
 
 While researching a topic, a student has taken the following notes:
 • Traditionally, manufacturers have dyed denim jeans blue by dipping them in a solution containing indigo powder.
@@ -14219,7 +14200,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-166.
+165.
 
 While researching a topic, a student has taken the following notes:
 • Earthquakes start at a point called a “focus” and spread out from there as seismic waves.
@@ -14239,7 +14220,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-167.
+166.
 
 While researching a topic, a student has taken the following notes:
 • Elizabeth Catlett’s sculpture Recognition (1970) shows two African American figures with rounded, indistinct features.
@@ -14259,7 +14240,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-168.
+167.
 
 While researching a topic, a student has taken the following notes:
 • The Mohs scale of mineral hardness is a ten-point scale that orders minerals by hardness based on their ability to scratch other minerals.
@@ -14280,7 +14261,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-169.
+168.
 
 While researching a topic, a student has taken the following notes:
 • The Galiuro Mountains are a mountain range located in the southwestern United States.
@@ -14300,7 +14281,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-170.
+169.
 
 While researching a topic, a student has taken the following notes:
 • Ynés Mexía was a Mexican American botanist.

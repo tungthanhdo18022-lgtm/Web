@@ -624,23 +624,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 41.
 
-The following text is from Yung Wing's 1909 memoir My Life in China and America.
-
-We landed in New York on the 12th of April, 1847, after a passage of ninety-eight days of unprecedented fair weather. The New York of 1847 was altogether a different city from the New York of 1909. It was a city of only 250,000 or 300,000 inhabitants; now it is a metropolis rivaling London in population, wealth and commerce. The whole of Manhattan Island is turned into a city of skyscrapers, churches and palatial residences.
-
-Based on the passage, how does Yung perceive New York to have changed between 1847 and 1909?
-A. The city's population has become much more diverse than London's.
-B. The city's ports have become more active.
-C. The architecture of the city has become more practical and less appealing.
-D. The city has become more developed and populated.
-Answer: D
-Domain: Information and Ideas
-Skill: Central Ideas and Details
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-42.
-
 Guojun He and colleagues studied a food-delivery phone app that is popular in China. The researchers found that having “no cutlery” automatically selected influences whether customers request disposable plastic utensils with their food orders. Based on their results, the researchers concluded that this and other small changes to the app could reduce plastic waste in China by as much as 2.36 million metric tons per year.
 
 According to the text, which choice best describes a conclusion He and colleagues drew from their study?
@@ -654,7 +637,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+42.
 
 “Cocoa” is one example of an English word that has an Indigenous origin. The word came to English indirectly from cacao, the Spanish word for the plant that chocolate is made from. Spanish had borrowed it from Nahuatl, an Indigenous language of Central Mexico, in which the word's original form is cacahuatl. “Alpaca” also has an Indigenous origin and entered English through Spanish. In this case, the original source was Quechua, a language of South America, in which the word for the woolly farm animal is allpaqa.
 
@@ -669,7 +652,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+43.
 
 The following text is from Anton Chekhov's 1898 short story “Ionitch” (translated by Marian Fell in 1915). The text is set in a Russian city referred to as the city of S.
 
@@ -686,7 +669,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+44.
 
 The following text is from Julia Alvarez's 2000 novel In the Name of Salomé. Salomé, a poet, is hosting guests in the front parlor of her family home, and Ramona is her sister. A salon is a social gathering for the exploration of intellectual ideas.
 
@@ -703,7 +686,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+45.
 
 “Chili” is an example of a loanword—that is, a word that originated in one language and was later adopted by another. The word came to English indirectly from chile, the Spanish word for the variety of hot pepper. Spanish had borrowed it from Nahuatl, an Indigenous language central in Mexico, in which the word's original form is chilli. “Llama” is also Indigenous in origin and entered English through Spanish. But in this case, the original source was Quechua, a language of South America, in which the word for the woolly farm animal is also llama.
 
@@ -718,7 +701,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+46.
 
 Geologists have identified a phenomenon known as ultra-slick bedding planes, where nearly frictionless movement occurs between rock layers. This concept has critical implications for understanding tectonic processes, such as fault slip during earthquakes. To simulate ultra-slick movement, Miguel Rodriguez and his team crushed mica sheets into thin layers and applied them between two rock slabs. Mica has an inherently low friction coefficient, and when water was introduced as a lubricant, the friction dropped to nearly undetectable levels. Such advancements could significantly improve the accuracy of earthquake models by incorporating reduced friction scenarios.
 
@@ -733,7 +716,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+47.
 
 Researchers César A. Hidalgo, Elisa Castañer, and Andres Sevtsuk created a computer model to predict the mix of businesses and places of interest found in a given neighborhood. The team used data from the Google Places API service to help identify movie theaters, gyms, and other businesses and map their locations. This approach has some limits—data from Places API tend to be restricted to places that are customer facing—but the data set nonetheless provides an extremely reliable source to study colocation patterns of neighborhood amenities.
 
@@ -748,7 +731,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+48.
 
 Optimal foraging theory (OFT) holds that animals' foraging behaviors reflect cost-benefit trade-offs that vary by species and with dynamic ecological circumstances. One such circumstance is lunar intensity, which Mary V. Price and colleagues found to be negatively associated with foraging by white-throated woodrats but Eduardo Fernandez-Duque and colleagues found to be positively associated with foraging by Azara's night monkeys. This discrepancy is explicable in terms of OFT: the monkeys' greater reliance on vision means that higher lunar intensity benefits them more than it benefits the woodrats.
 
@@ -763,7 +746,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+49.
 
 Susette Castaneda-Rico and colleagues relied on historical DNA (hDNA)—genomic data incidentally preserved in specimens housed in natural history collections—to investigate the evolutionary trajectory of Peromyscus maniculatus, a rodent species. Although this approach offers unique benefits, such as the ability to contrast historical genomic data with present-day data, it remains relatively underutilized because archival specimens are sometimes stored in ways that compromise DNA quality, a situation not easily remediable under current methodological paradigms and with extant DNA extraction and analysis technologies.
 
@@ -778,7 +761,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+50.
 
 Historians point to the rule of the Piast dynasty as crucial to the formation of the Polish state. However, some differentiate between members of the dynasty like Władysław I Herman, who ruled as duke from 1079 to 1102 CE, and the less well-documented Leszek the White, who is said to have ruled in the 12th and 13th centuries but whose historical actuality is disputed. Leszek appears in the Gesta principum Polonorum, a chronicle of medieval Polish history written between 1112 and 1118. However, the chronicle's documentation of Leszek relies on oral tradition, unlike its records of later rulers.
 
@@ -793,7 +776,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+51.
 
 Paleontologist Alan Tennyson and colleagues studied fossil bones found in New Zealand that are more than 55 million years old. The researchers determined that the fossil bones belonged to two previously unknown species of prehistoric penguins. Moreover, they estimated that one of the two penguin species was more than three times the size of the emperor penguin, which is the largest penguin species that exists today.
 
@@ -808,7 +791,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+52.
 
 The following text is adapted from Armando Palacio Valdés's short story “The Love of Clotilde,” originally published in Spanish in 1884.
 
@@ -827,7 +810,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+53.
 
 Like all species of baleen whales, the humpback whale feeds on tiny creatures known as krill by filtering water through bristlelike keratin structures called baleen plates. In this way, baleen whales can eat up to 30 percent of their total mass per day. And while no one would call the humpback whale small—it can have a mass as high as 30,000 kg—it is one of the smaller baleen whales and is much smaller than the blue whale, which can weigh a whopping 150,000 kg and consume as much as 45,000 kg of krill per day.
 
@@ -842,7 +825,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
+54.
 
 The following text is adapted from Guy de Maupassant's 1884 short story “A Recollection,” from the collection Guy de Maupassant Short Stories (translated by Albert M.C. McMaster et al. in 1903). The narrator is taking a boat down the Seine river from Paris, France, to the surrounding countryside.
 

@@ -745,20 +745,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 51.
 
-![Triangle|360](tests/images/bank-math-trigonometry/fig-2106.svg)
-
-Note: Figure not drawn to scale.
-
-In the right triangle shown, what is the value of $\tan A$?
-Answer: 1.732
-Domain: Geometry and Trigonometry
-Skill: Trigonometry
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-52.
-
 $RS = 504$ $ST = 128$ $TR = 520$
 The side lengths of right triangle $RST$ are given. Triangle $RST$ is similar to triangle $UVW$, where $S$ corresponds to $V$ and $T$ corresponds to $W$. What is the value of $\tan W$?
 A. $\frac{16}{65}$
@@ -772,7 +758,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-53.
+52.
 
 The measure of angle $G$ is $\frac{\pi}{10}$ radians. If the measure of angle $G$ is $9n$ degrees, where $n$ is a constant, what is the value of $n$?
 A. 2
@@ -786,7 +772,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-54.
+53.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-2179.svg)
 
@@ -804,7 +790,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-55.
+54.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-2201.svg)
 
@@ -822,7 +808,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-56.
+55.
 
 For two acute angles $A$ and $B$, $\cos A - \sin B = 0$. The measure of angle $A$ is $x$ degrees, where $8x - 13 = 321$. What is the measure of angle $B$, in degrees?
 Answer: 48.25
@@ -832,7 +818,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-57.
+56.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-2254.svg)
 
@@ -850,7 +836,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-58.
+57.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-2266.svg)
 
@@ -868,7 +854,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-59.
+58.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-2269.svg)
 
@@ -886,7 +872,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-60.
+59.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-2274.svg)
 
@@ -904,7 +890,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-61.
+60.
 
 Which measure, in radians, is equivalent to $(36 \cdot 180)^\circ$?
 A. $36\pi$
@@ -918,7 +904,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-62.
+61.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-2387.svg)
 
@@ -936,7 +922,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-63.
+62.
 
 The measure of an angle, in radians, is $(53)(2)\pi$. What is the measure of the angle, in degrees?
 A. $(180)(53)(360)$
@@ -950,7 +936,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-64.
+63.
 
 ![Diagram|360](tests/images/bank-math-trigonometry/fig-2438.svg)
 
@@ -968,7 +954,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-65.
+64.
 
 ![Diagram|260](tests/images/bank-math-trigonometry/fig-2523.svg)
 
@@ -986,7 +972,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-66.
+65.
 
 In triangle $RST$, $RS = ST$ and the length of $\overline{RT}$ is $48$ units. If $\tan R = \frac{7}{24}$, what is the area, in square units, of triangle $RST$?
 A. 168
@@ -1000,7 +986,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-67.
+66.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-2575.svg)
 
@@ -1018,7 +1004,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-68.
+67.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-2616.svg)
 
@@ -1032,7 +1018,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-69.
+68.
 
 The measure of angle $K$ is $\frac{\pi}{2(12)}$ radians. The measure of angle $L$ is 12 times the measure of angle $K$. What is the measure, in degrees, of angle $L$?
 A. 102
@@ -1046,7 +1032,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-70.
+69.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-2659.svg)
 
@@ -1060,7 +1046,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-71.
+70.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-2695.svg)
 
@@ -1074,7 +1060,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-72.
+71.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-2736.svg)
 
@@ -1088,7 +1074,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-73.
+72.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-2776.svg)
 
@@ -1106,7 +1092,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-74.
+73.
 
 For two acute angles $X$ and $Y$, the measure of angle $Y$ is $32°$ and $\frac{\sin X}{\cos Y} = 1$. What is the measure, in degrees, of angle $X$?
 A. 77
@@ -1120,7 +1106,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-75.
+74.
 
 Triangle $ABC$ is similar to triangle $DEF$, where angle $A$ corresponds to angle $D$ and angle $C$ corresponds to angle $F$. Angles $C$ and $F$ are right angles. If $\tan A = \frac{612}{35}$, what is the value of $\sin D$?
 A. $\frac{612}{613}$
@@ -1134,7 +1120,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-76.
+75.
 
 Triangle $ABC$ is similar to triangle $DEF$, where angle $A$ corresponds to angle $D$ and angle $C$ corresponds to angle $F$. Angles $B$ and $E$ are right angles. If $\cos A = \frac{14}{\sqrt{421}}$, what is the value of $\frac{1}{\sin F}$?
 A. $\frac{15}{\sqrt{421}}$
@@ -1148,7 +1134,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-77.
+76.
 
 The measure of angle $Z$ is $45°$. What is the measure, in radians, of angle $Z$?
 A. $\frac{1}{2}\pi$
@@ -1162,7 +1148,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-78.
+77.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-2986.svg)
 
@@ -1180,7 +1166,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-79.
+78.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3029.svg)
 
@@ -1198,7 +1184,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-80.
+79.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3081.svg)
 
@@ -1216,7 +1202,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-81.
+80.
 
 In triangle $XYZ$, the measure of angle $X$ is $90°$. Point $W$ lies on segment $YZ$, and segment $WX$ is perpendicular to segment $YZ$. The length of segment $WY$ is 676, and the length of segment $WX$ is 507. What is the value of $\tan Z$?
 A. $\frac{4}{3}$
@@ -1230,7 +1216,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-82.
+81.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3165.svg)
 
@@ -1248,7 +1234,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-83.
+82.
 
 Which measure, in radians, is equivalent to $(22 \cdot 180)°$?
 A. $\pi - 22$
@@ -1262,7 +1248,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-84.
+83.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3261.svg)
 
@@ -1280,7 +1266,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-85.
+84.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3327.svg)
 
@@ -1294,7 +1280,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-86.
+85.
 
 The measure of angle $F$ is 145 degrees. The measure of angle $G$ is $\frac{\pi}{3}$ radians less than the measure of angle $F$. The measure of angle $H$ is 10 degrees more than the measure of angle $G$. What is the measure of angle $H$, in radians?
 A. $\frac{43\pi}{36}$
@@ -1308,7 +1294,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-87.
+86.
 
 For angle $A$, the value of $\tan A = \frac{\sqrt{3}}{3}$. Which of the following could be the measure of angle $A$, in radians?
 I. $\frac{25\pi}{6}$
@@ -1325,7 +1311,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-88.
+87.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-3504.svg)
 
@@ -1343,7 +1329,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-89.
+88.
 
 ![Diagram|260](tests/images/bank-math-trigonometry/fig-3512.svg)
 
@@ -1361,7 +1347,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-90.
+89.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3519.svg)
 
@@ -1379,7 +1365,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-91.
+90.
 
 In triangle $JKL$, the measure of angle $J$ is $(90b)°$, the measure of angle $K$ is $(69a)°$, and the measure of angle $L$ is $(21a)°$, where $a$ and $b$ are constants. Which of the following must be true?
 A. $\cos L > \sin K$
@@ -1393,7 +1379,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-92.
+91.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-3568.svg)
 
@@ -1411,7 +1397,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-93.
+92.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3666.svg)
 
@@ -1429,7 +1415,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-94.
+93.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3675.svg)
 
@@ -1447,7 +1433,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-95.
+94.
 
 In triangle $JKL$, the measure of angle $J$ is $90b°$, the measure of angle $K$ is $66a°$, and the measure of angle $L$ is $24a°$, where $a$ and $b$ are constants. Which of the following must be true?
 A. $\cos L > \sin K$
@@ -1461,7 +1447,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-96.
+95.
 
 Triangle $FGH$ is similar to triangle $JKL$, where angle $F$ corresponds to angle $J$ and angles $G$ and $K$ are right angles. If $\sin(F) = \frac{144}{145}$, what is the value of $\sin(J)$?
 A. $\frac{17}{145}$
@@ -1475,7 +1461,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-97.
+96.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3869.svg)
 
@@ -1493,7 +1479,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-98.
+97.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-3927.svg)
 
@@ -1511,7 +1497,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-99.
+98.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-3975.svg)
 
@@ -1525,7 +1511,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-100.
+99.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-4119.svg)
 
@@ -1539,7 +1525,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-101.
+100.
 
 The side lengths of right triangle $RST$ are $RS = 280$, $ST = 96$, and $TR = 296$. Triangle $RST$ is similar to triangle $UVW$, where $S$ corresponds to $V$ and $T$ corresponds to $W$. What is the value of $\tan W$?
 A. $\frac{12}{37}$
@@ -1553,7 +1539,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-102.
+101.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-4199.svg)
 
@@ -1571,7 +1557,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-103.
+102.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-4213.svg)
 
@@ -1585,7 +1571,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-104.
+103.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-4277.svg)
 
@@ -1599,7 +1585,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-105.
+104.
 
 The measure of angle $A$ is $\frac{\pi}{282}$ radians. The measure of angle $B$ is 47 times the measure of angle $A$. What is the value of $\cos B$?
 A. 0
@@ -1613,7 +1599,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-106.
+105.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-4319.svg)
 Note: Figure not drawn to scale.
@@ -1630,7 +1616,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-107.
+106.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-4358.svg)
 
@@ -1648,7 +1634,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-108.
+107.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-4417.svg)
 
@@ -1662,7 +1648,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-109.
+108.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-4458.svg)
 
@@ -1678,7 +1664,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-110.
+109.
 
 ![Diagram|260](tests/images/bank-math-trigonometry/fig-4474.svg)
 
@@ -1696,7 +1682,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-111.
+110.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-4507.svg)
 
@@ -1714,7 +1700,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-112.
+111.
 
 ![Diagram|360](tests/images/bank-math-trigonometry/fig-4558.svg)
 
@@ -1732,7 +1718,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-113.
+112.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-4600.svg)
 
@@ -1750,7 +1736,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-114.
+113.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-4601.svg)
 
@@ -1764,7 +1750,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-115.
+114.
 
 In triangle $RST$, $RS = ST$ and the length of $\overline{RT}$ is 56 units. If $\tan T = \frac{5}{28}$, what is the area, in square units, of triangle $RST$?
 Answer: 140
@@ -1774,7 +1760,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-116.
+115.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-4641.svg)
 
@@ -1786,7 +1772,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-117.
+116.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-4651.svg)
 
@@ -1802,7 +1788,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-118.
+117.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-4668.svg)
 
@@ -1820,7 +1806,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-119.
+118.
 
 ![Triangle|360](tests/images/bank-math-trigonometry/fig-4691.svg)
 
@@ -1838,7 +1824,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-120.
+119.
 
 Triangle $ABC$ is a right triangle, where angle $B$ is a right angle. In triangle $ABC$, if $\tan C > 1$, which of the following could be the measure of angle $A$?
 A. $29°$
@@ -1852,7 +1838,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-121.
+120.
 
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-4777.svg)
 
@@ -1870,7 +1856,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-122.
+121.
 
 In triangle $ABC$, angle $B$ is a right angle and the length of side $BC$ is 3. If $(\cos A)^2 = \frac{77}{81}$, what is the length of side AC?
 Answer: 13.5
@@ -1880,7 +1866,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-123.
+122.
 
 ![Diagram|260](tests/images/bank-math-trigonometry/fig-4814.svg)
 

@@ -4795,31 +4795,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 192.
 
-Alexander Lawrence Posey (1873–1908) varied his focus and tone depending on the genre in which he was writing. In his poetry, he used heartfelt language to evoke the beauty and peacefulness of his natural surroundings; in his journalism, ______ he employed humor and satire to comment on political issues affecting his Muscogee Creek community.
-
-Which choice completes the text with the most logical transition?
-
-A. by contrast,
-
-B. granted,
-
-C. that is,
-
-D. similarly,
-
-Answer: A
-
-Domain: Expression of Ideas
-
-Skill: Transitions
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-193.
-
 While doing fieldwork on Gorgonilla Island in deposits- layers of sediment filled with tiny glass beads. These beads formed when the heat and pressure from an asteroid impact melted and scattered the crust of the Earth, ejecting tiny liquid blobs into the atmosphere.______ they fell back to earth in solid form under the influence of gravity.
 
 Which choice completes the text with the most logical transition?
@@ -4843,7 +4818,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-194.
+193.
 
 Blue whales recognize when the wind is changing their habitat and identify places where ocean currents produce large aggregations of krill. The tiny shrimp are the primary food sources for the massive animals, which can weigh 165 tons or more. ______ their ability to locate these dense concentrations of nutrients is a matter of survival.
 
@@ -4868,7 +4843,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-195.
+194.
 
 Albert Einstein, in his work The Meaning of Relativity, explains that what we individually experience is arranged in a series of events. In this series, the single moments that we remember are arranged as happening either “earlier” or “later,” two time signatures which we cannot break down ______ words do not have concrete, universal definitions.
 
@@ -4893,7 +4868,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-196.
+195.
 
 “To travel hopefully is a better thing than to arrive,” wrote Robert Louis Stevenson. Of course, he was referring to the nineteenth century, when the idea of moving freely about the world or even a single country was a rather new and wondrous thing. Before 1800, if you wanted to get from one place to another, you walked along muddy tracks if you were poor, or, if you were wealthy, you rode on horseback or in a coach pulled by horses. It did not matter much which mode you used: the journey was excruciatingly long, exhausting, and uncomfortable. ______ the Industrial Revolution altered everything. John Loudon Macadam set about paving dirt roads and making them more traversable, something that had not been achieved since the days of the Roman Empire.
 
@@ -4918,7 +4893,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-197.
+196.
 
 David Lean’s career reached a pinnacle with the spectacular triumphs of The Bridge over the River Kwai, Lawrence of Arabia, Doctor Zhivago, and A Passage to India. ______ his real triumph was a black-and-white British film he made in 1945 and titled Brief Encounter. It is a quiet examination of a married woman and a stranger whom she briefly meets in the refreshment bar of a local train station. It is truly a piece of classic cinema, full of silent observation and understatement.
 
@@ -4943,7 +4918,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-198.
+197.
 
 Boston had a significant problem with congestion in its streets due to overcrowding issues and frequent blizzards and storms clogging up the city’s small, winding colonial-era streets. In 1897, city planners tried to relieve the congestion by moving some of the traffic underground. The Tremont Street subway became the first rapid-transit line in the United States. Most of the new off-street transit was not underground, however. It consisted of a variety of elevated rail lines that connected many of the places that had once been connected by the streetcar at the height of its use. ______ the elevated lines had their own problems that had become particularly pronounced by the middle of the 20th century. They created a kind of visual congestion, and the noise from them could be overwhelmingly loud.
 
@@ -4968,7 +4943,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-199.
+198.
 
 “Civil disobedience” is a term popularized in the United States by Henry David Thoreau's essay Civil Disobedience. That publication inspired Mahatma Gandhi in the 1920s to actively refuse to obey the laws of India in a non-violent way. ______ Martin Luther King, Ir., used similar techniques to promote the Civil Rights Movement in the United States in the 1960s.
 
@@ -4993,7 +4968,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-200.
+199.
 
 Cashews are popular nuts eaten as snacks around the world, but are not sold in the shells, because the shells contain caustic oil compounds that trigger contact dermatitis. ______ the shell creates a rash on the skin.
 
@@ -5018,7 +4993,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-201.
+200.
 
 Have you ever had the feeling that you were getting sick even though you had no sign of it yet? With all the bacteria in our bodies and in the world, it’s true that we’ve never far away from a couple of coughs or sneezes. Given this constant presence of bacteria and other potential invaders, imagine the challenges for forensic or ancient scientists. It seems like it would be very difficult to know how ill someone was if that person is now a cadaver and thus cannot speak or exhibit symptoms. A recent study and procedure, ______ suggests that the ability to differentiate between carrying an illness and experiencing an illness may not be so far away.
 
@@ -5043,7 +5018,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-202.
+201.
 
 Some members of the scientific community urge caution around the use of genetically modified (GM) crops, arguing that the long-term health effects of consuming such crops are unknown. ______ they are concerned about the environmental risks associated with GM crops, including their potential to disrupt natural ecosystems by displacing or cross-pollinating with wild plants.
 
@@ -5068,7 +5043,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-203.
+202.
 
 A chameleon uses specialized cells in its skin to change color in response to its environment. When these cells are stimulated by changes in light, temperature, or mood, they expand or contract, altering the way light reflects off the chameleon's skin. ______ when the chameleon's environment stabilizes, the cells relax and its color returns to normal.
 
@@ -5093,7 +5068,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-204.
+203.
 
 Soursop is a popular fruit in Brazil, where it is eaten fresh or used in drinks and desserts. The fruit is high in antioxidants and vitamin C, which are known to have a variety of health benefits. ______ soursop is often recommended by doctors in Brazil to patients concerned about their health.
 
@@ -5118,7 +5093,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-205.
+204.
 
 Discarded electronic devices such as cell phones and tablets are a rapidly growing source of waste. One way to mitigate the problem, ______ could be to include components made with renewable resources.
 
@@ -5143,7 +5118,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-206.
+205.
 
 Bacteria have one or many appendages known as a flagellum, which is made of thousands of identical subunits. ______ a tail that was straight or only slightly flexible would leave an organism unable to move, bacteria have evolved rotating, corkscrew-shaped propellers that push them forward. Scientists call the formation of this shape “supercoiling,” and now, after more than half a century, they understand how the process works.
 
@@ -5168,7 +5143,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-207.
+206.
 
 Although Shakespeare portrayed King Richard III as a villain, historians argue that he was in fact a far more sympathetic figure. The Tudors, on whose patronage Shakespeare was dependent, had conquered the English throne from Richard. ______ the playwright was obliged to portray the king in an unflattering light.
 
@@ -5193,7 +5168,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-208.
+207.
 
 Women are more likely than men to work part time—that is, less than 35 hours per week on a sole, or principal, job. Women who worked part time made up 26 percent of all female wage and salary workers in 2011. ______ 13 percent of men in wage and salary jobs worked part time. Unlike full-time workers, women and men who worked part time had similar median earnings. Median weekly earnings for female part-timers were \$235 in 2011, little different than the \$226 median for their male counterparts.
 
@@ -5218,7 +5193,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-209.
+208.
 
 In the mid-nineteenth century, governments around the world began to recognize that controlling infectious diseases would require international cooperation. ______ representatives from twelve countries came together in 1851 at the first International Sanitary Conference in an attempt to halt the spread of cholera plague and yellow fever.
 
@@ -5243,7 +5218,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-210.
+209.
 
 The scientific contributions of Svante Paabo have shaped the entire field of paleogenetics, not just the study of Neanderthals. ______ his work has spanned all three known species of humans, one of which the world would likely be unaware if not for Paabo and his research team.
 
@@ -5268,7 +5243,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-211.
+210.
 
 Illusions, cognitive scientists have found, can reveal everything from how we experience consciousness. ______ if a person watching a waterfall shifts his or her gaze to a group of rocks on the side, the rocks appear to move in the opposite direction from the flow of water.
 
@@ -5293,7 +5268,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-212.
+211.
 
 Experts recommend including several features in the development of a napping-friendly workplace environment, such as creating a designated area in a cool, dark, quiet place. ______ the formulation of napping policies should be part of a discussion about how to create a workplace culture that is safe, healthy, and productive.
 
@@ -5318,7 +5293,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-213.
+212.
 
 Growing nutritious, protein dense microalgae in seawater-fed aquaculture systems—particularly in the southern hemisphere—could help increase food production by more than 50%. _____ researchers estimate that over the next three decades, an additional 10 million people might be fed.
 
@@ -5343,57 +5318,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-214.
-
-Etched into Peruʼs Nazca Desert are line drawings so large that they can only be fully seen from high above. Archaeologists have known of the lines since the 1920s, when a researcher spotted some from a nearby foothill, and they have been studying the markings ever since. ______ archaeologistsʼ efforts are aided by drones that capture high-resolution aerial photographs of the lines.
-
-Which choice completes the text with the most logical transition?
-
-A. Currently,
-
-B. In comparison,
-
-C. Still,
-
-D. However,
-
-Answer: A
-
-Domain: Expression of Ideas
-
-Skill: Transitions
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-215.
-
-Jhumpa Lahiriʼs story collection Interpreter of Maladies features multiple stories about romantic relationships. In “This Blessed House,” newlyweds argue over whether to replace items left by the previous owners of their new home. ______ in “A Temporary Matter,” a husband and wife attempt to rekindle their relationship during a four-night blackout.
-
-Which choice completes the text with the most logical transition?
-
-A. Granted,
-
-B. For example,
-
-C. Likewise,
-
-D. Hence,
-
-Answer: C
-
-Domain: Expression of Ideas
-
-Skill: Transitions
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-216.
+213.
 
 Billy Joel is a singer and songwriter who is best known for the song “Piano Man.” He started his music career in earnest when he found he did not have enough credits to graduate high school and claimed he did not care about finishing his education. ______ twenty-five years later he contacted his former school and wrote essays that allowed him to belatedly receive a degree.
 
@@ -5417,7 +5342,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-217.
+214.
 
 The subnivium, a narrow band of space between the snowpack and the soil, is home to a complex ecosystem that scientists are only beginning to understand. Not only does it shield a variety of organisms from the harsh conditions of winter, but it also prevents the roots of shrubs from freezing, preserving an important food source for animals. Changes in the subnivean temperature can significantly disrupt the layer, however. The researchers demonstrated this using a small greenhouse with a roof that automatically opens when it snows, allowing the greenhouse to create a subnivium while remaining several degrees warmer than the ambient environment. The researchers found that, ______ subnivean temperatures inside the greenhouse were actually lower than those outside. This result occurs because warmer ambient temperatures lead to thinner and denser snowpacks, which have weaker insulating properties.
 

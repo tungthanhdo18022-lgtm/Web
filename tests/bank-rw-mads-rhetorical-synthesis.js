@@ -42,37 +42,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 2.
 
-While researching a topic, a student has taken the following notes:
-
-• The Mohs scale of mineral hardness is a ten-point scale that orders minerals by hardness on their ability to scratch other minerals.
-• Minerals with larger numbers are harder than minerals with smaller numbers and can leave visible scratches on them.
-• Minerals with smaller numbers are softer than minerals with larger numbers and cannot leave visible scratches on them.
-• The mineral talc has a Mohs scale number of 1.
-• The mineral fluorite has a Mohs scale number of 4.
-• The mineral topaz has a Mohs scale number of 8.
-
-The student wants to compare the hardness of talc and topaz. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Topaz can leave visible scratches on fluorite, which is why topaz has a higher number than fluorite on the Mohs scale of mineral hardness.
-
-B. The Mohs scale of mineral hardness can be used to order fluorite, talc, and topaz by their ability to scratch other minerals
-
-C. A mineral with a Mohs number of 4, like fluorite, is harder than one with a Mohs number of 1, like talc.
-
-D. Topaz can leave visible scratches on talc, which means that topaz is harder than talc.
-
-Answer: D
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-3.
-
 While searching a topic, a student has taken the following notes: • Titanic was a British luxury passenger liner that sank on April 14-15, 1912. • It sank in its maiden voyage, en route to New York. • This caused the death of about 1,500 passengers and ship personnel. • This is one of the most famous tragedies in modern history. • It inspired numerous stories, several films, and a musical and has been the subject of much scholarship and scientific speculation.
 
 The student wants to make a narration about Titanic tragedy. Which choice most effectively uses relevant information from the notes to accomplish the goal?
@@ -95,7 +64,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-4.
+3.
 
 While researching a topic, a student makes the following notes: Regular exercise strengthens the heart and improves circulation. Can prevent obesity and help in weight loss efforts. Exercise releases endorphins, which create feelings of happiness and euphoria. Exercise delivers oxygen and nutrients to tissues, helping the cardiovascular system work more efficiently. Helps you fall asleep faster and deepens your sleep. Activities like weightlifting can stimulate muscle building when paired with adequate protein intake. Exercise improves brain function and protects memory and thinking skills. Regular, moderate exercise can boost the immune system by providing a temporary boost in the production of macrophages, the cells that attack bacteria. Group exercises, sports, and fitness classes can help improve social connections and build a support community.
 
@@ -119,7 +88,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-5.
+4.
 
 While researching a topic, a student has taken the following notes: Maria Salomea Sklodowska, known as Marie Curie, was born in Warsaw, Poland on November 7, 1867. Two obstacles stood in Marie's way: her father had too little money to support her ambition to go to university; higher education was not available for girls in Poland. Marie agreed to work as a tutor and children's governess to support her family financially. Marie Curie discovered two new chemical elements – radium and polonium. She founded the Curie Institutes, which are important medical research centers. She is the only person who has ever won Nobel Prizes in both physics and chemistry.
 
@@ -143,7 +112,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-6.
+5.
 
 While researching a topic, a student has taken the following notes:
 
@@ -173,7 +142,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-7.
+6.
 
 A geography student is studying the characteristics of mountain ranges and has gathered the following information:
 
@@ -207,7 +176,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-8.
+7.
 
 When researching a topic, a student has taken the following notes:
 
@@ -237,7 +206,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-9.
+8.
 
 While searching a topic, a student takes this following notes: • Thomas Newcomen was a prominent British engineer. • He is known as the inventor of the atmospheric steam engine. • The first operational Newcomen engine was built in 1712 in Staffordshire. • The Newcomen engine largely influenced later designs such as James Watt's engine.
 
@@ -261,7 +230,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-10.
+9.
 
 While searching information about Gil Birmingham, a student has taken the following notes: - Gil Birmingham is a Native American actor who has appeared in dozens of TV shows and movies. - He was born in San Antonio, Texas, on July 13, 1953. - He studied petrochemical engineering at the University of Southern California, where he earned a bachelor of science and worked as an engineer for about five years. - He is best known for his roles as Billy Black in the ‘Twilight Saga’ and tribal chairman Thomas Rainwater in the TV hit “Yellowstone.” - He is one of the entertainment industry’s most high-profile Native American actors.
 
@@ -285,7 +254,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-11.
+10.
 
 • Merle Oberon (1911-1979) was an actress born in Mumbai (then known as Bombay), India.
 • She was of Indian, Maori, and Irish heritage.
@@ -313,7 +282,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-12.
+11.
 
 While researching a topic, a student has taken the following notes:
 
@@ -347,7 +316,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-13.
+12.
 
 - Maya Lin is an American artist known for her memorials and large-scale installation artworks.
 
@@ -377,7 +346,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-14.
+13.
 
 While researching a topic, a student has taken the following notes:
 
@@ -408,7 +377,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-15.
+14.
 
 While researching a topic, a student has taken the following notes:
 
@@ -439,7 +408,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-16.
+15.
 
 Calida Garcia Rawles is an African American painter.
 
@@ -473,7 +442,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-17.
+16.
 
 While researching a topic, a student has taken the following notes: • On September 28th, 1976, American musician Stevie Wonder released his eighteenth studio record Songs in the Key of Life, a double album consisting of 17 songs as well as a 4-track EP titled A Something's Extra. • Despite his previous commercial and critical fame, Wonder contemplated quitting music and dedicating his time to charity before deciding to record the album. • For the album, Wonder employed a wide variety of musical styles, incorporating elements of R&B, soul, jazz, and pop. • Wonder collaborated with more than 130 artists to create the album, working with the likes of Herbie Hancock, George Benson, and Minnie Riperton. • Songs in the Key of Life was released to unanimous critical acclaim and massive critical success, earning Wonder the Album of the Year at the 19th Grammy Awards.
 
@@ -497,7 +466,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-18.
+17.
 
 While searching a topic, a student takes a following notes:
 
@@ -526,7 +495,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-19.
+18.
 
 While searching a topic, a student takes a following notes:
 
@@ -556,7 +525,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-20.
+19.
 
 While researching a topic, a student has taken the following notes:
 
@@ -592,7 +561,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-21.
+20.
 
 While researching a topic, a student has taken the following notes:
 
@@ -626,7 +595,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-22.
+21.
 
 - A copyright prevents a book’s contents from being reproduced (published) without permission from the copyright holder.
 
@@ -658,7 +627,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-23.
+22.
 
 While researching a topic, a student has taken the following notes: • A meteorite is an object that has fallen to the Earth’s surface from an asteroid or another planet and is a significant source of information about the universe. • One such example is a fist-sized meteorite named ALH84001 (hereinafter referred to as ALH), which was found in Antarctica in 1984 by an American expedition team. • The expedition was unsure whether ALH originated on Mars or another planet. • Examination of ALH's oxygen isotope composition revealed that it matched those previously measured in SNCs (meteorites from Mars). • The expedition concluded that ALH was of Martian origin.
 
@@ -682,7 +651,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-24.
+23.
 
 While searching a topic, a student takes the following notes: ‘The Gaia Hypothesis,’ proposed by James Lovelock in 1972. It suggests that Earth functions as a self-regulating, living organism. It is named after Gaia, the ancient Greek goddess of the Earth. This hypothesis posits that the planet’s physical and biological components work together to maintain stable and optimal conditions for life. This concept challenges the traditional view of Earth as a passive backdrop for life to evolve, proposing instead that life actively contributes to shaping and regulating the environment.
 
@@ -706,7 +675,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-25.
+24.
 
 While researching a topic, a student has taken the following notes: • Tycho Brahe was a larger than life aristocratic astronomer. • His observations became the foundation for a new understanding of the solar system and ultimately gravity. • In addition to being an extraordinary character, Tycho was a brilliant astronomer, whose work was substantially more accurate than his peers. • He studied a general classical curriculum for three years, during which time he became increasingly absorbed in astronomy. • He used a basic, fist-sized celestial sphere and string to make tables of predictions. • Tycho discovered that tables of predictions of planet positions sourced from the works of both Ptolemy and Nicolas Copernicus were rather unsatisfactory.
 
@@ -730,7 +699,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-26.
+25.
 
 When researching a topic, a student has taken the following notes: • Hina Hants is an online archive curated by the Choctaw Nation of Oklahoma. • Hina Hants means “bright path” in Choctaw. • It features images of cultural artifacts relevant to the history of the Choctaw people. • It includes a cup (isht ishko in Choctaw) made from clay. • It includes a stickball collar (inch) made from horsehair.
 
@@ -754,7 +723,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-27.
+26.
 
 While researching a topic, a student has taken the following notes:
 
@@ -790,7 +759,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-28.
+27.
 
 While researching a topic, a student has taken the following notes:
 
@@ -819,7 +788,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-29.
+28.
 
 While researching a topic, a student has taken the following notes: • A writing system for expressing numbers is a numeral system. • Two examples of numeral systems from history are Babylonian cuneiform numerals and Roman numerals. • The Babylonian cuneiform numeral system is a base-60 system and lacks a zero digit. • It’s a positional numeral system in which the position of a digit affects its value. • The Roman numeral system is a base-10 system and lacks a zero digit. • It’s a non-positional numeral system in which the position of a digit does not affect its value.
 
@@ -843,7 +812,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-30.
+29.
 
 While researching a topic, a student has taken the following notes:
 
@@ -873,7 +842,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-31.
+30.
 
 While researching a topic, a student has taken the following notes:
 
@@ -902,7 +871,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-32.
+31.
 
 While researching a topic, a student has taken the following notes: • Marilyn Monroe (1926-1962) Model, actress, singer and arguably one of the most famous women of the twentieth century. • Monroe was born, Norma Jeane Mortenson, in June 1926. • She is widely regarded as one of the most influential figures in American culture. • She took drama lessons and got her first movie contract with Twentieth Century Fox. • Her first few films were low key, but from these beginnings, it gained her more prominent roles in films such as All About Eve, Niagara and later Gentleman Prefer Blondes and How To Marry A Millionaire. • These successful film roles thrust her into the global limelight. She became an iconic figure of Hollywood glamour and fashion.
 
@@ -926,7 +895,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-33.
+32.
 
 While researching a topic, a student has taken the following notes: • Alexander Graham Bell is most famous for his invention of the telephone. • He first became interested in the science of sound because both his mother and wife were deaf. • Bell made the first transcontinental telephone call on January 15, 1915. He called Thomas Watson from New York City. Watson was in San Francisco. • He helped form the National Geographic Society. • Bell did not like to have a telephone in his study as he found it intrusive. • Upon his death, every phone in North America was silenced for a short period to honor him.
 
@@ -950,7 +919,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-34.
+33.
 
 While researching a topic, a student has taken the following notes:
 
@@ -978,7 +947,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-35.
+34.
 
 While researching a topic, a student has taken the following notes:
 
@@ -1008,7 +977,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-36.
+35.
 
 While researching a topic, a student has taken the following notes:
 
@@ -1039,7 +1008,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-37.
+36.
 
 While researching a topic, a student has taken the following notes: • The North Pole is located in the Arctic Ocean and temperatures are routinely above freezing in the summer. • Due to the Earth's axis, there is only one sunset and one sunrise at the poles per year. • The South Pole is on Antarctica, and research at the Amundsen-Scott South Pole Station has provided compelling evidence about continental drift. • Ground at the South Pole is about 100 meters above sea level, but there is 2,700 meters of ice, so the high altitude contributes to the arid desert environment. • The highest temperature recorded at the South Pole was −12.3°C, whereas, the lowest was −82.8°C.
 
@@ -1063,7 +1032,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-38.
+37.
 
 While researching a topic, a student takes a following notes:
 
@@ -1093,7 +1062,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-39.
+38.
 
 • Jean-Michel Basquiat was an American artist who produced more than two thousand drawings and paintings.
 • Most of his works were completed in New York City in the 1980s.
@@ -1121,7 +1090,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
+39.
 
 While researching a topic, a student has taken the following notes: • George Elton Mayo was an Australian psychologist, industrial researcher, and theorist who came up with a humanistic theory for management. • Mayo's theory is based on the idea that repetition of tasks is boring and reduces innovation. • Mayo's theory offers each worker a significant amount of freedom in completing tasks. • The teamwork aspects of Mayo's theory can lead to high productivity and communication. • Some workers feel greater stress and pressure because individual responsibilities are increased in environments where Mayo's theory is applied.
 
@@ -1145,7 +1114,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
+40.
 
 • The Music by Black Composers (MBC) project aims to inspire aspiring music students by archiving and sharing information about the music of Black classical composers.
 • George Theophilus Walker is a Black classical music composer included in MBC's Historic Composers Directory.
@@ -1171,7 +1140,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-42.
+41.
 
 While researching a topic, a student has taken the following notes:
 
@@ -1205,7 +1174,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+42.
 
 While researching a topic, a student has taken the following notes:
 
@@ -1236,7 +1205,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+43.
 
 While researching a topic, a student has taken the following notes:
 
@@ -1269,7 +1238,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+44.
 
 While researching a topic, a student has taken the following notes:
 
@@ -1301,7 +1270,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+45.
 
 While researching a topic, a student has taken the following notes: • Documentary TV programs in the slow TV genre consist of uninterrupted broadcasts of ordinary events in real time. • Nordlandsbanen: Minutt for Minutt is a Norwegian slow TV program. • The 10-hour-long program documented a train ride from Trondheim to Bodø. • It first aired in 2012. • In her book Spectacular Television: Exploring Televisual Pleasure, British film scholar Helen Wheatley writes that slow TV “offers 'unspectacular' spectacle.”
 
@@ -1325,7 +1294,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+46.
 
 While searching a topic, a student takes a following notes: Raindrops fall to Earth when clouds become saturated, or filled, with water droplets. Millions of water droplets bump into each other as they gather in a cloud. When a small water droplet bumps into a bigger one, it condenses, or combines, with the larger one. When water droplet becomes too heavy to continue floating around in the cloud, it falls to ground. Rain is the source of freshwater for many cultures where rivers, lakes, or aquifers are not easily accessible. Rain provides water for agriculture, industry, hygiene, and electrical energy. Governments, groups, and individuals collect rain for personal and public use.
 
@@ -1349,7 +1318,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+47.
 
 While researching a topic, a student takes the following notes:
 
@@ -1382,7 +1351,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+48.
 
 While studying for a geography exam, a student has taken the following notes:
 
@@ -1416,7 +1385,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+49.
 
 While searching a topic, a student takes the following notes:
 
@@ -1450,7 +1419,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+50.
 
 While researching a topic, a student takes the following notes:
 
@@ -1481,7 +1450,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+51.
 
 While researching a topic, a student has taken the following notes:
 
@@ -1511,7 +1480,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+52.
 
 While researching a topic, a student has taken the following notes:
 
@@ -1545,7 +1514,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+53.
 
 While researching a topic, a student has taken the following notes: • Freshwater tropical fish can tolerate temperatures from 18 to 26 degrees Celsius, so may require a heater in the winter. • Freshwater tropical fish are often kept in tanks with water plants. • Because ocean water temperatures remain relatively constant throughout the year, saltwater tropical fish must be monitored in a system with less than 2 degrees of variation. • Most tropical saltwater aquarium fish are omnivores or scavengers.
 
@@ -1569,7 +1538,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
+54.
 
 While researching a topic, a student takes a following notes: • Economic historian Dr. Liam O'Conner asserts that the Industrial Revolution's success was largely due to the rise of mechanized manufacturing. • He claims that the introduction of steam power and the factory system revolutionized production processes. • Prior to this, artisanal and small-scale manufacturing were the norms, which limited production capacity and economic growth. • Dr. O'Conner suggests that "a shift to powered machinery in large factories resulted in massive increases in production and economic expansion." • This explanation of economic change is known as the "Mechanization Growth Theory."
 
@@ -1593,7 +1562,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-56.
+55.
 
 While researching a topic, a student takes a following notes: • LunarTech has recently launched the Artemis Lander, designed to withstand the Moon's extreme temperature range from -173°C to 127°C. • Artemis Lander incorporates a state-of-the-art thermal control system to maintain critical components' temperatures within safe operational limits. • Conversely, MoonRover Inc. has developed the "Selene Rover," with a thermal management system optimized for a narrower temperature range from -50°C to 100°C. • While both lunar vehicles utilize photovoltaic cells for energy, Artemis Lander boasts a superior energy retention system, enabling prolonged missions through the lunar night. • The competitive advancements of LunarTech and MoonRover Inc. are pivotal in shaping the next phase of lunar exploration and resource utilization.
 
@@ -1617,7 +1586,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+56.
 
 While researching a topic, a student takes a following notes: Deforestation is a major environmental issue, leading to the loss of biodiversity. • Reforestation efforts are being implemented worldwide to combat the negative effects of deforestation. • The Amazon rainforest, often referred to as the "lungs of the Earth," is a critical area for reforestation due to its vast biodiversity and carbon sequestration capabilities. • Non-governmental organizations (NGOs) and international agreements are focusing on the Amazon for conservation efforts. Reforestation not only helps in restoring habitats but also in mitigating climate change by absorbing carbon dioxide from the atmosphere.
 
@@ -1641,7 +1610,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+57.
 
 While researching a topic, a student takes a following notes: - The Great Wall of China was built over several dynasties and stretches over 13,000 miles. - It was primarily constructed as a defense mechanism against invasions from the north. - The most famous sections of the wall were built during the Ming Dynasty. - The wall's design and structure vary across different regions, reflecting the geography and resources available. - The wall is often recognized as one of the most significant architectural achievements of ancient China.
 
@@ -1665,7 +1634,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+58.
 
 While researching a topic, a student takes a following notes: - The Mughal Empire lasted from 1526 to 1857. - At its zenith, the empire covered over 3.2 million square kilometers. - The territory of the Mughal Empire at its peak included parts of present-day India, Pakistan, Afghanistan, and Bangladesh. - The empire's most renowned capital was the city of Agra. - Agra is known for the Taj Mahal, and it lies within the modern state of Uttar Pradesh in India.
 
@@ -1689,7 +1658,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+59.
 
 While searching a topic, a student has taken the following notes:
 
@@ -1721,35 +1690,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
-
-While researching a topic, a student has taken the following notes:
-• In 1897, twenty Black US Army infantrymen rode bicycles from Montana to Missouri.
-• The 1,900-mile journey took forty-one days.
-• The goal was to test the idea of forming a military bicycle corps. • In 2022, Erick Cedeño, a Black long-distance cyclist, reenacted the journey.
-• Cedeño wanted to honor the infantrymen on the journey's 125th anniversary.
-
-The student wants to emphasize how far the infantrymen traveled. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. The goal of the 1897 journey was to test the idea of forming a military bicycle corps.
-
-B. Over a century later, Erick Cedeño honored the infantrymen by reenacting their 1897 journey.
-
-C. The 125th anniversary of the infantrymen's journey was in 2022.
-
-D. The US infantrymen rode their bicycles from Montana to Missouri traveling a total of 1,900 miles.
-
-Answer: D
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-62.
+60.
 
 Ynés Mexía was a Mexican American botanist. Between 1917 and 1938, she collected over 150,000 botanical samples throughout the Americas. She collected a sample of Wolffia maculata in Minas Gerais, Brazil, on January 25, 1930. She collected a sample of Senecio chapalensis in Jalisco, Mexico, on January 17, 1927. These specimens are part of the Asteraceae family. They can now be viewed online at the C.V. Starr Virtual Herbarium.
 
@@ -1773,7 +1714,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+61.
 
 Since 1931, the New York Times (NYT) Best Sellers list has been a measure of the most successful books in the US. Malcolm Gladwell and Maya Angelou are Black authors who have reached the NYT Best Sellers list. What the Dog Saw is a nonfiction book by Malcolm Gladwell. It reached the NYT Best Sellers list on February 13, 2011. I Know Why the Caged Bird Sings is an autobiography by Maya Angelou. It reached the NYT Best Sellers list on August 1, 1970.
 
@@ -1797,7 +1738,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
+62.
 
 The Paralympic Games are a series of international sporting events involving athletes with an impairment. A gold medal indicates that an athlete finished in first place. Reinhild Möller competed as a Paralympic alpine skier from 1980 to 2006. She won nineteen medals, sixteen of which were gold. Matthew Cowdrey competed as a Paralympic swimmer from 2004 to 2012. He won twenty-three medals, thirteen of which were gold.
 
@@ -1821,7 +1762,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
+63.
 
 While researching a topic, a student has taken the following notes:
 
@@ -1851,7 +1792,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
+64.
 
 While researching a topic, a student has taken the following notes:
 • Geothermal energy is derived by tapping the heat within the Earth, which does not require fuel and does not vary based on atmospheric conditions.
@@ -1885,7 +1826,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-67.
+65.
 
 While researching a topic, a student has taken the following notes:
 

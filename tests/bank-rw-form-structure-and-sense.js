@@ -14302,21 +14302,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 70.
 
-To coders like Black Girls Code founder Kimberly Bryant, the computer programming languages Perl and Pascal have a clear difference: the former is an object-oriented language while the latter is not. Because both languages require highly technical knowledge to understand, though, laypeople ______ to distinguish between them.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-A. struggle
-B. struggled
-C. were struggling
-D. had struggled
-Answer: A
-Domain: Standard English Conventions
-Skill: Form, Structure, and Sense
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-71.
-
 Recognized as a National Heritage Area by the United States Congress in 2000, the Wheeling National Heritage Area ______ a region of West Virginia that has long been known for its unique natural, cultural, and historical attributes.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -14330,7 +14315,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
+71.
 
 When a soil is classified using the International Union of Soil Sciences’ system, its similarity to each of the 32 soil reference groups—defined by several criteria— ______ evaluated, one group at a time, until a match is found. The comparisons are made in a specific order: thus, the criteria for lixisols (soils with clay-rich subsoil) are only applied if the soil doesn’t match the criteria for ferralsols.
 
@@ -14345,7 +14330,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-73.
+72.
 
 NASA’s Spirit rover first touched down on Mars on January 4, 2004. The rover spent over six years gathering information about Mars’s rocky surface. Scientists playfully ______ one of the rocks it found Esperanza.
 
@@ -14360,7 +14345,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+73.
 
 Many ranching terms come from Spanish. For example, the word “lasso” (a rope) comes from the Spanish word lazo, and “stockade” (a fence) ______ from estacada. This is because the first Anglo, African, and Native American cattle ranchers in the southwestern US learned the trade from Spanish-speaking Mexican vaqueros, or cowboys.
 
@@ -14375,7 +14360,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
+74.
 
 In this chapter, we will focus on Gwendolyn Brooks’s poem “Still Do I Keep My Look, My Identity,” paying special attention to its first lines: “Each body has its art, its precious prescribed / Pose.” We ______ our attention next to the works of James Baldwin and Quincy Troupe, two other poets associated with the Black Arts movement.
 
@@ -14390,7 +14375,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+75.
 
 Rumsen Ohlone artist Linda Yamane’s mastery of traditional weaving techniques is apparent in her expertly crafted baskets, which typically are woven from willow (a strong and flexible material) and ______ colorful beading.
 
@@ -14405,7 +14390,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+76.
 
 Trade was vital to the Srivijaya Empire, which reigned in Southeast Asia from around 600 CE to 1200 CE. Its people ______ tin, medicines, and wood to sell to neighboring societies. In exchange, they received valuable items, such as spices, silk, and porcelain.
 
@@ -14420,7 +14405,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+77.
 
 Each night in Gijón, Spain, a section of the city’s marina is bathed in a soft green glow. The source of the glow is the Árbol de la sidra, a large sculpture made up of 3,200 recycled glass bottles. A lamp inside the tree-shaped structure ______ the green glass.
 
@@ -14435,7 +14420,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+78.
 
 In 2019, the Russian Federation produced 27,016 hectograms per hectare (hg/ha) of wheat, and Serbia produced 43,890 hg/ha. This is the type of information on global food production that the United Nations’ Food and Agriculture Organization ______ since 1945.
 
@@ -14450,7 +14435,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+79.
 
 Infanta Catalina Michaela of Austria (1585) is one of dozens of remaining works by Sofonisba Anguissola. Currently, her painting ______ at the Prado Museum in Madrid, where visitors can view the Italian Renaissance artist’s work on display.
 
@@ -14465,7 +14450,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+80.
 
 In materials science, perovskite solar cells have gained considerable attention for their remarkable power-conversion ______ unlike traditional silicon photovoltaic panels that require high-temperature manufacturing, perovskite crystallites can be processed from inexpensive chemical solutions at relatively low temperatures.
 
@@ -14480,7 +14465,7 @@ Skill: Boundaries
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+81.
 
 Sometimes, when a giant panda sniffs the ground, it will open its mouth, curl back its top lip, and expose its teeth. The giant panda ______ this behavior, called the flehmen response, to transmit scents to powerful receptors just above the roof of the giant panda’s mouth.
 
@@ -14495,7 +14480,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+82.
 
 Many ranching terms come from Spanish. For example, the word “rodeo” (a roundup) comes from the Spanish word rodear, and “cinch” (a belt) ______ from cincho. This is because the first Anglo, African, and Native American cattle ranchers in the southwestern US learned the trade from Spanish-speaking Mexican vaqueros, or cowboys.
 
@@ -14510,7 +14495,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+83.
 
 The Benny Beaver stuffed toy ______ a skeptical public when it was introduced in 1911 as a potential rival to the popular teddy bear. In fact, one columnist wrote that the toy’s appearance was “likely to give a baby [a] nightmare.”
 

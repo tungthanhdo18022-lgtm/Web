@@ -8935,22 +8935,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 566.
 
-Synchronized calcium phosphate nanoparticles (CaPNPs) can be used to improve the healing and regeneration of broken bones; this function, well suited for multiple medical applications, ______ from the biocompatible properties of these particles.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. stemming
-B. having stemmed
-C. stems
-D. to stem
-Answer: C
-Domain: Standard English Conventions
-Skill: Form, Structure, and Sense
-Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-567.
-
 That the repeated thermonuclear outbursts of U Scorpii, a recurrent nova system consisting of a white dwarf star and a companion star, have occurred at intervals as short as eight years—shorter intervals between outbursts than have been observed in some other novae of its class— ______ to the white dwarf’s extremely large mass and rapid accretion of hydrogen from its companion star.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -8965,7 +8949,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-568.
+567.
 
 From Lyon, France, to Addis Ababa, Ethiopia, the International Criminal Police Organization (Interpol) ______ offices in more than 200 cities around the world.
 
@@ -8981,7 +8965,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-569.
+568.
 
 In the 1980s, the Boston Celtics and the Los Angeles Lakers were two of the most dominant teams in the NBA. Their intense rivalry _____ to a series of memorable championship clashes, featuring legendary players like Larry Bird and Magic Johnson.
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -8996,7 +8980,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-570.
+569.
 
 The Good Friday Agreement, signed in 1998, brought an end to decades of conflict in Northern Ireland. It created power-sharing arrangements between political parties and established a _____ between the governments of Ireland and the United Kingdom, fostering cooperation and dialogue.
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -9011,7 +8995,7 @@ Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-571.
+570.
 
 Alexander Graham Bell, the inventor of the telephone, also made significant contributions to the field of aviation. Bell’s interest in flight led him to establish the Aerial Experiment Association (AEA) in 1907, which aimed to develop heavier-than-air flying machines. The AEA created several successful aircraft, with Bell playing a crucial role in their _____ and engineering.
 Which choice completes the text so that it conforms to the conventions of Standard English?

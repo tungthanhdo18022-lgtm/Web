@@ -518,30 +518,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 21.
 
-Neurobiologists Laura Cuaya, Raúl Hernández-Pérez, and colleagues investigated the language detection abilities of eighteen dogs of various ages. The researchers monitored the brain activity of Maverick (a 117-month-old border collie), Milán (a 126-month-old mixed breed), and other dogs while the animals listened to three recordings: one of The Little Prince being read in Spanish, the second in Hungarian, and a third made up of short, randomly selected fragments of the first two, scrambled so that they didn't resemble human speech. Each of the dogs was familiar with either Spanish or Hungarian, but not both. The team concluded that the younger the dog, the worse it may be at differentiating between familiar and unfamiliar languages.
-
-Which finding from the study, if true, would most directly support the team's conclusion?
-
-A. As the age of the dog scanned decreased, so did the amount of brain activity in response to hearing the language the dog was accustomed to or the other language, but not in response to hearing the scrambled recording.
-
-B. The similarity between the pattern of brain activity a dog showed in response to hearing the scrambled recording and the pattern it showed in response to hearing the language it was not accustomed to was lowest among younger dogs.
-
-C. Dogs showed a different pattern of brain activity when hearing the language they were accustomed to than when hearing the other language, and the difference in brain activity decreased as the age of the dog scanned decreased.
-
-D. Although the dogs' general hearing sensitivity declined with age, dogs of all ages showed more brain activity in response to hearing the language they were accustomed to than in response to hearing the other language.
-
-Answer: C
-
-Domain: Information and Ideas
-
-Skill: Command of Evidence
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-22.
-
 “The Monster” is an 1896 story by Stephen Crane. In the story, the character of Jim, a young boy, accidentally damages a peony (a flower) in the yard while his father is tending to the lawn. Crane depicts the dedication and care with which his father typically cares for his lawn, writing, ______
 
 Which quotation from “The Monster” most effectively illustrates the claim?
@@ -564,7 +540,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-23.
+22.
 
 Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism Salpingoecu rosetta, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies about how S. rosetta responds when exposed to another type of single-celled organism, bacteria, including Jang Cheon Cho's work with Croceibacter atlanticus bacteria and Josefa Anton's work with Sallinibacter ruber bacteria. Alegado and colleagues concluded that neither C. atlanticus nor S. ruber are likely to have played a significant role in the development of multicellular organisms.
 
@@ -588,7 +564,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-24.
+23.
 
 Population and area data for four cities in 2018
 | City | Country | UN estimate | Reported city proper | Reported metropolitan | Metropolitan area (square kilometres) |
@@ -620,7 +596,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-25.
+24.
 
 ‘Father Returning Home’ describes the speaker’s aging father heading home from work in the city. His lonely, tiring commute on a late-night train surrounded by other ‘silent’ passengers suggests that the modern world is an isolating, disheartening place. What’s more, arriving home is no relief: __________
 
@@ -664,7 +640,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-26.
+25.
 
 Average Charitable Donation by Donation Match Ratio (Table 1) and by Maximum Donation Matching Amount (Table 2)
 | Table 1: Donation match ratio offered by fundraising letter | Average donation per letter (dollars) |
@@ -702,7 +678,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-27.
+26.
 
 The rise of agriculture in the Middle East, nearly 11,000 years ago, was a momentous event in human prehistory. A new study of ancient DNA from 5,000-year-old skeletons found in a French cave suggests that early farmers entered the European continent by at least two different routes. Until recently, researchers had to rely on the genetic profiles of modern-day Europeans and Middle Easterners for clues. Numerous such studies, especially of Y chromosomes, which are transmitted via the paternal line, suggest that actual farmers, not just their ideas, spread westward over the millennia, eventually reaching the British Isles.
 
@@ -726,7 +702,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-28.
+27.
 
 Growth rates in Tyrannosaurus rex have been studied in only a half-dozen dinosaurs and no large carnivores. That's because the usual method of telling ages—counting annual growth rings in the leg bone—is a tricky task with tyrannosaurids. “I was told when I started in this field that it was impossible to age T. rex,” recalls Gregory Erickson, a paleobiologist at Florida State University, who led the study. The reason is that the weight-bearing bones of large dinosaurs become hollow with age and the internal tissue tends to get remodeled, thus erasing growth lines. Switching to modern alligators, crocodiles, and lizards, Erickson found that the growth rings accurately recorded the animals' ages. He and his colleagues then sampled more than 60 bones from 20 specimens of four closely related Tyrannosaurids. Counting the growth rings with a microscope, the team found that the tyrannosaurids had died at ages ranging from 2 years to 28.
 
@@ -750,7 +726,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-29.
+28.
 
 Soon after it formed about 4.5 billion years ago, liquid water seems to have flowed over the surface of Mars. Its climate may also have been warmer than it is today, courtesy of an atmosphere much thicker than its wispy modern counterpart. But what the Curiosity rover [which landed on Mars in 2012] has done is to suggest that all the ingredients for life were present in one specific place, and for a reasonably long stretch of time. That place is what appears to be part of a dried-up lake bed called Yellowknife Bay just south of the Martian equator. Analysis by Curiosity revealed the presence of mudstone, a type of rock formed by fine grains of sediment settling out of a column of calm, still water.
 
@@ -774,7 +750,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-30.
+29.
 
 Claudine at School is a 1900 novel by Colette, originally written in French. The narrator is a fifteen-year-old girl living in a small, rural town. She presents herself as having a strong emotional attachment to the surrounding forests: ______
 
@@ -798,7 +774,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-31.
+30.
 
 The phrase usa-don is a future-oriented expression used by members of the Yupno, an Indigenous group in Papua New Guinea, that translates to 'tomorrow.' Rafael Núñez and colleagues recorded Yupno speakers explaining several of these temporal-related words and phrases and coded each speaker's manual gestures. Previous research has found evidence of Spanish speakers referring to the front/back axis to describe events in time, and many researchers believe that this tendency to make temporal distinctions along imagined linear axes is universal. However, Núñez and colleagues claim that this tendency is not in fact ubiquitous.
 
@@ -822,7 +798,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-32.
+31.
 
 Characteristics of Several Large Stars
 | Name of star | Mass (solar masses) | Distance from Earth (light-years) | Minimum aperture to detect from Earth (millimeters) |
@@ -854,7 +830,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-33.
+32.
 
 Examples of Hoards found in Ireland and Northern Ireland
 | Hoard name | Date of contents | Year of discovery | Description |
@@ -885,7 +861,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-34.
+33.
 
 Dr. Mia Chen, an anthropologist, has recently published a paper on the adaptability of urban dwellers when they relocate to rural areas. In her study, she describes the phenomenon of 'cultural transplant shock,' where individuals experience significant stress as they adjust to slower-paced lifestyles, different community norms, and altered daily routines. Dr. Chen's work, based on five years of field research in the Appalachian Mountains, suggests that while the adjustment can be challenging, most individuals find a deep sense of community and satisfaction over time.
 
@@ -909,7 +885,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-35.
+34.
 
 Astrophysicists have long debated the potential habitability of exoplanets in distant solar systems. A prevailing theory suggests that exoplanets located within a star's habitable zone, which allows for liquid water to exist, are more likely to support life. Dr. Nora Khalil and her team conducted a spectroscopic analysis of exoplanet atmospheres to determine the presence of water vapor. Khalil and her team propose that the detection of water vapor in an exoplanet's atmosphere is a strong indicator of potential habitability.
 
@@ -933,7 +909,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-36.
+35.
 
 | Plant | State | Type | Generators | Average annual generation (MWh/yr) | River |
 | --- | --- | --- | --- | --- | --- |
@@ -964,7 +940,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-37.
+36.
 
 'Still Life with Blue Pot,' a work by Paul Cézanne crafted between 1900 and 1906, holds a place in the extensive collection of the J. Paul Getty Museum in Los Angeles, California. This piece is also accessible through online digital collections. A scholarly paper posits that individuals typically dedicate more time to the appreciation of art within the confines of a museum than they do through digital mediums.
 
@@ -988,7 +964,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-38.
+37.
 
 'Uncle Vanya' is a play written by Russian writer Anton Chekhov in 1898. This play shows a situation in which a person must adjust himself to adapt to a new environment, in which it said: ____________
 
@@ -1012,7 +988,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-39.
+38.
 
 ![Graph for this question. Shark attacks by year fatal attacks [4,5,4,2,10,9] non-fatal attacks [77,83,62,62,47,64]|260](tests/images/bank-rw-mads-command-of-evidence/fig-273.svg)
 
@@ -1038,7 +1014,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
+39.
 
 DNA (deoxyribonucleic acid) is the double helix-shaped molecule that provides each of our cells with instructions for manufacturing proteins. The entire complement of human DNA in our genome is arranged into 24 distinct chromosomes – physically separate molecules that range in length from about 50 million to 250 million base pairs. Our genes, the units of heredity that determine our biological inheritance, consist of particular sub-sequences of these base pairs.
 
@@ -1064,7 +1040,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
+40.
 
 Whitney became fascinated with color as a young boy in Philadelphia, and working with color is the defining project of his life. He studied art in Kansas City and New York City during a time when minimalism – a less-is-more style exemplified by simple shapes and one-dimensional colors – was prominent. Whitney’s approach to color reflects his embrace of minimalist principles. Whitney said on the occasion of his 2013 exhibit Other Colors I Forget. Using techniques like glazing, layering, and dripping, Whitney achieves a sense of depth and movement. Some panels seem to ripple, some swirl, and some are smooth and still. Yet color as adornment or symbol is anathema to Whitney. The colors themselves are the subject of his paintings.
 
@@ -1088,7 +1064,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-42.
+41.
 
 Mammals and birds tend to become better parents as they produce more and more offspring. Susan Margulis and her colleagues examined this possibility in oldfield mice. Data on helping behavior among oldfield mice in natural settings are extremely difficult to gather, but a significant body of indirect evidence, such as the data from the laboratory, suggests that some females remain at the nest and help their mothers raise the next clutch of young. Margulis tested whether “experienced” females – that is, females that remained at their parents’ nest during the rearing of their younger siblings – were subsequently better mothers to their own offspring than “inexperienced” females who did not remain at the nest while younger broods of siblings were being reared. The results indicate that the developmental experience of being present when one’s mother raises a subsequent clutch of offspring has a long-term positive correlation with parenting abilities.
 
@@ -1112,7 +1088,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+42.
 
 The bird species Malacoptila fusca (the white-chested puffbird) practices a foraging strategy known as sallying (catching insects in flight and returning to a perch to eat them), enabling it to scan for prey and predators simultaneously. Piculus flavigula (the yellow-throated woodpecker), on the other hand, practices bark gleaning (picking insects off the bark of trees), substantially limiting the bird's field of vision while foraging. Biologist Ari Martínez and colleagues, who studied the ecological community these species share in French Guiana, hypothesized that avian foraging strategies that reduce individual vigilance are associated with greater reliance on other species to watch for predators.
 
@@ -1136,7 +1112,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+43.
 
 Whispers of the Moon, a novel released in 1922 by the visionary writer Elara Thornfield, is a foray into the world of magical realism, blending the ordinary with the magical. The protagonist, Isolde, is a young woman whose life is intricately linked with the lunar cycles, which influence her mysterious abilities and perceptions of the world. Thornfield's narrative reveals how Isolde's identity and destiny are intertwined with the celestial dance of the moon and its silvery light.
 
@@ -1160,7 +1136,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+44.
 
 The Arapaho language of the Plains region in the United States has 16 vowel and consonant sounds. In contrast, the Hadza language of eastern Africa has 70. Why would languages differ in this way? One researcher has hypothesized that when modern humans arose in Africa, they spoke a single language, but as humans gradually spread throughout Africa and then around the globe, that language developed into new languages. Those developed into still more languages as small bands of humans spread even farther, with each new language retaining fewer sounds from humanity's original language.
 
@@ -1184,7 +1160,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+45.
 
 Ranking of environmental and Sociocultural Benefits of Urban Agriculture (scale of 1 to 25; 1 = highest)
 | Service | Leaders | Stakeholders | General public |
@@ -1217,7 +1193,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+46.
 
 The Underdogs is a 1915 novel by Mariano Azuela, originally written in Spanish. In the novel, a group of soldiers travel through a canyon, where their collective mood becomes strongly affected by the strenuous conditions of their journey: ______
 
@@ -1241,7 +1217,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+47.
 
 Callie W. Habbin, Humma Madaka, and colleagues assembled a database of materials used in consumer electronics by studying products in the lab and by gathering data from other similar products studies. The team rated each study on its level of detail (with a higher rating for reported data with more details) and on its category consistency (with a higher rating for using materials categories more closely aligned with the category in the team's database). Based on these ratings, a second research team concluded that the data in a study by Timorthy G. Towmend and colleagues would need less adjustment to fit the classification in the database than the data in the study by Oguchi Masahiro and colleagues did.
 
@@ -1265,7 +1241,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+48.
 
 ![Graph for this question. Annual Average Hours of Highway Traffic Delay per Auto Commuter|260](tests/images/bank-rw-mads-command-of-evidence/fig-374.svg)
 
@@ -1291,7 +1267,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+49.
 
 Many believe that lullabies, characterized by their less steady beat, contain some acoustic features that are universally calming to infants. In a study, Constance M Cambridge and colleagues played both a lullaby sung in the Western Nahuatl language and a non-lullaby sung in the Serbian language to a group of infants. The researchers also measured the infants’ heart rates, as a reduced heart rate is considered a measure of relaxation. They claim that the lullaby did indeed relax the infants.
 
@@ -1315,7 +1291,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+50.
 
 According to scientist James Clark, explaining the coexistence of species is critical to truly understand forest biodiversity and the forces that sustain or reduce it. According to Clark, “A 'neutral model' hypothesizes that species are so similar it just takes a long time for winners and losers to be sorted out by competition, but eventually the better competitor would drive the other to extinction.” The neutral model predicts that the variation among the sites increases over time, as random chance caused different species to go extinct in some areas but not others. Some sites, just by chance, should come to be dominated by one species, while others would come to be dominated by another species. However, the researchers found that variance among the sites did not increase over the millennia, leading them to conclude that stabilizing forces were maintaining forest diversity.
 
@@ -1339,7 +1315,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+51.
 
 November 18–26, 1966
 | Newark, NJ | 16 | 15 | 15 | 21 | 23 | 28 | 32 | 27 | 21 |
@@ -1370,7 +1346,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+52.
 
 Percent Change in Productivity for Different Incentives and Different Groups of Workers
 | Incentive per item* | All workers | Workers with low initial productivity | Workers with high initial productivity |
@@ -1404,7 +1380,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+53.
 
 While over half of surviving broadsides, popular ballads printed on a single sheet of paper and widely sold by street peddlers, contain moralizing statements, and it is known that many people purchased such compositions, it is not known why they did so, nor is it known how their own beliefs related to what they read. In fact, many seventeenth-century broadsides were moralizing in nature, but this is not evidence that most seventeenth-century people were serious about moral values.
 
@@ -1428,7 +1404,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
+54.
 
 In 2020, a study conducted by Australian National University management professors David Cheng and Lu Wang suggests that exposure to humorous stimuli may actually help people persevere in completing tedious tasks. Cheng and Wang found that people who watched a funny video clip before a task spent approximately twice as long on a tiresome task compared to people who watched neutral or positive (but not funny) videos. In line with this idea, Cheng and Wang hypothesized that humor may provide a respite from tedious situations in the workplace. This “mental break” might not only prevent work-related depletion, but also might facilitate the replenishment of mental resources, ultimately allowing people to persist longer on difficult tasks. To test this theory, the researchers recruited 74 students studying in a business class to come into the lab, ostensibly for an experiment on perception.
 
@@ -1452,7 +1428,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-56.
+55.
 
 Minimum and Maximum Depths of Stony Coral Species in Caribbean and Indo-Pacific Waters
 | Species | Minimum depth (meters) | Maximum depth (meters) |
@@ -1484,7 +1460,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+56.
 
 Permafrost in Alaska has been degrading in response to climate warming, potentially enabling increased carbon dioxide (CO₂) absorption through greater productivity of bird vetch (Vicia cracca) plants and other vegetation, but also potentially enabling increased CO₂ output through greater heterotrophic respiration (CO₂ generated by the activity of soil microorganisms). Hydrologists Yonghong Yi and her colleagues developed a model incorporating numerous inputs—years of daytime temperature and snow cover data among them—to evaluate the effects of warming on the CO₂ balance in Alaska, concluding that net CO₂ is likely to increase if warming hastens spring snow melt.
 
@@ -1508,7 +1484,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+57.
 
 | Position | Average annual salary |
 | --- | --- |
@@ -1538,7 +1514,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+58.
 
 A scientist named John has proposed a theory about the behavior of snails in a certain ecosystem. According to his research, snails in the ecosystem tend to change their shell color to blend in with their surroundings in order to avoid predators.
 
@@ -1562,7 +1538,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+59.
 
 The birds actually fashion their own instruments in order to create these sounds. They use their extremely strong beaks to break off and trim tree branches or shape seedpods to use as drumstick, and then, they begin performing. The palm cockatoo is the only known nonhuman species that both constructs and plays an instrument. Scientists believe that cockatoo’s drumming qualifies as animal musicality, rather than random tapping on trees. Over seven years, they recorded 131 percussion sequences from eighteen wild cockatoos in Kutini-Payamu (Iron Range) National Park in Australia. The scientists measured the average temporal spacing between each tap in a sequence as well as the interval variance within each sequence to learn how consistent and patterned the beats were, in which the more consistent they are with each other, the more likely birds really produce sounds on purpose.
 
@@ -1586,7 +1562,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+60.
 
 ![Graph for this question. Effect of Gratitude Speech on Fundraising Productivity Week 1 [30,30] Week 2 [80,42]|260](tests/images/bank-rw-mads-command-of-evidence/fig-542.svg)
 
@@ -1612,7 +1588,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+61.
 
 Judith Wright’s ‘Australia 1970’ passionately implores Australia’s ‘wild country’ to resist humanity’s attempts to tame it. If the countryside is going to ‘die,’ it should die fighting to the bitter end like a ferocious animal. The poem fiercely denounces humankind’s destruction of the environment and argues that people are ultimately harming themselves by refusing to respect the natural world—however inhospitable it may be. The speaker of ‘Australia 1970’ begins the poem by addressing the ‘wild country’ of Australia directly. This apostrophe turns Australia into a living character in the poem—one that the speaker desperately wants to fight back against its human oppressors.
 
@@ -1636,7 +1612,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+62.
 
 A team of researchers at Yale University, led by Amelia Sachs, hypothesized that plants exposed to classical music will exhibit enhanced growth compared to plants exposed to harsher music genres like heavy metal or no music at all. To test this hypothesis, an experiment was set up with three groups of bean plants: one group was exposed to classical music, another to heavy metal music, and the third group was kept in silence. The plants will be grown under controlled conditions with the same amount of light, water, and nutrients. Music will be played for specific durations at a consistent volume each day for the two musical groups, while the control group will be maintained in a quiet environment.
 
@@ -1660,7 +1636,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
+63.
 
 ‘Forest Whispers,’ crafted in 1900 by renowned author Colette, is a novel originally written in French. The story is delicately narrated by a young girl, who lives in a charming village. She unveils her essence and innermost thoughts by sharing a deeply ingrained, sincere connection with the lives of forests surrounding her home, a sentiment powerfully conveyed in her statement: ______
 
@@ -1684,7 +1660,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
+64.
 
 Minimum and Maximum Depths of Stony Coral Species in Caribbean and Indo-Pacific Waters
 | Species | Minimum depth (meters) | Maximum depth (meters) |
@@ -1716,7 +1692,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
+65.
 
 While the beneficial applications of nanoparticles in medicine are widely acknowledged, there has been ongoing debate among chemists regarding the potential toxicity of these particles to human cells. Some researchers argue that certain nanoparticles can be safely integrated into medical treatments, while others warn of the risks associated with their reactivity and potential for cellular damage. Dr. Laura Schmidt and her team have recently published a study that investigates the interaction between silver nanoparticles and human epithelial cells. Based on their findings, Schmidt and her team advocate that, under controlled conditions, silver nanoparticles can be non-toxic and beneficial for therapeutic use.
 
@@ -1740,7 +1716,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-67.
+66.
 
 In a study examining the effects of urban light pollution on nocturnal insect behavior, entomologist Dr. Laura Zhang and her research team hypothesize that increased exposure to artificial light at night (ALAN) in urban environments disrupts the natural activity patterns of the common hawk moth (Sphingidae sphinx). To test this, they set up two environments: one with high levels of ALAN mimicking urban conditions, and the other with minimal light exposure, resembling natural night conditions. They observe the feeding and mating behaviors of Sphingidae sphinx in both settings. Preliminary results indicate that in the high-ALAN environment, the moths exhibit altered activity patterns, suggesting that light pollution significantly impacts their natural behaviors.
 
@@ -1764,31 +1740,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-68.
-
-Neurobiologists Laura Cuaya, Raúl Hernández-Pérez, and colleagues investigated the language detection abilities of eighteen dogs raised in similar settings. The researchers monitored the brain activity of Maya (a golden retriever), Alma (a mixed breed), and other dogs while the animals listened to three recordings: one of The Little Prince being read in Spanish, the second in Hungarian, and a third made up of short, randomly selected fragments of the first two, scrambled so that they didn’t resemble human speech. Each dog was familiar with either Spanish or Hungarian, but not both. The team concluded that the amount of previous language exposure a dog has received may influence its ability to distinguish familiar languages from unfamiliar ones.
-
-Which finding from the study, if true, would most directly support the team’s conclusion?
-
-A. Although the dogs’ general hearing sensitivity declined with age, dogs of all ages showed more brain activity in response to hearing the language they were accustomed to than in response to hearing the other language.
-
-B. The difference between the pattern of brain activity a dog showed when hearing the language it was accustomed to and the pattern of brain activity it showed when hearing the language it was not accustomed to was greatest among older dogs.
-
-C. Dogs showed a different pattern of brain activity when hearing the language they were accustomed to than when hearing the scrambled recording, and the difference in brain activity increased with the age of the dog scanned.
-
-D. The similarity between the pattern of brain activity a dog showed in response to hearing the scrambled recording and the pattern of brain activity it showed in response to hearing the language it was not accustomed to was greatest among older dogs.
-
-Answer: B
-
-Domain: Information and Ideas
-
-Skill: Command of Evidence
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-69.
+67.
 
 A creole language is an amalgam of a lexifier, or primary contributor of grammar and vocabulary, with one or more substrates, or secondary contributors. English-lexifying creoles in the Caribbean, such as Vincentian Creole, rely on West African substrates, while Hawaiian Pidgin relies on ‘Olelo Hawaii, the Polynesian language of the Native Hawaiian people, with further contributions from Okinawan and other East Asian languages, Portuguese, and Spanish. This is a heterogeneous history, even for a creole language. Moreover, numerous similarities are found among the East Asian substrates, as well as between Portuguese and Spanish. Thus, it can be challenging to credit certain words or features of grammar or pronunciation to any one substrate.
 
@@ -1812,7 +1764,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-70.
+68.
 
 Monthly Temperatures and Wing Centroid Sizes of Fruit Fly Specimens
 | Month | Average high (°F) | Average low (°F) | Average male wing centroid size (mm) | Average female wing centroid size (mm) |
@@ -1844,7 +1796,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-71.
+69.
 
 Studies of the Effects of Tilling vs. No Tilling on Crop Yields
 | Authors | Location | Crop | Crop yield with tilling (kilograms per hectare) | Crop yield with no tilling (kilograms per hectare) |
@@ -1876,7 +1828,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
+70.
 
 ![Graph for this question. Fish Population in a Taiwanese Tide Pool, January 2001 to October 2001 Indo-Pacific sergeant [1,2,2.5,3.5,9,14,21,22,25,28] streaky rockskipper [4,3.5,3,2.5,2,1.5,1,1,1.5,2] barred flagtail [15,13,11,10,9.5,8.5,8,10,13,16]|260](tests/images/bank-rw-mads-command-of-evidence/fig-617.svg)
 
@@ -1902,7 +1854,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-73.
+71.
 
 Veronica L. Bura, Akito Y. Kawahara, and Jayne E. Yack investigated the evolution and function of sound production in silk moth and hawk moth caterpillars. They found that during harmless simulated attacks on isolated caterpillars, 33% of the tested species produced sound, which ranged from clicks in Maduca pellenia to whistles in Rhodinia fugax. Although some insects use sound to communicate with members of the same species, the researchers claim that the caterpillar sounds recorded in their study are directed primarily at predators.
 
@@ -1926,7 +1878,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+72.
 
 Pulitzer Prize-winning writer Héctor Tobar has built a multifaceted career as both a journalist and an author of short stories and novels. In an essay about Tobar’s work, a student claims that Tobar blends his areas of expertise by applying journalism techniques to his creation of works of fiction.
 
@@ -1950,7 +1902,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
+73.
 
 In the 1970s, a roughly 60,000-year-old piece of hyena bone marked with nine notches was discovered at a site in western France once inhabited by Neanderthals. Although many believe that only modern humans developed systems for notating numbers, one archaeologist asserts that this artifact may be a sign that Neanderthals also recorded numerical information. The notches on the bone are unevenly spaced but approximately parallel, and microscopic analysis reveals that they were made with a single stone tool; according to the archaeologist, this suggests <u>that the notches were all made at one time by one individual as a means of counting something.</u>
 
@@ -1974,7 +1926,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+74.
 
 ![Graph for this question. Amount of Additional Electricity Wind Turbines Could Generate When Winds Were Stronger Than Forecast West, Midwest: 150, 180|260](tests/images/bank-rw-mads-command-of-evidence/fig-634.svg)
 
@@ -2000,7 +1952,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+75.
 
 ![Graph for this question. Area of Three Glaciers In the 2016 Swiss Glacier Inventory Gorner, Fiescher, Unteraar: 41, 30, 22|260](tests/images/bank-rw-mads-command-of-evidence/fig-637.svg)
 
@@ -2026,7 +1978,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+76.
 
 Astronomers found a large body orbiting close to the star Upsilon Andromedae. The standard theory of planet formation holds that no planet that large could be formed so close to a star, leading to the suggestion that the body is a companion star. A subsequent discovery puts that suggestion in doubt: two other large bodies were found orbiting close to Upsilon Andromedae, and the standard theory of companion stars allows for at most one companion star.
 
@@ -2050,7 +2002,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+77.
 
 ![Graph for this question. Home Heating Needs Met with Subsurface Thermal Pollution Current surface temperature [81,5,14] Maximum plausible surface temperature [14,8,78]|260](tests/images/bank-rw-mads-command-of-evidence/fig-645.svg)
 
@@ -2076,7 +2028,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+78.
 
 Elaine Ostrander led an international collaboration with geneticist M. V. Vukotić and other researchers to study the evolutionary history of body size variation in dogs, including very small breeds such as miniature schnauzers. The researchers determined that among dogs, there are many different variations of the gene that regulates the production of IGF-1 (insulin growth factor 1), a hormone that promotes growth. After reviewing the study, a student concludes that these variations must account for the observed variance in body size among dog breeds.
 
@@ -2100,7 +2052,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+79.
 
 A student in a political science course is writing a paper on Aristotle’s The Politics, in which Aristotle offers his opinion on political instability and gives advice on how constitutions can be preserved. Aristotle observes that different forms of government can fail in different ways—for example, oligarchies might grant power to military leaders during wartime who refuse to relinquish that power during peacetime—using some methods of preserving order apply across all forms of government. The student claims that in particular Aristotle asserts that in a healthy state obedience to law must be as close to absolute as possible and that even minor infractions should not be ignored.
 
@@ -2124,7 +2076,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+80.
 
 | Species | Common name | Broken-wing display | Incubation duration (days) | Parental incubators | Broods per year |
 | --- | --- | --- | --- | --- | --- |
@@ -2155,7 +2107,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+81.
 
 Certain fuel additives contain a harmful substance known as Toxicosinensis, which, when mixed with wastewater, can be discharged into water bodies and soil. In 2015, environmental scientist Jackson and his team made a significant discovery when they found concentrated levels of the hazardous substance Toxicosinensis within an invertebrate zebra scallops. Nonetheless, in a recent alternative idea, environmental protection laws mandate that fuel additive manufacturers conduct compliance testing using specific vertebrate animals, such as rainbow trout, to artificially introduce and monitor the presence of harmful substances. This regulatory testing is not only costly but also involves intrusive methods that disrupt the natural order rather than observing naturally occurring enrichment. Therefore, a potential future approach could involve using zebra scallops as an alternative to rainbow trout for conducting these compliance tests.
 
@@ -2179,7 +2131,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+82.
 
 Days per Winter That Lakes Have Surface Ice
 | Lake | Latitude (degree) | 1980-81 | 1985-86 | 1990-91 | 1995-96 | 2000-01 | 2005-06 |
@@ -2210,7 +2162,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-85.
+83.
 
 Emily Dickinson included the poem “I have a Bird in Spring” in an 1854 letter to her beloved Sue Gilbert, a friend to whom she’d developed a passionate attachment. For this speaker, enduring a separation means leaning on faith, trying to trust that what you love will someday come back to you.
 
@@ -2234,7 +2186,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-86.
+84.
 
 ![Graph for this question. Cost per Genome Decoded Actual cost [100000000,95000000,70000000,50000000,30000000,20000000,10000000,5000000,1000000,300000,50000,20000,10000,6000] Moore’s Law [100000000,70000000,50000000,35000000,25000000,17000000,12000000,8500000,6000000,4200000,3000000,2100000,1500000,1000000]|260](tests/images/bank-rw-mads-command-of-evidence/fig-728.svg)
 
@@ -2260,7 +2212,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+85.
 
 In the week before a local election, a news company polled registered voters in the area to ask them which candidate they planned to vote for. Voters from a representative sample of genders, ages, races, and political affiliations were polled, and 53% of them said they would vote for incumbent Jana Reyes for mayor over any other candidate. Based on the poll results, the news company concluded that Reyes would win the mayoral race.
 
@@ -2284,7 +2236,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+86.
 
 Pioneering research by Dr. Thomas Grubb Jr. in the early 1970s showed that tube-nosed seabirds use their powerful sense of smell, or olfaction, to find food effectively, even when heavy fog obscures their vision. Two decades later, Dr. Gabrielle Nevitt and colleagues found that certain species of tube-nosed seabirds are attracted to dimethyl sulfide (DMS), a natural scented sulfur compound. DMS comes from marine algae, which produce a related chemical called DMSP inside their cells. When those cells are damaged—for example, when algae die, or when marine grazers like krill eat it—DMSP breaks down, producing DMS. The smell of DMS alerts seabirds that food is nearby—not the algae, but the krill that are consuming the algae. Dr. Nevitt and Matthew Savoca hypothesized that these seabirds were being tricked into consuming marine plastic debris because of the way it smelled.
 
@@ -2308,7 +2260,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+87.
 
 Water flowing around an obstruction creates vortices (patterns of swirls) of varying size; by detecting the vortices, fish can determine the size and position of the obstruction. Testing by Yuzo R. Yanagisuru, Otar Akanyeti, and James C. Liao using models of three head shapes – narrow (low ratio of width to length), intermediate, and wide heads found that intermediate-headed fish would be better able than narrow-headed fish to distinguish between vortices and general turbulence in the water. A second research team has therefore hypothesized that in low-visibility conditions, intermediate-headed fish will be more likely than narrow-headed fish to detect obstructions that create large vortices.
 
@@ -2332,7 +2284,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+88.
 
 Over time, marine mollusks called nautilids continually add segments to their shells, and the chemical composition of each segment is influenced by the available materials in the surrounding water when the segment forms. Paleontologist Amane Tajika and colleagues analyzed the septa (the walls between shell chambers) of one male (samples labeled “M”) and one female (samples labeled “F”) nautilid, finding that sample F02 had the same concentration of oxygen-18 as did water approximately 140 meters deep and that the oxygen-18 concentration in sample M23 matched that of water at approximately 385 meters deep. Tajika et al. concluded that sample F02 formed at a higher point in the water column than did M23.
 
@@ -2356,7 +2308,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+89.
 
 Many artists associated with hyperpop, a movement in electronic music that emerged in the 2010s, conform to the model perfected by the American duo 100 gecs: bold synthesizer arrangements, propulsive beats, and electronically manipulated vocals. Yet the movement is hardly uniform: Japanese-British recording artist Rina Sawayama incorporates pop melodies into the hyperpop sound, for example. Such stylistic diversity is encouraged in part by the music-streaming app Spotify, whose curated playlist of hyperpop songs balances cohesion with variety.
 
@@ -2380,7 +2332,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+90.
 
 Neurobiologists Laura Cuaya, Raúl Hernández-Pérez, and colleagues investigated the language detection abilities of eighteen dogs. The researchers monitored the brain activity of Kun-kun (a border collie), Bingo (a mixed breed), and other dogs while the animals listened to three recordings: one of The Little Prince being read in Spanish, the second in Hungarian, and a third made up of short, randomly selected fragments of the first two, scrambled so that they didn’t resemble human speech. Each dog was familiar with either Spanish or Hungarian, but not both. The team concluded that the difference in dog’s anatomical features may affect their ability to distinguish speech from nonspeech.
 
@@ -2404,7 +2356,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+91.
 
 Minimum and Maximum Depths of Stony Coral Species in Caribbean and Indo-Pacific Waters
 | Species | Minimum depth (meters) | Maximum depth (meters) |
@@ -2436,7 +2388,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+92.
 
 Located in the Indian Ocean, off the coast of southeastern Africa, Madagascar is the world's fourth-largest island. <u>Hosting an unusually large number of species in a relatively tiny area, Madagascar features exceptional biodiversity.</u> This unusual variety is made possible in part by the island's geographic features. Covering less than 0.5 percent of the world's landmass, the island contains rainforests, mountains, and plains.
 
@@ -2460,7 +2412,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
+93.
 
 ![Graph for this question. Effect of Three-in-One Policy Lifting on Formerly Restricted Road in Jakarta; Effect of Three-in-One Policy Lifting on Unrestricted Alternate Road in Jakarta|260](tests/images/bank-rw-mads-command-of-evidence/fig-813.svg)
 
@@ -2486,7 +2438,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-96.
+94.
 
 The Three Musketeers is the story of d'Artagnan, a young man from Gascony who dreams of becoming a musketeer (a soldier who carries a rifle). At the beginning of the novel, he sets off from his hometown and makes his way to Paris where he plans to introduce himself to M. de Tréville, the king's right-hand man and the leader of the musketeers. This passage comes from a conversation between d'Artagnan and his father. However, before d'Artagnan departs, his father gives him this advice to compete often. As d'Artagnan leaves his hometown, his father's advice never leaves his mind; he constantly acts as though he is looking for a competition.
 
@@ -2510,7 +2462,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+95.
 
 Renouncement, by Alice Meynell, is a Petrarchan sonnet that explores the agony of forbidden or unattainable love. Although the speaker spends all day fighting off thoughts of the person she loves, her desires rise to the surface and never end. The speaker makes this confession in these poem's two lines: ______
 
@@ -2534,7 +2486,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+96.
 
 Dinosaurs, with the exception of the ancestors of birds, disappeared during a mass extinction 65 million years ago when an asteroid struck the Earth. Because a high metabolic rate has generally been suggested as one of the key advantages when it comes to surviving mass extinctions, some genetic palaeontologists have proposed that birds survived while non-avian dinosaurs did not because of the birds' increased metabolic capacity.
 
@@ -2558,7 +2510,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+97.
 
 It's often claimed that classical music can enhance concentration in children. In a study, Researcher Emily Grant and her team played Baroque-era classical music for a group of children during their study sessions and observed a group with no music. They also evaluated the children's performance on concentration tasks, as improved task performance is a common indicator of better concentration. They claim that classical music improved the children's concentration.
 
@@ -2582,7 +2534,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+98.
 
 By using machine learning and state-of-the-art supernova nucleosynthesis, a team has found the majority of observed second-generation stars in the universe were enriched by multiple supernovae. Nuclear astrophysics research has shown elements including and heavier than carbon in the universe are produced in stars. But the first stars, stars born soon after the Big Bang, did not contain such heavy elements, which astronomers call 'metals.' The next generation of stars contained only a small amount of heavy elements produced by the first stars. To understand the universe in its infancy, it requires researchers to study these metal-poor stars. They used artificial intelligence to analyze elemental abundances in more than 450 extremely metal-poor stars observed to date. They finally found that 68% of the observed extremely metal-poor stars have a chemical fingerprint consistent with enrichment by multiple previous supernovae.
 
@@ -2606,7 +2558,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
+99.
 
 Ever since the first expeditions to Antarctica, the persistence of life in this inhospitable environment has remained a mystery. Antarctica is an icy place today, but the ice extended even further during past ice ages. The question of how and where life survived on land in the icy continent, through the ages, has long puzzled biologists. They argue that life forms including invertebrates, vertebrates and plants persisted by retreating to numerous ice-free areas, called nunataks, that were not buried by advancing glaciers. The nunatak refuge hypothesis is that life retreated during ice ages to ice-free refuges on mountain tops (nunataks) and moraines, across the continent.
 
@@ -2630,7 +2582,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-102.
+100.
 
 ![Graph for this question. Global Surface Temperature Anomaly and Solar Intensity, 1978–2007|260](tests/images/bank-rw-mads-command-of-evidence/fig-841.svg)
 
@@ -2656,7 +2608,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-103.
+101.
 
 Numbers of the 23 Non-native Tree Species Reported and the Insect and Fungus Threats to Them
 | Country | Trees | Fungi | Insect |
@@ -2687,7 +2639,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+102.
 
 Life Among the Paiutes: Their Wrongs and Claims is a book that was written by Sarah Winnemucca in 1883. In the beginning of the story, she depicts the history of the Paiute people during their first forty years and how she is shifting the focus of the narrative, as when she writes: ______
 
@@ -2711,7 +2663,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+103.
 
 ![Graph for this question. FEDERAL AGRICULTURAL SUBSIDIES IN THE UNITED STATES Conservation [2,2,2,2,2,2,2,2,2,2,2,2,2,2,2] Commodity [11,19,20,19,10,15,12,15,12,10,12,10,9,8,8] Crop Insurance [0,0,0,0,0,0,0,4,3,2,4,4,4,4,4] Disaster [0,1,1,1,1,1,1,3,0,0,0,0,0,0,0]|260](tests/images/bank-rw-mads-command-of-evidence/fig-893.svg)
 
@@ -2737,7 +2689,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+104.
 
 Some people with hereditary hyperosmia – a rare, heightened ability to detect and discern scents – can realize the strange smell, the unique chemical patterns produced as waste products of abnormal metabolism, which could be an early warning sign in detecting some diseases. Joy Milne, a former nurse with this ability, teamed up with Drupad Trivedi and found that patients with Parkinson’s disease exhibit seemingly unrelated signs, including changes in skin health, constipation, and rapid eye movement (REM) sleep behavior disorder (RBD). They hypothesized that the combination of REM and RBD affects the nutrient exchange process, directly resulting in a distinctive smell of Parkinson’s disease patients.
 
@@ -2761,7 +2713,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+105.
 
 The speaker of Elizabeth Bishop’s ‘Filling Station’ describes a seemingly derelict gas station and the dirty, ‘greasy’ family running it. Though first struck only by the station’s thick layer of grime, the speaker soon begins to notice homey, decorative details that suggest that the family lives there and that ‘Somebody’ is taking tender care of things. This realization, in turn, pushes the speaker to reflect that love exists in even the most ordinary, uninspiring places.
 
@@ -2785,7 +2737,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+106.
 
 In the rise of the violent behaviors in the high school students, a team led by Doctor Harlem Bush and sociologist Karen Claire studied the interaction between inside and outside factors which may negatively affect the children’s behaviors. A survey was recently given to all high school students in Sydney Grammar School to measure the effect of environmental factors on attitudes and behavior, and the results indicated that students who play a minimum of two hours per day of violent video games are more likely to engage in violent behavior in school and at home. According to the result, the researchers concluded that playing violent games encourages violence among teens.
 
@@ -2809,7 +2761,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+107.
 
 Soil thawing in Alaska has been accelerating in response to climate warming, potentially enabling increased carbon dioxide (CO₂) absorption through greater productivity of arctic bramble (Rubus arcticus) plants and other vegetation, but also potentially enabling increased CO₂ output through greater heterotrophic respiration (CO₂ generation by the activity of soil microorganisms). Hydrologist Yonghong Yi and her colleagues developed a model incorporating numerous inputs, years of soil temperature and snow cover data among them, to evaluate the effects of warming on the CO₂ balance in Alaska, concluding that net CO₂ is likely to increase if warming hastens spring snow melt.
 
@@ -2833,7 +2785,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+108.
 
 Nicolas Dussex and colleagues relied on historical DNA (hDNA)-genomic data incidentally preserved in specimens housed in natural history collections-to investigate the evolutionary trajectory of the kakapo parrot (Strigops habroptilus). Although this approach offers unique benefits, such as the ability to ascertain the biogeographical origins of organisms, it remains a relatively underutilized resource because hDNA is often to some extent degraded, a situation not easily remediable under current methodological paradigms and with extant DNA extraction and analysis technologies.
 
@@ -2857,7 +2809,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+109.
 
 Scholars cite Mr. President, the 1946 novel by Guatemalan author Miguel Ángel Asturias, as a foundational text of magical realism, the Latin American style of fiction in which antirealistic plot devices—often borrowed from the spiritual and narrative traditions of Indigenous and colonial societies in the Americas—are deployed in an otherwise realistic mode of representation typical of the modern novel. This style has exerted a decisive influence on authors around the world, including Olga Tokarczuk, <u>whose 1996 novel Primeval and Other Times resembles classic magical realist novels in its juxtaposition of literary realism with folklore—namely, that of Poland.</u>
 
@@ -2881,7 +2833,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+110.
 
 Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism Salpingoeca rosetta, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies of how S. rosetta responds when exposed to another type of single-celled organism, bacteria, including Tristan Barbeyron's work with Zobellia galactonovorans bacteria and Jongsik Chun's work with Algoriphagus mannitolivorans bacteria. Alegado and colleagues concluded that both Z. galactonovorans and A. mannitolivorans might have played a role in the development of multicellular organisms.
 
@@ -2905,7 +2857,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+111.
 
 "A Brave and Startling Truth" is a 1995 poem by Maya Angelou. In the poem, Angelou asserts that humanity must realize its full potential, writing, ______
 
@@ -2929,7 +2881,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+112.
 
 A psychologist named Dr. Jane conducted a study on the impact of social media on people's moods. She found that people who spend more time on social media have a higher likelihood of experiencing negative emotions like anxiety and depression compared to those who spend less time on social media. To support her findings, Dr. Jane conducted a survey of 1000 individuals, asking them about their daily social media usage and their current mood. The results showed that the more time individuals spent on social media, the more likely they were to report feeling sad or anxious.
 
@@ -2953,7 +2905,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+113.
 
 At the 2007 American Geophysical Union's meeting in Acapulco, Mexico, some two dozen scientists presented multiple studies arguing that a comet or asteroid exploded above or on the northern ice cap almost 13,000 years ago-showering debris across the North American continent and causing temperatures to plunge for the next millennium in an epoch known as the Younger Dryas. The team argues that its idea explains multiple observations: not only the climate cooling and the disappearance of the Clovis hunters, but also the near-simultaneous extinction of the continent's large animals. The new evidence comes in the form of geochemical analysis of sedimentary layers at 25 archaeological sites across North America- 9 of them Clovis. Certain features of the layers, say the team, suggest that they contain debris formed by an extraterrestrial impact. These include spherules of glass and carbon, and amounts of the element iridium said to be too high to have originated on Earth. In addition, the rocks contain black layers of carbonized material, which the team says are the remains of wildfires that swept across the continent after the impact.
 
@@ -2977,7 +2929,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+114.
 
 Solar Jobs by Sector, 2010-2014
 | Sector | 2010 | 2012 | 2014 | % change 2010–2014 |
@@ -3015,7 +2967,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+115.
 
 ![Graph for this question. Results of Treatment to Control Browning of Empire Apples untreated [50,8] 1-MCP [47,52]|260](tests/images/bank-rw-mads-command-of-evidence/fig-968.svg)
 
@@ -3041,7 +2993,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+116.
 
 ![Graph for this question. Percentage of Office-Based Physicians with Electronic Health Record Systems, 2001-2013|260](tests/images/bank-rw-mads-command-of-evidence/fig-969.svg)
 
@@ -3067,7 +3019,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+117.
 
 ![Graph for this question. Fish Population in a Taiwanese Tide Pool, January 2001 to October 2001 Indo-Pacific sergeant [1,3.5,20.5,27.5] streaky rockskipper [4,2,1,2] barred flagtail [15,10,7.5,15.5]|260](tests/images/bank-rw-mads-command-of-evidence/fig-998.svg)
 
@@ -3093,7 +3045,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+118.
 
 Giant Tortoise Populations in the Seychelles
 | 1973-1974 | Area sampled (hectares) | Estimated population density (tortoises per hectare) | Estimated population size (number of tortoises) |
@@ -3132,7 +3084,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-121.
+119.
 
 ‘London’ is among the best known writings by visionary English poet William Blake. The poem describes a walk through London, which is presented as a pained, oppressive, and impoverished city in which all the speaker can find is misery. It places particular emphasis on the sounds of London, with cries coming from men, women, and children throughout the poem. Most of all, the speaker also imagines the sound plaguing what the speaker calls __________ - a surreal imagined a vehicle that bears bipolar emotions.
 
@@ -3156,7 +3108,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-122.
+120.
 
 Search engines make it easy for us to keep up with current issues, but the information we find may not be as objective as it appears. Many of them collect data from users, such as their locations and search histories they use what they gather to filter search result. Especially in politics. Psychologist Robert Epstein has shown how filtered results can lead to political biases. In an experiment conducted before the 2014 general election in India, Epstein created a fake search engine and asked 2,000 undecided voters to use it to research candidates running for the office of prime minister. Voters were divided into three groups, and each group was presented with results favoring a different major-party candidate.
 
@@ -3180,7 +3132,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-123.
+121.
 
 NATIONAL SPENDING ON INFRASTRUCTURE BY COUNTRY
 |  | US | Germany | Canada | Japan |
@@ -3216,7 +3168,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-124.
+122.
 
 ![Graph for this question. Altitudes for Historic Jumps 1960–2014|320](tests/images/bank-rw-mads-command-of-evidence/fig-1057.svg)
 
@@ -3242,7 +3194,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-125.
+123.
 
 For centuries, the ancient and captivating profession of pearl diving has persisted, with skilled divers venturing deep into the ocean's embrace to carefully extract pearls straight from the shells of mollusks resting on the seabed. This daring and treacherous occupation exposes these courageous individuals to a myriad of dangers, including the ever-present risk of drowning, the medical perils of air embolism, and the lurking threat of predatory shark attacks. The sociologists conclude that despite these formidable challenges, the continuous demand for genuine, cultured pearls in society necessitates that these valiant divers persist in their perilous endeavors, risking their lives to bring these underwater treasures to the surface.
 
@@ -3266,7 +3218,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-126.
+124.
 
 There are some members of Congress who contend that the development of a space-based missile defense system would predominantly serve the financial interests of military contractors, offering little to no economic advantages to other sectors. However, this viewpoint is shortsighted and overlooks the broader implications of such technological advancements. The creation of a space-based missile defense system, while initially focused on defense applications, holds potential for significant, albeit indirect, benefits to civilian industries. Even in cases where immediate civilian applications are not evident, history has shown that technology developed for government projects, especially those of a sophisticated nature, often trickles down to the private sector. Over time, businesses can discover and leverage these innovations, transforming them into profitable and practical applications that extend far beyond their original military purpose.
 
@@ -3290,7 +3242,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-127.
+125.
 
 ![Graph for this question. Recall in Word List Test (Figures 1–2) HSAM group [0.78,0.72] ordinary memory group [0.68,0.68]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1090.svg)
 
@@ -3316,7 +3268,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-128.
+126.
 
 Effect of Object Orientation and Response Hand on Response Time
 | Object handle orientation | Response hand | Mean response time (milliseconds) |
@@ -3348,7 +3300,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-129.
+127.
 
 A pair of recent studies suggest that although industrialized nations may have benefitted from larger cities, the same is not true for the rapidly urbanizing areas of the developing world. In these parts of the globe, there really might be such a thing as too much urbanization, too quickly. The studies, by Susanne A. Frick and Andrés Rodríguez-Pose of the London School of Economics, take a close look at the actual connection between city size and nationwide economic performance. Their initial study, from last year, examines the relationship between economic development, as measured by GDP per capita, and average metropolitan-area size in 114 countries across the world between 1960 and 2010. To ensure robustness, it must control for variables including national population size, physical land area, education levels, economic openness, and other factors.
 
@@ -3372,7 +3324,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-130.
+128.
 
 The 1869 Woman Suffrage Convention, held in Washington, D.C., marked the formation of the National Woman Suffrage Association (NWSA), led by Susan B. Anthony and Elizabeth Cady Stanton. At the convention, Stanton contended that the women's suffrage movement had become so dire that even men had begun to lament the problems they had created.
 
@@ -3396,7 +3348,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-131.
+129.
 
 Orientation of Paired Leaves in Grapevines and Related Species
 | Species | Total leaf pairs examined | Pairs with opposite side orientation | Pairs with same-side orientation | Ratio of opposite side orientations to same side orientations (n to 1) |
@@ -3428,7 +3380,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-132.
+130.
 
 ![Graph for this question. History of Experimental Estimates of the Speed of Light Experimental estimates [2.998,2.999,2.9995,2.998,2.9979,2.9979,2.9979,2.9979]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1131.svg)
 
@@ -3454,7 +3406,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-133.
+131.
 
 “What Kind of Times Are These” by Adrienne Rich responds to the 1939 poem “To Those Who Follow in Our Wake” by Berthold Brecht, who relays his fear that writing about nature and beauty – the things that normally move poets – was irresponsible in a time of great suffering. Writing under the Nazi regime, Brecht felt that poets had a duty to speak out against this violence, not hide away in poems about nature. Lamenting the state of the world, he wrote, “__________.”
 
@@ -3478,7 +3430,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-134.
+132.
 
 Considered one of the most significant examples of Romantic poetry, “I Wandered Lonely as a Cloud” explores the relationship between nature and humanity. In doing so, it makes two key points. Firstly, it argues that humanity is not separate from nature, but rather part of it. And secondly, it suggests that the natural world – and a strong bond with it – is essential to human happiness. In this poem, daffodils, bright yellow flowers that herald the beginning of spring in Britain, are the central focus of the poem.
 
@@ -3502,7 +3454,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-135.
+133.
 
 ![Graph for this question. Insect Rate of Capture at Different Concentrations of N. rafflesiana Fluid ants [100,100,100,100,100,90,50,20,10] flies [100,100,100,100,70,60,0,0,0]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1136.svg)
 
@@ -3528,7 +3480,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-136.
+134.
 
 A team of researchers at the Massachusetts Institute of Technology (MIT) conducted a study to explore the impact of different types of urban environments on the mental well-being of individuals. The hypothesis is that people living in urban areas with more green spaces (parks, gardens, tree-lined streets) experience lower levels of stress and better overall mental health compared to those living in densely built-up areas with minimal green spaces. To test this, they collected data from three different urban settings: a green urban area with abundant parks and gardens, a typical urban area with a mix of buildings and some greenery, and a highly urbanized area with very little green space. Participants from each area were surveyed to assess their stress levels, quality of life, and overall mental health.
 
@@ -3552,7 +3504,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-137.
+135.
 
 Rafael Núñez and colleagues studied how members of the Yupno, an Indigenous group in Papua New Guinea, conceptualize time. The researchers recorded Yupno speakers explaining certain temporal words and phrases, such as kalip bishop, a past-oriented expression that translates to 'past times,' and coded each speaker's manual gestures. Previous research has found a tendency in many cultures to make temporal distinctions using spatial concepts and gestures, particularly along egocentric axes (i.e., relative to the orientation of the speaker): for instance, Spanish speakers often refer to the left/right axis to describe events in time. In an anthropology paper, a student claims that the tendency toward ego-based conceptualizations of time is universal.
 
@@ -3576,7 +3528,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-138.
+136.
 
 “The Rock and the Sea” is an 1893 poem by Charlotte Perkins Gilman. In the poem, a rock is portrayed as intending to confront and restrain the sea: ______
 
@@ -3600,7 +3552,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-139.
+137.
 
 Comfort Ratings and Temperature-Adjustment Preferences from One Survey
 | Participant | Comfort rating | Temperature preference |
@@ -3631,7 +3583,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-140.
+138.
 
 ![Graph for this question. Participants’ Responses to Three Review Conditions no anger (control) [6.8,2.2] high anger [6.0,1.9] low anger [6.9,2.1]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1182.svg)
 
@@ -3657,7 +3609,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-141.
+139.
 
 The Elk City landfill sites have reached their capacity, leading Elk City to incur significant expenses in outsourcing its waste disposal to Caribou City. In response to this financial strain, the Mayor of Elk City has put forth a proposal to fund this garbage relocation by implementing a tax on manufacturing enterprises within Elk City. However, MegaCorp, the most substantial manufacturing business in the vicinity, vehemently objects to this tax, contending that it is unjust since businesses should not be held responsible for addressing a garbage issue primarily caused by homeowners.
 
@@ -3681,7 +3633,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-142.
+140.
 
 Many educators believe that students who engage in extracurricular activities perform better academically due to improved time management and motivation. To investigate this hypothesis, a study was conducted involving 500 high school students. Half of the students were actively encouraged to participate in extracurricular activities such as sports, clubs, or volunteer work, while the other half were not. Both groups' academic performance, time management skills, and motivation levels were monitored over an academic year.
 
@@ -3705,7 +3657,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-143.
+141.
 
 Intermittent fasting (IF), which involves extended periods of not eating, is hypothesized to reduce overall caloric intake and aid in weight loss. On the other hand, the consumption of processed foods, which are often calorie-dense and nutritionally poor, tends to increase caloric intake, potentially leading to weight gain. Dr. Kline and her team at the Global Nutrition and Health Alliance have been investigating these trends to understand their combined effect on the average caloric intake of the population to lose weight, in which if net calories intake is lower than calories people burn in their daily activities, they can lose weight. After their survey, the researchers claimed that although 60% of people in their survey adopted intermittent fasting, the overall weight is likely to increase.
 
@@ -3729,7 +3681,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-144.
+142.
 
 There is a hypothesis that workplace productivity is not merely a factor of individual skill or motivation, but is also significantly influenced by the physical environment where one works. This hypothesis is underpinned by the idea that workers are more productive in spaces where they feel comfortable and familiar. The research conducted by Jordan and his team at the Institute for Workplace Innovation suggests that the physical setting of a person's work environment, such as lighting, noise level, and even desk arrangement, can impact their efficiency and output quality.
 
@@ -3753,7 +3705,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-145.
+143.
 
 Some members of Congress argue that the establishment of a space-based missile defense system will primarily yield economic advantages for military contractors. However, this assertion does not align with the full scope of potential benefits. While a space-based missile defense system may not immediately offer civilian businesses direct applications, it is important to note that such an initiative could indirectly benefit these businesses in the long run. The proponents pointed out that this is useful because civilian enterprises may harness and adapt the advanced technologies developed by the government for profitable purposes in the future.
 
@@ -3777,7 +3729,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-146.
+144.
 
 Neurobiologists Laura Cuaya, Raúl Hernández-Pérez, and colleagues investigated the language detection abilities of eighteen dogs raised in similar settings. The researchers monitored the brain activity of Grog (a border collie), Alma (a mixed breed), and other dogs while the animals listened to three recordings one of The Little Prince being read in Spanish, the second in Hungarian, and a third made up of randomly selected fragments of the first two, scrambled so that they didn't resemble human speech. Each dog was familiar with either Spanish or Hungarian, but not both. The team concluded that the amount of previous language exposure a dog has received may influence its ability to distinguish human languages and non-human language.
 
@@ -3801,7 +3753,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-147.
+145.
 
 To measure whether countries in free trade agreements (FTAs)—agreements among nations to reduce tariffs, duties, and other trade barriers—experience changes in total agricultural exports, economist Kayode Ajewole and colleagues calculated average export growth rates for several countries over the five years before and the five years after entering an FTA with the United States. The graph shows the results for three countries in the study. Consulting the graph, a student claims that joining an FTA increases the rate of growth of a country's total agricultural exports.
 
@@ -3825,7 +3777,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-148.
+146.
 
 ![Graph for this question. Purchasing Drivers for Global Customers all respondents [62,57,45,40] respondents willing to pay more for sustainable goods [72,69,58,52]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1266.svg)
 
@@ -3851,7 +3803,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-149.
+147.
 
 In recent years, health-conscious consumers have started paying closer attention to the types of bread they consume. Traditional bread, a staple in many diets, has come under scrutiny for its nutritional content. This scrutiny has led to a rising popularity of ancient grain bread. While both types of bread are made from grain, ancient grain bread often contains a more diverse blend of grains like quinoa, amaranth, millet and teff, which are not typically found in traditional bread. These grains are lauded for their higher protein content and richer array of minerals and vitamins. In a market analysis, it was revealed that consumers who prefer ancient grain bread report better digestive health and higher energy levels. Additionally, the presence of unique grains is often associated with a lower glycemic index, which is an important factor for customers managing blood sugar levels.
 
@@ -3875,7 +3827,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-150.
+148.
 
 During the early 20th century, the Harlem Renaissance was a cultural, social, and artistic explosion centered in Harlem, New York City. This movement was characterized by a flourishing of African-American art, music, literature, and politics. Some cultural historians assert that the Harlem Renaissance was significantly driven by the Great Migration, which saw African Americans moving from the rural South to the urban North.
 
@@ -3899,7 +3851,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-151.
+149.
 
 In this excerpt from the novel Whispers of the City, the author uses vivid imagery to compare the bustling life of the metropolis to the serene existence of the countryside from which the protagonist hails, depicting a juxtaposition:
 
@@ -3923,7 +3875,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-152.
+150.
 
 Dr. Larson, a medical professional associated with The Humankind Medicare, has identified sleep deprivation as a root cause of a multitude of societal problems. These issues span from minor symptoms like increased irritability to more severe consequences such as a noticeable decline in the capacity for making sound judgments. It is Dr. Larson's observation that the prevalence of sleep deprivation is quite widespread in the current population. Consequently, Dr. Larson has put forth a recommendation suggesting a fundamental change in the structure of the traditional workday. The proposed change would introduce a more flexible schedule, allowing individuals to tailor their work hours to better suit their personal sleep needs and habits. By doing so, Dr. Larson affirms that such flexibility could be a pivotal step in addressing the pervasive issue of sleep deprivation and its negative impact on society.
 
@@ -3947,7 +3899,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-153.
+151.
 
 Recently a craze has developed for home juicers, \$300 machines that separate the pulp of fruits and vegetables from the juice they contain. Outrageous claims are being made about the benefits of these devices: Drinking the juice they produce is said to help one lose weight or acquire a clear complexion, to aid in digestion, and even prevent cancer. But there is no indication that juice separated from the pulp of the fruit or vegetable has any properties that it does not have when unseparated. Scientist Harmony Cantor sarcastically stated that if people want carrot juice, eat a carrot.
 
@@ -3971,7 +3923,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-154.
+152.
 
 In the field of architecture, Frank Lloyd Wright is renowned for his philosophy of organic architecture, which emphasizes the harmony between human habitation and the natural world. Wright's designs often integrate elements of the surrounding environment into the structure itself. In a study on architectural history, researchers explore how Wright's designs, while rooted in the principles of organic architecture, occasionally deviate from these principles by incorporating more modern, less naturalistic elements. In a dissertation on 20th-century architecture, a student argues that Wright's later works showcase this blend of organic principles with modernist tendencies.
 
@@ -3995,7 +3947,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-155.
+153.
 
 Critics of peat extraction within this nation have raised concerns about its potential environmental impact, particularly warning that such activities could disrupt the delicate ecological equilibrium of the peat-abundant wetlands. They further contend that this ecological disruption could have a domino effect, leading to the significant risk of polluting the country’s water resources. However, proponents of peat harvesting challenge this viewpoint by citing the longstanding history of peat harvesting in Ireland, a country with centuries of experience in this practice, which has not resulted in contamination of its water supply. This example from Ireland is used as a counterargument to suggest that the fears of ecological harm and water contamination are unfounded. Based on this comparison, the argument concludes that it would be reasonable and safe to proceed with peat harvesting operations, implying that similar negative consequences are unlikely to occur in this country.
 
@@ -4019,7 +3971,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-156.
+154.
 
 "The Love Song of J. Alfred Prufrock" is a poem by T.S. Eliot, written in the early 20th century. In this poem, the protagonist, J. Alfred Prufrock, struggles with feelings of insecurity, indecision, and unfulfilled desire. Eliot uses the character of Prufrock to explore themes of modern existential anxiety, the paralysis of the individual in the face of an overwhelming world, and the passage of time.
 
@@ -4043,7 +3995,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-157.
+155.
 
 In "Question" by May Swenson, a contemporary American poet, the speaker reflects on the nature of life and existence. The poem delves into themes of identity, perception, and the relationship between reality and its interpretation. Swenson uses metaphor to explore deeper philosophical questions about existence and self-awareness, revealing this relationship:
 
@@ -4067,7 +4019,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-158.
+156.
 
 A study by a group of dentists has concluded that regular use of a certain brand of mouthwash is as effective as flossing in preventing gum disease. The mouthwash company has released a television ad suggesting that people who do not like flossing can now rely solely on mouthwash and brushing to maintain good dental health. A leading manufacturer, Cobert Hans, of dental floss brought a lawsuit against the mouthwash company demanding that the advertisement be discontinued on the grounds that it is misleading.
 
@@ -4091,7 +4043,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-159.
+157.
 
 In the speculative novel Reflections in a Digital Mirror, the author explores the concept of identity in a future where virtual reality and social media have blurred the lines between self-perception and digital persona. The protagonist, a social media influencer grappling with the dichotomy of online fame and personal reality, searches for genuine self-expression.
 
@@ -4115,7 +4067,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-160.
+158.
 
 In the imaginative novel Shadows Over Tomorrow, the author delves into themes of technological advancement and its impact on human connection. The story follows the protagonist, an old-world craftsman, as they navigate a society increasingly dominated by virtual interactions and artificial intelligence. The novel underscores the protagonist's struggle to maintain authentic human relationships in a world enthralled by technology, by writing: ______
 
@@ -4139,7 +4091,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-161.
+159.
 
 In a scholarly article examining the influence of modern technology on classical music performances, the author argues that despite efforts to maintain traditional methods, contemporary tools and devices have subtly infiltrated the world of classical music. The author cites examples of how current technological advancements have impacted the way music is taught, performed, and recorded, sometimes even altering the audience's experience.
 
@@ -4163,7 +4115,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-162.
+160.
 
 In the evocative novel From the Old River, the main character, an environmentalist returning to his hometown after decades, reflects on the transformation of the landscape and the river that once was the lifeblood of the community. In his reflection, the author captures the feelings of loss and hope regarding the natural world, writing,
 
@@ -4187,7 +4139,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-163.
+161.
 
 A study by a group of dentists has concluded that regular use of a certain brand of mouthwash is as effective as flossing in preventing gum disease. The mouthwash company has released a television ad suggesting that people who do not like flossing can now rely solely on mouthwash and brushing to maintain good dental health. A leading manufacturer, Cobert Hans, of dental floss brought a lawsuit against the mouthwash company demanding that the advertisement be discontinued on the grounds that it is misleading. However, Martin Todd, a mouthwash company’s representative, defend that its advertisement promotes greater public health.
 
@@ -4211,7 +4163,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-164.
+162.
 
 The reticulated alligator, a species exclusive to the coastal wetlands of North America, is facing a critical survival challenge. These unique habitats are the only natural environment in which these alligators exist. However, the relentless march of urban expansion and industrial development is rapidly encroaching upon these wetlands. Alarmingly, this encroachment is leading to a loss of these habitats at an unsustainable rate of 100,000 acres per year. With the current estimates indicating that only about two million acres of these wetlands remain, the future of the reticulated alligator is in jeopardy. If this trend continues, it is highly likely that the reticulated alligator will become extinct within the next two decades.
 
@@ -4235,7 +4187,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-165.
+163.
 
 In Charlotte Bronté's 1847 novel "Jane Eyre," the titular character grapples with her desire for both autonomy and meaningful connection. Throughout the narrative, Jane navigates the strict social hierarchy of Victorian England, while also asserting her own identity and moral principles. Bronté uses Jane's internal and external conflicts to explore the struggle with human emotion and indicate a level of autonomy in love:
 
@@ -4259,7 +4211,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-166.
+164.
 
 Gastric bypass surgery has demonstrated considerable efficacy in aiding individuals with extreme obesity in their weight loss journey. There are notable instances where patients have experienced dramatic weight reduction, with some losing up to 300 pounds following the surgery. This significant decrease in weight has not only transformed their physical appearance but has also played a crucial role in substantially extending their lifespan, providing a new lease on life. However, despite these remarkable outcomes, the medical community remains cautious. The majority of physicians are hesitant to widely recommend gastric bypass as a standard weight loss treatment. This reluctance is primarily due to the fact that the surgery is often associated with severe health conditions, making it a less favorable option among the broader spectrum of weight loss methods available.
 
@@ -4283,7 +4235,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-167.
+165.
 
 The reticulated alligator, a species exclusive to the coastal wetlands of North America, is facing a critical survival challenge. These unique habitats are the only natural environment in which these alligators exist. However, the relentless march of urban expansion and industrial development is rapidly encroaching upon these wetlands. Alarmingly, this encroachment is leading to a loss of these habitats at an unsustainable rate of 100,000 acres per year. With the current estimates indicating that only about two million acres of these wetlands remain, the future of the reticulated alligator is in jeopardy. If this trend continues, it is highly likely that the reticulated alligator will become extinct within the next two decades.
 
@@ -4307,7 +4259,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-168.
+166.
 
 In the play "A Doll's House" by Henrik Ibsen, the character Nora Helmer undergoes a dramatic transformation. Initially perceived as a frivolous and naive housewife, Nora's character develops in complexity as she confronts the constraints of her marriage and society. <u>Ibsen uses Nora's journey to highlight the theme of self-discovery and the struggle for independence within the confines of 19th-century societal expectations.</u>
 
@@ -4331,7 +4283,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-169.
+167.
 
 Paleontologists, experts in the study of ancient life, have put forward a compelling hypothesis suggesting a direct evolutionary link between contemporary avian species and the family of dinosaurs to which the formidable Tyrannosaurus rex belonged. According to this theory, the present-day birds we see could be the descendants of these ancient, colossal creatures. A key element that would lend considerable weight to this hypothesis is the discovery of physical traits in these dinosaurs that are analogous to avian features, specifically a body covering akin to feathers. The presence of such a feature would bridge a crucial gap in our understanding of the evolutionary lineage from these massive, prehistoric reptiles to today's birds. However, despite ongoing research and excavation efforts, concrete evidence in the form of fossilized remains or imprints that conclusively show these dinosaurs had a feather-like body covering has not yet been unearthed. This absence of direct evidence leaves a significant question in the evolutionary narrative, keeping the connection between T. rex and modern birds intriguing yet still within the realm of scientific conjecture.
 
@@ -4355,7 +4307,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-170.
+168.
 
 A community college is currently grappling with a significant issue of high turnover rates among its computer science faculty. This persistent problem is causing instability and affecting the quality of education within the department. In an effort to address and resolve this issue, the head of the computer science department has taken a proactive step. They have put forth a proposal to the dean, suggesting a strategic solution. The proposal recommends that, starting from the next academic year, the starting salaries for computer science instructors should be raised by 10 percent. This increase in pay is aimed at making the compensation more competitive, thereby attracting and retaining qualified faculty members.
 
@@ -4379,7 +4331,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-171.
+169.
 
 Adam owns a golden retriever named Hans, who exhibits an impressive level of training and intelligence. Hans, the dog, has been trained to understand and respond to a remarkable number of commands - over 150 in total. This extensive range of commands that Hans can follow spans various types of instructions, indicating a high level of comprehension and obedience. Adam, proud of his dog's abilities, often points to Hans' proficiency in following these many commands as compelling evidence supporting his belief that Hans possesses an understanding of the English language. According to Adam, Hans' ability to consistently and accurately react to a wide array of spoken directions is not just a demonstration of memorized responses, but rather an indication of a deeper cognitive processing of the language itself, akin to understanding.
 
@@ -4403,7 +4355,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-172.
+170.
 
 Dr. Hannah Larson's research team is exploring whether the level of creativity displayed in a company's advertising campaigns can forecast its future revenue growth. The team evaluates both the artistic quality of advertisements and the innovative nature of the campaign messaging. For their analysis, they quantify the level of creativity in each campaign and correlate it with the company's revenue growth in the subsequent quarter. A business analyst posits that the creativity of a company’s advertising is not a significant factor in driving its revenue growth.
 
@@ -4427,7 +4379,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-173.
+171.
 
 ElectroTech, a well-established and renowned player in the electronics industry, has recently unveiled its latest smartphone innovation, featuring a cutting-edge camera that offers an impressive 108-megapixel resolution. In the competitive landscape, SmartVision, another key industry competitor, offers a smartphone equipped with a camera that has a 48-megapixel resolution. ElectroTech is positioning its new smartphone to capture a commanding share of the market, banking on the high- resolution camera as a pivotal selling point. They assert that the markedly higher resolution of their camera, compared to that of SmartVision's offering, will be the decisive factor that propels their smartphone to market leadership against SmartVision's less advanced model.
 
@@ -4451,7 +4403,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-174.
+172.
 
 In the late 19th century, the United States experienced a surge in industrial growth, commonly referred to as the Second Industrial Revolution. This period was marked by significant technological advancements and a rapid expansion of the manufacturing industry. Some economic historians argue that this industrial boom was largely fueled by the abundant natural resources available in the U.S., particularly coal and iron ore.
 
@@ -4475,7 +4427,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-175.
+173.
 
 Some experts argue that being raised bilingual enhances cognitive flexibility and executive function, while others believe it might lead to confusion and delayed language proficiency. Dr. Emily Watson and her research team conducted a comprehensive study on children aged 5 to 7, comparing the cognitive performance of children raised bilingual to those raised with only one language. Their study concludes that bilingual children have enhanced cognitive flexibility compared to monolingual children.
 
@@ -4499,7 +4451,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-176.
+174.
 
 Aiming to enhance its profitability, a wholesale fruit distributor has put forward a strategic proposal to modify its shipping method for pineapples. The distributor's plan involves trimming the tops off the pineapples before transportation. This change is designed to optimize space, allowing for a greater quantity of pineapples to be loaded into each standard-size truck. Implementing this approach, the company anticipated that it would be able to boost its profit margins by reducing shipping costs per unit.
 
@@ -4523,7 +4475,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-177.
+175.
 
 In addition to her technical skill and daring feats, American stunt pilot Bessie Coleman was also known for dazzling the crowds that came to watch her air shows in the 1920s with her exuberant personality. During her career, she was careful and purposeful about how she crafted her public persona. An aviation researcher has claimed that Coleman intentionally defied social norms of the time by how she chose to present herself to the public.
 
@@ -4547,7 +4499,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-178.
+176.
 
 The passage discusses a 2015 study by Maël Garaud and colleagues, which found that cerium oxide nanoparticles (CeO2-NPs), used as fuel additives, can accumulate in the bodies of zebra mussels (Dreissena polymorpha). The study suggests that while the bioaccumulation of manufactured nanoparticles might be concerning, D. polymorpha could serve as a valuable proxy for observing bioaccumulation. This proxy role could reduce the need for costly and invasive sampling of vertebrate species such as rainbow trout (Oncorhynchus mykiss), which are commonly used in regulatory compliance testing for bioaccumulation.
 
@@ -4571,7 +4523,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-179.
+177.
 
 ![Graph for this question. Philippines [1,3,3,3] Mexico [2,5,2,3] Sri Lanka [0,0,1,3]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1395.svg)
 
@@ -4597,7 +4549,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-180.
+178.
 
 | Country | 1950 | 2017 | Change in hours | Percent change in hours |
 | --- | --- | --- | --- | --- |
@@ -4628,7 +4580,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-181.
+179.
 
 Callie W. Babbitt, Hema Madaka, and colleagues assembled a database of materials used in consumer electronics by studying products in the lab and by gathering data from similar product studies. They gave each of these studies a rating for level of traceability (with a higher rating for clearer descriptions of procedures) and for category consistency (with a higher rating for using materials categories more closely aligned with the categories in the team's database). Based on these ratings, a second research team concluded that the methodology was better explained in a study by Lee Ching-Hwa and Hsi Chi-Shiung than it was in a study by Oguchi Masahiro and colleagues.
 
@@ -4652,7 +4604,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-182.
+180.
 
 | UV index value | Number of days |
 | --- | --- |
@@ -4683,7 +4635,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-183.
+181.
 
 ![Graph for this question. Bar chart. Y-axis: Average density (hundreds per mL) (0, 10, 20, 30). X-axis: Doses of vaccine (0, 1, 2, 3, 4). Legend: listeria (dark), clostridia (light). Approximate readings in hundreds per mL|260](tests/images/bank-rw-mads-command-of-evidence/fig-1448.svg)
 
@@ -4709,7 +4661,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-184.
+182.
 
 Callie W. Babbitt, Hema Madaka, and colleagues assembled a database of materials used in consumer electronics by studying products in the lab and by gathering data from similar product studies. The team gave each of these studies a rating for level of traceability (with a higher rating for clearer descriptions of procedures) and for category consistency (with a higher rating for using materials categories more closely aligned with the categories in the team’s database). Based on these ratings, a second research team concluded that the methodology was better explained in a study by Lee Ching-Hwa and Hsi Chi-Shiung than it was in a study by Oguchi Masahiro and colleagues.
 
@@ -4733,7 +4685,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-185.
+183.
 
 ![Graph for this question. Line graph (dual axis). Title: PRESCHOOL BLOOD LEAD LEVELS VS. VIOLENT CRIME RATES IN THE U.S. (23-Year Lag). Left Y-axis: Average Preschool Blood Lead (mcg/dL) (0-30). Right Y-axis: Violent Crime Rate per 100,000 (0-750).|260](tests/images/bank-rw-mads-command-of-evidence/fig-1469.svg)
 
@@ -4759,7 +4711,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-186.
+184.
 
 ![Graph for this question. Three bar charts. Title: Chatbot Identification Success Rates from a 2019 Study. Y-axis (each): Percentage of Participants (0-100). X-axis (each): 2-minute mark, 20-minute mark. Legend: Suspicious, Confident of a non-human source.|260](tests/images/bank-rw-mads-command-of-evidence/fig-1470.svg)
 
@@ -4785,7 +4737,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-187.
+185.
 
 ![Graph for this question. Bar chart. Title (as printed): Number of Revenues Streams That Make Up the Incomes of Professional Musicians. Y-axis: Number of respondents (0-1,800). X-axis: Number of ways that m|260](tests/images/bank-rw-mads-command-of-evidence/fig-1472.svg)
 
@@ -4811,7 +4763,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-188.
+186.
 
 Arts and Culture Event Related Spending (average per person per event)
 | Event-related spending | Spending (local attendees) | Spending (nonlocal attendees) | Average spending (all attendees) |
@@ -4847,7 +4799,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-189.
+187.
 
 Ice Cube Neutrino Events Correlated with UHECRs
 | Neutrino event | Cosmic ray energy (millions of ergs) | Location of cosmic ray detector | Potential source |
@@ -4880,7 +4832,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-190.
+188.
 
 Public Support for Incumbent Party Candidate, 1992–2008
 | Election year | Debate period | Percent of public support Pre-debate | Post-debate | Change in public support after debate period | Overall change |
@@ -4924,7 +4876,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-191.
+189.
 
 ![Graph for this question. Two bar charts. Figure 1: Elk Island National Park Ponds Recolonized by Beavers, ponds in Group 1. Y-axis: Total area of open water (hectares) (0-200). X-axis: Year (1948, 1950, 1996, 2001). Figure 2: ponds in Group 2.|260](tests/images/bank-rw-mads-command-of-evidence/fig-1476.svg)
 
@@ -4950,7 +4902,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-192.
+190.
 
 ![Graph for this question. Deformation Rate of Five Volcanoes Alcedo, Maule, Fernandina, Pacaya, Sierra Negra: 0.25, 1.8, 0.55, 3.35, 2.85|260](tests/images/bank-rw-mads-command-of-evidence/fig-1494.svg)
 
@@ -4976,7 +4928,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-193.
+191.
 
 Fat and Protein Content of Five Types of Milk, by Animal Source
 | Milk | Cow | Goat | Sheep | Camel | Buffalo |
@@ -5006,7 +4958,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-194.
+192.
 
 “Ode to a Nightingale” is a renowned poem written by John Keats. In this ode, the poet expresses his fascination with the nightingale's song can serve as a portal to a world beyond the constraints of time and mortality. He beautifully captures this fascination with the following lines:
 
@@ -5030,7 +4982,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-195.
+193.
 
 Importance of Buying Decision Factors
 | Merchandise buying decision factor | Average rating (scale of 1 to 4) |
@@ -5069,7 +5021,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-196.
+194.
 
 "The Love Song of J. Alfred Prufrock" is a significant poem penned by T.S. Eliot. In this modernist masterpiece, the poet delves into the psyche of the titular character, J. Alfred Prufrock, who grapples with self-doubt and existential anxiety. Eliot masterfully captures Prufrock's inner turmoil with the following lines: ______
 
@@ -5093,7 +5045,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-197.
+195.
 
 The elusive snow leopard is known to inhabit the remote and rugged mountain regions of Central Asia. Unfortunately, due to factors such as habitat loss and poaching, the snow leopard population has been steadily declining. With estimates suggesting only 4,000 to 6,500 individuals remaining in the wild, conservationists are concerned about their future.
 
@@ -5117,7 +5069,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-198.
+196.
 
 Dr. Eleanor Thompson's research in the early 2000s unveiled that specific avian species, including Passeriformes, exhibit migratory patterns guided by Earth's magnetic field. This revelation prompted the hypothesis that these birds may possess specialized magnetic sensors in their beaks, facilitating their perception of geomagnetic cues. To investigate this hypothesis, a group of researchers conducted experiments involving the exposure of these avian species to modified magnetic fields, meticulously designed to replicate geographical deviations.
 
@@ -5141,7 +5093,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-199.
+197.
 
 In "The Road Not Taken" by Robert Frost, the poem delves into themes of choice, individuality, and the unknown paths in life. Frost uses the metaphor of a traveler at a crossroads to explore the significance of the decisions we make and how they shape our lives.
 
@@ -5165,7 +5117,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-200.
+198.
 
 "Daffodils" by William Wordsworth is a poem known for its vivid imagery and joyful tone, celebrating the beauty of nature and its ability to uplift the human spirit:
 
@@ -5189,7 +5141,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-201.
+199.
 
 In "Annabel Lee" by Edgar Allan Poe, the poem explores themes of love, loss, and eternal devotion. Poe's lyrical narrative centers on the speaker's deep love for Annabel Lee and his enduring grief following her death, expressed by these lines: ______
 
@@ -5213,7 +5165,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-202.
+200.
 
 Babylon the Great is a poem that portrays the allure of a dangerous and seductive entity, warning of the entrapment in its deceptive beauty and ancient, yet ever potent, temptations, as shown in the following lines:
 
@@ -5237,7 +5189,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-203.
+201.
 
 "Sonnet 18" by William Shakespeare is one of his most famous sonnets, where the poet explores themes of beauty, transience, and the enduring power of verse. The poem addresses the idea of immortalizing the beauty of a loved one through poetry:
 
@@ -5261,7 +5213,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-204.
+202.
 
 Out of Time is a poem written by Kenneth Slessor. It explores the relentless and penetrating force of time on human existence, as inevitable and natural as shown in the following lines:
 
@@ -5285,7 +5237,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-205.
+203.
 
 "The Love Song of J. Alfred Prufrock" by T.S. Eliot delves into themes of insecurity, social anxiety, and the paralysis of the modern individual. The poem is a dramatic monologue that captures the fragmented thoughts of the protagonist, J. Alfred Prufrock, as he contemplates his inability to act.
 
@@ -5309,7 +5261,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-206.
+204.
 
 The visionary English poet William Blake included "Ah! Sun-flower" in his famous 1794 collection Songs of Innocence and Experience. This poem is written to embody the aspirations of the soul towards a higher, eternal place beyond earthly existence.
 
@@ -5333,7 +5285,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-207.
+205.
 
 "Invictus" by William Ernest Henley is a poem that reflects on <u>the human spirit's resilience and unyielding strength in the face of adversity</u>. The poem is celebrated for its message of self-mastery and perseverance.
 
@@ -5357,7 +5309,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-208.
+206.
 
 The American poet Emily Dickinson wrote "After great pain, a formal feeling comes" around 1862. After great pain, a formal feeling comes is a poem which captures the numb aftermath of suffering, where emotions are subdued and reactions become uniform.
 
@@ -5381,7 +5333,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-209.
+207.
 
 "The Raven" by Edgar Allan Poe is a narrative poem known for its dark atmosphere and exploration of themes of grief, loss, and the supernatural. The poem tells the story of a man who is visited by a talking raven, a signal of supernatural, symbolizing his descent into madness.
 
@@ -5405,7 +5357,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-210.
+208.
 
 Economic researcher Dr. Sofia Chen is investigating the impact of technological innovation on job markets across different industries. She theorizes that the introduction of advanced technologies, such as artificial intelligence (Al) and robotics, could have varied effects on employment, potentially leading to job creation in some sectors while causing job displacement in others. Dr. Chen and her team focus on analyzing the effects of these technologies in the manufacturing and service sectors. They review a broad range of studies, including the research conducted by Dr. Alex Rivera on the adoption of Al in manufacturing and Dr. Priya Kumar's examination of robotics in the service industry. Chen's team hypothesizes that the integration of advanced technologies in both sectors might be pivotal in reshaping job markets, influencing both job creation and displacement.
 
@@ -5429,7 +5381,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-211.
+209.
 
 While reviewing the impact of renewable energy initiatives on national energy independence, energy policy analyst Dr. Karen Lee observed a trend of increased investment in wind energy. She posits that countries with substantial investments in wind energy infrastructure will become less reliant on imported fossil fuels. To support this theory, Dr. Lee examines the relationship between the scale of investment in wind energy and the level of fossil fuel imports over the past decade.
 
@@ -5453,7 +5405,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-212.
+210.
 
 The humpback whale, a creature of profound mystery and allure, is renowned across the marine biology community for its ability to produce songs of remarkable complexity, a tapestry of sound that can weave its way through the ocean, traveling immense distances beneath the waves. Biologist Jane Smith, alongside her dedicated team of researchers, has put forth a compelling proposition suggesting that these melodic expressions, resounding through the watery depths, are not mere echoes of the deep but may indeed reflect a sophisticated form of communication, indicative of an individual's standing within the intricacies of the pod's social structure. Through a convergence of extensive field study and analytical scrutiny, they have nurtured the hypothesis that there exists a direct and positive correlation between the multifaceted nature of these vocalizations and the rank of the emitting whale, with those articulating the most elaborate and nuanced songs postulated to occupy the upper echelons of the social hierarchy within the group, holding positions of reverence and authority as echoed in their haunting harmonies.
 
@@ -5477,7 +5429,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-213.
+211.
 
 Nutrition experts have theorized that weight loss is more effective when participants engage in lifestyle coaching along with a calorie-restricted diet compared to a diet plan without any coaching. A group of dietitians conducted a study to investigate the impact of added lifestyle coaching on weight loss success. The study compares the weight loss achieved by individuals following a calorie-restricted diet with lifestyle coaching to those following the diet plan alone.
 
@@ -5501,7 +5453,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-214.
+212.
 
 Healthcare researchers have posited that patient outcomes improve significantly when treated by physicians who practice a patient-centered approach, as opposed to a traditional disease-centered approach. To test this theory, medical students conducted an experiment comparing patient recovery rates under physicians known for their empathetic, patient-focused care versus those who adhere strictly to conventional methods. The study aims to determine whether the manner in which physicians interact with patients has a measurable impact on health outcomes.
 
@@ -5525,7 +5477,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-215.
+213.
 
 There has been a heated debate about the migration patterns of the prehistoric woolly mammoth, Mammuthus primigenius, during the last ice age. Some scientists claim that these mammoths could adapt to and thrive in extremely cold environments, not just the milder regions. Dr. Fiona Cheng and her research group analyzed the carbon and nitrogen isotope ratios in preserved mammoth tusks to infer their diet and, consequently, the environmental conditions they lived in. Cheng and her group argue that the woolly mammoths' ability to adapt to freezing temperatures allowed them to inhabit areas well into the high Arctic.
 
@@ -5549,7 +5501,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-216.
+214.
 
 While it's well-documented that dinosaurs were the dominant terrestrial vertebrates during the Mesozoic Era, paleontologists have long debated the extent of their biodiversity. Some suggest that the fossil record points to a modest variety of species, while others argue for a much richer diversity that has yet to be fully discovered. Dr. Emma Zhou and her team recently conducted an extensive analysis of fossilized bone fragments from the Cretaceous period, discovered in what is now the Gobi Desert. Zhou and her team concluded that the diversity of dinosaur species was indeed quite expansive during the Cretaceous.
 
@@ -5573,7 +5525,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-217.
+215.
 
 Birds that migrate at night rely on the stars to navigate, and their ability to do so can be affected by light pollution. In a study led by Dr. Ava Kimura, researchers hypothesized that birds with broader visual fields would be less disoriented by urban light pollution compared to those with narrower fields of vision. They tested two species: the broad-field black-capped warbler (Sylvia atricapilla) and the narrow-field house sparrow (Passer domesticus).
 
@@ -5597,7 +5549,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-218.
+216.
 
 Many suggest that the scent of lavender has a soothing effect on newborns, often leading to better sleep. In an experiment, Dr. Elise Thompson and her team introduced a lavender-scented environment to a nursery and compared it to a nursery without the scent. They also monitored the infants’ sleep patterns, as longer sleep duration is generally associated with increased relaxation in infants. They assert that the lavender scent indeed promoted better sleep among the newborns.
 
@@ -5621,7 +5573,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-219.
+217.
 
 Upon evaluating the effectiveness of diet plans, one might come to the initial conclusion that the Rapid Results Regimen leads to more significant weight loss than the Steady Pace Plan. This belief is ostensibly supported by data from the National Health and Nutrition Examination Survey, which records that participants on the Rapid Results Regimen lose an average of 10 pounds, while those on the Steady Pace Plan lose an average of 5 pounds. Yet, Jordan Chase and his team of nutritional scientists question this straightforward interpretation. Their argument considers an often overlooked yet critical aspect of diet efficacy.
 
@@ -5645,7 +5597,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-220.
+218.
 
 Total Areas of Five Tribal Nations in California
 | Tribal nation | Location | Area (square miles) |
@@ -5678,7 +5630,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-221.
+219.
 
 ![Graph for this question. Line graph. Y-axis: Area (square kilometers) (0-1,050). X-axis: Year (1960, 1979, 1986, 2000). Legend: Class VIII (cannot be used for commercial crops, triangle solid line), Class I-IV, Class VI.|260](tests/images/bank-rw-mads-command-of-evidence/fig-1671.svg)
 
@@ -5704,7 +5656,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-222.
+220.
 
 | Nutrient | Function | Natural source | Alternate Source |
 | --- | --- | --- | --- |
@@ -5735,7 +5687,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-223.
+221.
 
 The Reckoning and Resilience (2022) exhibition at Duke University's Museum of Art in Durham, North Carolina, is dedicated to the work of thirty North Carolina artists, including Jessica Clark, Cornell Watson, and Stephanie J. Woods. <u>Although the Nasher Museum has focused exhibitions entirely on North Carolina artists before, as it did previously in the photography exhibition Across County Lines, the breadth of disciplines in Reckoning and Resilience sets it apart.</u>
 
@@ -5759,7 +5711,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-224.
+222.
 
 Pyramids in Egypt and the Americas
 | Pyramid | Location | Height (meters) | Built (years ago) |
