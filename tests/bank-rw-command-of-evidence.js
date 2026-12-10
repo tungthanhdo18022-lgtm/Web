@@ -358,7 +358,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the table’s Donkey Kong row, the Developer column lists Nintendo R&D1. Rare, Broderbund and Konami developed the other games in the table.
 
 19.
 
@@ -373,7 +373,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. To support the claim that Grand Street Brides marks a significant change in Hartigan’s development, the quotation must show that her work was different before and after the painting. Choice D does this: her earlier paintings belong to an “earlier style, to which she never returned.” Choice A is about how viewers interpret the painting, Choice B says it best represents her abilities, and Choice C says she was ahead of her time; none of these describes a change in her work.
 
 20.
 
@@ -397,7 +397,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table lists the Blackfeet Nation in Montana with an area of 2,285 square miles. Choice B is the Northern Cheyenne Tribe’s area, Choice C is the Mandan, Hidatsa, and Arikara Nation’s, and Choice D (6,693) does not appear in the table.
 
 21.
 
@@ -420,7 +420,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The country that mined 0.73 million metric tons in 2020 is Mexico, and the table shows that Mexico mined 0.33 million metric tons in 1995. The other choices give 1995 amounts for other countries (Choices C and D), or a 2020 amount listed as if it were from 1995 (Choice B).
 
 22.
 
@@ -435,7 +435,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It ties the clothing directly to a change in how Mrs. Sommers sees herself: her stockings, boots and gloves gave her “a feeling of assurance, a sense of belonging.” Choices A and C describe her caution and her bargain hunting, and Choice B describes her looking at her boots without saying how she feels.
 
 23.
 
@@ -458,7 +458,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Brazil’s percent decrease (16%) is smaller than Belgium’s (27%) and Austria’s (23%) but larger than Mexico’s (7%). Choice A is wrong because Brazil’s decline in hours (333) was smaller than Belgium’s (562) and Austria’s (473). Choice C is wrong because Brazil’s percent decrease was less than Belgium’s, and Choice D is wrong because hours fell in Brazil.
 
 24.
 
@@ -473,7 +473,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The student claims that the tendency toward ego-based ideas of time is universal. The text defines egocentric axes as ones that are “relative to the orientation of the speaker,” like the right/left axis Hebrew speakers use. To weaken the claim, a finding must show a group that places time on an axis that does not depend on the speaker’s body. In Choice D, Yupno speakers point downhill for the past “regardless of which way they are facing,” so their gestures follow the landscape, not the speaker. That is a non-egocentric way of thinking about time, so the tendency is not universal.
+
+Choice A compares how many gestures the two groups use, not whether those gestures are ego-based. Choice B is about shared grammar, which says nothing about egocentric axes. Choice C shows that past and future get opposite directions, but those directions could still be relative to the speaker (for example, front and back), so it does not weaken the claim.
 
 25.
 
@@ -496,7 +498,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The example must show an Oscar-nominated film with a modest opening that still earned more overall. Amélie (nominated) opened with only \$136,470, far less than Dhoom 3’s \$3,423,508 (not nominated), yet Amélie’s lifetime earnings (\$33,225,499) were much higher than Dhoom 3’s (\$8,031,955). Choice B shows the opposite pattern, Choice C gives only opening weekends, and Choice D compares two nominated films, so it cannot show the effect of a nomination.
 
 26.
 
@@ -511,7 +513,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researchers concluded that landscape variations affect net CO₂ in ways that coarser models miss. If the finer 1 km² grid gives different results (lower autumn heterotrophic respiration) than the coarser 10 km² grid, then grid size changes what the model captures, which supports the conclusion. Choice B says both grids gave identical net CO₂, which suggests resolution doesn’t matter. Choices C and D describe results that are the same at both resolutions, so they show no effect of grid size.
 
 27.
 
@@ -533,7 +535,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim links higher latitude to more ice days. Näckten (62.913°) is at a higher latitude than Lake Kegonsa (42.97°) and had more ice days in every winter shown (for example, 177 vs. 94 in 1980–81). Choice A contradicts the table, and Choices B and C describe changes over time at a single lake, which says nothing about latitude.
 
 28.
 
@@ -556,7 +558,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tribal economic activity contributed \$141,510 per employee, which is below wholesale trade (\$183,790) but above construction (\$87,994) and administration/waste (\$60,132). Choices A, C and D misstate this ranking; tribal activity is not nearly equal to wholesale trade.
 
 29.
 
@@ -571,7 +573,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Vanya’s opinion of the professor has changed. In Choice D, Vanya says he “was proud” of the professor and his learning, but now he feels “basely deceived,” which shows a clear change from admiration to disappointment. Choices A and C are complaints about Vanya’s work and sacrifices, not a change in his view of the professor, and Choice B gives the professor’s words, not Vanya’s.
 
 30.
 
@@ -593,7 +595,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The hypothesis was that leaders who reflect on lessons from mistakes show more humility. The “mistake with learning” group had the highest average score (3.1), above the control group (2.85) and the “mistake without learning” group (2.65). Choice B does not compare the groups, Choice C misstates the data (the control group scored higher than the “mistake without learning” group), and Choice D refers to expectations the data do not show.
 
 31.
 
@@ -608,7 +610,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Hoċokata Ti uses traditional knowledge to present culture “to the tribe’s citizens,” and the Turtle Mountain center uses “a similar strategy.” Both are contrasted with museums that expect “mainly non-Indigenous audiences,” so the Turtle Mountain center is likely designed mainly for tribal citizens. Choice A contradicts the contrast with Euro-centric strategies, and the text says nothing about multiple tribes (Choice B) or the center’s physical size (Choice C).
 
 32.
 
@@ -623,7 +625,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The hypothesis predicts that smaller birds are more sensitive to alarm calls. M. collaris (about 10 grams) responded to the alarm calls while the larger S. grossus (about 45 grams) did not, which fits that prediction. Choice A shows only larger birds responding, the opposite pattern. Choice B shows M. collaris also responding to random noise, so its response is not specific to alarm calls. Choice C says the smallest birds did not respond, which goes against the hypothesis.
 
 33.
 
@@ -638,7 +640,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined claim is that Primeval and Other Times places literary realism side by side with Polish folklore, just as magical realism places antirealistic elements within a realistic mode. Choice D supports both parts of this: the novel has a “realistic plot,” and that plot is “repeatedly” disrupted by imagery and situations from Polish folklore. This is exactly a juxtaposition of realism with folklore.
+
+Choice A says the novel draws on antirealistic elements of Polish folklore but never mentions realism, so it does not show the juxtaposition. Choice B mentions realistic and antirealistic modes, but it presents the folklore details as occurring throughout the novel anyway (“nevertheless”), not as the source of the antirealistic disruptions. Choice C focuses on the influence of the Latin American tradition and does not describe the novel’s realism.
 
 34.
 
@@ -660,7 +664,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The statement needs an example of a hoard found in the 2000s, and the Carrick-on-Suir Hoard was found in 2013. Choices A and C are true but do not show a discovery in the 2000s, and Choice D is false: the Broighter and Coggalbeg Hoards were found in 1896 and 1945.
 
 35.
 
@@ -675,7 +679,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. It says that May “could not understand” Newland’s “obscure reluctance” to spend the summer in Newport, which shows she is puzzled by his lack of enthusiasm. Choices A, B and D describe an archery meeting, what May represents, and Newland’s excitement, not May’s confusion about Newport.
 
 36.
 
@@ -698,7 +702,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. With a 160 mm aperture, she can see any star whose minimum aperture is 160 mm or less. Sk −69° 249 A (60 mm), VFTS 482 (102 mm) and R136a4 (152 mm) qualify, but HSH95-46 (203 mm) does not, so she can see most but not all of the stars. Choice A is about a 60 mm aperture, and Choices B and D are about mass and distance, which do not address the 160 mm telescope.
 
 37.
 
@@ -721,7 +725,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The example contrasts 1980, when no country had more than 2 women on its high courts, with a later time. In 2010, all three countries had 3 women, so each had more than in 1980. Choices B and D are true but don’t complete the contrast with “none of the countries,” since they compare increases or mention only Mexico. Choice C highlights a decrease, which does not illustrate the trend toward more women.
 
 38.
 
@@ -744,7 +748,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Members aged 14 to 17 are the Seniors, and the table shows 52 (thousand) Seniors in 1995. Choice B is the number of Juniors in 1995, Choice C is the number of Seniors in 1994, and Choice A does not appear in the table.
 
 39.
 
@@ -759,7 +763,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Winnemucca builds suspense around an approaching horse while describing her body’s reaction: “how my heart jumped” and her fear that others “would hear my heart beat.” Choice B describes happiness, and Choices C and D report events without any physical response.
 
 40.
 
@@ -774,7 +778,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It shows mixed feelings: consumers think cultured meat would help the environment, yet “few” would eat it themselves, which could block its adoption. Choice B is about packaging, Choice C gives only advocates’ positive view, and Choice D is about the flavor of livestock meat.
 
 41.
 
@@ -789,7 +793,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The traceability rating measures how clearly a study describes its procedures, which is how well its methodology is explained. If Oguchi’s study had a lower traceability rating than Townsend’s, that would contradict the conclusion that Oguchi’s methodology was better explained. Choice B compares detail ratings, which measure the data reported, not the methodology. Choices A and C each give ratings for only one study, so they make no comparison.
 
 42.
 
@@ -804,7 +808,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined claim is that The Bone People places literary realism side by side with Māori cultural traditions, just as magical realism places antirealistic elements within a realistic mode. Choice C supports both parts of this: the novel has a “realistic plot,” and that plot is “repeatedly” disrupted by imagery and situations from Māori cultural traditions. This is exactly a juxtaposition of realism with those traditions.
+
+Choice A mentions realistic and antirealistic modes, but it presents the Māori details as occurring throughout the novel anyway (“nevertheless”), not as the source of the antirealistic disruptions. Choice B focuses on the influence of the Latin American tradition and does not describe the novel’s realism. Choice D says the novel draws on antirealistic elements of Māori traditions but never mentions realism, so it does not show the juxtaposition.
 
 43.
 
@@ -828,7 +834,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In 2012/2013, Argentina’s percentage fell from 82 to 70, but 70 was still far above Brazil’s 31 and the United States’ 7. Choice B is wrong because Brazil (31) stayed below Argentina (70). Choice C is wrong because 7 was the United States’ lowest value. Choice D is wrong because Brazil decreased (34 to 31) and stayed above the United States.
 
 44.
 
@@ -843,7 +849,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The student claims that irrigation is essential in some parts of California but not others. Choice D says natural humidity makes irrigation unnecessary or less important in the north, while the south is “sun-scorched,” which explains exactly this difference by region. Choices A and B describe irrigation as common across California, and Choice C is about the history of irrigation design; none of them contrasts parts of the state.
 
 45.
 
@@ -864,7 +870,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis is that paired leaves tend to show opposite-side orientation. In all three species, opposite-side pairs outnumber same-side pairs: 150 vs. 60 (Amur), 275 vs. 100 (graybark) and 640 vs. 200 (riverbank). Choice A compares same-side counts across species, Choice B is false because every species has some same-side pairs, and Choice D compares only opposite-side counts without comparing them with same-side counts.
 
 46.
 
@@ -887,7 +893,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To show that the tilling benefit is not specific to winter wheat, the text needs a different crop whose yield was higher with tilling. Issaka and colleagues found rice yields of 6,400 kg per hectare with tilling and 6,300 without, a similar association. Choice A is Jug’s own winter wheat result, Choice C is false because spring wheat yielded more without tilling (8,730 vs. 7,420), and Choice D gives only tilling yields, with no comparison.
 
 47.
 
@@ -902,7 +908,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student claims that small breeds must all share one version of the gene that represses IGF-1. If some small breeds with low IGF-1 have a different version from miniature schnauzers, then small breeds do not all share the same version, which weakens the claim. Choices A and D do not address which gene versions small breeds have, and Choice B is about other genes, not whether small breeds share one version.
 
 48.
 
@@ -917,7 +923,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined claim is that Red Sorghum places literary realism side by side with Chinese folklore, just as magical realism places antirealistic elements within a realistic mode. Choice B supports both parts of this: the novel has a “realistic plot,” and that plot is “repeatedly” disrupted by imagery and situations from Chinese folklore. This is exactly a juxtaposition of realism with folklore.
+
+Choice A says the novel draws on antirealistic elements of Chinese folklore but never mentions realism, so it does not show the juxtaposition. Choice C mentions realistic and antirealistic modes, but it presents the folklore details as occurring throughout the novel anyway (“nevertheless”), not as the source of the antirealistic disruptions. Choice D focuses on the influence of the Latin American tradition and does not describe the novel’s realism.
 
 49.
 
@@ -941,7 +949,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table lists the Jicarilla Apache Nation in New Mexico with an area of 1,374 square miles. The other choices are the areas of the Tohono O’odham Nation, the Choctaw Nation and the Hopi Tribe.
 
 50.
 
@@ -963,7 +971,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The conclusion is about damaging insect species, and Poland reported 105, more than Finland (28) or Belgium (11). Choice A does not compare Poland with the others, Choice B is about fungi, and Choice C uses the numbers of tree species (6 and 4), not insect species.
 
 51.
 
@@ -978,7 +986,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Needing less adjustment to fit the database’s classifications depends on category consistency, which rates how closely a study’s categories match the database. A higher consistency rating for Socolof’s study than for Streicher-Porte’s supports the conclusion. Choice C compares detail ratings, which are about how detailed the data are, and Choices B and D give ratings for only one study, so they make no comparison.
 
 52.
 
@@ -1002,7 +1010,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In this table, 1 is the highest ranking, so a smaller number means a higher rank. For the general public, the provision of medicinal plants is ranked 5, higher than the other four services (13, 17, 21 and 23), so ads for the public should stress it. Choice A is false (soil erosion is 23, lower than 5), Choice B is false (stakeholders ranked it 21, lower than the public’s 5), and Choice C is true but is not about medicinal plants.
 
 53.
 
@@ -1017,7 +1025,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If the caterpillars made sounds only once attacked and stopped soon after, the sounds are a response to the attacker, which supports the claim that they are aimed at predators. Choice B suggests that whistles may not reach predators at all, which weakens the claim. Choices C and D describe the variety of sounds but say nothing about who the sounds are meant for.
 
 54.
 
@@ -1040,7 +1048,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Murphy et al. reported a maximum density of 1.65 cougars per 100 km² in New Mexico, while Russell et al. reported 6.70 in Montana. If density reflects available resources, the New Mexico habitat cannot support as many cougars as the Montana habitat. Choice A is about Washington, which is not part of this comparison, and Choices C and D make claims about land area and total cougar numbers that the table does not show.
 
 55.
 
@@ -1055,7 +1063,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. It shows Joanna caring about ambition to the exclusion of everything else: she was interested in people with a “purpose” in life, “Otherwise not at all.” Choices A and D describe her preference for her father and her mental abilities, and Choice B compares her to her father without saying she values ambition above all.
 
 56.
 
@@ -1070,7 +1078,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For D. magna to stand in for O. tshawytscha in testing, nanoparticle buildup in D. magna must reflect buildup in the salmon. Comparable rates of TiO2-NP uptake in similar environments would show this. Choice B is about tolerance, not uptake. Choice C compares detecting different concentrations, which does not show the two species take up similar amounts. Choice D shows D. magna is less consistent, which would make it a poorer proxy.
 
 57.
 
@@ -1085,7 +1093,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion is about telling familiar and unfamiliar languages apart. If the difference between a dog’s brain activity for the two languages shrinks as dogs get younger, younger dogs are distinguishing the languages less. Choice A is about the overall amount of activity, not the difference between the languages. Choice B compares the scrambled recording with the unfamiliar language, not the two languages. Choice D shows no age effect in telling the languages apart.
 
 58.
 
@@ -1100,7 +1108,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It says trade, science, craft and art “have opened their doors” to women, which shows new opportunities becoming available to them. Choice A describes women poetically, Choice B is about joy and sleep, and Choice C is about women wanting more after being told their sphere was “narrow,” not about opportunities that have opened.
 
 59.
 
@@ -1124,7 +1132,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table lists the Nez Perce Tribe in Idaho with an area of 1,204 square miles. The other choices are the areas of the Choctaw Nation, the Hopi Tribe and the Tohono O’odham Nation.
 
 60.
 
@@ -1139,7 +1147,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. For P. antipodarum to stand in for X. laevis in testing, nanoparticle buildup in the snails must reflect buildup in the frogs. Comparable rates of CuO-NP uptake in similar environments would show this. Choice A is about tolerance, not uptake. Choice B compares detecting different concentrations, which does not show the two species take up similar amounts. Choice C shows the snails are less consistent, which would make them a poorer proxy.
 
 61.
 
@@ -1154,7 +1162,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined claim is that Baltasar and Blimunda places literary realism side by side with Portuguese folklore, just as magical realism places antirealistic elements within a realistic mode. Choice C supports both parts of this: the novel has a “realistic plot,” and that plot is “repeatedly” disrupted by imagery and situations from Portuguese folklore. This is exactly a juxtaposition of realism with folklore.
+
+Choice A mentions realistic and antirealistic modes, but it presents the folklore details as occurring throughout the novel anyway (“nevertheless”), not as the source of the antirealistic disruptions. Choice B focuses on the influence of the Latin American tradition and does not describe the novel’s realism. Choice D says the novel draws on antirealistic elements of Portuguese folklore but never mentions realism, so it does not show the juxtaposition.
 
 62.
 
@@ -1169,7 +1179,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If more people view the online image of The Card Game each year than visit the museum in person, putting the work online clearly reaches more people. Choices A, C and D are about the museum’s reputation, its collection and critics’ praise, not how many people experience a work online.
 
 63.
 
@@ -1191,7 +1201,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The table lists the sticky catchfly as the neighboring species for the common cow-wheat, and its location is Sweden. Spain and the United States go with other plant pairs, and Japan is not in the table.
 
 64.
 
@@ -1212,7 +1222,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researcher’s example must show a decline in ice duration, and Oulujärvi dropped from 194 days in 1980–81 to 154 days in 2005–06. Choices A and D describe a single winter, so they show no change over time, and Choice C describes an increase (77 to 103 days), the opposite of a decline.
 
 65.
 
@@ -1234,7 +1244,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The only negative effect value in the table is −0.3238, for the neighboring species leafy spurge. The Elands sourfig and creeping thistle have positive values, and the wild radish is a target species, not a neighboring one.
 
 66.
 
@@ -1257,7 +1267,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table lists El Castillo’s height as 40 meters. The other heights belong to the other pyramids: 49 (Userkaf), 17 (Mask Temple) and 67 (Djedefre).
 
 67.
 
@@ -1272,7 +1282,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that the professor cannot adjust to life at the estate. In Choice D he says he is “used to my library and the lecture hall” and now feels “plunged into this wilderness,” where he is bored by “the same stupid people,” which directly shows his failure to adjust. Choice A is Vanya’s view of the professor’s career, Choice B is about aging, and Choice C is about his lack of practical skill, not about the estate.
 
 68.
 
@@ -1293,7 +1303,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Self-dealing accounts for only 9 percent of the forms but 40 percent of the penalties, while failing to distribute income (not meeting the minimum charitable distribution) accounts for 88 percent of the forms but only 55 percent of the penalties. A small share of filers paying a large share of the penalties means each self-dealing filer paid more, on average, than each undistributed-income filer.
+
+Choice A: the table gives no information about organizations that filed Form 990. Choice C: self-dealing and taxable expenditures together paid 40 + 4 = 44 percent of penalties, which is less than the 55 percent paid for undistributed income. Choice D: undistributed-income filers paid 55 percent of the penalties, which is a majority.
 
 69.
 
@@ -1308,7 +1320,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that Mrs. Sommers sometimes acts without conscious thought, and Choice C says she “was not thinking at all” and followed “some mechanical impulse.” The other quotations show her buying, focusing on the present, or carefully examining stockings, not acting without deliberation.
 
 70.
 
@@ -1331,7 +1343,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says that by the mid-1980s a natural regrowth process began, so the data should show forest area growing afterward. From 1979 to 2000, every class increased: Class VIII from 450 to 975, Class I-IV from 300 to 1025, and Class VI from 260 to 505. Choice A describes the earlier loss of forest, not regrowth, and Choices B and D compare classes within a single year, which shows no change over time.
 
 71.
 
@@ -1346,7 +1358,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student claims that ego-based (egocentric) ways of thinking about time are universal; the text defines egocentric axes as those “relative to the orientation of the speaker.” If Yupno speakers point uphill for the future “regardless of which way they are facing,” their time gestures are tied to the landscape, not to their own bodies. That would show a culture that does not use ego-based time concepts, so the tendency is not universal.
+
+Choice A: pointing in opposite directions for past and future could still be relative to the speaker’s body. Choice B: shared grammatical structures say nothing about whether time is conceived relative to the speaker. Choice D: how many gestures speakers use does not show what those gestures are oriented to.
 
 72.
 
@@ -1370,7 +1384,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table lists the White Earth Nation’s area as 1,167 square miles. The other numbers belong to the Tohono O’odham Nation, the Crow Tribe and the Yakama Nation.
 
 73.
 
@@ -1393,7 +1407,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table gives El Castillo’s age as 1,100 to 1,400 years before present. The other ranges belong to the Pyramid of Sahure, the Pyramid of Djoser and the Great Pyramid.
 
 74.
 
@@ -1408,7 +1422,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that Mrs. Sommers’s perspective is unique, and Choice C says “there was no one present who bore quite the attitude” she did. The other quotations describe her thoughts or shopping but do not compare her outlook with anyone else’s.
 
 75.
 
@@ -1432,7 +1446,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The period is the time between pulses, and J0614-03 has the smallest period in the table, 0.136 seconds. Choice A is wrong because J0545-03 and J0121+53 have different periods (1.074 and 2.725 seconds), Choice B because J0103+54’s period is only 0.354 seconds, and Choice D because J1654-2335’s period (0.545 seconds) is not the longest.
 
 76.
 
@@ -1447,7 +1461,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student claims audiences preferred resolution and closure. The 12th episode is the last of the serial’s 12 episodes, where the story would be resolved, so the fact that it drew more viewers than any earlier episode supports that preference. Choice A is about production cost, not audience preference, Choice C reflects modern critics rather than audiences of the time, and Choice D is about genre, not closure.
 
 77.
 
@@ -1470,7 +1484,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the table, the average contribution per employee for wholesale trade is \$183,790. Choice A is the figure for tribal economic activity, and Choices C and D are numbers of employees, not dollar amounts.
 
 78.
 
@@ -1495,7 +1509,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student claims that congestion was worse in large cities but also worsened over time in smaller areas. Albany-Schenectady-Troy’s delay was always below New York City’s (for example, 18 vs. 43 hours in 1990), yet both rose over the decade (18 to 36 and 43 to 68 hours). Choices A and B mention single values without showing any increase (and Choice B is false, since New York City had 46 hours in 1992), and Choice D is false because Albany’s delay was always lower than New York City’s.
 
 79.
 
@@ -1510,7 +1524,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researchers claim the first phase can’t show how much of the drop in crop production is due “specifically to excluding honeybees.” If the shielding also blocked other pollinators such as squash bees, part of the drop could be due to losing those insects, so the honeybees’ share remains unknown. Choice A is about onions, Choice C does not address what the shielding blocked, and Choice D removes a possible alternative cause, which would make the first phase more informative, not less.
 
 80.
 
@@ -1533,7 +1547,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table lists 1987 as the release year of Zelda II: The Adventure of Link. The other years belong to Frogger (1982), Excitebike (1984) and The Last Ninja 2 (1988).
 
 81.
 
@@ -1548,7 +1562,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator says the sailor “haunted my dreams” and appeared to him with “a thousand diabolical expressions,” which shows his fear. The other quotations describe the sailor’s arrival, habits and clothing without showing that the narrator was afraid.
 
 82.
 
@@ -1563,7 +1577,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The students concluded that cataract differences are “solely” due to levels of Aasdh expression. If some wild-type mice developed cataracts as often as the knockout mice even though their Aasdh expression levels varied widely, then something other than Aasdh expression must be affecting cataract frequency. Choices B and D would make Aasdh look like the only factor, supporting the conclusion, and Choice C only shows that Aasdh expression varies in nature, which is consistent with the conclusion.
 
 83.
 
@@ -1584,7 +1598,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion is that exercise training worked better, but only after time. At 12 weeks the groups were close (268 for EET vs. 282 for EHP), but at 12 months EET’s loss had fallen to 171 while EHP’s had risen to 436. Choice A is wrong because EET’s drop of nearly 100 is not “barely,” Choice B because the gap between the groups grew rather than shrank, and Choice D because the table does not separate absenteeism from presenteeism.
 
 84.
 
@@ -1599,7 +1613,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A lower heart rate is the text’s measure of relaxation, so substantially lower heart rates during the lullaby than during the non-lullaby support the claim. Choice A describes irregularity, not a lower rate, Choice C reflects parents’ preferences rather than infants’ responses, and Choice D is irrelevant to relaxation.
 
 85.
 
@@ -1614,7 +1628,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that people need not be famous to deserve memoirs, and Choice C says a biography’s subject need not be “of exalted rank, or illustrious name.” Choice A asks readers not to dismiss this particular simple story, Choice B criticizes famous names without saying ordinary people deserve memoirs, and Choice D is about telling the truth.
 
 86.
 
@@ -1637,7 +1651,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis predicts that immature males direct more attention to immigrants than females do. The females (individuals 5 and 6, at 0.00 and 0.33) directed lower proportions of peering at immigrants than the males (individuals 8 and 10, at 1.00 and 0.64). Choice A gives only the overall range, Choice C compares males with males and females with females, and Choice D gives a total count rather than the proportion directed at immigrants.
 
 87.
 
@@ -1652,7 +1666,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis is that intermediate-headed fish will detect large-vortex obstructions better than narrow-headed fish in low visibility. If the narrow-headed needlefish bumped into the obstructions more often than the intermediate-headed sea bass, the intermediate-headed fish detected them better. Choice A compares individuals within one species, Choice C shows no difference between head shapes (which weakens the hypothesis), and Choice D gives results for only one head shape.
 
 88.
 
@@ -1676,7 +1690,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The example must show one country whose number increased from 2009 to 2013 and another whose number decreased. Kenya rose from 0 to 2, and Honduras fell from 8 to 3, so Choice B gives both an increase and a decrease.
+
+Choice A gives a decrease (Honduras) but no increase, since Sweden had 6 in both years. Choice C gives an increase (Kenya) but no decrease, again because Sweden stayed at 6. Choice D describes no change and a comparison among countries in 2013, which is not an example of increases and decreases.
 
 89.
 
@@ -1691,7 +1707,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The volitional laughs in the study were produced on an experimenter’s instruction, separately from any conversation. If volitional laughter produced in a natural social context often shares acoustic qualities with spontaneous laughter, then the study’s fake laughs may have been unusually easy to tell apart. Participants’ success might then not reflect a general ability to distinguish real from volitional laughter, which weakens the claim that this ability is universal.
+
+Choice B reports that a demographic factor did not affect listeners’ judgments, which does not undermine the conclusion. Choice C explains which features go with judgments of spontaneous laughter, which could explain how listeners succeed. Choice D says spontaneous laughter’s features are consistent across societies, which, if anything, supports a cross-cultural ability.
 
 90.
 
@@ -1714,7 +1732,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the table, the average contribution per employee for wholesale trade is \$183,790. Choice A is the figure for tribal economic activity, and Choices B and D are numbers of employees, not dollar amounts.
 
 91.
 
@@ -1737,7 +1755,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The smallest maximum depth in the table is 5 meters, for Acropora bushyensis, which lives in Indo-Pacific waters. Since 5 meters is less than 30 meters, that depth is in the shallow zone. The other choices name a different region or the deeper mesophotic zone.
 
 92.
 
@@ -1752,7 +1770,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Large vortices cause high pressure fluctuations at the snout for intermediate-headed fish but low ones for wide-headed fish, so the hypothesis predicts the intermediate-headed smooth-hound should avoid obstructions better. If it bumped into them just as often as the wide-headed Synodontis, greater pressure fluctuations did not lead to better avoidance, which challenges the hypothesis. Choice C supports the hypothesis, Choice A gives one species’ result with no comparison, and Choice D compares individuals within one species.
 
 93.
 
@@ -1776,7 +1794,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Type A flies have DptA silenced but still have DptB, and 90 percent of them survived 14 days after A. sicerae infection. Type B flies (DptB silenced) and type AB flies (both silenced) all died by day 14. So DptB is what protects flies against A. sicerae, while DptA does not appear to. Since the text says resistance to P. rettgeri depends on DptA and not DptB, DptB seems to matter specifically for A. sicerae, consistent with its having developed as a specific defense against that bacterium.
+
+Choice A is wrong because type B flies still had DptA yet none survived. Choice C goes beyond the data: only two bacteria are discussed, and DptA did not protect against A. sicerae. Choice D cannot be supported because the table has no flies with both genes active to compare.
 
 94.
 
@@ -1791,7 +1811,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Older dogs have had more exposure to their familiar language, so if the difference in brain activity between the familiar and unfamiliar language was greatest among older dogs, more exposure goes with better distinction between languages. Choice A shows the same response at all ages, so exposure made no difference. Choices C and D involve the scrambled recording (non-speech), not distinguishing a familiar language from an unfamiliar one.
 
 95.
 
@@ -1806,7 +1826,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that the speaker wants her art to appeal across generations, and Choice B speaks of making “Songs for the old and young.” The other quotations are about the world’s need for music, love of country, and a mother’s kiss, not appeal to all ages.
 
 96.
 
@@ -1821,7 +1841,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that the soldiers feel renewed agency and authority as they set off. In Choice C they “threw out their chests” and galloped “as if in that mad race they laid claims of possession to the earth,” showing both confidence and a sense of ownership. Choice A describes church bells and singing, Choice B describes their route without their feelings, and Choice D shows one soldier’s reverence for the land rather than a renewed sense of authority.
 
 97.
 
@@ -1842,7 +1862,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The “MD shared with ID” row shows how much of each mother’s diet overlapped with her offspring’s: 81 for female individual 9 and 72 for male individual 12. This shows the female’s diet overlapping more with her mother’s, as the text claims. Choices A, C and D use numbers from the “ID not shared with MD” row, which measures how much of the young orangutan’s diet was not shared.
 
 98.
 
@@ -1865,7 +1885,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The example needs an Oscar-nominated film with a modest opening weekend but high overall earnings. Amélie (nominated) opened with only \$136,470, less than the \$904,998 for The Girl Who Played with Fire (not nominated), yet earned far more overall (\$33,225,499 vs. \$7,638,241). Choice A compares only opening weekends, Choice C compares two nominated films, and Choice D shows a non-nominated film earning more, which works against the claim.
 
 99.
 
@@ -1888,7 +1908,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The finding must link warmer months to larger flies (a sign of greater fitness). July, the warmest month (high of 87°F), had a larger average female wing size (2.31 mm) than cooler May (2.27 mm). Choice A misreads the table (the male size in July was 2.02 mm), Choice B compares sexes rather than months, and Choice C gives only temperatures, with no wing sizes.
 
 100.
 
@@ -1903,7 +1923,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For zebra mussels to stand in for carp in testing, mussel uptake must reflect carp uptake. If the two species take up TiO₂-NPs at comparable rates in comparable environments, measuring mussels would show what carp are absorbing. Choices B and C don’t show that mussel results match carp results, and Choice D, greater variation in mussels, would make them a less reliable proxy.
 
 101.
 
@@ -1924,7 +1944,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table shows Nicaragua with 6 volcanoes active since 1960 and Tanzania with 1, so Nicaragua has more. Choice A is wrong because Nicaragua has 8 volcanoes active since 1800, Choice B because 8 is not equal to Tanzania’s 3, and Choice D because 6 is more than 1, not fewer.
 
 102.
 
@@ -1939,7 +1959,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Mrs. Sommers becomes engrossed in deciding how to spend the money, and Choice D says the question “occupied her greatly” and that she was “absorbed in speculation and calculation.” Choices A and B describe getting the money and how it made her feel, and Choice C describes her general skill with bargains.
 
 103.
 
@@ -1963,7 +1983,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The example must show one country whose number increased from 2009 to 2013 and another whose number decreased. Sri Lanka rose from 3 to 4, and Uruguay fell from 1 to 0, so Choice C gives both an increase and a decrease.
+
+Choice A gives an increase (Sri Lanka) but no decrease, because Sweden had 6 in both years. Choice B gives a decrease (Uruguay) but no increase, again because Sweden stayed at 6. Choice D describes no change and a 2013 comparison among countries, which is not an example of increases and decreases.
 
 104.
 
@@ -1986,7 +2008,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table shows that Peru produced 2.15 million metric tons of copper in 2020. The other 2020 values belong to the United States (1.20), Poland (0.39) and Mexico (0.73).
 
 105.
 
@@ -2001,7 +2023,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If ancient Puerto Rican guinea pigs were genetically closer to Peruvian guinea pigs than to Colombian ones, that suggests they descended from Peruvian guinea pigs, weakening the claim. Choices A, C and D (art, population size, modern breeds’ appearance) say nothing about where Puerto Rico’s guinea pigs came from.
 
 106.
 
@@ -2016,7 +2038,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The researchers say a pattern in time references reflects a behavior shift caused by electric lighting spreading in the late nineteenth century. Electric light would let people stay active later at night, so more references to activities after 10 p.m. in novels published after 1880 would support that link. Choice A concerns a morning time and a date (1800) before electric lighting spread, Choice B compares types of references rather than times of day, and Choice C describes no change over time.
 
 107.
 
@@ -2031,7 +2053,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is about how restorative sleep is for the young, and Choice C says “the slumbers of the innocent” refresh “the spirit of childhood.” The other quotations are about a humble person’s story, home, and wrongs that cannot be undone, not sleep.
 
 108.
 
@@ -2046,7 +2068,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In a stagnant lid regime there was no interaction between the lithosphere and the mantle, while a plate regime lets “lithospheric and mantle material” mix. So if the transition happened 3.2 billion years ago, mantle rocks younger than that should start to contain lithospheric material that older mantle rocks lack. Choice B describes exactly that: younger mantle rocks contain material missing from older mantle rocks but present in lithospheric rocks.
+
+Choice A says older lithospheric rocks are more similar to mantle rocks, which is the opposite of what mixing after 3.2 billion years would produce. Choice C compares the diversity of the two rock types before the transition, which says nothing about when they began to mix. Choice D is about how many rocks of each type survive, not about any exchange of material between them.
 
 109.
 
@@ -2067,7 +2091,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each number in the table is a correlation between the model’s predicted ratings and the participant’s reported ratings. For P6, that correlation is 0.43 for abstract paintings but only 0.27 for cubist paintings. If P6 gave the two styles equal ratings and the model had also predicted equal ratings for them, the model would match P6 equally well for both styles. Because the match is different (0.43 vs. 0.27), the model’s predicted ratings for the two styles must have differed.
+
+Choices A and C each name a direction (more or less pleasure from abstract paintings), but the table shows only how closely predictions matched the actual ratings, not whether the predictions were higher or lower, so neither direction can be determined. Choice B contradicts the reasoning above: equal predictions would not produce different correlations.
 
 110.
 
@@ -2090,7 +2116,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The two species that perform broken-wing display (horned lark and white-winged dove) have short incubation periods (12 and 14 days) and up to 2 or 3 broods per year, while the two that don’t (Barrow’s goldeneye and Eurasian curlew) incubate for 34 and 30 days and have only 1 brood. Number of incubating parents shows no such pattern: each group includes one “1 parent” species and one “2 parents” species. Choice A ignores this difference, Choice C reverses the pattern (display goes with shorter incubation and more broods), and Choice D is contradicted by the two-parent species, where the displaying dove incubates for 14 days and the nondisplaying curlew for 30.
 
 111.
 
@@ -2105,7 +2131,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis is that in low visibility, wider-headed fish are less likely than narrower-headed fish to detect obstructions. A wider-headed fish (bristlemouth) bumping into obstructions more often than a narrower-headed fish (dusky smooth-hound) is exactly that result. Choice A compares individuals of one species, Choice C shows no difference between head shapes, and Choice D gives the bristlemouth’s result without any comparison to a narrower-headed fish.
 
 112.
 
@@ -2120,7 +2146,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It contrasts Avey’s “indifference to things” with the narrator’s attitude (“I was ambitious”). Choices A and C describe only Avey, and Choice B describes a band’s music, so none shows a contrast between the two attitudes.
 
 113.
 
@@ -2143,7 +2169,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The two species with broken-wing display (black-throated blue warbler and mourning dove) have short incubation periods (13 and 15 days) and up to 3 and 7 broods per year, while the two without it (cinnamon teal and Eurasian oystercatcher) incubate for 25 and 28 days and have only 1 brood. Number of incubating parents shows no such pattern, since each group has one “1 parent” and one “2 parents” species. Choice C ignores this difference, Choice D reverses the pattern, and Choice B is contradicted by the two-parent species: the displaying mourning dove incubates for 15 days, the nondisplaying oystercatcher for 28.
 
 114.
 
@@ -2165,7 +2191,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Bees use nonhexagonal cells to fill gaps caused by the size difference between worker and drone cells, and the problem “worsens as the difference increases.” The western honeybee has far fewer nonhexagonal cells (0.45%, 0.35% and 0.1%) than the dwarf and black dwarf honeybees (about 2–2.6% for five- and seven-sided cells), which suggests a smaller size difference between its worker and drone cells. Choice B: the table does not show which eggs go in which cells (and the black dwarf honeybee has 0% eight-sided cells). Choice C: the western honeybee does not use more shapes than the dwarf honeybee. Choice D reverses the data: fewer nonhexagonal cells means a higher percentage of hexagonal cells.
 
 115.
 
@@ -2180,7 +2206,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the link between “the eagle, the jaguar” and “warrior” is “tenuous,” but that difrasismos become intelligible through “the conceptual associations observed in Aztec ceremonial culture,” so the obscurity is resolved by cultural context. The text does not discuss present-day readers (Choice A) or frequency (Choice B), and Choice C contradicts the point that the nouns’ relation to the meaning is tenuous.
 
 116.
 
@@ -2195,7 +2221,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The finding is that bulkheads are more strongly linked to low community integrity than riprap is. Old Road (mostly bulkheads) having lower IWCI scores than Miles (mostly riprap) illustrates exactly that. Choices A and D do not separate bulkheads from riprap, and Choice B compares two bulkhead-heavy sites and finds no meaningful difference.
 
 117.
 
@@ -2218,7 +2244,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mahtta et al. propose that as governments become more efficient, GDP per capita growth should become more important to ULE relative to population growth. In Region 1, the opposite happened: GDP per capita growth’s share fell from 39% (1970–2000) to 27% (2000–2014), while population growth’s share rose from 63% to 75%. If the proposal is true, this shift suggests that Region 1’s national governments became less efficient in the later period.
+
+Choice A: the table shows shares of ULE attributed to each factor, not rates of economic growth, and the Region 1 data point to declining, not increasing, efficiency. Choice C: only Region 2 (GDP share rising from 12% to 49%) fits increased efficiency; Region 1 does not. Choice D: the table gives one figure per region, so it cannot show differences among individual countries in Region 2.
 
 118.
 
@@ -2233,7 +2261,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Material that is “flexible and strong” shows that the sculptures look delicate yet are durable. Choices A, B and C describe how the sculptures are designed, not their durability.
 
 119.
 
@@ -2254,7 +2282,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Chile’s agricultural export growth rate was 26.5 before CLFTA but only 10 after it, so joining the FTA was followed by a lower growth rate, which weakens the claim. Choices A and D describe increases in growth rate (Mexico and Honduras), which support the claim (and the table shows 27.8 for Honduras, not 28.8). Choice C says nothing about how the rates changed after joining.
 
 120.
 
@@ -2269,7 +2297,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion has two parts: the trait’s prevalence is tied to the absolute latitude of brooding sites, and this holds “independent of avian order.” Choice C gives prevalence (the share of species using the displays) for each latitude band across all the orders studied: about 34% at 0°–30° and about 60% at 50°–80°. A clear difference in prevalence between latitude bands, across orders, directly supports the conclusion.
+
+Choice A says the displays are widespread in Charadriiformes regardless of latitude, which makes the latitude link depend on order. Choice B also treats Charadriiformes differently from other orders, and it is about latitudes relative to what is typical for each species, not absolute latitude. Choice D tells where most display users brood and how all species are distributed, but it does not give the share of species in each latitude band that use the displays, so it does not directly show prevalence changing with latitude.
 
 121.
 
@@ -2284,7 +2314,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Grasby et al. tested whether perceived category similarity predicts purchasing of brand extensions. A strong positive correlation between similarity ratings and the change in purchase probability shows that more similar categories go with more likely purchases. Choices A and B do not involve similarity ratings, and Choice D suggests similarity does not predict purchasing.
 
 122.
 
@@ -2305,7 +2335,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each number in the table is a correlation between the model’s predicted ratings and the participant’s reported ratings. For P1, that correlation is 0.58 for impressionist paintings but only 0.14 for color-field paintings. If P1 gave the two styles equal ratings and the model had also predicted equal ratings for them, the model would match P1 equally well for both styles. Because the match is very different (0.58 vs. 0.14), the model’s predicted ratings for the two styles must have differed.
+
+Choices A and C each name a direction (more or less pleasure from impressionist paintings), but the table shows only how closely predictions matched the actual ratings, not whether the predictions were higher or lower, so neither direction can be determined. Choice D contradicts the reasoning above: equal predictions would not produce such different correlations.
 
 123.
 
@@ -2320,7 +2352,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined claim is that My Name Is Red resembles magical realist novels because it sets literary realism side by side with Turkish folklore. Choice D describes exactly that combination: a “realistic plot” that is “repeatedly and productively disrupted” by imagery and situations “drawn from Turkish folklore.”
+
+Choice A mentions only the folkloric, antirealistic elements and says nothing about realism. Choice B is about the novel’s debt to the Latin American tradition, not about realism being combined with folklore. Choice C mentions realistic and antirealistic modes, but it presents the Turkish folklore as a separate influence (“nevertheless”) rather than as the element set against the realism.
 
 124.
 
@@ -2343,7 +2377,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Konno et al. suggest that iris color made some dogs seem more vulnerable, which could explain why participants wanted to keep or interact with them. The dark-iris dogs in images 2 and 11 were rated less mature (2.74 and 2.94) than the light-iris dogs in images 20 and 16 (4.06 and 3.64), and they also got higher “keep” (1.85 vs. 1.5 and 1.3) and “interact” ratings (2.45 and 2.05 vs. 1.75 and 1.6). Choice A is wrong because participants did not rate iris color, Choice C compares dogs with the same iris color, and Choice D is about friendliness, not vulnerability.
 
 125.
 
@@ -2365,7 +2399,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The table lists musk thistle as the neighboring species for the Peruvian lily in Argentina. The other locations go with different plant pairs, and Japan is not in the table.
 
 126.
 
@@ -2388,7 +2422,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Wing size stands in for body size, which correlates with life span, so flies from warmer months should have larger wings. July (average high 87°F) is warmer than October (67°F), and the average male wing size was larger in July (2.02 mm) than in October (1.98 mm). Choice A gives only temperatures, Choice C misreads the table (2.02 mm is the male July value; the female value is 2.31 mm in both July and June), and Choice D compares the sexes, not months.
 
 127.
 
@@ -2403,7 +2437,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Grasby et al. tested whether perceived category similarity predicts purchasing of brand extensions. A strong positive correlation between similarity ratings and the change in purchase probability shows that more similar categories go with more likely purchases. Choices A and D do not involve similarity ratings, and Choice C suggests similarity does not predict purchasing.
 
 128.
 
@@ -2418,7 +2452,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined claim is that Primeval and Other Times resembles magical realist novels because it sets literary realism side by side with Polish folklore. Choice B describes exactly that combination: a “realistic plot” that is “repeatedly and productively disrupted” by imagery and situations “drawn from Polish folklore.”
+
+Choice A mentions only the folkloric, antirealistic elements and says nothing about realism. Choice C mentions realistic and antirealistic modes, but it presents the Polish folklore as a separate influence (“nevertheless”) rather than as the element set against the realism. Choice D is about the novel’s debt to the Latin American tradition, not about realism being combined with folklore.
 
 129.
 
@@ -2439,7 +2475,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Nicaragua’s agricultural export growth rate was 23 before CAFTA-DR but only 16.7 after it, so joining the FTA was followed by a lower growth rate, which weakens the claim. Choices C and D describe increases in growth rate (Mexico and El Salvador), which support the claim (and the table shows 21 for El Salvador, not 21.8). Choice B says nothing about how the rates changed after joining.
 
 130.
 
@@ -2454,7 +2490,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Grasby et al. tested whether perceived category similarity predicts purchasing of brand extensions. A strong positive correlation between similarity ratings and the change in purchase probability shows that more similar categories go with more likely purchases. Choices B and D do not involve similarity ratings, and Choice A suggests similarity does not predict purchasing.
 
 131.
 
@@ -2469,7 +2505,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Saying the Dixie Pike “has grown from a goat path in Africa” links the Georgia road to a faraway place. Choice A is about soil reaching Washington, DC, not the Dixie Pike, and Choices B and D describe events on a road without any link to a distant place.
 
 132.
 
@@ -2490,7 +2526,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lake Baikal had 98 days of ice in 1980–81 and 110 in 2005–06, an increase. Oulujärvi dropped from 193 to 157 days, so Choices A and D fail, and Choice C does not compare the two winters at all.
 
 133.
 
@@ -2513,7 +2549,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The highest ratio in the last column is 9.00 to 1, for Vitis × andersonii. Choice A uses the total number of pairs (10), Choice B gives a lower ratio, and Choice C uses a count of pairs (287), not a ratio.
 
 134.
 
@@ -2535,7 +2571,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Project leaders rated social cohesion at 2.8 and global biodiversity at 3.5, so they rated urban agriculture as contributing less to social cohesion. Choice B reverses this, and Choices C and D mention services (tourist attractions, educational opportunities) that are not in the table.
 
 135.
 
@@ -2550,7 +2586,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says sidewalks and crosswalks affect how far people are willing to walk to transit. If these have increased substantially in the neighborhood since the survey ten years ago, residents’ willingness to walk has likely changed, so the old survey may not reflect today’s residents. Choice B is about weather in general, not a change in the neighborhood; Choice C concerns cyclists, not walking; and Choice D concerns current riders’ views on the number of stops.
 
 136.
 
@@ -2565,7 +2601,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student claims Aristotle wants near-absolute obedience to law, with even minor infractions not ignored. The quotation that “Transgression creeps in unperceived and at last ruins the state,” compared to small expenses slowly draining a fortune, shows why small violations matter. Choice A is about how oligarchies stay in power, Choice B about fear of a constitution’s destroyers, and Choice D about preventing magistrates from profiting; none addresses minor infractions of law.
 
 137.
 
@@ -2588,7 +2624,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Wing size stands in for body size, which correlates with reproductive fitness, so flies from cooler months should have smaller wings. May (average high 73°F) is cooler than July (87°F), and the average female wing size was smaller in May (2.27 mm) than in July (2.31 mm). Choice A misreads the table (2.31 mm is the female June value; the male June value is 2.01 mm), Choice B compares the sexes, not months, and Choice D gives only temperatures.
 
 138.
 
@@ -2603,7 +2639,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student concludes that IGF-1 gene variations “must account for” size differences among breeds. If the IGF-1 gene is only “one of multiple genes” that affect size, other genes could also explain the differences, which undermines that conclusion. Choice A supports the conclusion, Choice B concerns other species, and Choice D is about how common one variant is, which does not show that other factors are involved.
 
 139.
 
@@ -2624,7 +2660,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the row for petri dish 6, the “venom” column shows 153 CFUs. The other numbers do not appear in that row.
 
 140.
 
@@ -2647,7 +2683,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Hiwassee Dam has by far the highest average power generation (198,220 MWh/yr), and its water source is the Hiwassee River. The other plants generate between 2,204 and 14,126 MWh/yr.
 
 141.
 
@@ -2670,7 +2706,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Wing size stands in for body size, which correlates with reproductive fitness, so flies from cooler months should have smaller wings. September (average high 80°F) is cooler than July (87°F), and the average female wing size was smaller in September (2.27 mm) than in July (2.31 mm). Choice A misreads the table (2.31 mm is the female July value; the male July value is 2.02 mm), Choice B compares the sexes, not months, and Choice C gives only temperatures.
 
 142.
 
@@ -2692,7 +2728,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The example must show hoards found before the twenty-first century, and the Ardagh Hoard (1868) and Balline Hoard (1940) were both found before 2000. Choice A gives the wrong year for Balline, Choice B includes the Carrick-on-Suir Hoard (found in 2013), and Choice D is wrong because Carrick-on-Suir was found in 2013, not the 1900s.
 
 143.
 
@@ -2718,7 +2754,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Admirable-trait candidates were rated 67.5 by every group. Participants with scores 1–5 rated ignoble-trait candidates lower (21 to 60), but those scoring 6 and 7 rated them 68 and 81, about equal to or higher than 67.5, so the usual ranking held except among high scorers. Choice A is accurate but says nothing about the ignoble-trait candidates, Choice C lumps score 7 (where the ranking reverses) together with scores 1–5, and Choice D is wrong because admirable-trait ratings never change while ignoble-trait ratings rise steadily with ignobility score.
 
 144.
 
@@ -2741,7 +2777,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Wing size stands in for body size, which correlates with life span, so flies from cooler months should have smaller wings. May (average high 73°F) is cooler than June (80°F), and the average female wing size was smaller in May (2.27 mm) than in June (2.31 mm). Choice B compares the sexes, not months, Choice C gives only temperatures, and Choice D misreads the table (2.31 mm is the female July value; the male July value is 2.02 mm).
 
 145.
 
@@ -2764,7 +2800,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Wing size stands in for body size, which correlates with life span, so flies from cooler months should have smaller wings. May (average high 73°F) is cooler than June (80°F), and the average female wing size was smaller in May (2.27 mm) than in June (2.31 mm). Choice A gives only temperatures, Choice B misreads the table (2.31 mm is the female July value; the male July value is 2.02 mm), and Choice C compares the sexes, not months.
 
 146.
 
@@ -2787,7 +2823,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table lists about 4,000,000 units sold for the MSX by ASCII Corp. The other numbers belong to the Atari 2600, Amiga and TurboGrafx-16.
 
 147.
 
@@ -2810,7 +2846,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Even though” calls for a fact that runs against the global increase, and the United States mined less copper in 2020 (1.20) than in 1995 (1.85). Choice C fits the increase rather than contrasting with it, and Choices A and D are false according to the table.
 
 148.
 
@@ -2825,7 +2861,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Saying that thinking about a pleasure to come gave Newland “a subtler satisfaction than its realisation” shows his enjoyment of anticipation. Choice C shows that he arrived late but gives no reason, and Choices A and D describe carriages and the setting.
 
 149.
 
@@ -2840,7 +2876,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The hypothesis is that hardened shoreline harms waterbirds more than developed land does. Back River (more development, less hardening) had higher IWCI scores, meaning healthier communities, than Margothy (less development, more hardening), so hardening is linked to the worse outcome. Choice B shows the opposite, Choice C does not compare development with hardening, and Choice D has high levels of both at one site, so it cannot separate their effects.
 
 150.
 
@@ -2862,7 +2898,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Tribal economic activity’s average contribution per employee was \$141,510, far higher than retail’s \$59,924 and accommodation/food services’ \$34,861. Choice A is wrong because accommodation/food services made the lowest total contribution, Choice B because retail ranked highest in total contribution and employment, and Choice D because the two industries employed 51,674 and 150,373 people.
 
 151.
 
@@ -2884,7 +2920,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student predicts that birds heavier than 150 grams do not use deceptive defenses, but the pied-billed grebe averages 409 grams and still performs broken-wing display, a deceptive defense. The other choices involve only birds under 150 grams or claim that the grebe doesn’t use the display, which the table does not show.
 
 152.
 
@@ -2899,7 +2935,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A negative correlation means more -ly adverbs go with less literary merit. Within Hemingway’s own work, the acclaimed The Sun Also Rises has 63 per 10,000 words, while the less-acclaimed True at First Light has 102, which fits that pattern. Choices A and B compare Hemingway with other authors, and Choice C gives a statistic about other authors’ novels rather than comparing Hemingway novels of different merit.
 
 153.
 
@@ -2914,7 +2950,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If the sound-producing caterpillars are usually solitary and made sounds even when tested alone, there were no other members of their species to communicate with. This challenges the claim that the sounds are mainly for communicating with their own species. Choice A says the sounds are inaudible to predators, which if anything fits the communication idea. Choice B is about species that did not make sounds during the attacks. Choice C shows only that the attacks triggered the sounds, not who the sounds were meant for.
 
 154.
 
@@ -2938,7 +2974,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The table lists Kapaakea at 3.06 square miles, which is also “much smaller” than the largest home land. The other choices give the areas of Kawaihae, Waimea and Kahikinui.
 
 155.
 
@@ -2953,7 +2989,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Newland’s imagination leaps “ahead of the engagement ring” and the wedding march and pictures May “at his side,” so he is visualizing a future with her. The other quotations describe him looking around the theater, May holding flowers, or the opera house.
 
 156.
 
@@ -2968,7 +3004,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis predicts that, with large vortices and low visibility, intermediate-headed fish will detect obstructions better than wide-headed fish. If the wide-headed devil catfish bumped into obstructions more often than the intermediate-headed H. modestus, that is exactly the predicted difference. Choice A has no comparison with an intermediate-headed fish, Choice C shows no difference, and Choice D compares specimens of a single species.
 
 157.
 
@@ -2991,7 +3027,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. July is the warmest month in the table (average high 87°F), and males collected then had an average wing centroid size of 2.02 mm, larger than September’s 1.98 mm. Since wing size is a proxy for body size, which correlates with reproductive fitness, this illustrates the claim. Choice B misreads the table (the July female size is 2.31 mm), Choice A gives only temperatures, and Choice C compares the sexes instead of warmer and cooler months.
 
 158.
 
@@ -3011,7 +3047,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Queen honeybees, with a maximum charge of 240, exceed the threshold, so wintering honeybees, with a higher charge of 350, must exceed it too and should also attract the stamens. Choice B is wrong because silverleaf whiteflies have a lower charge (5), not a greater one. Choice C goes beyond the data, which say nothing about repelling. Choice D is unsupported: the queens’ result shows only that the threshold is below 240.
 
 159.
 
@@ -3026,7 +3062,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Net CO₂ rises when less CO₂ is absorbed and more is released. If early snow melt reduces moisture for plant growth (less absorption) and raises heterotrophic respiration (more output), net CO₂ would increase, as the researchers concluded. Choice A suggests more absorption with no extra output, a net decrease. Choices B and C have absorption and output moving in the same direction, so the net effect is unclear.
 
 160.
 
@@ -3041,7 +3077,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For C. teleta to serve as a proxy for testing species like S. salar, its Ag-NP accumulation should reflect theirs. Finding that the two species accumulate similar amounts when exposed to similar levels supports this. Choice B is about tolerance, not accumulation, Choice C compares different concentrations, and Choice D shows the two species respond differently, which would weaken the proxy idea.
 
 161.
 
@@ -3064,7 +3100,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A negative value means a harmful effect, and the only negative values belong to common dandelion (−1.0576) and viper’s-bugloss (−0.3312). The other choices include Canadian wood betony or Virginia spring beauty, which have positive values.
 
 162.
 
@@ -3079,7 +3115,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that the play is a temporary escape from Mrs. Sommers’s daily life. When the play ends, “It was like a dream ended,” showing the experience was a dreamlike break that had to end. Choice A describes other audience members, Choice B describes a decision she does not want to regret, and Choice C describes why others came to the play, none of which shows the play as her temporary escape.
 
 163.
 
@@ -3094,7 +3130,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The critic claims the lullaby attracted the infants’ attention. If pupil size usually increases with attention, then the infants’ pupils shrinking more during the lullaby suggests they were not more attentive, weakening the critic. Choices A and D are about the infants’ familiarity with the song and the parents’ preference, and Choice C names another sign of attention that the study did not measure.
 
 164.
 
@@ -3118,7 +3154,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cobalt makes up 20% of both HEA 98 and HEA 104, yet their fracture toughness is very different (186.47 versus 2.44). So the same cobalt proportion does not give the same toughness, showing that toughness does not simply increase with cobalt. Choices B, C and D describe alloys where more cobalt goes with greater toughness, which fits the proposal instead of contradicting it.
 
 165.
 
@@ -3133,7 +3169,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the birds ignore random noise but freeze or scatter at T. caesius alarm calls, their reaction is specific to the alarm calls, not to any sound, which supports the conclusion. Choice A suggests the birds may have been reacting to the researchers. Choice C shows only that different callers produced similar responses, and Choice D is about other species.
 
 166.
 
@@ -3155,7 +3191,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Italy reported 57 damaging fungus species, more than Poland (25) and Hungary (18). Choice B uses the tree counts (10 and 1) as if they were fungus counts, Choice A compares fungi with insects, and Choice D mentions only Hungary.
 
 167.
 
@@ -3176,7 +3212,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. For the graybark grape, the table shows 270 opposite-side pairs and a much smaller number of same-side pairs (listed as 95), and Choice C is the only choice that uses the graybark grape’s 270. Choices A and B use the maple-leaf grape’s figure (165), and Choice D uses the riverbank grape’s (650); Choices A and D also wrongly say no pairs were same-side.
 
 168.
 
@@ -3191,7 +3227,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The conclusion is that invasive species gain more than native ones from later subfreezing temperatures. If the invasive L. densiflorum extended its leaf production much more than the native P. frigidus in late-freeze years, the invasive species benefited more. Choice B shows the opposite, Choice C offers another possible cause (an early spring), and Choice D shows no effect at all.
 
 169.
 
@@ -3215,7 +3251,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The students claim that only shorebirds (Charadriiformes) perform broken-wing display. The sooty grouse (Galliformes) and ringed teal (Anseriformes) are not shorebirds, yet both perform it. Choice B names birds that don’t perform the display, Choice C compares two shorebirds, and Choice D is consistent with the claim.
 
 170.
 
@@ -3238,7 +3274,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The helicopter study (Choate et al.) had a density range of 4.65, larger than the ranges of the radio-collar study (0.80) and the Montana study (2.40), so helicopter surveying did not give the smallest difference. Choice B is about maximum density, not range, and Choices C and D compare studies that did not use helicopters.
 
 171.
 
@@ -3260,7 +3296,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table shows that both Glory and Boss moved away from the sound, so they behaved similarly. Choices A, B and D misstate the table (Boss and Glory both moved away, and Bitey Boy moved toward the sound).
 
 172.
 
@@ -3275,7 +3311,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The concern was that viewing the virtual tours would make an in-person visit seem unnecessary. If many visitors say the tours convinced them to plan a visit, the tours encouraged visits instead. The other choices are about where visitors live, viewing the tours after a visit, or visitors who hadn’t seen the tours, none of which addresses the concern.
 
 173.
 
@@ -3290,7 +3326,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The concern was that viewing the virtual tours would make an in-person visit seem unnecessary. If many visitors say the tours convinced them to plan a visit, the tours encouraged visits instead. The other choices are about visitors who hadn’t seen the tours, where visitors live, or viewing the tours after a visit, none of which addresses the concern.
 
 174.
 
@@ -3305,7 +3341,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If the birds ignore random noise but freeze or scatter at T. caesius alarm calls, their reaction is specific to the alarm calls, not to any sound, which supports the conclusion. Choice A suggests the birds may have been reacting to the researchers. Choice B is about other species, and Choice C shows only that different callers produced similar responses.
 
 ## Reading and Writing
 
@@ -3331,7 +3367,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The example must show that a summit’s elevation and prominence can differ significantly, and Saser Kangri III has an elevation of 7,495 meters but a prominence of only 850 meters. Choice B compares the prominences of two summits, Choice C is about mountain ranges, and Choice D gives only an elevation.
 
 2.
 
@@ -3346,7 +3382,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Demetrio’s memories “buzzed through his brain like bees about a hive,” a comparison to nature that shows his troubled mental state. Choices A and C describe nature without describing Demetrio’s mind, and Choice D describes him lost in thought without any natural comparison.
 
 3.
 
@@ -3361,7 +3397,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The LNH says exotericity and grammatical complexity are inversely related: more non-native speakers should mean less complexity. Fusion and informativity are described as positive indices of complexity, so higher fusion or informativity means greater complexity. If both rise with exotericity (a positive correlation), then languages with more non-native speakers are more complex, not less, which is inconsistent with the LNH.
+
+Choice A links complexity to fusion but says nothing about exotericity, so it does not test the LNH. Choice B describes a negative correlation between complexity and exotericity, which is what the LNH predicts, so it would support the LNH. Choice D also leaves out exotericity, and it would contradict the text’s statement that fusion and informativity are positive indices of complexity.
 
 4.
 
@@ -3376,7 +3414,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the birds ignore random noise but freeze or scatter at T. caesius alarm calls, their reaction is specific to the alarm calls, not to any sound, which supports the conclusion. Choice A shows only that different callers produced similar responses, Choice C suggests the birds may have been reacting to the researchers, and Choice D is about other species.
 
 5.
 
@@ -3400,7 +3438,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table lists Makuu at 3.44 square miles, which is also “much smaller” than the largest home land. The other choices give the areas of Kawaihae, Hoolehua-Palaau and Kahikinui.
 
 6.
 
@@ -3423,7 +3461,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. July is the warmest month in the table (average high 87°F), and males collected then had an average wing centroid size of 2.02 mm, larger than May’s 1.98 mm. Since wing size is a proxy for body size, which correlates with life span, this illustrates the claim. Choice D misreads the table (the July female size is 2.31 mm), Choice C gives only temperatures, and Choice B compares the sexes instead of warmer and cooler months.
 
 7.
 
@@ -3443,7 +3481,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Foraging honeybees, with a maximum charge of 150, exceed the threshold, so red mason bees, with a higher charge of 770, must exceed it too and should also attract the stamens. Choice B is wrong because European peacock caterpillars have a lower charge (25), not a greater one. Choice C goes beyond the data, which say nothing about repelling. Choice D is unsupported: the honeybees’ result shows only that the threshold is below 150.
 
 8.
 
@@ -3458,7 +3496,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Net CO2 rises when less CO2 is absorbed and more is released. If early snow melt reduces moisture for plant growth (less absorption) and raises heterotrophic respiration (more output), net CO2 would increase, as the researchers concluded. Choice A suggests more absorption with no extra output, a net decrease. Choices B and D have absorption and output moving in the same direction, so the net effect is unclear.
 
 9.
 
@@ -3473,7 +3511,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The house was once painted, but sun and rain wore the paint away, so it is now “as dull and gray as everything else,” which shows it faded over time. The other quotations describe a green farmhouse, Dorothy getting water, and the surrounding prairie.
 
 10.
 
@@ -3496,7 +3534,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The mesophotic zone begins at 30 meters, and Astreopora expansa is found no deeper than 15 meters, the farthest of any listed species from that zone. Choice B is wrong because Scolymia lacera already reaches 80 meters, inside the zone. Choice C’s 25 meters is closer to the zone than 15 meters, and Choice D’s minimum depth matters less than Heliofungia fralinae’s maximum depth of 27 meters, which is near the zone.
 
 11.
 
@@ -3518,7 +3556,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says a planet becomes so hot partly because it “lacks an atmosphere,” and the table’s temperatures come from a model assuming no atmosphere. So if HD 80653 b had an atmosphere, its surface would likely be cooler than the modeled 2,300 kelvins. Choices A and C are wrong because the text gives no reason an atmosphere would change the modeled mass, and Choice B names a specific value (K2-265 b’s temperature) that nothing supports.
 
 12.
 
@@ -3541,7 +3579,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Sierra Negra is the only shield volcano in the table; Tungurahua, Imbabura and Pululahua are other types, so not all volcanoes in Ecuador are shield volcanoes. Choice A is false because Sierra Negra is a shield volcano, Choice C is about eruption dates, and Choice D is false because Pululahua and Tungurahua are not shield volcanoes.
 
 13.
 
@@ -3556,7 +3594,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers suggest the PCFG whales’ smaller size is an adaptation to resources in their foraging range. If they feed in shallow kelp beds that whales as large as the main group’s cannot reach, being smaller gives them access to those resources. Choice A is about size trends over time, Choice B shows the prey differs but not why smaller size would help, and Choice D is about ports and cities, not resources.
 
 14.
 
@@ -3583,7 +3621,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table shows total seagrass coverage rising from 19,000 in 2012 to 43,800 in 2018, mostly because of widgeon grass, then dropping to 26,500 in 2019, with both eelgrass (9,500 to 5,300) and widgeon grass (16,000 to 8,600) falling sharply. A sudden event in early 2019 that blocked sunlight from many seagrass species would explain this drop. It also illustrates the researchers’ point: the larger total coverage did not protect the ecosystem from an environmental shock.
+
+Choice B is wrong because in 2018 eelgrass increased (8,300 to 9,500) and total coverage still rose, which does not fit an infection that harms eelgrass and widgeon grass. Choice C explains only the growth in coverage, not the 2019 collapse, so it shows nothing about resilience. Choice D says the 2019 heat could be tolerated by widgeon grass, but widgeon grass coverage fell by almost half that year.
 
 15.
 
@@ -3606,7 +3646,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the 2019/20 row, pistachios sold for 2.8, higher than pecans (1.84), macadamias (1.2) and hazelnuts (0.96).
 
 16.
 
@@ -3621,7 +3661,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim compares viewing time in a museum with viewing time online, and Choice B gives exactly that: about three minutes at the museum versus one minute online. The other choices are about other works by Gris, other museums, or where visitors come from, not viewing time.
 
 17.
 
@@ -3636,7 +3676,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that providing “steady energy loads” is an “absolute prerequisite” for powering wireless communication devices piezoelectrically. If an intermittent or unpredictable electrical supply undermines how well these devices work, then a steady supply is necessary, which directly supports the claim.
+
+Choice A says the CFRP electrode doesn’t work with most such devices, which is about compatibility, not steadiness, and would undercut the harvester’s usefulness. Choice B credits the CFRP’s conductivity with providing enough energy, which concerns the amount of energy, not whether it must be steady. Choice C says non-CFRP harvesters can power the devices, which says nothing about whether steady loads are required.
 
 18.
 
@@ -3651,7 +3693,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The child knows Aunt Sue “Never got her stories out of any book” and that they came “Right out of her own life,” which shows the stories are based on her experiences. The other quotations describe when the stories are told and how they sound, not where they come from.
 
 19.
 
@@ -3674,7 +3716,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A positive value means a helpful effect, and the only positive values belong to the three-toothed saxifrage (0.5138) and Canadian wood betony (0.4729). The other choices include prickly pear or lacy phacelia, which have negative values.
 
 20.
 
@@ -3689,7 +3731,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion is that snowball sampling may be superior to purposive sampling, and Choice C directly compares the two, showing snowball sampling yielded more participants with the desired characteristics. Choice A suggests snowball sampling recruited the wrong people, Choice B compares it with random contact rather than purposive sampling, and Choice D does not show that snowball sampling is better.
 
 21.
 
@@ -3706,7 +3748,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined quotation shows the world failing to appreciate Owen’s love of tiny, fine work. In Choice A, his relatives react the same way: they see his “strange ingenuity” as something to be “regulated” and turned to “utilitarian purposes,” not valued for itself. Choices B and C describe Owen’s talent rather than anyone’s reaction to it, and Choice D shows people guessing what he was trying to do, not failing to appreciate it.
 
 22.
 
@@ -3721,7 +3763,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that Bianchini’s trigonometric calculations of planetary coordinates contain the earliest decimal point. A dot between two numbers in a table from his 1440s astronomical manuscript, used where the value is “not a whole number,” is exactly that kind of evidence. Choice A suggests the dots were just separators, and Choice C says he used whole numbers, so both weaken the claim; Choice D is about Clavius, not Bianchini.
 
 23.
 
@@ -3736,7 +3778,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that as the movement spread beyond Chile, it drew on a wider range of musical traditions. Influence from corrido, a Mexican genre, shows a non-Chilean musical tradition entering the movement. Choice A concerns political themes, not musical traditions; Choice C names an instrument already used in Chile; Choice D is about where artists came from, not which traditions they drew on.
 
 24.
 
@@ -3759,7 +3801,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In 1986 the table shows mean patch sizes of 35, 20 and 27 for the three classes, all between 0 and 50. Choices A, B and C give ranges well above every 1986 value.
 
 25.
 
@@ -3782,7 +3824,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table shows 0 striated rockskippers in both January and April 2001, so the species was entirely absent then. The other choices name species and months with counts of 14, 16 and 62, not 0.
 
 26.
 
@@ -3803,7 +3845,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each number in the table is a correlation between the model’s predicted ratings and a participant’s reported ratings. For impressionist paintings, the correlation is 0.58 for P1 but only 0.09 for P2. If P1 and P2 gave the same ratings, then the only way the two correlations could differ is if the model’s predictions for P1 and P2 differed. So the model must have predicted different ratings for the two participants.
+
+Choice A is wrong because equal predictions compared with equal reported ratings would give equal correlations, not 0.58 and 0.09. Choices C and D are wrong because the table shows only how closely predictions matched ratings, not how much pleasure P1 got from either style.
 
 27.
 
@@ -3818,7 +3862,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student assumes that shallower water (120 m near New Caledonia versus at least 170 m near Fiji) means warmer water. If water near Fiji is warmer at any given depth, Fijian eggs laid deeper could still be in water as warm as or warmer than New Caledonian eggs, which undercuts the hypothesis. Choice D would strengthen it, Choice A concerns movement after hatching, and Choice C explains why eggs are laid shallower without addressing temperature.
 
 28.
 
@@ -3833,7 +3877,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis is that WC-NP buildup in A. aquaticus can stand in for testing vertebrates like P. perezi. A proxy works only if results in one species reliably reflect the other; if uptake rates differ in a way “not yet well understood,” A. aquaticus data cannot predict P. perezi levels. Choices A and C do not show the proxy is unreliable for WC-NPs, and Choice D suggests consistent results, which if anything supports the hypothesis.
 
 29.
 
@@ -3848,7 +3892,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Bura and colleagues claim that short clicks and chirps in chemically defended species mainly “educate” predators, teaching them to link the sound with the chemical. A finding that short sounds are especially effective at training animals to associate a behavior with a consequence directly supports this. Choices B and C do not distinguish warning from startling, and Choice D (attacks stop for sounds of any duration) fits startling more than education.
 
 30.
 
@@ -3863,7 +3907,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Núñez and colleagues claim that arranging time along an imagined linear axis is not universal. If Yupno future gestures do not point in the opposite direction from past gestures, the Yupno are not placing past and future at two ends of a line, which supports the claim. Choice A concerns which hand is used, Choice C suggests a similarity with Hebrew, and Choice D is about location, none of which shows a lack of a linear axis.
 
 31.
 
@@ -3878,7 +3922,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It shows people spending about three minutes on the painting in the museum but only about one minute online, which directly supports the claim. Choices B, C and D say nothing about viewing time.
 
 32.
 
@@ -3893,7 +3937,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Men who “tread down the poor and lowly” will face “the mills of God’s justice,” which is divine judgment for mistreating the less privileged. Choices B, C and D mention neither mistreatment of the poor nor divine judgment for it.
 
 33.
 
@@ -3908,7 +3952,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Instead of comforting Jimmie, Henry would sometimes “bully him most virtuously” and point out “all of his abominations,” showing that he does not always offer comfort. Choice D shows Henry comforting Jimmie, and Choices A and C do not describe Henry’s response at all.
 
 34.
 
@@ -3923,7 +3967,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that sannin zukai puppeteers could no longer make it a full-time career. Remaining troupes being mostly amateur, with members relying on other jobs for their “primary source of income,” supports this directly. Choice A is about the origin of kuruma ningyo, Choice B says costs fell (weakening the claim), and Choice C compares the difficulty of the two methods.
 
 35.
 
@@ -3938,7 +3982,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If starch and gelatin, the sponge’s main ingredients, are hard to obtain in large quantities, the sponge would be hard to mass-produce. Choices A, B and C do not show any difficulty in producing the sponge at scale.
 
 36.
 
@@ -3953,7 +3997,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. It both addresses the reader directly (“my dear reader”) and explains a custom: why her people call all good people “father or mother.” Choice A explains a custom but does not address the reader, Choice D addresses readers but explains no custom, and Choice B does neither.
 
 37.
 
@@ -3978,7 +4022,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The spoiled-minus-unspoiled difference is only 0.2 for “Owl Creek Bridge” (5.1 vs. 4.9) but 1.1 for “A Chess Problem” (7.2 vs. 6.1), which clearly shows how much the gap varied. The pairs in Choices B (0.7 and 0.8), C (0.9 and 1.1) and D (0.9 and 0.8) have similar differences, so they illustrate variation poorly.
 
 38.
 
@@ -3993,7 +4037,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that the guards’ selections gave a platform to their distinct perspective, which normally has none. In Choice C, the guard shares an interpretation built from “countless hours overseeing the work,” which before had been shared only in “small impromptu conversations.” Choice A is about enjoying the process, Choice B is about overlooked artifacts rather than the guards’ perspective, and Choice D stresses help from professional curators.
 
 39.
 
@@ -4008,7 +4052,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student needs an expected widespread change in public behavior that cultured meat could help address. A growing population eating “significantly more meat,” raising demand, is that change, and cultured meat could help meet that demand. Choice A is about packaging beliefs, Choice B is about flavor, and Choice D is about environmental benefits, not a change in behavior.
 
 40.
 
@@ -4032,7 +4076,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table lists Pueblo de Cochiti’s area as 82.1 square miles. The other values belong to Taos (156.2), Acoma (595.7) and Pojoaque (21.4).
 
 41.
 
@@ -4055,7 +4099,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The table lists Fernandina as a shield volcano and Chimborazo as a stratovolcano, two different types. Choices A, B and C each assign at least one volcano the wrong type.
 
 42.
 
@@ -4070,7 +4114,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Some researchers think Grande Terre’s species belong to clades that existed before the island fully emerged 37 million years ago. But Sauquet et al. found that the crown age of the Grande Terre southern beech clade, the age of its most recent common ancestor, is only 16.4 million years. So this clade arose long after the island emerged. The South Pacific southern beech clade as a whole has the same crown age, so the beeches do not belong to an older regional clade either. Thus the island’s southern beeches are not members of a clade that existed before its emergence.
+
+Choice A: the text gives no information about where the clade began, outside or inside the South Pacific. Choice B contradicts the findings: the most recent common ancestor lived about 16.4 million years ago, not 37 or more. Choice D: the findings concern only southern beeches, so they say nothing about the ancestors of most species on the island.
 
 43.
 
@@ -4085,7 +4131,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Hohokam system from the 7th century CE used design principles “still utilized” today, so a modern method has roots far older than Lake Sabrina (1908). Choices A and B describe developments from the 20th century, and Choice D is about present-day importance, not history.
 
 44.
 
@@ -4100,7 +4146,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Net CO2 rises when CO2 output exceeds absorption. If early snow insulates the soil so that heterotrophic respiration (CO2 output) continues while plants are not growing (no absorption), earlier snow cover would raise net CO2, as the researchers conclude. Choice A says early snow lowers respiration, which works against the conclusion; Choice C does not say whether the effect raises or lowers net CO2; and Choice D concerns how long snow persists in certain areas, not the timing of its arrival.
 
 45.
 
@@ -4123,7 +4169,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The ranching boom of the 1960s and 1970s converted forest to pasture, and the table shows the number of forest patches falling in every class from 1960 to 1979 (530 to 340, 575 to 340, and 610 to 380). Choices A, B and C point to data from 1986 or later, after the boom period.
 
 46.
 
@@ -4146,7 +4192,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student argues the US should stop making all four coins, as Australia stopped making coins with negative seigniorage. But only the one-cent (−86.0) and five-cent (−92.6) coins have negative seigniorage; the ten-cent (125.5) and quarter-dollar (304.0) coins produce a profit, so stopping them would not be in the US’s financial interest. Choice A only compares the ten-cent and quarter-dollar coins with each other and never states that either earns a profit, Choice C is inaccurate (the five-cent coin’s gross cost of 163.4 is higher than the ten-cent coin’s 141.1), and Choice D only compares the two money-losing coins.
 
 47.
 
@@ -4168,7 +4214,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the table, Canadian goldenrod (the neighbor of wild radish) has an effect value of 0.4695. Choices A and B belong to other neighboring species, and Choice C is not in the table.
 
 48.
 
@@ -4191,7 +4237,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tribal economic activity (\$7.31 billion) is above construction (\$6.80 billion) but below professional services (\$7.69 billion) and manufacturing (\$16.71 billion). Choices A, B and C each misplace tribal activity relative to professional services or manufacturing.
 
 49.
 
@@ -4214,7 +4260,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Dalmatian pelican can fly and averages 11.5 kg, far more than 1 kg. Choices A and C name the northern cassowary, which cannot fly, and Choice B is wrong because the Andean condor averages 11.3 kg, not below 10 kg.
 
 50.
 
@@ -4237,7 +4283,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In 2018/19, hazelnuts had the lowest price (0.9), compared with pecans (1.75), almonds (2.5) and pistachios (2.65).
 
 51.
 
@@ -4260,7 +4306,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. POP biofuel has the highest energy density in the table, 40 MJ/L, higher than gasoline (36), jet fuel (34) and ethanol (23).
 
 52.
 
@@ -4275,7 +4321,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The team claims the size mutation existed before humans began breeding dogs within the last 12,000 years. Finding it in an ancestor of dogs from 53,000 years ago shows exactly that. Choices B, C and D say nothing about when the mutation appeared.
 
 53.
 
@@ -4290,7 +4336,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The student claims designers sometimes include modern elements unintentionally. Saying that designers’ “habits and tastes” will “always be influenced by modern styles” describes an influence that happens whether or not designers intend it. Choice A suggests a deliberate choice to avoid looking strange, Choice B contradicts the claim, and Choice C says nothing about modern elements.
 
 54.
 
@@ -4314,7 +4360,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. For stakeholders, enhancement of pollination is ranked 7, a higher ranking (lower number) than food (15), political fulfillment (23), medicinal plants (21) and biodiversity (8). This supports featuring pollination in advertisements aimed at stakeholders. Choice A is false (the public ranked it 12, lower than stakeholders’ 7), Choice B is false (23 is lower than 7), and Choice D is true but concerns biodiversity, not pollination.
 
 55.
 
@@ -4329,7 +4375,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The consensus said the genetic driver of small size appeared only within the last 20,000 years through human breeding. Finding the size-influencing IGF1 mutation in 53,000-year-old material from an ancestor of dogs shows it existed long before that, so the explanation is flawed. Choice A supports the consensus, Choice B finds the IGF1 gene (common to many mammals), not the mutation, and Choice C concerns traits other than size.
 
 56.
 
@@ -4344,7 +4390,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Specificity in its data” matches the detail rating, which rates how detailed the reported data are. If Stobbe’s study had a lower detail rating than Oguchi’s, the conclusion that Stobbe’s data were more specific would be challenged. Choice A concerns traceability (clarity of procedures), not data detail, and Choices B and D would support the conclusion.
 
 57.
 
@@ -4359,7 +4405,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Net CO₂ rises when CO₂ output exceeds absorption. If early snow insulates the soil so that heterotrophic respiration (CO₂ output) continues while plants are not growing (no absorption), earlier snow cover would raise net CO₂, as the researchers conclude. Choice A says early snow lowers respiration, which works against the conclusion; Choice B does not say whether the effect raises or lowers net CO₂; and Choice D concerns how long snow persists in certain areas, not the timing of its arrival.
 
 58.
 
@@ -4385,7 +4431,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From 1995 to 2007, the Czech Republic’s figure fell from 232 to 129, while Austria’s stayed between 18 and 21. Choice C ignores the Czech decline, Choice D says the Czech figure increased, and Choice A cannot be judged because the table gives no share of total employment.
 
 59.
 
@@ -4408,7 +4454,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It lists the type of each volcano exactly as the table does, showing four different types. Choices B and D misstate the types, and Choice C is about eruption years, not types.
 
 60.
 
@@ -4423,7 +4469,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Home is home, to the lowly as well as the great,” and no rank or color destroys “its power over the mind, and the affections”: everyone feels an emotional attachment to home. Choices A, B and C do not discuss attachment to where people live.
 
 61.
 
@@ -4438,7 +4484,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Walsh found that the platform’s social features make users aware of how their listening looks to others, which changes how they manage it. The user in Choice B picks songs followers might like “rather than what I might actually prefer,” which illustrates this exactly. Choice A is about passive listening, Choice C about repetitive recommendations, and Choice D about a shared experience, none of which involves adjusting behavior based on how others will see it.
 
 62.
 
@@ -4462,7 +4508,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table gives TRAPPIST-1e an orbital period of 6.1 days, and the text says each planet’s rotational period equals its orbital period, so its rotational period is also 6.1 days. Choice A uses the planet’s radius (0.92) as a period, and Choices B and D give the periods of TRAPPIST-1b and TRAPPIST-1f.
 
 63.
 
@@ -4484,7 +4530,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the table, Himalayan balsam (the neighbor of marsh woundwort) has an effect value of 0.7905. Choices B and D belong to other neighboring species, and Choice C is not in the table.
 
 64.
 
@@ -4509,7 +4555,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tribal economic activity (\$7.31 billion) is above accommodation/food services (\$5.24 billion) but below retail (\$10.74 billion) and health care (\$13.73 billion). Choices A, C and D each misplace tribal activity relative to retail or health care.
 
 65.
 
@@ -4524,7 +4570,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Specificity in its data” matches the detail rating, which rates how detailed the reported data are. If Kozak and Keoleian’s study had a lower detail rating than Oguchi’s, the conclusion that their data were more specific would be challenged. Choice B concerns traceability (clarity of procedures), not data detail, and Choices C and D would support the conclusion.
 
 66.
 
@@ -4546,7 +4592,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the table, prickly pear (the neighbor of jagged lavender) has an effect value of 0.1292. Choices A and B belong to other neighboring species, and Choice D is not in the table.
 
 67.
 
@@ -4570,7 +4616,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A ranking of 1 is the highest, so a lower number means a higher rank. In the stakeholders column, global biodiversity is ranked 8, ahead of food (15), community building (12), microclimate (14) and medicinal plants (21), so it is the benefit stakeholders value most among those shown. Choices A and B compare stakeholders with other groups, which says nothing about what stakeholders value most. Choice C is false: medicinal plants (21) rank lower than biodiversity (8) for stakeholders.
 
 68.
 
@@ -4585,7 +4631,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The team judged “specificity” in the data, and the detail rating is the one that measures how detailed the reported data are. If Hikwama’s study had a lower detail rating than the Peeters study, the conclusion would be directly challenged. Choices A and B are consistent with the conclusion, and Choice C is about traceability (clarity of procedures), not detail.
 
 69.
 
@@ -4600,7 +4646,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The conclusion is that net CO₂ rises when snow arrives early relative to soil freezing. If snow insulates the soil so that microorganisms keep releasing CO₂ (heterotrophic respiration) while plants such as C. palustre are not growing and absorbing CO₂, then early snow adds CO₂ output without matching absorption, raising net CO₂. Choice B lowers both absorption and output, so the net effect is unclear; Choices A and C do not connect the timing of snow to a net increase in CO₂.
 
 70.
 
@@ -4623,7 +4669,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The White River plant has the lowest average power generation in the table (3,999 MWh/yr), and it is in Wisconsin. The plants in the other states all generate more (Michigan 10,693, Indiana 19,751, Florida 193,864).
 
 71.
 
@@ -4638,7 +4684,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that the excitement from an announcement “fades quickly,” so timing matters. Low excitement for products announced long before release shows that excitement fades over time. The other choices are about other factors in buying decisions, not about excitement fading.
 
 72.
 
@@ -4653,7 +4699,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that the troupe was influenced by “audience-mediated slapstick comedy.” Choice D describes short comedy sketches built on “exaggerated physical humor” (slapstick), and audience cheers and boos that “promoted improvisation” (audience-mediated). Choices A, B and C mention comedy, satire or humor in general but say nothing about physical humor shaped by audience reactions.
 
 73.
 
@@ -4668,7 +4714,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first study found that the greatest pressure difference (and so the most information) is closer to the snout in narrower heads and farther from the snout in wider heads. If the most sensitive sensors are where information is greatest, the narrow-headed longnose gar should have its most sensitive sensors closer to the snout than the wide-headed devil catfish, which is exactly what Choice A says. Choice D reverses this pattern, and Choices B and C do not show the sensitive sensors shifting with head width.
 
 74.
 
@@ -4691,7 +4737,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence gives examples of the upward trend “not uniformly” happening. From 2019 to 2020, geothermal stayed at 2,131 and wind stayed at 154.3, so neither grew, which fits that point. Choices B, C and D are true but do not show any break in the upward trend.
 
 75.
 
@@ -4706,7 +4752,11 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the other experiments, products were seen as more valuable when the product-to-space ratio was low, meaning items spaced farther apart seemed more valuable. The jewelry experiment suggests that an inexpensive-store context “may moderate” (weaken) this effect. So the finding should show the same direction of effect in both stores, but a smaller effect at Forever 21.
+
+Choice C does exactly that: spacing raised perceived value “substantially” at Tiffany & Co. but “only slightly” at Forever 21.
+
+Choice A reverses the direction of the effect (far apart seen as less valuable). Choice B compares the two stores at each spacing level instead of showing how much spacing matters within each store. Choice D implies, if anything, a larger spacing effect at Forever 21, the opposite of moderation.
 
 76.
 
@@ -4732,7 +4782,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table lists the White Mountain Apache Tribe in Arizona with an area of 2,631 square miles. The other numbers belong to other tribal nations.
 
 77.
 
@@ -4747,7 +4797,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The experts claim high-speed rail is more cost-effective than highways. If adding highway capacity costs more per amount of traffic handled than adding high-speed rail capacity, rail gives more value for the money, which directly supports the claim. Choices B and C point to added costs for rail, which would weaken the claim, and Choice D is about travel preferences, not cost.
 
 78.
 
@@ -4762,7 +4812,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Deeper water means more oxygen-18 and colder temperatures. The researchers concluded that M23 formed at a colder temperature (14.0°C) than F02 (20.8°C), so M23 should contain more oxygen-18 than F02. If F02 actually has more oxygen-18, it formed deeper and colder, which contradicts the conclusion. Choice C fits the conclusion, and Choices A and D match each sample to the depth and temperature the researchers found, which supports it.
 
 79.
 
@@ -4777,7 +4827,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that Stevens “strove to convey” the ephemeral and dynamic nature of ikaah even though the sandpaintings he left behind were static. Choice A shows this: the paintings were reminders of public creations in which he performed rituals and had viewers follow his movements and the “subtle shifts in the sand.” Choice B supports the very tension the text rejects, Choice C resolves it in a different way (by appeal to US art culture), and Choice D focuses on gift-giving and preservative chemistry rather than on conveying ikaah as an ephemeral practice.
 
 80.
 
@@ -4792,7 +4842,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Núñez and colleagues claim the tendency to place time along a linear axis is not universal. On a linear axis, past and future point in opposite directions, so if Yupno future-oriented gestures do not point opposite to past-oriented ones, the Yupno are not using such an axis. Choices A, B and C (which hand is used, shared grammar, indoor versus outdoor settings) do not address whether time is placed on a linear axis.
 
 81.
 
@@ -4816,7 +4866,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The concern is greatest for the species extinct the longest, and the saber-toothed cat became extinct 11,000 years ago, earlier than any other species in the table. Choices A and D are recent extinctions, and Choice C is false, since the mammoth became extinct after the saber-toothed cat (6,400 years ago versus 11,000).
 
 82.
 
@@ -4831,7 +4881,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrator says she is “quite fond of the big room” but calls the wallpaper “horrid,” showing both positive and negative feelings about her surroundings. Choices A and D express only dislike, and Choice B only describes how the paper looks by moonlight.
 
 83.
 
@@ -4852,7 +4902,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table shows Colobanthus quitensis increased its area by 55% (more than half), compared with 28% for Deschampsia antarctica. Choice A is false (D. antarctica grew from 1,230 to 1,576), Choice C is about plant size, which the table does not show, and Choice D misreads 55% as a rate of covering newly ice-free land.
 
 84.
 
@@ -4867,7 +4917,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The idea is that NFM lowers voting through an “indirect effect,” meaning through some other factor. Choice B gives that path: NFM lowers political knowledge and interest, and lower knowledge and interest are linked to a lower likelihood of voting. Choice C says NFM has little connection to knowledge or interest, breaking the path; Choices A and D do not show NFM reducing something that leads to voting.
 
 85.
 
@@ -4890,7 +4940,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From 1910 to 1925, the number of cars produced rose from 123,990 to 3,185,881, while the number of companies fell from 320 to 80. Choices B, C and D each describe at least one of these trends incorrectly.
 
 86.
 
@@ -4905,7 +4955,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The banker’s “tears and emotion” keep him awake for hours, which shows he is very upset. Choices A and B describe actions and surroundings, and Choice C says he was “delighted.”
 
 87.
 
@@ -4928,7 +4978,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Chang’e 5 samples are about 2.0 billion years old, much younger than the Apollo samples (3.3 to 3.8 billion years). Choice B is false (different landing sites), Choice C is false (Apollo 17 samples are the oldest), and Choice D is not shown in the table.
 
 88.
 
@@ -4943,7 +4993,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text explains that high pressure compresses water by destabilizing its hydrogen bonds. If those bonds stay more stable when TMAO is present, TMAO would help water resist compression, which supports the hypothesis. Choice C would weaken it (more TMAO, faster compression), Choice B is about TMAO’s own shape rather than water’s, and Choice A does not show TMAO affecting water’s structure.
 
 89.
 
@@ -4958,7 +5008,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker is in a “sweet mood” in which “pleasant thoughts / Bring sad thoughts,” so pleasure and sadness occur together, which are contradictory feelings. Choices A, B and C describe only pleasure in nature.
 
 90.
 
@@ -4980,7 +5030,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. To “more than offset” climate change, growth with nitrogen under a changed climate must beat growth without nitrogen under the current climate. Under moderate change, growth with nitrogen (0.185) exceeds current growth without nitrogen (0.16), but under extreme change, growth with nitrogen (0.06) falls below it, matching the “provided that change is moderate” condition. Choices A, B and C are accurate but never compare a changed-climate value with nitrogen to the current-climate value without nitrogen, so they do not show the offset.
 
 91.
 
@@ -5001,7 +5051,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The conclusion is that the increase in irrigation depends heavily on the baseline. Where precipitation is already somewhat concentrated, irrigation rises only slightly (0.4% and 0.9%), but where it is evenly distributed, it rises much more (9.0% and 7.9%). Choice A mixes in aquifer data, Choice C gives only one baseline, and Choice D wrongly says irrigation would decline and misstates the numbers.
 
 92.
 
@@ -5024,7 +5074,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Finland’s decline (−394 hours) is smaller than Denmark’s (−649) and Canada’s (−513) but larger than Peru’s (−225). Choice A is false (Denmark and Canada had larger percent decreases), Choice C is false (hours fell in Finland), and Choice D gets the comparisons with Denmark and Peru backward.
 
 93.
 
@@ -5047,7 +5097,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Consumers benefit from lower prices. Under the TFA, all four prices fall, while under tariff removal only processed foods fall (−1.00) and the other three rise, so the TFA would help consumers more overall. Choices A and B misstate the tariff-removal figures, and Choice D is accurate but discusses only rice, not the commodities overall.
 
 94.
 
@@ -5070,7 +5120,11 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both coins have negative seigniorage, but they rank differently depending on the measure. The one-cent coin has the worst seigniorage per \$1 issued (−2.08 versus −1.31), while the five-cent coin has the worst total seigniorage (−92.6 million versus −86.0 million).
+
+So the student who picks the one-cent coin is judging by seigniorage per dollar, and the student who picks the five-cent coin is judging by total seigniorage. They disagree about which of these two measures matters more.
+
+Choice B: neither student’s view depends on whether costs could be lowered. Choice C is about coins with positive seigniorage, but both coins in dispute have negative seigniorage. Choice D: total value or gross cost alone does not measure profit; the text frames financial sense in terms of seigniorage, which combines the two.
 
 95.
 
@@ -5085,7 +5139,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A negative correlation means that more -ly adverbs go with less perceived merit. Choice B shows this within Faulkner’s work: his masterpiece The Sound and the Fury has a low rate (42 per 10,000 words), while the less-acclaimed Soldiers’ Pay has a much higher one (148). Choices A, C and D bring in other authors or general statistics instead of comparing Faulkner’s own novels by both merit and adverb rate.
 
 96.
 
@@ -5100,7 +5154,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The students claim sodium differences are “solely” due to Asb5 expression. If some wild-type mice had similar sodium levels but widely varying Asb5 expression, sodium level would not track Asb5, so something else must also matter. Choices B and D are consistent with the conclusion, and Choice C is irrelevant to sodium levels.
 
 97.
 
@@ -5115,7 +5169,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. An inverse relationship means birds with a wider field of vision should respond less to alarm calls. W. poecilinotus forages in open areas (wider view) and P. flavigula in dense vegetation (narrower view), so W. poecilinotus ignoring the calls while P. flavigula avoids predators supports the hypothesis. Choice B shows birds with similar habits reacting differently, Choice C compares two kinds of calls rather than two kinds of foragers, and Choice D shows no difference between the two foragers.
 
 98.
 
@@ -5130,7 +5184,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker addresses people who “plead for” exiles from “far-distant shores” and reminds them that people are suffering “around your own doors,” which criticizes overlooking local concerns. Choices A, C and D are about justice, patriotism and songs, not this criticism.
 
 99.
 
@@ -5151,7 +5205,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For the Amur grape, the table shows 150 opposite-side pairs and 60 same-side pairs. Choices B and D use frost grape numbers, and Choices C and D wrongly say no pairs show same-side orientation.
 
 100.
 
@@ -5166,7 +5220,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. To show the birds associate the alarm calls specifically with danger, the researchers need to rule out that the birds react to any sound. If the birds ignored random noise, their reaction must be to the alarm calls themselves. Choice B is about other species, Choice C does not compare alarm calls with other sounds, and Choice D suggests the birds may be reacting to the researchers, which weakens the conclusion.
 
 101.
 
@@ -5187,7 +5241,11 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each value in the table is the correlation between the model’s predicted ratings and a participant’s actual ratings for one painting style. For P3, the correlation is 0.16 for abstract paintings and 0.31 for cubist paintings.
+
+If P3’s actual ratings were the same for both styles, the only way the two correlations could differ is if the model’s predicted ratings differed between the styles. So the model predicted different ratings for abstract and cubist paintings.
+
+Choices A and C go too far: a correlation shows how closely predictions match ratings, not whether the predictions were higher for one style, so the table cannot say which style the model expected P3 to enjoy more. Choice B contradicts the data, because equal predictions with equal ratings would give equal correlations.
 
 102.
 
@@ -5210,7 +5268,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Kankakee Hydro Facility has the lowest average power generation in the table (1,832 MWh/yr), and it is in Illinois. The plants in the other states all generate more (Gaston Shoals 14,059, Spirit Mountain 15,940, Hiwassee Dam 198,220).
 
 103.
 
@@ -5232,7 +5290,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table shows the Ardagh Hoard was discovered in 1868 and the Balline Hoard in 1940, both before 2000. Choice B claims “several” 1800s hoards, which the table does not show, and Choices C and D misstate the discovery years.
 
 104.
 
@@ -5255,7 +5313,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that males and females share the same sponge. Every sponge has at least one male and at least one female (Sponge 1: 17 and 13; Sponge 2: 1 and 2; Sponge 3: 2 and 1). Choices B and D mention only one sex, and Choice C is about undetermined sharks, not females (and Sponge 1 has no undetermined sharks).
 
 105.
 
@@ -5270,7 +5328,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If earthworms from surface soils are a major part of olms’ diet, olms must regularly reach the surface to feed, which supports the claim. Choices B, C and D are about brains, range and breeding, not trips to the surface.
 
 106.
 
@@ -5292,7 +5350,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Charges above 200 pC can draw pollen, and bumblebees (~910 pC) and European peacock butterflies (~310 pC) both exceed 200 pC. Choices B and D are true but do not show that both species pass the 200 pC threshold, and Choice C is false (bumblebees have the greatest charge).
 
 107.
 
@@ -5314,7 +5372,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Denmark reported the most species (12), and 12 is far below 23, so no country grows all 23. Choice C is true but does not show that none grows all 23, and Choices A and B rely on information that is not in the table.
 
 108.
 
@@ -5329,7 +5387,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. To show that invasives gain more than natives from a later freeze, the invasive P. aviculare should benefit more than the native C. canadensis. Choice A shows both kept producing leaves later in late-freeze years, but the extension was “much greater” for P. aviculare. Choice B adds an early spring that could explain the extra growth, Choice C shows the invasive doing worse, and Choice D shows no effect of freeze timing at all.
 
 109.
 
@@ -5344,7 +5402,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Schober’s hypothesis is that the watercourts were “intended to foster conch,” which are sea snails. If radar surveys show that the watercourts’ dimensions could not maintain the shallow, seagrass-rich environments that sea snails need to thrive, then the structures were poorly suited to fostering conch. That makes it unlikely they were built for that purpose, which directly weakens the hypothesis.
+
+Choice A would strengthen the hypothesis, since it links watercourts to a greater diversity of sea snails. Choice C shows that conch and other snails were present in watercourts; conch not being the majority of the mixture does not show the enclosures were not meant to foster them. Choice D is about how plentiful snails and fish were in open waters, which says nothing about what the watercourts were designed to do.
 
 110.
 
@@ -5366,7 +5426,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis says plants adjust their sex allocation during flowering to compensate for reduced mating opportunities, increasing the chance of successful cross-pollination. The table shows a large shift in allocation: the proportion of male flowers fell to 0.13 by day 20, so the flowers became overwhelmingly female. Yet the reproductive success rate of male flowers stayed at 0.29 on every day. The allocation changed sharply without any change in male mating success, so there is no sign that the shift was a response to, or improved, mating opportunities. This fits the conclusion that the hypothesis is not well supported.
+
+Choice A notes when two traits peaked but does not connect allocation to mating success. Choice B mentions the constant success rate but links it only to the total number of flowers, not to sex allocation, which is what the hypothesis is about. Choice D only describes allocation (and day 5, at 0.45 male, is close to even) without saying anything about mating success.
 
 111.
 
@@ -5381,7 +5443,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that the number of young Hawaiian speakers increased thanks to the school, and B shows a rise from fewer than fifty children to more than 2,000 students at ʻAha Pūnana Leo who speak Hawaiian. Choices A, C and D give facts about population or related languages, not about how many young people speak Hawaiian.
 
 112.
 
@@ -5404,7 +5466,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence needs a count lower than 31, and the table shows only 16 barred flagtails at station 3. Choice A misstates the data (station 1 had 125 streaky rockskippers), and Choices B (610) and D (50) are higher than 31.
 
 113.
 
@@ -5419,7 +5481,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Seeing “nothing but the great gray prairie on every side,” with “Not a tree nor a house” in view, shows that the house is remote and alone. Choices A and B are set in Oz, and Choice C says where Dorothy lived without showing that the house is isolated.
 
 114.
 
@@ -5442,7 +5504,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The statement calls for the most remarkable difference in units sold. The table shows Game & Watch at about 18,600,000 units and ColecoVision at about 2,000,000, the largest gap in the table. Choice A is accurate but describes a small difference (4,000,000 versus 3,000,000), and Choices B and C give numbers that do not match the table.
 
 115.
 
@@ -5466,7 +5528,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Political scientists expect ads to “reduce the differences” in knowledge between groups. The table shows the opposite: after the ads, high-knowledge participants rose sharply (about 37 to 54 for Bush, 39 to 53 for Gore), while low-knowledge participants barely changed (about 29 to 31 and 31 to 29). So the gap between the groups grew. This fits the cognitive scientists’ point that existing knowledge “facilitates the acquisition of new information”: the people who already knew more learned more from the ads.
+
+Choice A correctly says high-knowledge participants benefited more, but that result supports the cognitive scientists’ view, not the political scientists’. Choice B says the cognitive scientists’ phenomenon did not occur, but the data suggest it did. Choice D says the ads had the predicted result (smaller differences), but the differences grew rather than shrank.
 
 116.
 
@@ -5488,7 +5552,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says finer fiber (smaller diameter) is softer. The Navajo-Churro was selected to keep a coarse outer coat (35 microns or higher), yet its inner fiber ranges from 10 to 35 microns. At its finest, 10 microns, it is softer than the mouflon’s inner fiber (15) and the Merino’s (17–21). This is the surprising point that “Yet” sets up.
+
+Choice B fails because the Navajo-Churro’s inner fiber minimum (10) is smaller than the mouflon’s (15), not larger. Choice C fails because the Navajo-Churro’s inner fiber (10–35) varies widely rather than being uniform, and the mouflon’s outer fiber is listed as a single value (150). Choice D fails because the Merino’s inner fiber (17–21) is coarser than the mouflon’s (15), and the Navajo-Churro’s inner fiber can be as coarse as 35.
 
 117.
 
@@ -5511,7 +5577,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence needs a count lower than 36, and the table shows only 9 spotted frillgobies at station 3. Choice B misstates the data (station 3 had 136 blackspot sergeants), and Choices A (338) and D (65) are higher than 36.
 
 118.
 
@@ -5526,7 +5592,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To show that the ability is “universal across cultures,” a finding must show that people across all the societies could tell the two laugh types apart. B gives an overall correct rate of 64%, “substantially better than chance,” and similar recognition rates in Austria, Samoa “and the other societies in the study,” so the ability held across cultures.
+
+Choice A would weaken the conclusion, because judgments that depend on a society’s economic conditions are not uniform across cultures. Choice C is about variation in the laughs themselves, not about listeners’ ability to tell them apart. Choice D covers only two of the 21 societies and does not say listeners judged correctly, only that their judgments did not differ.
 
 119.
 
@@ -5541,7 +5609,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first study found that as vortices get larger, pressure fluctuations at the snout increase for narrow-headed fish but stay low for wide-headed fish. The hypothesis says greater pressure fluctuations make a fish more likely to avoid an obstruction. So with large vortices in low visibility, a wide-headed fish should avoid obstructions less often than a narrow-headed fish. C reports exactly this: the wide-headed devil catfish bumped into obstructions more often than the narrow-headed flat needlefish.
+
+Choice A compares individuals of the same species, which have the same head shape, so it does not test the role of pressure fluctuations. Choice B, with both fish bumping equally often, would weaken the hypothesis. Choice D gives a result for only one species, with nothing to compare it to.
 
 120.
 
@@ -5563,7 +5633,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion is that some species may store and move oxygen with “negligible” help from Mb, and P. buchholzi’s average Mb level is only 0.02. Choices A, B and D compare averages or variation among species without showing that any species has almost no Mb.
 
 121.
 
@@ -5586,7 +5656,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The example must be a bird that can fly but is not light, and the mute swan flies and averages 11.9 kg. Choice B misstates the condor’s mass (11.3 kg, not below 10), and Choices C and D name the Somali ostrich, which cannot fly.
 
 122.
 
@@ -5601,7 +5671,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion is that late subfreezing onset helps invasives more than natives. C shows both species producing leaves later in such years, but the extension was “much greater” for the invasive C. album than for the native L. borealis. Choice A shows the invasive stopping sooner, which is a disadvantage; Choice B shows no response at all; Choice D shows both species benefiting and adds an early spring, so the advantage cannot be tied to the autumn delay or to invasives.
 
 123.
 
@@ -5625,7 +5695,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The walnut prices are about 0.95, 1.25, 0.67 and 0.94 dollars per pound, so the lowest, about 0.67, was in the 2018/19 season. The other seasons all had higher walnut prices.
 
 124.
 
@@ -5640,7 +5710,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Nana remembers John’s sweater on soccer days and carries an umbrella “in case of rain,” which shows her planning ahead like a human. Choices A and B are about Mr. and Mrs. Darling, and Choice D only says Nana stopped barking.
 
 125.
 
@@ -5664,7 +5734,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The streaky rockskipper’s counts are about 3, 2, 0 and 2, so its highest count was about 3 individuals in January 2001. Choice A gives the Cocos frillgoby’s count in April, and Choices B (13) and C (38) are not in the data.
 
 126.
 
@@ -5686,7 +5756,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The honeybees’ maximum charge of about 140 pC is high enough to allow electrostatic pollen transfer, and Anna’s hummingbirds reach 800 pC, an even higher charge, so they should be able to do this too. Choice A fails because houseflies also carry a positive charge, just a lower one (about 70 pC). Choice C fails because 140 pC being enough shows only that the minimum is at most 140 pC, not that it is above 100 pC. Choice D fails because houseflies have a lower maximum charge than the honeybees, not a greater one, and a greater charge would help rather than prevent transfer.
 
 127.
 
@@ -5701,7 +5771,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Wade argues that the pieces came from a minstrel “working in the area around Heege’s home.” References that assume the audience knows Brackonwet and other small villages near Heege’s home suggest the pieces were performed for local listeners in that area. Choice B weakens Wade’s evidence by showing similar features in texts that were not performed, and Choices C and D say nothing about live performance by a local minstrel.
 
 128.
 
@@ -5716,7 +5786,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Vanya tells the professor that after twenty-five years of honest work he has “never given me one single word of thanks,” which shows he feels underappreciated. Choice B is spoken by the professor, and Choices C and D show Vanya’s lost respect for the professor, not his feeling of being unappreciated.
 
 129.
 
@@ -5739,7 +5809,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The journalist claims that non-English films without an Oscar nomination will struggle compared with nominated ones. B gives a counterexample: Instructions Not Included was not nominated yet earned \$44,467,206 in its lifetime, far more than the nominated Eat Drink Man Woman (\$7,294,403). Choice A mostly fits the claim, since the nominated film had higher lifetime earnings; Choices C and D compare films that share the same nomination status, so they cannot test the claim.
 
 130.
 
@@ -5754,7 +5824,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Jim imagining that he is “engine Number 36” with “the throttle was wide open” shows his energy and how absorbed he is in his game. Choice A shows him moving “very slowly” and “wretchedly,” Choice B shows his regret afterward, and Choice C only reports the accident.
 
 131.
 
@@ -5769,7 +5839,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The children stop their games to listen to the birds singing in the trees and cry “How happy we are here!”, showing they value the garden’s nature. Choices A and D are about the children losing the garden, and Choice C describes the seasons without showing the children’s feelings.
 
 132.
 
@@ -5784,7 +5854,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Courel and colleagues say the different uses of pottery came from cultural differences, not from local food availability. If people in both basins had broadly similar access to the same land and water animals, food availability cannot explain the difference, which leaves culture as the explanation. Choice C points to a difference in water resources, which would support the food-availability explanation instead; Choices B and D do not explain why the uses differed.
 
 133.
 
@@ -5799,7 +5869,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The scientist concluded that the BZMA-derived resin has the greatest potential “when practical considerations were taken into account,” and the text stresses that the β-cyclodextrin resin is “very expensive” while BZMA resin is “much cheaper.” A shows that BZMA resin absorbs only slightly less than the expensive resin and more than the other cheap resins for both compounds. That makes it the best performer among affordable options, which directly supports the conclusion.
+
+Choice B shows BZMA resin outperforming the others for only one of the two compounds, which is weaker support. Choice C puts BZMA resin on par with the other cheap resins, so nothing sets it apart from them. Choice D gives the top toluene result to the expensive resin and has BZMA resin only sharing the top trichloromethane result with the other cheap resins, so again nothing singles it out.
 
 134.
 
@@ -5823,7 +5895,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In each year, “undistributed income” (failing to meet the required charitable distributions) made up the largest share of total penalties: about 79%, 77% and 55%, more than any other reason. Choice B compares with Form 990 filers, which the graph does not cover. Choices C and D treat the percentages as average penalties or as shares of organizations, but the values are percentages of the total penalty.
 
 135.
 
@@ -5838,7 +5910,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If Across County Lines showed only photographers’ work, photographer Watson would fit it, but painter Logan and printmaker Gizlice would not. Choices B and C say nothing about the type of art, and Choice D would mean printmaker Gizlice fit the theme.
 
 136.
 
@@ -5853,7 +5925,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Saying that “Home is home, to the lowly as well as the great” and that it has “power over the mind, and the affections” shows that all people are emotionally attached to where they live. Choices A, B and D are about a secret, sleep and recommendations, not attachment to home.
 
 137.
 
@@ -5875,7 +5947,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student predicts that birds heavier than 150 grams do not use deceptive defenses. The pied-billed grebe averages 409 grams and is known to perform broken-wing display, a deceptive defense, so it contradicts the prediction. Choice A contradicts the table, which lists the grebe as a bird that performs the display. Choices B and D involve only birds under 150 grams, so they do not test the prediction.
 
 138.
 
@@ -5898,7 +5970,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If helicopter surveying tends to overestimate density, it could explain why the helicopter study by Choate et al. reported 10.24 cougars per 100 square kilometers, higher than the other studies. Choice C is about a radio-collar study, Choice D compares two studies that did not use helicopters, and Choice A is about study area (and misstates Choate’s area, which was 1,300).
 
 139.
 
@@ -5913,7 +5985,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says autofiction patterns the protagonist’s life on the author’s, uses a first-person point of view, and uses a voice so “forthright” that it is almost confessional. A matches all of this: the protagonist’s family is “virtually identical” to Vuong’s, the protagonist narrates the novel, and the tone is “surprisingly frank.” This supports calling the novel representative autofiction that blurs the line between author and character.
+
+Choice B stresses the novel’s unique letter form and says nothing linking the protagonist to Vuong. Choice C is about blurring poetry and fiction, not author and character. Choice D does show a resemblance to Vuong, but the protagonist never gives his real name, which departs from the typical practice of naming the protagonist after the author, and it says nothing about the forthright voice.
 
 140.
 
@@ -5936,7 +6010,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says that when tariffs are removed, a country where domestic production is “relatively expensive” tends to see its production suppressed by cheaper imports. So a country whose production rises after tariffs end is likely one where production is relatively inexpensive. The table shows production rising in Argentina (+0.90%) and the United States (+1.76%) but falling in India (−1.34%) and Russia (−3.48%), which supports the student’s claim.
+
+Choice B focuses on prices, which the text does not link to the cost of production, and prices fall in only two of the four countries, not “most.” Choice C is false: prices rise in Argentina and the United States. Choice D compares total production, but the table shows only percent changes, not totals.
 
 141.
 
@@ -5951,7 +6027,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that the play mocks sophists for an exaggerated sense of their own wisdom, so the quotation should show a sophist inflating his own intellect. In C, Socrates refers to his own teachings as “clever” dogma about “abstruse matters,” praising his own ideas as he talks to a customer.
+
+Choice A is spoken by Strepsiades, not a sophist, and only urges his son to become one. Choice B is also Strepsiades describing what sophists teach and claim to others, not how they see their own wisdom. Choice D shows Socrates insulting a customer’s stupidity, which is about the customer rather than Socrates’s view of his own wisdom.
 
 142.
 
@@ -5974,7 +6052,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researcher argues that GPS gives significantly higher distances than RTD. The caribou distance of 3,807 km was measured by GPS, so the RTD method would likely have given a smaller number. Choice A sets an unsupported lower limit of 2,155 km taken from the wolf, Choice C reverses the argument for the kob, and Choice D sets the kob’s GPS distance above 3,807 km, a figure from a different species.
 
 143.
 
@@ -5989,7 +6067,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It says irrigation is “a requirement” in Southern California’s dry desert areas but “less necessary” in the more humid north, so climate makes irrigation essential in some parts of the state but not others. Choices B, C and D discuss irrigation history, methods or general usefulness without contrasting parts of the state.
 
 144.
 
@@ -6011,7 +6089,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Wintering honeybees’ maximum charge of 350 is high enough for electrostatic pollen transfer, and red mason bees reach 770, an even higher charge, so they should also be able to do this. Choice A fails because houseflies (70) have a lower charge than the honeybees, and a higher charge would help rather than prevent transfer. Choice B fails because houseflies also carry a positive charge, and Choice C fails because 350 being enough shows only that the minimum is at most 350, not above 300.
 
 145.
 
@@ -6034,7 +6112,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Tribal economic activity (about \$7.31 billion) is greater than accommodation/food services (about \$5.24 billion) but less than retail (about \$10.74 billion) and health care (about \$13.73 billion). Choices B, C and D misplace tribal activity relative to retail or health care.
 
 146.
 
@@ -6057,7 +6135,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says people view large (dilated) pupils positively and that a dark iris makes the pupil hard to tell apart, so it can look larger. In the table, the dark-iris dogs (images 11 and 3) were rated friendlier (3.18 and 3.88) than the light-iris dogs (2.08 and 1.61). Participants were also more willing to keep them (1.85 and 2.35 versus 1.5 and 1.3) and to interact with them (2.05 and 2.65 versus 1.75 and 1.6). So the positive response to large-looking pupils in people seems to extend to dogs.
+
+Choice A reverses the data: responses to dark-iris dogs were more positive, not more negative. Choice B is contradicted by the clear pattern linked to iris shade. Choice D refers to dogs’ actual pupil size and to a comparison with people’s pupils, neither of which the table measures.
 
 147.
 
@@ -6072,7 +6152,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text claims two things: the species compete for nesting sites, and birds have a competitive advantage. In C, wasps nested much more often in the manipulated boxes, where birds were excluded, showing that birds normally take sites the wasps would otherwise use. In 80% of first co-occupations of normal boxes, the wasps left and the birds stayed, showing that birds win the competition.
+
+Choice A gives vacancy rates, which show neither competition nor which species wins. Choice B shows the species rarely sharing boxes, but wasps nesting in fewer than half of the bird-free boxes does not show that removing birds helped the wasps, and nothing shows a bird advantage. Choice D says only which species arrived first in a few shared boxes, not which one kept the box.
 
 148.
 
@@ -6094,7 +6176,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The student predicts that birds heavier than 150 grams do not use deceptive defenses. The horned grebe averages 385 grams and is known to perform broken-wing display, a deceptive defense, so it contradicts the prediction. Choice B contradicts the table, which lists the grebe as a bird that performs the display. Choices C and D involve only birds under 150 grams, so they do not test the prediction.
 
 149.
 
@@ -6115,7 +6197,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis says males (who leave home) should share fewer of their mothers’ dietary preferences than females. The table fits this on both measures: the share of the mother’s diet also eaten by the offspring is lower for male individual 17 (59.5) than for female individual 5 (65), and the part of the offspring’s diet not shared with the mother is higher for individual 17 (20) than for individual 5 (10).
+
+Choice A is wrong because 59.5 is more than half, not “significantly less than half.” Choice C states facts that are true for both individuals, so it shows no male-female difference. Choice D gives ranges that do not appear in the table; each individual has a single value, and individual 17’s value is 59.5, not 8% to 19%.
 
 150.
 
@@ -6130,7 +6214,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The partition hypothesis says Eospermatopteris lived in tropical deltaic forests and Archaeopteris lived in a different biome, arid floodplain forests. A site where both plants lived at the same time in one arid floodplain forest would not fit this separation, so it supports Khudadad’s conclusion. Choice D fits the hypothesis, Choice A describes a change after the Devonian period, and Choice C mentions other species without saying anything about the two biomes.
 
 151.
 
@@ -6145,7 +6229,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Specificity” in the data matches the detail rating (a higher rating for “reported data with more detail”). If the Socolof study had a lower detail rating than the DTSC study, the conclusion that it was more specific would be challenged. Choice A concerns traceability, which measures how clearly procedures are described, not detail. Choices C and D give ratings for only one study, so they allow no comparison.
 
 152.
 
@@ -6167,7 +6251,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Great Britain reported the most species (18), and even that is fewer than all 23, so Denmark (12) and Switzerland (11) are also short of 23. This shows that none of the three countries grows all 23 species. Choice A does not rule out any country growing all 23, and Choices B and C describe information that is not in the table.
 
 153.
 
@@ -6190,7 +6274,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mali has a large population (17,600,000) but a low density (14.2), while Comoros has a much smaller population (788,000) but a much higher density (363.1), which is exactly the student’s point. The table has no 2010 data (Choice A), Choice C does not compare populations, and Choice D discusses only one country.
 
 154.
 
@@ -6205,7 +6289,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Aristophanes mocks the sophists’ practices and views as foolish. In Choice D, Socrates, a sophist, studies astronomy while hanging in a basket and gives a strange explanation: he needed to have “suspended the intellect” and mixed his thought “with its kindred air.” The absurd practice and the absurd reasoning together make the sophist look foolish.
+
+Choice A is wrong because Socrates is calling his customer stupid, so the foolishness belongs to the customer, not to the sophist. Choice B only shows Strepsiades urging his son to study; nothing in it mocks sophists. Choice C shows Strepsiades sharing what he learned and asking for secrecy, which does not present sophist practices or views as foolish.
 
 155.
 
@@ -6228,7 +6314,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Washington implemented RSRs in 2009, the latest year in the table. The other states did so earlier: New Jersey in 2006, Virginia in 2003 and Wisconsin in 2002.
 
 156.
 
@@ -6251,7 +6337,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In 1995, Kazakhstan mined 0.26 million metric tons, the smallest amount in the table. Poland (0.38), the United States (1.85) and Chile (2.49) all mined more.
 
 157.
 
@@ -6266,7 +6352,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that there is strong support for building more HSR lines in the United States, and this respondent says the country “needs to build more high-speed rail lines.” Choice D opposes more lines, Choice A prefers buses, and Choice B only describes travel experience.
 
 158.
 
@@ -6281,7 +6367,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If most museums keep visitors from getting close to the art, people cannot examine it as carefully as they can online, where they can zoom in on a high-quality image. The other choices do not show any limit on how closely visitors can look at works in a museum.
 
 159.
 
@@ -6304,7 +6390,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the potential for residential development is greatest for hubs “far away from city centers.” Lille Europe is on the urban periphery, while København H is an urban hub, so Lille Europe has the greater potential. Choice C reverses this relationship, and Choices A and D compare hubs of the same location type (both periphery, or both urban), so the text gives no basis for ranking them.
 
 160.
 
@@ -6319,7 +6405,11 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers concluded that shoreline hardening hurts waterbirds more than land development does, and a low IWCI score means low community integrity. To challenge this, a finding must show that a site with more hardening but less development did better than a site with less hardening but more development.
+
+Mill has low development and high hardening, yet its communities scored higher than those at Langford, which has more development and less hardening. This suggests development may be more harmful than hardening, which contradicts the conclusion.
+
+Choice A shows the opposite result (the high-hardening site scored lower), so it supports the conclusion. Choice B gives no clear comparison between the effects of hardening and development. Choice D compares a site high in both with a site low in both, so it cannot show which factor matters more.
 
 161.
 
@@ -6334,7 +6424,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that memoirs of famous people are often not straightforward or candid. Choice A says a “[deceptive] light” around “[famous] names” can “mislead” readers until they cannot see “the pure light of Truth,” which matches the claim. Choice B is about whether a biography’s subject must be famous, Choice C is a general call for truthfulness that does not mention famous people, and Choice D is about sleep.
 
 162.
 
@@ -6349,7 +6439,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker asks that each “ill thought” in her heart should “bring ill luck” to her, which is an external negative consequence for uncharitable feelings. The other quotations do not link bad feelings to bad outcomes.
 
 163.
 
@@ -6371,7 +6461,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Coggalbeg Hoard is the only hoard listed with gold pieces alone, which shows the hoards had different contents. Choice A is wrong because only the Ardagh Hoard contained bronze, Choice C because Coggalbeg contained gold, and Choice D because the Balline Hoard also contained silver.
 
 164.
 
@@ -6386,7 +6476,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Quality assessments usually focus on compressive strength alone, and Ptacek et al. found that high gas permeability is linked to “increased deterioration” of aging concrete. This suggests that gas permeability is a useful durability indicator to add to assessments. Choice A goes too far, since the text never compares the reliability of the two tests. Choice B reverses the finding, and Choice C is wrong because the text says nothing about curing conditions and compressive strength.
 
 165.
 
@@ -6401,7 +6491,11 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student’s conclusion is that all border collies tend to tilt their heads. The six gifted dogs were all border collies and did tilt their heads, but the typical dogs “almost never tilted their heads.”
+
+If most of the typical dogs were border collies, then many border collies almost never tilted their heads. That would show head-tilting is not a trait of all border collies, perhaps only of the gifted ones, which directly challenges the conclusion.
+
+Choice A is about which side the gifted dogs tilted to, not about whether border collies in general tilt. Choice C is about fetching success, not head-tilting. Choice D is about why some typical dogs tilted, but it says nothing about their breed.
 
 166.
 
@@ -6416,7 +6510,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both prints show unusual subjects (a serrated metal fragment and a corroded staple) in a minimalist way that emphasizes “the innate qualities of manufactured materials,” and the text says this pushes “traditional boundaries for figurative art.” So both what is shown and how it is shown set the prints apart from conventional art. Choice A gives the artists a goal the text never mentions, Choice C discusses printing methods, which the text does not compare, and Choice D is not supported, because the text says this interest “first emerged” at that time rather than copying an earlier movement.
 
 167.
 
@@ -6431,7 +6525,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is about cultivating individuals rather than comparing them. Choice C says we do not “measure the cabbage-stalk by the corn-stalk” but instead “nourish both, to its best growth,” which illustrates both parts of the claim. Choices A and B describe good conditions for people but do not reject comparison, and Choice D is about the family and the state.
 
 168.
 
@@ -6446,7 +6540,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined sentence says geographical barriers alone cannot explain why isolates are concentrated in mountainous areas. If Shoshone, a member of a language family, spread across a region as mountainous as the Esselen homeland, then mountains did not stop that family from expanding, so something other than terrain must also be involved. Choice A describes how people got food without linking it to language spread, Choice B is about vocabulary, and Choice D is about non-mountainous areas.
 
 169.
 
@@ -6469,7 +6563,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table shows that Mexico mined 0.33 million metric tons of copper in 1995. The other values belong to Peru (0.38), the United States (1.85) and Indonesia (0.44).
 
 170.
 
@@ -6484,7 +6578,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The quotation says the Neverland “woke into life” again because Peter “was on his way back,” which shows activity resuming as he returns (and so implies it had stopped). The other quotations do not describe the island’s activity changing with Peter’s presence.
 
 171.
 
@@ -6499,7 +6593,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Nature is “as she had found it before,” but Camilla now senses “a new strangeness” in everything around her, which is a change in how she perceives her surroundings. The other choices describe her actions or feelings, not a change in how she sees her surroundings.
 
 172.
 
@@ -6514,7 +6608,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researcher claims that as languages spread farther from humanity’s origin in Africa, each new language kept fewer sounds. If languages that emerged in Europe and Western Asia, farther from Africa, tend to have more sounds than African languages, this directly contradicts the claim. Choices A and C fit the claim, and Choice D concerns only languages within Africa and does not compare them with earlier ones.
 
 173.
 
@@ -6538,7 +6632,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. NPK fertilizer is inorganic, so farmers without inorganic additives can use only biochar, compost or both. Of these, biochar and compost together gave the largest weight (979.3 g), length (6.76 cm) and diameter (13.68 cm). Choice A requires NPK fertilizer, and biochar alone (915.7 g) and compost alone (864.8 g) produced smaller fruit.
 
 174.
 
@@ -6561,7 +6655,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Comparing the 50–64 group with the 30–49 group, 58% versus 53% make resolutions about personal relationships (more likely), and 56% versus 63% make resolutions about finances (less likely). Both parts of Choice B match the table.
+
+Choice A is not supported, because neither the text nor the table shows which categories are combined by people who make more than one resolution. Choice C goes beyond the data: the table covers only resolution makers, not all adults, and some values rise with age (personal relationships: 53% to 58%). Choice D reverses the data: 79% of 18–29-year-olds versus 80% of 30–49-year-olds make health and exercise resolutions.
 
 175.
 
@@ -6576,7 +6672,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined claim has two parts: Beloved uses literary realism, and it sets that realism beside Black American cultural traditions, as magical realist novels combine realism with traditional, antirealistic elements. Choice D says Beloved mostly “conforms to the conventions of realistic fiction” but also uses elements from Black American traditions that “transcend” realism. This matches both parts.
+
+Choice A describes a tension between Black American traditions and Latin American magical realism, not between realism and those traditions. Choice B makes a claim about the magical realist tradition of Latin America instead of showing that Beloved itself juxtaposes realism with these traditions. Choice C stresses that the traditions’ influence stays “constant,” rather than setting them against the novel’s realism.
 
 176.
 
@@ -6599,7 +6697,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Tetris (puzzle, 43,000,000) and Super Mario Brothers 2 (platformer, 7,460,000) sold more than the education game (4,000,000) and the sports game (2,420,000). Choices A and B pair genres with very different sales, and Choice D is wrong because sports had the lowest sales.
 
 177.
 
@@ -6622,7 +6720,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that simply applying a positive voltage does not increase adhesion. At 1 V, adhesion was about 8 kPa, the same as at 0 V, so a positive voltage was applied without any increase. Choice A is wrong because adhesion at 0 V was about 8 kPa, Choice B because the highest value was about 40 kPa, and Choice C because 2 V (about 14 kPa) was higher than 1 V.
 
 178.
 
@@ -6637,7 +6735,11 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The conclusion is that a lack of crop variety may reduce the total pollen collected. Kampar is surrounded by monoculture farms, and Kerinci has multiple crops.
+
+If honey from Kerinci colonies contained significantly more pollen than honey from Kampar colonies, the site with more crop variety would show more pollen collection, which directly supports the conclusion.
+
+Choice A suggests less foraging at the more varied site, which points the other way. Choice C is about the variety of pollen sources, not the total amount of pollen. Choice D compares two colonies at Kerinci only, so it says nothing about crop variety.
 
 179.
 
@@ -6682,7 +6784,11 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Social buffering means the presence of another member of the species reduces stress. The researchers measured stress as the percent change from baseline to peak heart rate, with higher values meaning more stress.
+
+A lower percent change with a companion than both alone and with a rope shows that another snake, not just any object, reduced the stress response, which is evidence of social buffering.
+
+Choice A uses peak heart rate rather than the study’s measure, and it shows no difference between a companion and a rope. Choice B gives lower baseline and peak rates, but the percent change between them could still be the same or larger. Choice D shows a larger stress response with a companion, which contradicts social buffering.
 
 ## Reading and Writing
 
@@ -6699,7 +6805,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The character calls Oz “this beautiful country” and Kansas “the dry, gray place,” which presents Kansas as less appealing than Oz. The other quotations do not compare Kansas with Oz.
 
 2.
 
@@ -6722,7 +6828,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Consumers benefit from lower prices. Under the TFA, all four prices fall (from −0.37% to −1.76%), while under tariff removal only processed foods fall (−1.00%) and the other three rise. Choices B and D misstate the tariff-removal results, and Choice C is accurate but covers only rice, so it does not show the overall pattern.
 
 3.
 
@@ -6737,7 +6843,11 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The researchers concluded that shoreline hardening hurts waterbirds more than land development does, and a low IWCI score means low community integrity. To challenge this, a finding must show that a site with more hardening but less development did better than a site with less hardening but more development.
+
+Mill has low development and high hardening, yet its communities scored higher than those at Langford, which has more development and less hardening. This suggests development may be more harmful than hardening, which contradicts the conclusion.
+
+Choice A shows the opposite result (the high-hardening site scored lower), so it supports the conclusion. Choice B gives no clear comparison between the effects of hardening and development. Choice C compares a site high in both with a site low in both, so it cannot show which factor matters more.
 
 4.
 
@@ -6760,7 +6870,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For human selection of dark irises, dark-eyed dogs must have been perceived more positively. The dark-iris dogs in images 3 and 6 were rated friendlier (3.88 and 4.03) than the light-iris dogs in images 14 and 20 (2.11 and 2.08), and they scored higher on willingness to keep and to interact. Choice B compares dogs with the same iris color, Choice C is wrong because participants did not rate iris color, and Choice D misreads the table, since participants were less willing to keep or interact with the light-iris dogs.
 
 5.
 
@@ -6775,7 +6885,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The authors warn against “idle curiosity” and ask readers to be “content with the facts” and “seek not to lift the veil” over the subject’s private life. Choice A is a general point about truthfulness, Choice B announces that a secret is about to be shared, and Choice D is about the meaning of home.
 
 6.
 
@@ -6798,7 +6908,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The lowest weight is about 300 pounds, for bear 126, a 5-year-old female. The other choices describe bears that weigh 350, 750 or 850 pounds.
 
 7.
 
@@ -6822,7 +6932,11 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says needles allowed finer cord and smaller holes, giving tighter, more thermally efficient seams. Malaya Syia used awls, so its clothing should have less efficient seams than clothing from sites that used eyed needles.
+
+The table shows eyed needles at only two sites: Khayrgas Cave and Shizitan. So Malaya Syia’s seams would be less efficient than the seams at both of these sites.
+
+Choice A lists two sites that used awls, like Malaya Syia, so there is no reason to expect a difference. Choices B and C each pair a needle site with Yafteh Cave, which used awls, so they are only half right.
 
 8.
 
@@ -6845,7 +6959,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Albuquerque has 4,355 residents who often biked to work, the lowest number in the table. Boulder (5,314), Boston (8,873) and New York (48,601) all have more.
 
 9.
 
@@ -6867,7 +6981,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Mississippi River is the longest in the table at 6,084 km, longer than the Yenisey (5,816 km). The Zambezi and Snake Rivers do not appear in the table.
 
 10.
 
@@ -6890,7 +7004,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Netherlands lost 564 hours, which is less than Denmark’s 649 but more than Colombia’s 325 and Mexico’s 177. Choice B is wrong because hours fell in the Netherlands. Choice C is wrong because Denmark’s percent decrease (32%) was greater than the Netherlands’ (28%), and Choice D is wrong because Mexico’s decline was smaller.
 
 11.
 
@@ -6911,7 +7025,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Eritrea has 1 volcano active since 1960, and Vanuatu has 8, so Eritrea has fewer. Choice A is wrong because Eritrea has 2 volcanoes active since 1800, Choice B reverses the comparison, and Choice D is wrong because 2 is not equal to 9.
 
 12.
 
@@ -6926,7 +7040,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The character contrasts “this beautiful country” (Oz) with “the dry, gray place you call Kansas,” which shows Kansas is less appealing. Choice D describes Kansas as gray but makes no comparison with Oz, and Choices A and C do not compare the two places.
 
 13.
 
@@ -6941,7 +7055,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says people’s willingness to walk to transit is influenced by “well-enforced low speed limits.” If enforcement of speed limits in the neighborhood has greatly increased in the ten years since the survey, residents’ willingness to walk has likely changed, so the old survey may no longer reflect their feelings. Choice C is about weather, which says nothing about change over time, and Choices A and D involve factors the text does not connect to willingness to walk.
 
 14.
 
@@ -6964,7 +7078,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The conclusion is about the Iron Age, when the LP allele frequency was 50% in Great Britain but only 7% to 9% in Austria, Slovakia and Spain. Choice B uses the modern-day figures but labels them as Iron Age, Choice C gives only Great Britain’s value with no comparison, and Choice D compares time periods instead of regions.
 
 15.
 
@@ -6979,7 +7093,11 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The tendency in question is that aesthetics (how costumes look) often outweigh historical accuracy. The student needs a quotation in which the designer departs from historical accuracy for a reason of appearance.
+
+In Choice C, the designer leaves out the extra fabric typical of the period because it made the costumes “unappealingly bulky.” This is a choice of appearance over accuracy, which is the tendency described.
+
+Choice A gives a practical reason (difficult costume changes), not an aesthetic one. Choice B explains why changes went unnoticed but does not say that appearance motivated them. Choice D gives a practical reason as well: keeping actors from overheating.
 
 16.
 
@@ -7002,7 +7120,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table shows that bear 122 is male, 3 years old and about 200 pounds. The other choices describe bears 103, 173 and 117.
 
 17.
 
@@ -7017,7 +7135,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that Joe is both powerful and tender. Choice C compares him to a steam-hammer that can “crush a man or pat an egg-shell” and names his “combination of strength with gentleness,” which shows both traits at once. Choice A shows only health and strength, Choice B describes his clothes, and Choice D shows a nervous gesture, so none of them shows both power and tenderness.
 
 18.
 
@@ -7034,7 +7152,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. On the graph, the striated rockskipper line reaches its highest point, 5 individuals, in July 2001. Choice A (16 in October) and Choice B (15 in July) do not match the rockskipper line, and Choice C (72) does not appear on the graph at all.
 
 19.
 
@@ -7049,7 +7167,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that the period eye has “significantly influenced the practice of art history” since it was introduced in the 1970s. If many art historians since the late twentieth century have focused on how artworks were interpreted when they were created, the field has clearly adopted Baxandall’s approach. Choice A describes work done before the 1970s, so it cannot show Baxandall’s influence; Choice B suggests historians rejected a key part of his idea (artists’ intentions); and Choice C describes a difficulty, not an influence.
 
 20.
 
@@ -7064,7 +7182,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined claim is that participants may have succeeded partly by using “additional context” from the images or sounds in the videos, not from the gestures alone. If food was visible whenever apes made the mouth-touching gesture that participants correctly read as a request for food, then participants could have guessed the meaning from the food in the video. That is exactly the kind of extra visual context the claim describes.
+
+Choice A weakens the claim: success was the same with or without ape sounds, so sound did not help. Choice C shows that some gestures were easier to read than others but says nothing about context in the videos. Choice D shows that participants did better than chance, which supports their success but not the idea that context explains it.
 
 21.
 
@@ -7081,7 +7201,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The conclusion is that emphasizing density over preferences gave the best results, meaning predictions closest to the measured values. The graph shows measured proportions of about 0.76 for US 2 and 0.79 for CI 2. The density-emphasis model predicted about 0.68 and 0.85, both close to those values. The preference-emphasis model predicted about 0.47 and 0.33, which fall between 0.3 and 0.5 and are much farther from the measured values. So Choice D accurately shows why the density assumption worked better.
+
+Choice A is wrong because the density predictions are closer to the measured values, not farther. Choice B misreads the graph: the density model underestimated US 2 (about 0.68 versus 0.76) rather than overestimating it. Choice C makes only a comparison between the two models’ predictions and never compares them with the measured values, so it cannot show which assumption gave better results.
 
 22.
 
@@ -7098,7 +7220,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Dantes digs, attacks the wall with a pickaxe, then cuts the “strongest olive-tree” to use as a lever, which shows he is determined to move the rock. The text says nothing about fear of entering (Choice B), confusion about why the opening was hidden (Choice C), or impatience and clumsy errors (Choice D).
 
 23.
 
@@ -7121,7 +7243,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The maximum depths of Acropora echinata (25 meters) and Danafungia scruposa (27 meters) differ by only 2 meters, the smallest difference of any pair. The other pairs differ much more: 15 and 80 meters (Choice A), 15 and 25 meters (Choice B), and 27 and 80 meters (Choice D).
 
 24.
 
@@ -7136,7 +7258,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The conclusion is that there “must have been a trade link” between South Asia and Oc Eo, based on turmeric remnants and South Asian–style grinding slabs found at Oc Eo. If many people migrated from South Asia to Southeast Asia during the period when Oc Eo flourished, those migrants could have brought turmeric and their style of grinding slab with them. That explains the evidence without any trade, so the conclusion that trade “must” have existed is weakened.
+
+Choice A, showing other South Asian artifacts in Southeast Asia, fits a trade link. Choice C describes an indirect trade link through Malaysia, which the conclusion explicitly allows (“whether direct or indirect”). Choice D concerns spices from the Maluku Islands, which says nothing about the connection to South Asia.
 
 25.
 
@@ -7151,7 +7275,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student claims the temple’s users knew that materials affect sound and deliberately used that knowledge. Placing curtains inside the temple “to minimize reverberation and confine the sound” is a deliberate use of a material to control sound. Choices A and D describe the temple’s acoustics without showing deliberate use of materials, and Choice B is about the shape of the ceiling and modern concert halls, not materials.
 
 26.
 
@@ -7174,7 +7298,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In every year from 2003 to 2005, undistributed income (failing to meet the charitable distribution requirement) accounts for 88 to 90 of the Form 4720s in the table, far more than any other activity, which accounts for 9 or fewer. So filers were more likely to file for that reason than for any other. Choice A reverses the data (excess business holdings is only 1), Choice B is about Form 990 filers, who are not in the table, and Choice C is about penalty amounts, which the table does not show.
 
 27.
 
@@ -7198,7 +7322,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Hh4 runs from 6 Ma to 4.75 Ma. MFS’s ratio, 0.709000, matches an age of 5.86 Ma in the table. PFBV’s ratio, 0.709028, falls between 0.709020 (5.40 Ma) and 0.709040 (4.75 Ma), so PFBV is between about 5.40 and 4.75 Ma. Both ages fall within Hh4, confirming the mammalian fossil evidence, and PFBV’s age is younger, so it was deposited more recently than MFS.
+
+Choice A is wrong because MFS (5.86 Ma), not PFBV, is closer to the Hh3–Hh4 boundary at 6 Ma. Choice B is wrong because the two sites have different ratios and therefore different ages, not the same age. Choice C is wrong because both sites fall within Hh4, so the strontium data fully support the earlier estimate rather than only partially.
 
 28.
 
@@ -7221,7 +7347,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In 2019, young adult paperbacks averaged \$18.40, lower than comics and graphic novels (\$20.60), mathematics (\$76.99), and reference (\$148.88).
 
 29.
 
@@ -7236,7 +7362,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The hypothesis is that steel is better than concrete for a tall building’s lower floors, which must “support the enormous weight of the upper floors.” If, after a century of simulated wind and gravity, the building with concrete lower floors ended up several inches shorter, its lower floors were compressed more by the weight above them. The steel lower floors held their shape better, so this finding supports steel.
+
+Choice A shows the steel base changing shape, a sign of weakness. Choice B shows the steel building bending more in wind, which favors concrete. Choice C shows vibrations lasting longer in the steel building, which also favors concrete.
 
 30.
 
@@ -7259,7 +7387,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table lists Albuquerque, New Mexico, at 1.6 percent. The other values belong to Berkeley (9.0), Phoenix (0.6), and Washington, DC (4.6).
 
 31.
 
@@ -7274,7 +7402,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is a contrast between how the Wizard presents himself and what he is really like. In Choice D he calls himself “Oz, the Great and Terrible,” yet he is a “little man” speaking “in a trembling voice,” a clear gap between his grand self-description and reality. Choice A explains how others came to think he was a wizard, not how he presents himself, and Choices B and C show no such contrast.
 
 32.
 
@@ -7297,7 +7425,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table shows bear 158 as male, 5 years old, and approximately 250 pounds. The other choices give the data for bears 127, 132, and 310.
 
 33.
 
@@ -7312,7 +7440,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that innovation in irrigation was driven partly by the climate in some parts of California. Choice D says “competition for scarce water resources in Southern California inspired” a new technique, sprinkler irrigation, which uses less water. The scarcity of water in that region is the condition that produced the innovation, so this quotation links a regional condition to a new technique.
+
+Choice A connects climate (humidity) to whether irrigation is needed, but it never mentions any innovation in techniques. Choice B stresses how important irrigation is today, with nothing about climate or innovation. Choice C describes an early system in what is now Arizona and its lasting design features, not a California innovation driven by climate.
 
 34.
 
@@ -7327,7 +7457,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis is that Ag-NP buildup in earthworms could serve as a proxy for buildup in vertebrates such as house mice. A proxy is only useful if its measurements predict the real ones, so if earthworm and mouse concentrations show “no reliable correlation,” the earthworm cannot stand in for the mouse. Choice A, a fixed ratio, would actually make the earthworm a good proxy; Choices B and D describe differences between the species that do not affect whether one predicts the other.
 
 35.
 
@@ -7348,7 +7478,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researcher claims that failing to meet the minimum distribution requirement (undistributed income) was the “single largest source” of penalties. The table shows that undistributed income accounted for 55 percent of penalties, while self-dealing accounted for 40 percent and taxable expenditures for 4.5 percent. Even together, the other two categories total only 44.5 percent, less than 55 percent, so undistributed income is the largest single source.
+
+Choice B is about average penalties per foundation, which does not show which category was the largest total source (and the table suggests self-dealing penalties were larger on average). Choice C refers to the following year, which the table does not cover. Choice D contradicts the table: self-dealing paid 40 percent, less than 55 percent.
 
 36.
 
@@ -7371,7 +7503,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers recommend the 10% SSA mixture over mixtures with more SSA, so the support must show that 10% SSA performs well while higher percentages do not. The 10% mixture’s strength was 24.8 on day 7 (greater than the control’s 22.3) and 25.4 on day 28 (about equal to the control’s 26). The 20% and 40% mixtures were weaker than the control on both days (18.8 and 12.8 on day 7; 21.5 and 14.9 on day 28). So only the 10% mixture keeps strength comparable to the standard mixture.
+
+Choice A misreads the table: the 10% mixture’s strength increased from 24.8 to 25.4. Choice B focuses on change over time, which does not show that the 10% mixture is stronger than the others. Choice D compares only the 20% and 40% mixtures and says nothing about the 10% mixture.
 
 37.
 
@@ -7394,7 +7528,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The two lowest weed biomasses belong to guar gum (10) and polyethylene (2), and their fruit yields differ sharply: guar gum has the highest yield (720) and polyethylene the lowest (28). Choices B, C and D all involve psyllium husk or newsprint pulp, which do not have the lowest weed biomasses.
 
 38.
 
@@ -7416,7 +7550,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The assertion compares the neural network repeller with the continuous repeller, and the table shows damage of 6 for the neural network repeller versus 7.3 (about 7) for the continuous repeller. Choices A and B compare with the control area instead of the continuous repeller (and Choice A gives the wrong value for the neural network repeller), and Choice D contradicts the table.
 
 39.
 
@@ -7439,7 +7573,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A negative effect value means a harmful effect, and the only negative values belong to leafy spurge (−0.8428) and prickly pear (−0.4703). The other choices include the sticky catchfly or Canadian wood betony, which have positive values.
 
 40.
 
@@ -7454,7 +7588,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis is that steel is more suitable than concrete for a tall building’s lower floors, which must support the weight of the floors above. If the building with concrete lower floors ended the century-long simulation several inches shorter, its lower floors were compressed more under that weight, while the steel lower floors held up better. This supports steel.
+
+Choice A shows the steel structure’s base changing shape, which is a weakness. Choice C shows vibrations lasting longer in the steel structure, and Choice D shows more stress and deformation in the steel structure; both favor concrete instead.
 
 41.
 
@@ -7476,7 +7612,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table shows fungal growth was much higher at 100% RH for 24 hours/day (1.9641 generations/day) than at 85% RH for 18 hours/day (0.6663). The text says that when fungal growth increased, it was “mainly due to” A. hongkongensis, so the 100%/24-hour sample would have more A. hongkongensis relative to the 85%/18-hour sample. Choices A, B and D require data on bacteria, which the table does not give.
 
 42.
 
@@ -7491,7 +7627,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student says Schoonmaker’s goal was to keep viewers focused on the actors rather than on continuity details. A viewer who was watching Faith “far too closely to notice” the dessert shows exactly that. In Choices A, C and D, the viewer did notice the dessert changing, so the continuity error drew attention away from the actors.
 
 43.
 
@@ -7506,7 +7642,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that bonobos combine calls so that “the order carries meaning,” and that the pairs are deliberate rather than chance. Choice D shows that a yelp alone and a peep alone each serve as an imperative, but when they are combined in a specific order, the pair reliably occurs in a different social context from either call alone. This means the ordered combination conveys something beyond its separate parts, which is the compositionality the researchers describe.
+
+Choice B also describes a pair, but it gives no information about what a peep means alone, so the different context could just reflect the peep itself rather than the ordered combination. Choice A describes a single call, not a pair. Choice C says what bonobos do not do and gives no evidence that their call order carries meaning.
 
 44.
 
@@ -7521,7 +7659,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The conclusion is that S. leucostigma associates T. caesius alarm calls specifically with danger. If the birds ignored random noise but froze or scattered at the alarm calls, their reaction was to the alarm calls, not to any sound. Choice A suggests the birds were reacting to the researchers, which weakens the conclusion; Choices C and D do not show that the birds react to alarm calls differently from other sounds.
 
 45.
 
@@ -7543,7 +7681,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion has two parts: the proposed model maximized profit, but it may not suit firms that need to minimize cash outflows (costs). The table shows the proposed model has the greatest total profit (11,344,003) but also a higher total cost (30,933,469) than the lexicographic model (30,528,134). The lexicographic model has the same cost as the heuristic model but a higher profit (10,470,340 versus 7,429,540), so a firm focused on keeping costs low could prefer it.
+
+Choice A compares revenue and profit but never mentions cost, the issue behind the second part of the conclusion. Choice B compares profit with LCFS revenue, which is unrelated to cash outflows, and the lexicographic model’s profit is not much greater than its LCFS revenue. Choice D notes the proposed model’s highest cost but omits the profit advantage and the fact that another model has a lower cost with a fairly high profit.
 
 46.
 
@@ -7558,7 +7698,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Despite talk of a grand new Opera House, “the world of fashion was still content” to gather in the “shabby” old Academy, so Archer’s social circle prefers the familiar to the new. Choice A is about Archer’s own changed reactions, Choice C describes where he is looking, and Choice D is about when to arrive at the opera.
 
 47.
 
@@ -7573,7 +7713,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says willingness to walk to transit is affected by factors such as “well-enforced low speed limits.” If enforcement of speed limits in the neighborhood has increased greatly since the ten-year-old survey, residents’ willingness to walk has likely changed, so the survey may no longer reflect their views. Choice A involves cyclists, a factor the text does not link to walking; Choice B describes weather effects but no change over ten years; and Choice D is about current riders’ satisfaction with stops, not neighborhood residents.
 
 48.
 
@@ -7596,11 +7736,11 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Regular rainwater averaged 0.90 mg/L DOC and 0.19 mg/L TDN. Every stemflow and throughfall sample in the table is higher on both measures: DOC ranges from 7.67 to 98.70 and TDN from 0.30 to 3.22. So rainwater that contacts trees consistently differs from regular rainwater, strongly supporting the conclusion. Choice D is wrong because TDN is higher, not lower; Choice B overlooks that throughfall is also higher than regular rain; and Choice A ignores that, despite varying sizes, every difference points the same way.
 
 49.
 
-The Qimmiq, an Arctic breed believed to date to before Europeans arrived in the Americas, descends from a precontact dog population. The Qimmiq carries a haplotype (a group of genetic variants inherited together from one parent) absent in European dogs but present in Northeast Asian dogs, supporting the idea that precontact breeds in the Americas descend from dogs that accompanied human migration from Asia during the last ice age. The Dixie dingo, a tan-coated breed native to the rural Gulf Coast of the United States, offers additional support: living individuals carry haplotype B217, part of a haplotype group unique to Northeast Asian dogs. <u>Many other precontact breeds, such as Canada’s Tahltan bear dog, disappeared through interbreeding with dogs brought from Europe.</u>
+The Qimmiq, an Arctic breed believed to date to before Europeans arrived in the Americas, descends from a precontact dog population. The Qimmiq carries a haplotype (a group of genetic variants inherited together from one parent) absent in European dogs but present in Northeast Asian dogs, supporting the idea that precontact breeds in the Americas descend from dogs that accompanied human migration from Asia during the last ice age. <u>The Dixie dingo, a tan-coated breed native to the rural Gulf Coast of the United States, offers additional support: living individuals carry haplotype B217, part of a haplotype group unique to Northeast Asian dogs.</u> Many other precontact breeds, such as Canada’s Tahltan bear dog, disappeared through interbreeding with dogs brought from Europe.
 
 Which finding, if true, would most directly undermine the underlined claim?
 A. Haplotype B217 is present in dog remains recovered in Northeast Asia and dating to before the emergence of the Dixie dingo.
@@ -7611,7 +7751,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined claim is that the Dixie dingo supports the idea of precontact descent from Asian dogs, because living Dixie dingoes carry haplotype B217, which is unique to Northeast Asian dogs. If Northeast Asian breeds were brought to the Gulf Coast in the 1900s and may be among the Dixie dingo’s recent ancestors, the dogs could have gotten B217 recently rather than from ancient migration, so the haplotype would no longer support the claim.
+
+Choice A shows B217 is old in Northeast Asia, which fits the claim. Choice B concerns other genes and does not explain where B217 came from. Choice D shows B217 in precontact North American dogs, which supports the claim.
 
 50.
 
@@ -7626,7 +7768,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The ecologists’ objective is to increase stony coral colonies “worldwide.” The tool so far has been tested only with Porites lutea, an Indian Ocean coral, using metabolites from Indian Ocean CCA. To show it could already support a worldwide goal, a finding must show that these Indian Ocean metabolites help corals elsewhere. Choice B does exactly that: they improve settlement for the Caribbean Orbicella faveolata and other species outside the Indian Ocean.
+
+Choice A shows the metabolites are stable, but it does not show that they help coral species beyond the Indian Ocean. Choice C concerns only Indian Ocean reefs and natural CCA, not the tool’s reach. Choice D again involves only Porites lutea and natural CCA, so it does not extend the scope beyond what was already tested.
 
 51.
 
@@ -7641,7 +7785,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Gird up your courage” and “keep going” directly encourage readers to persevere. Choice A only asks about a heavy heart, Choice B is about being what you look for in others, and Choice C describes neglecting a task rather than encouraging perseverance.
 
 52.
 
@@ -7656,7 +7800,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The scholars claim that the end mark after Riddle 68 may be a scribal error, which implies Riddle 68 is not a complete riddle on its own but may continue into Riddle 69. Choice C shows that Riddle 68 cannot be solved alone, shares its imagery and sound patterns with Riddle 69, and becomes solvable only when read with Riddle 69. That strongly suggests the two form a single riddle, so the mark separating them would be a mistake.
+
+Choice A notes a device that both riddles lack, but many separate riddles could also lack it, so it does not link 68 and 69 as one. Choice B likewise points to features shared with many other riddles. Choice D suggests a shared source, but two separate riddles can come from one source, so it does not show the end mark is an error.
 
 53.
 
@@ -7676,7 +7822,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The hypothesis is that emojis’ negative effect would be reduced when an emoji replaces its word. The substitute condition’s average rating (4.1) was higher than the supplement condition’s (3.6), so replacing the word did less harm than adding the emoji. Choice A ignores the supplement condition, which is needed to show a reduction; Choice B is irrelevant; and Choice C shows only the general negative effect, not its reduction.
 
 54.
 
@@ -7699,7 +7845,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The employee claims modular construction is more efficient than other methods, but the table shows only modular projects, with no data on projects built by other methods. Without that comparison, the claim cannot be supported. Choice A’s variation among modular projects does not address the comparison, Choice B uses one fast project without any comparison, and Choice C asserts a comparison the table does not provide.
 
 55.
 
@@ -7722,7 +7868,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Most countries need a larger share of direct-use electricity in 2050 than in 2020: Indonesia rises from 51 to 63 percent, South Africa from 9 to 30, and Taiwan from 1 to 17. The Netherlands stays at 79 percent in both years, so it is the exception. Choices A and C name countries whose share rises, and Choice D misreads Indonesia’s electricity per capita, which rises from 0.1 to 1.0.
 
 56.
 
@@ -7745,7 +7891,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tribal economic activity (about \$7.3 billion) is greater than construction (about \$6.8 billion) but less than wholesale trade (about \$10.7 billion) and transportation/warehousing (about \$12.4 billion). Choices A, B and C all misplace tribal activity relative to wholesale trade or transportation/warehousing.
 
 57.
 
@@ -7760,7 +7906,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The second team concluded that Teehan and Kandlikar’s study gave more “specificity in its data,” which corresponds to the detail rating (a higher rating for more detailed data). If that study had a lower detail rating than Oguchi’s study, the conclusion would be challenged. Choice B concerns traceability, which measures clarity of procedures rather than data detail, and Choices A and C are consistent with the conclusion.
 
 58.
 
@@ -7783,7 +7929,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the ridership column, Mexico has the largest value, 4.37 million rides, compared with 3.70 for France, 3.59 for Germany and 1.48 for the Netherlands. The other choices name countries with lower ridership.
 
 59.
 
@@ -7798,7 +7944,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Toto makes Dorothy cheerful, and this quotation says directly that Toto “made Dorothy laugh.” Choices A and B only describe what Toto or Dorothy is doing, and Choice C describes Toto’s looks, not his effect on Dorothy.
 
 60.
 
@@ -7813,7 +7959,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student claims designers sometimes include modern elements unintentionally. Choice C says total accuracy is impossible because designers’ “habits and tastes” will “always be influenced by modern styles,” which explains how modern elements slip in without the designer meaning to add them. Choice A is about accessories, Choice B states a goal, and Choice D concerns how accurate costumes look to audiences; none shows modern elements being included unintentionally.
 
 61.
 
@@ -7838,7 +7984,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In 1973 veterans were 74% of the House and 79.5% of the Senate, but by 2013 they were only 17.5% of each, a substantial decrease in both houses. Choice B is wrong because in 2003 the House (23%) was below the Senate (35%). Choice C is wrong because the percentages fell sharply after 1993 (for example, from 63% to 17% in the Senate). Choice D is wrong because in 1993 and 2003 the House percentages (40% and 23%) were not majorities.
 
 62.
 
@@ -7853,7 +7999,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Anne says her father’s mind “dwelt in Palaeolithic times” and that the “inconvenience of life” for him was living in “the modern world,” which shows his dislike of the present era. The other choices describe his indifference to others’ opinions, his obscurity, or an action, not his feelings about the present.
 
 63.
 
@@ -7876,7 +8022,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table lists Shoshone with 2,000 speakers. The other numbers belong to Tlingit (1,240), Dakota (17,860) and Mohawk (1,950).
 
 64.
 
@@ -7891,7 +8037,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lady Windermere calls it “a pity” that “we only get our lessons when they are of no use to us,” which is exactly a lament that information comes too late to be useful. The other choices are about words and actions, her coming of age, and not knowing where to turn.
 
 65.
 
@@ -7913,7 +8059,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table describes the Ardagh Hoard as “silver and bronze pieces,” while the other hoards contain gold jewelry and silver coins, so Ardagh is the only hoard with bronze. Choices A and C are wrong because the Derrinboy Hoard contained gold jewelry, and Choice D is wrong because the Ardagh Hoard did contain bronze.
 
 66.
 
@@ -7936,7 +8082,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The table lists Hopi with 6,080 speakers. The other numbers belong to Mohawk (1,950), Tlingit (1,240) and Zuni (9,620).
 
 67.
 
@@ -7959,7 +8105,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Bear 173 weighs about 400 pounds, more than bears 117 (325), 103 (275) and 122 (200).
 
 68.
 
@@ -7982,7 +8128,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table shows Zambia mined 0.33 million metric tons of copper in 1995. The other values are the 1995 amounts for Peru (0.38), Indonesia (0.44) and Canada (0.73).
 
 69.
 
@@ -7997,7 +8143,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The tide tries to push the boat “southward,” but “wind and wave said northward,” showing that the boat’s movement is controlled by natural forces. Choices A, B and D describe the look or sound of the sea but not how it affects the boat’s progress.
 
 70.
 
@@ -8021,7 +8167,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the stakeholders column, pollination is ranked 7, a higher rank (closer to 1) than medicinal plants (23), carbon sequestration (22), cultural heritage (15) and soil erosion (11), so it is the stakeholders’ top service among those shown. Choice B concerns soil erosion and is false (stakeholders ranked it 11, higher than leaders’ 13). Choices C and D are also false: the public ranked pollination 12, lower than stakeholders’ 7, and stakeholders ranked carbon sequestration 22, lower than pollination.
 
 71.
 
@@ -8036,7 +8182,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The consensus holds that the genetic driver of small size arose “only within the last 20,000 years” through selective breeding. The researchers say this is flawed because the IGF1-related mutation is found in nearly all dog breeds. If that same mutation influences body size and appears in 53,000-year-old Siberian wolf fossils, an ancestor of dogs, then the size-related genetic driver existed long before 20,000 years ago, which directly undercuts the consensus.
+
+Choice A refers only to the IGF1 gene itself, which the text says is “found in many mammals,” not to the mutation; finding the gene in old fossils shows nothing about when the size-related mutation arose. Choice B is about traits other than body size. Choice D says a small-size variant emerged within the last 20,000 years, which supports the consensus instead of the researchers.
 
 72.
 
@@ -8311,7 +8459,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator calls the old woods “my favourites” and says “It makes my heart bleed” to see one cut down, a clear sign of strong emotional attachment. Choices A and C describe the woods or events in them without expressing her feelings, and Choice D is about her family, not the forests.
 
 87.
 
@@ -8326,7 +8474,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The students concluded that differences in reward responsiveness are “solely attributable” to differences in how much Cartpt is expressed. If some wild-type mice had reward responsiveness very similar to one another (and to the knockout mice) while showing “a wide variety” of Cartpt expression levels, then Cartpt levels varied without producing differences in responsiveness. That suggests other factors also shape responsiveness, so Cartpt cannot be the only cause.
+
+Choice A would strengthen the conclusion by showing that Cartpt was the only difference between the two groups. Choice B also fits the conclusion, since it rules out Cartpt acting through other genes. Choice C shows that wild mice differ in Cartpt expression, which is consistent with the conclusion rather than a challenge to it.
 
 88.
 
@@ -8341,7 +8491,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says visit frequencies “weren’t influenced by nectar traits” and that physical compatibility between corollas and bills “more strongly predicted” which flowers hummingbirds visited. So the floral trait that matters is corolla shape, and if a well-matched flower happens to offer little nectar, a hummingbird may visit it over a poorly matched flower with more nectar. The cautious “may result” fits what the text supports.
+
+Choice A is too strong: the text never says hummingbirds “consistently” prefer low-nectar flowers. Choice B contradicts the text, which says nectar traits did not influence visits at all, not that they were a secondary factor. Choice D adds a condition (hummingbirds being “uncertain” about nectar) that the text never mentions.
 
 89.
 
@@ -8365,7 +8517,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lower P50 values mean greater resistance to embolisms. Ordering the species from least to most resistant: Paracryphia alticola (−2.1; 1,011 m; 91%), Ascarina rubricaulis (−2.28; 825 m; 86%), Amborella trichopoda (−2.77; 756 m; 82%), Hedycarya parvifolia (−3.19; 956 m; 86%) and Zygogynum crassifolium (−4.05; 57 m; 24%). In general, resistance rises as elevation and rainforest occupancy fall, which fits the hypothesis. But Hedycarya parvifolia is quite resistant even though it lives at a high elevation (956 m) with high occupancy (86%), so it breaks the trend, and the support is only moderate.
+
+Choice A is wrong because the data do show a pattern linking P50 to elevation and occupancy. Choice B reverses the pattern: the more stress-tolerant species tend to be found at lower elevations with lower occupancy. Choice C’s comparison of the two extreme species is accurate, but two species alone cannot show that the hypothesis is “strongly supported,” and it ignores the Hedycarya parvifolia exception.
 
 90.
 
@@ -8380,7 +8534,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers expected metal content to correlate with pH because metal solubility depends on pH in the rhizosphere, the soil right around the roots. They explained the missing correlation by noting that many studies didn’t say whether their soil data came from the rhizosphere. That explanation only works if rhizosphere soil can differ from other soil. Choice C supplies this: if roots can “considerably alter” the chemistry, including the pH, of the soil next to them, then pH measured in non-rhizosphere soil may not match the pH the roots actually experience, which could hide a real correlation.
+
+Choice A is about differences among metals, not about where the soil was sampled. Choice B would undermine the researchers’ starting assumption that pH controls solubility in the rhizosphere instead of explaining the sampling problem. Choice D is about root depth and does not say that soil pH differs between the rhizosphere and other soil.
 
 91.
 
@@ -8395,7 +8551,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Nura draws on influences from “East African fabrics to Arabic calligraphy,” seeks “constant evolution” free of “any prescriptive agenda,” and works between several pairs of ideas, which shows openness to experimentation and a refusal to stick to one framework. Choices A and B mention critics and ambivalence toward tradition, which the text never discusses, and Choice D compares her to other US abstract artists, which the text does not do.
 
 92.
 
@@ -8422,7 +8578,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says high-pressure reactions generally produce cements with Ge/Si ratios lower than those of grains from the same sandstone. The table shows the reverse: most grains (80) have ratios below 2.0, while the cements are spread across higher ranges, with many in 2.5–3.0 (14), 3.0–3.5 (15), 3.5–4.0 (12) and above. Because the cements generally have higher, not lower, ratios than the grains, a high-pressure origin is unlikely, which leaves the other explanation: quick preservation by cements precipitated from silica-rich oceans.
+
+Choice A is wrong because the totals are similar (98 cements, 100 grains), and the grains were not formed by high-pressure reactions. Choice B overlooks that the overall distribution points away from high-pressure reactions, and the text never states what Tarhan et al. hypothesized. Choice C draws the wrong conclusion: the cements’ wider range extends toward higher ratios, which argues against, not for, high-pressure reactions.
 
 93.
 
@@ -8445,7 +8603,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the 2018/19 row, hazelnuts sold for 0.9, lower than macadamias (1.2), pecans (1.75) and pistachios (2.65).
 
 94.
 
@@ -8469,7 +8627,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table suggests corn silage is the most profitable system, with the highest gross margin (456 per goat per year). Corn silage also has a high feeding cost (220.6), and Choice A says this cost is tied to soybean prices, which have been volatile from year to year. So the 2019 figures may not hold in future years, and corn silage’s profit advantage could shrink, which should make the farmer hesitant to rely on it.
+
+Choice B gives a reason to favor corn silage, not doubt it. Choices C and D describe drawbacks of grazing, the least profitable system, so they do not cast doubt on corn silage.
 
 95.
 
@@ -8484,7 +8644,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says visit frequencies “weren’t influenced by nectar traits” and that physical compatibility between corollas and bills “more strongly predicted” which flowers hummingbirds visited. So the floral trait that matters is corolla shape, and if a well-matched flower happens to offer less sugary nectar, a hummingbird may visit it over a poorly matched flower with richer nectar. The cautious “may result” fits what the text supports.
+
+Choice A adds a condition (hummingbirds being “uncertain” about nectar) that the text never mentions. Choice C is too strong: the text never says hummingbirds “consistently” prefer low-nectar flowers. Choice D contradicts the text, which says nectar traits did not influence visits at all, not that they were a secondary factor.
 
 96.
 
@@ -8499,7 +8661,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Central Valley dust has a lower ⁸⁷Sr/⁸⁶Sr ratio than Asian dust, so as the share of Central Valley dust at a site rises, that site’s ratio should fall. The conclusion has two parts: the Central Valley contribution stayed “mostly unchanged” at the low-elevation Pine Creek site and increased at the higher sites. Choice B matches both: Pine Creek’s ratio stayed “relatively constant,” while the ratios at Bear Meadow and Alder Ridge decreased.
+
+Choice A says Alder Ridge showed no change, which does not fit an increase at the higher sites. Choice C compares the sites at one level but says nothing about change over time. Choice D says the higher sites moved closer to Asian dust, which means less Central Valley dust, the opposite of the conclusion, and says Pine Creek changed.
 
 97.
 
@@ -8522,7 +8686,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that some international routes carried more passengers than some top domestic routes. In 2018, the international Jakarta–Singapore route carried 4,812,342 passengers, more than the 3,474,971 on the domestic Mexico City–Monterrey route. Choice A compares distances, not passengers; Choice B shows a domestic route carrying more than an international one; and Choice C compares one route with itself.
 
 98.
 
@@ -8545,7 +8709,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Wing size is a proxy for body size, which correlates with reproductive fitness, so the claim needs cooler months to show smaller wings. May is cooler than July (high 73°F vs. 87°F), and the average female wing size was smaller in May (2.27 mm) than in July (2.31 mm). Choice A misreads the table (the male June value is 2.01 mm; 2.31 mm is the female value), Choice C compares sexes instead of months, and Choice D mentions only temperature, not wing size.
 
 99.
 
@@ -8560,7 +8724,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text credits Hernández with adapting the dances “for performance before a passive audience” and adding the staging and “elaborate choreography” of modern dance and ballet. Choice A supports this by tying those influences to the “complex and precisely orchestrated movements and spectator-focused orientation” of baile folklórico. Choice B is about the dance’s effect on identity, Choice C argues against the claim, and Choice D is about where the dances are performed and what they are associated with.
 
 100.
 
@@ -8583,7 +8747,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tribal economic activity contributed \$141,510 per employee, less than wholesale trade (\$183,790) but more than professional services (\$110,157) and health care (\$70,937). Choices A and C ignore that tribal activity falls between the other industries, and Choice B is wrong because \$141,510 is far from wholesale trade’s \$183,790.
 
 101.
 
@@ -8598,7 +8762,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Newland feels “distinctly the superior” of the other men and believes he has “read more, thought more” than any of them, a direct favorable comparison of his intellect. Choice A says he accepts their views, and Choices C and D describe the opera setting, not his intellect.
 
 102.
 
@@ -8622,7 +8786,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Walnuts sold for about \$0.67 per pound in 2018/19, lower than in 2016/17 (about \$0.95), 2017/18 (about \$1.25) and 2019/20 (about \$0.94).
 
 103.
 
@@ -8637,7 +8801,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined claim is that community art helps the local economy by drawing people to local businesses. The mayor in Choice D reports more visitors and higher revenues for “hotels, stores, and restaurants” after a community sculpture garden was installed. Choice A is about looks and local issues, Choice B says costs may offset gains, and Choice C is about learning painting techniques.
 
 104.
 
@@ -8652,7 +8816,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. To show that the T allele is the newer one, the best evidence is that the C allele existed before the T allele did. Bears and ferrets share a common ancestor with canids, and if they carry only the C allele, the most likely explanation is that the C allele was already present in that shared ancestor. The T allele, found only among canids, would then have arisen later, after canids split off.
+
+Choice A links the alleles to climate but says nothing about which one appeared first. Choice B shows that many animals carry both alleles, which gives no information about their order. Choice C says only that the C allele was more common in dogs’ wild ancestors; the T allele could still have been present, so it does not show which allele is older.
 
 105.
 
@@ -8667,7 +8833,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Graves says his father “never once tried to teach me how to write” and preferred asking advice to giving it, which directly shows he did not try to influence Graves’s style. The other choices are about selling rights, singing his father’s songs, and having no “false reverence” for poets.
 
 106.
 
@@ -8684,7 +8850,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The graph shows 5 Guatemalan volcanoes active since 1960 compared with 1 in Eritrea. Choice B is wrong because since 1800 Guatemala has 7 and Eritrea 2, Choice C reverses the 1960 comparison, and Choice D ignores Guatemala’s 7 volcanoes active since 1800.
 
 107.
 
@@ -8701,7 +8867,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says private foundations are penalized for “failing to cross a required threshold in making charitable distributions from income,” which matches the graph’s “undistributed income” category. That category accounted for about 79% of the total penalty in 2003 but only about 55% in 2005, so the 2003 filers paid a larger percentage.
+
+Choice A is wrong because self-dealing went from about 9% in 2003 down to about 6% in 2004 before rising to about 39% in 2005, so it did not increase each year. Choice B is wrong because the graph shows each category’s share of the total penalty, not the average penalty per foundation (and excess business holdings had smaller shares than taxable expenditures in every year anyway). Choice D is wrong because Form 990 is filed by public charities, and the graph gives no data on them.
 
 108.
 
@@ -8716,7 +8884,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Clara tells Pawnie she would “never expect the least consideration” from him, which shows that another character sees him as thoughtless. In Choice B Helen only says she gave the lampshade as a gift, and in Choices C and D Pawnie is the one speaking, so they show his own words rather than how others view him.
 
 109.
 
@@ -8731,7 +8899,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The conclusion is that cover crops contribute meaningfully to storing carbon in soil. If SOC stocks are significantly lower in fields without cover crops than in fields that have had them for years, that shows cover crops build up soil carbon. Choice A concerns how emissions affect sequestration rates, Choice B compares flax grown alone with mixed plantings, and Choice C is about variation in SOC rather than the amount stored.
 
 110.
 
@@ -8755,7 +8923,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The business sector’s share of the workforce fell from 66.0% to 65.4%, but its number of employees rose from 220,700 to 232,300, an increase of 11,600. So the sector did not shrink; it simply grew more slowly than the public sector, which went from 113,800 to 122,700 employees. The falling percentage therefore did not result from an overall contraction.
+
+Choice B is wrong because the table shows only totals, not employees moving from one sector to another, and the business sector actually gained employees. Choice C is wrong because the leisure and hospitality share fell (55.3% to 54.2%). Choice D is wrong because the “other” businesses’ share rose slightly (5.0% to 5.1%), so they could not have driven a decline.
 
 111.
 
@@ -8777,7 +8947,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Carryover effects cannot be ruled out if a recording’s position significantly affected the songs. P-values below 0.05 indicate significance, and song rate (0.03) and song duration (0.002) both meet that threshold. Choice A reverses the result, since 0.4 is not significant, Choice C draws a conclusion the table cannot support, and Choice D misreads the t-value of −3.2 as seconds; a negative t-value shows a decrease, not a longer response.
 
 112.
 
@@ -8792,7 +8962,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined claim links two ideas: the long song is open-ended, and that open-endedness, through its “associative logic” and “resistance to linear narrative,” keeps readers from settling on one interpretation of world cultures. Choice D supports both parts. It says the seriality works “recursively,” together with “an eclectic array of cultural allusions,” to “endlessly” reiterate and recontextualize the same images and incidents. Each repetition reveals “new and unexpected meanings,” so no single, fixed reading is ever possible.
+
+Choice A is about how Mackey came to see the two series as one work, not about interpretation. Choice B mentions open-endedness but only as a missing homecoming in the plot, with no link to cultural references or interpretation. Choice C lists the work’s many cultural influences but says nothing about open-endedness or resistance to a definitive reading.
 
 113.
 
@@ -8807,7 +8979,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined claim is that cyberpunk is largely “aesthetic rather than idea-driven.” Choice D says the key feature setting cyberpunk apart is an affection for 1980s pop-culture objects such as mirrored sunglasses, which is a matter of style, not ideas. Choice A is about where a story was first published, Choice B only says Vale’s definition is too broad, and Choice C lists shared themes, which supports an idea-driven view.
 
 114.
 
@@ -8822,7 +8994,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Vargas and colleagues claim that making temporal distinctions along imagined linear axes is not universal. If Yupno speakers’ future-oriented gestures do not point in the opposite direction from their past-oriented gestures, they are not separating past and future along a straight line, so the Yupno are an exception. Choices B and D are about where gestures are made and which hand is used, not about direction along an axis, and Choice C points to a similarity with Hebrew rather than a difference.
 
 115.
 
