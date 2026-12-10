@@ -932,30 +932,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 39.
 
-A number of recording artists combine Indigenous music with other musical styles. Choctaw songwriter Samantha Crain masterfully incorporated elements of Choctaw hymns into folk-pop on her single “When We Remain.” Similarly, Wayuu singer-songwriter Lido Pimienta ______ Afro-Indigenous music from Colombia with Latin pop on her album Miss Colombia.
-
-Which choice completes the text with the most logical and precise word or phrase?
-
-A. confused
-
-B. compared
-
-C. blended
-
-D. replaced
-
-Answer: C
-
-Domain: Craft and Structure
-
-Skill: Words in Context
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-40.
-
 Renowned chef Monica Galetti has a ______ for crafting dishes that blend traditional Samoan flavors with modern French techniques, a fusion that has earned her international acclaim and Michelin stars.
 
 Which choice completes the text with the most logical and precise word or phrase?
@@ -978,7 +954,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
+40.
 
 Virtually every child, the world over, plays. Through play, children learn to regulate their behavior, lay the foundations for later learning in science and mathematics, figure out the complex negotiations of social relationships, build a repertoire of creative problem-solving skills, and so much more. Full ______ on a formal definition of play however continues to elude the researchers and theorists who study it. Definitions range from discrete descriptions of various types of play such as physical, construction, language, or symbolic play to lists of broad criteria, based on observations and attitude, that are meant to capture the essence of all play behaviors.
 
@@ -1002,7 +978,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-42.
+41.
 
 Whether the reign of a French monarch such as Francis II or Louis XI was considered historically significant or conversely, relatively ______, its trajectory was shaped by legitimacy and therefore cannot be understood without considering the factors that allowed the monarch to assert a claim to the throne successfully.
 
@@ -1026,7 +1002,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+42.
 
 Asteroid 935 Clivia is named after a genus of plants that includes the clivia. However, most asteroids are merely assigned an identifying number, as there are over half a million known asteroids, and any chosen name must be evocative and __________ to that celestial body: no two asteroids can share the same name.
 
@@ -1050,7 +1026,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+43.
 
 While modern composers may often get inspiration from past greats like Pyotr Ilyich Tchaikovsky, the extent of their influences is broad. The music of Ernesto Lecuona, for example, can be said to ______ elements of both the classical European tradition and the social, political, and cultural landscape of his native Cuba.
 
@@ -1074,7 +1050,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+44.
 
 Though most hoaxes perpetrated as jokes by mischievous users of Wikipedia, an encyclopedia that almost anyone can freely edit, have quickly been detected and removed, a few entries that knowledgeable readers should have realized were ______, such as those for the town of Stone Ridge, Maryland, and the 18th-century forestry magnate Guillermo Garcia, persisted on the site for many years before they were finally recognized as falsehoods and deleted.
 
@@ -1098,7 +1074,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+45.
 
 US traffic signals didn’t always contain the familiar three lights (red, yellow, and green). Traffic lights only ______ red and green lights until the three-light traffic signal was developed in 1923.
 
@@ -1122,7 +1098,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+46.
 
 Regarding a poem, there have always been ______ interpretations of its theme. But we cannot say definitively that someone's interpretation is right or wrong. Anyone, as long as they stand by their interpretation, can say that their understanding is not mistaken.
 
@@ -1146,7 +1122,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+47.
 
 The haiku's relative simplicity explains its popular use worldwide as a means to introduce young children to poetry. The brief Japanese poem consists of three lines with a set number of syllables for each line. The form is not as simple as it seems. The poem must also describe a single event taking place in the present, as well as make reference to the four seasons. Although a haiku can seem timeless, its reference to the changes in nature serves to indirectly highlight the _______ quality of life.
 
@@ -1170,7 +1146,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+48.
 
 A recent theory, which is still <u>contested</u>, claims that disease can travel from one continent to another in dust clouds. According to the theory, the Sahara Desert, which has grown over the past thirty years due to the near constant drought conditions in northern Africa, is polluted with pesticides and laced with diseases from human and animal waste. The dust from the desert, when picked up by wind, can travel thousands of miles, carrying the disease-laden particles around the world.
 
@@ -1194,7 +1170,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+49.
 
 People in the Bay Area were <u>talkative</u>, I think, because they weren’t afraid of being boring. In Ireland, things are rather different. Being boring is an unforgivable conversational sin. The fear of saying something dull makes some people seize up like clams and everyone else speak in nervous banter. In conversation, it’s also forbidden to be serious. No one will listen to what you say if you say it with a straight face: you have to tack a smirk or a joke or a put-down onto everything. There is a tremendous pressure to be funny at all times, especially during introductions.
 
@@ -1218,7 +1194,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+50.
 
 Now when I had mastered the language of this water and had come to know every trifling feature that bordered the great river as familiarly as I knew the letters of the alphabet, I had made a valuable ____________. But I had lost something, too. I had lost something which could never be restored to me while I lived.
 
@@ -1242,7 +1218,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+51.
 
 All the grace, the beauty, the poetry had gone out of the majestic river! I still keep in mind a certain wonderful sunset which I witness when steamboating was new to me. A broad expanse of the river was turned to blood; in the middle distance the red hue brightened into gold, through which a solitary log came floating, black and ______; in one place a long, slanting mark lay sparkling upon the water.
 
@@ -1266,7 +1242,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+52.
 
 I stood like one ______. I drank it in, in a speechless rapture. The world was new to me, and I had never seen anything like this at home. But as I have said, a day came when I began to cease from noting the glories and the charms which the moon and the sun and the twilight wrought upon the river's face; another day came when I ceased altogether to note them.
 
@@ -1290,7 +1266,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+53.
 
 Benjamin Franklin and Thomas Jefferson shared basic ideas about the importance of education and social _______ in the early American Republic because both were greatly influenced by the liberal Enlightenment thinkers, but they differed on more specific points of organization, funding, and subject matter.
 
@@ -1314,31 +1290,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
-
-Karam Kang has demonstrated that lobbying does little to alter the probability that a particular energy policy under consideration by the United States Congress will be enacted, but lobbying is not as ______ as this finding seems to suggest. As Kang herself notes, lobbying can shape which policy proposals members of Congress bring forward for consideration in the first place.
-
-Which choice completes the text with the most logical and precise word or phrase?
-
-A. cynical
-
-B. counterproductive
-
-C. biased
-
-D. ineffectual
-
-Answer: D
-
-Domain: Craft and Structure
-
-Skill: Words in Context
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-56.
+54.
 
 The presence of redundant elements within a system, defined as superfluous or needlessly repetitive components: this often precipitates a decline in operational efficacy. This scenario, marked by ______ of these parts or procedures, acts as a hindrance in achieving optimal efficiency, particularly in complex systems where precision and economy of action are crucial. Which choice completes the text with the most logical and precise word or phrase?
 
@@ -1360,7 +1312,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+55.
 
 Leaders often confront scenarios that necessitate the careful evaluation of potential outcomes: situations where they must ______ significant magnitude. However, these decisions, taken after meticulous consideration, can lead to either groundbreaking success or substantial setbacks, underscoring the critical importance of balanced risk assessment and management in high-stakes environments.
 
@@ -1384,7 +1336,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+56.
 
 The human body is not an ideal model of biological efficiency; it is more like a garbage dump. Consider hemoglobin: many of the genes that could produce globins are redundant, and several others are inactive, damaged in such a way as to make protein production impossible. What is the significance of these __________ genes?
 
@@ -1408,7 +1360,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+57.
 
 The language of art critics, and of artists of the kind who pay attention to critics, has become exceedingly odd: not talk about feelings or intellectual affirmations—not talk about moving and surprising twists of plot or wonderful characters and ideas – but sentences full of large words like hermeneutic, heuristic, structuralism, formalism, or <u>opaque</u> language, and full of fine distinctions—for instance those between modernist and post- modernist—that would make even an intelligent cow suspicious.
 
@@ -1432,7 +1384,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+58.
 
 In English, Vikings are also known as Norse or Norsemen. Their language greatly defined English, all coming from Old Norse. However, the origins of the word “Viking”, itself, are ______ : it may mean “a Scandinavian pirate,” or it may refer to “an inlet,” or a place called Vik, in modern-day Norway, from where the pirates came.
 
@@ -1456,7 +1408,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+59.
 
 The Tower’s three parts correspond to <u>three stages of life</u>, or three modes of relating to the world, but not in a scheme as simple as youth, adulthood, and old age. Rather, the first and third parts—or the first and third poems in a three-poem sequence—chart the internal experiences of an accelerating mind within a decelerating body. The second part is a more external reminiscence, passing elegiacally over the lore of the land. The dying poet is taking a nostalgic survey of his works. The first and third parts take place within a dreaming mind, while the second takes place within the dream.
 
@@ -1480,7 +1432,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+60.
 
 A film review published in The New York Times described a movie directed by a Black filmmaker as 'invigorating,' and another movie by a different Black director as 'immaculate.' Such ______ will encourage more people to watch movies directed by Black filmmakers.
 
@@ -1504,7 +1456,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+61.
 
 London theaters, when considering producing and staging musicals, are usually not willing to take risks. Instead, they try as much as possible to meet the audience's needs and make them happy. For example, many theaters might want to create acclaimed classics like ‘Cats’, but most are still ______ to bring unknown playwrights' works to the stage.
 
@@ -1528,7 +1480,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
+62.
 
 In the ongoing study of biological evolution, scientists face a significant challenge in mapping out the sequence of its various stages or steps. The complexity of evolutionary processes leads to considerable ambiguity and makes it particularly challenging to clearly distinguish and order these phases. Determining the exact sequence of events in the evolutionary timeline – identifying which specific stages or steps occurred earlier and which followed – remains a perplexing task for researchers. This difficulty in precisely ______ the chronological order of these evolutionary stages continues to be a major point of inquiry and debate in the field of evolutionary biology.
 
@@ -1552,7 +1504,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
+63.
 
 One drawback of one study was the lack of data from several continents. So, some scientists included other previously missing data from certain countries into the study, which ______ the original shortcoming. This additional data helped to address the previous limitations and improved the overall comprehensiveness of the study.
 
@@ -1576,31 +1528,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
-
-A number of recording artists ______ distinctions between Indigenous music and other musical styles. For example, Wolastoq musician Jeremy Dutcher incorporated traditional Wolastoq songs into experimental pop on his album Walastogiyik Lintuwakonawa, and Wayuu singer-songwriter Lido Pimienta combined Afro-Indigenous music from Colombia with Latin pop on her album Miss Colombia.
-
-Which choice completes the text with the most logical and precise word or phrase?
-
-A. replace
-
-B. observe
-
-C. reject
-
-D. disguise
-
-Answer: C
-
-Domain: Craft and Structure
-
-Skill: Words in Context
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-67.
+64.
 
 Documentary filmmaker Alex Rivera has a ______ for uncovering stories that highlight social justice issues, with his films often shining a light on the struggles and triumphs of marginalized communities.
 
@@ -1624,7 +1552,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-68.
+65.
 
 Language is the main vehicle by which we know about other people’s thoughts, and the two must be intimately related. Every time we speak we are revealing something about language, so the facts of language structure are easy to come by; these data hint at a system of extraordinary complexity. Nonetheless, learning a first language is something every child does ______, in a matter of a few years and without the need for formal lessons. With language so close to the core of what it means to be human, it is not surprising that children’s acquisition of language has received so much attention.
 
@@ -1648,7 +1576,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-69.
+66.
 
 Coral reefs can begin to die for a lot of reasons. Low oxygen level in the water is one example. When coral polyps are ailing, they tend to <u>expel</u> the symbiotic single-celled plants called zooxanthellae that give corals their color and the nutrients they need to survive. The corals take on a white, bleached appearance. If they don’t manage to get their zooxanthellae healthy within a few weeks, the corals usually will not survive.
 
@@ -1672,7 +1600,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-70.
+67.
 
 When I was a girl I went to Bretton about twice a year, and well I liked the visit. The house and its inmates specially suited me. The large peaceful rooms, the well-arranged furniture, the clear wide windows, the balcony outside, looking down on a fine antique street, where Sundays and holidays seemed always to __________ — so quiet was its atmosphere, so clean its pavement—these things pleased me well.
 
@@ -1696,7 +1624,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-71.
+68.
 
 This ability to judge the limits and capabilities of one’s own memory is known as meta-memory, a new study is ______ how this phenomenon works in the brain. Scientists now know that primates— possibly other animals such as rats or birds—display some form of meta-memory ability. For example, a bird may choose to not waste time searching an area for food if it is more certain that food can be found in a different area. However, so far no one has been able to pinpoint what part of the brain is involved in this crucial process.
 
@@ -1720,7 +1648,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
+69.
 
 For the past two years, Stanford genetics professor Michael Snyder and his research team have been compiling the results from roughly 60 volunteers—himself included —who have been diligently ______ their bodies’ behaviors through wearable biosensors. All those devices —some people wore half a dozen collected more than 250,000 measurements a day on everything from heart rate to blood oxygen levels to skin temperature to physical activity to sleep patterns.
 
@@ -1744,7 +1672,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-73.
+70.
 
 Founder of Sioux Chef, an organization created to empower the Native-American culinary arts, Sean Sherman can easily recall the ______ smells of his family’s government-issued rations of processed cheese, canned beef, and evaporated milk. Luckily, he and his family had access to fresh vegetables and game that they could use to make these foodstuffs more palatable.
 
@@ -1768,7 +1696,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+71.
 
 A broad expanse of the river was turned to blood; in the middle distance the red hue brightened into gold, through which a solitary log came floating, black and destroyed; in one place a long, slanting mark lay sparkling upon the water; in another the surface was broken by boiling, tumbling rings, that were as many-tinted as an opal; where the ruddy flush was faintest, was a smooth spot that was covered with graceful circles and radiating lines, ever so delicately traced; the shore on our left was densely wooded, and the somber shadow that fell from this forest was broken in one place by a long, ruffled trail that shone like silver; and high above the forest wall a clean-stemmed dead tree waved a single leafy bough that glowed like a flame in the unobstructed ______ that was flowing from the sun.
 
@@ -1792,7 +1720,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
+72.
 
 Benjamin Franklin’s outlook on education was ____________ by his humble background and his rise to fame through self-motivation and hard work. He did not feel that publicly funded education was necessary because personal ability and initiative to educate oneself would be (as it had been in his case) enough to drive the most worthy candidates to the top.
 
@@ -1816,7 +1744,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+73.
 
 Franklin was critical of a strictly classical education, for he felt it served no purpose in the new era and perpetuated the <u>elitist</u> trend in higher education, a trend which ran counter to the democratic ideals of the age.
 
@@ -1840,7 +1768,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+74.
 
 Franklin’s model for a new private academy, as put forth in his “Proposals Relating to the Education of Youth in Pennsylvania” of 1743, answered growing middle class needs while still including traditional elements of the classical model. The curriculum of the private academy would reflect the current trends of the day empiricism, sense realism, and science — as well as Franklin’s personal ______ and commercial interests.
 
@@ -1864,7 +1792,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+75.
 
 In a world where nearly everything that passes for art is tinny and commercial and open, in addition, hollow and academic, I argue—by reason and by banging on the table—for an old-fashioned view of what art is and does and what the fundamental business of critics therefore ought to be. Not that I want joy taken out of the arts; but even <u>frothy</u> entertainment is not harmed by a touch of moral responsibility, at least an evasion of too fashionable simplifications.
 
@@ -1888,7 +1816,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+76.
 
 Given the seemingly countless number of linguistic variations found in America, in order to reflect the __________ of those variations, writers often employ a mixture of dialects.
 
@@ -1912,7 +1840,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+77.
 
 Archibald Suttle, quivering, set his teacup on the table and stood up, so he could have free reign to make his next point. “Well then, there must be thoughts of <u>propriety</u>. Propriety, madam! A woman in this day and age cannot just marry the first stagecoach driver that comes along. A marriage requires, like all things, a firm footing. Not to say love should not enter into the thing, far from it. I am quite fond of my Mrs. Suttle. It was, however, a fondness born of our compatibility in financial matters: we both came from the same place, as it were. Horse before the cart, Elizabeth, not the other way around!”
 
@@ -1936,7 +1864,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+78.
 
 The con man’s ______ is usually a person who is greedy, believes he can beat the system, and can’t resist the swindler’s trap.
 
@@ -1960,7 +1888,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+79.
 
 Indigenous Photograph is an organization whose mission is to ensure that images of Indigenous peoples in the media are presented from Indigenous perspectives. The organization ______ this commitment by promoting the works of artist Melody Charlie (Ahousat) and other prominent Indigenous photographers who document and reflect Indigenous lives and experiences.
 
@@ -1984,7 +1912,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+80.
 
 The Lascaux Cave paintings- detailed paintings of animals found in what is now France and dating around 17,000 years ago- are sometimes said to be emotionally powerful despite their age, but in fact the paintings are ______ precisely because of their age. It is the link of shared humanity with the artists across so many centuries that gives the Lascaux Cave paintings such resonance.
 
@@ -2008,7 +1936,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+81.
 
 The financial markets, characterized by their volatility, often reflect an exuberant optimism in times of economic boom. This buoyant outlook, though potentially ______ for short-term gains, can sometimes obscure the underlying risks, leading to overvaluation of assets.
 
@@ -2032,7 +1960,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-85.
+82.
 
 The resilience of industrialized nations is often highlighted in contrast to the vulnerability of less developed economies. These established powerhouses typically possess the infrastructure and regulatory frameworks that are ______ in their nascent counterparts, which can lead to instability in times of international financial flux. Hence, this great disparity underscores the need for strategic economic planning to buffer against market volatility.
 
@@ -2056,7 +1984,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-86.
+83.
 
 The oscillations of a pendulum, while methodical and precise within the confines of a clock, seem ______ in the relentless march of time: they represent but a fractional component of temporal measurement. Nevertheless, the apparent insignificance of these oscillations obscures their critical role in maintaining the clock’s accuracy, illustrating that elements which appear minor can be essential to the function of a complex system.
 
@@ -2080,7 +2008,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+84.
 
 During the 2010s, the value of vintage Teenage Mutant Ninja Turtles action figures ______ significantly, unexpectedly fueling demand. Buyers who had not previously been interested in acquiring these older toys flocked to the market, driven by the belief that prices would continue to climb, allowing for profitable resale in the future.
 
@@ -2104,7 +2032,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+85.
 
 Examining wrappers from defunct candies, menus from 19th-century restaurants, or flyers advertising forgotten sporting events might seem ______, but these fleeting artifacts serve as valuable indicators of cultural transformation. They can reveal shifts in societal norms, values, and concerns that more conventional historical sources often overlook.
 
@@ -2128,7 +2056,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+86.
 
 Some ethicists challenge the concept of personal character, claiming that if it were meaningful, situational factors could not, as they clearly can, induce behavior contrary to that character. As Rachana Kamtekar observes, this argument is difficult to reconcile with our lay conception of character: we expect a person of helpful character to be frequently helpful, not ______.
 
@@ -2152,7 +2080,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+87.
 
 The scientist’s groundbreaking research served to ___________ our understanding of the subject, shedding new light on previously unexplored areas.
 
@@ -2176,7 +2104,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+88.
 
 It is likely that Web browsing strengthens brain functions related to fast-paced problem-solving, particularly when it requires spotting patterns in ______ of data. A British study of the way women search for medical information online indicated that an experienced Internet user can, at least in some cases, assess the trustworthiness and probable value of a Web page in a matter of seconds. The more we practice surfing and scanning, the more adept our brain becomes at those tasks.
 
@@ -2200,7 +2128,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+89.
 
 Planned obsolescence, a practice whereby products are designed to have a limited period of usefulness, has been a cornerstone of manufacturing strategy for the past 80 years. This approach increases sales, but it also stands in stark contrast to a time when goods were produced to be ______. Planned obsolescence wastes materials as well as energy in making and shipping new products; it also reinforces the belief that it is easier to replace goods than to mend them.
 
@@ -2224,7 +2152,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+90.
 
 MIT business scholars Erik Brynjolfsson and Andrew McAfee have argued that impressive advances in computer technology – from improved industrial robotics to automated translation services – are largely behind the sluggish employment growth of the last 10 to 15 years. Even more ominous for workers, they foresee ______ prospects for many industries once considered safe, such as law, financial services, education, and medicine.
 
@@ -2248,7 +2176,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+91.
 
 The impact of the poor economy is reflected in the ______ of families able to afford a vacation this year.
 
@@ -2272,7 +2200,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
+92.
 
 Unlike other authors, who portray the security officers at Robert Oppenheimer’s laboratory as either mindless bureaucrats or paranoid witch-hunters, Ray Monk offers a much more ______ depiction. Indeed, Ray delves into the complexities of their motivations, presenting them as individuals caught between the pressures of national security and the ethical dilemmas posed by the scientific advancements at the time.
 
@@ -2296,7 +2224,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-96.
+93.
 
 It seems obvious that a group of people with diverse individual expertise would be better than a homogeneous group at solving complex, nonroutine problems. It is less obvious that social diversity should work in the same way —yet the science shows that it does. This is not only because people with different backgrounds bring a variety of information and perspectives. Simply interacting with individuals who are different forces group members to prepare more _______, to anticipate alternative viewpoints and expect that reaching a consensus will take effort.
 
@@ -2320,7 +2248,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+94.
 
 In those days, and later as a young man, I used to try to picture in my imagination the feelings and ambitions of a white boy with absolutely no limit placed upon his aspirations and activities. I used to envy the white boy who had no obstacles placed in the way of his becoming a Congressman, Governor, Bishop, or President by reason of the accident of his birth or race. I used to picture the way that I would act under such circumstances; how I would begin at the bottom and keep rising until I reached the highest <u>round</u> of success.
 
@@ -2344,7 +2272,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+95.
 
 For millennia humans have gazed into the night and sky and dreamed of traveling to the stars. Now people have walked on the moon and lived in orbit on the space station, it seems inevitable that we venture farther, to Mars, the rest of the solar system and beyond. The dream is _______ many cultures and occupies the space agencies of nations around the world.
 
@@ -2368,7 +2296,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+96.
 
 My mother was sitting by the fire, but poorly in health, and very <u>low</u> in spirits, looking at it through her tears, and desponding heavily about herself and the fatherless little stranger, who was already welcomed by some gross of prophetic pins, in a drawer upstairs, to a world not at all excited on the subject of his arrival; my mother, I say, was sitting by the fire, that bright, windy March afternoon, very timid and sad, and very doubtful of ever coming alive out of the trial that was before her, when, lifting her eyes as she dried them, to the window opposite, she saw a strange lady coming up the garden.
 
@@ -2392,7 +2320,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+97.
 
 Planetary scientists were surprised almost a decade ago when they discovered that the most plentiful types of meteorites they had collected and studied on Earth were actually not common in space. Now, a group of scientists has uncovered part of the explanation. Mineralogical evidence in a meteorite already ______ a cataclysmic collision in the asteroid belt long before dinosaurs, when multicellular animals were still fairly new.
 
@@ -2416,7 +2344,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
+98.
 
 The discoverers of the minor planet 7334 Sciurus named it after the animal genus that includes squirrels. Most of the recently discovered minor planets, however, are given only an identification number, largely due to there being over 500,000 such bodies known at present, which makes the already challenging task of finding a unique name for each nearly ______.
 
@@ -2440,7 +2368,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-102.
+99.
 
 Although Hawaiian literature is highly heterogeneous in many ways, it is also characterized by considerable thematic ______; scholars have drawn connections linking works by writers such as David Kalakaua and Kaui Hart Hemmings to the traditional stories of the Kanaka Maoli, the Native Hawaiian people.
 
@@ -2464,7 +2392,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-103.
+100.
 
 In the dimly lit gallery, the abstract paintings of the 20th century commanded their own mystique, evoking a chorus of emotions from the awe-struck viewers. Alongside these powerful expressions of color and form, small, detailed sculptures rested on plinths, their intricacies forming a silent dialogue with the canvases. This juxtaposition was no mere ______ but a curated effort to show how different mediums can communicate similar themes, each enhancing the understanding of the other in a way that other spatial or conceptual transitions simply could not.
 
@@ -2488,7 +2416,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+101.
 
 The following text is from Mark Twain’s 1876 novel The Adventures of Tom Sawyer. Tom, a child, has been told by his aunt to paint their house’s fence.
 
@@ -2514,7 +2442,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+102.
 
 The internet is sometimes likened to a public square, but this is a decidedly ______ analogy. The face-to-face nature of a public setting enforces behavioral norms that are absent in the anonymous world of the internet.
 
@@ -2538,7 +2466,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+103.
 
 Many readers both young and old enjoyed and ______ Christina Soontornvat’s book A Wish in the Dark, so it was not a surprise when the Association for Library Service to Children named it a Newbery Honor Book in 2021.
 
@@ -2562,7 +2490,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+104.
 
 One January day, thirty years ago, the little town of Hanover, anchored on a windy Nebraska tableland, was trying not to be blown away. A mist of fine snowflakes was curling and eddying about the cluster of low drab buildings huddled on the gray prairie, under a gray sky. The dwelling-houses were ____________ haphazard on the tough prairie sod; some of them looked as if they had been moved in overnight, and others as if they were straying off by themselves, headed straight for the open plain.
 
@@ -2586,7 +2514,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+105.
 
 It took hundreds of millions of years to produce the life that now inhabits the earth—eons of time in which that developing and evolving and diversifying life reached a state of adjustment and balance with its surroundings. The environment, rigorously shaping and directing the life it supported, contained elements that were hostile as well as supporting. Certain rocks gave out dangerous radiation; even within the light of the sun, from which all life ______ its energy, there were short-wave radiations with power to injure.
 
@@ -2610,7 +2538,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+106.
 
 [Miss Bates] I was a happy woman, and a woman whom no one named without good-will. It was her own universal good-will and contented temper which worked such wonders. She loved every body, was interested in every body’s happiness, quicksighted to every body’s merits; thought herself a most fortunate creature, and surrounded with blessings in such an excellent mother, and so many good neighbours and friends, and a home that ______ nothing. The simplicity and cheerfulness of her nature, her contented and grateful spirit, were a recommendation to every body, and a mine of felicity to herself.
 
@@ -2634,7 +2562,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+107.
 
 Systemic pesticides can be absorbed through roots and leaves and distributed throughout an entire plant, including pollen and nectar. These pesticides can poison bees directly, but even low-level exposure to ______ flowers can lead to damaging effects such as a compromised immune system, altered learning, and impaired foraging, all of which have the result of making bees more vulnerable to infection.
 
@@ -2658,7 +2586,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+108.
 
 We are assembled to protest against a form of government existing without the consent of the governed—to declare our right to be free as man is free, to be represented in the government which we are taxed to support, to have such disgraceful laws as give man the power to chastise and imprison his wife, to take the wages which she earns, the property which she inherits... We have met to uplift woman’s fallen divinity upon an <u>even</u> pedestal with man’s. And, strange as it may seem to many, we now demand our right to vote according to the declaration of the government under which we live.
 
@@ -2682,7 +2610,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+109.
 
 In tense situations, everything can change between beats of the heart. And, it’s more than just the situation that changes—our own reaction to a potentially dangerous encounter can <u>hang</u> on something as simple as the contraction of our heart. In a small study, researchers from the United Kingdom looked at how participant’s perception of a threat changed with the beating of their hearts. They found that people were more likely to exhibit a reaction based on fear when their hearts were pumping blood, as compared to the resting phase between heartbeats.
 
@@ -2706,7 +2634,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+110.
 
 Just as, before putting up a large building, the architect surveys and __________ the sites to see if it will bear the weight, the wise legislator does not begin by laying down laws good in themselves, but by investigating the fitness of the people, for which they are destined, to receive them.
 
@@ -2730,7 +2658,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+111.
 
 The increasing acceptance of the notion that the news media is not a disinterested commentator upon events, but rather, a mouthpiece for the vested interests of its powerful owners, demonstrates the public’s growing __________ large corporations.
 
@@ -2754,7 +2682,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+112.
 
 As a vocal liberal in a time of __________ domination, Charlie Chaplin, a star of the film industry, became a target for the House Un-American Activities Committee. Chaplin saw the dangers in Hitler’s rise to power before most of the world had heard of the dictator. Sixty-three years old and tired of fighting against a force unwilling to hear his message, Chaplin agreed to exile rather than go back to America and face interrogation and lived the rest of his years in Europe.
 
@@ -2778,7 +2706,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+113.
 
 Tomatoes were first domesticated as a cultivated crop several thousand years ago in Central America. Today’s tomatoes are very different in appearance from their wild ancestors. Similarly, pumpkins were also among the crops first domesticated in Central America. The appearance of modern pumpkins does not closely resemble any existing wild plants, and it was unclear which plant species were their ancestors. It was not until only recently, through genetic research, that the ancestor of the pumpkin was __________ as a type of wild gourd.
 
@@ -2802,7 +2730,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+114.
 
 Often, the Nobel Prize in Chemistry is given to a single person, such as William N. Lipscomb in 1976. But sometimes the Nobel Committee wants to reward work attributed to two or three individuals, in which case, the award is given ______. For instance, in 2005, Richard R. Schrock was among those awarded for “the development of the metathesis method in organic synthesis.”
 
@@ -2826,7 +2754,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+115.
 
 Although the literary works of Anwei Skinsnes Law and Darrell H.Y. Lum have universal appeal, they are also inextricable from the Hawaiian literary tradition in which both authors work and that ______ to the traditional stories of the Kanaka Maoli, the Native Hawaiian people.
 
@@ -2850,7 +2778,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+116.
 
 Visual artist Gabriela Aleman states that the bold colors of comics, pop art, and Latinx culture have fascinated her. This passion for the rich history and colors of her Latinx community translates into the ______ artworks she produces.
 
@@ -2874,7 +2802,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+117.
 
 The new advertising campaign played a pivotal role in ______ demand for the product, resulting in a surge of sales and revenue.
 
@@ -2898,7 +2826,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-121.
+118.
 
 The remarkable achievements of Junko Tabei and Reinhold Messner who climbed a mountain ______ awe and admiration among all who heard their story.
 
@@ -2922,7 +2850,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-122.
+119.
 
 On the beach Gogol collects rocks, digs tunnels in the sand. He and his father wander barefoot, their pant legs rolled halfway up their calves. He watches his father raise a kite within minutes into the wind, so high that Gogol must <u>tip</u> his head back in order to see, a rippling speck against the sky. The wind whips around their ears, turning their faces cold.
 
@@ -2946,7 +2874,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-123.
+120.
 
 Very few religious buildings can ______ the astonishing scale of the Sultan Salahuddin Abdul Aziz Mosque in Malaysia, which can accommodate about 24,000 people at one time, making it one of the largest mosques in the world.
 
@@ -2970,7 +2898,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-124.
+121.
 
 While recent scholarship has undermined claims that the works of researchers Anne Hannate were ______ other Muslim scholars, it is indisputable that his location in the Muslim-based state of now Spain means that his works were primarily available thousands of miles to the west of the era’s centre of Islam philosophy.
 
@@ -2994,7 +2922,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-125.
+122.
 
 Although fewer companies trade their stocks on the Casablanca Stock Exchange in Casablanca Morocco, than on the stock exchanges in London, Mumbai, or Tokyo, the Casablanca Stock Exchange has the advantage of being able to ______ relatively small companies in Morocco: by connecting those companies to investors with expertise about the country’s conditions, the Casablanca Stock Exchange can help those companies thrive.
 
@@ -3018,7 +2946,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-126.
+123.
 
 The painting ‘Cicada’ is a notable example of traditional Chinese painting (Guohua). In this artistic era, Xu Beihong was known for incorporating Western techniques into his oil paintings on canvas. Contrasting with Xu Beihong, Qi Baishi ______ traditional Chinese painting techniques. Qi Baishi’s ‘Cicada’, for instance, was created using these traditional methods, employing specific materials on a silk screen.
 
@@ -3042,7 +2970,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-127.
+124.
 
 Although the literary works of Anwei Skinsnes Law and Darrell H.Y. Lum have universal appeal, they are also ______ the Hawaiian literary tradition in which both authors work and that stretches back to the traditional stories of the Kanaka Maoli, the Native Hawaiian people.
 
@@ -3066,7 +2994,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-128.
+125.
 
 Recent debates about the economy have rediscovered the question, “is that right?”, where “right” means more than just profits or efficiency. Some argue that because the free markets allow for personal choice, they are already ethical. Others have accepted the ethical critique and embraced corporate social responsibility. But before we can label any market outcome as “immoral,” or ______ economists who try to put a price on being ethical, we need to be clear on what we are talking about.
 
@@ -3090,7 +3018,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-129.
+126.
 
 To shift pedagogy from being mainly didactic in nature—with emphasis on preparing students for national examination—the Singapore government recognized the need to focus on school leaders' and teachers' ______ building to enable new curricula and teaching practices. The school cluster structure was initiated in 1997 to enable collaboration and learning among school leaders, key personnel, and teachers.
 
@@ -3114,7 +3042,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-130.
+127.
 
 Education in Chile has important challenges of quality, equity, and social integration. For decades, policies tried to respond to these concerns with a high-stakes accountability institutional framework, which has not had success. The COVID-19 crisis was ______ for change: Students' socioemotional needs were a main concern for schools and society, and the regular accountability system based on standardized tests was interrupted. Subsequently, the Comprehensive Learning Diagnosis (DIA) was launched by the Education Quality Agency.
 
@@ -3138,7 +3066,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-131.
+128.
 
 'Among the Rocks' is the seventh in a nine-poem sequence called 'James Lee's Wife'. In this poem, the speaker's husband has disappointed her so badly that she's led to reflect that love itself might be inherently disappointing. Loving, in this poem, means suffering and struggling to find the patience to bear one's pain.
 
@@ -3174,7 +3102,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-132.
+129.
 
 Congress writes financial regulation with two possible outcomes: setting specific rules in law or empowering regulators to figure out the details. In both cases Congress ______ regulators to enforce the rules. Congress cannot legislate judgement or competence. Our current financial regulatory system places substantial confidence in the judgement and competence of bank regulators, particularly the most powerful: the Federal Reserve. In the case of Silicon Valley Bank that was misplaced.
 
@@ -3198,7 +3126,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-133.
+130.
 
 Mr. Woodhouse was fond of society in his own way. He liked very much to have his friends come and see him; and from various united causes, from his long residence at Hartfield, and his good nature, from his fortune, his house, and his daughter, he could <u>command</u> the visits of his own little circle, in a great measure, as he liked. He had not much intercourse with any families beyond that circle; his horror of late hours, and large dinner-parties, made him unfit for any acquaintance but such as would visit him on his own terms.
 
@@ -3222,7 +3150,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-134.
+131.
 
 By using a new technique to study unhatched dinosaur embryo fossils, scientists determined that those embryos took twice as long to hatch as bird eggs of a similar size. The embryo of a large duck-billed dinosaur took at least six months to hatch, and the eggs of larger dinosaurs may have taken even longer. The long incubation times complicate thinking about dinosaur behavior. While some kinds of dinosaurs may have ______ their eggs and young, for others the difficulty of remaining in one place for close to a year to watch buried eggs would have proven impossible.
 
@@ -3246,7 +3174,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-135.
+132.
 
 In fact, the only thing that appeared three-dimensional about Boori Ma was her voice: brittle with sorrows, as tart as curds, and shrill enough to grate meat from a coconut. It was with this voice that she enumerated, twice a day as she swept the stairwell, the details of her plight and losses suffered since her deportation to Calcutta after Partition. At that time, she <u>maintained</u>, the turmoil had separated her from a husband, four daughters, a two-story brick house, a rosewood almari, and a number of coffer boxes whose skeleton keys she still wore, along with their life savings, tied to the free end of her sari.
 
@@ -3270,7 +3198,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-136.
+133.
 
 In a famous series of experiments on obedience conducted by Stanford Professor Stanley Milgram in the early 1960s, subjects were kept ______ of the experiment’s true purpose. Milgram cleverly informed participants that he was testing the effects of punishment on learning and memory. In reality, he was testing factors that promote obedience to a person who is perceived as a legitimate authority figure.
 
@@ -3294,7 +3222,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-137.
+134.
 
 Numerous companies have ______ the open office—about 70% of US offices are open concept —and by most accounts, very few have moved back into traditional spaces with offices and doors. But research that shows we're 15% less productive, we have immense trouble concentrating and we're twice as likely to get sick in open working spaces, has contributed to a growing backlash against open offices.
 
@@ -3318,7 +3246,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-138.
+135.
 
 Football players, generally known for their elevated testosterone levels, would see crying as ______ unmanly rather than a humanistic trait experienced by either sex.
 
@@ -3342,7 +3270,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-139.
+136.
 
 Despite the fact that Frank Lloyd Wright communities are almost ______, they leave behind a vital legacy of architecture and furniture design.
 
@@ -3366,7 +3294,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-140.
+137.
 
 The majority of the villagers in this seemingly forgotten land are ______ vegetarians; that is, they only eat meat during a holiday celebration, or whenever they can afford it, which, because of the ludicrously high prices, is practically never.
 
@@ -3390,7 +3318,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-141.
+138.
 
 The ______ lecture hall could seat the entire graduating class including guests; some said it was even enormous.
 
@@ -3414,7 +3342,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-142.
+139.
 
 The secretary grudgingly agreed to ______ the president’s decision, knowing that the information was less than factual and against her basic beliefs regarding deceptive sales practices.
 
@@ -3438,7 +3366,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-143.
+140.
 
 As I was describing my encounter with the alien, he had the most ______ stare, as if he didn’t believe a word I was saying.
 
@@ -3462,7 +3390,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-144.
+141.
 
 The ______ of horns heard while gridlocked at the traffic jam was as discordant as an untamed orchestral performance.
 
@@ -3486,31 +3414,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-145.
-
-Some pieces of music might have many ______—the compositions of Delia Derbyshire can potentially be explained in as many ways as there are people to listen to them—and so as long as a listener's reasoning isn't absurd or the result of inattention, it is difficult to justify the claim that the listener has misunderstood the piece.
-
-Which choice completes the text with the most logical and precise word or phrase?
-
-A. revisions
-
-B. performances
-
-C. influences
-
-D. interpretations
-
-Answer: D
-
-Domain: Craft and Structure
-
-Skill: Words in Context
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-146.
+142.
 
 The US National Science Foundation (NSF) is considering piloting a funding model under which grant peer reviewers are given ‘golden tickets’ — a veto that they can deploy just once in a funding cycle to override the decisions of their colleagues. Peer reviewers often ______ on what grants should be funded. The golden-ticket model would, in theory, mean that unorthodox, high-risk proposals that don't necessarily have the unanimous backing of all referees end up being funded.
 
@@ -3534,7 +3438,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-147.
+143.
 
 The unmistakable genius of the late Glenn Gould is apparent in this imaginative __________ for piano of Wagner’s “Siegfried Idyll,” which the composer originally scored for full orchestra and presented to his wife Cosima on her birthday.
 
@@ -3558,7 +3462,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-148.
+144.
 
 An ancient and mythopoeic neurological disorder, epilepsy is characterized in part by the sensation of intense and altered consciousness doctors call an “aura,” which __________ the epileptic seconds before seizure.
 
@@ -3582,7 +3486,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-149.
+145.
 
 Blessing (Imtiaz Dharker) Sometimes, the sudden rush of fortune. The municipal pipe bursts, silver crashes to the ground and the flow has found a roar of tongues. From the huts, a <u>congregation</u>: every man woman child for streets around butts in, with pots, brass, copper, aluminium, plastic buckets, frantic hands,
 
@@ -3606,7 +3510,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-150.
+146.
 
 Unearthing a Basilosaurus fossil is a ______ process, as it requires weeks or even months of arduous and strenuous physical labor to clean the dirt and rocks covering the specimen.
 
@@ -3630,7 +3534,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-151.
+147.
 
 It is commonly believed that statesman Frederick Douglass intentionally patterned his autobiography after ______ of the former slave Olaudah Equiano.
 
@@ -3654,7 +3558,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-152.
+148.
 
 Legislative leaders found it desirable to ______ prohibition, partially in order to recover revenue from taxation on spirits.
 
@@ -3678,7 +3582,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-153.
+149.
 
 It is incomprehensible that the tax codes should be such a ______ instead of a straightforward bracket based on gross earnings, notwithstanding deductions.
 
@@ -3702,7 +3606,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-154.
+150.
 
 The editorial, in obvious opposition to the article appearing in yesterday’s newspaper, was well-written, well-documented, factual, and nonconfrontational, the only intent of which seemed to be to ____________ the article.
 
@@ -3726,7 +3630,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-155.
+151.
 
 It is within the ____________ years that wisdom evidences itself, when those long in tooth, grayed in hair, and physically feeble demonstrate knowledge that is only paid for with the price of age
 
@@ -3750,7 +3654,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-156.
+152.
 
 In order to bolster ratings, the incumbent directed party loyalists to flood the media with ______ about recent developments in job creation.
 
@@ -3774,7 +3678,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-157.
+153.
 
 The sloping tile roofs and picturesque façade of Mission San Francisco de Asís in San Francisco, California, exemplify the Spanish contribution to Californian architecture, an influence that is ______ throughout the state—architectural tourists visiting the Santa Fe Depot in San Diego, for example, can easily recognize how its style draws inspiration from the Spanish missions.
 
@@ -3798,7 +3702,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-158.
+154.
 
 According to a 2011 study by Brookings, central-city areas across the United States suffered considerably less from increased unemployment that results from the 2008 recession than the suburbs did. Not many young professionals moved to new downtown condos in the recession years because few such residences were being built. Even so, it is important to remember that demographic inversion is not a proxy for population growth; it can occur in cities that are growing, those whose numbers are ______, and even in those undergoing a modest decline in size.
 
@@ -3822,7 +3726,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-159.
+155.
 
 R.K. Narayan was a pioneer in Indian literature that was written in English. His stories often revolve around common people in the fictional town of Malgudi. His unassuming insights and gently humorous treatment of everyday life and interactions are ______ accessible to the average reader and give his writing a timeless appeal.
 
@@ -3846,7 +3750,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-160.
+156.
 
 The following text is adapted from Mother Jones's August 15, 1912 speech to
 
@@ -3876,7 +3780,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-161.
+157.
 
 The Nobel Prize in Chemistry is usually awarded to individuals, as in the case of the 1932 recipient, Irving Langmuir. However, scientists who receive the Nobel Prize are typically not working in ______ the scientific community. In fields like chemistry, success is often achieved through direct collaboration with other experts. Take, for example, George Smith, who was involved in the research on ‘phage display of peptides and antibodies’ and was one of the award winners.
 
@@ -3900,7 +3804,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-162.
+158.
 
 Text corpora such as the International Corpus of English are enormous collections of electronically stored texts that can be used for empirical testing of hypotheses regarding how ______ a word is in spoken and written English. For instance, one might have a guess about the incidence of the word ‘first,’ but only an analysis of a corpus can prove that ‘first’ is the third most commonly used adjective.
 
@@ -3924,7 +3828,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-163.
+159.
 
 This is the energy that defines the flair and appeal of Edna St. Vincent Millay. She was always playing with fire, and at the same time shedding her lovely light for the world to admire. She was lucky to be born in a time when people were ready to accept change, as Millay was always __________, and the world loved her for it.
 
@@ -3948,7 +3852,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-164.
+160.
 
 <u>Polarity</u> is more complicated than many seem to understand. One astonishing example of this complexity is that as a child in Waldorf kindergarten, I remember marveling with my friends at the water in which we washed the dishes from lunch, and how it was so hot that it felt cold.
 
@@ -3972,7 +3876,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-165.
+161.
 
 Though it remains one of the poorest countries in the world, fortified by mountain ranges and an __________ rain forest, Wakanda does not engage in international trade or accept aid. The succession of the throne is expected to fall to the oldest of the King’s two children, Prince T’Challa.
 
@@ -3996,7 +3900,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-166.
+162.
 
 Kym was ________________ in choosing her friends, so her parties were attended by vastly different and sometimes bizarre personalities.
 
@@ -4020,7 +3924,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-167.
+163.
 
 Wedding ceremonies often include the exchange of __________ rings to symbolize the couple’s promises to each other.
 
@@ -4044,7 +3948,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-168.
+164.
 
 The ________________ weather patterns of the tropical island meant tourists had to carry both umbrellas and sunglasses.
 
@@ -4068,7 +3972,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-169.
+165.
 
 It is difficult to believe that charging 20% on an outstanding credit card balance isn’t ________!
 
@@ -4092,7 +3996,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-170.
+166.
 
 The story’s bitter antagonist felt such great ____________ for all of the other characters that as a result, his life was very lonely and he died alone.
 
@@ -4116,7 +4020,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-171.
+167.
 
 Why do we know so little about the life of William Shakespeare when we know comparatively so much about the lives of his less accomplished peers? Our lack of knowledge about Shakespeare has inspired countless conspiracy theories. The actual writing of Shakespeare’s works has been attributed to others from contemporary playwrights Christopher Marlowe and Ben Johnson to the brilliant Renaissance scientist and philosopher Francis Bacon. Shakespeare was an immensely successful dramatist as well as a prosperous property owner. Circumspect, and only too aware of the government-inspired branding of Johnson, its torture of Thomas Kyd, and its murder of Marlowe, Shakespeare kept himself nearly anonymous. ____________ to the end, Shakespeare led a life virtually without memorable incident, as far as we can tell.
 
@@ -4140,7 +4044,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-172.
+168.
 
 Because Stan had been preoccupied during his dynamite juggling demonstration, the jury felt that he was not ____________ for the destruction of the property.
 
@@ -4164,7 +4068,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-173.
+169.
 
 Sally was full of ____________ because Mr. Reeves, our English teacher, filled the margins of her term paper with harsh remarks about her spelling, grammar, and writing style.
 
@@ -4188,7 +4092,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-174.
+170.
 
 Da-Shawn and Harry were fired from the stage crew because their constant ____________ during the play drowned out the actors and ruined the performance.
 
@@ -4212,7 +4116,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-175.
+171.
 
 The baby kittens were so ____________ that the nursery school children were able to pick them up, carry them around by the scruffs of their necks, and dress them up in doll clothes.
 
@@ -4236,7 +4140,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-176.
+172.
 
 But not if she continued to lead such a reckless life. It was becoming her habit to daily <u>court</u> potential disaster by barely sleeping or eating. She had long ago started ignoring the warnings of her family and friends. Her doctor too suggested that the greatest risk to her health at that point was not her diagnosed disease, but the careless lifestyle.
 
@@ -4260,7 +4164,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-177.
+173.
 
 ____________ by life’s ____________, the last emperor of China worked as a lowly gardener in the palace over which he had once ruled.
 
@@ -4284,7 +4188,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-178.
+174.
 
 Numerous studies have found that people who choose to represent themselves in court on the whole exercise pretty good judgment—they seem to have a ____________ sense of when they need a lawyer and when they don’t.
 
@@ -4308,7 +4212,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-179.
+175.
 
 Dominant interests often benefit most from _________ of governmental interference in business, since they are able to take care of themselves if left alone.
 
@@ -4332,7 +4236,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-180.
+176.
 
 Kagan maintains that an infant’s reactions to its first stressful experiences are part of a natural process of development, not harbingers of childhood unhappiness or ____________ signs of adolescent anxiety.
 
@@ -4356,7 +4260,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-181.
+177.
 
 The study's methodology, centered around data analysis, permits researchers to ______ future trends: a process involving the extension of current patterns into predictive models. This prognostication, though grounded in empirical evidence, necessitates a cautious interpretation, as it inherently carries the potential for overreaching conclusions beyond the scope of the original data set.
 
@@ -4380,7 +4284,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-182.
+178.
 
 As the debate intensified, the legislator's comments became increasingly <u>circumspect</u>. His colleagues noted that this wasn't due to a lack of opinion or a desire to remain neutral, but rather a carefully orchestrated approach to navigate the political minefield.
 
@@ -4404,7 +4308,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-183.
+179.
 
 Leaders often confront scenarios that necessitate the careful evaluation of potential outcomes: situations where they must ______ significant magnitude. Consequently, these decisions, taken after meticulous consideration, can lead to either groundbreaking success or substantial setbacks, underscoring the critical importance of balanced risk assessment and management in high-stakes environments.
 
@@ -4428,7 +4332,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-184.
+180.
 
 Researchers delve into the properties of various substances. They explore crystalline structures, analyze atomic arrangements, and measure mechanical properties with precision. However, not all materials conform to these well-defined patterns. Some materials take on an __________ state, where their atoms lack a regular, repeating structure.
 
@@ -4452,7 +4356,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-185.
+181.
 
 Risk perception is incredibly important. It drives personal decisions and government action, such as in the case of rat’s population control: it doesn’t matter where the rats are, but where people __________ they are. If policymakers perceive that the highest risk of infestation is indensely populated areas, they will concentrate countermeasures in those places.
 
@@ -4476,7 +4380,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-186.
+182.
 
 On the ground, many agencies and nations support networks of weather and climate-monitoring stations that maintain temperature, rainfall, and snow depth records. In the ocean, buoys measure surface water and deep ocean temperatures and salinity. Scientists integrate these measurements into sophisticated computerized climate models in an attempt to re-create temperatures recorded over the past 150 years. Those ______ that consider only natural solar variability and volcanic aerosols fit the observations of global temperatures very well from 1750 until 1950.
 
@@ -4500,7 +4404,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-187.
+183.
 
 Anthropologists describe gift-giving as a positive social process, serving various political, religious, and psychological functions. Economists, however, offer a less ______ view: they contend that gift-giving represents an objective waste of resource.
 
@@ -4524,7 +4428,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-188.
+184.
 
 Thousands of years ago, the tomato fruit, domesticated by indigenous peoples of South America, structurally deviated from its wild ancestors. Another crop domesticated by the indigenous peoples of the Americas—corn—bears almost no resemblance to any wild plant, to the extent that genetic research had to be utilized to ______ its ancestor as the Mexican Teosinte.
 
@@ -4548,7 +4452,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-189.
+185.
 
 Pharmaceutical science and chemistry built on the __________ foundations and perfected the extraction, characterization, modification and testing of these natural products. Then, for a while, modern pharmaceutical science moved its focus away from nature and into the laboratory, designing chemical compounds from scratch.
 
@@ -4572,7 +4476,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-190.
+186.
 
 Alexandre Jousset, from the Georg August University in Gottingen, Germany was captivated with the Jena Experiment – a series of biodiverse grassland plots in Germany that have been continuously __________ since 2002, allowing researchers to study the impacts of species richness and diversity on soil fertility.
 
@@ -4596,7 +4500,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-191.
+187.
 
 Play is pleasurable: Children must enjoy the activity or it is not play. It is __________ motivated: Children engage in play simply for the satisfaction the behavior itself brings. It has no extrinsically motivated function or goal. Play is process oriented: When children play, the means are more important than the ends. It is freely chosen, spontaneous and voluntary.
 
@@ -4620,7 +4524,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-192.
+188.
 
 The terrestrial cryosphere and biosphere of the Antarctic Peninsula are changing rapidly as 'first responders' to polar warming. We know from other studies that large glacier of the Antarctic Peninsula are responding ______ to warmer summer air temperatures, and scientists have modeled that the glaciers expanded in the past because of cooler temperatures, and not increased precipitation.
 
@@ -4644,7 +4548,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-193.
+189.
 
 Writer Lydia Davis observed that while traditional literary forms, such as the poem, are recognizable as such even as they evolve, there are more ______ forms that might, for example, borrow elements from both fables and realist narratives to make something unconventional. Anne Carson's collection Float arguably fits in this category, since it straddles the line between prose and poetry.
 
@@ -4668,7 +4572,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-194.
+190.
 
 Researchers have long studied the unweathered rock that can lead to natural disasters such as landslides. They even have discovered that heavy rainfall, particularly in areas with steep terrain, can ______ these catastrophic events. The added weight and saturation of the soil make the slopes more prone to instability.
 
@@ -4692,7 +4596,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-195.
+191.
 
 In the burgeoning field of cognitive neuroscience, the ______ comparison of the brain's synaptic network to a vast, intricate web has often been posited. This representation, though abstract, is buttressed by the prodigious complexity and interconnectedness intrinsic to cerebral architecture, reflecting not merely a superficial simile but a profound structural and functional parallel.
 
@@ -4716,7 +4620,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-196.
+192.
 
 In our study of particle physics, our initial analysis revealed some ______ findings that require further investigation. These early results are often considered as a preliminary stage of research, providing a foundation for more comprehensive experiments.
 
@@ -4740,7 +4644,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-197.
+193.
 
 The algorithm exhibited a peculiar behavior characterized by intermittent pauses and sluggish progress. This phenomenon, often conflated with ______ algorithms, results from the repetitive execution of certain steps, causing delays.
 
@@ -4764,7 +4668,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-198.
+194.
 
 In the study of language evolution, linguists examine the development of ______ structures within languages. Although some might mistakenly use "homogenous," the precise term refers to the formation of new linguistic elements.
 
@@ -4788,7 +4692,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-199.
+195.
 
 In the annals of history, the ______ defeat of the once-mighty empire was recorded with great detail. The empire's ignominious collapse marked the end of an era and the rise of new powers.
 
@@ -4812,7 +4716,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-200.
+196.
 
 The works of early Renaissance painters are often regarded as the ______ to the groundbreaking innovations of the High Renaissance. These pioneering artists set the stage for the masterpieces that followed.
 
@@ -4836,7 +4740,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-201.
+197.
 
 The principle of indeterminacy posits that certain pairs of physical properties, like position and momentum, cannot be simultaneously measured with arbitrary precision; consequently, this axiom renders the exactitude of such attributes inherently ______ despite the sophisticated apparatus and refined methodologies employed, the scientist's ability to delineate the precise state of a quantum system is perpetually obfuscated by this fundamental uncertainty.
 
@@ -4860,7 +4764,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-202.
+198.
 
 Posed in 1895, the Painlevé conjecture ______ many mathematicians before yielding to the efforts of Xue, who presented a proof of it in 2014.
 
@@ -4884,7 +4788,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-203.
+199.
 
 Software engineers often encourage users to create passwords that are fairly complicated and therefore difficult to guess. Nonetheless, research has shown that the ______ approach to password selection is to favor convenience over security. For example, the fifth most commonly used password in 2011 was the easily remembered “abc123.”
 
@@ -4908,7 +4812,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-204.
+200.
 
 On the ground, many agencies and nations support networks of weather and climate-monitoring stations that maintain temperature, rainfall, and snow depth records. In the ocean, buoys measure surface water and deep ocean temperatures and salinity. Scientists integrate these measurements into <u>sophisticated</u> computerized climate models in an attempt to re-create temperatures recorded over the past 150 years. Those simulations that consider only natural solar variability and volcanic aerosols fit the observations of global temperatures very well from 1750 until 1950.
 
@@ -4932,7 +4836,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-205.
+201.
 
 Mr. Allworthy had been absent a full quarter of a year in London, on some very particular business came to his house very late in the evening, and after a short supper with his sister, retired much fatigued to his chamber. Here, having spent some minutes on his knees-a custom which he never broke through on any account-he was preparing to step into bed, when, upon opening the clothes, to his great surprise he beheld an infant, wrapt up in some <u>coarse</u> linen, in a sweet and profound sleep, between his sheets.
 
@@ -4956,7 +4860,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-206.
+202.
 
 The discovery of DNA's double helix structure by James Watson and Francis Crick marked a monumental milestone in the field of genetics. Their model revealed the mechanism of genetic replication, transforming our understanding of heredity. This scientific breakthrough was ______ in its implications for biology, medicine, and the very concept of human identity.
 
@@ -4980,7 +4884,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-207.
+203.
 
 The concept of universal basic income has gained traction as a potential solution to economic disparity and the automation of jobs. By providing a regular, unconditional sum of money to all citizens, proponents argue that it could offer a safety net and promote economic stability. Critics, however, contend that such a policy could discourage work ethic and lead to ______ in the labor market.
 
@@ -5004,7 +4908,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-208.
+204.
 
 The Great Depression of the 1930s had a crippling effect on the global economy. In response to this economic catastrophe, President Franklin D. Roosevelt implemented the New Deal, a series of programs and reforms aimed at recovery. Roosevelt's New Deal policies were ______ in reshaping American government's role in the economy, setting a precedent for future federal intervention during economic crises.
 
@@ -5028,7 +4932,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-209.
+205.
 
 The rise of social media has transformed the way news is disseminated, with platforms like Twitter and Facebook playing increasingly significant roles in the spread of information. While these platforms can facilitate the rapid sharing of news, they also present challenges in terms of verifying the ______ of the information being circulated.
 
@@ -5052,7 +4956,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-210.
+206.
 
 Advances in medical technology have dramatically increased the survival rates for many diseases that were once considered fatal. This progress is largely due to the ability of new treatments to ______ the effects of these illnesses.
 
@@ -5076,7 +4980,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-211.
+207.
 
 The late 19th century witnessed the rise of Impressionism, a movement that broke away from the strictures of classical art forms. Artists like Claude Monet sought to capture the fleeting effects of light and color in their work, leading to paintings that appeared ______ with brushstrokes that were often more suggestive than detailed.
 
@@ -5100,7 +5004,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-212.
+208.
 
 Quantum mechanics, a branch of physics that studies subatomic particles, has led to paradoxical findings that challenge our understanding of reality. One of its most confounding implications is the notion that particles can exist in multiple states simultaneously until observed, a principle known as superposition. This idea underscores the ______ nature of the quantum realm.
 
@@ -5124,7 +5028,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-213.
+209.
 
 The exploration of space represented one of the most ambitious endeavors of the 20th century. As astronauts ventured beyond Earth's atmosphere for the first time, their journeys captivated the global imagination. The Apollo missions, culminating in the moon landing, were not only feats of engineering but also of immense ______ significance, symbolizing humanity's boundless curiosity and desire to reach the unknown.
 
@@ -5148,7 +5052,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-214.
+210.
 
 The architectural marvels of the ancient world, like the Great Pyramid of Giza, continue to astonish modern engineers with their precision and grandeur. Despite the lack of contemporary technology, these structures were erected with such ______ that they have withstood the test of time, often surpassing the durability of technically modern buildings.
 
@@ -5172,7 +5076,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-215.
+211.
 
 As the digital age dawned, society grappled with the rapid pace of information exchange. Cybernetic theorist Norbert Wiener pioneered the study of control systems and communication within machines and living beings, leading to early theories about artificial intelligence. Wiener's insights were notably ______ as he predicted how data would shape modern life, long before the advent of the internet.
 
@@ -5196,7 +5100,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-216.
+212.
 
 The introduction of the steam engine by innovators like James Watt provided a new and powerful source of energy, vastly improving efficiency and productivity. In literary circles, however, this period also sparked critical reflections on the human cost of industrialization. While poets like William Wordsworth lamented the loss of pastoral beauty, novelists such as Charles Dickens highlighted the grim realities of factory life. Dickens’ narratives often revealed the ______ conditions faced by the working class, a stark contrast to the era's technological triumphs.
 
@@ -5220,7 +5124,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-217.
+213.
 
 In the wake of the French Revolution, the Napoleonic Wars swept across Europe, bringing with them a wave of nationalism and political upheaval. Amidst this turbulent backdrop, the music of Ludwig van Beethoven stood out, resonating with the revolutionary spirit of the time. Unlike the formalistic compositions of his predecessors, Beethoven's symphonies were marked by a ______ vigor, reflecting the era's tumultuous quest for liberty and self-determination.
 
@@ -5244,7 +5148,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-218.
+214.
 
 This extract is adapted from Charlotte Brontë, Jane Eyre, originally published in 1847. Who blames me? Many, no doubt; and I shall be called discontented. I could not help it; the restlessness was in my <u>nature</u>; it agitated me to pain sometimes. Then my sole relief was to walk along the corridor of the third story, backwards and forwards, safe in the silence and solitude of the spot, and allow my mind's eye to dwell on whatever bright visions rose before it—and, certainly, they were many and glowing; to let my heart be heaved by the exultant movement, which, while it swelled it in trouble, expanded it with life.
 
@@ -5268,7 +5172,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-219.
+215.
 
 The rapid development of artificial intelligence has prompted ethical discussions about the role of machines in society. Some fear that as AI becomes more advanced, it could ______ certain human jobs, leading to economic and social challenges.
 
@@ -5292,7 +5196,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-220.
+216.
 
 The global economy has seen a shift in recent years, with developing countries ______ many developed nations in terms of growth rate and technological innovation.
 
@@ -5316,7 +5220,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-221.
+217.
 
 Modern urban planning often focuses on creating spaces that promote community interaction and well-being. The design of public parks and pedestrian paths in cities aims to ______ the urban experience by providing a respite from the bustle of city life.
 
@@ -5340,7 +5244,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-222.
+218.
 
 In a field where gastronomic indulgences are both an art and a science, the gourmet symposium's participants found themselves ______, not merely by the sumptuous repast, but by the rich tapestry of culinary knowledge imparted. This adequateness, a testament to the confluence of epicurean expertise and sensory satisfaction, underscored the symposium's success in transcending mere sustenance to embrace the zenith of culinary exploration.
 
@@ -5364,7 +5268,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-223.
+219.
 
 In an atmosphere replete with academic rigor, the seminar's ambiance was punctuated by ______ exchange of ideas, a veritable cornucopia of intellectual discourse. This effervescence, a confluence of scholarly enthusiasm and rigorous debate, epitomized the zenith of academic pursuit, where minds converge excitingly in a symphony of thought and innovation.
 
@@ -5388,7 +5292,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-224.
+220.
 
 In a domain where philosophical theories intertwine with existential queries, the colloquium's participants found themselves ______, not merely by the intricate arguments presented, but by the profound spectrum of interpretations elicited. This enigma, a testament to the convergence of diverse philosophical perspectives and interpretive depth, highlighted the colloquium's triumph in transcending straightforward analysis to delve into the complexities of human thought.
 
@@ -5412,7 +5316,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-225.
+221.
 
 In an era where technological innovation perpetually redefines the status quo, traditional methods are being ______; indeed, the relentless march of progress ensures that even the most entrenched practices are vulnerable to obsolescence. Such displacement, however, is not without its schismogenic consequences— frequently igniting debates over the preservation of conventional wisdom versus the embrace of novel paradigms.
 
@@ -5436,7 +5340,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-226.
+222.
 
 The complexity of ecosystem dynamics necessitates a multifaceted approach to research. To effectively address the challenges of climate change, experts in meteorology, biology, and sociology must ______ with one another, pooling their diverse expertise to formulate comprehensive mitigation strategies.
 
@@ -5460,7 +5364,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-227.
+223.
 
 Do not lose sight of the fact that all this was taking place on an empty stomach, shortly after the rising of the lark. -'Yes, America. I suppose even you have heard of America?’ 'But why America?’ -'Because that is where your Cousin Gussie is. He is in New York, and I can't get at him.’ -'What's Gussie been doing?’ -‘Gussie is making a <u>perfect</u> idiot of himself.' To one who knew young Gussie as well as I did, the words opened up a wide field for speculation. 'In what way?’ -'He has lost his head over a creature.’
 
@@ -5484,7 +5388,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-228.
+224.
 
 Three young men stood together on a wharf one bright October day awaiting the arrival of an ocean steamer with an impatience which found a <u>vent</u> in lively skirmishes with a small lad, who pervaded the premises like a will-o'-the-wisp and afforded much amusement to the other groups assembled there. -"They are the Campbells, waiting for their cousin, who has been abroad several years with her uncle, the doctor," whispered one lady to another as the handsomest of the young men touched his hat to her as he passed, lugging the boy, whom he had just rescued from a little expedition down among the piles.
 
@@ -5508,7 +5412,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-229.
+225.
 
 One August afternoon, opening a drawer to its fullest extent, he felt something catch. <u>Exploring</u> farther, he discovered a card stuck at the back between the top and bottom. He drew it out and found it to be an old index card, dirty and torn, but still perfectly decipherable. It was labeled RUE DE LA BOUTEILLE VERTE, or GREEN BOTTLE STREET.
 
@@ -5532,7 +5436,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-230.
+226.
 
 In the high-stakes theatre of diplomatic negotiations, the ambassador's <u>reticence</u> became his most pronounced tactic. Each nod, each carefully considered pause, was part of a deliberate stratagem to unravel the fabric of his counterparts’ intentions. His reticence was the shield and sword, guarding his thoughts while probing for vulnerabilities within the intricate dance of diplomacy.
 
@@ -5556,7 +5460,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-231.
+227.
 
 In times of crisis, it is often observed that individuals are more <u>inclined</u> to cling to familiar habits than to embrace the uncertainty of change, even when such changes promise significant improvements.
 
@@ -5580,7 +5484,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-232.
+228.
 
 The interdisciplinary framework necessitates a multifaceted integration of varying theoretical paradigms, which, when synthesized, potentiate a comprehensive understanding of the phenomena under scrutiny. This ______, a pivotal component of the research methodology, must be meticulously orchestrated to ensure coherence and fidelity to the epistemological underpinnings of the constituent disciplines.
 
@@ -5604,7 +5508,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-233.
+229.
 
 The introductory segment often sets the thematic foundation and establishing the tonal landscape that will be further developed throughout the piece. This ______, essential in classical symphonies, provides listeners with a glimpse of the forthcoming motifs and harmonies.
 
@@ -5628,7 +5532,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-234.
+230.
 
 In the field of cognitive linguistics, the conceptual framework often relies on the use of ______ to elucidate complex ideas, drawing parallels between disparate domains to enhance understanding.
 
@@ -5652,7 +5556,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-235.
+231.
 
 The court's mandate necessitated that the premises be ______ forthwith; consequently, the residents were compelled to disband and relinquish occupancy, precipitating a search for alternative habitation. This edict, effectuating an immediate cessation of tenancy, underscores the provisional nature of proprietary claims when juxtaposed against the imperatives of legal statutes.
 
@@ -5676,7 +5580,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-236.
+232.
 
 In the academe, where theories are perpetually scrutinized, an emergent study may lead to the unexpected yet decisive disapproval of long-held postulates. Thus, when empirical evidence contradicts established doctrine, scholars must sometimes ______ antecedent conclusions, a process that catalyzes paradigm shifts and fosters intellectual evolution. Such change, though often contentious, is the bedrock of scientific progress and the harbinger of epistemological advancement.
 
@@ -5700,7 +5604,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-237.
+233.
 
 The following text is from Jhumpa Lahiri’s 2003 novel The Namesake. Gogol, a child, is at a beach in Massachusetts with his father. He watches his father <u>raise</u> a kite within minutes into the wind, so high that Gogol must tip his head back in order to see, a rippling speck against the sky. The wind whips around their ears, turning their faces cold.
 
@@ -5724,7 +5628,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-238.
+234.
 
 Politicians routinely claim that journalists are biased, but while it's true that some journalists allow their own views to creep into their reporting more than others do, most journalists make a good-faith effort to be ______ in their reporting.
 
@@ -5748,7 +5652,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-239.
+235.
 
 Although Oscar Micheaux's 1920 film Within Our Gates and Ossie Davis's 1970 film Cotton Comes to Harlem may have had some detractors, at the time of their initial release, their place in critics’ estimations is now more ______ In 2018, for example, critics for the New York Times described the former as “stunning” and the latter as “especially pointed.”
 
@@ -5772,7 +5676,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-240.
+236.
 
 Understanding the spread of infectious diseases is essential for effective prevention and control measures. A rapidly mutating virus can pose a ______ threat to public health, requiring swift and coordinated responses.
 
@@ -5796,7 +5700,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-241.
+237.
 
 Failing to regularly update and patch software within the context of cybersecurity can leave computer systems vulnerable. Such vulnerabilities may be ______ by malicious hackers seeking unauthorized access.
 
@@ -5820,7 +5724,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-242.
+238.
 
 Some philosophers argue that ethical frameworks rooted in deontology alone may not ______ for addressing complex moral dilemmas, as they lack the flexibility of consequentialist perspectives.
 
@@ -5844,7 +5748,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-243.
+239.
 
 In international diplomacy, striking a balance between a ______ approach to negotiations and a firm stance can be a delicate task, as it involves maintaining relationships while safeguarding national interests.
 
@@ -5868,7 +5772,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-244.
+240.
 
 In the study of socio-economic systems, the decline of the ______ often corresponds with the rise of more democratic forms of government, marking a shift away from hereditary power structures.
 
@@ -5892,7 +5796,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-245.
+241.
 
 The blood-brain barrier (BBB) is frequently characterized as an impenetrable shield protecting the brain from harmful substances in the bloodstream, yet its true efficacy is rooted in its selective permeability. This biological gateway’s principle is ______, allowing essential molecules to pass while safeguarding neural tissue. The dynamic regulation of the BBB showcases the brain's intricate balance between protection and nourishment.
 
@@ -5916,7 +5820,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-246.
+242.
 
 Text corpora such as the International Corpus of English are enormous collections of electronically stored texts that can be used for ______ testing of hypotheses regarding how ubiquitous a word is in spoken and written English. For instance, one might have a guess about the incidence of the word "first," but only an analysis of a corpus can prove that "first" is the third most commonly used adjective.
 
@@ -5940,7 +5844,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-247.
+243.
 
 The following text is adapted from Kenneth Grahame's 1908 novel The Wind in the Willows. The Mole has been found by a friend after getting lost in the woods. It is beginning to snow. The Mole saw the wood that had been so dreadful to him in quite a changed aspect. Holes, hollows, pools, pitfalls, and other menaces to the wayfarer were vanishing fast, and a gleaming carpet was springing up everywhere, that looked too <u>delicate</u> to be trodden upon by rough feet.
 
@@ -5964,31 +5868,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-248.
-
-The following text is adapted from Mary Seacole's 1857 autobiography Wonderful Adventures of Mrs. Seacole in Many Lands. That journey across the Isthmus [of Panama], insignificant in distance as it was, was by no means an easy one. It seemed as if nature had determined to throw every <u>conceivable</u> obstacle in the way of those who should seek to join the two great oceans of the world.
-
-As used in the text, what does the word "conceivable" most nearly mean?
-
-A. Possible
-
-B. Regular
-
-C. Visible
-
-D. Basic
-
-Answer: A
-
-Domain: Craft and Structure
-
-Skill: Words in Context
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-249.
+244.
 
 The structural integrity of a building, in terms of architectural marvels, is paramount. Engineers employ various techniques to ensure stability and support. One such method involves the strategic placement of external supports, known as ______. These architectural elements serve to reinforce walls and counteract the forces that could compromise the building's stability.
 
@@ -6012,7 +5892,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-250.
+245.
 
 In the realm of jurisprudence, the concept of a ______ legal system is often debated, with proponents arguing that it promotes flexibility and discretion in sentencing, while critics claim it may lead to inconsistent judgments.
 
@@ -6036,7 +5916,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-251.
+246.
 
 In the intricate landscape of healthcare, preventive measures play a pivotal role in maintaining public well-being. Vaccines, screenings, and educational campaigns are deployed to ______ the onset of diseases and mitigate their impact. By prioritizing proactive healthcare strategies, societies can build resilient defenses against potential health threats.
 
@@ -6060,7 +5940,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-252.
+247.
 
 The integrity of data in genetic research is crucial. Any unauthorized access to genetic databases can result in a ______ situation, potentially jeopardizing the confidentiality of sensitive genetic information.
 
@@ -6084,7 +5964,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-253.
+248.
 
 In the realm of educational instruction, textbooks serve as foundational resources, offering a structured approach to learning. However, the dynamic nature of knowledge requires a more adaptable approach. Enter the educational ______ : a carefully curated collection of additional materials designed to enhance and complement the content found in traditional textbooks. These supplementary resources provide students with a deeper understanding, diverse perspectives, and real-world applications.
 
@@ -6108,7 +5988,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-254.
+249.
 
 The presence of geysers in certain volcanic regions is a geological ______. These natural features are characterized by intermittent eruptions of hot water and steam.
 
@@ -6132,7 +6012,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-255.
+250.
 
 To conserve archaeological artifacts, experts meticulously analyze ancient scrolls; they follow a set of prescribed techniques and methodologies. The delicate balance between thorough examination and adherence to ______ standards ensures that these artifacts withstand the test of time, offering invaluable insights into bygone eras.
 
@@ -6156,7 +6036,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-256.
+251.
 
 As archaeologists meticulously uncover layers of history, they encounter artifacts that offer glimpses into ancient civilizations. The fragile remnants of pottery, intricately carved tools, and faded manuscripts provide vital clues. However, the delicate process can be fraught with challenges. A sudden rainstorm, for instance, may force archaeologists to ______ their excavation, protecting the artifacts from potential damage.
 
@@ -6180,7 +6060,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-257.
+252.
 
 Weather forecasters rely on a multitude of data sources to predict atmospheric conditions accurately. Their goal is to anticipate how weather patterns will ______ cover the coming days, helping communities prepare for changing conditions.
 
@@ -6204,7 +6084,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-258.
+253.
 
 Scholars examine the various forms of expression and belief across different faiths. They explore the fine line between theological discourse and <u>blasphemy</u>, a term used to describe language or actions that disrespect sacred beliefs.
 
@@ -6228,7 +6108,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-259.
+254.
 
 In the field of nuclear physics, the handling and disposal of radioactive materials require strict adherence to safety protocols. Any breach in safety measures can lead to a ______ situation, potentially resulting in radiation exposure and environmental contamination.
 
@@ -6252,7 +6132,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-260.
+255.
 
 The coach was known for his fairness on the field, but his decision to bench the star player for a minor infraction seemed quite <u>egregious</u> to the team.
 
@@ -6276,7 +6156,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-261.
+256.
 
 Within the context of literature analysis, scholars examine the subtle nuances and themes that underlie a literary work. These nuances often ______ as readers delve deeper into the text, revealing layers of meaning and interpretation.
 
@@ -6300,7 +6180,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-262.
+257.
 
 An athlete's ______ defeat on the grand stage can be a humbling experience. Despite the ignominious loss, it often serves as motivation for future success.
 
@@ -6324,7 +6204,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-263.
+258.
 
 In international relations theory, the examination of states’ foreign policies often involves assessing their stance on conflict resolution. A ______ approach to diplomacy is characterized by a willingness to resort to aggressive tactics and the use of military force to achieve strategic objectives.
 
@@ -6348,7 +6228,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-264.
+259.
 
 The concept of freedom of religion is enshrined in many constitutions. However, the exercise of this freedom can sometimes lead to conflicts when practices are perceived as _______, infringing on the rights or beliefs of others.
 
@@ -6372,7 +6252,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-265.
+260.
 
 Ethical dilemmas often require careful consideration of conflicting moral principles. Engaging in actions that violate one's moral code is often seen as ______ and contrary to the pursuit of moral virtue.
 
@@ -6396,7 +6276,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-266.
+261.
 
 The Chilean volcano Calabozos is located in a ______ area, whose surrounding region is largely uninhabited, with vast stretches of wilderness and limited access routes, making it difficult for people to be in close proximity to the volcano.
 
@@ -6420,7 +6300,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-267.
+262.
 
 The philosopher's discourse on the intricacies of metaphysics was delivered with an <u>imposing</u> presence, captivating the audience with its intellectual depth. The philosopher's aura of authority and knowledge left a lasting impression.
 
@@ -6444,7 +6324,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-268.
+263.
 
 The author's novel received mixed reviews. Some critics praised its ______ storyline, highlighting the intricate character development and multi-layered plot, while others found it overly complex and convoluted, struggling to follow the interwoven narratives.
 
@@ -6468,7 +6348,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-269.
+264.
 
 The researcher's groundbreaking discovery in quantum mechanics was met with silence from the scientific community, who struggled to ______ the depth of the findings. The researcher's work had shattered existing paradigms and set a new standard for the field.
 
@@ -6492,7 +6372,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-270.
+265.
 
 To a politician, a scandalous affair involving a high-ranking official can lead to an ______ downfall. The public often demands accountability and transparency in such infamous cases.
 
@@ -6516,7 +6396,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-271.
+266.
 
 The particle's motion displayed a jerky, non-continuous pattern with occasional pauses. This phenomenon is reminiscent of ______ motion, which lacks these abrupt interruptions and follows a smooth trajectory.
 
@@ -6540,7 +6420,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-272.
+267.
 
 The speaker's response to the complex ethical dilemma left the audience questioning the authenticity of their intentions. Their answers seemed ______ and lacked the formality expected in such discussions.
 
@@ -6564,7 +6444,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-273.
+268.
 
 The researcher's ______ explanation of the experimental results left her colleagues puzzled and skeptical. Her interpretation seemed overly simplified and failed to address critical nuances in the data.
 
@@ -6588,7 +6468,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-274.
+269.
 
 The defendant's ______ testimony during the trial raised doubts about the veracity of their claims. It appeared rehearsed and lacked the candor one would expect in such a critical legal proceeding.
 
@@ -6612,7 +6492,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-275.
+270.
 
 Within the field of psychology, researchers investigate aggressive behavior and its underlying factors. A ______ personality is one characterized by a propensity for hostility and conflict.
 
@@ -6636,7 +6516,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-276.
+271.
 
 Despite the school's efforts to provide additional support, the student's ______ attitude towards learning persisted. Their consistent disregard for assignments and lectures raised concerns about their academic progress.
 
@@ -6660,7 +6540,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-277.
+272.
 
 Despite numerous attempts at rehabilitation, the young offender remained ______ in their criminal behavior. Each intervention seemed to have little impact, leaving experts puzzled by the seeming inability to reform.
 
@@ -6684,7 +6564,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-278.
+273.
 
 The surgeon's <u>proficient</u> use of the scalpel during the intricate procedure demonstrated their mastery of the craft. Each incision was precise and deliberate, reflecting years of training and experience.
 
@@ -6708,7 +6588,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-279.
+274.
 
 The diplomat's highly sophisticated negotiation tactics were crucial in ______ the peace talks away from potential conflict and towards a diplomatic resolution, ultimately preserving regional stability.
 
@@ -6732,7 +6612,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-280.
+275.
 
 The CEO's strategic vision was instrumental in the company ______ towards a path of growth and innovation, all while maintaining a delicate balance between corporate responsibility and profitability.
 
@@ -6756,7 +6636,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-281.
+276.
 
 The historian's research was praised for its ______ examination of ancient texts, revealing previously unknown details about ancient civilizations. The historian's dedication to thoroughly analyzing and deciphering these texts led to groundbreaking discoveries that enriched our understanding of history.
 
@@ -6780,7 +6660,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-282.
+277.
 
 The advent of automation in manufacturing has not only streamlined production processes but also necessitated that workers ______ their skillsets to adapt to the new technology-driven tasks. This shift towards a more digital workflow promises greater efficiency but also requires a commitment to continuous learning and development.
 
@@ -6804,7 +6684,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-283.
+278.
 
 The effectiveness of ancient herbal remedies in treating modern ailments is a topic of much interest and research. However, the ability to scientifically validate the efficacy of these traditional medicines is ______ : the lack of standardized dosages and controlled studies makes it challenging to draw definitive conclusions.
 
@@ -6828,7 +6708,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-284.
+279.
 
 The digitalization of library archives transforms dusty shelves of forgotten manuscripts into accessible online resources, thereby ______ the archives’ accessibility and research value. This transformation allows scholars and the public alike to explore vast collections from anywhere in the world.
 
@@ -6852,7 +6732,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-285.
+280.
 
 The widespread adoption of electric vehicles (EVs) represents significant progress in transportation technology, yet to ______ a place in automotive history, it takes an innovation that transforms the industry. For instance, Karl Benz is eternally etched in history for inventing the first practical automobile powered by an internal combustion engine.
 
@@ -6876,7 +6756,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-286.
+281.
 
 While global fast food chains enjoy widespread popularity, local eateries in cities like Naples, Osaka, and Mumbai often offer dishes that capture the essence of traditional cuisine. These establishments excel at preparing meals that are ______ to their regional culinary heritage, showcasing flavors and techniques that have been perfected over generations. This deep connection to local food traditions not only provides a unique dining experience but also preserves the culinary identity of the region.
 
@@ -6900,7 +6780,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-287.
+282.
 
 Becoming a member of the organization Indigenous Photograph has helped Flanegan Bainon (Murut) to ______ his work with an audience beyond Malaysia, where he’s from. The organization's database of members is used by photography editors and others in the media industry around the world.
 
@@ -6924,7 +6804,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-288.
+283.
 
 The number of people in the US with myopia, or nearsightedness, has increased over 16 percent since 1971. However, the problem is much more ______ in Southeast Asia, where an estimated 80 to 90 percent of students with twelve years of schooling have the condition.
 
@@ -6948,7 +6828,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-289.
+284.
 
 The decline of the ancient bison, a species found throughout the US and Canada before it became extinct around 10,000 BCE, surely had a number of ______ the larger ecosystem in which it existed. The ancient bison was part of a complex food web with other organisms, and its disappearance likely affected several other species.
 

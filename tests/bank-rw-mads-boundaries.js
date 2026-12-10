@@ -682,30 +682,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 29.
 
-In a 2023 study, researchers documented a fascinating behavior in the aquatic plant Elodea densa. When exposed to low levels of light, the plant's ______ the cellular organs that generate energy from light—reshuffled to form a tightly packed, glass- like surface ideal for collecting more light.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. chloroplasts,
-
-B. chloroplasts—
-
-C. chloroplasts
-
-D. chloroplasts;
-
-Answer: B
-
-Domain: Standard English Conventions
-
-Skill: Boundaries
-
-Difficulty: Hard
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-30.
-
 The two Christmas specials of The Office – turning 20 this year– are the exception. Despite their age, they remain the most realistic TV document of a British ______ banal, and occasionally wrenchingly beautiful – because of, rather than in spite of, that ordinariness.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -728,7 +704,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-31.
+30.
 
 He always volunteered to wash up but Zod wouldn’t hear of it, shooting her to Nina’s room, listening to their __________ through the open bedroom window. Alone, he circled the table to see what she had scraped clean and what was discarded, trusting her palate above all others.
 
@@ -752,7 +728,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-32.
+31.
 
 My emotions went from anger to embarrassment to sadness, then back to anger. At some point before midday, I began thinking seriously about quitting. “The Assistant’s office is right downstairs,” I thought. But I feared the gossip “... that Tucker kid quit his job ... looooser.” I saw my __________ laughter.
 
@@ -776,7 +752,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-33.
+32.
 
 During a 2016 performance at the Victoria and Albert Museum in London, Contemporary artist Wang Dongling created Dao Ke Dao, which involved painting sections of a classic philosophical text, the Daode Jing, on a large, transparent plastic canvas in front of a live audience. Gradually, Wang covered the characters he had already painted with more text from the Daode Jing. Dr. Hongxing __________ was able to read the script as Wang began to paint. By the time Wang had completed the piece, however, Dr. Zhang’s trained eye could no longer anticipate the multilayered characters.
 
@@ -800,7 +776,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-34.
+33.
 
 In their 2023 study of whale sharks (Rhincodon typus), ______ found that a specialized light-sensing pigment in the sharks' retinas helps them navigate and locate prey in deep waters.
 
@@ -824,55 +800,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-35.
-
-What makes the theremin a unique musical instrument? You play it without touching it. When you place your ______ the pitch will shift as your hands move through the air.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. hand’s between the two antenna’s,
-
-B. hands between the two antennas,
-
-C. hands’ between the two antennas’,
-
-D. hands’ between the two antennas,
-
-Answer: B
-
-Domain: Standard English Conventions
-
-Skill: Boundaries
-
-Difficulty: Hard
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-36.
-
-San Juan High School and Grand County High school are two of several Utah ______ enormous geoglyph of the letter S overlooks San Juan High, while a geoglyph of the letter G overlooks Grand County High.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. schools that have their own hillside geoglyphs. An
-
-B. schools, that have their own hillside geoglyphs and an
-
-C. schools that have their own hillside geoglyphs, an
-
-D. schools, that have their own hillside geoglyphs, and an
-
-Answer: A
-
-Domain: Standard English Conventions
-
-Skill: Boundaries
-
-Difficulty: Hard
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-37.
+34.
 
 In Tino Villanueva’s 2016 poem “Field of Moving Colors Layered,” the poet contemplates a painting that has inspired ______ Valdés’s 1965 work Untitled. The painting, which features overlapping geometric shapes, fuels the poem’s exploration of temporality and identity. Moreover, in responding to Valdés’s artwork, Villanueva’s poem reflects on the relationship between poetry and other art forms.
 
@@ -896,7 +824,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-38.
+35.
 
 Christoffer Sorensen, an antibody discovery scientist, spent years working on the new drug while a graduate student at the Technical University of Denmark (DTU). A suite of laboratory and animal tests showed that the antibody worked ______ mixed with the snake’s venom or the toxin alone, it prevented damage to cells and mouse muscles. So in 2022 the team filed a patent for the antibody and started to write up a paper to unveil the drug to the scientific community.
 
@@ -920,7 +848,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-39.
+36.
 
 While the pressures of an aging population, insurance reforms, and health epidemics have increased demand for care, the supply of physicians is not expected to keep pace. One promising avenue of resolving this issue has been greater reliance on physician assistants (PAs). By virtue of their medical training, PAs can perform many of the jobs traditionally done by doctors, including treating chronic and acute conditions, performing minor surgeries, and prescribing some medications. However, although well ______ PAs cost health care providers less than do the physicians who might otherwise undertake these tasks. Moreover, the training period for PAs is markedly shorter than that for physicians - two to three years versus the seven to eleven required for physicians.
 
@@ -944,7 +872,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
+37.
 
 Fortunately, the Electric Propulsion team at the French National Center for Scientific Research recently developed a solution to the degradation of the engine __________ the plasma would not interact with the engine at all. While this design increases the longevity of the engine, the rearrangement of the cathode and anode caused a decrease in thrust.
 
@@ -968,7 +896,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
+38.
 
 The camels were employed on an 1857 mission to chart the shortest route from Fort Defiance in what is now Arizona to the Colorado River. They performed admirably: Hadji Ali, an Ottoman citizen of Greek and Syrian heritage, coaxed the camels into crossing the river in an orderly fashion while soldiers struggled to get the horses and mules to do the same. Despite this early success, however, the camel ______ were numbered.
 
@@ -992,7 +920,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-42.
+39.
 
 Let me be a free man – free to travel, free to stop, free to work, free to trade where I choose, free to choose my own teachers, free to follow the religion of my fathers, free to think and talk and act for __________ obey every law, or submit to the penalty.
 
@@ -1016,7 +944,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+40.
 
 The nation itself, with all its so-called internal improvements, __________ such an unwieldy and overgrown establishment, cluttered with furniture and tripped up by its own traps, ruined by luxury and heedless expense, by want of calculation and a worthy aim, as the million households in the land.
 
@@ -1040,7 +968,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+41.
 
 The Organisation for Economic Co-operation and Development (OECD) tracks comparative price list data for its thirty-eight member countries. According to this data, in July 2021, a “basket” of goods and services priced at 100 US dollars (USD) in the United States would have cost 118 USD in fellow OECD member ______
 
@@ -1064,7 +992,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+42.
 
 Integrating insights from economics and psychology, researchers in the field of behavioral economics explore a variety of topics. Sendhil Mullainathan of Harvard University studies energy ______ other researchers investigate areas such as health policy and worker productivity.
 
@@ -1088,31 +1016,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
-
-In her book The Woman Warrior: Memories of a Girlhood Among Ghosts, author Maxine Hong Kingston examines themes ______ Childhood, womanhood, and Chinese American identity by intertwining autobiography and mythology.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. of-
-
-B. of
-
-C. of:
-
-D. of,
-
-Answer: B
-
-Domain: Standard English Conventions
-
-Skill: Boundaries
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-47.
+43.
 
 In 1964, renowned physicist Richard Feynman was appointed to the government panel tasked with investigating the cause of the Challenger disaster. Feynman’s expertise went beyond just ______ as he was also a pioneering contributor to the field of quantum mechanics.
 
@@ -1136,7 +1040,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+44.
 
 In 2007, two highly successful full-time engineers at a US car company faced the same dilemma. Both Julie Levine and Julie Rocco desired a healthier work/life balance, but they were hesitant to give up their managerial roles overseeing the production of new vehicles. In order to retain these top engineers, the company proposed a creative ______ sharing.
 
@@ -1160,7 +1064,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+45.
 
 When scientists cracked open the Murchison meteorite, which fell in Australia in ______ discovered that it was chock-full of carbon and organic materials. It also had an odd smell, reminiscent of the New York City subway—metallic, with musty and bitter hints.
 
@@ -1184,7 +1088,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+46.
 
 It wasn’t that long ago that putting food in liquid nitrogen was something you’d only see in a high school science class, but it’s also becoming a mainstay of modernist cooking. It’s odorless, ______ it’s so cold (–320.44°F to be exact), it boils at room temperature and evaporates out of your food as it rapidly chills it.
 
@@ -1208,7 +1112,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+47.
 
 Although it may sometimes get overlooked in the hustle and bustle of the daily commute, New York City’s subway stations are packed with art. Over the years, stations have become home to all sorts of works like mosaics of peering eyes or ______ According to the Metropolitan Transit Authority (MTA), subway art has been a part of the transit system’s lifeblood since its earliest days.
 
@@ -1232,7 +1136,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+48.
 
 Like a bird or a shaft, or any other swift thing, she was gone from the room. How she got the house-door open I cannot tell. ______ calmly from the window—saw her, in her black frock and tiny braided apron (to pinafores she had an antipathy), dart half the length of the street.
 
@@ -1256,7 +1160,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+49.
 
 One of the best sources modern scholars have for learning about Hellenistic Egypt is the large supply of papyrus fragments that have turned up in the Egyptian desert over the last century. Papyrus is a thick type of paper made from a reedy plant found in Egypt. Papyrus is much tougher than the wood-pulp paper used in modern ______ a book produced today will most likely fall apart within a century, there are papyrus fragments that are still legible over 2,000 years after scribes wrote on them.
 
@@ -1280,7 +1184,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+50.
 
 Included in One Day at a Time: Manny Farber and Termite Art, a 2018 group exhibition at the Museum of Contemporary Art in Los Angeles, California, was the work of multimedia artist Lorna Simpson. The impact of Simpson’s work is ______ the horizons of conceptual photographic art, challenging conventional notions of race, gender, history, and memory, and shedding light on the experience of African American women in contemporary society.
 
@@ -1304,31 +1208,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
-
-In Puerto Rico, it’s not unusual for a city or town to be known ______ a nickname that corresponds to one of its notable features, like landscape, climate, famous residents, or chief exports. For example, the Puerto Rican municipality of Hatillo has also been called “the Land of Green Fields,” a nickname that alludes to what the area is well known for: the lush greenery that surrounds it.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. by
-
-B. by-
-
-C. by,
-
-D. by:
-
-Answer: A
-
-Domain: Standard English Conventions
-
-Skill: Boundaries
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-56.
+51.
 
 Prior to the twentieth century, most philosophers of art believed that beauty was the defining feature of art. By the turn of the twentieth century, however, some aestheticians had begun to find this definition insufficient. Some said that the defining characteristic of art was the effective expression of __________ the effective communication of ideas.
 
@@ -1352,7 +1232,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+52.
 
 In 2015 Gaziantep, Turkey, was named a City of Gastronomy by UNESCO in recognition of the city’s unique food culture. The honor is well known among both residents of the city and tourists who visit. It’s obvious that the selection of Gaziantep by UNESCO has brought awareness to local recipes, cooking ______ and has provided a boost to the city’s tourism industry.
 
@@ -1376,7 +1256,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+53.
 
 In 1997, veteran actor Keith David voiced the character Apollo the Sun God in the film Hercules. Throughout his career, David has acted in ______ and more. However, he gets the most recognition for his voice acting.
 
@@ -1400,7 +1280,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+54.
 
 Writer Silvia Moreno-Garcia’s love of short fiction began when she read a collection of Edgar Allan Poe stories as a child, and she would develop into a prolific short story writer herself, publishing pieces like ‘Ahuizotl’ (2015) and ‘Water’ (2007). Yet she’s best known as novelist, in part due to her novel Mexican ______ earning a spot on the New York Times Best Sellers list.
 
@@ -1424,7 +1304,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+55.
 
 Writer Silvia Moreno-Garcia's love of short fiction began when she read a collection of Edgar Allan Poe stories as a child, and she later would become a prolific short writer herself, publishing pieces like “In the Details” (2015) and “To See Pedro Infante” (2014). Yet she’s best ______ especially since her 2020 novel Mexican Gothic reached the New York Times Best Sellers list as a novelist.
 
@@ -1448,7 +1328,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+56.
 
 It is not merely unwise; it is contemptible, for a nation, as for an individual, to use high-sounding language to proclaim its ______ which are ridiculous if unsupported by potential force, and then to refuse to provide this force. If there is no intention of providing and keeping the force necessary to back up a strong attitude, then it is far better not to assume such an attitude.
 
@@ -1472,7 +1352,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+57.
 
 Effects of this thermoregulation were not limited to the fungi's fruiting bodies and root-like hyphae; temperature reductions were observed in the air immediately surrounding the mushrooms. Though slight, the reductions inspired an air-cooling ______ approximately 400 grams of mushrooms, the team's prototype lowered the air temperature in a controlled environment by 10°C in forty minutes.
 
@@ -1496,7 +1376,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+58.
 
 It has come to pass that working men have been surrendered, isolated and helpless, to the hardheartedness of employers and the greed of unchecked competition. The mischief has been increased by rapacious __________ although more than once condemned by the Church, is nevertheless, under a different guise, but with like injustice, still practiced by covetous and grasping men.
 
@@ -1520,7 +1400,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
+59.
 
 It is apparent that when a person desires to learn a second language, he must study and use that language outside of the formal classroom setting. If he does not use his new mode of communication, he will never truly progress to a proficient level. He must seek as many opportunities as possible to employ that new language in real situations. There are many things a student can do to supplement his learning and second language acquisition. Students can attend churches where the target language is __________ they can make many friends and attend numerous gathering for free.
 
@@ -1544,7 +1424,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
+60.
 
 They had played together in infancy. They had worked together in manhood. They were now tottering __________ in the evening of life, and in a short time, they will probably be buried together in the neighboring churchyard.
 
@@ -1568,7 +1448,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
+61.
 
 Scientists have called the beaver an "ecosystem engineer" because its dams can alter the ecological makeup of its habitat. By regulating water flow in ______ have ripple effects that radiate to all surrounding organisms. The ponds that form as a result of dams retain nutrient-rich sediment, fostering a variety of plant life and multiplying food sources such as plankton. Attracted by these resources, many different kinds of wildlife inhabit beaver ponds.
 
@@ -1592,7 +1472,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-67.
+62.
 
 As the demand for flexible working options in today's marketplace has grown, job ______ an arrangement in which one full-time job is split between two employees—has become more common. For employees, it provides an appealing alternative to other forms of part-time work, which might not offer comparable health benefits, salary, or stability.
 
@@ -1616,7 +1496,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-68.
+63.
 
 Italy's Tower of Pisa has been leaning southwards since the initial ______ construction over 800 years ago. Indeed, if the tower's construction had not taken two centuries and involved significant breaks due to war and civil unrest, which allowed the ground beneath the tower to settle, the tower would likely have collapsed before it was completed. Luckily, the tower survived, and its tilt has made it an Italian icon, attracting visitors from all over the world to see it.
 
@@ -1640,7 +1520,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-69.
+64.
 
 Many experts, like lawyer and cycling advocate Ernesto Hernandez-Lopez, have proposed bike travel as one possible way to alleviate congestion on the busy roadways of Los Angeles County, California. local bicycle paths like the Harbor Park bicycle ______ have become an increasingly popular means of travel 'for commuter and recreational trips alike.
 
@@ -1664,7 +1544,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-70.
+65.
 
 Businesses rely more on consumer ____________ to meet their yearly expenditures.
 
@@ -1688,7 +1568,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-71.
+66.
 
 Since the end of the 19th century, the beaches of Cape Cod have been a beloved home and vacation area to people from all around the United States. Cape Cod has served as the epicenter of cod fishing, it is a nautical landmark and historic port, and it is a buzzing hub of tourism and cultural activity in Eastern Massachusetts. The beaches – __________ have attracted more than 500,000 satisfied visitors every year.
 
@@ -1712,7 +1592,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
+67.
 
 In the last 100 years, as the Industrial Revolution has made life for some easier the idea of marriage for love has come about. It’s now frowned upon in some cultures to marry for financial and social gain. People hope to marry the person who completes them, cares for them, likes them, and __________ that makes them feel at ease. Before people married for need, and now they marry for need of love.
 
@@ -1736,7 +1616,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-73.
+68.
 
 The Boredoms is one noise band which I’ve actually listened to. I can’t say that I constantly walk around with them in my earphones, but I’m somewhat familiar with their sound and have identified certain moments when they are just the thing. What I admire about their project is that they can not only deconstruct, but also reconstruct a song at will. Sometimes the sound devolves into arrhythmic mutterings, or other times the disparate pieces find one another and form something their ____________________.
 
@@ -1760,7 +1640,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+69.
 
 Perhaps it may be said that if coloring is mainly protective, there ought to be but few brightly colored animals. The kingfisher itself, though so brightly colored, is by no means easy to see. The blue harmonizes with the ______ the bird as it darts along the stream looks almost like a flash of sunlight.
 
@@ -1784,7 +1664,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
+70.
 
 Whether you’re a fan of fruits and vegetables, lean proteins, whole grains, or dairy products, diversifying your food choices can help ensure you receive all the essential nutrients your body __________ a range of colorful fruits and vegetables, for instance, can provide you with a spectrum of vitamins and antioxidants that contribute to your overall health.
 
@@ -1808,7 +1688,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+71.
 
 Crowding on High Cleora Street is an outstanding __________ the other in a pocket in which a handcuff was.
 
@@ -1832,7 +1712,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+72.
 
 Piaget's stages are often contrasted with those of Erik Erikson. Erikson focused on how children come to understand themselves and the world around them. His theory has eight stages, beginning at birth and ending in late adulthood. The first four stages of Erikson's theory cover the same ages as Piaget's four ______ than age of experience, the stages do not have an obvious relationship to each other.
 
@@ -1856,7 +1736,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+73.
 
 Like much scientific research, a noted 2021 study of northern elephant seals published in Science Advances reflects the combined efforts and expertise of multiple ______ Akinori Takahashi is listed first, Daniel Costa, Patrick Robinson, and other coauthors also made important contributions to the study.
 
@@ -1880,7 +1760,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+74.
 
 Broadly speaking, enjoyment smiles are characterized by the engagement of two specific facial muscles: the zygomaticus major, which raises the mouth’s corners, and the orbicularis oculi, which raises the cheeks, narrows the eye aperture, and produces wrinkles around the eyes. These enjoyment smiles are called Duchenne, named after the French __________ who first studied the physiology of smiles in the 1860s.
 
@@ -1904,7 +1784,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+75.
 
 The Human Genome Project (HGP), an international scientific effort from 1990 to 2003, decoded the complete sequence of DNA base pairs and genes in the human genome, and made this information available for further biological study. This new knowledge has already produced significant medical breakthroughs, and further applications are bounded only by __________ imaginations.
 
@@ -1928,7 +1808,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+76.
 
 Given today’s competitive job market, many students in the United States worry that they lack the skills needed to gain entry into a rewarding __________ the vast majority of these young people already possess one attribute that is in demand around the world: fluency in the English language. Millions, possibly even billions, people around the world would like to learn English or improve their ability to speak, read, or write the language – and who better to teach this difficult subject than a native speaker?
 
@@ -1952,7 +1832,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+77.
 
 Last weekend, I attended a family get-together at John's place. There was indeed a John's family reunion with John, his sisters, and his parents. As I was mingling among the guests, I felt a tap on my shoulder. It was his ______ and her gesture of kindness was particularly touching. She gave me a warm hug, offering comfort without the need for words.
 
@@ -1976,7 +1856,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+78.
 
 Amidst the lush and biodiverse rainforests of French Guiana, there exists a fascinating interplay between three avian species—Myiobius barbatus, Platyrinchus saturatus, and Thamnomanes caesius—whose overlapping territories give rise to a sophisticated network of interdependent _______ in their foraging patterns and responses to alarm calls.
 
@@ -2000,7 +1880,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+79.
 
 In the dense, biodiverse rainforests of French _________ myriad species coexist in a delicate balance. There exists a fascinating interplay between three avian species: Myiobius barbatus, Platyrinchus saturatus and Thamnomanes caesius; these birds, sharing overlapping territories, engage in a complex network of interdependent behaviors, particularly in their foraging patterns and responses to alarm calls.
 
@@ -2024,7 +1904,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-85.
+80.
 
 The DNA of the girl in the first ______ uncovered her bones, showed the child’s ancestry was fully African, with a mitochondrial genetic signature common to West Africa.
 
@@ -2048,7 +1928,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-86.
+81.
 
 The collaboration’s Chinese ______ is with the Institute of Microbiology, and though he was part of a multi-institution project with WIV, Liu says that has ended.
 
@@ -2072,7 +1952,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+82.
 
 To engage the community during the city's bicentennial celebration, the local historian organized a series of events: an interactive ______ displayed at the central plaza; a lecture series on the city's founding families, a key aspect of local heritage; and guided tours highlighting architectural landmarks.
 
@@ -2096,7 +1976,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+83.
 
 While the greater adjutant can be found in places like the Central Tanintharyi Coast in Myanmar and Dong Khanthung in Laos, more than 80 percent of this endangered stork species is found in Assam, India. There, wildlife biologist Dr. Purnima Devi Barman is on the front lines of conservation efforts that—through community involvement and scientific ______ aim to bring adjutants back from near extinction.
 
@@ -2120,7 +2000,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+84.
 
 Many of the world’s most famous animals have lived in the Greater Kruger National Park in South Africa. Between 2010 and 2012, for instance, the ______ prowled the park as part of the dominant Mz coalition (band of male lions).
 
@@ -2144,7 +2024,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+85.
 
 There are widely held concerns that Israel’s bombing of Gaza has been ______ close to 20,000 people dead in Gaza, according to local authorities, the US is facing questions about the quantities and categories of bombs it is providing to Israel and the proportion being made available through the secretive pre-positioned stockpile.
 
@@ -2168,7 +2048,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+86.
 
 China faces a problem familiar to dictatorships throughout history: how to strike a balance between growth-boosting innovation, which thrives in a free society, and the paranoia of an authoritarian state. Its ______ wants the country to become a hyper-advanced economy. His government is aggressively promoting the commercialisation of high technologies it likes, from electric vehicles to quantum computing.
 
@@ -2192,7 +2072,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+87.
 
 Sarah, a new gardener, was puzzled by the condition of her tomato plants. Following all the recommended steps, she still found her tomatoes small and not ripening as expected. The situation prompted her to think: ______
 
@@ -2216,7 +2096,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+88.
 
 In the Antarctic, scientists have also been perplexed and worried by the pace of ______ new Brazilian scientific module Criosfera 2, a solar and wind-powered laboratory that collects meteorological information, measured the lowest extent of sea ice in the region both for summer and winter.
 
@@ -2240,7 +2120,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+89.
 
 The intricate paintings of Yayoi Kusama, which blend vibrant colors and repetitive patterns in an immersive style, have garnered the Japanese artist acclaim from art critics ______ them is British art historian and broadcaster Simon Schama, who has commented that Kusama's works “transcend the boundaries of traditional visual art.”
 
@@ -2264,31 +2144,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
-
-Not all plants benefit equally or from the same kind of ______ cucumber and marigold, for example, benefit from endomycorrhizal associations; many tree species, such as pine and oak, benefit from ectomycorrhizal associations; and plants in the Brassica family, such as rutabaga, don't benefit from mycorrhizae at all.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. mycorrhizae;
-
-B. mycorrhizae,
-
-C. mycorrhizae
-
-D. mycorrhizae:
-
-Answer: D
-
-Domain: Standard English Conventions
-
-Skill: Boundaries
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-96.
+90.
 
 The community garden has been a great success, attracting locals who are eager to grow their own vegetables and flowers. It's become a social hub for gardening enthusiasts to share tips and ______ New workshops on sustainable living practices are being introduced next month to further engage the community.
 
@@ -2312,7 +2168,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+91.
 
 The city has seen a significant rise in bicycle use as a primary mode of transportation, thanks to the expansion of bike lanes and increased public awareness about environmental issues. Local businesses have responded by installing more bike racks and offering discounts to customers who arrive on ______ the local government is planning to further invest in cycling infrastructure, including new bike paths and safety campaigns, to support this growing trend.
 
@@ -2336,7 +2192,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+92.
 
 Local farmers have been adopting organic farming practices, significantly reducing the use of chemical pesticides and fertilizers. This shift has led to an increase in biodiversity and improved soil health in agricultural ______ the produce now being harvested is not only healthier but also contributes to the sustainability of farming operations.
 
@@ -2360,7 +2216,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+93.
 
 The new community center offers a wide range of classes and workshops designed to engage residents of all ages, from art and music to fitness and technology. Many of these programs are free, making them accessible to everyone in the ______ due to the high demand, some participants are experiencing long wait times to enroll in the most popular classes.
 
@@ -2384,7 +2240,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+94.
 
 The government announced significant budget cuts to public health services earlier this year, causing widespread concern among citizens. Private donations to health initiatives have surged, filling in some of the financial gaps ______ this sudden increase in private funding has led to the launch of several new community health programs aimed at improving overall wellness.
 
@@ -2408,7 +2264,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
+95.
 
 The local community has been actively participating in weekly clean-up events to maintain the beauty of our parks. These gatherings have fostered a strong sense of unity and environmental responsibility among ______ wildlife in these areas has flourished, with increased sightings of native birds and animals due to the increase of residents’ awareness.
 
@@ -2432,7 +2288,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-102.
+96.
 
 The annual music festival, traditionally held in the city's largest park, attracts thousands of visitors from around the country, showcasing a diverse lineup of artists and bands. This year, the event expanded to include a series of workshops and talks on music production, history, and ______ the festival's success has spurred discussions about launching a winter edition, potentially indoors, to cater to the growing interest in cultural events.
 
@@ -2456,7 +2312,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-103.
+97.
 
 The library has recently digitized its entire collection, making thousands of books, journals, and documents accessible online for the first time. This initiative has significantly increased library membership and usage, especially among those who previously found it difficult to visit in ______ the library plans to continue expanding its digital services, including online workshops and virtual reading groups, to further engage the community.
 
@@ -2480,7 +2336,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+98.
 
 The new software update was intended to enhance the system's efficiency and speed for all users. A significant number of users have reported slower performance and increased bugs since its ______ in response to the feedback, the development team has announced an upcoming patch to address these issues and improve the overall user experience.
 
@@ -2504,7 +2360,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+99.
 
 The recent software update introduced several new features designed to improve user experience, including a more intuitive interface and enhanced security measures. Feedback from users has been overwhelmingly positive, with many noting significant improvements in both performance and ______ the previous version of the software is now regarded as outdated and less efficient, highlighting the advancements made in the latest release.
 
@@ -2528,7 +2384,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+100.
 
 Many cities are adopting green initiatives to combat climate change and improve urban living conditions. The city of Springfield has introduced a fleet of electric buses to reduce carbon ______ these efforts are complemented by the installation of solar panels on public buildings, further emphasizing the commitment to sustainability.
 
@@ -2552,7 +2408,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+101.
 
 The government has introduced a new policy to encourage renewable energy adoption among homeowners, offering tax incentives for solar panel installations. Many energy companies are developing new technologies to enhance the efficiency and affordability of renewable energy ______ this initiative aims to reduce the country's carbon footprint and promote sustainable energy use.
 
@@ -2576,7 +2432,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+102.
 
 The museum's new exhibition showcases the evolution of modern art through various movements and styles. One section is dedicated to the Impressionist period, featuring works by Monet, Degas, and ______ interactive installations allow visitors to experience the techniques and themes of abstract expressionism firsthand.
 
@@ -2600,7 +2456,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+103.
 
 The new highway construction project is expected to significantly reduce traffic congestion in the city, making commutes shorter and more predictable for thousands of residents. Local businesses along the proposed route have voiced their support, anticipating increased customer traffic and ______ without such infrastructure improvements, the city risks falling behind in attracting new businesses and residents, hindering economic growth.
 
@@ -2624,7 +2480,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+104.
 
 The company has recently launched a new product line that focuses on sustainability, using recycled materials and eco-friendly packaging. Customer response has been enthusiastic, with many praising the initiative and the quality of the ______ competitors are now considering similar measures, reflecting a broader industry shift towards environmental responsibility.
 
@@ -2648,7 +2504,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+105.
 
 The city's bike-sharing program has seen a significant increase in usage over the past year, indicating a shift towards more sustainable modes of transportation. Despite occasional maintenance issues, the overall feedback from users has been ______ an expansion of the bike lane network is underway to safely accommodate the growing number of cyclists.
 
@@ -2672,7 +2528,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+106.
 
 The local council initially planned to increase the funding for public transportation in an effort to reduce traffic congestion in the city center. This decision was based on studies showing that enhanced bus and train services could significantly lower the number of cars on the ______ due to unexpected budget constraints, the council has had to redirect funds towards essential maintenance of existing infrastructure, delaying the expansion projects.
 
@@ -2696,7 +2552,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+107.
 
 The latest smartphone model has been met with great anticipation, boasting advanced features and improved performance. Pre-orders sold out within hours of the announcement, demonstrating the brand's strong market ______ in response to the high demand, the company has increased production and promised to restock retailers within the month.
 
@@ -2720,7 +2576,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+108.
 
 The city's annual marathon has become a major event, drawing runners and spectators from around the world. This year, a record number of participants have registered, underscoring its popularity and the growing interest in long-distance ______ local businesses are gearing up for the influx of visitors, with many extending their hours and offering special promotions during the marathon weekend.
 
@@ -2744,7 +2600,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+109.
 
 The introduction of automated systems has significantly increased productivity in the manufacturing sector. There is growing concern among workers about job displacement due to ______ the company to address this issue has initiated retraining programs to help employees transition to new roles within the organization.
 
@@ -2768,7 +2624,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+110.
 
 The company has decided to transition to a fully remote workforce by the end of the year to cut down on overhead costs. Employees will no longer be required to come into the office and can work from anywhere they ______ this change has prompted the HR department to develop a comprehensive digital onboarding process for new hires.
 
@@ -2792,7 +2648,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+111.
 
 Advancements in artificial intelligence are reshaping industries and enhancing our daily lives through improved efficiency and personalized experiences. These innovations bring about significant benefits, such as automating mundane tasks and providing insightful data analysis, which in turn, can lead to more informed decision-making and creative solutions in various ______ it is crucial to address the ethical implications and potential for job displacement, ensuring that as we move forward, we do so with a balanced approach that benefits society as a whole.
 
@@ -2816,7 +2672,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+112.
 
 Integrating insights from economics and psychology, researchers in the field of behavioral economics explore a variety of topics. Lin Peng of the University of Cambridge studies market ______ other researchers investigate areas such as energy policy and labor policy.
 
@@ -2840,7 +2696,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+113.
 
 Texas governor ______ the first woman to serve in that role in the state's history—took office on January 20, 1925.
 
@@ -2864,7 +2720,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+114.
 
 In an effort to promote literacy across different age groups, the library coordinator implemented diverse programs: a weekly storytelling hour for children on Saturday mornings, a crucial engagement strategy; an adult book club that met ______ discussing contemporary fiction, a popular genre among participants; and a technology workshop, introducing seniors to e-readers, a new resource at the facility.
 
@@ -2888,7 +2744,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-121.
+115.
 
 What is freedom? It is the right to choose one’s own employment. Certainly, it means that, if it means anything; and when any individual or combination of individuals undertakes to decide for any man when he shall work, where he shall work, at what he shall work, and for what he shall ______ practically reduce him to slavery. He is a slave.
 
@@ -2912,7 +2768,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-122.
+116.
 
 In his efforts to document the biodiversity of the Galapagos Islands, Charles Darwin meticulously recorded the variations in species across different islands, leading to groundbreaking insights—observations on the finches of Santa Cruz (now known as ______ the tortoises of San Cristobal, and the marine iguanas of Fernandina revealed patterns of evolution.
 
@@ -2936,7 +2792,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-123.
+117.
 
 Government delegations will gather in Nairobi, ______ to hammer out details of what could be the first global treaty to tackle the plastic pollution crisis.
 
@@ -2960,7 +2816,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-124.
+118.
 
 In her groundbreaking research on neural plasticity, Dr. Angela Yu discovered that among the subjects who engaged in regular mental exercises, such as puzzle-solving and memory games, there was one cognitive ability that they developed exceptionally ______ problem-solving skills.
 
@@ -2984,7 +2840,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-125.
+119.
 
 At the last round of negotiations in Paris in May run by the International Negotiating Committee (INC) the US, Saudi Arabia, India, and China favored a “Paris-style” agreement where states would have the freedom to determine their ‘own commitments’, while ______ including Africa and many developing countries, preferred strong global commitments.
 
@@ -3008,7 +2864,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-126.
+120.
 
 During the Renaissance, Leonardo da Vinci's multifaceted genius encompassed various disciplines—painting, sculpture, engineering, ______ and his insatiable curiosity reshaped the era's perception of art and science.
 
@@ -3032,7 +2888,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-127.
+121.
 
 In the forest, a majestic oak tree stands tall and ______ its branches reach out in all directions, providing a canopy of shade for the creatures that dwell beneath.
 
@@ -3056,7 +2912,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-128.
+122.
 
 In the garden, flowers bloom in riotous ______ butterflies dance around them, their delicate wings creating a mesmerizing display of beauty and grace.
 
@@ -3080,7 +2936,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-129.
+123.
 
 Clinicians use biomarkers to diagnose, track, and treat many medical ______ neurological disorders. Scientists search for new biomarkers and methods that strengthen the sensitivity of existing biomarkers to fulfill unmet clinical needs and improve patient outcomes.
 
@@ -3104,7 +2960,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-130.
+124.
 
 Stephen Baylin, a cancer biologist at Johns Hopkins Medicine who was not involved in the study, said that he was enthusiastic about the results of the paper and Ding's approach. “I would add that it's really important to stratify these events, not only to establish cancers but premalignancy and how [the tumors] evolved from the parent cells, and drill down on that even ______ Baylin remarked.
 
@@ -3128,7 +2984,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-131.
+125.
 
 Hypomethylation on fibroblast growth factor receptor 2 ______ a receptor tyrosine kinase (RTK) oncogene, increased transcript and protein abundance and drove cancer activity. Genetic mutations in FGFR2 drive tumorigenesis, particularly in endometrial cancer, but Ding’s evidence shows that epigenetic modifications similarly promote oncogenesis.
 
@@ -3152,7 +3008,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-132.
+126.
 
 He and his colleagues analyzed 32 studies of weight loss surgery and found an increased risk of suicide and self-harm after the procedure. Although weight loss is often a positive for his ______ dramatically,” he says, and shifts in hormones and other biochemistry may also be at play.
 
@@ -3176,7 +3032,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-133.
+127.
 
 The researchers turned to TriNetX, a network that aggregates and deidentifies electronic health care records from millions of people around the United ______ patients taking other antiobesity drugs, the rate of reported suicidal ideation was 0.43%; no one in the semaglutide group reported a suicide attempt during this time, compared with 14 people in the other cohort.
 
@@ -3200,7 +3056,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-134.
+128.
 
 Rong Xu, a biomedical informaticist at Case Western Reserve University, teamed up with Nora Volkow, a psychiatrist and director of the National Institute on Drug ______ with other colleagues, to explore the issue more deeply.
 
@@ -3224,7 +3080,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-135.
+129.
 
 The government-funded study, published today, was initiated in response to case reports that the drugs—which are called glucagon-like ______ agonists and include Ozempic for diabetes and Wegovy for weight loss—might increase suicidal thinking.
 
@@ -3248,27 +3104,4 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-136.
-
-Each year, the Nobel Prize in Literature is given to an author who has, in the words of its founder Alfred Nobel, 'produced the most outstanding work in an idealistic ______ in 2004, for instance, judges recognized Elfriede Jelinek ‘for her musical flow of voices and counter-voices in novels and plays that with extraordinary linguistic zeal reveal the absurdity of society's clichés and their subjugating power.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-
-A. direction”
-
-B. direction”;
-
-C. direction” and,
-
-D. direction,”
-
-Answer: B
-
-Domain: Standard English Conventions
-
-Skill: Boundaries
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
 `});

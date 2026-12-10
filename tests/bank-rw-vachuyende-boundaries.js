@@ -612,36 +612,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 41.
 
-While the greater adjutant can be found in places like Haikahu Khar in Bangladesh and Northern Santuk in Cambodia, more than 80 percent of this endangered stork species is found in Assam, India. There, wildlife biologist Dr. Purnima Devi Barman is on the front lines of conservation efforts that—through community involvement and scientific ______ aim to bring adjutants back from near extinction.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-A. study—
-B. study,
-C. study:
-D. study
-Answer: A
-Domain: Standard English Conventions
-Skill: Boundaries
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-42.
-
-San Juan High School and Grand County High School are two of several Utah ______ An enormous geoglyph of the letters S/J overlooks San Juan High, while a geoglyph of the letter G overlooks Grand County High.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-A. schools that have their own hillside geoglyphs. An
-B. schools, that have their own hillside geoglyphs and an
-C. schools that have their own hillside geoglyphs, an
-D. schools, that have their own hillside geoglyphs, and an
-Answer: A
-Domain: Standard English Conventions
-Skill: Boundaries
-Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-43.
-
 Today, the Michelin Guide is widely known as the arbiter of fine dining, with its coveted 3-star rating being awarded to elite restaurants like Kin Kong in Beijing. However, few know the guide started as a marketing gimmick in 1900, when brothers Andre and Edouard Michelin sought to increase profits for their tire company by encouraging their customers to ______ their car tires across France, visiting the guide's recommended hotels and restaurants along the way.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -655,7 +625,7 @@ Skill: Boundaries
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+42.
 
 Writer Silvia Moreno-Garcia's love of short fiction began when she read a collection of Edgar Allan Poe stories as a child, and that early love would become a prolific short story writer herself, publishing pieces like “In the Desert” (2015) and “To See Pedro Infante” (2017). Yet she's best ______ as a novelist since her 2020 novel Mexican Gothic reached the New York Times Best Sellers.
 
@@ -670,7 +640,7 @@ Skill: Boundaries
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+43.
 
 Today, the Michelin Guide is widely known as the arbiter of fine dining, with its coveted 3-star rating being awarded to top restaurants like Iida in ______ when brothers Andre and Edouard Michelin created the guide in 1900, it was little more than a marketing gimmick—a way to increase profits for their tire company by encouraging their customers to drive across France, visiting the guide's recommended hotels and restaurants along the way.
 
@@ -685,7 +655,7 @@ Skill: Boundaries
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+44.
 
 When attempting to determine a fault's seismic history, geophysicists like Dr. Estella Atekwana at the University of Delaware rely in part on data about the fault's physical dimensions and geological ______ the Golden Gate fault in Lincoln County, Nevada, the US Geological Survey compiles such data in several ways: by exchanging information with state geological surveys, by linking maps of the fault with sources that offer detailed descriptions of it, and by maintaining a database of quantitative data such as the fault's length (30 km).
 
@@ -700,7 +670,7 @@ Skill: Boundaries
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+45.
 
 An accomplished birder might be able to spot thousands of different species over the course of a career, from Recurvirostra americana to Lanius collurio, but no birder has ever achieved the ultimate ______ an in-person glimpse of all 10,000 plus species of birds.
 
@@ -715,7 +685,7 @@ Skill: Boundaries
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+46.
 
 Along the hallowed walls of New York City's Museum of Modern Art hangs 41.1-by-37.6-inch oil ______ which was created in 1910 by American artist Lyonel Feininger.
 
@@ -730,7 +700,7 @@ Skill: Boundaries
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+47.
 
 Writer Silvia Moreno-Garcia's love of short fiction began when she read a collection of Edgar Allan Poe stories as a child, and she would develop into a prolific short story writer herself, publishing pieces like “In the Details” (2015) and “Shade of the Ceiba Tree” (2011). Yet she's become, with the breakout success of her 2020 novel Mexican ______ best known as a novelist.
 
@@ -745,7 +715,7 @@ Skill: Boundaries
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+48.
 
 Not all plants benefit equally from the same kind of ______ alfalfa and forsythia, for example, benefit from endomycorrhizal associations; many tree species, such as pine and alder, benefit from ectomycorrhizal associations; and plants in the Ericaceae family, such as huckleberry, don't benefit from mycorrhizae at all.
 
@@ -760,7 +730,7 @@ Skill: Boundaries
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+49.
 
 Named for the year in which it was detected by American astronomers, SN 2005ap was a supernova (the explosion of a massive ______ in the constellation Coma Berenices, 4.7 billion light-years from Earth, the transient yet powerful blast propelled particles and debris into space at extremely high speeds.
 
@@ -775,22 +745,7 @@ Skill: Boundaries
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
-
-Recently unearthed Neanderthal tools in France dating to 54,000 years ago and attributed to Homo sapiens may provide evidence that interactions between Neanderthals and modern humans occurred 10,000 years earlier than was previously ______ finding that, if true, would overturn current theories about H. sapiens migration during the Upper Paleolithic.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-A. supposed a
-B. supposed. A
-C. supposed, a
-D. supposed; a
-Answer: C
-Domain: Standard English Conventions
-Skill: Boundaries
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-53.
+50.
 
 In their research, behavioral ______ integrating methods from psychology and economics, have analyzed how and why people make particular choices and examined the broader implications of those choices for the economy.
 
@@ -805,7 +760,7 @@ Skill: Boundaries
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+51.
 
 In Puerto Rico, it's not unusual for a city or town to be known by a nickname that corresponds to one of its notable features, like landscape, climate, famous residents, or chief exports. For example, the Puerto Rican municipality of Orocovis has also been called “the Heart of Puerto Rico,” a nickname that alludes to what the area is well ______ its geographical position in the center of the island.
 

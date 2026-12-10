@@ -4497,106 +4497,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 152.
 
-While researching a topic, a student has taken the following notes: Ancient Native American and Australian Aboriginal cultures described the Pleiades star cluster as having seven stars. It was referred to as the Seven Sisters in the mythology of ancient Greece. Today, the cluster appears to have only six stars. ● Two of the stars have moved so close together that they now appear as one.
-
-The student wants to specify the reason the Pleiades’ appearance changed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Ancient Native American and Australian Aboriginal cultures described the Pleiades, which was referred to in Greek mythology as the Seven Sisters, as having seven stars.
-
-B. Although once referred to as the Seven Sisters, the Pleiades appears to have only six stars today.
-
-C. In the time since ancient cultures described the Pleiades as having seven stars, two of the cluster’s stars have moved so close together that they now appear as one.
-
-D. The Pleiades has seven stars, but two are so close together that they appear to be a single star
-
-Answer: C
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-153.
-
-While researching a topic, a student has taken the following notes: Gaspar Enriquez is an artist. ● He specializes in portraits of Mexican Americans. ● A portrait is an artistic representation of a person. ● Enriquez completed a painting of the sculptor Luis Jimenez in 2003. He completed a drawing of the writer Rudolfo Anaya in 2016.
-
-The student wants to emphasize a difference between the two portraits. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. The portraits, or artistic representations, of Luis Jimenez and Rudolfo Anaya were both completed by Enriquez in the early 2000s.
-
-B. Enriquez has completed portraits of numerous Mexican Americans, including sculptor Luis Jimenez and writer Rudolfo Anaya.
-
-C. While both are by Enriquez, the 2003 portrait of Luis Jimenez is a painting, and the 2016 portrait of Rudolfo Anaya is a drawing.
-
-D. Luis Jimenez was a Mexican American sculptor, and Rudolfo Anaya was a Mexican American writer.
-
-Answer: C
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-154.
-
-While researching a topic, a student has taken the following notes: Started in 1925, the Scripps National Spelling Bee is a US-based spelling competition. ● The words used in the competition have diverse linguistic origins. ● In 2008, Sameer Mishra won by correctly spelling the word “guerdon.” ● “Guerdon” derives from the Anglo-French word “guerdun.” ● In 2009, Kavya Shivashankar won by correctly spelling the word “Laodicean.” ● “Laodicean” derives from the ancient Greek word “Laodíkeia.” ●
-
-The student wants to emphasize a difference in the origins of the two words. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. “Guerdon,” the final word of the 2008 Scripps National Spelling Bee, is of Anglo-French origin, while the following year’s final word, “Laodicean,” derives from ancient Greek.
-
-B. In 2008, Sameer Mishra won the Scripps National Spelling Bee by correctly spelling the word “guerdon”; however, the following year, Kavya Shivashankar won based on spelling the word “Laodicean.”
-
-C. Kavya Shivashankar won the 2009 Scripps National Spelling Bee by correctly spelling “Laodicean,” which derives from the ancient Greek word “Laodíkeia.”
-
-D. The Scripps National Spelling Bee uses words from diverse linguistic origins, such as “guerdon” and “Laodicean.”
-
-Answer: A
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-155.
-
-While researching a topic, a student has taken the following notes: A thermal inversion is a phenomenon where a layer of atmosphere is warmer than the layer beneath it. ● In 2022, a team of researchers studied the presence of thermal inversions in twenty-five gas giants. ● Gas giants are planets largely composed of helium and hydrogen. ● The team found that gas giants featuring a thermal inversion were also likely to contain heat-absorbing metals. One explanation for this relationship is that these metals may reside in a planet’s upper atmosphere, where their absorbed heat causes an increase in temperature.
-
-The student wants to present the study’s findings to an audience already familiar with thermal inversions. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Gas giants were likely to contain heat-absorbing metals when they featured a layer of atmosphere warmer than the layer beneath it, researchers found; this phenomenon is known as a thermal inversion.
-
-B. The team studied thermal inversions in twenty-five gas giants, which are largely composed of helium and hydrogen.
-
-C. Researchers found that gas giants featuring a thermal inversion were likely to contain heat-absorbing metals, which may reside in the planets’ upper atmospheres.
-
-D. Heat-absorbing metals may reside in a planet’s upper atmosphere.
-
-Answer: C
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-156.
-
 While researching a topic, a student has taken the following notes: ● World War I started with the assassination of an Austrian nobleman in the summer of 1914. ● 'Great War' was the most commonly used name for the First World War at the time. ● As the first pan-European War since Napoleon, 'Great' simply indicated the enormous scale of the conflict ● Tanks and warplanes were first put into use during the war. ● The most commonly used gas in WWI was 'mustard gas' ● There were 20 million deaths and 21 million wounded. The total number of deaths includes 9.7 million military personnel and about 10 million civilians. The student wants to emphasize the human cost of the war.
 
 Which of the following most effectively uses the note to achieve that goal?
@@ -4620,7 +4520,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-157.
+153.
 
 While researching a topic, a student taken the
 following notes:
@@ -4655,32 +4555,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-158.
-
-While researching a topic, a student has taken the following notes: ● In 1851, German American artist Emanuel Leutze painted Washington Crossing the Delaware. ● His huge painting (149 × 255 inches) depicts the first US president crossing a river with soldiers in the Revolutionary War. ● In 2019, Cree artist Kent Monkman painted mistikôsiwak (Wooden Boat People): Resurgence of the People. ● Monkman’s huge painting (132 × 264 inches) was inspired by Leutze’s. ● It portrays Indigenous people in a boat rescuing refugees. The student wants to emphasize a similarity between the two paintings.
-
-Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Monkman, a Cree artist, finished his painting in 2019; Leutze, a German American artist, completed his in 1851.
-
-B. Although Monkman’s painting was inspired by Leutze’s, the people and actions the two paintings portray are very different.
-
-C. Leutze’s and Monkman’s paintings are both huge, measuring 149 × 255 inches and 132 × 264 inches, respectively.
-
-D. Leutze’s painting depicts Revolutionary War soldiers, while Monkman’s depicts Indigenous people and refugees.
-
-Answer: C
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-159.
+154.
 
 While researching a topic, a student has taken the following notes:
 • The Italian Renaissance was a significant period in art history.
@@ -4709,7 +4584,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-160.
+155.
 
 While researching a topic, a student has taken the following notes:
 • The Doppler effect is the change in frequency or wavelength of a wave in relation to an observer who is moving relative to the wave source.
@@ -4738,7 +4613,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-161.
+156.
 
 While researching a topic, a student has taken the following notes:
 • The Danube River is the second-longest river in Europe.
@@ -4767,107 +4642,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-162.
-
-While researching a topic, a student has taken the following notes: ● Some US reformers sought to improve society in the 1800s by building utopias. ● A utopia is a community intended to represent a perfect society based on a specific set of principles. ● One such community was Brook Farm near Boston, Massachusetts. ● It was founded in 1841 by writer George Ripley. ● Ripley wrote in a letter that his goal for Brook Farm was “to guarantee the highest mental freedom, by providing all with labor, adapted to their tastes and talents, and securing to them the fruits of their industry.”
-
-The student wants to explain the goal of Brook Farm using a quotation from George Ripley. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Founded by George Ripley near Boston, Massachusetts, Brook Farm was part of a trend in the 1800s, when reformers in the United States built utopias.
-
-B. Utopias, such as Brook Farm, founded by George Ripley in 1841, were based on a specific set of principles intended to create a perfect society.
-
-C. Established in 1841, Brook Farm was a utopian community created to “guarantee the highest mental freedom, by providing all with labor... [and] the fruits of their industry,” according to founder George Ripley.
-
-D. In a letter, writer George Ripley explained his goal to “guarantee the highest mental freedom.”
-
-Answer: C
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-163.
-
-While researching a topic, a student has taken the following notes: ● Archaeologist Jon Erlandson and colleagues argue that humans first arrived in the Americas by sea. ● They propose that humans traveled between Pacific Ocean islands and coastlines from northeast Asia to the Americas. ● Many of these islands and coastal zones were later submerged as glaciers melted and sea levels rose. ● The researchers think that “a coastal route, including kelp forests and estuaries, would have provided a rich mix of marine, estuarine, riverine, and terrestrial resources” such as seaweeds, fish, and birds. ● This proposed scenario is known as the kelp highway hypothesis.
-
-The student wants to summarize the kelp highway hypothesis. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Pacific Ocean islands and coastlines likely contained “a rich mix of marine, estuarine, riverine, and terrestrial resources” such as seaweeds, fish, and birds, according to researchers.
-
-B. Humans may have first arrived in the Americas by sea, traveling between Pacific Ocean islands and coastlines and subsisting on a variety of resources.
-
-C. One argument about how humans first arrived in the Americas is the kelp highway hypothesis proposed by Jon Erlandson and colleagues.
-
-D. As glaciers melted and sea levels rose, many Pacific Ocean islands and coastal zones were submerged.
-
-Answer: B
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-164.
-
-While researching a topic, a student has taken the following notes: ● Archaeologist Dr. Sada Mire founded the Horn Heritage Foundation to preserve the cultural history of regions in the Horn of Africa. ● Horn Heritage has overseen a preservation project to create 3D digital scans of ancient rock art in Somaliland. ● Paintings found at the Laas Geel caves are included in the scans. ● The Laas Geel paintings feature human figures and animals. ● Paintings found at the Dhagah Nabi Galay caves are included in the scans. ● The Dhagah Nabi Galay caves feature what are thought to be the earliest examples of writing in East Africa.
-
-The student wants to emphasize a similarity between the Laas Geel paintings and the Dhagah Nabi Galay paintings. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. The Laas Geel paintings and the Dhagah Nabi Galay paintings are both examples of ancient rock art found in Somaliland.
-
-B. The paintings at the Dhagah Nabi Galay caves feature examples of writing, while those at the Laas Geel caves feature humans and animals.
-
-C. The earliest examples of writing in East Africa are thought to be featured in the paintings at the Dhagah Nabi Galay caves in Somaliland.
-
-D. In Somaliland, the paintings in the Laas Geel caves feature human figures and animals.
-
-Answer: A
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-165.
-
-While researching a topic, a student has taken the following notes: ● The Azores is a group of islands about 870 miles off the coast of Portugal. ● Historians have long believed that in the fifteenth century Portuguese mariners were the first humans to populate the Azores. ● A 2015 study coauthored by Sofia Gabriel and Maria da Luz Mathias found that Vikings from Scandinavia may have populated the Azores as early as the ninth century. ● The researchers found a genetic connection between house mice in the Azores and house mice in Scandinavia. ● House mice may have traveled from Scandinavia to the Azores on Viking ships.
-
-The student wants to specify who may have first populated the Azores, according to the 2015 study. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. In their 2015 study, the researchers found a genetic connection between house mice in the Azores and those in Scandinavia.
-
-B. Historians have long believed that the first humans to populate the Azores, a group of islands about 870 miles off the coast of Portugal, arrived in the fifteenth century.
-
-C. According to a 2015 study, the first humans to populate the Azores may have been Vikings from Scandinavia, not mariners from Portugal as previously believed.
-
-D. Portuguese mariners may not have been the first humans to populate the Azores.
-
-Answer: C
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-166.
+157.
 
 While researching a topic, a student has taken the following notes: ● A scavenger is a creature that eats the meat of dead animals ● Scavengers are unusual among other carnivores, or meat eaters, in that they do not hunt their own food. ● Some scavengers, like strandwolves (Parahyaena brunnea), steal meat from other carnivores who have killed their own prey. ● Other scavengers, such as Andean condors (Vultur gryphus), search for and consume animals that have died from natural causes. ● This behavior is called obligate scavenging. The student wants to emphasize a similarity between the two ways that strandwolves and Andean condors acquire meat.
 
@@ -4892,32 +4667,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-167.
-
-While researching a topic, a student has taken the following notes: ● In 2018 researchers Adwait Deshpande, Shreejata Gupta, and Anindya Sinha were observing wild macaques in India’s Bandipur National Park. ● They saw macaques calling out to and gesturing at humans who were eating or carrying food. ● They designed a study to find out if the macaques were intentionally communicating to try to persuade the humans to share their food. ● In the study trials, macaques frequently called out to and gestured at humans holding food. ● In the study trials, macaques called out to and gestured at empty-handed humans less frequently. The student wants to present the study’s results.
-
-Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Macaques in the study called out to and gestured more frequently at humans holding food than at empty-handed humans.
-
-B. In 2018, researchers who had observed macaques in India’s Bandipur National Park calling out to and gesturing at humans designed a study.
-
-C. The researchers hoped to find out if the macaques were intentionally communicating to try to persuade humans to share their food.
-
-D. The researchers studied how macaques behaved around both humans holding food and empty-handed humans.
-
-Answer: A
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-168.
+158.
 
 While researching a topic, a student has taken the following notes: ● Meow Wolf is an arts and entertainment company based in Santa Fe, New Mexico. ● The company was founded in 2008 by a group of artists. ● Meow Wolf is known for its immersive art installations, which blend art, architecture, and technology. ● Its first permanent installation, "House of Eternal Return," opened in 2016. ● Meow Wolf has announced plans to expand to other cities, including Denver and Las Vegas. The student wants to introduce Meow Wolf to an audience unfamiliar with the company.
 
@@ -4942,7 +4692,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-169.
+159.
 
 While researching a topic, a student has taken the following notes: ● death lived from 1846 to 1914 and owned and operated hundreds of vaudeville theaters around the United States. ● Keith did not approve of the common theatrical trend of vulgarity and insisted that his performers offered decent acts with no swear words. ● The theaters were lavish and entertained spectators with their palace-like, elegant ornamentation, as opposed to simple structures of older theaters. Ushers had authority to remove audience members who heckled the performers. ● Edwin Albee was Keith's invaluable partner and assumed control of the theaters after Keith's death The student wants to emphasize what differentiated Keith theaters from others at the time.
 
@@ -4967,7 +4717,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-170.
+160.
 
 While researching a topic, a student has taken the following notes: ● There are about 2-4 partial lunar eclipses a year, and they are visible from about half of the Earth. ● Lunar eclipses occur when the Earth is between the Sun and Moon, and therefore casts a shadow across the Moon's surface. ● A blood moon occurs only during a total lunar eclipse and may last up to two hours. ● A total lunar eclipse begins with an increasingly smaller white crescent as more and more light from the Sun is blocked and ends with the reverse, a crescent that grows larger. ● The blood moon occurs only when the entire moon is in shadow. ● The sunrise or sunset that is visible at the edge of the Earth gives the blood moon its red color. The student wants to explain what a blood moon is to an audience that knows about lunar eclipses.
 
@@ -4992,7 +4742,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-171.
+161.
 
 While researching a topic, a student has taken the following notes: ● Biryani is a mixed rice dish popular in South Asia. ● Malabar biryani is a regional variation from the Malabar region in India. ● Malabar biryani is known for its use of short-grain rice, as well as the inclusion of green chile paste. ● Hyderabadi biryani is another regional variation from the city of Hyderabad in India. ● Hyderabadi biryani is known for its use of long-grain rice and spices like cardamom, cinnamon, and cloves. The student wants to emphasize the differences between Malabar and Hyderabadi biryani.
 
@@ -5017,7 +4767,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-172.
+162.
 
 When researching a topic, a student has taken the following notes:
 • The Stratemeyer Syndicate was a company founded by Edward Stratemeyer and lasted from 1899 to 1981 when it was sold.
@@ -5048,7 +4798,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-173.
+163.
 
 When researching a topic, a student has taken the following notes:
 • French painter Paul Cezanne influenced representational art in the late 1800s and early 1900s through his experiments with stark color and geometric form.
@@ -5078,7 +4828,7 @@ Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-174.
+164.
 
 While researching a topic, a student has taken the following notes:
 • The nine Muses of classical mythology were patronesses of musical and literary activities.
@@ -5108,7 +4858,7 @@ Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-175.
+165.
 
 While researching a topic, a student has taken the following notes: ● The northern lights is a natural light display that occurs in the polar region and is caused by charged particles from the sun colliding with the Earth’s atmosphere. ● The colors of the lights depend on the type of gas particles involved in the collision. ● High solar activity is associated with greater visibility of the lights. ● The Kp-index measures the strength of geomagnetic storms that cause the lights; the higher the number, the more solar activity. ● The lights are more likely to be seen during the winter months when the nights are longer and darker. A student wants to provide a recommendation to advise how tourists can witness the northern lights for themselves.
 
@@ -5133,7 +4883,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-176.
+166.
 
 When researching a topic, a student has taken the following notes: ● Cheddar cheese is made from cow’s milk that is cultured, which means that bacteria is added to acidify it. ● The taste varies depending on how long it is aged: mild (2–3 months), sharp (6–9 months), or extra-sharp (1–2 years). ● The texture changes from creamy to hard as the cheese ages, and the color can range from white to orange. ● The orange color associated with the cheese is because cows in the past had a diet rich in beta-carotene, which tainted the milk orange. ● Modern cheddar cheese uses colorants, often annatto, which is the fruit of the achiote tree that is native to tropical regions in the Americas.
 
@@ -5158,7 +4908,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-177.
+167.
 
 While researching a topic, a student has taken the following notes: ● In a product recall, a company must remove faulty products from the market even if those products have already been purchased. ● Ford recalled over 6 million vehicles in the early 2000s due to defective tires that were linked to accidents. ● Appliance maker Keurig recalled nearly 7 million coffee machines in 2014 after learning that the devices had burned consumers. ● Recalls result in harm to a company’s reputation, along with the financial liability of replacing or refunding flawed products.
 
@@ -5183,143 +4933,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-178.
-
-While researching a topic, a student has taken the following notes:
-● John Carver was one of the 41 signatories of the Mayflower Compact.
-● The Mayflower Compact was a legal agreement among the pilgrims that immigrated to Plymouth Colony.
-● It was created in 1620 to establish a common government.
-● It states that the pilgrims who signed it wanted to “plant the first colony in the northern parts of Virginia” under King
-James.
-● Carver became the first governor of Plymouth Colony.
-
-The student wants to specify the reason the Mayflower Compact was created. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Stating that its signatories wanted to “plant the first colony in the northern parts of Virginia,” the Mayflower Compact was a legal agreement among the pilgrims that immigrated to Plymouth Colony.
-
-B. Created in 1620, the Mayflower Compact states that the pilgrims wanted to “plant the first colony in the northern parts of Virginia.”
-
-C. The Mayflower Compact was created to establish a common government among the pilgrims that immigrated to Plymouth Colony.
-
-D. The Mayflower Compact had 41 signatories, including John Carver, the first governor of Plymouth Colony.
-
-Answer: C
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-179.
-
-While researching a topic, a student has taken the
-following notes:
-● The tundra is a type of environment characterized
-by especially harsh winter conditions.
-● Winter temperatures in the tundra average a frigid
--30 degrees Fahrenheit.
-● Animals that have adapted to these conditions can
-survive tundra winters.
-● During the tundraʼs short growing season,
-average temperatures can reach a relatively mild
-54 degrees Fahrenheit.
-● Around 1,700 different kinds of plants are able to
-grow in the tundra.
-
-The student wants to emphasize how harsh the conditions can be in the tundra. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Winters in the tundra are especially harsh, with temperatures averaging a frigid -30 degrees Fahrenheit.
-
-B. Animals that have adapted to harsh winter conditions can survive tundra winters.
-
-C. There are around 1,700 different kinds of plants that can live in the tundra, where average temperatures can reach a mild 54 degrees Fahrenheit.
-
-D. Along with animals that have adapted to the tundraʼs conditions, around 1,700 different kinds of plants can live in the tundra.
-
-Answer: A
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-180.
-
-While researching a topic, a student has taken the
-following notes:
-● Freddie Wong (born 1985) is a director and special
-effects artist from the United States.
-● He is best known for the action-comedy web
-series Video Game High School (VGHS).
-● VGHS premiered in 2012 on RocketJump, a
-YouTube channel that Wong cocreated.
-● The series was celebrated for its inventive video
-game–centric world and high-quality special
-effects.
-● VGHS was nominated for a Producers Guild Award
-for Outstanding Digital Series.
-
-The student wants to begin a narrative about Wongʼs award-nominated web series. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. In 2012, director and visual effects artist Freddie Wong launched a new action-comedy web series: Video Game High School.
-
-B. Video Game High School was celebrated for its inventive video game–centric world and high-quality special effects, and it was nominated for a Producers Guild Award for Outstanding Digital Series.
-
-C. Wong, cocreator of the YouTube channel RocketJump, would go on to see his web series be nominated for a Producers Guild Award.
-
-D. In 2012, Video Game High School premiered on RocketJump; it would later be nominated for an award.
-
-Answer: A
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-181.
-
-While researching a topic, a student has taken the following notes:
-● The Heartbeat of Wounded Knee: Native America from 1890 to the Present is a history book by Ojibwe author
-David Treuer.
-● In a review, a critic for The Economist noted that “Treuerʼs storytelling skills shine” and that the book is an
-“elegant handling of [a] complex narrative.”
-● A critic for O, The Oprah Magazine called it “a marvel of research and storytelling.”
-● A critic for the Missoulian dubbed it “a monumental achievement.”
-
-The student wants to emphasize a similarity in how critics responded to Treuerʼs book. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
-A. Treuerʼs book, which was widely reviewed, focuses on Native American history from 1890 to the present.
-
-B. Dubbed “a monumental achievement” by the Missoulian, Treuerʼs book documents over a century of Native American history.
-
-C. Critics praised Treuerʼs book for its compelling narrative, with O, The Oprah Magazine calling it “a marvel of research and storytelling” and The Economist likewise writing that “Treuerʼs storytelling skills shine” and that the book is an “elegant handling of [a] complex narrative.”
-
-D. While the Missoulian focused on the bookʼs broader achievement, The Economist zeroed in on Treuerʼs storytelling skills
-
-Answer: C
-
-Domain: Expression of Ideas
-
-Skill: Rhetorical Synthesis
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-182.
+168.
 
 While researching a topic, a student has taken the following notes: • Freshwater tropical fish can tolerate temperatures from 18 to 26 degrees Celsius, so may require a heater in the winter. • Freshwater tropical fish are often kept in tanks with water plants, but since most eat vegetables as well as meat, they may consume the plants. • Because ocean water temperatures remain relatively constant throughout the year, saltwater tropical fish must be monitored in a system with less than 2 degrees of variation. • Saltwater tanks are usually maintained at the proper balance of minerals using synthetic salt. • Most tropical saltwater aquarium fish are omnivores or scavengers.
 
@@ -5343,7 +4957,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-183.
+169.
 
 In May, 1992, the Ministry of Forestry in Vietnam and the World Wildlife Federation jointly conducted a survey and came across an astounding discovery: the first new large mammal species identified in half a century. Called a saola, <u>both the males and females have horns.</u> Almost nothing is known of their behavior, though they are classified as critically endangered.
 

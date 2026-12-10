@@ -3109,21 +3109,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 8.
 
-In a garden, _____ the spread of unwelcome weeds such as nutgrass can be difficult because weeds usually spread easily and quickly become unmanageable, making it hard to remove them completely.
-
-Which choice completes the text with the most logical and precise word or phrase?
-A. retrieving
-B. saving
-C. halting
-D. pretending
-Answer: C
-Domain: Craft and Structure
-Skill: Words in Context
-Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-9.
-
 Certain features are almost always included in the designs of mosques, like the minaret (or tower), which is considered to be a _____ of mosque architecture. Even mosques that exhibit elements of multiple architectural styles, such as the Shah Jahan Mosque, which incorporates elements from the Mughal, Safavid, and Timurid styles, will also include several of these standard features.
 
 Which choice completes the text with the most logical and precise word or phrase?
@@ -3137,7 +3122,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-10.
+9.
 
 Nancy Bird-Walton, who was an aviation pioneer, undoubtedly accomplished much, but to gain a lasting place in our historical memory, there is little that can _____ being the first to do something. For example, people will always remember that Aloha Wanderwell was the first woman to drive herself around the world.
 
@@ -3152,7 +3137,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-11.
+10.
 
 Portable video game consoles and other small electronic devices tend to _____ batteries that can’t be easily taken out and swapped for new ones. Sustainability researcher Mariana López Dávila warns that when these internal batteries stop working, the devices are usually thrown away, becoming harmful waste.
 
@@ -3167,7 +3152,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-12.
+11.
 
 The unique subak water management system used to irrigate the rice paddy fields of the Indonesian island of Bali has a rich cultural, philosophical, and historical significance dating back to the ninth century. The many elements of subak—terraces, canals, and water temples—are ______: they are joined together into a single cohesive unit.
 
@@ -3182,7 +3167,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-13.
+12.
 
 Studying advertisements for defunct amusement parks, postcards from vanished tourist destinations, and handbills promoting long-forgotten political candidates may seem like a frivolous pursuit, but ephemeral objects like these are useful as evidence of cultural change: they can ______ shifts in norms, values, and concerns that traditional objects of historical inquiry may not.
 
@@ -3197,7 +3182,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-14.
+13.
 
 In the architectural process called modular construction, a building is manufactured in modules under controlled conditions and then assembled at its intended location. ______ of this approach cite the production of less material waste and the need for fewer personnel.
 
@@ -3212,7 +3197,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-15.
+14.
 
 The dates that archaeologists assign to most of the colossal sculptures of human heads produced by the Olmec civilization of Mesoamerica are necessarily ______. The majority of the sculptures have been moved from their original context, making precise dating impossible.
 
@@ -3227,7 +3212,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-16.
+15.
 
 In the architectural process called modular construction, a building is manufactured in modules under controlled conditions and then assembled at its intended location. ______ of this approach cite the production of less material waste and a faster return on investment.
 
@@ -3242,7 +3227,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-17.
+16.
 
 The following text is from Lilliam Rivera’s 2020 novel Never Look Back. The text describes the narrator’s friend Pheus, a young musician, after finishing a performance during a church service.
 
@@ -3259,7 +3244,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-18.
+17.
 
 Traditionally, certain features of mosque architecture are nearly _____, such as the mihrab (or niche), which almost all mosques include. But mosques can also be built to reflect a multitude of different architectural styles, as in the case of the Al-Markaz Al-Islami Mosque, which includes elements from the Buginese, Makassarese, and Italian styles.
 
@@ -3274,7 +3259,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-19.
+18.
 
 The Apollo Moon landings (1969–1972) brought charged particle detectors and temperature probes to the Moon and produced large amounts of data, much of which was stored on technologies that are now obsolete. A data-transfer project is working to _____ these data so that the information is available to researcher Seiichi Nagihara, who is investigating temperature changes on the Moon.
 
@@ -3289,7 +3274,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-20.
+19.
 
 A rising author of children’s books spoke at a recent publishing conference about what motivated her to pursue a career in children’s literature. The presenter credited much of her inspiration to _____ Ellease Southerland’s work in Let the Lion Eat Straw, which was among the presenter’s favorite books as a child.
 
@@ -3304,7 +3289,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-21.
+20.
 
 The Art Institute of Chicago houses nearly 300,000 works from around the world. Museum visitors looking to _____ their art-viewing experience should turn to Chicago’s streets, where they can find works ranging from Magdalena Abakanowicz’s sculpture Agora at Grant Park to Justus Roe’s mural Standing Wave on South State Street.
 
@@ -3319,7 +3304,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-22.
+21.
 
 The metal displayed in the structure of House in Kamiaraya by Kazuto Nishi Architects and the metal hardware in UE House by GENETO are representative aspects of a juxtaposition common in contemporary Japanese architecture: the _____ of sleek, contemporary elements and traditional organic materials in a single design is a trend with both aesthetic and highly practical purposes.
 
@@ -3334,7 +3319,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-23.
+22.
 
 Disproportionate emphasis on instances of invention, such as the emergence of potter’s wheels circa 4500 BCE, contributes to a pro-innovation bias that _____ studies of the history of technology. More attention to technological discontinuance (e.g., the loss of various hunting and fishing implements in Tasmania over thousands of years) is thus a necessary corrective to the dominant view that innovations are steadily and inevitably adopted.
 
@@ -3349,7 +3334,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-24.
+23.
 
 Studying menus from nineteenth-century restaurants, advertisements for defunct amusement parks, and posters promoting long-forgotten plays may seem like a frivolous pursuit, but ephemeral objects like these are useful as evidence of cultural change: they can _____ shifts in norms, values, and concerns that traditional objects of historical inquiry may not.
 
@@ -3364,7 +3349,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-25.
+24.
 
 Steiger Butte Drum, a family ensemble from the Klamath Tribes of the Pacific Northwest, collaborated with composer Michael Gordon to create Natural History, a work featuring traditional drumming and vocals alongside an orchestra and chorus. Steiger Butte Drum’s participation is ______ to the piece: members not only contributed to its composition but also must be included in all performances.
 
@@ -3379,7 +3364,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-26.
+25.
 
 Lady Grant and colleagues _____ pots of sterilized soil with slurries of live microbes collected from soil in five sites across Colorado, including areas of sagebrush and ponderosa pine forest. Grant and team then grew mustard plants in the pots to see if the different microbial slurries affected levels of spicy glucosinolates like butenyl in the plants’ seeds.
 
@@ -3394,7 +3379,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-27.
+26.
 
 Paleontologists think that Buitreraptor, Saltasaurus, and other long-extinct theropods and sauropods may have breathed using air sacs connected to tubelike extensions inside the animals’ bones. Such structures are found in modern birds, which is why some paleontologists treat the respiratory systems of birds as ______ those of Buitreraptor, Saltasaurus, and other theropods and sauropods.
 
@@ -3409,7 +3394,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-28.
+27.
 
 Daniel J. Kliebenstein and colleagues ______ pots of sterilized soil with slurries of live microbes collected from soil in five sites across Colorado, including areas of sagebrush and dry pasture. Kliebenstein and team then grew mustard plants in the pots to see if the different microbial slurries affected levels of spicy glucosinolates like butenyl in the plants’ seeds.
 
@@ -3424,7 +3409,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-29.
+28.
 
 Broods of periodical cicadas (inch-long winged insects) emerge for six weeks in late spring on a cycle of either 13 or 17 years. In 2024, the emergences of the Great Southern Brood (on a 13-year cycle) and the Northern Illinois Brood (on a 17-year cycle) coincided in the Midwest and Southeast United States, ______ that happens only once every 221 years. Sixteen states were covered with a trillion cicadas.
 
@@ -3439,7 +3424,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-30.
+29.
 
 Japanese animator and director Hayao Miyazaki often includes fantasy elements in otherwise realistic settings in his movies, but he tends to ______ details and exposition about those elements. Miyazaki simply presents fantastical characters and actions with little backstory or explanation, encouraging viewers to embrace the presence of the extraordinary in everyday life.
 
@@ -3454,7 +3439,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-31.
+30.
 
 Ensenada, Mexico, was named a City of Gastronomy by UNESCO in 2015, a title that ______ that Ensenada has a unique and vibrant food culture worthy of celebration.
 
@@ -3469,7 +3454,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-32.
+31.
 
 Danza Azteca arose in the 1500s when the traditions of the Chichimeca Jonaz people _____ those of other tribes in Central Mexico, creating a hybrid dance form that spread across Mexico and later to Mexican communities in the US. Chichimeca Jonaz influences can still be seen in the performances by groups like Danza Azteca Citlaltonac, which is based in Coachella, California.
 
@@ -3484,7 +3469,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-33.
+32.
 
 In a 2020 paper, Arya Udry et al. cautioned that although similarities in the isotopic signatures of elements detected in Mars’s atmosphere and in Martian meteorites recovered on Earth make it tempting to treat the geochemical properties of the meteorites as ______ those of Mars’s interiors, Mars’s geology cannot be ascertained based solely on meteorite-sample analyses.
 
@@ -3499,7 +3484,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Udry et al. warn against treating meteorite geochemistry as standing in for Mars’s interior properties. "Proxies for" means substitutes representing something else, fitting the temptation described. "Contrivances," "catalysts," and "deterrents" describe fabricated devices, causes of change, and discouragements, none of which fits treating one thing as representative of another.
 
-34.
+33.
 
 As the use of non-oil energy resources has increased, the relationship between oil shocks—such as the 57% rise in oil prices from May 1979 to January 1980—and national economic activity has _____. Indeed, Gbadebo Oladosu and colleagues showed that the effect of recent oil shocks on the gross domestic product of India was only slightly greater than zero.
 
@@ -3514,7 +3499,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-35.
+34.
 
 Native Hawaiian fiber artist Marques Hanalei Marzan creates art using the techniques of lauhala weaving. Lauhala weaving is a traditional Hawaiian art form that uses leaves of the hala tree. Often, Marzan doesn’t have a specific ______ what the final product will look like when he starts a new piece. Instead, he makes up his designs as he weaves, allowing inspiration to take him in unexpected directions.
 
@@ -3529,7 +3514,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-36.
+35.
 
 In a study at the Massachusetts Institute of Technology, participants with clinically typical eyesight were shown a drawing of a broken line, with the break in the line situated in a blocked part of their field of vision. The participants still perceived the line as continuous, suggesting that when visual information is incomplete, the brain can ______, filling in what is missing.
 
@@ -3544,7 +3529,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-37.
+36.
 
 The following text is from Shirley Jackson’s 1951 novel Hangsaman.
 
@@ -3561,7 +3546,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-38.
+37.
 
 Microbiologist Radamés Cordero and team investigated surface temperatures of a variety of fungi, including Marasmius capillaris and a species from the genus Cantharellus, in a study ______ a previous observation: Cordero had taken thermal images of various wild mushrooms while hiking and found that the mushrooms all appeared to be colder than the surrounding environment, raising questions about thermoregulation in fungi.
 
@@ -3576,7 +3561,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-39.
+38.
 
 Players of online games are largely aware that the games collect their data, and they’re often willing to trade some privacy for a fun experience. But the games are often quite ______ about what data they collect and why. Because of this, data-privacy advocates are seeking to expand online players’ knowledge of data collection practices and improve their ability to navigate privacy-setting features in games.
 
@@ -3591,7 +3576,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
+39.
 
 Described in treatises mainly published between 1768 and 1950 (such as William Holdsworth and William Aldridge’s Natural Short-Hand), musical stenography used quickly written squiggles and dots in an attempt to preserve, in print and in real time, the ______ features of live performances—those that result from impromptu deviations of performers when fidelity to an established musical score is not mandated.
 
@@ -3606,7 +3591,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
+40.
 
 The following text is from Edward Gibbon’s 1796 Memoirs of My Life and Writings. Gibbon reflects on publishing a volume of his series The History of the Decline and Fall of the Roman Empire.
 
@@ -3623,7 +3608,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-42.
+41.
 
 The ______ of leaf-vein architectures—the branching venation of Ginkgo biloba, the hierarchical netlike venation of Clematis reticulata, and others—likely resulted from competing selective pressures to maximize fluid transport, photosynthesis, and robustness against herbivory. The associated trade-offs may account for the range of adaptations in different lineages.
 
@@ -3638,7 +3623,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+42.
 
 Described in treatises mainly published between 1768 and 1950 (such as W.D. Dunton’s <i>Dunton’s Musical Shorthand</i>), musical stenography used quickly written squiggles and dots in an attempt to preserve, in print and in real time, the ______ features of live performances—those that result from impromptu deviations of performers when fidelity to an established musical score is not mandated.
 
@@ -3653,7 +3638,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+43.
 
 The following text is from Agatha Christie’s 1924 novel _The Man in the Brown Suit_.
 
@@ -3670,7 +3655,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+44.
 
 Brazilian artist Camila Rosa started her career with a female street art collective called Colectivo Chá. Rosa says that her artistic style has been ______ by her time in the group and her interest in things like punk rock and political movements. Those inspirations can be seen in her artworks’ references to identity and social justice.
 
@@ -3685,7 +3670,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+45.
 
 The reception of Misa Sugiura’s book _It’s Not Like It’s a Secret_ has been very good. Many reviewers have ______ the book, and it won the Asian/Pacific American Award for Literature.
 
@@ -3700,7 +3685,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+46.
 
 It would not be productive for supporters of a proposal to increase the toll that drivers must pay to use the Veterans Bridge, which spans the Southern Branch of the Elizabeth River in Virginia, to direct their arguments at those drivers who strongly believe that the current toll is too high. There’s little point in trying to ______ someone whose mind is already made up.
 
@@ -3715,7 +3700,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+47.
 
 Scholars of Mexican literature have focused their attention on writers of the fertile period following the Mexican Revolution (which lasted from 1910–1920), such as Laura Esquivel. These writers are often considered the leading figures of the Mexican literary canon, but nineteenth-century writers like Antonio Menéndez de la Peña are just as ______ Mexican literature.
 
@@ -3730,7 +3715,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+48.
 
 Several scholars of children’s literature recently ______ to discuss the work of Sharon Bell Mathis, author of such lauded books as Ray Charles. Once together, they talked about her style, influences, and themes.
 
@@ -3745,7 +3730,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+49.
 
 The following text is from Jacqueline Woodson’s 2018 novel <i>Harbor Me</i>.
 
@@ -3762,7 +3747,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+50.
 
 “Bien Pretty” is an English-language short story by Sandra Cisneros that often includes Spanish words and phrases. In _Their Dogs Came with Them_, Helena Maria Viramontes frequently ______ Spanish text as well. But readers who are unfamiliar with Spanish can easily read both works since the meaning of the Spanish text can be inferred from the surrounding English text.
 
@@ -3777,7 +3762,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+51.
 
 Smart watches and wireless speakers tend to rely on batteries that can’t be easily taken out and swapped for new ones. Environmental policy researcher Jessika Richter warns that because these gadgets can’t ______ without working batteries, once the batteries stop working, the devices are typically disposed of as trash.
 
@@ -3792,7 +3777,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+52.
 
 One reasonable way to evaluate the ______ of a scholar’s research is to track how often other scholars refer to that research. For example, Massachusetts Institute of Technology economist Antoinette Schoar, who studies management and economic performance, is among the world’s most frequently cited researchers in her specialty, indicating that her work has had a significant effect on the field.
 
@@ -3807,7 +3792,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+53.
 
 Zygomorphic (bilaterally symmetric) flowers remain open and functional on average 1.1 days longer than actinomorphic (radially symmetric) flowers do. Ruby E. Stephens and colleagues claim that this extended period could be ______ the relatively small pool of potential pollinators available to zygomorphic flowers and the greater chance at successful pollination that remaining open affords them.
 
@@ -3822,7 +3807,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
+54.
 
 The influence of William Shakespeare’s writings is clear in a vast range of subsequent literary works and is similarly ______ in many works in other media, from fine art (such as Richard Kindersley’s sculpture The Seven Ages of Man) to popular music (such as the band Supergrass’s song “Richard II”).
 
@@ -3837,7 +3822,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-56.
+55.
 
 The Apollo Moon landings (1969–1972) brought radiation detectors and seismic sensors to the Moon and produced large amounts of data, much of which was stored on technologies that are now obsolete. A data-transfer project is working to ______ these data so that the information is available to researcher Renee Weber, who is investigating tectonic activity on the Moon.
 
@@ -3852,7 +3837,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+56.
 
 Mastering ’ajami, a Syrian art of creating intricately painted wood panels, demands a skill set that ______ innate talent: crafting the panels requires not just the ability to draw but also an understanding of traditional techniques, materials, and design elements, necessitating expertise gained through dedicated guidance from experienced artisans.
 
@@ -3867,7 +3852,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+57.
 
 Writer Lydia Davis observed that while ______ literary forms, such as the short story, are recognizable as such even as they evolve, there are pathbreaking “intergeneric” forms that might, for example, use elements of both fiction and essays to create something unclassifiable. Anne Carson’s collection Float arguably fits in this category, since it straddles the line between prose and poetry.
 
@@ -3882,7 +3867,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+58.
 
 As a defense mechanism, the monarch butterfly ______ toxic compounds from milkweed plants. On ingesting a piece of milkweed, the monarch selectively absorbs toxic cardenolides from the plant in its gut and stores them in the tissues throughout its body, rendering the butterfly unpalatable to predators.
 
@@ -3897,7 +3882,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: The monarch absorbs cardenolides and stores them in its tissues to make itself unpalatable — it uses the plant's toxins to its own advantage, i.e., exploits them (B). Neutralizes (A) would mean rendering the toxins harmless, but they stay toxic; impedes (C) is the wrong direction (nothing is hindered); secretes (D) means producing a substance, whereas the butterfly absorbs it.
 
-60.
+59.
 
 Although Mistress and Maid, which depicts two women perusing a letter, is atypical of Johannes Vermeer’s genre paintings (scenes of everyday life) in that its subjects are set against a plain background instead of—as in Woman Writing a Letter, with Her Maid—a richly detailed one, the painting nonetheless ______ many signature traits of Vermeer’s art, including prominent use of yellow pigments.
 
@@ -3912,7 +3897,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+60.
 
 The following text is from Charles Dickens’s 1861 novel Great Expectations. The narrator is taking a walk near his home on a damp morning.
 
@@ -3929,7 +3914,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+61.
 
 Analysis of preserved plants cataloged in the Southeast Regional Network of Expertise and Collections indicates that rising temperatures correlate with earlier leaf production, but such specimens represent only brief moments in plants’ overall development. ______ this research with studies involving live plants would enable a fuller understanding of how these observed changes affect plant fitness.
 
@@ -3944,7 +3929,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+62.
 
 In the Metropolitan Museum of Art’s Costume Institute’s innovative multisensory exhibit of garments and accessories spanning four centuries, an emphasis on the ______ of fashion was conveyed both by the exhibit’s theme of perpetual renewal in nature and, more subtly, by its scientific re-creations of ephemeral elements (like a fragrance worn with a dress more than a century ago).
 
@@ -3959,7 +3944,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
+63.
 
 Highly skilled specialists can often distinguish modern forgeries from authentic historical paintings on the basis of subtle deviations from the historical artist’s style and techniques, but since no painter is truly ______, scientific tests of paints, canvases, and frames are sometimes used to establish whether a painting could have been made during a given historical artist’s lifetime.
 
@@ -3974,7 +3959,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
+64.
 
 The following text is adapted from Alice Dunbar Nelson’s 1899 short story “The Fisherman of Pass Christian.” Pass Christian is a city in the US state of Mississippi.
 
@@ -3991,7 +3976,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
+65.
 
 Any effort to raise the toll that drivers must pay to use the Lewis and Clark Bridge, which spans the Ohio River to connect Indiana and Kentucky, should explain why a higher toll is necessary; no amount of justification, however, is likely to persuade some drivers who believe the current toll is _____.
 
@@ -4006,7 +3991,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-67.
+66.
 
 Though copies of The Adventures of Indiana Jones in Wenceslas Square in Prague on January 16, 1989—an underground computer game that was created anonymously in 1989 as an act of political protest against the authoritarian regime of what was then Czechoslovakia—were originally distributed _____, the game is now readily available online for anyone to play.
 
@@ -4021,7 +4006,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-68.
+67.
 
 In their study of caterpillars in fragmented forests (formerly contiguous forests that have been broken into isolated patches by roads or other interruptions), Riley M. Anderson et al. stress that although fragmentation inevitably _____ alterations to local ecological processes, the changes will likely have a greater impact on Nola triquetrana, a specialist feeding on a limited number of plant species, than on a species like Himella intractata that feeds on several.
 
@@ -4036,7 +4021,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-69.
+68.
 
 The following text is from Chinua Achebe’s 1964 novel Arrow of God. The novel is set in Nigeria in the 1920s. Ezeulu, who is the religious leader for several villages, announces when the annual yam harvest can begin.
 
@@ -4053,7 +4038,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-70.
+69.
 
 The following text is adapted from John Matheus’s 1925 short story “Fog.”
 
@@ -4070,7 +4055,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-71.
+70.
 
 Microplastics are a common pollutant in large masses of water like glaciers. High concentrations and _____ among particles—variations in size, shape, and material—make it onerous to comprehensively classify the microplastics in a water sample, so Ojeda-Benítez et al. are exploring a device to help quickly and accurately identify certain characteristics.
 
@@ -4085,7 +4070,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
+71.
 
 The following text is adapted from Henry James’s 1881 novel The Portrait of a Lady.
 
@@ -4102,7 +4087,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-73.
+72.
 
 In the search for new impact craters on Mars, the roles of seismic monitoring and orbital imaging as data sources are _____: when vibrations detected with seismic monitoring indicate roughly where an impact has occurred, researchers can use orbital images of that relatively limited area of the rocky surface to precisely locate a new crater.
 
@@ -4117,7 +4102,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+73.
 
 If some specific predictions in Alvin Toffler’s 1970 book Future Shock seem ludicrous now—people do not wear paper clothing while living in underwater cities—Toffler’s fundamental claim that rapid technological and social change will leave people feeling disoriented and atomized seems, in our age of disequilibrium and fragmentation, remarkably ______.
 
@@ -4132,7 +4117,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
+74.
 
 The extensive use of the costly pigment ultramarine in the paintings of Johannes Vermeer—creator of masterpieces such as Woman Writing a Letter, with Her Maid (ca. 1670)—was likely _____ as much by the pigment’s chemical durability as by its exclusiveness and vivid blue hue: relative to azurite and other blue pigments employed by Vermeer and his contemporaries, ultramarine is less susceptible to degradation.
 
@@ -4147,7 +4132,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+75.
 
 “Woman Hollering Creek” is an English-language short story by Sandra Cisneros that often includes Spanish words and phrases. In Bless Me, Ultima, Rudolfo Anaya frequently _____ Spanish text as well. But readers who are unfamiliar with Spanish can easily read both works since the meaning of the Spanish text can be inferred from the surrounding English text.
 
@@ -4162,7 +4147,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+76.
 
 One reasonable way to evaluate the _____ of a scholar’s research is to track how often other scholars refer to that research. For example, Federal Reserve Bank of Cleveland economist Loretta J. Mester, who studies central banking, is among the world’s most frequently cited researchers in her specialty, indicating that her work has had a significant effect on the field.
 
@@ -4177,7 +4162,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+77.
 
 Featuring contributions from Zulema Valdez, Robert W. Fairlie, and other scholars, Advancing U.S. Latino Entrepreneurship (2020) is intended to _____ two kinds of readers. According to Jerry I. Porras and the book’s other editors, it should be of interest to researchers as well as current and aspiring entrepreneurs.
 
@@ -4192,7 +4177,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+78.
 
 The _____ of horse populations across Eurasia today reflects the competitive advantages of the highly mobile DOM2 breed that emerged through domestication and selective breeding in the 3rd millennium BCE. DOM2 spread quickly and extensively, completely supplanting other horse breeds in places like Hohler Stein bei Schwabthal, Germany, and Aygurskiy, Russia, by the end of the 2nd millennium BCE.
 
@@ -4207,7 +4192,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+79.
 
 Kawai Gyokudō’s 1895 piece Cormorant Fishing is an important work of Nihonga, or traditional Japanese painting. To produce the piece, Kawai used a centuries-old Japanese approach, applying color pigments to a silk surface. By contrast, Asai Chū _____ European methods, using oil on canvas to produce Western-style paintings.
 
@@ -4222,7 +4207,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+80.
 
 The following text is adapted from Jhumpa Lahiri’s 2003 novel The Namesake. Gogol is an elementary school student in Massachusetts.
 
@@ -4239,7 +4224,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+81.
 
 Smartphones and wireless headphones tend to rely on batteries that can’t be easily taken out and swapped for new ones. Environmental policy researcher Jean-Pierre Schweitzer warns that because these gadgets can’t _____ without working batteries, once the batteries stop working, the devices are typically disposed of as trash.
 
@@ -4254,7 +4239,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+82.
 
 The following text is adapted from the 1895 poem “Ojistoh” by Emily Pauline Johnson, a Kanienkahagen (Mohawk) writer also known as Tekahionwake.
 I am Ojistoh, I am she, the wife
@@ -4274,7 +4259,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+83.
 
 The following text is from Thomas Hardy’s 1874 novel Far from the Madding Crowd. Bathsheba and Liddy are traveling down a road when Liddy points out a neighbor whom Bathsheba hasn’t met yet.
 
@@ -4291,7 +4276,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-85.
+84.
 
 Though Vasily Grossman’s novel Stalingrad is not as beloved as his later work Everything Flows, some critics commend it despite its mangling by Soviet censors: Marcel Theroux in The Guardian called it “lucid and readable.” Several draft versions have been _____, and translators consulted those drafts when working on what they hoped would be a definitive English edition.
 
@@ -4306,7 +4291,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-86.
+85.
 
 The Apollo Moon landings (1969–1972) left charged particle detectors and equipment too heavy for liftoff on the Moon and produced large amounts of data. Researcher Philip Metzger, who is investigating the long-term effects of being on the Moon, continues to use Apollo’s data, demonstrating that the missions’ value to science ______
 
@@ -4321,7 +4306,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+86.
 
 The following text is from Billie Jean King’s 2021 autobiography All In.
 
@@ -4338,7 +4323,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+87.
 
 Scientists studying marine ecosystems were surprised by the extent of internal carbon recycling by red coralline algae. While some ______ of carbon was expected, the scientists found that the algae reabsorb nearly 40% of the carbon dioxide they produce during calcification processes and harness it for photosynthesis.
 
@@ -4353,7 +4338,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+88.
 
 The traditional Puerto Rican dish mofongo, characterized broadly by its base of mashed plantains, is often ______ in its preparation and serving style. Coastal families typically serve it with fresh-caught octopus and shrimp, mountain families tend to prepare it with chicharrones, and restaurant chefs in San Juan explore innovations like topping the dish with guarapo (juice from sugarcane).
 
@@ -4368,7 +4353,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+89.
 
 The following text is from Charles Chesnutt’s 1905 novel The Colonel’s Dream. Mr. French and Mr. Kirby work together.
 
@@ -4385,7 +4370,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+90.
 
 Recitals by Catherine Kautsky, known for her virtuosity on the piano, are rightly described as ______ given that they can feature not just the performance of a musical piece but also a lecture on the piece’s composer and a slideshow contextualizing the time in which it was composed.
 
@@ -4400,7 +4385,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+91.
 
 Among saltwater fish species, there is a clear association between habitat latitude and morphological variety. While tropical species are ______ deep-bodied physical forms (body shapes that are laterally compressed but vertically extended), polar and temperate species are highly dispersed across the morphological spectrum.
 
@@ -4415,7 +4400,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+92.
 
 The following text is adapted from Edith Wharton’s 1911 novella Ethan Frome. The narrator has asked the woman he rents a room from about Ethan Frome, a town resident he encountered recently.
 
@@ -4432,7 +4417,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+93.
 
 The work of Tobias Gerstenberg et al. on tracking eye movements supports a theory that people envision ______ scenarios when making causal judgments: when subjects were asked to look at two colliding billiard balls and judge whether one caused or prevented the other’s movement through a gate, their eyes looked at where the target ball would have gone if the ball that altered its path did not exist.
 
@@ -4447,7 +4432,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
+94.
 
 Lima beans were domesticated in South America. Their physical structure is no longer identical to the structure of the wild plant they are descended from. Summer squash also ______ its wild ancestor. That ancestor plant had a hard rind and bitter flesh. Indigenous people in eastern North America carefully bred the crop until it had a soft rind and mild-tasting flesh.
 
@@ -4462,7 +4447,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-96.
+95.
 
 “Eyes of Zapata” is an English-language short story by Sandra Cisneros. It occasionally includes Spanish words and phrases. The English text surrounding these words and phrases ______ their meaning, so readers who aren’t familiar with Spanish can easily read the story. Ana Castillo takes the same approach in her novel So Far from God.
 
@@ -4477,7 +4462,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+96.
 
 The following text is from Lilliam Rivera’s 2020 novel Never Look Back. The text describes the narrator arriving at his father’s apartment.
 
@@ -4494,7 +4479,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+97.
 
 Because it appears merely to reflect and rearrange the creative labor of human artists, art generated by artificial intelligence programs has been scorned by some as hackneyed. One can also argue, however, that all art is in some sense ______ because it draws on what has already been created by others for inspiration, making genuine artistic originality elusive.
 
@@ -4509,7 +4494,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+98.
 
 The swordfish is ectothermic, or cold-blooded, and the southern bluefin tuna is a regional endotherm, meaning that parts of its body are typically warmer than the surrounding water. The basking shark had been classified as a full ectotherm, a position that became ______ after researchers Haley R. Dolton and colleagues showed that the basking shark’s body temperature is consistently 1.0 to 1.5°C warmer than the water.
 
@@ -4524,7 +4509,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+99.
 
 The dinosaur displays at museums such as the American Museum of Natural History in New York (which has a mounted Allosaurus fragilis skeleton among its holdings) are notable for the _____ of the research behind them—the museum staff consulted numerous sources to ensure the accuracy of the displays.
 
@@ -4539,7 +4524,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
+100.
 
 Although more documentaries are being made than ever before, too many seem ______, offering stories without any depth. In a refreshing contrast, Ahmir “Questlove” Thompson’s 2021 documentary Summer of Soul (…or, When the Revolution Could Not Be Televised) draws from present-day interviews to supply compelling historical and social context for footage of the 1969 Harlem Cultural Festival.
 
@@ -4554,7 +4539,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-102.
+101.
 
 Hawai’i has a rich literary history that originated with the traditional stories of the Kānaka Maoli, or the Native Hawaiian people. Anwei Skinsnes Law, Imaikalani Kalahele, and other writers have built on this tradition and brought Hawaiian literature to international prominence, _____ the manifold experiences of the Hawaiian people for readers around the world.
 
@@ -4569,7 +4554,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-103.
+102.
 
 The House on Mango Street is an English-language novella by Sandra Cisneros. It occasionally includes Spanish words and phrases. The English text surrounding these words and phrases _____ their meaning, so readers who aren’t familiar with Spanish can easily read the novella. Ana Castillo takes the same approach in her novel Sapogonia.
 
@@ -4584,7 +4569,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+103.
 
 The following text is from Rudolfo Anaya’s 1972 novel Bless Me, Ultima. The young narrator and his friend Cico are staring into the water of a stream in rural New Mexico.
 
@@ -4601,7 +4586,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+104.
 
 The 1978 recording “Two Doors Down” established Dolly Parton as a key figure in pop music. But before she dabbled in pop, her singing and songwriting had been ______ the traditional folk music of the Appalachian Mountains. For example, “Little Bird,” one of her best early songs, is clearly influenced by the phrasing and subject matter of Appalachian ballads.
 
@@ -4616,7 +4601,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+105.
 
 People tend to ______ the impact of acts of kindness. For example, participants in a study were asked to give a pencil to a stranger and then guess how much this action would improve the stranger’s mood. The researchers found that the guesses were generally wrong: the strangers’ happiness after getting the gift turned out to be greater than givers thought it would be.
 
@@ -4631,7 +4616,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+106.
 
 Ethicist Ingrid Robeyns argues that to minimize wealth inequality, there should be a legally enforceable upper limit on the wealth one person can hold. Robeyns concedes that some _____ in wealth should be tolerated—for example, some jobs are more dangerous than others, and those jobs should therefore earn a higher income than others. But this is not a license for limitless wealth inequality.
 
@@ -4646,7 +4631,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+107.
 
 An ancient statue from the Huasteca region of Mexico represents a subject not seen before in artifacts from the area: a woman in an assertive stance wearing items used in a ceremonial ballgame. Archaeologist María Eugenia Maldonado notes that this image of a powerful athlete ___ the idea that women in pre-Columbian societies held only passive roles.
 
@@ -4661,7 +4646,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+108.
 
 The following text is from Billie Jean King’s 2021 autobiography All In.
 
@@ -4678,7 +4663,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+109.
 
 The preponderance of studies on aqueous uranium (U)—including a 1997 study by Moran et al.—were in oceanic contexts. In a 2020 investigation of factors influencing the abundance of the isotope U-238 in Xiligou Lake and three other lakes in northwest China, Zhao et al. therefore aimed to address the relative ___ of scientific knowledge on uranium isotopes in inland bodies of water.
 
@@ -4693,7 +4678,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+110.
 
 Rare tree species growing in the Tyson Research Center are much likelier than common species to be found in conspecific (same-species) aggregations, but in the Mo Singto plot, conspecific aggregation and abundance are nearly ___, which is to be expected given that rare species in Mo Singto are heavily reliant on seed dispersion via animals, while those in the Tyson Center tend to drop seeds directly to the ground.
 
@@ -4708,7 +4693,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+111.
 
 The following text is from Northrop Frye’s 1957 book Anatomy of Criticism.
 
@@ -4725,7 +4710,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+112.
 
 The early twentieth-century modernist movement is often characterized in terms of revolutionary artists’ struggle against a static middle-class culture; by contending that the latter was itself ___, literary scholar Michael Levenson frames the conflict between the two not as a clash between dynamism and stagnation but instead as “a contest of novelties.”
 
@@ -4740,7 +4725,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+113.
 
 In areas with mineral-rich water, mineral deposits may build up inside water heaters. If not treated or removed, these deposits can grow large enough to ___ heat transfer, thereby undermining the main function of the devices.
 
@@ -4755,7 +4740,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+114.
 
 In an analysis of over 50,000 records of pollinators visiting flowers, botanists determined that flowers with bilateral symmetry (zygomorphs) are visited by a smaller subset of pollinators than the subset that visits flowers with radial symmetry (actinomorphs), thus ___ anecdotal observations that zygomorphic flowers exclude many potential pollinators.
 
@@ -4770,7 +4755,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+115.
 
 Palenque, the famed Maya city located in the highlands of southeastern Mexico, was likely ___ of achievements attained in the lesser-known polities of the Mirador Basin. As Morales–Aguilar et al. have shown, developments at those earlier Mirador sites (e.g., the eight astronomically aligned complexes at El Mirador) were a historical precondition for the sophistication exhibited by the architects of later cities.
 
@@ -4785,7 +4770,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+116.
 
 The following text is from the 1996 novel Desert Birds by Elena Ruiz. A young girl is sitting in a room with her grandmother, Teresa, whose old rocking chair had previously been kept on the porch.
 
@@ -4802,7 +4787,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+117.
 
 In the 1980s, Australian diners initially ______ major fast-food chains from the United States. However, marketing strategies such as free soft drinks and low prices gradually drew in customers looking for convenient meals. By the late 1990s, public opinion had changed as fast food shifted from a debated novelty to a familiar part of Australia’s dining culture.
 
@@ -4817,7 +4802,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+118.
 
 The Cuban Revolution (1953–1959) was followed by a period of flourishing literary production, with writers such as Nicolás Guillén contributing to the ______ of poetry, fiction, essays, and more. Unfortunately, this flood of interesting writing has diverted scholarly attention from the equally fascinating work of nineteenth-century figures like Gertrudis Gómez de Avellaneda.
 
@@ -4832,7 +4817,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+119.
 
 Solar physicists studying the Sun have identified an important ______ between magnetically active and relatively quiet regions. In active regions, bursts of ultraviolet light usually come before substantial decreases in magnetic energy, whereas in quiet regions, ultraviolet light intensity and magnetic energy remain continuously correlated without notable energy drops.
 
@@ -4847,7 +4832,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-121.
+120.
 
 In restaurant kitchen ventilation design and construction, engineers carefully balance incoming and outgoing airflow to ______ negative pressure conditions. If the air pressure is lower in the kitchen than in nearby areas (that is, if there is negative pressure), fresh air will move from those areas into the kitchen, helping contain cooking odors and keep kitchen staff comfortable.
 
@@ -4862,7 +4847,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-122.
+121.
 
 When trying to determine why an apartment’s circuit breaker has shut off, an electrician will usually ask tenants to ______ the devices that were in use when the electricity failed. This information is necessary so that the electrician can begin figuring out whether the continued outage is caused by a defective device or simply by too many devices running at the same time.
 
@@ -4877,7 +4862,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-123.
+122.
 
 A distinctive habitat at the boundary between surface water and groundwater in river corridors, a river’s hyporheic zone (HZ) can extend well beyond its banks: for a major river like the Mississippi, the HZ may reach as far as 300 meters from the main channel. Because it is difficult to access directly, scientists use ______ to assess the HZ—for example, by tracking aquatic organisms found in soil past a river’s banks.
 
@@ -4892,7 +4877,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-124.
+123.
 
 The following text is adapted from the 1898 poem “Odina” by Emily Pauline Johnson, a Kanien’keha:ka (Mohawk) writer also known as Tekahionwake.
 I am Odina, I am she, the wife
@@ -4912,7 +4897,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-125.
+124.
 
 In passenger vehicle maintenance guides, brake pad replacement appears to be ______, but as professional technicians will attest, apparent simplicity can mask considerable complexity. Properly done, the procedure requires a detailed inspection of rotors, calipers, and brake lines, as well as detailed checks for fluid leaks and full mechanical operation.
 
@@ -4927,7 +4912,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-126.
+125.
 
 Despite the appearance of many more sophisticated tools in recent years, the ordinary pipe wrench remains ______ plumbers. Its combination of simplicity, durability, and easy adjustability has been impossible for toolmakers to match.
 
@@ -4942,7 +4927,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-127.
+126.
 
 Both overwatering and underwatering can significantly reduce agricultural yields and waste valuable resources. To avoid these problems, farmers’ management of agricultural irrigation systems must be ______. Following the careful consideration of crop requirements, soil conditions, and weather patterns, farmers need to make precise, minute adjustments to water allocations to ensure the best outcomes.
 
@@ -4957,7 +4942,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-128.
+127.
 
 Lauren Hoult, Michael Smith, and colleagues reviewed 51 studies about positive expressive writing (writing about positive experiences and emotions like happiness) in an attempt to determine what therapeutic outcomes this kind of writing most reliably achieves. However, large ______ across the studies in the methodologies used and health effects assessed prevented a definitive universal conclusion.
 
@@ -4972,7 +4957,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-129.
+128.
 
 Microhistories tackle “big questions” about broad phenomena via narrow subjects. The questions they ask are often ______. Distinct strains of microhistory emerged at different times in Italy, Iceland, and elsewhere, for example, and while microhistories of the 1980s reflected the era’s interest in labor history, the “global turn” in recent historiography sparked a wave of globally contextualized microhistories.
 
@@ -4987,7 +4972,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-130.
+129.
 
 Zoochorous trees—those whose seeds are dispersed mainly by animals—are much more prevalent in the Xishuangbanna rainforest plot than in the Harvard Forest, making species distribution in Xishuangbanna considerably more ______. Animal dispersers may congregate at varying distances from parent trees, may carry seeds for varying lengths of time, and may have idiosyncratic spatial trajectories.
 
@@ -5002,7 +4987,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-131.
+130.
 
 Often, the Nobel Prize in Chemistry is given to a single person, such as Robert Burns Woodward in 1965. But scientific breakthroughs are rarely the work of lone geniuses. Instead, success in fields like chemistry has often been achieved through ______ other experts, as was the case for Ben Feringa, who was among those awarded for “the design and synthesis of molecular machines.”
 
@@ -5017,7 +5002,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-132.
+131.
 
 At a conference for aspiring children’s book illustrators, Wil Clay, illustrator of such lauded works as Little Eight John, was the subject of a presentation that was intended specifically to foster ______ the techniques of successful illustrators so that attendees could use that understanding to improve their own work.
 
@@ -5032,7 +5017,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-133.
+132.
 
 The following text is adapted from Jhumpa Lahiri’s 2003 novel The Namesake. Ashima and her husband, Ashoke, are traveling from the United States to India.
 
@@ -5049,7 +5034,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-134.
+133.
 
 Researchers have long debated the origins of silver used in European coins from the 600s through the early 800s CE. Geochemical analysis by Kershaw et al. of 49 coins dating to 660–820 CE provides concrete evidence that reconciles two competing theories: early coins were made from Byzantine silver, and later coins used Frankish silver, findings that provide firm details in a previously ______ area of study.
 
@@ -5064,7 +5049,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-135.
+134.
 
 The success of the Chicano Park murals in San Diego, California—the world’s largest concentration of murals celebrating Chicano culture—exemplifies how collaborative art initiatives can ______ their communities in multiple ways, including enhancing public spaces and giving nonartists a chance to express themselves.
 
@@ -5079,7 +5064,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-136.
+135.
 
 The following text is adapted from Kenneth Grahame’s 1908 novel The Wind in the Willows. The Mole has been found by a friend after getting lost in the woods. It is beginning to snow.
 
@@ -5096,7 +5081,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-137.
+136.
 
 Whatever the general attitude toward Andrew L. Stone’s 1943 film Stormy Weather and William Greaves’s 1968 film Symbiopsychotaxiplasm, Take One when they were initially released, both films now tend to be regarded quite ______. In 2018, for example, critics for the New York Times praised the former as “[an] anthology of great performances” and the latter as “a vital artifact of its time.”
 
@@ -5111,7 +5096,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-138.
+137.
 
 Scleractinian corals—stony ones like lettuce leaf corals and rice corals—are habitat builders that form the foundations of coral reef ecosystems, typically with multiple species creating a single reef. The ______ of a reef depends in large part on this redundancy, which reduces the risk of a vital function ceasing if one of the species should succumb to a vulnerability.
 
@@ -5126,7 +5111,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-139.
+138.
 
 While modern composers may often get inspiration from past greats like Johann Sebastian Bach, the extent of their influences is broad. The music of Gabriela Montero, for example, can be said to ______ elements of both the classical European tradition and the social, political, and cultural landscape of her native Venezuela.
 
@@ -5141,7 +5126,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-140.
+139.
 
 The Hare dog of Canada predated European colonization of the Americas but later vanished due to interbreeding with other types of dogs. In contrast, the Xoloitzcuintli, whose origins in Mexico also predate colonization, has persisted. And DNA testing suggests that the Carolina dog of the rural Southeastern US descends partly from precolonial breeds, with European dog breeds ______ the bulk of its ancestry.
 
@@ -5156,7 +5141,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-141.
+140.
 
 Using tracking tools such as depth loggers, Nicole Esteban and team studied the near-surface swimming behavior of species as different from each other as the loggerhead turtle and the pygmy blue whale. Their study departs from most depth-tracking research, which historically has ______ the deepest and longest dives.
 
@@ -5171,7 +5156,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-142.
+141.
 
 Water flowing through a river’s hyporheic zone—i.e., the subsurface region where surface water mixes with groundwater—flows not only beneath but also ______ the channel. Indeed, by mapping aquatic organisms found in soil beyond a waterway’s banks, scientists have shown the extent of the hyporheic zone’s reach, which for a great river like the Congo can stretch up to 400 meters from the channel.
 
@@ -5186,7 +5171,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-143.
+142.
 
 Science fiction has long served as a ______ real-world technological advancements. Indeed, from Jules Verne’s 1865 novel From the Earth to the Moon inspiring developments in aerospace engineering to the television show Star Trek sparking the design of the ancestor of today’s smartphones, these narratives have spurred many actual innovations.
 
@@ -5201,7 +5186,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-144.
+143.
 
 The following text is from Alice Moore Dunbar-Nelson’s 1895 poem “In Memoriam.” The speaker describes sunshine coming into a cathedral.
 The light streams through the windows arched high,
@@ -5220,7 +5205,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-145.
+144.
 
 In Puerto Rico, some farmers and other business owners have invited agritourism as a means of ______ rural economies. Chocolate-loving tourists can now graft cacao varieties at Hacienda Jeanmarie Chocolat or attend a cacao festival at Hacienda Buena Vista—activity offerings that create jobs beyond traditional farming and bring in more tourism dollars to the local communities.
 
@@ -5235,7 +5220,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-146.
+145.
 
 Smart watches and other small electronic devices tend to contain batteries that can’t be easily ______ and swapped for new ones. Environmental policy researcher Jessika Richter warns that because the batteries can’t be taken out once they stop working, these devices have shortened life spans and quickly become waste.
 
@@ -5250,7 +5235,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-147.
+146.
 
 Drivers who strongly believe that the toll they must pay to use the Teodoro Moscoso Bridge, which spans the San José Lagoon in Puerto Rico, is currently too high are unlikely to be open to a proposal to increase the toll. Advocates for a higher toll are likely to have more success if they instead direct their arguments toward a more ______ segment of the population.
 
@@ -5265,7 +5250,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-148.
+147.
 
 A study by Augusta D. Gaspar and Joana Carneiro Pinto found that a bank’s corporate social responsibility (CSR) efforts, including environmental and social campaigns, improve its corporate image. When CSR was mentioned in bank marketing strategies, favorability scores assigned by study participants tended to ______ the scores assigned by participants when CSR wasn’t mentioned.
 
@@ -5280,7 +5265,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-149.
+148.
 
 Hawaii’s literature is often said to have ______ the traditional stories of the Native Hawaiian people. From its origin in those stories, Hawaii’s unique literary identity has been further developed and shaped by writers such as Anwei Skinsnes Law and Gary Pak.
 
@@ -5295,7 +5280,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-150.
+149.
 
 Fossil records have allowed us to identify species like the western bison, an animal found throughout the area from Alaska to Minnesota before it became extinct around 3000 BCE. Current figures for the number of extinct species from this period, however, are likely to be underestimates, as most extinct animals are thought to be ______: many scientists believe there are hundreds of species from this time that we have not discovered.
 
@@ -5310,7 +5295,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-151.
+150.
 
 The tendency to group authors together into distinct literary movements often encourages literary scholars to overlook subtleties in an author’s style. Those studying the works of Henry David Thoreau, for instance, may inadvertently ______ nuances in his work by focusing only on the most discernible ways in which his style corresponds to transcendentalism.
 
@@ -5325,7 +5310,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-152.
+151.
 
 A unique habitat at the interface of surface water and groundwater within river corridors, a river’s hyporheic zone (HZ) extends beyond its embankments: for a great river like the Brahmaputra, the HZ might reach up to 400 meters from the channel. Because of its inaccessibility, scientists use ______ to measure the HZ—for example, by mapping aquatic organisms found in soil beyond a waterway’s banks.
 
@@ -5340,7 +5325,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-153.
+152.
 
 “How do different surfaces affect the height a ball bounces?” One way to answer questions like this is to use the scientific method. This approach helps us ______ about topics like the height of a bouncing ball. First, we make a prediction. Then we collect and analyze data. Eventually, we can draw a conclusion based on the data we have gathered.
 
@@ -5355,7 +5340,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-154.
+153.
 
 Jeanne Baré, who was the first woman to circumnavigate the world, and Gertrude Ederle, who was the first woman to swim across the English Channel, are ensured lasting places in our historical memory. No matter what others may do in the future, nobody can ever ______ the standing of these women as the first to accomplish these feats.
 
@@ -5370,7 +5355,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-155.
+154.
 
 Tikal, the famed Maya city located in the lowlands of northern Guatemala, was likely ______ of achievements attained in the lesser-known polities of the Mirador Basin. As Morales-Aguilar et al. have shown, developments at those earlier Mirador sites (e.g., the ten astronomically aligned complexes at Nakbe) were a historical precondition for the sophistication exhibited by the architects of later cities.
 
@@ -5385,7 +5370,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-156.
+155.
 
 The success of Career Path in Turku, Finland—an installation prompting viewers to think about what they wanted to be as a child and what they dream about today—exemplifies how collaborative art initiatives can ______ their communities in multiple ways, including enhancing public spaces and addressing local issues.
 
@@ -5400,7 +5385,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-157.
+156.
 
 The following text is from Oscar Wilde’s 1893 play Lady Windermere’s Fan.
 
@@ -5417,7 +5402,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-158.
+157.
 
 In a 2020 experiment, Kai Ruggeri and his team presented participants from Norway, Belgium, and seventeen other countries with questions that were ______ those used in a groundbreaking 1979 study. By using the same questions that the earlier study did, Ruggeri and his team attempted to reproduce that study’s findings.
 
@@ -5432,7 +5417,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-159.
+158.
 
 Continental Divide Electric Cooperative and other member-owned rural electric cooperatives can be ______ the other main types of US electrical utilities by their chosen governance models. Although public power utilities are, like cooperatives, not-for-profit enterprises, they are owned and run by local governments; investor-owned utilities, meanwhile, are managed by private boards for the benefit of shareholders.
 
@@ -5447,7 +5432,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-160.
+159.
 
 People who are ______ about art in public settings will thoroughly enjoy strolling Chicago’s streets, where they can admire works ranging from Anish Kapoor’s sculpture Cloud Gate, found at Millennium Park, to street artist Cara Feeney’s mural Community Mural on West Ardmore Avenue.
 
@@ -5462,7 +5447,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-161.
+160.
 
 British colonies in North America instituted laws regulating textiles and accessories as well as the colors and design of clothing. While the laws exerted some influence on public-facing displays, compliance was often merely ______: historical evidence suggests that some restricted items were privately used and exchanged.
 
@@ -5477,7 +5462,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-162.
+161.
 
 Photographer Taiwo Aina (Yoruba) is able to reach a wider audience than she otherwise might thanks to the organization Indigenous Photograph, which ______ the work of Indigenous visual storytellers by maintaining an extensive global database of images by members of the organization.
 
@@ -5492,7 +5477,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-163.
+162.
 
 Novel chemical elements, such as seaborgium (Sg), are synthesized through reactions among existing chemical compounds. Guillermo Restrepo notes that while the orderly framework of the periodic table of the elements guides experimental chemists toward viable combinations of such compounds, unstructured exploration can be just as ______: valuable discoveries have been made by chance.
 
@@ -5507,7 +5492,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-164.
+163.
 
 Prose poetry, a form that combines the continuous text of prose with the condensed language and imagery of poetry—as exemplified in Claudia Rankine’s “Coherence in Consequence”—is characterized by significant ______ how poets balance these elements. While some prose poems prominently feature conventional poetic devices, such as figures of speech, others embrace a more prosaic aesthetic.
 
@@ -5522,7 +5507,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-165.
+164.
 
 In his experimental film Koyaanisqatsi (1982), Godfrey Reggio manipulates shots to accord with Philip Glass’s original score, variously applying slow-motion and time-lapse techniques to shots of commuters and rhythmically intercutting between the movement of water and the flow of automobile traffic, among other pairings, to create ______ images and music.
 
@@ -5537,7 +5522,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-166.
+165.
 
 The Apalachicola River delta in Florida is where the river flows into the Gulf of Mexico. As the river reaches the gulf, it forms smaller channels where sediments carried by the river are deposited and form many deltaic lobes, or wetland formations. The shape and size of the delta are ______ by the gulf’s tides, which shift sediments along the coast and reshape the deltaic lobes over time.
 
@@ -5552,7 +5537,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-167.
+166.
 
 Archaeologists have identified a plethora of beads fashioned from Tritia gibbosula shells in many Middle Stone Age (MSA) sites across western North Africa, including El Mnasra Cave, Morocco. In a 2021 paper, El Mehdi Sehasseh et al. attribute these artifacts’ ______ to the evolution and propagation of symbolic behavior (e.g., use of personal ornaments) in humans and the availability of T. gibbosula during the MSA.
 
@@ -5567,7 +5552,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: A “plethora” of beads found across “many” Middle Stone Age sites means the artifacts were widespread — “ubiquity” (being found everywhere) is the precise word. “Heterogeneity” is the strongest distractor, but it means diversity of types, whereas the text emphasizes how widely the beads occur, not how varied they are.
 
-168.
+167.
 
 Forward-thinking plumbing design is ______ the possibility that a building’s needs will change over time in unpredictable ways. This foresight manifests in oversized main lines, accessible junction points, and strategically placed valves that will allow future modifications without requiring walls and foundations to be extensively opened.
 
@@ -5582,7 +5567,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Design that foresees future needs ‘accommodates’ the possibility of change; substantiate/quantify/transcend do not fit.
 
-169.
+168.
 
 When building outdoor structures like decks or fences, carpenters must carefully ______ lumber options, selecting naturally rot-resistant woods like cedar or pressure-treated pine that can withstand moisture exposure, as conventional untreated wood would quickly deteriorate when subjected to rain, humidity, and ground contact.
 
@@ -5597,7 +5582,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Carpenters must carefully ‘evaluate’ lumber options before selecting rot-resistant woods.
 
-170.
+169.
 
 Though most hoaxes perpetrated as jokes by mischievous users of Wikipedia, an online encyclopedia that almost anyone can freely edit, have quickly been detected and removed, a few fictitious entries, such as those for the American new wave band Transformatix and the 19th-century German poet Emilia Dering, persisted on the site for many years before they were finally recognized as ______ and deleted.
 
@@ -5612,7 +5597,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Fictitious entries planted as jokes were finally recognized as ‘pranks’ and deleted.
 
-171.
+170.
 
 Whatever the general attitude toward William Greaves’s 1968 film Symbiopsychotaxiplasm: Take One and Spike Lee’s 1992 film Malcolm X when they were initially released, both films now tend to be regarded quite ______. In 2018, for example, critics for the New York Times praised the former as “a vital artifact of its time” and the latter as “electrifying.”
 
@@ -5627,7 +5612,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Critics praising the films as a ‘vital artifact’ and ‘electrifying’ shows they are now regarded favorably.
 
-172.
+171.
 
 Software that automatically detects suspicious behavior on computer networks has become so sensitive that much of the activity it detects is ______, which means that rather than replacing human experts, such software has increased the need for cybersecurity specialists to interpret the flagged activity and determine whether it is a cause for concern.
 
@@ -5642,7 +5627,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Flagged activity needs human experts to determine if it is cause for concern, so it is ‘ambiguous.’
 
-173.
+172.
 
 A variety of technologies make use of magnets incorporating rare earth elements, such as gadolinium. For technology manufacturers, dependence on rare earth elements is a significant ______: such elements are extracted at large scale in only a small number of locations, making any supply chain requiring them highly fragile.
 
@@ -5657,7 +5642,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Fragile supply chains from scarce extraction sites make rare-earth dependence a ‘vulnerability.’
 
-174.
+173.
 
 Despite the marked divergence of such ballads as “The House Carpenter” from their antecedents in Britain, the balladry of the Appalachian South long figured as a proxy for the music naturalized there in the colonial era. More recent scholarship offers a more ______ directly acknowledging Appalachian innovations to British ballads as well as the influence of spirituals sung in Black churches in the South.
 
@@ -5672,7 +5657,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Acknowledging Appalachian innovations revises the older ‘proxy’ view, so the new scholarship is a ‘corrective.’
 
-175.
+174.
 
 By eliminating middlemen, direct-to-consumer sales channels allow small farms to capture retail prices rather than accept lower wholesale rates. The pricing advantages that come with adopting this model, combined with the customer loyalty that comes from forging personal connections, can ______ the financial outlook for many small agricultural producers.
 
@@ -5687,7 +5672,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Pricing advantages plus customer loyalty can ‘transform’ the financial outlook of small farms.
 
-176.
+175.
 
 The presumptive functionality of khipu, the semiotic system of knotted cords once used by the Inka, to encode language (perhaps, like ancient Chinese script, in units of discrete words) now has an empirical basis: Manuel Medrano’s statistical data on Spanish translations of khipu content, as recited by Quechua-speaking scribes, ______ historical reports of khipu’s status as a linguistic record.
 
@@ -5702,7 +5687,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Medrano’s statistical data provide empirical support that ‘supplement’ (add to) the historical reports.
 
-177.
+176.
 
 The following text is adapted from Mark Twain’s 1876 novel The Adventures of Tom Sawyer. Aunt Polly is having dinner with Tom, her mischievous young nephew.
 
@@ -5719,7 +5704,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-178.
+177.
 
 The Niaux Cave paintings—paintings of animal figures found in what is now France and dating from 11,000–17,000 years ago—are sometimes said to be emotionally powerful despite their age, but in fact the paintings are ______ precisely because of their age. It is the link of shared humanity with the artists across so many centuries that makes the Niaux Cave paintings so meaningful.
 
@@ -5734,7 +5719,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-179.
+178.
 
 Many plants can produce and release jasmonic acid (JA), which repulses attacking insects, but there is a reason plants only do so _____: JA suppresses genes involved in leaf expansion and other developmental processes, so deploying it outside the context of an immediate threat is unlikely to yield a net advantage.
 
@@ -5749,7 +5734,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-180.
+179.
 
 In their study of European rollers, lesser grey shrikes, and 92 other passerine birds in Iran, researchers used mitochondrial sequences to validate established species boundaries. When a particular data point was ______, they sought corroboration with the bird’s nuclear DNA markers and morphological features to ensure the exception was an accurate finding.
 
@@ -5764,7 +5749,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-181.
+180.
 
 While higaki (cypress fence) and other traditional sashiko patterns are visually striking, the repeated stitches in this needlework technique also _____ textiles with resilience. Developed in the Edo period (1603–1868) in Japan to mend clothing and domestic textiles, sashiko uses tightly spaced rows of stitching to beautify and reinforce worn cloth.
 
@@ -5779,7 +5764,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-182.
+181.
 
 Hydrogen production via water electrolysis is an emerging industry whose water usage relative to that of other industrial sectors is negligible. The industry’s growth is thus unlikely to ______ water scarcity globally, but it could do so in South Korea: competition from other sectors for already scarce water resources in South Korea precludes its achievement of hydrogen self-sufficiency.
 
@@ -5794,7 +5779,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-183.
+182.
 
 Although it would be overstating the case to characterize the effects of oil shocks—such as the 37% rise in oil prices between November 1947 and January 1948—as merely ______, Gbadebo Oladosu et al. have shown that the effects of oil shocks on gross domestic product (GDP) can be fairly modest. In the United States, for instance, recent oil shocks exerted only a slightly negative effect on GDP.
 
@@ -5809,7 +5794,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-184.
+183.
 
 Accounts known as popular microhistories tell sweeping, century-spanning stories of ordinary objects like cotton and fish. _____ this approach with that of traditional microhistories, which undertake painstaking historical reconstructions of singular incidents, may seem unlikely, but both are guided by the idea that seemingly inconsequential subjects can reveal larger historical processes in surprising ways.
 
@@ -5824,7 +5809,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-185.
+184.
 
 When building outdoor structures like pergolas or gates, carpenters must carefully ______ lumber options, selecting naturally rot-resistant woods like redwood or pressure-treated spruce that can withstand moisture exposure, as conventional untreated wood would quickly deteriorate when subjected to rain, humidity, and ground contact.
 
@@ -5839,7 +5824,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-186.
+185.
 
 Although the cumulative weight of the goods in a cargo truck affects fuel efficiency, this effect—and the corresponding effect on the cost of a given trip to the trucking company—is relatively small. The large majority of a trip’s cost stems from the mere fact of the truck being on the road; accordingly, trucking firms are ______ to dispatch trucks that aren’t full.
 
@@ -5854,7 +5839,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-187.
+186.
 
 Sazanami (Ripples) is an important work of Nihonga, or classical Japanese painting. Unlike Asai Chū, who adopted traditional European methods such as painting with oil on canvas, Fukuda Heihachirō ______ traditional Japanese approaches. For instance, Fukuda produced Sazanami by applying color and platinum to a silk surface.
 
@@ -5869,7 +5854,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-188.
+187.
 
 Though research indicating that plants may preferentially absorb copper and other essential elements (i.e., those necessary for plant growth) from soil over nonessential ones seems to suggest that copper-contaminated soil may be especially ______ to decontamination by plants, Milena Mohri and team found that plants tended to accumulate the nonessential element cadmium at higher rates than copper; the presence of cadmium in such soils should thus be assessed before pursuing plant-based copper decontamination.
 
@@ -5884,7 +5869,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-189.
+188.
 
 For decades, automotive technicians focused almost exclusively on mechanical systems. However, the rapid adoption of electric vehicles has ______ this approach, as technicians must now master high-voltage safety protocols, battery management systems, and specialized diagnostic procedures that were entirely unnecessary in the era of internal combustion engines.
 
@@ -5899,7 +5884,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-190.
+189.
 
 Although it would be overstating the case to characterize the effects of oil shocks—such as the 57% rise in oil prices from May 1979 to January 1980—as merely ______, Gbadebo Oladosu et al. have shown that the effects of oil shocks on gross domestic product (GDP) can be fairly modest. In India, for instance, recent oil shocks exerted only a slightly negative effect on GDP.
 
@@ -5914,7 +5899,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-191.
+190.
 
 Forward-thinking electrical design ______ the possibility that a building’s needs will change over time in unpredictable ways. This foresight manifests in oversized conduits, accessible pull boxes, and strategically placed panels that will allow future modifications without requiring walls and ceilings to be extensively opened.
 
@@ -5929,7 +5914,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-192.
+191.
 
 The durability of commercial refrigeration units depends significantly on installers properly ______ refrigerant lines during setup. If non-condensable gases, moisture, and microscopic debris aren’t purged from the lines, vital components can be damaged during use, leading to total system failure.
 
@@ -5944,7 +5929,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-193.
+192.
 
 Blue holes, such as Dean’s Blue Hole and the Tar Side Blue Hole, are deep sinkholes that form underwater. Because the dark blue appearance of their waters means these pits can be easily ______ shallow areas around them, where the water looks light blue, many blue holes have been discovered by people doing recreational activities like boating.
 
@@ -5959,7 +5944,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-194.
+193.
 
 The success of the 606 Trail in Chicago, Illinois—an elevated park and trail showcasing various community public art projects—exemplifies how collaborative art initiatives can ____ their communities in multiple ways, including enhancing public spaces and revitalizing neighborhoods.
 
@@ -5974,7 +5959,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-195.
+194.
 
 Commercial truck drivers sometimes transport temperature-sensitive goods like fresh produce through a variety of external conditions that can affect temperatures inside cargo areas, ____ the use of specialized equipment to continuously and automatically monitor and adjust refrigeration settings to prevent the goods from spoiling.
 
@@ -5989,7 +5974,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-196.
+195.
 
 Maintaining thorough system documentation may seem like a poor use of cybersecurity specialists’ time. After all, aren’t there vulnerabilities to fix and threats to defeat? In the absence of ____ documentation, however, teams facing a security incident can waste critical time figuring out system configurations instead of remedying the situation.
 
@@ -6004,7 +5989,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-197.
+196.
 
 Environmental regulations now require HVAC (heating, ventilation, and air conditioning) technicians to ____ R-22 refrigerant from existing cooling systems rather than venting it during repairs; this careful collection process prevents the ozone-depleting substance from causing atmospheric damage and allows for proper disposal or reclamation later.
 
@@ -6019,7 +6004,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-198.
+197.
 
 Electricians confronting century-old wiring often find themselves playing detective, tracing circuits that were modified numerous times by different hands, each addressing—with varying levels of sophistication—immediate needs with little effort to maintain overall organization. What appears to be a simple fixture replacement can reveal a network that is truly ____.
 
@@ -8149,21 +8134,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 140.
 
-Difficulties of documenting nocturnal pollinator visits and a general focus on diurnal invertebrate pollinators, such as Volucella bombylans, have resulted in _____ of information on nocturnal moth pollination of plants such as Rubus fruticosus L. aggregate, but Max Anderson et al. have addressed this by utilizing infrared technology.
-
-Which choice completes the text with the most logical and precise word or phrase?
-A. an abatement
-B. an aggregation
-C. a dearth
-D. a dissonance
-Answer: C
-Domain: Craft and Structure
-Skill: Words in Context
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-141.
-
 In some of his sculptures, Allan Houser uses abstract geometric shapes to depict his subjects rather than portraying them in realistic detail. For instance, his 1989 work Embrace is highly abstract and therefore differs strikingly from some of his other pieces in which the viewer can easily _____ familiar objects.
 
 Which choice completes the text with the most logical and precise word or phrase?
@@ -8177,7 +8147,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-142.
+141.
 
 Agglomeration economies arise when multiple firms in related industries _____ an area, as with knitted fabrics manufacturers and knitted clothing manufacturers in Derby, UK. Economists have assumed that companies cluster for the same reasons, but Giulia Faggio et al. found that factors driving agglomeration in some cases are only weakly correlated with agglomeration in others.
 
@@ -8192,7 +8162,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-143.
+142.
 
 The familial structure of the black swan (Cygnus atratus) shows tremendous _____; breeding pairs with demonstrated success in rearing cygnets (young swans) have been observed to foster those of less successful pairs, and while rearing by female-male pairs is most common, male-male pairs sometimes rear cygnets too, achieving a significantly higher rate of survival to adulthood than female-male pairs.
 
@@ -8207,7 +8177,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-144.
+143.
 
 During the 2007–2010 financial crisis, the United States furnished billions of dollars to selected countries’ central banks via mechanisms called swap lines. Aditi Sahasrabuddhe found that countries’ policy environments seem to have been _____ swap-line decisions: the probability that banks could be granted swap lines was 0.20 in countries open to foreign-capital inflows and 0.03 in countries with policies restricting such inflows.
 
@@ -8222,7 +8192,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-145.
+144.
 
 Literary scholars often encourage those studying authors and their literary movements to understand how certain qualities of an author’s writings were perceived by his or her immediate audience. While most would not consider the works of Miguel de Unamuno to be especially controversial today, one should consider whether there are aspects of his work that may have been seen as _____ to some readers of his time.
 
@@ -8237,7 +8207,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-146.
+145.
 
 Because cyanobacteria and other microphytobenthos (MPB)—microscopic organisms inhabiting tidal flats—are consumed by mussels as well as by certain shorebirds and fish, MPB are ______ estuary ecosystems. Decreased MPB abundance, which may be caused by environmental stressors, thus has a direct, negative impact on coastal food webs.
 
@@ -8252,7 +8222,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-147.
+146.
 
 Though the thermoregulation mechanisms of fungi, such as Amanita brunnescens, have received little formal study, anecdotal evidence has suggested that fungal surface temperatures tend to be cooler than ambient temperatures. Experimental findings by Radamés Cordero et al. now _____ this idea: colonies of various fungi maintained temperatures below those at which they were incubated in a lab.
 
@@ -8267,7 +8237,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-148.
+147.
 
 Today’s theater stages are frequently filled with props and scenery to immerse the audience in a play’s world. Because theatergoers have grown used to carefully designed sets, plays with few visual elements can surprise audiences. But simple, unadorned stages were likely _____ audiences in the very distant past; highly decorated and detailed sets were not common until the 1600s.
 
@@ -8282,7 +8252,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-149.
+148.
 
 Lucian of Samosata (modern-day Turkey) was a second-century satirist who mostly published critiques of philosophers of the time. His work True History, however, is ______: featuring tropes that are hallmarks of present-day science fiction (e.g., space travel, interplanetary conflict), it is regarded by some scholars as the earliest known work in the genre.
 
@@ -8297,7 +8267,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-150.
+149.
 
 The social structure of medieval Bremen was heavily influenced by hierarchical institutions (e.g., kinship groups) within the settlement, a condition that some researchers suggest potentially _____ not just social but also economic fluidity—and by extension, urban growth—by constraining the range of contacts available to individuals in the settlement.
 
@@ -8312,7 +8282,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-151.
+150.
 
 Some pieces of music might have many meanings—the compositions of Marion Bauer can _____ as many different interpretations as there are people to listen to them—and so as long as a listener’s interpretation isn’t willfully absurd or the result of inattention, it is difficult to justify the claim that the listener has misunderstood the piece.
 
@@ -8327,7 +8297,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-152.
+151.
 
 Run by researchers in multiple countries, the Study on Global Ageing and Adult Health (SAGE) is an examination of aging that has attempted to track approximately 66,000 people for several years. Long-running studies like this need a lot of participants not merely for statistical robustness but also because of _____: over such a length of time, a substantial number of participants will withdraw or fall out of contact with the researchers.
 
@@ -8342,7 +8312,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-153.
+152.
 
 Traditionally, certain features of mosque architecture are nearly ______, such as the mihrab (or niche), which almost all mosques include. But mosques can also be built to reflect a multitude of different architectural styles, as in the case of the Great Mosque of Central Java, which includes elements from the Javanese and Greek revival styles.
 
@@ -8357,7 +8327,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-154.
+153.
 
 _____ traditional descriptions of pollination syndromes (suites of floral traits, such as nectar composition and symmetry, hypothesized to have independently evolved as a result of selection pressure exerted by pollinators) and recent empirical observations of floral-trait combinations have led some ecologists to express reservations about the utility of those descriptions.
 
@@ -8372,7 +8342,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-155.
+154.
 
 Studying menus from nineteenth-century restaurants, old coupons clipped out of newspapers, and posters promoting concerts by long-forgotten musicians may seem like a frivolous pursuit, but ephemeral objects like these are useful as evidence of cultural change: they can _____ shifts in norms, values, and concerns that traditional objects of historical inquiry may not.
 
@@ -8387,7 +8357,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-156.
+155.
 
 Some ethicists challenge the concept of personal character, claiming that if it were meaningful, situational factors could not, as they clearly can, induce behavior contrary to that character. As Rachana Kamtekar observes, this argument is difficult to reconcile with our lay conception of character: we expect a person of helpful character to be frequently helpful, not _____ helpful.
 
@@ -8402,7 +8372,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-157.
+156.
 
 The people inhabiting the Ice Age sites now known as Shuidonggou 2 and Potočka Cave likely began wearing clothing as a defense against the cold, but Ian Gilligan et al. argue that as clothing became ______, its purpose shifted from the purely practical. Once wearing clothing turned into a widespread, familiar practice, differences in clothes could take on social and cultural significance.
 
@@ -8417,7 +8387,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-158.
+157.
 
 The Egyptian plover—a bird native to Africa—has a symbiotic relationship with the Nile crocodile. While a crocodile rests on land with its mouth open for extended periods of time, the plover eats the food that is stuck in the crocodile’s teeth. This _____ relationship provides a nutritious meal for the bird and removes potentially dangerous bacteria from the crocodile’s mouth.
 
@@ -8432,7 +8402,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-159.
+158.
 
 Until 1917, there was no formal measure in the United States Senate that could be _____ to end a debate that had been excessively prolonged as a tactic to block voting on a matter. In that year, a procedure was created to allow a majority of senators to curtail deliberation and force a vote.
 
@@ -8447,7 +8417,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-160.
+159.
 
 Because blue holes (such as the Lost Blue Hole in the Bahamas) and cenotes (such as Cenote Dos Ojos in Mexico) differ in their size, water composition, and type of location, they are not usually viewed as being _____ but both are water-filled sinkholes typically produced by the natural dissolution and collapse of rocks.
 
@@ -8462,7 +8432,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-161.
+160.
 
 The discoveries of natural satellites by Scott S. Sheppard’s team of astronomers have been ______: Carpo, which the group of researchers found orbiting Jupiter in 2003, is just one of over one hundred that they have spotted, while many astronomers have been happy to discover only one or two.
 
@@ -8477,7 +8447,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-162.
+161.
 
 The following text is adapted from Anton Chekhov’s 1904 play The Cherry Orchard (translated by Julius West in 1916).
 
@@ -8494,7 +8464,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-163.
+162.
 
 The following text is adapted from John Matheus’s 1926 short story, “Mr. Bradford Teaches Sunday School.” Mr. Bradford is driving through the countryside in Florida.
 
@@ -8511,7 +8481,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-164.
+163.
 
 The following text is adapted from Kenneth Grahame’s 1908 novel The Wind in the Willows.
 
@@ -8528,7 +8498,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-165.
+164.
 
 The following text is from Lilliam Rivera’s 2020 novel Never Look Back.
 
@@ -8545,7 +8515,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-166.
+165.
 
 The following text is from Virginia Woolf’s 1919 novel Night and Day.
 
@@ -8562,7 +8532,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-167.
+166.
 
 The following text is from Mark Oshiro’s 2018 novel Anger Is a Gift.
 
@@ -8579,7 +8549,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-168.
+167.
 
 The following text is adapted from John Matheus’s 1925 short story “Fog.” The fog extended its tentacles over city and river, gradually obliterating traces of familiar landscapes.
 
@@ -8596,7 +8566,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-169.
+168.
 
 The following text is adapted from Mary Seacole’s 1857 autobiography Wonderful Adventures of Mrs. Seacole in Many Lands.
 
@@ -8613,7 +8583,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-170.
+169.
 
 The following text is adapted from John Matheus’s 1925 short story “Fog.” A train has stopped at a station, where heavy fog has set in.
 
@@ -8630,7 +8600,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-171.
+170.
 
 The following text is from Meredith Nicholson’s 1910 short story “The Girl with the Red Feather.”
 
@@ -8647,7 +8617,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-172.
+171.
 
 The following text is from Jhumpa Lahiri’s 2003 novel The Namesake.
 
@@ -8664,7 +8634,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-173.
+172.
 
 The following text is from Alice Wong’s 2022 memoir Year of the Tiger: An Activist’s Life.
 
@@ -8681,7 +8651,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-174.
+173.
 
 Studying wrappers from discontinued candies, cover images from out-of-print magazines, and posters promoting concerts by long-forgotten musicians may seem like a frivolous pursuit, but ephemeral objects like these are useful as ________ cultural change, revealing shifts in norms, values, and concerns that traditional objects of historical inquiry may not.
 
@@ -8696,7 +8666,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: The objects "reveal shifts in norms, values, and concerns" — they are visible expressions, or manifestations, of cultural change. B ("conjectures about") is the strongest distractor, but conjectures are guesses; these objects embody and reveal change directly, making "manifestations" the precise fit.
 
-175.
+174.
 
 Though Vasily Grossman’s novel Stalingrad is not as beloved as his later work Everything Flows, some critics commend it despite its mangling by Soviet censors: Luke Harding in The Guardian called it “one of the great novels of the twentieth century.” Several draft versions have been ______, and translators consulted those drafts when working on what they hoped would be a definitive English edition.
 
@@ -8711,7 +8681,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-176.
+175.
 
 The House on Mango Street is an English-language novella by Sandra Cisneros that often includes Spanish words and phrases. In So Far from God, Ana Castillo frequently ______ Spanish text as well. But readers who are unfamiliar with Spanish can easily read both works since the meaning of the Spanish text can be inferred from the surrounding English text.
 
@@ -8726,7 +8696,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-177.
+176.
 
 The following text is adapted from Jhumpa Lahiri’s 2003 novel The Namesake. Gogol is an elementary school student in Massachusetts.
 
@@ -8743,7 +8713,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-178.
+177.
 
 Fossils of ancient arthropods preserved in volcanic ash in Morocco have ______ similarities between ancient arthropods and modern ones, such as spiders. Detailed 3D images of the fossils allowed scientists to see features that look like features found in arthropod species living today.
 
@@ -8758,7 +8728,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-179.
+178.
 
 Evaluating the utility of using measurements of chlorophyll a (chl a)—a pigment present in cyanobacteria, dinoflagellates, and other phytoplankton—as ______ phytoplankton biomass, Claire H. Davies et al. concluded that although relative proportions of chl a are affected by factors such as nitrogen status, chl a remains an adequate proxy for phytoplankton biomass.
 
@@ -8773,7 +8743,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-180.
+179.
 
 Blue holes, such as the Great Blue Hole and Watling’s Blue Hole, are deep sinkholes that form underwater. Because the dark blue appearance of their waters means these pits can be easily ______ shallow areas around them, where the water looks light blue, many blue holes have been discovered by people doing recreational activities like boating.
 
@@ -8788,7 +8758,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-181.
+180.
 
 Tabby Cat is an important work of Nihonga, or classical Japanese painting. Unlike Saeki Yūzō, who adopted traditional European methods such as painting with oil on canvas, Takeuchi Seihō ______ traditional Japanese approaches. For instance, Takeuchi produced Tabby Cat by applying color pigments to a silk surface.
 
@@ -8803,7 +8773,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-182.
+181.
 
 The longevity of heating and cooling systems depends significantly on technicians properly ______ refrigerant lines during installation. If non-condensable gases, moisture, and microscopic debris aren’t purged from the lines, vital components can be damaged during use, leading to total system failure.
 
@@ -8818,7 +8788,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-183.
+182.
 
 Long dismissed by earlier art historians as derivative copies of metropolitan styles, the stone sculptures crafted in provincial Roman Gaul are now understood to possess a ______ aesthetic, combining Mediterranean carving techniques with indigenous Celtic motifs to create a distinctly regional visual idiom.
 
@@ -8833,7 +8803,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-184.
+183.
 
 Linguists studying the endangered Kusunda language of western Nepal noted that while its phonemic repertoire shares several phonetic features with surrounding Sino-Tibetan tongues, Kusunda’s core lexicon and grammatical structure are entirely ______: the language possesses no demonstrable genealogical relationship to any other known language family.
 
@@ -8848,7 +8818,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-185.
+184.
 
 Although laboratory assays demonstrated that the newly synthesized peptide compound could rapidly destroy bacterial cell membranes in vitro, clinical microbiologists cautioned that the molecule’s high cytotoxicity against mammalian kidney cells would likely ______ its therapeutic utility in human patients.
 
@@ -8863,7 +8833,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-186.
+185.
 
 A superficial survey of the architecture of the Mughal emperor Akbar’s palace complex at Fatehpur Sikri might suggest a haphazard assembly of disparate regional structures, but closer spatial analysis reveals a remarkably ______ layout, deliberately aligning sandstone pavilions along precise cardinal axes to signify royal authority and balance.
 
@@ -8878,7 +8848,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-187.
+186.
 
 Historian Linda Gordon explains that early twentieth-century social reformer Florence Kelley did not merely critique unsafe industrial labor conditions in abstract terms; rather, Kelley compiled ______ statistical records detailing exact factory temperatures, injury rates, and working hours to force state legislators to enact binding safety regulations.
 
@@ -8893,7 +8863,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-188.
+187.
 
 While the archival findings of historian Evelyn Vance were initially celebrated for their apparent thoroughness, subsequent historiographical analysis revealed that her evidentiary framework was entirely ______: Vance had selectively incorporated only those administrative correspondences that corroborated her thesis while systematically omitting dozens of contradictory municipal reports.
 
@@ -8908,7 +8878,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-189.
+188.
 
 The philosophical treatises of the fourth-century logician were long considered hopelessly ______, dense with self-referential neologisms and obscure dialectical detours that resisted standard methods of exegesis. Recent scholarship, however, has demonstrated that these stylistic eccentricities were deliberate mnemonic devices designed for initiated students.
 
@@ -8923,7 +8893,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-190.
+189.
 
 Biochemists developing synthetic enzymes must overcome the phenomenon of catalytic promiscuity; an artificial catalyst that binds indiscriminately to non-target substrates will inevitably ______ the precise molecular pathways necessary for metabolic equilibrium.
 
@@ -8938,7 +8908,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-191.
+190.
 
 In her critical assessment of late-nineteenth-century realist fiction, scholar Mireille Haddon argues that authors of the period did not view photographic verisimilitude as an end in itself; rather, they regarded the exhaustive enumeration of domestic objects as a ______ tool intended to reveal the invisible socio-economic pressures governing everyday domestic life.
 
@@ -8953,7 +8923,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-192.
+191.
 
 The plaice is an ectothermic (cold-blooded) fish, whereas the Pacific bluefin tuna is a regional endotherm; unlike that of ectotherms, its body temperature remains above the ambient water temperature. The basking shark had been classified as a full ectotherm, but researchers Haley R. Dolton et al. found that its body temperature remains 1.0 to 1.5°C above ambient, which is ______ that classification. This discovery has prompted a reevaluation of thermal strategies among large marine predators.
 
@@ -8968,7 +8938,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-193.
+192.
 
 Despite the marked divergence of such ballads as “The House Carpenter” from their antecedents in Britain, the balladry of the Appalachian South long figured as a proxy for the music naturalized there in the colonial era. More recent scholarship offers a ______ directly acknowledging Appalachian innovations to British ballads as well as the influence of spirituals sung in Black churches in the South. This newer perspective has reshaped understanding of cultural exchange in the region.
 
@@ -8983,7 +8953,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-194.
+193.
 
 The presumptive functionality of khipu, the semiotic system of knotted cords once used by Indigenous Andean peoples, to encode language (perhaps, like Anatolian hieroglyphs, in units of discrete words) now has an empirical basis. Manuel Medrano’s statistical data on Spanish translations of khipu content, as recited by Aymara-speaking scribes, ______ historical reports of khipu’s status as a linguistic record. This new evidence strengthens the case that khipu functioned as more than a simple accounting device.
 
@@ -8998,7 +8968,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-195.
+194.
 
 Novel chemical compounds can be synthesized through reactions among existing chemical substances. Guillermo Restrepo notes that while the orderly framework of the periodic table of the elements guides experimental chemists toward viable combinations of such compounds, unstructured exploration can be just as ______: valuable discoveries have been made by chance. Researchers therefore continue to balance systematic approaches with more open-ended experimentation.
 
@@ -9013,7 +8983,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-196.
+195.
 
 Along with traditional Japanese forms of woodwork and weaving, sashiko embroidery was revived during the mingei (folk art) movement of the twentieth century. Sashiko’s functional origins as a mending technique and its use of motifs inspired by everyday life, such as tsuru (crane), reflect the principle that folk art should ______ its form and themes from the lives of its creators.
 
@@ -9028,7 +8998,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-197.
+196.
 
 In the field of supply chain management, the spread of automation technologies has ______ the redistribution of human labor. Offloading some repetitive and simple tasks to machines has enabled workers to shift their time and energy toward more nuanced and sophisticated tasks that require human expertise.
 
@@ -9043,7 +9013,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-198.
+197.
 
 While some people believe they can reduce monthly air-conditioning costs simply by closing air registers in vacant rooms, this practice can actually reduce the ______ climate-control systems by creating internal pressure imbalances that restrict airflow across critical components and force motors to work harder.
 
@@ -12353,21 +12323,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 29.
 
-The inventories of consonant sounds among the Polynesian languages of the Pacific tend toward the _______: Sikaiana in the south Pacific has a total of nine consonants, and ʻŌlelo Hawaiʻi, the language of Native Hawaiian people, has one fewer, while the global median per language is over twenty-two.
-
-Which choice completes the text with the most logical and precise word or phrase?
-A. minimal
-B. static
-C. replicable
-D. melodic
-Answer: A
-Domain: Craft and Structure
-Skill: Words in Context
-Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-30.
-
 As the _______ the Danube River and the Black Sea, the Danube River deltaic system is a dynamic habitat, continuously shaped and reshaped by the exchange of fresh water, sediments, nutrients, and minerals where the river mixes with the sea.
 
 Which choice completes the text with the most logical and precise word or phrase?
@@ -12381,7 +12336,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-31.
+30.
 
 Some pieces of music might have many _______—the compositions of Harriet Ware can potentially be explained in as many ways as there are people to listen to them—and so as long as a listener’s reasoning isn’t absurd or the result of inattention, it is difficult to justify the claim that the listener has misunderstood the piece.
 
@@ -12396,7 +12351,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-32.
+31.
 
 The Mexican Revolution (1910–1920) was followed by a period of flourishing literary production, with writers such as Laura Esquivel contributing to the _______ of poetry, fiction, essays, and more. Unfortunately, this flood of interesting writing has diverted scholarly attention from the equally fascinating work of nineteenth-century figures like Antonio Menéndez de la Peña.
 
@@ -12411,7 +12366,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-33.
+32.
 
 One challenge of generating electricity from ocean waves is that wave power isn’t _______: it varies in unpredictable ways that pose technological and planning problems for electricity generation.
 
@@ -12426,7 +12381,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-34.
+33.
 
 Domesticated thousands of years ago in South America, the potato deviates structurally from the wild plant it is descended from. Summer squash differs even more from its own ancestor, which had a hard rind and bitter flesh. Indigenous people in eastern North America selectively bred the crop until it _______ the soft rind and mild-tasting flesh that now characterize it.
 
@@ -12441,7 +12396,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-35.
+34.
 
 Maryam Hosseini and colleagues trained a computer program to identify sidewalks in aerial images of Boston and used it on images of Washington, DC. Its performance on the images of Washington, DC, was _______ that on images of Boston; the accuracy was nearly the same for both, and the program could consistently distinguish whether the sidewalks were made of cobblestone or brick.
 
@@ -12456,7 +12411,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-36.
+35.
 
 British painter Peter Edwards has a _______ painting portraits of notable figures from a variety of different fields. These characteristic works include his esteemed portraits of writer Maud Sulter and casting director Ruth Lambert.
 
@@ -12471,7 +12426,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-37.
+36.
 
 Monica Lopes-Ferreira and others at Brazil’s Butantan Institute are studying the freshwater stingray species Potamotrygon rex to determine whether biological characteristics such as the rays’ age and sex have _______ effect on the toxicity of their venom—that is, to see if differences in these traits are associated with considerable variations in venom potency.
 
@@ -12486,7 +12441,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-38.
+37.
 
 The following text is adapted from the 1895 poem “The Song My Paddle Sings” by Emily Pauline Johnson (Tekahionwake).
 West wind blow from your prairie nest,
@@ -12505,7 +12460,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-39.
+38.
 
 Domesticated thousands of years ago in South America, the papaya deviates structurally from the wild plant it is descended from. Maize (corn), another domesticated crop from the Americas, doesn’t closely resemble any wild plant, and genetic research only recently _______ its ancestor to be teosinte grass.
 
@@ -12520,7 +12475,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
+39.
 
 Summer Evening is an important work of Nihonga, or classical Japanese painting. Unlike Saeki Yūzō, who adopted traditional European methods such as painting with oil on canvas, Hashimoto Kansetsu _______ traditional Japanese approaches. For instance, Hashimoto produced Summer Evening by applying ink and light color to a silk scroll.
 
@@ -12535,7 +12490,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
+40.
 
 The following text is from Jacqueline Woodson’s 2018 novel Harbor Me.
 
@@ -12552,7 +12507,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-42.
+41.
 
 Firms in related industries often cluster in an area, as is the case in Blackburn, UK, where many knitted clothing manufacturers as well as footwear manufacturers are located. Some economists assume that the reasons for this are _______ across sectors, but as Giulia Faggio and colleagues show, certain factors influence some industry groupings more strongly than others.
 
@@ -12567,7 +12522,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+42.
 
 Many readers both young and old enjoyed and _______ Meg Medina’s book Merci Suárez Changes Gears, so it was not a surprise when the Association for Library Service to Children awarded it the Newbery Medal in 2019.
 
@@ -12582,7 +12537,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+43.
 
 At a conference for aspiring children’s book authors, Candy Dawson Boyd, author of such lauded works as Circle of Gold, was the subject of a presentation that was intended specifically to foster _______ the techniques of successful authors so that attendees could use that understanding to improve their own work.
 
@@ -12597,7 +12552,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+44.
 
 Software engineers often encourage users to create passwords that are fairly complicated and therefore difficult to guess. Nonetheless, research has shown that the more _______ approach to password selection seems to favor convenience over security: for example, the sixth most commonly used password in 2012 was the easily remembered “monkey.”
 
@@ -12612,7 +12567,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+45.
 
 Noting the correspondence of Leonardo da Vinci’s Mona Lisa to his self-portrait in red chalk, artist Lillian Schwartz argued that the Mona Lisa is, in a sense, a self-portrait, too—by mapping his own features onto those of its ostensible subject, Lisa del Giocondo, Leonardo depicted himself as a woman. Indeed, by subjecting both works to digital analysis, Schwartz _______ the two faces’ structural resemblance.
 
@@ -12627,7 +12582,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+46.
 
 The _______ Stacey Lee’s book Outrun the Moon has been very positive. Many reviewers have praised the book, and it won the Asian Pacific American Award for Literature.
 
@@ -12642,7 +12597,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+47.
 
 Some pieces of music might have an infinite number of possible meanings—the compositions of Phyllis Fergus might be understood in as many ways as there are people to listen to them—and so as long as the evidence a listener uses to support an interpretation is _______, it is difficult to sustain the claim that the interpretation is incorrect.
 
@@ -12657,7 +12612,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+48.
 
 Spanish words and phrases often appear in Sandra Cisneros’s short story “Eyes of Zapata.” Their meaning is implied by the surrounding English-language text. Ana Castillo’s approach to Spanish words and phrases in So Far from God is _______ Cisneros’s approach. Therefore, readers who aren’t familiar with Spanish can easily read both works.
 
@@ -12672,7 +12627,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+49.
 
 The Yupno people of the remote Finisterre Range of Papua New Guinea do not measure age and have no artificial means (e.g., clocks) of tracking time, but this does not imply that the Yupno are _______ time. As Rafael Núñez and colleagues have recently shown, the Yupno language contains many temporal expressions, such as usa-don sonda, which translates to “next week.”
 
@@ -12687,7 +12642,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+50.
 
 Text corpora such as the International Corpus of English are enormous collections of electronically stored texts that can be used for empirical testing of hypotheses regarding the frequency of typical word usage. If one has a _______ that the word “last” has a high incidence in English, for example, an analysis of a corpus can support that hypothesis by showing that “last” is the fourth most commonly used adjective.
 
@@ -12702,7 +12657,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+51.
 
 Literary production in the period after the Mexican Revolution (which lasted from 1910–1920) was _______, with writers like Octavio Paz contributing to the outpouring of poetry, fiction, essays, and more. Unfortunately, this flood of interesting writing can divert scholarly attention from the fascinating work of nineteenth-century figures like Guillermo Prieto.
 
@@ -12717,7 +12672,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+52.
 
 Philosopher Ingrid Robeyns argues for the principle of limitarianism—that there should be a limit on the wealth a person possesses. Critics of limitarianism respond that it is _______ since it would require cooperation between governments in economic policy, a goal that is likely unachievable.
 
@@ -12732,7 +12687,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+53.
 
 The National Heritage Fellowship was created to _______ exceptional folk and traditional artists in the United States. One artist who received the fellowship, the Native Hawaiian singer and ukulele player Genoa Keawe, was chosen for her lifetime contributions to the arts.
 
@@ -12747,7 +12702,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
+54.
 
 A number of recording artists _______ Indigenous music with other musical styles. For example, Choctaw singer-songwriter Samantha Crain incorporated elements of Choctaw hymns into folk-pop on her single “When We Remain,” and Swinomish/Iñupiaq musician Black Belt Eagle Scout combined powwow-style melodies with rock on her album At the Party with My Brown Friends.
 
@@ -12762,7 +12717,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-56.
+55.
 
 Any effort to raise the toll that drivers must pay to use the Lewiston-Queenston Bridge, which spans the Niagara River to connect New York State and Ontario, Canada, should explain why a higher toll is necessary; no amount of justification, however, is likely to persuade some drivers who believe the current toll is _______.
 
@@ -12777,7 +12732,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+56.
 
 The minor planet 1061 Paeonia was named after the plant genus that includes peonies. But most minor planets are given only an identification number, largely due to there being over 500,000 such bodies known at present. So while the task of finding a unique name for each minor planet was _______ when few had been discovered, so many minor planets have since been discovered that the task has become nearly impossible.
 
@@ -12792,7 +12747,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+57.
 
 Many ancient sculptures of people’s heads are missing their noses. This is because the nose is the most _______ part of a sculpture of a person’s head. It is delicate and sticks out from the rest of the sculpture, making it especially easy to break.
 
@@ -12807,7 +12762,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+58.
 
 Tabby Cat is an important work of Nihonga, or classical Japanese painting. Unlike Asai Chū, who adopted traditional European methods such as painting with oil on canvas, Takeuchi Seihō _______ traditional Japanese approaches. For instance, Takeuchi produced Tabby Cat by applying color pigments to a silk surface.
 
@@ -12822,7 +12777,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+59.
 
 Scholars long thought that the initial spread of silk beyond China occurred in the second century CE, but this view has been _______ by new archaeological evidence from South Asia that reveals that the people of the Indus Civilization made use of silk at least 1,000 years earlier.
 
@@ -12837,7 +12792,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+60.
 
 It is tempting to treat the clustering of textile manufacturing firms in Manchester, UK, as representative of industrial agglomeration generally, but Giulia Faggio et al. caution against _______ this one example: the potential for knowledge spillovers, a dominant driver of collocation in this industry, was largely absent from the leather clothing manufacturing industry.
 
@@ -12852,7 +12807,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+61.
 
 One way to _______ the importance of a scholar’s research is to track how often other scholars refer to that research. For example, Harvard University economist Claudia Goldin, who studies gender and economics, is among the world’s most frequently cited researchers in her field, indicating that her work has been quite significant.
 
@@ -12867,7 +12822,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+62.
 
 The National Heritage Fellowship was created to honor exceptional folk and traditional artists in the United States for their _______. The jazz violinist and guitarist Claude “Fiddler” Williams was chosen for the fellowship because he has contributed so much to the arts.
 
@@ -12882,7 +12837,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
+63.
 
 A speaker at a recent children’s book publishing conference noted that, while many illustrators do excellent work, in her mind, no one has ever _______ Kathleen Atkins Wilson’s work as the illustrator of The Origin of Life on Earth: An African Creation Myth: there is no better example of the form, according to the speaker.
 
@@ -12897,7 +12852,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
+64.
 
 Whether the reign of a French monarch such as Louis VI or Louis Philippe I was considered historically significant or, conversely, relatively _______, its trajectory was shaped by questions of legitimacy and therefore cannot be understood without a corollary understanding of the factors that allowed the monarch to assert a claim to the throne successfully.
 
@@ -12912,7 +12867,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
+65.
 
 The National Heritage Fellowship was created to honor exceptional folk and traditional artists in the United States. In 2013, the fellowship was given to the Pyramid Lake Paiute storyteller Ralph Burns. Burns was _______ to receive it because of his lifetime contributions to the arts.
 
@@ -12927,7 +12882,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-67.
+66.
 
 The following text is from Jacqueline Woodson’s 2018 novel Harbor Me. In the novel, the narrator and Esteban are classmates.
 
@@ -12944,7 +12899,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-68.
+67.
 
 The following text is from Jorge Luis Borges’s 1971 short story The Congress, translated by Andrew Hurley.
 
@@ -12961,7 +12916,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-69.
+68.
 
 Ronyoung Kim creatively captures the Korean American immigrant experience in her novel Clay Walls by writing about a family from three _______ perspectives. The first section of the novel is from the mother Haesu’s perspective, the second is from the father Chun’s perspective, and the last is from the daughter Faye’s perspective.
 
@@ -12976,7 +12931,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-70.
+69.
 
 Text corpora such as the Bank of English are enormous collections of electronically stored texts that can be used for empirical testing of hypotheses regarding the frequency of typical word usage. For example, a linguist who assumes that the word “own” appears quite often in written English could _______ that assumption with data from a corpus: “own” is the eighth most commonly used adjective.
 
@@ -12991,7 +12946,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-71.
+70.
 
 The following text is from Lilliam Rivera’s 2020 novel Never Look Back. The text describes the arrival of the narrator’s neighbor Penelope and her cousin.
 
@@ -13008,7 +12963,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
+71.
 
 Ancient Greek and Roman sculpture is sometimes characterized as idealizing human subjects, but in fact there are many Greco-Roman sculptures that depict people in decidedly _______ ways.
 
@@ -13023,7 +12978,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-73.
+72.
 
 Researcher Lucy Salazar is using radiocarbon dating to study Machu Picchu, an ancient Incan fortress in the Andes Mountains. She and her colleagues have found that the site’s age differs from the _______ estimate: it is approximately 20 years older than scholars thought when first encountering Machu Picchu in 1911.
 
@@ -13038,7 +12993,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+73.
 
 In the early 1800s, the Cherokee scholar Sequoyah created the first script, or writing system, for an Indigenous language in the United States. Because it represented the sounds of spoken Cherokee so accurately, his script was easy to learn and thus quickly achieved _______ use: by 1830, over 90 percent of the Cherokee people could read and write it.
 
@@ -13053,7 +13008,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
+74.
 
 Although critics believed that customers would never agree to pay to pick their own produce on farms, such concerns didn’t _______ Booker T. Whatley’s efforts to promote the practice. Thanks in part to Whatley’s determined advocacy, farms that allow visitors to pick their own apples, pumpkins, and other produce can be found throughout the United States.
 
@@ -13068,7 +13023,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+75.
 
 It is by no means _______ to recognize the influence of Dutch painter Hieronymus Bosch on Ali Banisadr’s paintings; indeed, Banisadr himself cites Bosch as an inspiration. However, some scholars have suggested that the ancient Mesopotamian poem Epic of Gilgamesh may have had a far greater impact on Banisadr’s work.
 
@@ -13083,7 +13038,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+76.
 
 Studying how workload affects productivity, Maryam Kouchaki and colleagues found that people who chose to do relatively easy tasks first were less _______ compared to those who did hard tasks first. Finishing easy tasks gave participants a sense of accomplishment, but those who tackled hard tasks first actually became more skilled and productive workers over time.
 
@@ -13098,7 +13053,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+77.
 
 New and interesting research conducted by Suleiman A. Al-Sweedan and Moath Alhaj is inspired by their observation that though there have been many studies of the effect of high altitude on blood chemistry, there is a _______ studies of the effect on blood chemistry of living in locations below sea level, such as the California towns of Salton City and Seeley.
 
@@ -13113,7 +13068,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+78.
 
 In addition to being an accomplished psychologist himself, Francis Cecil Sumner was a _______ increasing the opportunity for Black students to study psychology, helping to found the psychology department at Howard University, a historically Black university, in 1930.
 
@@ -13128,7 +13083,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+79.
 
 When marine biologist Brittany Williams played different ocean recordings to groups of oyster larvae, groups that heard sounds of a healthy oyster reef were the most _______. They were twice as likely as other groups to show signs of making a permanent home. This suggests that playing recordings of a healthy ocean reef may encourage oysters to create such a reef.
 
@@ -13143,7 +13098,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+80.
 
 Whether the reign of a French monarch such as Hugh Capet or Henry I was historically consequential or relatively uneventful, its trajectory was shaped by questions of legitimacy and therefore cannot be understood without a corollary understanding of the factors that allowed the monarch to _______ his right to hold the throne.
 
@@ -13158,7 +13113,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+81.
 
 The artisans of the Igun Eronmwon guild in Benin City, Nigeria, typically _______ the bronze- and brass-casting techniques that have been passed down through their families since the thirteenth century, but they don’t strictly observe every tradition; for example, guild members now use air-conditioning motors instead of handheld bellows to help heat their forges.
 
@@ -13173,7 +13128,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+82.
 
 A brief book review cannot fully convey the _______ of Olga Tokarczuk’s novel The Books of Jacob, with its enormous cast of characters, its complicated, wandering plot, and its page numbers that count backward (beginning at 965 and ending at 1).
 
@@ -13188,7 +13143,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+83.
 
 In 2008 a complete set of ancient pessoi (glass game pieces) was uncovered from beneath a paving stone in modern-day Israel. Due to their small size, pessoi were easily misplaced, making a whole set a rare find. This has led some experts to suggest that the set may have been buried intentionally; however, without clear evidence, archaeologists are left to _______ what happened.
 
@@ -13203,7 +13158,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-85.
+84.
 
 The printing of Virginia Woolf’s novels featured a creative _______ between Woolf and her sister Vanessa Bell: a talented painter, Bell worked closely with Woolf to create original cover art for most of the novels.
 
@@ -13218,7 +13173,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-86.
+85.
 
 The following text is adapted from Lewis Carroll’s 1871 novel Through the Looking-Glass, and What Alice Found There. Alice, a child, is talking to her cat.
 
@@ -13235,7 +13190,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+86.
 
 The following text is adapted from Upton Sinclair’s 1906 novel The Jungle. Marija is helping to manage her sister’s wedding.
 
@@ -13252,7 +13207,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+87.
 
 The process of mechanically recycling plastics is often considered _______ because of the environmental impact and the loss of material quality that often occurs. But chemist Takunda Chazovachii has helped develop a cleaner process of chemical recycling that converts superabsorbent polymers from diapers into a desirable reusable adhesive.
 
@@ -13267,7 +13222,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+88.
 
 Some researchers believe that the genes that enable groundhogs and certain other mammals to hibernate through the winter by slowing their breathing and heart rates and lowering their body temperature may be _______ in humans: present yet having essentially no effect on our bodily processes.
 
@@ -13282,7 +13237,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+89.
 
 Shoppers can help keep money cycling within a community by making purchases at small local businesses instead of large retailers. Some cities are _______ programs to encourage this behavior, establishing reward points and other incentives for shopping at small businesses.
 
@@ -13297,7 +13252,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+90.
 
 In a 2019 study, Jeremy Gunawardena and colleagues found that the single-celled protozoan Stentor roeseli not only uses strategies to escape irritating stimuli but also switches strategies when one fails. This evidence of protozoans sophisticatedly “changing their minds” demonstrates that single-celled organisms may not be limited to _______ behaviors.
 
@@ -13312,7 +13267,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+91.
 
 Stephen Hannock’s luminous landscape paintings are appealing to viewers but have elicited little commentary from contemporary critics, a phenomenon that may be due to the very fact that the paintings seem so _______. Many critics focus their attention on art that is cryptic or overtly challenging.
 
@@ -13327,7 +13282,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+92.
 
 Researchers have struggled to pinpoint specific causes for hiccups, which happen when a person’s diaphragm contracts _______. However, neuroscientist Kimberley Whitehead has found that these uncontrollable contractions may play an important role in helping infants regulate their breathing.
 
@@ -13342,7 +13297,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+93.
 
 Bioluminescent beetles called fireflies may seem to create flashes of light randomly, but each species of firefly actually has its own special series of repeated flashes and pauses. These unique _______ allow fireflies of the same species to find each other.
 
@@ -13357,7 +13312,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
+94.
 
 The author’s claim about the relationship between Neanderthals and Homo sapiens is _______, as it fails to account for several recent archaeological discoveries. To be convincing, his argument would need to address recent finds of additional hominid fossils, such as the latest Denisovan specimens and Homo longi.
 
@@ -13372,7 +13327,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-96.
+95.
 
 The following text is from John Muir’s 1913 autobiography The Story of My Boyhood and Youth. Muir describes being on a boat.
 
@@ -13389,7 +13344,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+96.
 
 Beginning in the 1950s, Navajo Nation legislator Annie Dodge Wauneka continuously worked to promote public health; this _______ effort involved traveling throughout the vast Navajo homeland and writing a medical dictionary for speakers of Diné bizaad, the Navajo language.
 
@@ -13404,7 +13359,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+97.
 
 The following text is adapted from Nathaniel Hawthorne’s 1844 short story “Drowne’s Wooden Image.” Drowne, a young man, is carving a wooden figure to decorate the front of a ship.
 
@@ -13421,7 +13376,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+98.
 
 Scholarly discussions of gender in Shakespeare’s comedies often celebrate the rebellion of the playwright’s characters against the rigid expectations _______ by Elizabethan society. Most of the comedies end in marriage, with characters returning to their socially dictated gender roles after previously defying them, but there are some notable exceptions.
 
@@ -13436,7 +13391,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+99.
 
 Close analysis of the painting Girl with a Flute, long attributed to the seventeenth-century Dutch painter Johannes Vermeer, has revealed subtle deviations from the artist’s signature techniques. These variations suggest that the work may be that of a student under Vermeer’s tutelage—potentially _______ our understanding of Vermeer as a solitary artist.
 
@@ -13451,7 +13406,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
+100.
 
 The following text is adapted from Charles Chesnutt’s 1899 story “The Wife of His Youth.” Mr. Ryder is hosting a formal gathering where he will propose marriage to the woman he has been courting.
 
@@ -13468,7 +13423,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-102.
+101.
 
 In the 1960s, Sam Gilliam, a Black painter from the southern United States, became the first artist to drape painted canvases into flowing shapes. He later explored a different style, _______ quilt-like paintings inspired by the patchwork quilting tradition of Black communities in the South.
 
@@ -13483,7 +13438,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-103.
+102.
 
 On the basis of extensive calculations and models, astronomers in the 1990s predicted that the collision of two neutron stars or a neutron star and a black hole could release a massive burst of gamma rays in an event called a kilonova. This _______ was confirmed with observations in 2017.
 
@@ -13498,7 +13453,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+103.
 
 Ofelia Zepeda’s contributions to the field of linguistics are _______: her many accomplishments include working as a linguistics professor and bilingual poet, authoring the first Tohono O’odham grammar book, and co-founding the American Indian Language Development Institute.
 
@@ -13513,7 +13468,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+104.
 
 The Iowa Writers’ Workshop, an influential graduate program in creative writing, is often criticized for promoting strict _______ conventional approaches to storytelling, and it’s true that many graduates of the program comply with narrative conventions, as Ayana Mathis does in The Twelve Tribes of Hattie. Yet others reject them, as Justin Torres does in the innovative We the Animals.
 
@@ -13528,7 +13483,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+105.
 
 As an architect in Los Angeles in the 1950s, Helen Liu Fong became known for avoiding _______ designs in her buildings. Instead of using standard shapes and colors, she typically explored innovative forms and daring hues.
 
@@ -13543,7 +13498,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+106.
 
 In the Indigenous intercropping system known as the Three Sisters, maize, squash, and beans form an _______ web of relations: maize provides the structure on which the bean vines grow; the squash vines cover the soil, discouraging competition from weeds; and the beans aid their two “sisters” by enriching the soil with essential nitrogen.
 
@@ -13558,7 +13513,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+107.
 
 In negotiation theory, a sharp distinction is drawn between interests—the fundamental needs or desires a party seeks to satisfy—and _______. While interests represent the “why” behind a conflict, the latter term refers merely to the specific, often rigid, demands that a party publicly insists upon during the bargaining process.
 
@@ -13573,7 +13528,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+108.
 
 In editor Lisa Yaszek’s introduction to her anthology The Future Is Female! More Classic Science Fiction Stories by Women, Yaszek identifies an increasing sense of _______ feminist mode of writing in the 1970s, in contrast to many woman-authored science fiction stories of the 1920s to 1960s whose politics were less deliberately signaled.
 
@@ -13588,7 +13543,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+109.
 
 The following text is adapted from Karel Čapek’s 1920 play R.U.R. (Rossum’s Universal Robots), translated by Paul Selver and Nigel Playfair in 1923. Fabry and Busman are telling Miss Glory why their company manufactures robots.
 
@@ -13609,7 +13564,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+110.
 
 Sumerian civilization (which lasted from around 3300 to 2000 BCE) _______ many concepts that persist into present-day civilizations: for example, the first description of the seven-day week appears in the Sumerian Epic of Gilgamesh.
 
@@ -13624,7 +13579,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+111.
 
 The striped marlin is ectothermic, or cold-blooded, and the Albacore tuna is a regional endotherm, meaning that parts of its body are typically warmer than the surrounding water. The basking shark had been classified as a full ectotherm, a position that became _______ after researchers Haley R. Dolton and colleagues showed that the basking shark’s body temperature is consistently 1.0 to 1.5°C warmer than the water.
 
@@ -13639,7 +13594,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+112.
 
 Rydra Wong, the protagonist of Samuel R. Delany’s 1966 novel Babel-17, is a poet, an occupation which, in Delany’s work, is not _______: nearly a dozen of the characters that populate his novels are poets or writers.
 
@@ -13654,7 +13609,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+113.
 
 Dance choreographer Jawole Willa Jo Zollar aims to give people the opportunity to be _______ her creative process. For example, live performances of her dance HairStories, which debuted in 2001, featured videos of people across the United States talking about their hair and audience members sharing pictures of their interesting hairstyles.
 
@@ -13669,7 +13624,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+114.
 
 Writer Lydia Davis observed that while _______ literary forms, such as the novel, are recognizable as such even as they evolve, there are pathbreaking “intergeneric” forms that might, for example, use elements of both fiction and essays to create something unclassifiable. The late-period pieces of James Tate arguably fit in this category, since they straddle the line between prose and poetry.
 
@@ -13684,7 +13639,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+115.
 
 The following text is adapted from Lewis Carroll’s 1865 novel Alice’s Adventures in Wonderland.
 
@@ -13701,7 +13656,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+116.
 
 Anthropologist Kristian J. Carlson and colleagues examined the fossilized clavicle and shoulder bones of a 3.6-million-year-old early hominin known as “Little Foot.” They found that these bones were _______ the clavicle and shoulder bones of modern apes that are frequent climbers, such as gorillas and chimpanzees, suggesting that Little Foot had adapted to life in the trees.
 
@@ -13716,7 +13671,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+117.
 
 The following text is from Nella Larsen’s 1928 novel Quicksand.
 
@@ -13733,7 +13688,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+118.
 
 While scholars believe many Mesoamerican cities influenced each other, direct evidence of such influence is difficult to ascertain. However, recent excavations in a sector of Tikal (Guatemala) unearthed a citadel that shows _______ Teotihuacán (Mexico) architecture—including a near replica of a famed Teotihuacán temple—providing tangible evidence of outside influence in portions of Tikal.
 
@@ -13748,7 +13703,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+119.
 
 Rejecting the premise that the literary magazine Ebony and Topaz (1927) should present a unified vision of Black American identity, editor Charles S. Johnson fostered his contributors’ diverse perspectives by promoting their authorial autonomy. Johnson’s self-effacement diverged from the editorial stances of W.E.B. Du Bois and Alain Locke, whose decisions for their publications were more _______.
 
@@ -13763,7 +13718,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-121.
+120.
 
 In a study of residential mobility in Washington, DC, LaTanya Brown-Robertson et al. found that increases in household spending power (via tax credits) had mixed effects on mobility decisions, possibly because residential location choices are not fully reducible to economic factors but are also _______ noneconomic factors such as access to strong local social networks.
 
@@ -13778,7 +13733,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-122.
+121.
 
 While we can infer information about climate activity in Earth’s distant past from physical evidence, we of course cannot observe past climates directly. To study early Earth’s climate in action, we must _______ that climate using computer models that represent various climate conditions consistent with the physical evidence.
 
@@ -13793,7 +13748,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-123.
+122.
 
 According to Potawatomi ecologist Robin Wall Kimmerer, the Indigenous method of harvesting Hierochloe odorata, or sweetgrass, by snapping the plant off at the root actually _______ wild populations: it may seem counterintuitive, she says, but this method of removal allows new sweetgrass plants to repopulate the space, with an overall increase in number and vigor.
 
@@ -13808,7 +13763,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-124.
+123.
 
 Painter Alma W. Thomas was fascinated by the colors and shapes found in nature. The flowers and trees in the garden at her home in Washington, DC, _______ her work. For example, Thomas’s use of broken brushstrokes was inspired by the way that light would shine through the leaves of a tree in front of her house.
 
@@ -13823,7 +13778,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-125.
+124.
 
 The following text is adapted from Frances Hodgson Burnett’s 1905 novel A Little Princess. Sara is a young student at a school in London.
 
@@ -13840,7 +13795,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-126.
+125.
 
 Due to their often strange images, highly experimental syntax, and opaque subject matter, many of John Ashbery’s poems can be quite difficult to _______ and thus are the object of heated debate among scholars.
 
@@ -13855,7 +13810,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-127.
+126.
 
 The Menominee and Anishinaabe peoples have been growing wild rice—known as manoomin in the Ojibwe language—in the Great Lakes region of North America for centuries, but climatic changes are causing lakes to get deeper, thereby threatening wild rice. These plants are extremely _______ to water depth during the “floating leaf” stage of development, and if the water is too deep, the buoyancy of the young wild-rice plants can literally uproot them from the lake bottom, destroying them.
 
@@ -13870,7 +13825,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-128.
+127.
 
 The following text is from Jhumpa Lahiri’s 2003 novel The Namesake. Gogol, a child, is at a beach in Massachusetts with his father.
 
@@ -13887,7 +13842,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-129.
+128.
 
 The following text is adapted from Sui Sin Far’s 1912 short story “Mrs. Spring Fragrance.” Mr. and Mrs. Spring Fragrance immigrated to the United States from China.
 
@@ -13904,7 +13859,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-130.
+129.
 
 Novelist N. K. Jemisin declines to _______ the conventions of the science fiction genre in which she writes, and she has suggested that her readers appreciate her work precisely because of this willingness to thwart expectations and avoid formulaic plots and themes.
 
@@ -13919,7 +13874,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-131.
+130.
 
 In studying the use of external stimuli to reduce the itching sensation caused by an allergic histamine response, Louise Ward and colleagues found that while harmless applications of vibration or warming can provide a temporary distraction, such _______ stimuli actually offer less relief than a stimulus that seems less benign, like a mild electric shock.
 
@@ -13934,7 +13889,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-132.
+131.
 
 The fashion resale market, in which consumers purchase secondhand clothing from stores and online sellers, generated nearly \$30 billion globally in 2019. Expecting to see continued growth, some analysts _______ that revenues will more than double by 2028.
 
@@ -13949,7 +13904,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-133.
+132.
 
 The general store was essential to daily life in the rural United States during the 1800s because it provided the supplies that the people living in nearby communities needed. Also, the store was a _______ of information. People socializing at the general store would share news and help spread it throughout their communities.
 
@@ -13964,7 +13919,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-134.
+133.
 
 The work of Kiowa painter T.C. Cannon derives its power in part from the tension among his _______ influences: classic European portraiture, with its realistic treatment of faces; the American pop art movement, with its vivid colors; and flatstyle, the intertribal painting style that rejects the effect of depth typically achieved through shading and perspective.
 
@@ -13979,7 +13934,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-135.
+134.
 
 The following text is from Alice Kaplan’s 1993 memoir French Lessons.
 
@@ -13996,7 +13951,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-136.
+135.
 
 Businesses typically try to promote themselves, but research by Michael Luca, Abhishek Nagaraj, and Gauri Subramani suggests that some do not _______ their marketing. The researchers studied restaurants in Texas and found that those listed on a popular review website (which can be done at no cost) had revenue increases of 5 percent on average, but 33 percent of restaurants studied never listed on the site.
 
@@ -14011,7 +13966,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-137.
+136.
 
 Taking photographs in the mid-1800s was complicated and expensive, but this changed with the 1854 invention of the carte de visite, a small photo that cost little to make. Carte de visite photos helped to _______ photography: they made it easy and enjoyable for everyday people to have their pictures taken, and people at the time loved exchanging these small photos with friends and family.
 
@@ -14026,7 +13981,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-138.
+137.
 
 The work of molecular biophysicist Enrique M. De La Cruz is known for _______ traditional boundaries between academic disciplines. The university laboratory that De La Cruz runs includes engineers, biologists, chemists, and physicists, and the research the lab produces makes use of insights and techniques from all those fields.
 
@@ -14041,7 +13996,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-139.
+138.
 
 The following text is from F. Scott Fitzgerald’s 1925 novel The Great Gatsby.
 
@@ -14058,7 +14013,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-140.
+139.
 
 US traffic signals didn’t always contain the familiar three lights (red, yellow, and green). Traffic lights only _______ red and green lights until the three-light traffic signal was developed in the 1920s.
 
@@ -14073,7 +14028,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-141.
+140.
 
 Yanzhe Fu et al. suggest that the extinct aquatic insect Karataviella popovi utilized a brood care strategy that mitigated the risk of oxygen deficiency. This determination rests on the researchers’ analysis of fossils uncovered at a particularly _______ site: China’s Haifanggou Formation, which has yielded a vast diversity of fossils, including those of long-proboscid scorpionflies.
 
@@ -14088,7 +14043,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-142.
+141.
 
 Seminole/Muscogee director Sterlin Harjo _______ television’s tendency to situate Native characters in the distant past: this rejection is evident in his series Reservation Dogs, which revolves around teenagers who dress in contemporary styles and whose dialogue is laced with current slang.
 
@@ -14103,7 +14058,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-143.
+142.
 
 Particle physicists like Ayana Holloway Arce and Aida El-Khadra spend much of their time _______ what is invisible to the naked eye: using sophisticated technology, they closely examine the behavior of subatomic particles, the smallest detectable parts of matter.
 
@@ -14118,7 +14073,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-144.
+143.
 
 Visual artist Gabriela Alemán states that the bold colors of comics, pop art, and Latinx culture have always fascinated her. This passion for the rich history and colors of her Latinx community translates into the _______ artworks she produces.
 
@@ -14133,7 +14088,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-145.
+144.
 
 The following text is adapted from Amy Lowell’s 1912 poem “Summer.”
 It is summer, glorious, deep-toned summer,
@@ -14155,7 +14110,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-146.
+145.
 
 The tendency to group authors together into distinct literary movements often encourages literary scholars to _______ subtleties in an author’s style. Those studying the works of Langston Hughes, for instance, may inadvertently overlook nuances in his work by focusing only on the most obvious ways in which his style corresponds to the Harlem Renaissance.
 
@@ -14170,7 +14125,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-147.
+146.
 
 Despite how _______ they may seem on first glance, the works of the philosopher Georg Hegel have proven to be quite influential. Readers who manage to penetrate Hegel’s frustratingly dense prose often find that his thrillingly original and profound ideas wind up shaping their own thinking.
 
@@ -14185,7 +14140,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-148.
+147.
 
 Some foraging models predict that the distance bees travel when foraging will decline as floral density increases, but biologists Shalene Jha and Claire Kremen showed that bees’ behavior is inconsistent with this prediction if flowers in dense patches are _______: bees will forage beyond patches of low species richness to acquire multiple resource types.
 
@@ -14200,7 +14155,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-149.
+148.
 
 The parasitic dodder plant increases its reproductive success by flowering at the same time as the host plant it has latched onto. In 2020, Jianqiang Wu and his colleagues determined that the tiny dodder achieves this _______ with its host by absorbing and utilizing a protein the host produces when it is about to flower.
 
@@ -14215,7 +14170,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-150.
+149.
 
 Archaeologists studying an ancient amphitheater in Switzerland believe that it dates back to the fourth century CE. Their discoveries of a coin made between 337 and 341 CE and era-appropriate building materials _______ evidence for this theory.
 
@@ -14230,7 +14185,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-151.
+150.
 
 Botanist Al Kovaleski has pointed out that maple trees already thrive in a wide variety of climates and thus may _______ changes in climate better than some other tree species do. The alterations maples may undergo in response to a changing climate are likely to be relatively small and easily achieved.
 
@@ -14245,7 +14200,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-152.
+151.
 
 In the mid-nineteenth century, some abolitionist newspapers _______ westward migration in the United States; by printing a letter that described the easy fortunes and high salaries miners could make in California during the Gold Rush, Frederick Douglass’s newspaper North Star was one such publication that inspired readers to relocate.
 
@@ -14260,7 +14215,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-153.
+152.
 
 Some scientists have suggested that mammals in the Mesozoic era were not a very _______ group, but paleontologist Zhe-Xi Luo’s research suggests that early mammals living in the shadow of dinosaurs weren’t all ground-dwelling insectivores. Fossils of various plant-eating mammals have been found in China, including species like Vilevolodon diplomylos, which Luo says could glide like a flying squirrel.
 
@@ -14275,7 +14230,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-154.
+153.
 
 In Habitat Threshold, Chamoru (Chamorro) poet Craig Santos Perez practices what he calls “recycling,” in which he preserves the syntactical and rhetorical structures of canonical poems but replaces their content to evoke current environmental issues. The form of these poems is thus _______ to their meaning, inviting readers to consider how climate change alters ostensibly familiar experiences.
 
@@ -14290,7 +14245,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-155.
+154.
 
 The Cambrian explosion gets its name from the sudden appearance and rapid diversification of animal remains in the fossil record about 541 million years ago, during the Cambrian period. Some scientists argue that this _______ change in the fossil record might be because of a shift in many organisms to body types that were more likely to be preserved.
 
@@ -14305,7 +14260,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-156.
+155.
 
 The following text is from Claude McKay’s 1922 poem “Morning Joy.” The speaker is looking out a window and observing a wold, or large area of land.
 At night the wide and level stretch of wold,
@@ -14328,7 +14283,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-157.
+156.
 
 Art scholars have noted that some colors seem to be more _______ viewers than others. For example, people tend to find paintings featuring blues and greens more appealing than paintings featuring yellows and oranges.
 
@@ -14343,7 +14298,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-158.
+157.
 
 Mineralogical differences are detectable in samples collected from two locations on the near-Earth asteroid Ryugu, but such differences may not indicate substantial compositional variations in the asteroid. Cosmochemist Kazuhide Nagashima and colleagues note that at the small scale of the samples, the distribution of minerals is unlikely to be _______.
 
@@ -14358,7 +14313,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-159.
+158.
 
 For painter Jacob Lawrence, being _______ was an important part of the artistic process. Because he paid close attention to all the details of his Harlem neighborhood, Lawrence’s artwork captured nuances in the beauty and vitality of the Black experience during the Harlem Renaissance and the Great Migration.
 
@@ -14373,7 +14328,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-160.
+159.
 
 To develop a method for measuring snow depth with laser beams, NASA physicist Yongxiang Hu relied on _______; identifying broad similarities between two seemingly different phenomena, Hu used information about how ants move inside colonies to calculate how the particles of light that make up laser beams travel through snow.
 
@@ -14388,7 +14343,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-161.
+160.
 
 Artificially delivering biomolecules to plant cells is an important component of protecting plants from pathogens, but it is difficult to transmit biomolecules through the layers of the plant cell wall. Markita del Carpio Landry and her colleagues have shown that it may be possible to _______ this problem by transmitting molecules through carbon nanotubes, which can cross cell walls.
 
@@ -14403,7 +14358,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-162.
+161.
 
 Scientists previously thought that all electric eels belong to a single species, but a team of researchers led by zoologist C. David de Santana proved this idea wrong by _______ that there are in fact three distinct species of electric eels.
 
@@ -14418,7 +14373,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-163.
+162.
 
 Some people have speculated that two helmets with attached horns discovered in Denmark in 1942 belonged to Vikings, but scholars have long been skeptical. Archaeologist Helle Vandkilde and colleagues recently provided radiocarbon dates for the helmets, and their findings _______ scholars’ skepticism: the helmets date to the Nordic Bronze Age, centuries before the Vikings existed.
 
@@ -14433,7 +14388,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-164.
+163.
 
 The Illustrated History of San Mateo County, published in 1878, features several illustrations by Grafton Tyler Brown showing the California county’s farms, residences, and businesses. It was _______ for a business to be featured, since being included suggested that a business was an important part of the community.
 
@@ -14448,7 +14403,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-165.
+164.
 
 In habitats with limited nutrients, certain fungus species grow on the roots of trees, engaging in mutually beneficial relationships known as ectomycorrhizae: in this symbiotic exchange, the tree provides the fungus with carbon, a nutrient necessary for both species, and the fungus _______ by enhancing the tree’s ability to absorb nitrogen, another key nutrient, from the soil.
 
@@ -14463,7 +14418,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-166.
+165.
 
 The following text is adapted from George Eliot’s 1871–72 novel Middlemarch.
 
@@ -14480,7 +14435,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-167.
+166.
 
 To entice study participants, psychology researchers commonly offer a gift card or other compensation. However, this practice may undercut the applicability of the study’s results: people who join a study in response to _______ may differ in important ways from a representative sample of the population of interest.
 
@@ -14495,7 +14450,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-168.
+167.
 
 Nigerian American author Teju Cole’s _______ his two passions—photography and the written word—culminates in his 2017 book, Blind Spot, which evocatively combines his original photographs from his travels with his poetic prose.
 
@@ -14510,7 +14465,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-169.
+168.
 
 For a 2020 exhibition, photographer and neurobiologist Okunola Jeyifous _______ a series of new images based on a series of alphabet posters from the 1970s known as the “Black ABCs,” which featured Black children from Chicago. Jeyifous photographed the now-adult models and layered the photos over magnified images of the models’ cells, resulting in what he called “micro and macro portraiture.”
 
@@ -14525,7 +14480,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-170.
+169.
 
 Given that the conditions in binary star systems should make planetary formation nearly impossible, it’s not surprising that the existence of planets in such systems has lacked _______ explanation. Roman Rafikov and Kedron Silsbee shed light on the subject when they used modeling to determine a complex set of factors that could support planets’ development.
 
@@ -14540,7 +14495,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-171.
+170.
 
 The following text is adapted from José Martí’s 1891 poem “At the Salon” (translated by Cecil Charles in 1898). The speaker describes a painting featuring a female figure.
 From the sterile soil no ray
@@ -14563,7 +14518,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-172.
+171.
 
 The following text is from Anita Desai’s 2011 novella Translator Translated. While working on her translation of a novel written in Odia (a language of India) into English, the narrator looks out her window at night to clear her mind.
 
@@ -14580,7 +14535,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-173.
+172.
 
 Cucurbits, a group of plants that includes squash and melons, relied on mastodons to spread their seeds in the Ice Age. When these animals died out, cucurbits faced extinction in turn, having lost their means of seed dispersal. Around this time, however, the ancestors of Indigenous peoples in North America began raising cucurbits as crops, thus _______ the plants’ survival.
 
@@ -14595,7 +14550,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-174.
+173.
 
 While most animals are incapable of passing somatic mutations—genetic alterations that arise in an organism’s nonreproductive cells—on to their offspring, elkhorn coral (Acropora palmata) presents an intriguing _______: in a 2022 study, researchers found that elkhorn coral produced offspring that inherited somatic mutations from a parent.
 
@@ -14610,7 +14565,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-175.
+174.
 
 Sueño de Familia is an exhibition of drawings, paintings, and ceramics that explores the artistic heritage of US-based artist Yolanda González. The exhibition _______ five generations, featuring works by González’s great-grandfather, grandmother, mother, and niece as well as González herself.
 
@@ -14625,7 +14580,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-176.
+175.
 
 Latro, the main character of Gene Wolfe’s novel Soldier of the Mist, is a man in ancient Greece. He completely loses his memory whenever he sleeps. So, before sleeping, Latro records the important experiences of each day on a scroll, carefully choosing which ones to _______.
 
@@ -14640,7 +14595,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-177.
+176.
 
 Handedness, a preferential use of either the right or left hand, typically is easy to observe in humans. Because this trait is present but less _______ in many other animals, animal-behavior researchers often employ tasks specially designed to reveal individual animals’ preferences for a certain hand or paw.
 
@@ -14655,7 +14610,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-178.
+177.
 
 Physicist Joseph Weber performed _______ work in gravitational wave research in the 1960s and 1970s, conducting key experiments that scientists later used as the basis for their own investigations that led to the first verified detection of a gravitational wave in 2015.
 
@@ -14670,7 +14625,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-179.
+178.
 
 In 1877, 85% of California’s railways were already controlled by the Southern Pacific Railroad. The company further solidified its _______ in rail access to the state’s Pacific coast when it completed the Sunset Route in 1883: running from Louisiana to Southern California, the route established the first transcontinental rail line across the southern United States.
 
@@ -14685,7 +14640,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-180.
+179.
 
 The following text is from the 1989 novel The Ancient Child by Kiowa writer N. Scott Momaday. The main character has achieved tremendous commercial success as a painter.
 
@@ -14702,7 +14657,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-181.
+180.
 
 A team of paleontologists has found a rich fossil deposit near Gulgong, Australia. The fossils are so well preserved that the team has been able to _______ detailed information about the life forms that left them behind, such as color patterns and how they interacted with other species.
 
@@ -14717,7 +14672,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-182.
+181.
 
 Biologist Jane Edgeloe and colleagues have located what is believed to be the largest individual plant in the world in the Shark Bay area of Australia. The plant is a type of seagrass called Posidonia australis, and it _______ approximately 200 square kilometers.
 
@@ -14732,7 +14687,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-183.
+182.
 
 Like all hummingbirds, Heliodoxa jacula has high metabolic needs and is thus expected to prefer flowers with copious nectar, but María A. Maglianesi et al. found that nectar volume poorly predicted interaction frequencies between plants and hummingbirds, including H. jacula. If, they concluded, nectar volume does in fact mediate hummingbirds’ foraging, its precise role remains _______.
 
@@ -14747,7 +14702,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-184.
+183.
 
 A number of recording artists _______ distinctions between Indigenous music and other musical styles. For example, Wolastoq musician Jeremy Dutcher incorporated traditional Wolastoq songs into experimental pop on his album Wolastoqiyik Lintuwakonawa, and Wayuu singer-songwriter Lido Pimienta combined Afro-Indigenous music from Colombia with Latin pop on her album Miss Colombia.
 
@@ -14762,7 +14717,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-185.
+184.
 
 In Nature Poem (2017), Kumeyaay poet Tommy Pico portrays his _______ the natural world by honoring the centrality of nature within his tribe’s traditional beliefs while simultaneously expressing his distaste for being in wilderness settings himself.
 
@@ -14777,7 +14732,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-186.
+185.
 
 Bicycle sharing systems allow users to rent a bicycle at one location within a city and return it to any other designated location in that city, which can cause serious problems of bicycle supply and user demand within the city’s system. Tohru Ikeguchi uses open-source data and statistical modeling to identify when a high number of users making one-way trips is likely to leave some locations within the system _______ bicycles and other areas with insufficient supply.
 
@@ -14792,7 +14747,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-187.
+186.
 
 Former astronaut Ellen Ochoa says that although she doesn’t have a definite idea of when it might happen, she _______ that humans will someday need to be able to live in other environments than those found on Earth. This conjecture informs her interest in future research missions to the moon.
 
@@ -14807,7 +14762,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-188.
+187.
 
 The following text is from Frances Hodgson Burnett’s 1911 novel The Secret Garden. Mary, a young girl, is outside trying her new jump rope.
 
@@ -14824,7 +14779,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-189.
+188.
 
 The following text is adapted from Sadakichi Hartmann’s 1894 short story “Magnolia Blossoms.” The narrator is standing on the deck of a boat.
 
@@ -14841,7 +14796,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-190.
+189.
 
 It would be a mistake to _______ the exhibit that artist and curator Joe Baker, who is a member of the Lenape (Delaware) people, has organized at the Brooklyn Public Library. The exhibit, which includes Lenape beadwork from the 1850s as well as modern works that use traditional patterns, is essential viewing.
 
@@ -14856,7 +14811,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-191.
+190.
 
 Urban planners initially advocated for widening the highway to reduce traffic congestion. However, recent studies suggest this strategy may actually be _______ to the city’s long-term goals: increased road capacity often induces more driver demand, leading to even higher pollution levels and gridlock.
 
@@ -14871,7 +14826,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-192.
+191.
 
 To demonstrate that the integrity of underground metal pipes can be assessed without unearthing the pipes, engineer Aroba Saleem and colleagues _______ the tendency of some metals’ internal magnetic fields to alter under stress: the team showed that such alterations can be measured from a distance and can reveal concentrations of stress in the pipes.
 
@@ -14886,7 +14841,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-193.
+192.
 
 A musician and member of the Quechua of Peru, Renata Flores Rivera was eager to promote the Quechua language in her music, but she was _______ speaking it. She met this challenge by asking her grandmother, a native speaker of Quechua, to help her pronounce words in her song lyrics and also by taking classes in the language.
 
@@ -14901,7 +14856,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-194.
+193.
 
 The following text is adapted from Ida B. Wells’s 1970 autobiography A Crusade for Justice. Mr. Watts is a reference to George Frederic Watts, an English painter.
 
@@ -14918,7 +14873,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-195.
+194.
 
 Logically, a damaged fossil should provide less information than an intact one, but for paleontologist Brigitte Schoenemann, a broken area on a fossilized trilobite (a crustacean-like creature) _______ fresh insight, allowing her to view the inner structure of the organism’s eye.
 

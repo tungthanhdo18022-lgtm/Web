@@ -207,22 +207,22 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-form-structure-and-sense.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-10-29"
   },
   {
     "file": "bank-rw-transitions.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-10-29"
   },
   {
     "file": "bank-rw-rhetorical-synthesis.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
     "file": "bank-rw-words-in-context.js",
-    "v": "8",
+    "v": "9",
     "added": "2026-10-29"
   },
   {
@@ -237,7 +237,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-central-ideas-and-details.js",
-    "v": "9",
+    "v": "10",
     "added": "2026-10-29"
   },
   {
@@ -347,7 +347,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-math-trigonometry.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
@@ -522,7 +522,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-command-of-evidence.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-11-08"
   },
   {
@@ -547,7 +547,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-form-structure-and-sense.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-11-08"
   },
   {
@@ -617,7 +617,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-rhetorical-synthesis.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-11-08"
   },
   {
@@ -632,7 +632,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-transitions.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-11-08"
   },
   {
@@ -652,7 +652,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-words-in-context.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
@@ -772,7 +772,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-curated-command-of-evidence.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-11-08"
   },
   {
@@ -782,7 +782,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-curated-form-structure-and-sense.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
@@ -802,7 +802,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-curated-transitions.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
@@ -902,7 +902,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-math-mads-triangles.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
@@ -917,17 +917,17 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-mads-boundaries.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
     "file": "bank-rw-mads-central-ideas-and-details.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
     "file": "bank-rw-mads-command-of-evidence.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-11-08"
   },
   {
@@ -937,47 +937,47 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-mads-form-structure-and-sense.js",
-    "v": "2",
-    "added": "2026-11-08"
-  },
-  {
-    "file": "bank-rw-mads-inferences.js",
-    "v": "4",
-    "added": "2026-11-08"
-  },
-  {
-    "file": "bank-rw-mads-rhetorical-synthesis.js",
-    "v": "4",
-    "added": "2026-11-08"
-  },
-  {
-    "file": "bank-rw-mads-text-structure-and-purpose.js",
-    "v": "2",
-    "added": "2026-11-08"
-  },
-  {
-    "file": "bank-rw-mads-transitions.js",
-    "v": "4",
-    "added": "2026-11-08"
-  },
-  {
-    "file": "bank-rw-mads-words-in-context.js",
     "v": "3",
     "added": "2026-11-08"
   },
   {
+    "file": "bank-rw-mads-inferences.js",
+    "v": "5",
+    "added": "2026-11-08"
+  },
+  {
+    "file": "bank-rw-mads-rhetorical-synthesis.js",
+    "v": "5",
+    "added": "2026-11-08"
+  },
+  {
+    "file": "bank-rw-mads-text-structure-and-purpose.js",
+    "v": "3",
+    "added": "2026-11-08"
+  },
+  {
+    "file": "bank-rw-mads-transitions.js",
+    "v": "5",
+    "added": "2026-11-08"
+  },
+  {
+    "file": "bank-rw-mads-words-in-context.js",
+    "v": "4",
+    "added": "2026-11-08"
+  },
+  {
     "file": "bank-rw-vachuyende-boundaries.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
     "file": "bank-rw-vachuyende-central-ideas-and-details.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
     "file": "bank-rw-vachuyende-command-of-evidence.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
@@ -987,17 +987,17 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-vachuyende-form-structure-and-sense.js",
-    "v": "1",
-    "added": "2026-11-08"
-  },
-  {
-    "file": "bank-rw-vachuyende-inferences.js",
     "v": "2",
     "added": "2026-11-08"
   },
   {
-    "file": "bank-rw-vachuyende-rhetorical-synthesis.js",
+    "file": "bank-rw-vachuyende-inferences.js",
     "v": "3",
+    "added": "2026-11-08"
+  },
+  {
+    "file": "bank-rw-vachuyende-rhetorical-synthesis.js",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
@@ -1007,7 +1007,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-vachuyende-transitions.js",
-    "v": "1",
+    "v": "2",
     "added": "2026-11-08"
   },
   {

@@ -246,25 +246,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 12.
 
 While researching a topic, a student has taken the following notes:
-• Iranian scholar Abu Rayhan al-Biruni studied Earth's physical features.
-• He theorized that a large landmass existed west of Europe and east of Asia.
-• Al-Biruni published his landmass theory in 1037 CE.
-The student wants to specify when al-Biruni published his landmass theory.
-
-Which choice most effectively uses relevant information from the notes to accomplish this goal?
-A. In 1037 CE, al-Biruni published his theory that a large landmass existed west of Europe and east of Asia.
-B. Al-Biruni, who studied Earth's physical features, published a theory about a large landmass.
-C. Al-Biruni was an Iranian scholar who studied Earth's physical features.
-D. An Iranian scholar who studied Earth's physical features, al-Biruni published that a large landmass existed west of Europe and east of Asia.
-Answer: A
-Domain: Expression of Ideas
-Skill: Rhetorical Synthesis
-Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-13.
-
-While researching a topic, a student has taken the following notes:
 • A wind farm uses turbines to convert wind into electrical power.
 • A wind farm's maximum electrical output is called its nameplate capacity.
 • Hallett Wind Farm is located in Hallett, Australia.
@@ -282,7 +263,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-14.
+13.
 
 While researching a topic, a student has taken the following notes:
 • A currency is a money system.
@@ -303,28 +284,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-15.
-
-While researching a topic, a student has taken the following notes:
-• Earthquakes start at a point called a “focus” and spread out from there as seismic waves.
-• The two types of seismic waves that travel beneath Earth's surface are primary waves (P waves) and secondary waves (S waves).
-• P waves travel more quickly beneath Earth's surface than do S waves.
-• P waves compress and expand the ground, causing it to move backward and forward.
-• S waves cause the ground to move from side to side.
-The student wants to emphasize a similarity between P waves and S waves.
-
-Which choice most effectively uses relevant information from the notes to accomplish this goal?
-A. P waves and S waves both travel beneath Earth's surface, causing the ground to move.
-B. P waves travel away from an earthquake's starting point at a higher rate of speed than do S waves.
-C. Spreading out from the focus of an earthquake, P waves move the ground backward and forward.
-D. Although P waves and S waves start at the same point, they behave very differently.
-Answer: A
-Domain: Expression of Ideas
-Skill: Rhetorical Synthesis
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-16.
+14.
 
 While researching a topic, a student has taken the following notes:
 • A river's stream length is the length of a line that follows along the river path.
@@ -346,7 +306,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-17.
+15.
 
 While researching a topic, a student has taken the following notes:
 • The Future of Nostalgia is a scholarly book by literary theorist Svetlana Boym.
@@ -367,7 +327,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-18.
+16.
 
 While researching a topic, a student has taken the following notes:
 • Dinosaur fossil specimens can be found at science museums all over the world.
@@ -388,7 +348,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-19.
+17.
 
 While researching a topic, a student has taken the following notes:
 • Jean-Michel Basquiat was an American artist who produced more than two thousand drawings and paintings.
@@ -409,7 +369,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-20.
+18.
 
 While researching a topic, a student has taken the following notes:
 • Over time, continents merge together to form supercontinents, which then break apart.
@@ -430,7 +390,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-21.
+19.
 
 While researching a topic, a student has taken the following notes:
 • Gianpaolo Bellini is an Italian particle physicist.
@@ -451,7 +411,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-22.
+20.
 
 While researching a topic, a student has taken the following notes:
 • Antonio Stradivari (1644–1737) made about 1,000 violins in his lifetime.
@@ -471,7 +431,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-23.
+21.
 
 While researching a topic, a student has taken the following notes:
 • The Botswana Federation of Trade Unions (BFTU) is a national union federation for the African nation of Botswana.
@@ -491,7 +451,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-24.
+22.
 
 While researching a topic, a student has taken the following notes:
 • A copyright prevents a book's contents from being reproduced (published) without permission from the copyright holder.
@@ -512,7 +472,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-25.
+23.
 
 While researching a topic, a student has taken the following notes:
 • The French Republican calendar was developed during the French Revolution.
@@ -533,7 +493,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-26.
+24.
 
 While researching a topic, a student has taken the following notes:
 • A merchant ship is any ship hired to carry cargo or passengers.
@@ -553,7 +513,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-27.
+25.
 
 While researching a topic, a student has taken the following notes:
 • A supercontinent is a single landmass made up of most or all of Earth's continents.
@@ -575,7 +535,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-28.
+26.
 
 While researching a topic, a student has taken the following notes:
 • Cinematographers work with cameras and lighting.
@@ -595,7 +555,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-29.
+27.
 
 While researching a topic, a student has taken the following notes:
 • The human tongue contains taste receptors for a rich, savory flavor called umami.
@@ -617,7 +577,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-30.
+28.
 
 While researching a topic, a student has taken the following notes:
 • The Paralympic Games are a series of international sporting events involving athletes with an impairment.
@@ -639,7 +599,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-31.
+29.
 
 While researching a topic, a student has taken the following notes:
 • Sister cities are pairs of cities that form social or legal partnerships to promote each other's cultures.
@@ -659,7 +619,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-32.
+30.
 
 While researching a topic, a student has taken the following notes:
 • The Peloncillo-Pan Duro Mountains are a mountain range located in northwestern Mexico.
@@ -680,7 +640,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-33.
+31.
 
 While researching a topic, a student has taken the following notes:
 • Maya Lin is a US artist known for her memorials and large-scale installation artworks.
@@ -702,7 +662,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-34.
+32.
 
 While researching a topic, a student has taken the following notes:
 • Historically, forest fires in the central plains of the US were believed to be started by lightning.
@@ -722,7 +682,7 @@ Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-35.
+33.
 
 While researching a topic, a student has taken the following notes:
 • The novel Kaikeyi is a 2022 retelling of the Indian epic Ramayana, written by Vaishnavi Patel.

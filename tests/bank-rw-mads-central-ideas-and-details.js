@@ -956,30 +956,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 38.
 
-Why do some people with high incomes vote for politicians supporting higher taxes on those with high incomes like themselves? Economists Benjamin Enke et al. propose that values are a luxury good: that is, the higher one's income, the more weight one has the liberty to assign to one's values when voting. Thus, Enke et al. suggest that although the behavior of high-income earners who advocate for higher taxes may seem counterintuitive, such people likely do so because they are enabled by their economic security to take a stance they think is morally correct.
-
-Which choice best states the main idea of the text?
-
-A. A group of economists asserts that people with relatively high incomes are consequently enabled to take certain considerations into account when voting.
-
-B. A team of economists finds that people who vote for higher taxes on those with high incomes are likely to think their moral values coincide with their material interests.
-
-C. According to a group of economists, politicians who support higher taxes on those with high incomes must convince a sufficient number of people with such incomes to vote against their material interest if the politicians are to be elected.
-
-D. According to a team of economists, the higher a voter's income, the more likely that voter's values are to conflict with their material interests.
-
-Answer: A
-
-Domain: Information and Ideas
-
-Skill: Central Ideas and Details
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-39.
-
 One hundred and twenty meters over the entire ocean adds up to a very large amount of water, about 3 percent of the present ocean volume. All of this water, evaporated from the sea, was transported to the continents as water vapor in the atmosphere, fell as snow, and accumulated as the glaciers of the Ice Age. Where the ice was thick, as in parts of Canada and Scandinavia, for example, an enormous weight was placed on a relatively small area of the continental crust. Slowly but steadily, the crust actually sank down into the yielding rocks of the underlying mantle in response to this burden. When the ice melted, these same areas began to rebound, and they have been slowly rising for the past ten thousand years or more.
 
 According to the text, what is true about the parts of Canada and Scandinavia?
@@ -1002,7 +978,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
+39.
 
 Mexican textile artist Victoria Villasana weaves stories of triumph, using her unique method of applying colorful yarn to photographs of people. In some weeks, Villasana focuses on celebrating cultural icons who are people of color, as she does in her depiction of boxer Muhammad Ali. However, in other works, Villasana honored ordinary people, as she does in her cultivating portrayal of a woman making tortillas. Villasana sees both of these approaches as ways of depicting the power and interconnectedness of all people.
 
@@ -1026,7 +1002,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
+40.
 
 'I wake to sleep, and take my waking slow.
 
@@ -1062,7 +1038,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-42.
+41.
 
 The following text is from Jose Rizal's 1891 novel The Reign of Greed (translated by Charles Derbyshire in 1912).
 
@@ -1088,7 +1064,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+42.
 
 Like many other bird species that live only on the Hawaiian archipelago, the kiwikiu has adapted to life in a well-defined habitat, resulting in highly specialized physical and behavioral characteristics that aid the species in survival. However, because the kiwikiu is highly specialized, it is especially vulnerable to environmental changes that can disrupt the delicately balanced ecosystem in which it lives.
 
@@ -1112,7 +1088,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+43.
 
 The following text is from Mary Shelley's 1818 novel Frankenstein. Victor Frankenstein, who narrates this portion of text, describes the state of scientific knowledge as he began his own study of the natural world. The untaught peasant beheld the elements around him and was acquainted with their practical uses. The most learned philosopher knew little more. He had partially unveiled the face of Nature, but her immortal lineaments were still a wonder and a mystery. He might dissect, anatomise, and give names; but, not to speak of a final cause, causes in their secondary and tertiary grades were utterly unknown to him. I had gazed upon the fortifications and impediments that seemed to keep human beings from entering the citadel of nature, and rashly and ignorantly I had repined.
 
@@ -1136,7 +1112,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+44.
 
 The following text is selected from the novel 'The Reign of Greed' written in 1891 by Jose Rizal, the leader of the Philippine national independence movement. The plot in the excerpt is about the protagonist of the novel, Don Custodio, who has just returned from a long stay in Spain and returned home to the Philippines.
 
@@ -1162,7 +1138,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+45.
 
 The ice melted on a Norwegian mountain during a particularly warm summer in 2019, revealing a 1,700-year-old sandal to a mountaineer looking for artifacts. The sandal would normally have degraded quickly, but it was instead well preserved for centuries by the surrounding ice. According to archaeologist Espen Finstad and his team, the sandal, like those worn by imperial Romans, wouldn’t have offered any protection from the cold in the mountains, so some kind of insulation, like fabric or animal skin, would have needed to be worn on the feet with the sandal.
 
@@ -1186,31 +1162,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
-
-President Richard Nixon is most famous for his participation in the 1970s Watergate political scandal, a convoluted tale of criminality and eroded ethics involving a constellation of associates such as White House Counsel Chuck Colson and White House Counsel John Dean. But Nixon's legacy is complex: he has been praised for his role in creating the Environmental Protection Agency, and he once made an attempt at reforming United States health care policy that is arguably a precursor to the Affordable Care Act, which became law during the Barack Obama administration.
-
-Which choice best states the main idea of the text?
-
-A. Chuck Colson and John Dean were significant figures in the president of Richard Nixon.
-
-B. Richard Nixon is commonly linked with an infamous historical event, but this overshadows some of his notable achievements.
-
-C. Some of Richard Nixon’s policies influenced the policies of later presidential administrations.
-
-D. Richard Nixon’s reputation is primarily due to the actions of his associates.
-
-Answer: B
-
-Domain: Information and Ideas
-
-Skill: Central Ideas and Details
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-48.
+46.
 
 Donny was a good bowler and a good man. He died, like so many young men of his generation, he died before his time. In your wisdom, Lord, you took him, as you took so many bright, flowering young men at Khe Sanh, at Lang-dok, at Hill 364. These young men gave their lives. And so would Donny. Donny, who loved bowling. And so, Theodore Donald Karabotsos, in accordance with what we think your dying wishes might well have been, we commit your final mortal remains to the bosom of the Pacific Ocean, which you loved so well. Good night, sweet prince.
 
@@ -1234,7 +1186,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+47.
 
 Ben Jonson, a well-known playwright and seventeenth-century contemporary of John Donne, wrote that while “the first poet in the world in some things,” Donne nevertheless “for not keeping of an accent, deserved hanging.” Donne’s generation admired the depth of his feeling, but was puzzled by his often irregular rhythm and obscure references. It was not until the twentieth century and modern movements that celebrated emotion and allusion that Donne really began to be appreciated. Writers such as T. S. Eliot and W. B. Yeats admired the psychological intricacies of a poet who could one moment flaunt his earthly dalliances with his mistress and the next, wretched, implore God to “bend your force, to break, blow, burn, and make me new.”
 
@@ -1258,7 +1210,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+48.
 
 The goal of plants, or any living organism, is to propagate as much as possible. To this end, many plants in the wild, including wheat’s ancestor, have mechanisms that scatter seeds as widely as possible. However, this adaptation makes it difficult to cultivate some plants; it is impossible to farm productively if a crop is spread hither and thither! Wild wheat had a number of other mechanisms that supported its existence in nature but lessened its usefulness in the field. A number of mutations had to take place before wild wheat was a suitable candidate for agriculture. Humans encouraged these mutations by providing a stable environment that far favored and nurtured the mutations that would have proven deleterious in the wild.
 
@@ -1282,7 +1234,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+49.
 
 The following text is selected from the 1885 novel "The Squatter and the Don" by the 19th-century Mexican-American writer Maria Amparo Ruiz de Burton. In the plot of the novel, Mercedes, a young Mexican-American girl, and Clarence, a white boy, fall in love, but are forced to separate.
 
@@ -1308,7 +1260,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+50.
 
 Wenheng Zhang and colleagues have explored how convergent evolution – a phenomenon that occurs when the same trait evolves independently in two reproductively separate lineages – can result from genetic mechanisms shared by both lineages. Meanwhile, Armin F. Moczek and colleagues have investigated how convergence occurs through different genetic mechanisms, but the relative prevalence of convergence through shared and different genetic processes is poorly understood. This motivated biologists Delbert A. Green II and Cassandra G. Extavour to evaluate both types of convergence in a single study for their 2012 paper.
 
@@ -1332,7 +1284,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+51.
 
 The darker comic books aroused the anger of child psychologist Fredric Wertham, who believed that comic books were leading the nation’s youth into crime, violence, and drug abuse. Wertham’s book, The Seduction of the Innocent, was a national best-seller that helped bring about congressional investigations into the corrupting influence of comic books. The Senate committee that reviewed Wertham’s charges decided to create the Comics Code Authority, a regulatory body that prohibited comic books from mentioning sexuality, alcohol, drugs, criminal behavior, or any themes related to the horror genre.
 
@@ -1356,7 +1308,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+52.
 
 In Tutelo, an Indigenous language from the Mid-Atlantic region of what is now the United States, okayeyê means “bad”, whereas ati okayeyê’tesel means “bad houses”. This phenomenon, in which an element of a root word is repeated, sometimes with modification, within another word that is related to the root word, is called reduplication. In this case, the element “yê” in okayeyê gets repeated in ati okayeyê’tesel. There are many examples of this type of reduplication in Tutelo.
 
@@ -1380,7 +1332,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
+53.
 
 Perhaps the scientists most excited about reigniting the lunar program are not lunar specialists, but astronomers studying a wide range of subjects. Such scientists would like new missions to install a huge telescope with a diameter of 30 meters on the far side of the moon. Two things that a telescope needs for optimum operation are extreme cold and very little vibration. Temperatures on the moon can be as frigid as 200°C below zero in craters on the dark side. Because there is no seismic activity, the moon is a steady base. Permanent darkness means the telescope can be in constant use. Proponents claim that under these conditions a lunar-based telescope could accomplish as much in seventeen days as the replacement for the Hubble telescope will in ten years of operation.
 
@@ -1404,7 +1356,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-56.
+54.
 
 Researchers have debated the timeline of the construction of aqueducts in ancient Roman infrastructure. Traditional views suggest that the major Roman aqueducts were built during the peak period of the Roman Empire, from the 1st to the 2nd century CE, corresponding with the era’s engineering capabilities and urban demands. However, recent archaeological findings indicate the use of advanced aqueduct technology in the late Republic period, prior to the common era. These findings include materials and construction techniques thought to have been developed later. While some scholars argue that the new evidence should shift the assumed timeline of Roman aqueduct construction earlier, others maintain that the presence of advanced technology does not necessarily alter the traditional timeline, as these could be exceptions rather than the norm.
 
@@ -1428,7 +1380,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+55.
 
 Although it was not the first satellite to be launched, Vanguard 1 was still a remarkable achievement. In addition to demonstrating the technology of a new launcher system, the ground station network, and solar cells, the satellite showed how our planet bulges out around the equator. Equipped with an instrument to measure atmospheric density, it provided the first-ever measurements of the Earth’s tenuous outer atmosphere and an estimate of the number of micrometeorites surrounding the planet – all vital information for future spacecraft.
 
@@ -1452,7 +1404,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+56.
 
 The following text is adapted from Herman Melville’s 1851 novel, Moby Dick; or The Whale. Now, when I say that I am in the habit of going to sea, I do not mean that I ever go to sea as a passenger. For to go as a passenger you must needs have a purse, and a purse is but a rag unless you have something in it. Besides, passengers get sea-sick—grow quarrelsome—don’t sleep—— no, I never go as a passenger; nor, though I am something of a salt, do I ever go to sea as a Commodore, or a Captain, or a Cook. I abandon the glory and distinction of such offices to those who like them. I always go to sea as a sailor, because they make a point of paying me for my trouble, whereas they never pay passengers a single penny that I ever heard of. Based on the text, why does Ishmael avoid traveling aboard ship as a passenger? A. He does not want excessive responsibilities. B. He desires reimbursement for his efforts. C. He sometimes enters periods of deep depression. D. He hungers for recognition for his efforts.
 
@@ -1466,7 +1418,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+57.
 
 Trees and certain species of fungi form symbiotic relationships, which facilitate nutrient exchange and communication. Most plants, however, are thought to lack such complex interaction capabilities. Many botanists once believed the same about wild strawberry plants, but Dr. Elaine Greene and her team sought to investigate this belief further. The team observed how wild strawberry plants connected by underground runners responded to herbivore damage on a neighboring plant. Wild strawberry plants altered their chemical defenses as if they had ‘sensed’ the damage to their connected neighbors, suggesting that their communication is more sophisticated than that of most plants, akin to the nutrient exchange seen in tree-fungi relationships.
 
@@ -1490,7 +1442,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+58.
 
 European zoos of the late 19th and early 20th centuries incorporated the visual cultures of their animals’ native homes into ornate buildings - reflections of their nations’ colonial aspirations. The Berlin Zoo’s ostrich house resembled an Egyptian temple, with large columns flanking the entrance and scenes of ostrich hunts decorating the exterior. Berlin’s elephant enclosure was built in the spirit of a Hindu temple; the home for its giraffes adopted an Islamic architectural style. Zoos in Cologne, Lisbon, Antwerp, and Budapest, among others, created similar exhibits. These zoos were no home for subtlety: The animals they contained were exotic to most visitors; the buildings that did the containing reinforced the sensation.
 
@@ -1514,7 +1466,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+59.
 
 It turns out that a cocktail of both DAPG and PRN, two antifungal compounds, provided the best defense against R. solani, although it appears the ratio of the two genes was particularly important to plant health. The disease rate was lowest when the genes for both these compounds were present in similarly high amounts. When the DAPG-producing gene was more abundant, plants became sick. When one gene was only slightly more abundant than the other, disease-fighting benefits were reduced but some improvement in plant health was seen.
 
@@ -1538,7 +1490,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+60.
 
 Foreign words often begin in one language and then are integrated into another. For example, in English, ‘coyote’ originated from Spanish, signifying a type of wild canine. The Spanish word itself was adopted from the Nahuatl language of the Aztec culture, where it was originally ‘coyotl.’ In a similar vein, the English term ‘guava’ was also adopted from Spanish, which initially borrowed it from the Taino language in the Caribbean region. In Taino, the word was ‘guayabo,’ referring to a fruit extensively cultivated in the region.
 
@@ -1562,7 +1514,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+61.
 
 NASA’s Cassini probe has detected an unusual wobble in the rotation of Mimas, Saturn’s smallest moon. Using a computer model to study Mimas’s gravitational interactions with Saturn and tidal forces, geophysicist Alyssa Rhoden and colleagues have proposed that this wobble could be due to a liquid ocean moving beneath the moon’s icy surface. The researchers believe other moons should be examined to see if they too might have oceans hidden beneath their surfaces.
 
@@ -1586,7 +1538,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
+62.
 
 Historians point to the rule of the Piast dynasty as crucial to the formation of the Polish state. However, some differentiate between members of the dynasty like Wladyslaw I Herman, who ruled as duke from 1079 to 1102 CE, and less well-documented figures like Lestek, who is said to have ruled in the 9th and 10th centuries but whose historical actuality is disputed. Lestek appears in the Gesta principum Polonorum, a chronicle of medieval Polish history written between 1112 and 1118. However, the chronicle’s documentation of Lestek relies on oral tradition, unlike its records of later rulers.
 
@@ -1610,7 +1562,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
+63.
 
 Tomato is one example of an English word that has an Indigenous origin. The word came to English indirectly from tomate, the Spanish word for the widely cultivated plant. Spanish had borrowed it from Nahuatl, an Indigenous language of Central Mexico, in which the word’s original form is tomatl. Guava also has an Indigenous origin and entered English through Spanish. But in this case, the original source was Taíno, a language of the Caribbean islands, in which the word for the widely cultivated fruit is guayabo.
 
@@ -1634,7 +1586,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
+64.
 
 The cultural criticism approach takes a skeptical view of hierarchies, hegemonies, and institutions, and the way such power structures can misrepresent historical accounts. An essential postulate of this approach is that history is written by the powerful, the victorious, and the literate. Since the vast majority of people in history were none of these things, historians must read between the lines of historical documents, which may distort, or merely hint at, the lives of the less privileged classes. These documents include written laws, merchant ledgers, personal journals, government decrees, and court decisions. One notable example is the documentation of the 'tribute system' established by Christopher Columbus on the isle of Hispaniola in the early 16th century, by which natives were required to bring him gold and cotton or risk having their hands amputated or being sold into slavery. By analyzing the documents of the empowered, historians can begin to assemble the lives of the downtrodden.
 
@@ -1658,7 +1610,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-67.
+65.
 
 Holy Thursday (Songs of Experience)
 
@@ -1700,7 +1652,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-68.
+66.
 
 Young Tchartkoff was an artist of talent, which promised great things: his work gave evidence of observation, though, and a strong inclination to approach nearer to nature. “Look here, my friend,” his professor said to him more than once, “you have talent; it will be a shame if you waste it: but you are impatient; you have but to be attracted by anything, to fall in love with it, become engrossed with it, and all else goes for nothing, and you won't even look at it. See to it that you do not become a fashionable artist. At present your colouring begins to assert itself too loudly; and your drawing is at times quite weak; you are already striving after the fashionable style, because it strikes the eye at once. Have a care! Society already begins to have its attraction for you: I have seen you in a shiny hat, a foppish neckerchief.... It is seductive to paint fashionable little pictures and portraits for money; but talent is ruined, not developed, by that means. Be patient; think out every piece of work, discard your foppishness; let others amass money, your own will not fail you.”
 
@@ -1724,7 +1676,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-69.
+67.
 
 The following text is from Lydia Minatoya's 1999 novel The Strangeness of Beauty. In the novel, the speaker, Akira, is talking to Chie, a noblewoman of the Fuji family. He has come at an unexpected time to ask for permission to marry her daughter, Naomi. “We have an understanding. Please don't judge my candidacy by the unseemliness of this proposal. I ask directly because the use of a go-between takes much time. Either method comes down to the same thing: a matter of parental approval. If you give your consent, I become Naomi's yoshi.* We'll live in the House of Fuji. Without your consent, I must go to America, to secure a new home for my bride.” *a man who marries a woman of higher status and takes her family's name
 
@@ -1748,7 +1700,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-70.
+68.
 
 A thousand nations that have achieved earthly greatness could never have endured good laws. Even those nations that could have endured good laws could have done so only for a very brief period of their long history. Most peoples, like most men, are docile only in youth. As they grow old they become incorrigible. Once customs have become established and prejudices inveterate, it is dangerous and useless to attempt their reformation. The people, like the foolish and cowardly patient who rave at sight of the doctor, can no longer bear that any one should lay hands on its faults to remedy them.
 
@@ -1772,7 +1724,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-71.
+69.
 
 By combining dense synthesizer arrangements and metallic percussion with vocals electronically shifted in pitch above the natural range of lead vocalist Laura Les, the American duo 100 gecs exemplifies the style of contemporary electronic music known as hyperpop. This style is elastic enough to include Charli XCX, who incorporates pop melodies into the hyperpop sound, as well. The style's inclusivity has been encouraged—excessively so, many fans say—by the music-streaming service Spotify, whose popular playlist of hyperpop songs balances core figures with distinct outliers, like 1980s icon Kate Bush.
 
@@ -1796,7 +1748,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
+70.
 
 The Far Side of the World, first published in 1984, is a novel in Patrick O'Brian's Aubrey/Maturin series, which includes twenty books plus an unfinished fragment of a twenty-first. Like the rest of the books in the series, The Far Side of the World has a rather abrupt ending, but the following book, The Reverse of the Medal, picks up neatly where The Far Side of the World leaves off. Thus, the sudden ending is only an issue if one considers the books as independent texts – the Aubrey/Maturin series is best thought of as a single incredibly long work, similar to other multivolume stories, such as John Galsworthy's The Forsyte Saga.
 
@@ -1820,7 +1772,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-73.
+71.
 
 The following text is excerpted from the autobiography Eastward Spread of Western Learning written in 1909 by Yung Wing (Rong Hong), the first Chinese student to study in the United States.
 
@@ -1846,7 +1798,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+72.
 
 from Sonnets from the Portuguese (Sonnet 14). The poem is addressed to a potential lover.
 
@@ -1898,7 +1850,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
+73.
 
 The following text is adapted from Charlotte Brontë's 1857 novel The Professor.
 
@@ -1924,7 +1876,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+74.
 
 The Tower’s three parts correspond to three stages of life, or three modes of relating to the world, but not in a scheme as simple as youth, adulthood and old age. Rather, the first and third parts—or the first and third poems in a three-poem sequence—chart the internal experiences of an accelerating mind within a decelerating body. The second part is a more external reminiscence, <u>passing elegiacally over the lore of the land.</u> The dying poet is taking a nostalgic survey of his works. The first and third parts take place within a dreaming mind, while the second takes place within the dream.
 
@@ -1948,7 +1900,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+75.
 
 Olmsted foresaw the need for plans at a time when they were considered mysterious. He anticipated that city parks would ensure future prosperity for the cities by increasing the value of city real estate, as well as creating a more balanced and egalitarian life for city dwellers then and in the future. Olmsted possessed an ability to see into the future and address the future needs of city dwellers in his planning. In this way, his planning had a permanent effect on history that remains pertinent to our modern lifestyles. Even today, his concepts of city parks and landscaping are widely accepted and practiced.
 
@@ -1972,7 +1924,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+76.
 
 Experts often suggest that crime resembles an epidemic. But what kind? Economics professor Karl Smith has a good rule of thumb for categorizing epidemics: If it spreads along lines of communication, he says, the cause is information. Think Bieber Fever. If it travels along major transportation routes, the cause is microbial. Think influenza. If it spreads out like a fan, the cause is an insect. Think malaria. But if it’s everywhere, all at once—as both the rise of crime in the ’60s and ’70s and the fall of crime in the ’90s seemed to be—the cause is a molecule.
 
@@ -1996,7 +1948,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+77.
 
 The march of human intellectual progress over the last 2,500 years has been, in brief, a journey from teleological to mechanistic explanations. We have moved, slowly and tortuously, from beliefs about the “purpose” of phenomena like lightning and earthquakes to debates about which theories, equations, and mechanisms best represent them. We’ve deepened our understandings by strengthening our mode of explanation. But we can’t pat ourselves on the back just yet. We are all—even the most scientific among us—still plagued by faulty intuitions.
 
@@ -2020,7 +1972,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+78.
 
 Every Greek philosopher, whatever he may have come to think in adult life, had been taught in childhood to regard the sun and moon as gods. Anaxagoras was prosecuted for impiety because he thought that they were not alive. It was natural that a philosopher who could no longer regard the heavenly bodies themselves as divine should think of them as moved by the will of a Divine Being who had a Hellenic love of order and geometric simplicity. Thus the ultimate source of all movement is Will: on earth the capricious Will of human beings, but in heaven the unchanging Will of the Supreme Artificer.
 
@@ -2044,7 +1996,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+79.
 
 The discourse on climate change has been marked by a pivotal schism between Dr. Nora Khalid and Professor James O'Connor's approaches to mitigation strategies. Dr. Khalid, an advocate for geoengineering, posits that large-scale interventionist tactics such as solar radiation management could be indispensable in curbing the escalating global temperatures. Her publications, fortified with data-driven analysis, suggest a controlled alteration of Earth's albedo might buy the necessary time to transition to renewable energy sources. Conversely, Professor O'Connor, a proponent of ecological economics, argues for a fundamental restructuring of economic systems to align with sustainable practices, thereby reducing carbon footprints without technological dependency. His work underscores the potential risks of unforeseen consequences with artificial atmospheric interventions, advocating for a precautionary principle in addressing climate change. This divergence in viewpoints not only encapsulates the complexity of climate policy but also highlights the multifaceted nature of environmental stewardship.
 
@@ -2068,7 +2020,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+80.
 
 Life begins and ends in low oxygen. Mammalian embryos are submerged in a hypoxic environment before the cardiovascular system and placenta develop. In this low oxygen state, embryonic stem cells hum with activity, where they proliferate, activate developmental genes, and transcribe DNA in an intricate dance that choreographs the first buds of existence. When this early mass of pluripotent stem cells, the blastocyst, burrows into the lining of the uterus, access to higher oxygen levels through the maternal blood supply triggers stem cells to differentiate into cells that form the various tissues and organs. The genes that initiate and wind the clock of life eventually go dormant as key developmental milestones are reached.
 
@@ -2092,7 +2044,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+81.
 
 Renowned physicist Albert Einstein is primarily celebrated for his groundbreaking theory of relativity, a revolutionary concept that redefined our understanding of space, time, and gravity. But Einstein’s contributions extend beyond theoretical physics. He played a pivotal role in advocating for civil rights and social justice, using his platform to denounce racial segregation in the United States and promote equality. While Einstein’s scientific genius is indisputable, his legacy is further enriched by his activism, making him a multifaceted figure in history. His commitment to both scientific exploration and social progress continues to inspire generations around the world.
 
@@ -2116,7 +2068,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+82.
 
 In the Great Basin desert in Utah is a kind of time machine. Homestead Cave has been inhabited for the past 13,000 years by owls, beneath whose roosts accumulated millennia-deep piles of undigested fur and bone. By examining these piles, researchers have been able to reconstruct the region’s ecological history. It contains a very timely lesson. Those 13,000 years spanned some profound environmental upheavals. Indeed, the cave opened when Lake Bonneville receded at the last ice age’s end and the Great Basin shifted from rainfall-rich coolness to its present hot, dry state. Yet despite these changes, life was pretty stable. Different species flourished at different times, but the total amount of biological energy – a metric used by ecologists to describe all the metabolic activity in an ecosystem – remained steady.
 
@@ -2140,7 +2092,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-85.
+83.
 
 Some say that the government just gets in the way of the natural evolution of science and invention, leaving basic research – a fundamental research as a premise of a bigger breakthrough – to companies to finance the research they need. However, considering the event, which is the centennial anniversary of the publication of Einstein’s General Theory of Relativity, they confronted a new challenge, because the prominent theory was not born, fully formed, in some eureka moment; Albert Einstein chipped away at it for years, and that he was finally driven to complete it by a fierce (though collegial) rivalry with mathematician David Hilbert. They argue that if government were to leave it to the private sector to pay for basic research, most science would come to a screeching halt. What research survived would be done largely in secret, for fear of handing the next big thing to a rival. In that <u>situation</u>, Einstein might never have felt the need to finish his greatest work.
 
@@ -2164,7 +2116,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-86.
+84.
 
 Robert Browning's ‘The Lost Mistress’ is a dramatic monologue (a poem in the voice of a particular character) told from the point of view of a man whose lover has just broken things off with him. The lady wants to stay friends, and the speaker assures her that they can indeed meet again the next day—but as he wrestles with a slew of complicated feelings, it becomes clear that this will not be an easy transition. Tomorrow we meet the same then, dearest? May I take your hand in mine? Mere friends are we,—well, friends the merest Keep much that I resign: Yet I will but say what mere friends say, Or only a thought stronger; I will hold your hand but as long as all may, Or so very little longer!
 
@@ -2188,7 +2140,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+85.
 
 The contest of opinion, the election, being now decided by the voice of the nation, announced according to the rules of the Constitution, all will, of course, arrange themselves under the will of the law, and unite in common efforts for the common good. All, too, will bear in mind this sacred principle, that though the will of the majority is in all cases to prevail, that will to be rightful must be reasonable; that the minority possess their equal rights, which equal law must protect, and to violate would be oppression.
 
@@ -2212,7 +2164,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+86.
 
 Across two experiments, psychological scientists M. Mahdi Roghanizad and Vanessa Bohns found that people tend to overestimate the persuasiveness of requests sent over by email while also underestimating the effectiveness of requests made in person. In the first experiment, 45 college students were each assigned to ask 10 strangers to fill out a short personality survey. Half of the requesters were assigned to a face-to-face condition, approaching 10 unknown students on a college campus, while the other requesters sent emails to strangers chosen out of the university’s directory. Before they got started, requesters were asked how many people they thought they could get to fill out the survey. In both conditions, requesters used the same script to make the request.
 
@@ -2236,7 +2188,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+87.
 
 In many of his sculptures, artist Richard Hunt uses broad forms rather than extreme accuracy to hint at specific people or ideas. In his first major work, Arachne (1956), Hunt constructed the mythical character Arachne, a weaver who was changed into a spider, by welding bits of steel together into something that, although vaguely human, is strange and machine-like. And his large bronze sculpture The Light of Truth (2021) commemorates activist and journalist Ida B. Wells using mainly flowing, curved pieces of metal that create stylized flame.
 
@@ -2260,7 +2212,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+88.
 
 In a study of new technology adoption, Davit Marikyan et al. examined negative disconfirmation (which occurs when experiences fall short of one’s expectations) to determine whether it could lead to positive outcomes for users. The team focused on established users of “smart home” technology, which presents inherent utilization challenges but tends to attract users with high expectations, often leading to feelings of dissonance. The researchers found that many users employed cognitive mechanisms to mitigate those feelings, ultimately reversing their initial sense of disappointment.
 
@@ -2284,7 +2236,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+89.
 
 As case studies go, understanding the distribution of cultural elements in Native American communities during the historical period of the Great Plains would seem a most challenging one. Famously, there is a mixture of powerful internal and external factors, creating — for a relatively brief period in time — a seemingly distinctive set of shared elements from a linguistically diverse set of peoples. This is known across the world as the Great Plains culture. In their study, quantitative analyses show how different processes operated on two sets of cultural traits among nine High Plains groups. Moccasin decorations exhibit a pattern consistent with geographically- mediated between-group interaction. However, group variations in the religious ceremony of the Sun Dance also reveal evidence of purifying cultural selection associated with historical biases, dividing down ancient linguistic lines.
 
@@ -2308,7 +2260,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+90.
 
 Scientist Sofia Moreno's groundbreaking research on propulsion systems has significantly advanced our ability to travel further into the cosmos. Her work focuses on developing engines that can operate efficiently in the vacuum of space, reducing travel time to distant planets and stars. Alongside her, Lucas Wang has made pivotal contributions to spacecraft design, specifically in creating materials that can withstand the extreme conditions of space travel, such as radiation and temperature fluctuations. Their innovations contribute to the more comprehensive research on cosmos field.
 
@@ -2332,7 +2284,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+91.
 
 The following text is adapted from Jerome K. Jerome's 1889 novel Three Men in a Boat (To Say Nothing of the Dog). The narrator is traveling by boat with Harris and another friend. [Harris] told us anecdotes of how he had gone across the [English] Channel when it was so rough that the passengers had to be tied into their [beds], and he and the captain were the only two living souls on board who were not ill. Sometimes it was he and the second mate who were not ill; but it was generally he and one other man. If not he and another man, then it was he by himself.
 
@@ -2356,7 +2308,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+92.
 
 Mexican textile artist Victoria Villasana weaves stories of triumph, using her unique method of applying colorful yarn to photographs of people. In some works, Villasana focuses on celebrating cultural icons who are people of color, as she does in her depiction of boxer Muhammad Ali. However, in other works Villasana honors ordinary people, as she does in her captivating portrayal of a young girl sitting on a sidewalk. Villasana sees both of these approaches as ways of depicting the power and interconnectedness of all people.
 
@@ -2380,7 +2332,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
+93.
 
 The following text is from Frances E. W. Harper's 1892 novel Iola Leroy. The text describes Robert Johnson, who has recently joined the US Army. He was daring, without being rash: prompt, but not thoughtless; firm, without being harsh. Kind and devoted to the company he drilled, he soon won the respect of his superior officers and the love of his comrades.
 
@@ -2404,7 +2356,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-96.
+94.
 
 The foundational principle known as wave-particle duality has wrought a profound revolution in our comprehension of the nature of matter and energy. This fundamental tenet posits that subatomic entities, exemplified by electrons, manifest dualistic attributes, oscillating between wave-like and corpuscular characteristics contingent upon the specifics of the experimental milieu. This postulation not only confronts established paradigms in classical physics but also serves as the bedrock upon which the edifice of quantum theories is constructed. The manifestation of this duality becomes patently evident in phenomena such as the double-slit experiment, where particles exhibit interference patterns reminiscent of their undulatory counterparts.
 
@@ -2428,7 +2380,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+95.
 
 Quantum entanglement, a fundamental concept in quantum physics, describes a phenomenon where two or more particles become interconnected in such a way that the properties of one particle instantly affect the properties of the other, regardless of distance. This eerie and seemingly paradoxical behavior challenges classical notions of causality and has led to groundbreaking discoveries in the field of quantum mechanics.
 
@@ -2452,7 +2404,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+96.
 
 The Treaty of Westphalia, signed in 1648, is often regarded as a turning point in European history. This treaty marked the end of the Thirty Years' War and the Eighty Years' War; moreover, it brought about a new era characterized by the sovereignty of individual nation-states. In this context, it emphasized the principle of non-interference in each other's domestic affairs, setting the stage for the modern system of international relations.
 
@@ -2476,7 +2428,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+97.
 
 Cognitive dissonance theory posits that individuals experience discomfort when confronted with conflicting beliefs or attitudes. This discomfort motivates them to seek resolution by modifying their attitudes or beliefs to align with each other or with their actions. This theory has far-reaching implications in understanding how humans cope with inconsistencies in their thoughts and behaviors, shedding light on decision-making processes and the psychology of persuasion.
 
@@ -2500,7 +2452,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+98.
 
 The concept of intertextuality has gained significant prominence. Intertextuality refers to the intricate web of textual relationships that exist between various works of literature. This phenomenon highlights how authors draw inspiration from preexisting texts, either consciously or subconsciously, enriching their own narratives with layers of meaning. Furthermore, intertextuality underscores the dynamic nature of literary discourse, as it constantly evolves through the incorporation of diverse cultural and historical references.
 
@@ -2524,7 +2476,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
+99.
 
 This excerpt is from Middlemarch ©1874. In this story, the bachelor Mr. Brooke is talking to the scholarly clergyman Mr. Casaubon and Mr. Casaubon’s fiancé, Dorothea, who is also Mr. Brooke's niece. “A tune much iterated [of the domestic music] has the ridiculous effects of making the words in my mind perform a sort of minuet to keep time - an effect hardly tolerable...” Mr. Casaubon said. “No; but music of that sort I should enjoy,” said Dorothea. “When we were coming home from Lausanne my uncle took us to hear the great organ at Freiberg, and it made me sob.” “That kind of thing is not healthy, my dear,” said Mr. Brooke. “Casaubon, she will be in your hands now: you must teach my niece to take things more quietly, eh Dorothea?” He ended with a smile, not wishing to hurt his niece, but really thinking that it was perhaps better for her to be early married to so sober a fellow as Casaubon since she would not hear of Chettam. “It is wonderful, though,” he said to himself, “it is wonderful that she should like him.”
 
@@ -2548,33 +2500,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-102.
-
-The following text is Baron George Gordon Byron’s poem Answer to ________’s Professions of Affection, written around 1814. The poem is addressed to an unknown person.
-
-In hearts like thine ne’er may I hold a place Till I renounce all sense, all shame, all grace— That seat,— like seats, the bane of Freedom’s realm, But dear to those presiding at the helm— Is basely purchased, not with gold alone; Add Conscience, too, this bargain is your own— ‘Tis thine to offer with corrupting art The rotten borough of the human heart.
-
-What is the main idea of the text?
-
-A. The speaker is expressing disapproval towards the unknown person.
-
-B. The speaker is unimportant to the unknown person.
-
-C. The speaker is thinking of purchasing a seat.
-
-D. The speaker holds a place in the heart of the unknown person.
-
-Answer: A
-
-Domain: Information and Ideas
-
-Skill: Central Ideas and Details
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-103.
+100.
 
 Fossils of skin are rare and prized. But in caves, fine sediment deposits and low oxygen conditions help delay decomposition, says lead study author Ethan Mooney, who is pursuing a master’s degree in paleontology at the University of Toronto (U of T). And the limestone caves of Richards Spur in Oklahoma contain some of the world’s most diverse and well-preserved fossils from the Paleozoic. At that time, the caves were filled with petroleum and tar from the nearby Woodford Shale, which saturated the fossils and further protected them from decay.
 
@@ -2598,7 +2524,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+101.
 
 Some giant worms living near deep-sea vents in the ocean floor can grow up to two meters (about six feet) long. They look like long, very white tubes with red tips. They're made of material similar to your fingernails. The scientists had already established that the food chain was supported by bacteria living on pure chemicals. But these tube-worms were <u>bizarre</u>. Not only were they huge, but they also completely lacked mouths and guts. They had cousins the size of a piece of hair that had been shown to take up organic molecules as food through their skin. So that’s what the scientists assumed the tube-worms were doing.
 
@@ -2622,7 +2548,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+102.
 
 Every surface around us is covered with bacteria. One drop of seawater contains a minimum of one million bacterial cells, at least up to a depth of 200 meters; the number decreases by a factor of ten as one dives deeper. Bacteria live in all depths of the water column, all the way down to the bottom of the ocean. One gram of soil also contains roughly 10 million bacterial cells, of types different from those found in seawater. Deeper soil will hold fewer bacteria, but no surface on earth is naturally sterile, apart from places where temperatures soar, such as volcanoes. Add to the marine and soil bacteria those living in submerged sediments, another major habitat full of life, and one can estimate the total number of all bacteria on earth at a given time. It results in a number written with 30 digits, give or take a digit.
 
@@ -2646,7 +2572,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+103.
 
 It was Miss Murdstone who had arrived, and a gloomy-looking lady she was; dark, like her brother, whom she greatly resembled in face and voice; and with very heavy eyebrows, nearly meeting over her large nose, as if, being disabled by the wrongs of her sex from wearing whiskers, she had carried them to that account. She brought with her two uncompromising hard black boxes, with her initials on the lids in hard brass nails. When she paid the coachman she took her money out of a hard steel purse, and she kept the purse in a very jail of a bag which hung upon her arm by a heavy chain, and shut up like a bite. I had never, at that time, seen such a metallic lady altogether as Miss Murdstone was.
 
@@ -2670,7 +2596,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+104.
 
 Eclipses of the Sun are more numerous than those of the Moon in the proportion of about three to two, yet at any given place on the Earth more lunar eclipses are visible than solar eclipses, because eclipses of the Moon, when they occur, are visible over the whole hemisphere, or half, of the Earth that is turned towards the Moon. The area over which a total eclipse of the Sun is visible is just a belt of the Earth no more than about 150 to 170 miles wide.
 
@@ -2694,7 +2620,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+105.
 
 Thus we disagree, and government is the resultant of all these diverse views and forces. No one can say dogmatically how far democracy should go in distributing the enormously important powers of active government. Democracy is not a dogma; it is not even a dogma of free suffrage. Democracy is a life, a spirit, a growth. The primal necessity of any sort of government, democracy or otherwise, whether it be more unjust or less unjust toward special groups of its citizens, is to exist, to be a going concern, to maintain upon the whole a stable and peaceful administration of affairs.
 
@@ -2718,7 +2644,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+106.
 
 The first human coronavirus was isolated 6 decades ago from the runny noses of English school boys. In the winter of 1960-61, virologist David Tyrrell, who ran the Common Cold Unit in the United Kingdom, and co-workers looked for viruses in the boys’ handkerchief goop. When they couldn’t identify any known cold virus, they inoculated adult volunteers with extracts from the nasal washings to confirm that something in the samples caused colds. Yet nothing from those disease-bearing samples would grow in standard culture media. So they turned to an odd culture system recently developed for certain influenza and adenoviruses: cilia-bearing cells from the trachea—the natural habitat for respiratory viruses—extracted from aborted fetuses. One sample, dubbed B814, yielded a new virus. “After considerable initial doubts we now believe that the B814 strain is a virus virtually unrelated to any other known virus of the human respiratory tract,” Tyrrell and colleagues reported in 1965.
 
@@ -2742,7 +2668,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+107.
 
 In the development of sustainable energy solutions, the creation of efficient solar cells is critical. Traditional silicon-based solar cells have limitations in efficiency due to their inherent material properties. A breakthrough study introduces a novel composite material, CS-545, which integrates carbon allotropes into the silicon matrix. This composite has demonstrated an ability to surpass the Shockley-Queisser limit, enhancing light absorption and charge carrier mobility. In comparison to conventional solar cells, CS-545 shows a marked increase in power conversion efficiency, achieving a record-breaking 34% under standard test conditions. The use of carbon allotropes not only improves the electrical properties but also adds mechanical strength, making CS-545 a promising candidate for the next generation of photovoltaic devices.
 
@@ -2766,7 +2692,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+108.
 
 In 1942, Alice Dunnigan began working at the Associated Negro Press and Chicago Defender, eventually becoming the first Black woman correspondent to receive White House credentials. Dunnigan’s accomplishment is just one example of the rich history of Black journalism in the United States. That history is preserved by the National Association of Black Journalists, which was founded in Washington, DC, in 1975 to support Black media professionals and honor people like Dunnigan.
 
@@ -2790,7 +2716,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+109.
 
 Women like Juanita Moody made important early contributions to the history of US cryptology, a field concerned with secure data communication and storage. Moody worked as a cryptanalyst for the National Security Agency and was the first recipient of the National Intelligence Medal of Achievement. In this way, Moody and others like her helped make it possible for more women—such as Maureen Baginski, who currently works in intelligence and supports the FBI—to enter the field of cryptology.
 
@@ -2814,7 +2740,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+110.
 
 Chili (Capsicum spp.) is a spice, a fruit widely grown around the world that is recognized for nutraceutical (nutritional and medicinal) properties and economic value. In Benin, chili is the second cash crop after the tomato. Its annual production is about 47,162 tons. Pepper plants produce the compound capsaicin, possibly to deter mammalian herbivores. In Benin, chili pepper is grown only for food partially in the cultivable lands of the coastal areas, where soil salinity and water irrigation negatively affect the quantity and quality of the crop, and may also have a strong influence on the concentration of bioactive compounds of vegetables.
 
@@ -2838,7 +2764,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+111.
 
 The following text is from Jerome K. Jerome's 1889 novel Three Men in a Boat (To Say Nothing of the Dog). The narrator and two friends are taking a boat down the River Thames in England. In a boat, I have always noticed that it is the fixed idea of each member of the crew that he is doing everything. Harris's notion was, that it was he alone who had been working, and that both George and I had been imposing upon him. George, on the other hand, ridiculed the idea of Harris's having done anything more than eat and sleep, and had a cast-iron opinion that it was he—George himself—who had done all the labour worth speaking of.
 
@@ -2862,7 +2788,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+112.
 
 Why do African wildcats purr but leopards roar? Researchers hypothesize that this difference between the two feline species may be partly due to a U-shaped bone in their throats called the hyoid. African wildcats, which are much smaller than leopards, have a rigid hyoid that rumbles when the cat's larynx vibrates, resulting in a purr. By contrast, leopards have a somewhat flexible hyoid, and the bone is attached to the skull with a stretchy ligament that African wildcats lack. These traits allow leopards and most other species of big cats to produce powerful roars. The same traits may also prevent most big cats from purring.
 
@@ -2886,7 +2812,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+113.
 
 Researchers with Siemens and the Munich University of Applied Sciences examined video recordings of commuters walking through a major German train station on a weekday, during both the morning and evening peak commute times. Scientists analyzed the videos to determine individual pedestrians’ paths and walking speeds and used the resulting data to set the parameters for a simulation of pedestrian traffic flow. According to the authors, this kind of calibration of theoretical models using real-world data is largely missing from the most pedestrian flow models, which are under-validated and imprecise.
 
@@ -2910,7 +2836,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+114.
 
 The following is an excerpt from Thais (1890) by Anatole France. The idle father and the greedy mother let the child live as best it could, like one of the fowls in the poultry-yard. She became very clever in extracting, one by ‘one, the oboli from the belt of some drunken sailor, and in amusing the drinkers with artless songs and obscene words, the meaning of which she did not know. She passed from knee to knee, in a room reeking with the odors of fermented drinks and resiny wine-skins; then, her cheeks sticky with beer and pricked by rough beards, she escaped, clutching the oboli in her little hand, and ran to buy honey-cakes from an old woman who crouched behind her baskets under the Gate of the Moon.
 
@@ -2934,7 +2860,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+115.
 
 Scientists claim to have finally found a plausible theory for sightings of the Loch Ness Monster. She's not an aquatic reptile left over from the Jurassic era or a circus elephant that got in the water to bathe with her trunk aloft. The most likely candidate for Nessie that has surfaced in media reporting ofthe research is a giant eel. This appears to be based simply on the fact that eel DNA was detected at pretty much every location sampled in Loch Ness. Plenty of eel DNA does not confirm that Nessie is a giant eel-only that there are lots of eels. Scientists do not have monster DNA to compare with anything they found in the loch and so no one can say for sure if there is or is not a monster there.
 
@@ -2958,7 +2884,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+116.
 
 Seattle start-up Nohla Therapeutics is one research group exploring the use of umbilical cord blood cells as a countermeasure. Their strategy is to isolate blood-forming stem cells from donated cord blood, multiply them in a lab until they number in the hundreds of millions or even billions, and then infuse them into a patient. Unlike bone marrow from adult donors, cord blood transplants do not require a close match of genetic identification tags between donor and recipient cells, potentially allowing Nohla to produce vials of universal donor cells that could be frozen, thawed, and used on demand. Colleen Delaney, a company’s chief medical officer and director of the Cord Blood Program at Seattle's Fred Hutchinson Cancer Research Center, says that the work is part of a larger plan to use cord-blood-derived cells to fight a wide range of diseases, disorders, and injuries that can disrupt the bone marrow’s function.
 
@@ -2982,7 +2908,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+117.
 
 If you live in Glasgow, you are more likely to die young. Men there die a full seven years earlier than their counterparts in other UK cities. Until recently, the causes of this excess mortality remained a mystery. "Deep-fried Mars bars," some have speculated. "The weather," others suggested. For years, those reasons were as good as any. In 2012, The Economist described the situation thus: "It is as if a malign vapour rises from the Clyde at night and settles in the lungs of sleeping Glaswegians." The phenomenon has become known as the Glasgow Effect. But David Walsh, a public health programme manager at the Glasgow Centre for Population Health who led a study on the excess deaths in 2010, wasn't satisfied with how the term was being used. "It turned into a Scooby-Doo mystery but it's not an exciting thing. It's about people dying young; it's about grief."
 
@@ -3005,7 +2931,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
-121.
+118.
 
 The intellectual odyssey of Dr. Helena Markov and Professor Amir Rashid manifests as a paradigmatic juxtaposition, illuminating the nuanced divergences in their conceptual approaches to the quantum entanglement phenomenon. Dr. Markov, ensconced in the traditional Copenhagen interpretation, postulates that the observer-centric perspective is quintessential in unraveling the enigmatic nature of quantum mechanics. Her treatises, replete with empirical rigor, advocate for a deterministic universe where observer-induced collapse plays a pivotal role. In contrast, Professor Rashid, a vanguard of the many-worlds interpretation, espouses a radical ontological perspective, positing that each quantum event bifurcates reality into a multiplicity of coexisting universes. His theoretical framework, eschewing the need for an observer, delves into the realms of metaphysical speculation, challenging the epistemological boundaries of quantum mechanics. The academic discourse between these two luminaries, steeped in erudition and theoretical profundity, offers a fertile ground for scholarly debate, underscoring the intrinsic pluralism inherent in the pursuit of scientific truth.
 

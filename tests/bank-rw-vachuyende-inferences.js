@@ -342,21 +342,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 23.
 
-Austria, which, according to international indices, has relatively strong democratic institutions and low intranational income inequality, experienced an inflation rate of 2.08% in 2017, whereas Cameroon, which shows the opposite pattern on such indices, had an inflation rate of only 0.64% that year. Such a comparison may seem consistent with the theoretical critique that by diluting control over the economy, democratic institutions inhibit states' ability to counteract inflationary pressures, but when Raj Desai et al. examined democratic strength, intranational inequality, and inflation in more than 100 countries, they found that democratic strength, if associated with low inequality, restrains inflationary pressures, which would suggest that ______.
-
-Which choice most logically completes the text?
-A. factors other than Austria's political structure contributed to the country's inflation rate exceeding that of Cameroon in 2017.
-B. the 2017 difference between Austria's inflation rate and Cameroon's inflation rate is primarily but not exclusively attributable to the different levels of intranational income inequality in the two countries.
-C. international indices may have underestimated the strength of Austria's democratic institutions relative to Cameroon's.
-D. inflation in Austria in 2017 would have been higher if Austria's government had less control over the economy.
-Answer: A
-Domain: Information and Ideas
-Skill: Inferences
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-24.
-
 Numerous investigations have highlighted a correlation between the concentration of dissolved organic carbon and mercury within freshwater sources across North America. However, research conducted in Brazil by Enelton Fagnani, José Roberto Guimara, and Pedro Sérgio Fadini failed to observe this relationship, prompting some experts to speculate that this correlation might be exclusive to North America. Yet, additional research carried out in regions outside of North America, including a study by Heidi Pyhala and her team in Finland, has aligned with the findings observed in North America, with only a few studies echoing the results of Fagnani, Guimara, and Fadini's research. This implies that ______.
 
 Which choice most logically completes the text?
@@ -370,7 +355,7 @@ Skill: Inferences
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-25.
+24.
 
 Mother sealions use a foraging strategy. They build up moderate energy reserves in the form of blubber before arriving at breeding sites and then fast for 5 to 11 days after giving birth. Throughout the rest of the nursing period, which lasts from 4 months to 3 years depending on the species, mother sealions alternately forage at sea, where they replenish their fat stores, and nurse their young at breeding sites. Zoologists had assumed that females of all walrus species, by contrast, use a fasting strategy in which mother walruses, having accumulated large energy stores before they arrive at breeding sites, fast throughout the entire nursing period, which lasts from 4 to 50 days depending on the species.
 
@@ -385,7 +370,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-26.
+25.
 
 To elucidate the influence of temperature fluctuations on microorganism-driven nutrient cycles within alpine ecosystems, the research conducted by Eva Kastovska and her team involved the relocation of plant-soil cores from approximately 2,100 meters elevation in the Tatra Mountains to lower elevations between 1,700 and 1,800 meters. At these reduced elevations, the average air temperature was approximately 2°C warmer. Despite this temperature change, the composition of the microorganism community within these cores remained consistent, yet the nutrient cycling facilitated by these microorganisms was notably expedited. This unaltered microbial composition was crucial as it allowed Kastovska and her team to conclusively ascribe the observed acceleration of nutrient cycling primarily to the temperature-induced enhancements in microbial activity, rather than changes in microbial community structure.
 
@@ -400,7 +385,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-27.
+26.
 
 Rejyane P. Oliveira and her associates employed historical DNA (hDNA)—genetic material fortuitously preserved within specimens from natural history archives—to explore the evolutionary developments of the Malagasy grass species known as Xanthesthoa. This methodology, while promising unique advantages such as juxtaposing historical genetic sequences with contemporary ones, remains sparingly utilized. The primary constraint is the often degraded state of hDNA, a condition that current technological protocols and DNA extraction techniques are inadequately equipped to ameliorate effectively.
 
@@ -415,7 +400,7 @@ Skill: Inferences
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-28.
+27.
 
 To avoid predation by the bluefin tuna and other apex marine predators, several species of squid, including Sepioteuthis australis, release clouds of ink that can obscure their presence and disrupt the visual hunting strategies these predators depend on. Some marine biologists hypothesize that this behavior evolved because it requires less energy than developing dense musculature to evade predators through rapid bursts of speed. Mark A. Thompson et al. studied the defensive inking responses of squid to simulated predator attacks and analyzed the energetic cost and efficacy of these responses compared to the muscle development strategy. They discovered that various species of squid which use ink dispersal as a primary defense mechanism are also capable of short, high-speed bursts, suggesting that ______.
 
@@ -430,7 +415,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-29.
+28.
 
 In the diverse ecosystems of Madagascar's rainforests, the blue coua, a fruit-consuming bird, plays a crucial role in the propagation of forest flora by transporting seeds from the fruits it consumes to various locations (a phenomenon known as seed dispersion). Research indicates that these birds assist in spreading seeds from endangered native species, such as the voapaka tree. Yet, they distribute a greater quantity of seeds from the invasive mokara orchids and other prolific non-native species, primarily due to the abundance of these plants available for consumption. Hence, it is not surprising that ______.
 
@@ -445,7 +430,7 @@ Skill: Inferences
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-30.
+29.
 
 In the 20th century, computers were classified based on their processing power and storage capacity. This system considered factors like the speed of the processor and the amount of RAM. “Supercomputers” were the highest classification, while “personal computers” were lower in the hierarchy. The classification determined the computer's application: supercomputers were used for complex simulations, while personal computers were suited for everyday tasks. Two of the computers from this era were the CRAY-1 (80 MHz processor speed and 16 MB RAM) and the IBM 360/91 (60 MHz processor speed and 16 MB RAM). Of these two, only the CRAY-1 was classified as a supercomputer. It can therefore be concluded that ______.
 
@@ -460,7 +445,7 @@ Skill: Inferences
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-31.
+30.
 
 In September of 1995, the fictional nation of Veridia reformed its energy sector, permitting foreign entities to invest in Veridian renewable energy projects. This shift was part of a broader movement of energy sector liberalizations globally—Tralucia in 1996, Ravenna in 1998, and others followed. The prevailing perspective among energy economists at the time posited that such liberalizations would facilitate greater capital influx for domestic energy firms. Dr. Miranda Alcott analyzed the energy markets of 11 nations that underwent this liberalization wave and discovered that, on average, firms in these countries experienced little change in investment within the three years following the reforms, indicating that ______.
 
@@ -475,7 +460,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-32.
+31.
 
 The mythos surrounding the celestial architect Arion stems from a multitude of sources, including the ancient manuscript Stellar Codex, composed in the 12th century, and the more recent Chronicles of Lumina from the late 19th century. Among the most influential sources, Dr. Elara Thorne's Celestial Chronicles, authored in the early 1400s, served as a foundational text; portions of it were subsequently adapted by the poet Alaric into Saga of the Stars in 1455. However, while Saga of the Stars references the renowned Constellation Council presided over by Arion, no text predating 1455 does, suggesting that ______.
 
@@ -490,7 +475,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-33.
+32.
 
 Recent empirical investigations have demonstrated that the integration of ambient lighting significantly augments the perceived quality and aesthetic appreciation of artistic exhibits. Postulating that the absence of adequate lighting would yield antithetical results, researchers orchestrated a methodologically rigorous experiment wherein participants were instructed to appraise a curated collection of paintings within a gallery characterized by suboptimal illumination. The hypothesis posited that individuals exposed to this persistently dim lighting environment would consequently ______.
 
@@ -505,7 +490,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-34.
+33.
 
 In the early part of the twentieth century, some agronomists in the southwestern regions of Canada employed cultivation methods that had been pioneered by the Anishinaabe people many generations prior. However, it appears that only a minority of these agronomists had direct exposure to Anishinaabe agricultural practices. Given the improbability that numerous agronomists from the same period independently devised methodologies previously established by the Anishinaabe, these observations most compellingly imply that ______.
 
@@ -520,7 +505,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-35.
+34.
 
 Arthurian legends (tales related to the character of King Arthur) derive from many sources, such as Annales Cambriae, composed around 970, and the Mabinogion from the 12th and 13th centuries. One of the most significant sources, Geoffrey of Monmouth's History of the Kings of Britain, was written in Latin in the 1130s; some material from it was later adapted by the Norman poet Wace into the Roman de Brut in 1155. But while no source before 1155 includes references to the famous Round Table at which Arthur's knights assembled, both the Roman de Brut and Sir Thomas Malory's 15th-century compilation of Arthurian legends, Le Morte d’Arthur, do. It can therefore be inferred that ______
 
@@ -535,7 +520,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-36.
+35.
 
 Like many of Oahu’s fruit-eating birds on the Hawaiian island of Oahu, the red-whiskered bulbul helps forest plants spread by dropping seeds from the plants it eats at different spots (a process called seed dispersal). Ecologically, forest trees that bear seeds during periods when few other native plants bear seeds are at risk of extinction in the wild, such as the lapalapa tree. However, the birds disperse a higher number of seeds from night-blooming jasmine shrubs and other non-native plants with large populations, likely because there are so many more of those plants for them to choose from. Therefore, it isn’t surprising that ______
 
@@ -550,7 +535,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-37.
+36.
 
 Some studies can be done well with relatively little money. For example, a marketing study typically requires only data on the average amount customers spend per transaction at an online retailer. Yet it is much more expensive to conduct a longitudinal study like the Household, Income and Labour Dynamics in Australia Survey (HILDA), which looks at the economic wellbeing that can take years to develop. This requires lots of funding because
 
@@ -565,7 +550,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-38.
+37.
 
 Norway, which, according to international indices, has relatively strong democratic institutions and low intranational income inequality, experienced an inflation rate of 3.55% in 2016, whereas Cameroon, which shows the opposite pattern on such indices, had an inflation rate of only 0.86% that year. Such comparisons have engendered speculation that by diluting control over the economy, democratic institutions inhibit states’ ability to counteract inflationary pressures. To test this possibility systematically, Raj Desai et al. examined democratic strength, intranational inequality, and inflation in more than 100 countries, finding that democratic strength, if associated with low inequality, restrains inflationary pressures, suggesting that ______
 
@@ -580,7 +565,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-39.
+38.
 
 Prolonged exposure to anthropogenic noise (sounds from human sources like traffic or mining) can affect animals, as Matthew A. Wale and colleagues found in a 2018 study of shore crabs. Researchers conducted a meta-analysis of studies of how such noise affects animals and found that, for every study, relevant traits or behaviors of the animals were observably different between the exposed group and the otherwise similar but unexposed group. Although, on average, studies of arthropods showed larger differences than studies of birds did, for every class of animals examined, there were individual studies showing differences well above the average for arthropods. Therefore, the results of the meta-analysis suggest that ______
 
@@ -595,7 +580,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
+39.
 
 Scholars are increasingly exploring the communication and preservation of ecological knowledge through Indigenous songs (e.g., Kazakh songs about water and foraging quality and those of the Kaluli people about rainforest sounds). Ethnobiologist Dana Lepofsky et al. received insight from Kwaxsistalla Wathl'thla, a song keeper for the Kwakwaka'wakw people in Canada, into songs referencing the people’s use of terraced gardens in intertidal zones along the Pacific Northwest coast for the cultivation of clams for consumption. Archaeological evidence of significant increases in clam size and abundance in that area concurrent with the documented past implementation of the method described in the songs supports the conclusion that ______
 
@@ -610,7 +595,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
+40.
 
 Prolonged exposure to anthropogenic noise (sounds from human sources like traffic or mining) can affect animals, as Jessie Patrice Bunkley and Jesse Rex Barber found in a 2015 study of pallid bats. Researchers conducted a meta-analysis of studies of how such noise affects animals and found that, for every study, relevant traits or behaviors of the animals were observably different between the exposed group and the otherwise similar but unexposed group. Although, on average, studies of mammals showed larger differences than studies of birds did, for every class of animals examined, there were individual studies showing differences well above the average for mammals. Therefore, the results of the meta-analysis suggest that ______
 
@@ -625,7 +610,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-42.
+41.
 
 During the Bourbon Restoration in France (1814-1830), the right to vote required in part that a person paid at least 300 francs in direct taxes to the government. The four most common taxes (the quatre vieilles) were levied on real estate (both land and buildings); the doors and windows in taxpayer homes; the rental values of homes; and the businesses of artisans and merchants. (Foreign investments were either exempt from taxation or taxed lightly.) Although relatively few people paid the tax on real estate, it was the main means of voter qualification and accounted for over two-thirds of government receipts during this period, suggesting that during the Bourbon Restoration ______
 
@@ -640,22 +625,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
-
-To address the susceptibility of materials used in components of high-performance machinery, such as aircraft engines, to creep (deformation that is induced by persistent mechanical stress and that often occurs at elevated temperatures), materials researchers have developed silicon carbide (SiC) fibers for producing aerospace composites. Testing the thermomechanical properties of several commercially available SiC fibers, Ramakrishna T. Bhatt et al. found that in comparison with two polymer-derived SiC fibers, a nitrogen-treated SiC fiber exhibited a lower minimum creep rate, a measure of the rate at which a stress-exposed material deforms at a constant temperature and uniaxial load. The finding suggests that ______
-
-Which choice most logically completes the text?
-A. unlike the two polymer-derived SiC fibers, the nitrogen-treated SiC fiber can substantially inhibit creep, provided that temperatures and loads are consistent.
-B. aerospace composites containing the nitrogen-treated SiC fiber may have the ability to withstand mechanical stress for a longer period of time than can aerospace composites containing either of the two polymer-derived SiC fibers.
-C. composites based on the two polymer-derived SiC fibers have chemical properties that may improve the mechanical and thermal stability of aerospace equipment to a greater extent than do composites based on the nitrogen-treated SiC fiber.
-D. the two polymer-derived SiC fibers likely hold similar potential for reducing the creep resistance of materials exposed to stress and elevated temperatures, thus prolonging the lifespan of aerospace machinery.
-Answer: B
-Domain: Information and Ideas
-Skill: Inferences
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-44.
+42.
 
 In recent years, architects have heightened their focus on developing eco-conscious and sustainable buildings, as exemplified by Wyndham Clubhouse, a structure conceived by MIA Design Studio. One way to accomplish this goal is through biophilic design, which seeks to augment occupants' emotional and physical well-being by establishing a coherent relationship among the building, nature, and human biology. Along with using ecologically sensitive construction materials, biophilic designs incorporate organic or biomorphic forms and textures. Curves, therefore, are common design features because they ______
 
@@ -670,7 +640,7 @@ Skill: Inferences
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+43.
 
 New Zealand has designated the rainbow lorikeet as an invasive species that could outcompete some of the country's native species. Many other countries draw similar distinctions between invasive and native species. But researchers Alejandro Camacho and Jason McLachlan have pointed out that Earth's climate is changing in ways that challenge such designations. Climate changes may cause animals to leave their current ranges and establish new ones. Climate changes may also create good habitats in areas where a species couldn't live previously. These observations suggest that ______
 
@@ -685,7 +655,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+44.
 
 The Study on Global Ageing and Adult Health (SAGE) is a longitudinal study surveying approximately 66,000 individuals in multiple countries to glean extended trends in aging. To carry out the necessary sampling of the population over many years, SAGE needs extensive financial support, but this method provides valuable insights into causal relationships. However, when questions of causation are irrelevant, as with a sociology study seeking only to reveal the average age at which people in a given city first become parents, longitudinal methods are unnecessary, and so ______
 
@@ -700,7 +670,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+45.
 
 The many editions of James Joyce's 1922 novel Ulysses are not textually identical, and scholars debate which versions reflect Joyce's authorial intent. One no longer widely read edition is the 1984 “critical and synoptic edition” edited by Hans Walter Gabler, which followed French and German editorial theories rather than editorial traditions of the United States and United Kingdom and which was later found to have introduced errors due to Gabler's choice to consult facsimile manuscripts rather than using only originals. However, few Joyce scholars worldwide had expertise in such textual issues, and most of those who did worked on the edition with Gabler. So, it is unsurprising that initial scholarly reviews of the 1984 edition were mostly ______
 
@@ -715,7 +685,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
+46.
 
 Anthropogenic noise (sounds from human sources like traffic or mining) can affect animals, as Amy Morris-Drake and colleagues found in a 2017 study of dwarf mongooses. A meta-analysis of more than 100 such studies examining various species found that, for every study, relevant traits or behaviors of the animals were observably different between the exposed group and the otherwise similar but unexposed group, regardless of whether that difference was beneficial or detrimental for the exposed group. So while a study of fish might show a difference that benefits the exposed group, and a study of mammals might show a difference that's harmful to the exposed group, both differences are substantial. Therefore, the results of the meta-analysis suggest that ______
 
@@ -730,7 +700,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+47.
 
 Arthurian legends (tales related to the character of King Arthur) derive from many sources, such as Pa Gur yv y Porthaur, composed in the 10th century, and Tom a Lincoln from around 1607. One of the most significant sources, Geoffrey of Monmouth’s History of the Kings of Britain, was written in the 1130s; some material from it was later adapted by the Norman poet Wace into the Roman de Brut in 1155. But while the Roman de Brut includes references to the famous Round Table at which Arthur’s knights assembled, nothing written before 1155 does, which suggests that ______
 
@@ -745,7 +715,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
+48.
 
 Quasars—such as 3C 279, located in the Virgo constellation—are extremely luminous galactic nuclei powered by supermassive black holes, some of which are known to have developed within the first billion years of the formation of the universe. Based on simulations they conducted, astrophysicists Daniel Whalen, Muhammad Latif, and colleagues concluded that these early quasars developed partly as a result of rare convergences of gases in space without the need for ultraviolet backgrounds or other extreme and implausible environmental conditions that models of the early universe have included to account for the presence of these quasars. If this conclusion is correct, it suggests that ______
 
@@ -760,7 +730,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-51.
+49.
 
 Saeed M.Z.A. Tarabieh conducted a study of consumer attitudes toward Jordanian food and beverage companies and found that for consumers who value environmental conservation, their likelihood of purchasing a product decreased when their perception of the product's risk of causing environmental harm increased. Subsequently, other researchers conducted a study of various demographic groups in Brazil, investigating participants’ intentions to purchase a new skin-care product, and found that, on average, college students had the highest perception among all the demographic groups in the study of the environmental risks of the skin-care product. Assuming that the results of Tarabieh's study are broadly applicable, this finding suggests that ______
 
@@ -775,7 +745,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+50.
 
 The Mammillaria cactus M. melaleuca occurs naturally only in the state of Tamaulipas in Mexico, and the smallness of its range makes it especially vulnerable to extinction. The traditional single-species approach to conservation emphasizes the need to focus on individual species most at risk, like M. melaleuca, but recently, conservationists have argued that an ecosystem-based approach that incorporates the many interactions between the climate, terrain, and various species of a given geographical area may lead to better outcomes for all the species in a given location. If this view is correct, the single-species approach to the conservation of M. melaleuca could thus ______
 
@@ -790,7 +760,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+51.
 
 Over 600 languages are spoken in New York City in addition to English—one can find Acehnese spoken in the neighborhood of Astoria, or Greek in Auburndale. Many immigrants from north China, where Mandarin is the primary language, reside in the neighborhood of Flushing (part of New York City's borough of Queens) while those who emigrated from south China, where many people speak Cantonese or Fuzhounese as a first language, tend to reside in Chinatown, in the borough of Manhattan. Among speakers of Chinese languages, those in Flushing tend to speak Mandarin as their primary language while those in Chinatown tend to speak Cantonese or Fuzhounese as their primary language. This is most likely because ______
 
@@ -805,22 +775,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
-
-To combat predation by Arizona myotis and other insectivorous bats, many moth species, including Cycina tenera, emit ultrasonic pulses that, in some cases, disrupt the echolocation bats rely on for foraging. Some scientists have hypothesized that this capability evolved because it imposes a lower metabolic cost than does the alternative mechanism of producing chemicals that render moths noxious to bats. Nicholas T. Homziak et al. investigated the acoustic properties of moths’ ultrasonic responses to audio of bat echolocation and then assessed the palatability of the ultrasound-producing moths. They found that several moth genera that emit ultrasonic pulses capable of disrupting bat echolocation are unpalatable to bats, suggesting that ______
-
-Which choice most logically completes the text?
-A. most genera of moths that produce ultrasound capable of disrupting bat echolocation do so primarily for purposes other than evading capture by Arizona myotis and other predators.
-B. the hypothesis about the development of this ultrasonic defense likely does not account for all instances of the trait in moths.
-C. although previous findings about Cycina tenera are consistent with the hypothesis about the low metabolic cost of producing noxious chemicals, the ability to disrupt bat echolocation and unpalatability are not mutually exclusive traits.
-D. further investigations into moths’ ability to protect themselves by disrupting bat echolocation will likely find that moth genera relying on this mechanism are also generally inedible to bats.
-Answer: B
-Domain: Information and Ideas
-Skill: Inferences
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-55.
+52.
 
 In June of 1988, Morocco liberalized its stock market, meaning that it began allowing foreign individuals and businesses to invest money in Moroccan companies. This was part of a wave of stock market liberalizations around the world—Argentina in 1989, Jamaica in 1991, and so on. The standard view among economists at the time was that liberalization would make it easier for companies to raise money from investors. Economist Peter Blair Henry examined the economies of 11 countries that were part of the liberalization wave and found that, on average, companies based in those countries received significant increases in investment in the three years following liberalization, suggesting that ______
 
@@ -835,7 +790,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-56.
+53.
 
 Consumers increasingly expect that goods they purchase online will be delivered rapidly, even as soon as the day of purchase. Although efficiencies in long-distance transport of parcels have greatly improved delivery times, last-mile logistics (the final step in delivery to consumers) present a bottleneck for delivery companies. Time pressure resulting from consumer expectations is not the only challenge; other obstacles, such as high personnel costs associated with more deliveries, persist. While innovations to mitigate these challenges have been emerging—the use of cargo bikes, for instance—success has been constrained due to the additional complications that arise (e.g., cargo bikes must frequently return to depots to pick up new parcels). Accordingly, researchers suggest that ______
 
@@ -850,7 +805,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+54.
 
 To measure changes in parasite abundance over time, Chelsea Wood and colleagues counted parasite individuals preserved on specimens of Pacific herring, spotted ratfish, and six other fish species collected from Puget Sound between 1880 and 2019. Using statistical models to estimate historical populations, the researchers determined that for every 1°C increase in annual average sea surface temperature, the abundance of complex life cycle parasites like Lepeophtheirus salmonis that require at least three unique host species throughout their life cycle decreased by 38%. However, the abundance of Gyrodactylus sp. and other directly transmitted parasites, which require only one host species, was essentially unchanged. These findings suggest that ______
 
@@ -865,7 +820,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+55.
 
 Although the language of the Olmec civilization, which flourished in southern Mexico circa 1500 BCE—400 BCE, hasn’t been identified, it likely belonged to the Mixe-Zoquean family, a group of related languages whose present-day representatives are spoken in an area corresponding to ancient Olmec sites. The family can be subdivided into a Zoque branch, which includes the modern language Chiapaneco Zoque, and a Mixe branch, which includes the modern language North Central Mixe. Many words in the Mayan languages—languages spoken in the region but otherwise unrelated to the Mixe-Zoquean family—are Mixe-Zoquean in origin and were likely borrowed during the period when the Olmecs dominated the entire region. Tellingly, these words derive from the Zoque branch, suggesting that ______
 
@@ -880,7 +835,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+56.
 
 Many studies have found a positive association between levels of dissolved organic carbon and mercury in bodies of fresh water in North America. But this correlation has not been observed everywhere: Enelton Fagnani, José Roberto Guimara, and Pedro Sérgio Fadini did not find a correlation in a study conducted in Brazil, leading some scientists to hypothesize that the association is particular to North America. However, several other studies conducted outside North America, such as one by Heidi Pyhala and colleagues in Finland, showed similar results to the North American studies, while few have produced results similar to those of Fagnani, Guimara, and Fadini's study, suggesting that ______
 
@@ -895,7 +850,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+57.
 
 Sheffield United Football Club won more than half its home matches between 1947 and 2003, helping to distinguish the team as a top British professional soccer club. Additionally, Sheffield United, whose home uniform color is mainly red, was more successful in home matches than was Huddersfield Town Association Football Club, whose home uniform color is not red. Research has shown that many people associate the color red with power and dominance. Past experiences with red objects such as stop signs can even cause people to respond to the color red with caution and hesitation. These findings, if applicable in the context of athletic competitions, could suggest that in matches played at Sheffield United’s home stadium, opponents may have ______
 
@@ -910,7 +865,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+58.
 
 An analysis by Alain Elayi and colleagues of coins minted in Sidon in the fifth and fourth centuries BCE reveals a change in their composition over time: while a coin from circa 450 BCE contains about 98% silver and 1% copper, a coin from 367 BCE (the end of Ba'allIsillem II's reign) contains 74.2% silver and 24.7% copper, giving it a relatively yellowish appearance that traders would have noticed. Because coins with a silver content below 80% were widely considered unsuitable for trade, Elayi et al. speculate that a crisis in confidence in the currency occurred in Sidon around 367 BCE, which was likely relieved—despite Sidon's persistent oppressive financial obligations—as a result of Ba'allIsillem II's successor Abdi'astart I's decision to ______
 
@@ -925,7 +880,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+59.
 
 Biologists Rebecca M. Calisi-Rodriguez and George E. Bentley examined research on kestrels and black-capped chickadees, both of which have been studied in the laboratory as well as in the wild, to see how studies' settings might have affected their results. Lab studies are useful because they make it easy to control important variables, but kestrels’ surroundings can significantly affect their hormone levels. Therefore, it's not altogether surprising that when Calisi-Rodriguez and Bentley examined studies of kestrels, they found that ______
 
@@ -940,22 +895,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
-
-Manchester United Football Club won more than half its home matches between 1947 and 2003, helping to distinguish the team as a top British professional soccer club. Additionally, Manchester United, whose home uniform color is mainly red, was more successful in home matches than Cardiff City Football Club, whose home uniform color is not red. Research has shown that many people associate the color red with power and dominance. Past experiences with red objects such as stop signs can even cause people to respond to the color red with caution and hesitation. These findings, if applicable in the context of athletic competitions, could suggest that the uniforms worn by Manchester United’s players in their home matches may have ______
-
-Which choice most logically completes the text?
-A. caused Manchester United’s players to play less skillfully.
-B. increased Manchester United players’ sense of excitement.
-C. led fans to perceive the team's opponents as more dominant than they actually were.
-D. negatively affected the performance of players on opposing teams.
-Answer: D
-Domain: Information and Ideas
-Skill: Inferences
-Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-64.
+60.
 
 Saeed M.Z.A. Tarabieh conducted a study of consumer attitudes toward Jordanian food and beverage companies and found that for consumers who value environmental conservation, their likelihood of purchasing a product decreased when their perception of the product's risk of causing environmental harm increased. Subsequently, other researchers conducted a study of various demographic groups in Chile, investigating participants' intentions to purchase a new mobile phone, and found that, on average, college students had the lowest perception among all the demographic groups in the study of the environmental risks of the mobile phone. Assuming that the results of Tarabieh's study are broadly applicable, this finding suggests that ______
 
@@ -970,19 +910,5 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
-
-To understand consumer loyalty to specific online retailers, Marina Zlaatkov and colleagues conducted a survey using 58 statements as proxy indicators of customer experience with receiving online purchases. The statements were categorized by topic—e.g., statement 13, “I am eagerly awaiting the delivery of the ordered items,” was categorized as joyful anticipation—and respondents, all of whom were from Serbia (which is characterized as having a developing economy), rated the importance of each statement to their experience. Researchers found that participants placed low importance on package aesthetics and high importance on speedy delivery and package tracking, but the researchers cautioned against applying the findings to customers generally, suggesting that ______
-
-Which choice most logically completes the text?
-A. additional research is needed with participants from countries of varying levels of economic development to determine whether delivery time and tracking are more important than package design to customers broadly.
-B. customers in countries with higher levels of economic development than that of Serbia are likely to regard package design as relatively more important than delivery time and transparency.
-C. online retailers that operate in a variety of countries are more likely to increase customer loyalty if they make their deliveries in less time and allow customers to track those deliveries than if they improve their packaging.
-D. the greater importance assigned to delivery time and tracking than to package design may not be observed if the survey were to be given to a larger group of Serbian participants.
-Answer: A
-Domain: Information and Ideas
-Skill: Inferences
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 `});

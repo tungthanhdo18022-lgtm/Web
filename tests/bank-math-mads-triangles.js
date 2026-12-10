@@ -259,16 +259,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 19.
 
-Triangles $ABC$ and $DEF$ are congruent, where $A$ corresponds to $D$, and $B$ and $E$ are right angles. The measure of angle $A$ is 17°. What is the measure, in degrees, of angle $F$?
-Answer: 73
-Domain: Geometry and Trigonometry
-Skill: Triangles
-Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-
-20.
-
 In triangle $ABC$, the measure of angle $A$ is 31°, the measure of angle $B$ is 90°, and the measure of angle $C$ is $k$°. What is the value of $k$?
 A. 45
 B. 59
@@ -281,7 +271,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-21.
+20.
 
 In triangle $ABC$ and triangle $DEF$, sides $AB$ and $DE$ each have a side length of 6 inches, and angles $A$ and $D$ each have an angle measure of 40°. Which of the following additional pieces of information is sufficient to prove whether triangle $ABC$ is congruent to triangle $DEF$?
 I. The measures of angles B and C are equal.
@@ -298,7 +288,7 @@ Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 
-22.
+21.
 
 ![Triangle figure|260](tests/images/bank-math-mads-triangles/fig-8.svg)
 

@@ -567,21 +567,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 38.
 
-English poet and Shakespeare contemporary John Donne's ______ much admired during his lifetime (1572-1631) and in the decades that followed, had, at the time of their enthusiastic rediscovery by the early twentieth-century modernists, been essentially gathering dust for the intervening 250 years.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-A. works,
-B. works, were
-C. works were
-D. works had been
-Answer: A
-Domain: Standard English Conventions
-Skill: Form, Structure, and Sense
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-39.
-
 German conceptual artist Hans Müller ______ his installations to encourage viewers to become acutely conscious of how spatial dimensions influence perception, arranges towering mirrored structures into formations that transform the landscapes they inhabit.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
@@ -595,19 +580,5 @@ Skill: Form, Structure, and Sense
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
-
-If you had turned on the radio in the winter of 1970, chances are you would have heard the hit one ______ “Oh What a Day” by the Dells. The song spent ten straight weeks on the Billboard Hot 100 chart that year.
-
-Which choice completes the text so that it conforms to the conventions of Standard English?
-A. song:
-B. songs,
-C. song;
-D. song
-Answer: A
-Domain: Standard English Conventions
-Skill: Form, Structure, and Sense
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
 `});

@@ -4960,23 +4960,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 133.
 
-The following text is from a translation of María Dueñas’s 2009 novel <i>The Time in Between</i>. The narrator has just rented an apartment and is entering it for the first time.
-
-Over the years there have been many times when my destiny has delivered me unexpected moments, unforeseen twists and turns that I’ve had to handle on the fly as they appeared. Occasionally I was ready for them: very often I wasn’t. Never, however, was I so aware of entering a new stage as I was that afternoon in October when I finally dared to cross the threshold and my steps sounded hollowly in the unfurnished apartment. Behind me was a complicated past, and in front of me, like an omen, I could see a space opening out, a great empty space that time would take care of filling up.
-
-Which choice best states the main idea of the text?
-A. The narrator feels optimistic about the future success of a new business.
-B. The narrator has always had a plan for how to handle big moments in her life.
-C. The narrator recognizes that a particular moment marks a major shift in her life.
-D. The narrator wants to express her gratitude for the people who have helped her.
-Answer: C
-Domain: Information and Ideas
-Skill: Central Ideas and Details
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-134.
-
 Mushrooms, including Coprinellus micaceus and species from the genus Cantharellus, are known to use the process of evapotranspiration to maintain internal temperatures below ambient temperatures. This hypothermic behavior can be enhanced by structures such as thin gills (lamellae), whose substantial surface area contributes to evaporation. Examining fungal thermoregulation mechanisms, Radamés Cordero et al. determined that molds and yeasts also engage in evaporative cooling to facilitate hypothermia and suggest that, lacking features analogous to lamellae, these microscopic fungi aggregate into colonies to derive the benefit of greater surface area.
 
 Which choice best states the main idea of the text?
@@ -4990,7 +4973,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-135.
+134.
 
 Sociologist Matthew Salganik and colleagues conducted an experimental study to examine how social influence affects cultural markets. The researchers created an artificial online music platform where over 14,000 participants could listen to, rate, and download 48 previously unknown songs. In the control condition, participants chose songs based solely on their own evaluations without seeing data on other users’ preferences. In the social influence conditions, participants could see real-time download counts reflecting the choices of earlier listeners. Salganik and his team observed that when download counts were visible, popular songs became dramatically more popular while unpopular songs languished, demonstrating that social influence amplifies inequality in market success and makes hit songs largely unpredictable based on intrinsic quality alone.
 
@@ -5005,7 +4988,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-136.
+135.
 
 The following passage is an original text written in the style of Henry James’s 1902 novel The Wings of the Dove. Densher is observing Kate Croy in an aristocratic drawing room.
 
@@ -5022,7 +5005,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-137.
+136.
 
 Positive expressive writing is a writing technique intended to create positive mindsets through a focus on exploring and expressing thoughts and emotions such as happiness. Lauren Hoult and colleagues systematically reviewed multiple studies about different styles of positive expressive writing that included methods known as gratitude letter, satisfaction processes, and best possible self. They concluded that gratitude letter and best possible self showed the most consistent benefits for increasing happiness and fostering a positive mindset.
 
@@ -5037,7 +5020,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-138.
+137.
 
 Crematogaster nigriceps is an ant species that lives in the whistling thorn acacia tree. The canopies of acacias inhabited by C. nigriceps have a unique shape: because the ants eat the outermost leaves, these canopies are smaller and denser than the canopies of acacias without the ants. A team of scientists wanted to see if lidar (a technology that uses lasers to map landscapes from the sky) could be employed to identify acacias with C. nigriceps from above based on the trees’ shapes. The scientists found that lidar identified acacias with C. nigriceps with 82% accuracy.
 
@@ -5052,7 +5035,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-139.
+138.
 
 High-reward flowers that produce relatively high volumes of nectar are thought to be especially attractive to volcano hummingbirds and other hummingbird species. But when María A. Maglianesi and team monitored hummingbird visits to flowering plants, including Bomarea hirsuta, at Villa Mills Experimental Biological Station and other sites in Costa Rica, they found that visit frequencies weren’t influenced by nectar traits. Rather, physical compatibility of flower corollas (collections of petals) and hummingbird bills more strongly predicted hummingbird-plant interaction patterns.
 
@@ -5067,7 +5050,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-140.
+139.
 
 The following text is from Mary Crow Dog’s 1990 autobiography Lakota Woman, written in collaboration with Richard Erdoes.
 
@@ -5084,7 +5067,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-141.
+140.
 
 The following text is from Sarojini Naidu’s 1896 poem “Alabaster.”
 
@@ -5104,7 +5087,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-142.
+141.
 
 In the late 1880s, Ida B. Wells-Barnett began her journalism career and served as a newspaper editor and civil rights activist. Wells-Barnett’s accomplishment is just one example of the rich history of Black journalism in the United States. That history is preserved by the National Association of Black Journalists, which was founded in Washington, DC, in 1975 to support Black media professionals and honor people like Wells-Barnett.
 
@@ -5119,7 +5102,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-143.
+142.
 
 Although spiny lobsters and some other arthropods have long been known to actively care for their eggs and offspring, relatively little has been known about this kind of behavior in ancient insects. Now, Chenyang Cai and colleagues claim that Jurassic fossils from a site in China contain the earliest evidence of insect brood care. The researchers examined fossils of Karataviella popovi, an extinct water insect species, and found thirty adults that appear to have been storing clusters of eggs on one of their left legs. This discovery reveals that insects engaged in brood care much earlier than previously believed.
 
@@ -5134,7 +5117,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-144.
+143.
 
 Blue holes, such as Watling’s Blue Hole near San Salvador Island, are large marine sinkholes. They are typically located in areas where the ocean bedrock is made of soluble material (e.g., limestone) because rock erosion is crucial to their formation. Because of the diverse marine life they contain, blue holes attract numerous divers and scientists. In a 2024 report, the Taam Ja’ Blue Hole in Chetumal Bay, Mexico, was identified as the deepest blue hole on record, measured by Teresa Alvarez-Legorreta and colleagues to be at least 420 meters below sea level.
 
@@ -5149,7 +5132,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-145.
+144.
 
 When used to examine paintings, nonvisible light, such as infrared, can penetrate the painting’s visible surface and give art historians important insights into an artist’s process. For example, imaging the underlayers of Claude Monet’s Wisteria (1917–20) revealed that Monet had initially included water lilies but ultimately painted over them. Imaging can also provide insights into a painter’s choice of materials, showing, for example, whether a painter used Prussian blue pigment in a given work.
 
@@ -5164,7 +5147,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-146.
+145.
 
 How bright is the night sky above your home compared to truly dark wilderness areas? This is the question investigated by citizen scientists participating in the Globe at Night project. Rather than seeing simply “darkness,” trained observers recognize that night skies exist on a spectrum of brightness. By counting visible stars within specific constellations or measuring sky glow with specialized meters, participants quantify what was once just a subjective experience. These data help researchers track light pollution trends and their effects on wildlife and human health.
 
@@ -5179,7 +5162,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-147.
+146.
 
 Could a field mustard plant grow on Mars? Could a pea plant? You might assume the answer is plainly no, yet a Dutch research team recently showed that seeds from many common plant species will readily sprout in soil built to mimic Martian conditions, so long as they are given water. In fact, a few species fared better in the mock Martian soil than in ordinary Earth soil: field mustard seeds sprouted at a 30 percent rate in the simulated Martian dirt, versus only 4 percent of those sown in soil from their own home planet.
 
@@ -5194,7 +5177,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-148.
+147.
 
 Optimal foraging theory (OFT) proposes that how animals forage reflects cost-benefit trade-offs that shift from species to species and with changing ecological conditions. One such condition is lunar intensity: Nathan Upham and John Hafner reported it negatively linked to foraging by the desert kangaroo rat, whereas Eduardo Fernández-Duque and colleagues reported it positively linked to foraging by Azara’s night monkeys. OFT accounts for the gap—because the monkeys depend more heavily on sight, a brighter moon helps them more than it helps the kangaroo rats.
 
@@ -5209,7 +5192,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-149.
+148.
 
 The average age at which people in the United States start businesses is 35. Economist Andrés Hincapié studied why young adults are relatively less likely to start businesses and whether there are ways to increase entrepreneurship in early adulthood. Hincapié found that one impediment is lack of knowledge about the practical details of how businesses are started; he further found that simply providing young adults with good informational resources on the topic significantly alleviates this problem.
 
@@ -5224,7 +5207,7 @@ Skill: Inferences
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-150.
+149.
 
 In a 2024 study, Caihong Vanderburgh and colleagues examined whether the composition of soil microbial communities could affect plants’ flavor chemistry. Whereas Jimenez-Gomez et al. (2017) showed that adding specific bacterial or fungal strains to soil can yield increased vitamin C in strawberry crops, Vanderburgh and team applied intact microbial communities gathered from ecologically distinct settings across Colorado, including areas of aspen grove and sagebrush, to mustard plants and evaluated the flavor compounds in the plants’ seeds. This ensured that the microbial conditions in their experiment would better reflect the variation and complexity of naturally occurring communities.
 
@@ -5239,7 +5222,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-151.
+150.
 
 The following text is from Jerome K. Jerome’s 1889 novel <i>Three Men in a Boat (To Say Nothing of the Dog)</i>. The narrator and two friends are taking a boat down the River Thames in England.
 
@@ -5256,7 +5239,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-152.
+151.
 
 The following text is adapted from William Shakespeare’s 1598 play <i>Henry IV, Part 1</i>. King Henry is addressing noblemen who are rumored to have been disloyal.
 
@@ -5281,7 +5264,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-153.
+152.
 
 Prabuddha De et al. found that a recommender system (RS)—an algorithm that generates personalized product suggestions for online shoppers—impacted consumer behavior and increased sales, a result that was corroborated by Dokyun Lee and Kartik Hosanagar. However, Lee and Hosanagar also determined that whereas an RS had a stronger positive effect on item views for utilitarian products (e.g., toothbrushes) than for hedonic products (e.g., chocolates), the RS had a stronger positive effect on likelihood of purchase for hedonic products than for utilitarian ones.
 
@@ -5296,7 +5279,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: The text says an RS affected behavior and sales, but its effects differed by category: stronger on item views for utilitarian products, stronger on purchase likelihood for hedonic ones. A captures both — effects exist yet are not uniform in nature (views vs. purchases) or strength. B invents variety-limiting; C overstates “limited to hedonic”; D adds “overlooked,” which the text never says.
 
-154.
+153.
 
 Falcons and horses can see in three dimensions (3D), which helps them perceive distance and depth. Octopuses and squid are thought to lack 3D vision. Many researchers once thought the same about cuttlefish, but Trevor Wardill and his team wanted to test whether this assumption was true. The team studied how cuttlefish wearing 3D glasses reacted to 3D images of shrimp (a favorite prey) projected on a tank wall. Cuttlefish changed their striking position to match the 3D images, suggesting that their vision is more like that of falcons and horses than that of octopuses or squid.
 
@@ -5311,7 +5294,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-155.
+154.
 
 The Yellow Admiral, first published in 1996, is a novel in Patrick O’Brian’s Aubrey/Maturin series, which includes twenty books plus an unfinished fragment of a twenty-first. Like the rest of the books in the series, The Yellow Admiral has a rather abrupt ending, but the following book, The Hundred Days, picks up neatly where The Yellow Admiral leaves off. Thus, the sudden ending is only an issue if one considers the books as independent texts—the Aubrey/Maturin series is best thought of as a single incredibly long work, similar to other multivolume stories, such as Marcel Proust’s In Search of Lost Time.
 
@@ -5326,7 +5309,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-156.
+155.
 
 The following text is from Mary Shelley’s 1818 novel <i>Frankenstein</i>. Victor Frankenstein, who narrates this portion of text, describes the state of scientific knowledge as he began his own study of the natural world.
 
@@ -5343,7 +5326,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-157.
+156.
 
 The following text is from Frances E. W. Harper’s 1892 novel <i>Iola Leroy</i>. The text describes Robert Johnson, who has recently joined the US Army.
 
@@ -5360,7 +5343,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-158.
+157.
 
 Tanya Tagaq is a writer and musician and a member of the Inuit community of Cambridge Bay in northern Canada. Critics and fellow writers have praised her work for combining traditional Inuit stories with popular genres of literature, such as fantasy fiction. But Tagaq is not the only Indigenous writer to blend traditional stories with popular literature. In the 2016 novel Wrist, Nathan Adler successfully blended the oral storytelling tradition of their people, the Anishinaabe, with horror fiction.
 
@@ -5375,7 +5358,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-159.
+158.
 
 Like all species of baleen whales, the common minke whale feeds on tiny creatures known as krill by filtering water through bristlelike keratin structures called baleen plates. In this way, baleen whales can eat up to 30 percent of their total mass per day. And while no one would call the common minke whale small—it can have a mass as high as 4,000 kg—it is one of the smaller baleen whales and is much smaller than the fin whale, which can weigh a whopping 80,000 kg and consume as much as 24,000 kg of krill per day.
 
@@ -5390,7 +5373,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-160.
+159.
 
 A number of artists associated with hyperpop, a movement in electronic music that emerged in the 2010s, aggressively manipulate their recorded voice. The musician Arca, for example, sometimes shifts the pitch of her vocals to be much higher than that of her natural range. And even the hyperpop artists who don’t rely on pitch-shifting, such as Namasenda, often distort their vocals using digital tools. By persistently modifying the voice, hyperpop invites the listener to reflect on the extent to which digital technology mediates the human experience today.
 
@@ -5405,7 +5388,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-161.
+160.
 
 Paris has high pedestrian traffic, but simply replicating a feature of Paris associated with walkability—e.g., its high number of car-free areas—may be insufficient to induce increased walking in other cities. As urbanist Mariela Alfonzo argues, our understanding of individuals’ decision-making about whether to walk is insufficiently robust: some studies emphasize the role of climate conditions, others the role of population density, and so on, but walking decisions are made in complex contexts in which multiple conditions and needs inform individuals’ choices.
 
@@ -5420,7 +5403,7 @@ Skill: Inferences
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-162.
+161.
 
 Like all species of baleen whales, the sei whale feeds on tiny creatures known as krill by filtering water through bristlelike keratin structures called baleen plates. In this way, baleen whales can eat up to 30 percent of their total mass per day. And while no one would call the sei whale small—it can have a mass as high as 25,000 kg—it is one of the smaller baleen whales and is much smaller than the northern right whale, which can weigh a whopping 80,000 kg and consume as much as 24,000 kg of krill per day.
 
@@ -5435,7 +5418,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-163.
+162.
 
 When people think of dinosaurs with feathers, they typically think of winged dinosaurs, such as the four-winged Microraptor. However, many dinosaurs that didn’t have wings also had feathers on their bodies. For instance, research indicates that the wingless, speedy Ornithomimus likely had feathers.
 
@@ -5450,7 +5433,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-164.
+163.
 
 The following text is from María Amparo Ruiz de Burton’s 1885 novel <i>The Squatter and the Don</i>.
 
@@ -5467,7 +5450,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-165.
+164.
 
 The following text is from Julia Alvarez’s 2000 novel <i>In the Name of Salomé</i>. The narrator and her sister, daughters of a famous poet, are being tutored by Alejandro Román.
 
@@ -5484,7 +5467,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-166.
+165.
 
 Women like Minnie McNeal Kenny made important early contributions to the history of US cryptology, a field concerned with secure data communication and storage. Kenny worked for the National Security Agency (NSA) and received the NSA’s two highest awards. She also held administrative positions at the National Cryptologic School. In this way, Kenny and others like her helped make it possible for more women—such as Anna Lysyanskaya, who currently works in and teaches digital cryptography—to enter the field of cryptology.
 
@@ -5499,7 +5482,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-167.
+166.
 
 Tokyo has high pedestrian traffic, but other cities cannot increase their pedestrian traffic simply by replicating a single feature of Tokyo—e.g., its <u>high population density</u>—that is associated with walkability. As urbanist Mariela Alfonzo argues, many factors influence people’s decision-making about whether to walk: some studies have shown the importance of personal preference, others have shown the importance of perceived safety, and so on, and it is clear that none of these factors in isolation fully explains pedestrian habits in a given city.
 
@@ -5514,7 +5497,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-168.
+167.
 
 Meredith E. Protas and colleagues have explored how convergent evolution—a phenomenon that occurs when the same trait evolves independently in two reproductively separate lineages—can result from a genetic mechanism shared by both lineages. Meanwhile, Cynthia C. Steiner and colleagues have investigated how convergence occurs through different genetic mechanisms, but the relative prevalence of convergence through shared and different genetic processes is still poorly understood. This motivated biologists Delbert A. Green II and Cassandra G. Extavour to evaluate both types of convergence in a single study for their 2012 paper.
 
@@ -5529,7 +5512,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-169.
+168.
 
 R.D. Lawrence et al. found that a recommender system (RS)—an algorithm that generates personalized product suggestions for online shoppers—impacted consumer behavior and increased sales, a result that was corroborated by Dokyun Lee and Kartik Hosanagar. However, Lee and Hosanagar also determined that whereas an RS had a stronger positive effect on item views for utilitarian products (e.g., dish detergents) than for hedonic products (e.g., music albums), the RS had a stronger positive effect on likelihood of purchase for hedonic products than for utilitarian ones.
 
@@ -5544,7 +5527,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-170.
+169.
 
 Optimal foraging theory (OFT) holds that animals’ foraging behaviors reflect cost-benefit trade-offs that vary by species and with dynamic ecological circumstances. One such circumstance is lunar intensity, which Burt Kotler and colleagues found to be negatively associated with foraging by greater Egyptian gerbils but Eduardo Fernández-Duque and colleagues found to be positively associated with foraging by Azara’s night monkeys. This discrepancy is explicable in terms of OFT: the monkeys’ greater reliance on vision means that higher lunar intensity benefits them more than it benefits the gerbils.
 
@@ -5559,7 +5542,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-171.
+170.
 
 Women like Genevieve Grotjan Feinstein made important early contributions to the history of US cryptology, a field concerned with secure data communication and storage. Feinstein provided important intelligence information to US policymakers during World War II and the Cold War as a result of her decoding efforts for the Army Signal Intelligence Service. In this way, Feinstein and others like her helped make it possible for more women—such as Anna Lysyanskaya, who currently works in and teaches digital cryptography—to enter the field of cryptology.
 
@@ -5574,7 +5557,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-172.
+171.
 
 Benjamin Prud’homme and colleagues have explored how convergent evolution—a phenomenon that occurs when the same trait evolves independently in two reproductively separate lineages—can result from a genetic mechanism shared by both lineages. Meanwhile, Armin P. Moczek and colleagues have investigated how convergence occurs through different genetic mechanisms, but the relative prevalence of convergence through shared and different genetic processes is still poorly understood. This motivated biologists Delbert A. Green II and Cassandra G. Extavour to evaluate both types of convergence in a single study for their 2012 paper.
 
@@ -5589,7 +5572,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-173.
+172.
 
 Mauricio Drelichman and Hans-Joachim Voth’s research into the debt defaults of Philip II (who ruled an empire including Spain and Northern Catalonia from 1556 to 1598) relates to other work on European early modern state finance, including John Brewer’s research on taxation and warfare. But Drelichman and Voth’s unique contribution to the field is their reconstruction of the earliest extant set of annual fiscal records for any sovereign state, demonstrating in turn that Philip’s defaults were caused by short-term cash shortages, not long-term unsustainable debts.
 
@@ -5604,7 +5587,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-174.
+173.
 
 Vehicle drivetrains and many other widely used mechanical systems have moving parts that rub or slide against one another, creating friction. This friction increases energy consumption and causes wear, which decreases the stability and life span of the system. Using carbon nanotubes and oil, Jun Qu and colleagues at a US Department of Energy lab have created a coating for moving parts that reduces friction to the point where it is almost nonexistent. The new coating is suitable for common applications, unlike other approaches that require special conditions.
 
@@ -5619,7 +5602,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-175.
+174.
 
 Optimal foraging theory (OFT) holds that animals’ foraging behaviors reflect cost-benefit trade-offs that vary by species and with dynamic ecological circumstances. One such circumstance is lunar intensity, which W.J. Cresswell and Stephen Harris found to be negatively associated with foraging by European badgers but Deborah J. Curtis and colleagues found to be positively associated with foraging by mongoose lemurs. This discrepancy is explicable in terms of OFT: the lemurs’ greater reliance on vision means that higher lunar intensity benefits them more than it benefits the badgers.
 
@@ -5634,7 +5617,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-176.
+175.
 
 Hydroelectric generators and many other widely used mechanical systems have moving parts that rub or slide against one another, creating friction. This friction increases energy consumption and causes wear, which decreases the stability and life span of the system. Using carbon nanotubes and oil, Chanaka Kumara and colleagues at a US Department of Energy lab have created a coating for moving parts that reduces friction to the point where it is almost nonexistent. The new coating is suitable for common applications, unlike other approaches that require special conditions.
 
@@ -5649,7 +5632,7 @@ Skill: Inferences
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-177.
+176.
 
 Optimal foraging theory (OFT) holds that animals’ foraging behaviors reflect cost-benefit trade-offs that vary by species and with dynamic ecological circumstances. One such circumstance is lunar intensity, which Paul C. Griffiths and colleagues found to be negatively associated with foraging by snowshoe hares but Ian C. Colquhoun found to be positively associated with foraging by black lemurs. This discrepancy is explicable in terms of OFT: the lemurs’ greater reliance on vision means that higher lunar intensity benefits them more than it benefits the hares.
 
@@ -5664,7 +5647,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-178.
+177.
 
 Ye Chen and John F. Canny found that a recommender system (RS)—an algorithm that generates personalized product suggestions for online shoppers—impacted consumer behavior and increased sales, a result that was corroborated by Dokyun Lee and Kartik Hosanagar. However, Lee and Hosanagar also determined that whereas an RS had a stronger positive effect on item views for utilitarian products (e.g., diapers) than for hedonic products (e.g., glass figurines), the RS had a stronger positive effect on likelihood of purchase for hedonic products than for utilitarian ones.
 
@@ -5679,7 +5662,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-179.
+178.
 
 When people think of dinosaurs with feathers, they typically think of winged dinosaurs, such as the bat-like Ambopteryx. However, many dinosaurs that didn’t have wings also had feathers on their bodies. For instance, research indicates that the wingless, long-tailed Sinosauropteryx likely had feathers.
 
@@ -5694,7 +5677,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-180.
+179.
 
 Biologist Grace Herzel and colleagues conducted a study of how butterfly color and butterfly size relate to butterfly behavior, which wouldn’t have been possible without data gathered by students and other amateur science enthusiasts in the community. Considering over three years’ worth of data, the researchers found that black butterflies tended to be larger than brown and white butterflies, and that large butterflies were observed on orange flowers more often than any other butterflies were.
 
@@ -5709,7 +5692,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-181.
+180.
 
 In rainforests in Costa Rica, there are large kapok trees. Dead leaves and other falling things collect in the trees’ branches and break down into mats of soil. This is called canopy soil because it forms in a tree’s branches (its canopy). Scientist Catherine L. Cardelús’s 2008 study of canopy soil found that it helps preserve healthy nutrient cycling (how nutrients move through the environment) in forests.
 
@@ -5724,7 +5707,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-182.
+181.
 
 Did you know that the Warwick is just one of around three million known shipwrecks spread across the world’s oceans? Leila Hamdan and team wanted to find out how wooden shipwrecks affect the distribution of microbes on the seafloor. The researchers studied two wooden shipwrecks in the Gulf of Mexico. They placed pieces of pine and oak between 0 and 200 meters away from each shipwreck to collect samples of microbes. They found that pine and oak pieces placed about 125 meters from the shipwrecks had the most species of microbes on them.
 
@@ -5739,7 +5722,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-183.
+182.
 
 In 1910, NAACP cofounder W.E.B. Du Bois became the first editor of the organization’s magazine, The Crisis. Du Bois’s accomplishment is just one example of the rich history of Black journalism in the United States. That history is preserved by the National Association of Black Journalists, which was founded in Washington, DC, in 1975 to support Black media professionals and honor people like Du Bois.
 
@@ -5754,7 +5737,7 @@ Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-184.
+183.
 
 One challenge faced by researchers studying global urbanization is that different countries have different definitions of what constitutes an urban settlement. Many countries define urban settlements based on the number of people living in them. However, countries do not all use the same number; for example, Greenland uses a minimum population of 200, while Benin uses 10,000. Other countries use a combination of population and other factors, like how close buildings are to each other. This variation makes it difficult for researchers to compare aspects of urbanization in different countries.
 

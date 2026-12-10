@@ -325,21 +325,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 20.
 
-The bird species Saltator grossus (the slate-colored grosbeak), which weighs about 45 grams, and Microbates collaris (the collared gnatwren), which weighs about 10 grams, share territory in French Guiana with Thamnomanes caesius (the cinereous antshrike), which emits a loud alarm call when it detects predators. Biologist Ari Martinez and colleagues, who studied the ecological community these species share, hypothesized that since there is an inverse relationship between body size and vulnerability to predation, there will also be an inverse relationship between body size and sensitivity to predator warning signals from neighboring species.
-
-Which finding, if true, would most directly support Martinez and colleagues' hypothesis?
-A. When Martinez and colleagues played T. caesius alarm calls, only bird species larger than S. grossus displayed predator-avoidance behavior.
-B. M. collaris displayed predator-avoidance behavior when Martinez and colleagues played T. caesius alarm calls as well as when the researchers played control sounds of random noise.
-C. M. collaris displayed predator-avoidance behavior in response to T. caesius alarm calls played by Martinez and colleagues, whereas S. grossus did not.
-D. Many bird species smaller than S. grossus displayed predator-avoidance behavior in response to T. caesius alarm calls played by Martinez and colleagues, but none smaller than M. collaris did.
-Answer: C
-Domain: Information and Ideas
-Skill: Command of Evidence
-Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-21.
-
 The bird species Corapipo gutturalis (the white-throated manakin) practices a foraging strategy known as sallying (catching insects in flight and returning to a perch to eat them), enabling it to scan for prey and predators simultaneously. Cymbilaimus lineatus (the fasciated antshrike), on the other hand, practices foliage gleaning (picking insects off leaves), substantially limiting the bird's field of vision while foraging. Biologist Ari Martinez and colleagues, who studied the ecological community these species share in French Guiana, hypothesized that avian foraging strategies that reduce individual vigilance are associated with greater reliance on other species to watch for predators.
 
 Which finding, if true, would most directly support Martinez and colleagues' hypothesis?
@@ -353,7 +338,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-22.
+21.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-74.svg)
 
@@ -370,7 +355,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-23.
+22.
 
 The Age of Innocence is a 1920 novel by Edith Wharton set in New York City in the 1870s. In the novel, Newland Archer attends an opera. Newland compares his intellect favorably to that of other men of New York City society who are in the audience: ______
 
@@ -385,7 +370,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-24.
+23.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-76.svg)
 
@@ -402,7 +387,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-25.
+24.
 
 A Pair of Silk Stockings is an 1897 short story written by Kate Chopin. In the story, Mrs. Sommers becomes engrossed in the decision of how she should spend a recently obtained sum of money: ______
 
@@ -417,7 +402,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-26.
+25.
 
 Days per Winter That Lakes Have Surface Ice
 | Lake | Latitude (degrees) | 1980-81 | 1985-86 | 1990-91 | 1995-96 | 2000-01 | 2005-06 |
@@ -439,7 +424,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-27.
+26.
 
 Impact of Four Key Industries on Oklahoma Economy in 2017
 | Industry | Approximate total contribution by industry | Number of people employed by industry | Average contribution per employee by industry |
@@ -462,7 +447,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-28.
+27.
 
 Uncle Vanya: Scenes from Country Life in Four Acts is an 1898 play by Anton Chekhov, originally written in Russian. In the play, Professor Serebrakoff and his wife Helena have come to stay at their country estate, which Vanya manages with the help of Sonia, the professor's daughter from a previous marriage. Chekhov depicts Vanya's opinion of Professor Serebrakoff as having changed significantly, as is evident when ______
 
@@ -477,7 +462,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-29.
+28.
 
 Over time, marine mollusks called nautiloids continually add segments to their shells, and the chemical composition of each segment is influenced by the available materials in the surrounding water when the segment forms. Paleontologist Amane Tajika and colleagues analyzed the septa (the walls between shell chambers) of one male (samples labeled “M”) and one female (samples labeled “F”) nautiloid, finding that sample F04 had the same concentration of oxygen-18 as did water approximately 90 meters deep and that the oxygen-18 concentration in sample M17 matched that of water at approximately 385 meters deep. Tajika et al. concluded that sample F04 formed at a higher point in the water column than did M17.
 
@@ -492,7 +477,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-30.
+29.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-83.svg)
 
@@ -509,7 +494,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-31.
+30.
 
 Ochre sea stars live in tidal pools along the shoreline of the Pacific Ocean. At night, they move to higher shore levels in search of prey. But scientists Corey Garza and Carlos Robles noticed that ochre sea stars stayed at lower levels at night after heavy rains. Garza and Robles hypothesized that a layer of fresh water formed by rainfall was a barrier to the sea stars. To test their hypothesis, the scientists did an experiment. They placed some sea stars in a tank of seawater and other sea stars in a similar tank of seawater with a layer of fresh water on top. Then, the scientists watched the sea stars' behavior at night.
 
@@ -524,7 +509,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-32.
+31.
 
 Elaine Ostrander led an international study of domestic dogs with Andrew N. Hogan and other researchers to explore what causes very small breeds, such as toy poodles, to be so small. Scientists once thought that smaller dogs came about only after humans started deliberately breeding dogs within the last 12,000 years. But Ostrander's team claims that a certain genetic mutation strongly affects dog size and that the mutation existed long before humans started breeding dogs.
 
@@ -539,7 +524,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-33.
+32.
 
 Periods of subfreezing temperatures in Alaska have been growing shorter, potentially enabling increased carbon dioxide (CO2) absorption through greater productivity of goosefoot (Chenopodium album) plants and other vegetation, but also potentially elevating the activity of soil microorganisms. Jingfeng Xiao and her colleagues modeled seasonal changes in net CO2 in Alaska in a landscape grid of 1 square kilometer (km²) cells and again in a grid of 10 km² cells, which are finer resolutions than most models of net CO2 have achieved. The researchers concluded that variations in the landscape affect net CO2 in ways that most models are too coarse to capture.
 
@@ -554,7 +539,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-34.
+33.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-88.svg)
 
@@ -571,7 +556,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-35.
+34.
 
 Highest-Grossing Films in a Language Other Than English at the US Box Office
 | Title | Lifetime gross earnings | Opening weekend box office gross | Release date | Director | Oscar nominated? |
@@ -594,7 +579,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-36.
+35.
 
 Cuba Street in Wellington, New Zealand, is a pedestrianized street—it is closed to car traffic except in special circumstances. Students in Wellington surveyed residents about a proposal to increase the amount of car traffic allowed on Cuba Street. The survey results suggest that residents are generally against the proposal, and the students claim that much of the survey respondents' opposition stems from concerns that allowing more car traffic would diminish the distinctive character of the street.
 
@@ -609,7 +594,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-37.
+36.
 
 Average Hours Worked per Person per Year in 1950 and 2017
 | Country | 1950 | 2017 | Change in hours | Percent change in hours |
@@ -632,7 +617,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-38.
+37.
 
 Uncle Vanya: Scenes from Country Life in Four Acts is an 1898 play by Anton Chekhov, originally written in Russian. In the play, Professor Serebryakov and his wife Helena have come to stay at their country estate, which Vanya manages with the help of Sonia, the professor's daughter from a previous marriage. Chekhov portrays Helena as trying to ease tensions between Vanya and the professor, as is evident when ______
 
@@ -647,7 +632,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-39.
+38.
 
 The onsets of growing seasons in Alaska have been shifting earlier in response to climate warming, potentially enabling increased carbon dioxide (CO2) absorption through greater productivity of arctic butterbur (Petasites frigidus) plants and other vegetation, but also potentially enabling increased CO2 output through greater heterotrophic respiration (CO2 generated by the activity of soil microorganisms). Hydrologist Yonghong Yi and her colleagues developed a model incorporating numerous inputs—years of soil composition and snow cover data among them—to evaluate the effects of warming on the CO2 balance in Alaska, concluding that net CO2 is likely to increase if warming hastens spring snow melt.
 
@@ -662,7 +647,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-40.
+39.
 
 Life Among the Paiutes is an 1882 autobiographical narrative by Sarah Winnemucca Hopkins. In the work, Winnemucca directly addresses the reader to establish her authority and credibility, writing ______
 
@@ -677,7 +662,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-41.
+40.
 
 Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism Spongilla rosacea, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies about how S. rosacea responds when exposed to another type of single-celled organism, bacteria, including David C. Edman's work with Listeria monocytogenes bacteria and Jiqiang Cho's work with Croceibacter atlanticus bacteria. Alegado and colleagues concluded that neither L. monocytogenes nor C. atlanticus are likely to have played a significant role in the development of multicellular organisms.
 
@@ -692,7 +677,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-42.
+41.
 
 Male túngara frogs make complex calls to attract mates, but their calls also attract frog-biting midges, insects that feed on the frogs' blood. Researchers Ximena Bernal and Priyanka de Silva wondered if the calls alone are sufficient for midges to locate the frogs or if midges use carbon dioxide emitted by frogs as an additional cue to their prey's whereabouts, like mosquitoes do. In an experiment, the researchers placed two midge traps in a túngara frog breeding area. One trap played recordings of túngara frog calls and the other released carbon dioxide along with playing the calls. Bernal and de Silva concluded that carbon dioxide does not serve as an additional cue to frog-biting midges.
 
@@ -707,7 +692,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-43.
+42.
 
 When expressing temporal concepts, individuals often utilize an egocentric frame of reference, employing spatial directions to denote time. For instance, when discussing past events, it is customary to point towards the left using the left hand, while discussions of future occurrences typically involve pointing towards the right with the right hand, thus establishing a self-centered framework of reference. Situated on the island of Papua New Guinea, there exists a primordial tribal community known as the Yupno tribe. Some scholars claim that the egocentric referencing is common across all human races, thus the Yupno people also adopt an egocentric frame of reference, using spatial indicators to represent time.
 
@@ -722,7 +707,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-44.
+43.
 
 Mean Ratings After 21 Days
 | Measure | Mean rating for participants aware of taking a placebo | Mean rating for participants in the control group |
@@ -744,7 +729,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-45.
+44.
 
 Water flowing around an obstruction creates vortices (patterns of swirls) of varying size; by detecting the vortices, fish can determine the size and position of the obstruction. Testing by Yuzo R. Yanagisuru, Otar Akanyeti, and James C. Liao using models of three head shapes—narrow (low ratio of width to length), intermediate, and wide (high ratio of width to length)—showed that for large vortices, fish with intermediate heads would be better able than narrow-headed fish to distinguish between vortices and general turbulence in the water. A second research team has therefore hypothesized that in low-visibility conditions, intermediate-headed fish will be more likely than narrow-headed fish to detect obstructions that create large vortices.
 
@@ -759,7 +744,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-46.
+45.
 
 Peering at Adult Orangutans by Immature Orangutans
 | Individual | Site | Sex | Total number of peering events observed | Proportion of peering events directed at immigrants to immature individual's home region |
@@ -782,7 +767,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-47.
+46.
 
 Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism Salpingoeca rosetta, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies about how S. rosetta responds when exposed to another type of single-celled organism, bacteria, including Edward G. Ruby's work with Vibrio fischeri bacteria and Ana M. Cerdeño-Tarraga's work with Bacteroides fragilis bacteria. Alegado and colleagues concluded that neither V. fischeri nor B. fragilis are likely to have played a significant role in the development of multicellular organisms.
 
@@ -797,30 +782,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-48.
-
-Studies of the Effects of Tilling vs. No Tilling on Crop Yields
-| Authors | Crop | Crop yield with tilling (Kilograms per hectare) | Crop yield with no tilling (Kilograms per hectare) |
-| --- | --- | --- | --- |
-| Bharat Sharma Acharya and colleagues | soybeans | 3,062 | 2,670 |
-| Adrian Gracia-Romero and colleagues | maize | 2,420 | 2,990 |
-| Daniel Jug and colleagues | winter wheat | 4,860 | 3,910 |
-| Min Huang and colleagues | rice | 2,534 | 5,226 |
-
-Danijel Jug and colleagues found that tilling—the practice of turning soil with hoes, plows, or other machines before planting crops—was associated with an increased yield of winter wheat. But some studies of other crops have found the opposite effect, for example ______
-
-Which choice most effectively uses data from the table to complete the assertion?
-A. Min Huang and colleagues reported an even larger positive effect of no tilling on the yield of rice.
-B. Bharat Sharma Acharya and colleagues found a similar association in a study using soybeans.
-C. crop yields with tilling have ranged from 2,420 kilograms per hectare for maize to 4,860 kilograms per hectare for winter wheat.
-D. a study using winter wheat yielded 4,860 kilograms per hectare with tilling and only 3,910 kilograms per hectare without tilling.
-Answer: A
-Domain: Information and Ideas
-Skill: Command of Evidence
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-49.
+47.
 
 The Underdogs is a 1915 novel by Mariano Azuela, originally written in Spanish. In the novel, the town of Juchipila is depicted as a striking sight for a group of soldiers as they view it from afar: ______
 
@@ -835,22 +797,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
-
-Hypothesizing that lullabies, characterized by their slow tempos, are universally calming to infants, Constance M. Bainbridge and colleagues played a lullaby sung in the Scottish Gaelic language and a non-lullaby sung in the Seri language to a group of infants. The team found that the infants' heart rates decreased more during the lullaby than during the non-lullaby. Since a decrease in heart rate is associated with relaxation, the team concluded that the lullaby relaxed the infants. Noting that reduced heart rate can also be associated with increased attention, one critic argues that instead, the lullaby simply attracted the infants' attention. Bainbridge and colleagues also measured pupil size, as pupils typically become larger when a stimulus captures a person's attention.
-
-Which finding, if true, would most directly weaken the critic's claim?
-A. Blinking, which indicates attention, was equally frequent whether infants were listening to the song in Scottish Gaelic or song in Seri.
-B. Neither the Scottish Gaelic language nor the melody of the traditional Scots lullaby was familiar to infants in the study.
-C. The infants' pupils were smaller when the infants were listening to lullabies than when they were listening to non-lullabies.
-D. Parents of infants in the study chose the lullaby over the non-lullaby when asked which song by they would use to calm their child.
-Answer: C
-Domain: Information and Ideas
-Skill: Command of Evidence
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-51.
+48.
 
 Sandra Cisneros's 1984 novella The House on Mango Street made a lasting impact on US literature. Its depiction of Mexican American culture inspired later authors to examine their own heritage within their fictional works. Also influential was the book's portrayal of the main character, Esperanza, during a pivotal year of her youth. <u>This insightful depiction of a preteen girl encouraged authors who, like Cisneros herself, are Latina to use fictional works to examine experiences from their own youth.</u>
 
@@ -865,7 +812,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+49.
 
 Many insects are iridescent, or have colors that appear to shimmer and change when seen from different angles. Scientists have assumed that this feature helps to attract mates but could also attract predators. But biologist Karin Kjernsmo and a team had the idea that the shifting appearance of colors might actually make it harder for other animals to see iridescent insects. To test this idea, the team put beetle forewings on leaves along a forest path and then asked human participants to look for them. Some of the wings were naturally iridescent. Others were painted with a nonchanging color from the iridescent spectrum, such as purple or blue.
 
@@ -880,7 +827,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+50.
 
 Although most songbirds build open, cupped nests, some species build domed nests with roofs that provide much more protection. <u>Many ecologists have assumed that domed nests would provide protection from weather conditions and thus would allow species that build them to have larger geographic ranges than species that build open nests do.</u> To evaluate this assumption, a research team led by evolutionary biologist Iliana Medina analyzed data for over 3,000 species of songbirds.
 
@@ -895,7 +842,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+51.
 
 Half of the subjects in an experiment—the experimental group—consumed large quantities of a popular artificial sweetener. Afterward, this group showed lower cognitive abilities than did the other half of the subjects—the control group—who did not consume the sweetener. The detrimental effects were attributed to an amino acid that is one of the sweetener's principal constituents.
 
@@ -910,7 +857,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
+52.
 
 Wood smoke contains dangerous toxins that cause changes in human cells. Because wood smoke presents such a high health risk, legislation is needed to regulate the use of open-air fires and wood-burning stoves.
 
@@ -925,7 +872,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-56.
+53.
 
 Two decades after the Emerald River Dam was built, none of the eight fish species native to the Emerald River was still reproducing adequately in the river below the dam. Since the dam reduced the annual range of water temperature in the river below the dam from 50 degrees to 6 degrees, scientists have hypothesized that sharply rising water temperatures must be involved in signaling the native species to begin the reproductive cycle.
 
@@ -940,7 +887,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+54.
 
 When feeding, aquatic birds known as phalaropes often spin rapidly on the water's surface, pecking for food during each revolution. To execute these spins, phalaropes kick one leg harder than the other. This action creates upwelling currents. Because plankton on which phalaropes feed typically occurs in greater quantities well below the surface, it is hypothesized that by spinning phalaropes gain access to food that would otherwise be beyond their reach.
 
@@ -955,7 +902,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+55.
 
 In the field of environmental science, Dr. Julia Sanders was a pioneer in advocating for the use of sustainable agricultural practices to combat soil degradation. During her tenure at the Global Institute for Sustainable Agriculture from 1995 to 2015, Sanders posited that implementing organic farming methods would lead to a significant reduction in soil erosion rates and an increase in soil fertility over time. A researcher claims that one of Sanders' main objectives during her career was to enhance the global adoption of organic farming techniques.
 
@@ -970,7 +917,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+56.
 
 Using advanced medical procedures, it's possible to identify the cause of a disease, but only if the patient hasn't taken any medication that masks symptoms. Many patients, however, consume over-the-counter drugs that can conceal the underlying cause of their symptoms, making it difficult to diagnose the disease accurately. Therefore, it's challenging to determine the exact cause of an illness in patients who have taken such medications using standard medical procedures.
 
@@ -985,7 +932,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+57.
 
 A society's infant mortality rate is an accepted indicator of that society's general health status. Even though in some localities in the United States the rate is higher than in many developing countries, in the United States overall the rate has been steadily declining. This decline does not necessarily indicate, however, that babies in the United States are now, on the average, healthier at birth than they were in the past.
 
@@ -1000,7 +947,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+58.
 
 While many antibiotics have been effective in treating bacterial infections, there is a growing concern about antibiotic-resistant strains of bacteria. These strains have adapted to survive even when exposed to treatments that would normally eliminate them. Recent studies have focused on the role of bacterial plasmids, small DNA molecules within bacteria that can replicate independently and often carry antibiotic resistance genes. Researchers are investigating whether the presence of certain plasmids is linked to increased antibiotic resistance in bacteria.
 
@@ -1015,7 +962,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+59.
 
 Researcher: By examining slices of stalactites—calcium carbonate structures formed on the roofs of caves through water drip—we can uncover yearly changes in precipitation within specific regions across centuries and millennia. It has been observed that periods of drought identified in these slices frequently align with the downfall of ancient civilizations in those regions. My theory suggests that drought diminished the agricultural output in these locales, consequently depriving these communities of the essential resources required to manage internal conflicts and defend against outside dangers.
 
@@ -1030,7 +977,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+60.
 
 Plankton typically flourish in parts of the ocean where there are ample amounts of specific nitrogen compounds in the upper layers where they reside. However, there are regions with abundant nitrogen compounds yet scant plankton populations. These areas are characterized by notably low levels of iron, leading oceanographers to speculate that the lack of iron hinders the growth of plankton. Despite this hypothesis, when iron compounds were experimentally introduced into one of these areas, there was no significant increase in the plankton population, even though the concentration of iron in the locality rose instantly.
 
@@ -1045,7 +992,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
+61.
 
 In certain Caribbean regions, the manatee, a marine mammal at risk of extinction, has been traditionally targeted by hunters for its flesh. Observing the hunters' deep understanding of manatee behaviors, conservation advocates in the area are proposing that these hunters transition from hunting to guiding tourists on boat tours to observe manatees. Given the strong tourist attraction to these tours, this strategy holds the potential to accomplish two objectives simultaneously: providing a sustainable livelihood for the erstwhile hunters and contributing to the preservation of the manatee population.
 
@@ -1060,7 +1007,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
+62.
 
 Vitamin D is essential for maintaining bone density and overall health, with natural sources including sunlight and certain foods. In the body, vitamin D facilitates calcium absorption, crucial for bone health. Furthermore, a comprehensive study of 20,000 individuals revealed that those with the highest vitamin D levels in their blood experienced fewer bone fractures than those with the lowest levels. Therefore, a reduction in vitamin D intake is likely to increase the risk of bone fractures.
 
@@ -1075,7 +1022,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
+63.
 
 In assessing the efficacy of a vaccine, it's commonly asserted that the best indicator of future immunity is the presence of specific antibodies in an individual's bloodstream. This is under the assumption that these antibodies, once detected, confer long-term protection against the disease.
 
@@ -1090,7 +1037,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-67.
+64.
 
 As a Harvard professor delving into the intricate realm of literary publication and authorial intent, consider the case of a seminal work of prose that was first serialized in a renowned literary magazine without any supplementary material, then subsequently issued as a dedicated book replete with the author's own annotations. The theory posited by a scholar suggests that these annotations were primarily integrated into the book edition as a stratagem to enhance its marketability and appeal to a broader readership.
 
@@ -1105,7 +1052,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-68.
+65.
 
 In a scholarly inquiry into the thematic and narrative shifts in serialized Victorian novels, Professor Alistair H. Forrester and a team of literary analysts employed a linguistic software to scrutinize the frequency and pattern of emotional language across different installments. The team posited that novels serialized in weekly magazines demonstrated a marked increase in the use of emotive language in chapters immediately preceding a hiatus or conclusion of the series. To substantiate this theory, they categorized language indicative of high emotional intensity as ‘red,’ moderate intensity as ‘blue,’ and neutral or low emotional intensity as ‘yellow.’ They concluded that for Charles Dickens's “Bleak House,” the chapters leading up to the serial breaks or finales were linguistically ‘redder’ than others.
 
@@ -1120,7 +1067,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-69.
+66.
 
 Analyzing the intersection of architecture and natural adaptation in Elizabethan literature, and considering the depiction of manors and cottages in Shakespeare's plays, <u>scholars have long contended that the fortified, castle-like manors described in these works symbolize a broader territorial reach and influence of their occupants compared to the more modest, open cottages.</u> To scrutinize this assertion, a research group led by cultural historian Dr. Emilia Bassano conducted a comprehensive review of spatial and architectural references across Shakespeare's oeuvre.
 
@@ -1135,7 +1082,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-70.
+67.
 
 <u>Exterminator:</u> Using poisoned food is the most effective tactic for combating a mouse infestation. The mouse will carry the food back to the nest, causing all of the mice to die, while a trap will kill only the one mouse that falls into it. If all signs of the mice disappear for three consecutive weeks after poisoned food is used, the homeowner can be sure that the poison was successful in eradicating the mice.
 
@@ -1150,7 +1097,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-71.
+68.
 
 Mayor of Middletown: Two years ago, in order to improve the safety of our town's youth, I led the charge for a law requiring all bicycle riders to wear helmets when riding within city limits. My opponents claim the law is a failure because, last year, we had a higher incidence of bicycle accident victims with severe head injuries than in the previous year. The more important statistic, however, is the bicycle accident fatality rate, which has dropped nearly 30% since the law passed. Clearly, the helmet law has been a success.
 
@@ -1165,7 +1112,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
+69.
 
 Most car manufacturers now offer hybrid vehicles: cars and trucks, which use both standard gasoline and electricity to power their engines. Therefore, consumers who drive hybrid vehicles are using less gasoline now than before these manufacturers began offering hybrid cars and trucks.
 
@@ -1180,7 +1127,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-73.
+70.
 
 In a certain journal covering radiation oncology, it was noted by a student that, in 2009, there were 50% fewer articles about gamma knife radiation machines than there were in 2008. Most major hospitals replaced their older gamma knife technology with a newer iteration of the technology in 2009, a process that required several months. Consequently, the student assumed the decline in articles was due to the equipment changeover.
 
@@ -1195,7 +1142,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+71.
 
 Traditionally, public school instructors have been compensated according to seniority. Recently, the existing salary system has been increasingly criticized as an approach to compensation that rewards lackadaisical teaching and punishes motivated, highly qualified instruction. Instead, educational experts argue that, to retain exceptional teachers and maintain quality instruction, teachers should receive salaries or bonuses based on performance rather than seniority.
 
@@ -1210,7 +1157,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
+72.
 
 Public Safety Official: In 1998, our province's highway patrol arrested nearly 25,000 motorists for driving under the influence of alcohol. Over the past 20 years we have implemented a number of legal measures to increase penalties for driving under the influence and that have increased the number of law enforcement personnel patrolling for such offenses. This past year, even though our population has increased markedly since 1998, our province saw less than 18,000 arrests—a sure sign that these legal measures have been successful in preventing motorists from driving while under the influence.
 
@@ -1225,7 +1172,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-76.
+73.
 
 In 2001, the Peruvian government began requiring tourists to buy expensive permits to hike the remote Inca Trail, which goes to the ancient city of Machu Picchu. The total number of permits is strictly limited; in fact, only 500 people per day are now allowed to hike the Inca Trail, whereas before 2001, visitors numbered in the thousands. The Peruvian government argues that this permit program has successfully prevented deterioration of archaeological treasures along the Inca Trail.
 
@@ -1240,7 +1187,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+74.
 
 Insecticide Q is noteworthy both for its control of pests that attack crops and its benignity toward humans. However, its effects only last 30 days, a period insufficient to protect any major crop until harvest, and reapplication of Insecticide Q usually kills the crop. Insecticide P, on the other hand, can be reapplied indefinitely without damaging the crop. Therefore, Insecticide Q has no discernible use in the protection of major crops.
 
@@ -1255,7 +1202,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+75.
 
 Unlike juvenile diabetes, which is a genetic condition present from birth, type 2 diabetes is acquired later in life, generally as a result of obesity and inactivity. The number of cases of type 2 diabetes has been steadily increasing in the United States since 1970, indicating to many researchers that the U.S. population is becoming increasingly heavy and sedentary. If the government wishes to stem the spread of the disease, it should educate the public about the dangers of an inactive, calorie-laden lifestyle and promote healthful diets and exercise.
 
@@ -1270,7 +1217,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+76.
 
 Medical education in the United States has focused almost exclusively on curative medicine, while preventive care has been given scant attention. This is misguided. Medical schools should invest as much time in teaching their students how to prevent illness as in teaching them how to cure it.
 
@@ -1285,7 +1232,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+77.
 
 This passage is excerpted from Thomas Hardy, Tess of the d'Urbervilles, originally published in 1891. In this scene, Tess and her younger brother are taking beehives to deliver to another town in the early morning hours. It can be reasonably inferred from the passage that <u>Abraham is most interested in the impact that Tess's new circumstances will have on him</u>.
 
@@ -1300,7 +1247,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+78.
 
 Based on the passage, Basil believes that <u>people with exceptional traits and talents are destined to be unhappy.</u>
 
@@ -1315,7 +1262,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+79.
 
 “Mr. Cornelius Johnson, Office-Seeker” is a 1900 short story by Paul Laurence Dunbar. In the story, the narrator describes Mr. Cornelius Johnson's appearance as conveying his exaggerated sense of his importance: ______
 
@@ -1330,7 +1277,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+80.
 
 Male bowerbirds construct elaborately decorated nests, or bowers. Basing their judgment on the fact that different local populations of bowerbirds of the same species build bowers that exhibit different building and decorative styles, researchers have concluded that the bowerbuilding styles are a cultural trait rather than a genetically transmitted trait.
 
@@ -1345,7 +1292,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+81.
 
 The earliest Mayan pottery found at Colha, in Belize, is about 3,000 years old. Recently, however, 4,500-year-old stone agricultural implements were unearthed at Colha. These implements resemble Mayan stone implements of a much later period found at Colha. Moreover, the implements' designs are strikingly different from the designs of stone implements of other cultures known to have lived in the area in prehistoric times. There must surely have been Mayan settlers at Colha 4,500 years ago.
 
@@ -1360,7 +1307,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-85.
+82.
 
 Most archaeologists have held that people first reached the Americas less than 20,000 years ago by crossing a land bridge into North America. But recent discoveries of human shelters in South America dating from 32,000 years ago have led researchers to speculate that people arrived in South America first by voyaging across the Pacific and then spread northward.
 
@@ -1375,7 +1322,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-86.
+83.
 
 “Life expectancy” is the average age at death of the entire live-born population. In the middle of the nineteenth century, life expectancy in North America was 40 years whereas now it is nearly 80 years. Thus, in those days, people must have been considered old at an age that we now consider the prime of life.
 
@@ -1390,7 +1337,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+84.
 
 Microbiologist: A lethal strain of salmonella recently showed up in a European country, causing an outbreak of illness that killed two people and infected twenty-seven others. Investigators blame the severity of the outbreak on the overuse of antibiotics, since the salmonella bacteria tested were shown to be drug-resistant. But this is unlikely because patients in the country where the outbreak occurred cannot obtain antibiotics to treat illness without a prescription, and the country's doctors prescribe antibiotics less readily than do doctors in any other European country.
 
@@ -1405,7 +1352,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+85.
 
 Codex Berinensis, a Florentine copy of an ancient Roman medical treatise, is undated but contains clues to when it was produced. Its first 80 pages are by a single copyist, but the remaining 20 pages are by three different copyists, which indicates some significant disruption. Since a letter in handwriting identified as that of the fourth copyist mentions a plague that killed many people in Florence in 1148, Codex Berinensis was probably produced in that year.
 
@@ -1420,7 +1367,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+86.
 
 Proposal: Carbon dioxide and methane in the atmosphere block the escape of heat into space. So emission of these “greenhouse” gases contributes to global warming. In order to reduce global warming, emission of greenhouse gases needs to be reduced. Therefore, the methane now emitted from open landfills should instead be burned to produce electricity. Objection: The burning of methane generates carbon dioxide that is released into the atmosphere.
 
@@ -1435,7 +1382,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+87.
 
 A study of guppy fish shows that a male guppy will alter its courting patterns in response to feedback from a female guppy. Males with more orange on one side than the other were free to vary which side they showed to a female. Females were drawn to those males with more orange showing, and males tended to show the females their more orange side when courting.
 
@@ -1450,7 +1397,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+88.
 
 Several years ago, as a measure to reduce the population of gypsy moths, which depend on oak leaves for food, entomologists introduced into many forests a species of fungus that is poisonous to gypsy moth caterpillars. Since then the population of gypsy moth caterpillars and adult moths has significantly declined. Entomologists have concluded that the decline is attributable to the poisonous fungus.
 
@@ -1465,7 +1412,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+89.
 
 The gray squirrel, introduced into local woodlands ten years ago, threatens the indigenous population of an endangered owl species, because the squirrels' habitual stripping of tree bark destroys the trees in which the owls nest. Some local officials have advocated setting out poison for the gray squirrels. The officials argue that this measure, while eliminating the squirrels, would pose no threat to the owl population, since the poison would be placed in containers accessible only to squirrels and other rodents.
 
@@ -1480,7 +1427,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+90.
 
 Data from satellite photographs of the tropical rain forest in Melonia show that last year the deforestation rate of this environmentally sensitive zone was significantly lower than in previous years. The Melonian government, which spent millions of dollars last year to enforce laws against burning and cutting of the forest, is claiming that the satellite data indicate that its increased efforts to halt the destruction are proving effective.
 
@@ -1495,7 +1442,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+91.
 
 The giant Chicxulub crater in Mexico provides indisputable evidence that a huge asteroid, about six miles across, struck Earth around the time many of the last dinosaur species were becoming extinct. But this catastrophe was probably not responsible for most of these extinctions. Any major asteroid strike kills many organisms in or near the region of the impact, but there is little evidence that such a strike could have a worldwide effect. Indeed, some craters even larger than the Chicxulub crater were made during times in Earth's history when there were no known extinctions.
 
@@ -1510,7 +1457,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
+92.
 
 Nature constantly adjusts the atmospheric carbon level. An increase in the level causes the atmosphere to hold more heat, which causes more water to evaporate from the oceans, which causes increased rain. Rain washes some carbon from the air into the oceans, where it eventually becomes part of the seabed. A decrease in atmospheric carbon causes the atmosphere to hold less heat, which causes decreased evaporation from the oceans, which causes less rain, and thus less carbon is washed into the oceans. Yet some environmentalists worry that burning fossil fuels may raise atmospheric carbon to a dangerous level. It is true that a sustained increase would threaten human life. But the environmentalists should relax—nature will continually adjust the carbon level.
 
@@ -1525,7 +1472,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-96.
+93.
 
 In 1974 the speed limit on highways in the United States was reduced to 55 miles per hour in order to save fuel. In the first 12 months after the change, the rate of highway fatalities dropped 15 percent, the sharpest one-year drop in history. Over the next 10 years the fatality rate declined by another 25 percent. It follows that the reduction in the speed limit saved lives.
 
@@ -1540,7 +1487,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+94.
 
 Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism S. rosetta, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies of how S. rosetta responds when exposed to another type of single-celled organism, bacteria, including Tristan Barbeyron's work with Zobellia galactonovorans bacteria and Jongsik Chun's work with Algoriphagus mannitolivorans. Their work suggests that bacterial exposure might have played a role in the development of multicellular organisms.
 
@@ -1555,7 +1502,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+95.
 
 Neuroscientists Laura Sanchez, Carlos Martinez, and their team explored the auditory processing skills of eighteen chimpanzees. The researchers observed the brain responses of Chico (a bonobo), Lola (a chimpanzee), and other primates while they listened to three recordings: one of a classic jungle melody, another of rhythmic drumbeats, and a third consisting of random sound snippets from the first two, arranged in a nonsensical manner. Each chimpanzee was familiar with either jungle melodies or drumbeats, but not both. The team hypothesized that variations in primates' cranial structures might influence their ability to discern musical sounds from random noise.
 
@@ -1570,7 +1517,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+96.
 
 In a continuous process of growth, helicoids extend their shells by adding new layers, and the composition of each layer reflects the minerals present in the water at the time of its formation. Researchers led by Dr. Lina Marcel and her team examined the growth rings (the divisions between each shell layer) of one male (identified as “M”) and one female (identified as “F”) helicoid, noting that the mineral composition in ring F07 corresponded to that typically found in water 2 meters below the surface, while the composition in ring M22 matched water found at a depth of approximately 8 meters. Marcel and her team inferred that ring F07 was formed closer to the surface than M22.
 
@@ -1585,7 +1532,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+97.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-251.svg)
 
@@ -1602,30 +1549,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
-
-Mean Time (in Seconds) Spent per Flower for Four Pollinator Genera
-| Pollinator genus | Seconds per intact pin flower | Seconds per damaged pin flower | Seconds per intact thrum flower | Seconds per damaged thrum flower |
-| --- | --- | --- | --- | --- |
-| Habropoda | 2.7 | 5.4 | 4.1 | 9.5 |
-| Osmia | 5.2 | 8.2 | 7.1 | 8.3 |
-| Pierid | 2.6 | 4.0 | 2.4 | 1.9 |
-| Xylocopa | 2.3 | 2.8 | 2.5 | 2.2 |
-
-To study how floral damage affects the behavior of pollinators, such as bees, a team of researchers punched holes in the floral tissue of flowers from the vine yellow jessamine (Gelsemium sempervirens), a plant that produces flowers that have either a long pistil and a short stamen (pin morphs) or a short pistil and a long stamen (thrum morphs). The researchers then compared the time different insect pollinators spent visiting intact pin and thrum flowers to the time such pollinators spent visiting the artificially damaged pin and thrum flowers. The researchers concluded that the effect of floral damage on time spent per flower varied by both floral morph and the genus of the pollinator.
-
-Which choice best describes data from the table that support the researchers' conclusion?
-A. For pin flowers, damage led to longer times per flower in all pollinator genera, whereas for thrum flowers, damage led to longer times per flower only in Habropoda and Osmia.
-B. Compared with pollinators belonging to the genus Osmia, pollinators belonging to the genus Xylocopa spent less time on damaged pin flowers but more time on damaged thrum flowers.
-C. Damage led to shorter times per thrum flower in three pollinator genera (Osmia, Pierid, and Xylocopa), whereas it led to longer times per thrum flower in one pollinator genus (Habropoda).
-D. Pollinators belonging to the genus Habropoda spent 2.7 seconds on intact pin flowers and 4.1 seconds on intact thrum flowers.
-Answer: A
-Domain: Information and Ideas
-Skill: Command of Evidence
-Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-102.
+98.
 
 Monthly Temperatures and Wing Centroid Sizes of Fruit Fly Specimens
 | Month | Average High (°F) | Average Low (°F) | Average Male Wing Centroid Size (mm) | Average Female Wing Centroid Size (mm) |
@@ -1648,7 +1572,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-103.
+99.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-384.svg)
 
@@ -1665,7 +1589,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+100.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-385.svg)
 
@@ -1682,7 +1606,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+101.
 
 Days per Winter That Lakes Have Surface Ice
 | Lake | Latitude (degrees) | 1980-81 | 1985-86 | 1990-91 | 1995-96 | 2000-01 | 2005-06 |
@@ -1704,7 +1628,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+102.
 
 US Hydroelectric Power Plants, 2019
 | Plant | State | Mode | Generators in plant | Average power generation (MWh/yr) | Water source |
@@ -1727,7 +1651,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+103.
 
 Population and Population Density of African Countries in 2015
 | Country | Density (inhabitants/km²) | Area (km²) | Estimated population |
@@ -1750,7 +1674,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+104.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-404.svg)
 
@@ -1767,7 +1691,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+105.
 
 Raúl Núñez and colleagues studied how members of the Yupno, an Indigenous group in Papua New Guinea, conceptualize time. The researchers recorded Yupno speakers explaining certain temporal words and phrases, such as rormpo billak, a post-oriented expression that translates to “a couple of years ago,” and coded each speaker's manual gestures. Previous research has found a tendency in many cultures to make temporal distinctions using spatial concepts and gestures, particularly along egocentric axes (i.e., relative to the orientation of the speaker); for instance, English speakers often refer to the “front/back axis” to describe events in time. In an anthropology paper, a student claims that the tendency toward ego-based conceptualizations of time is universal.
 
@@ -1782,7 +1706,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+106.
 
 “Looking Back on Girlhood” is an 1892 short story by Sarah Orne Jewett. In the story, the narrator explains that she prefers her hometown to other places she has visited: ______
 
@@ -1797,7 +1721,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+107.
 
 East Australian humpback whales migrate up to 10,000 kilometers each year to reach their breeding grounds. Researchers long believed that migrating whales live only on the extra energy they stored up during the feeding season. But marine biologist Vanessa Pirotta and her team aren't so sure. They analyzed 20 years of observations of the migrating whales made by citizen scientists (members of the public who help collect data for scientific research). The team claims that the whales may not live only on their stored energy during migration.
 
@@ -1812,7 +1736,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+108.
 
 Highest-Grossing Films in a Language Other than English at US Box Office
 | Title | Lifetime gross earnings | Opening weekend box office gross | US release date | Director | Oscar nominated? |
@@ -1835,7 +1759,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+109.
 
 Water flowing around an obstruction creates vortices (patterns of swirls) of varying size; by detecting the vortices, fish can determine the size and position of the obstruction. Testing by Yuzo R. Yanagisuru, Otar Akanyeti, and James C. Liao using models of three head shapes—narrow (low ratio of width to length), intermediate, and wide (high ratio of width to length)—showed that for large vortices, fish with intermediate heads would be better able than wide-headed fish to distinguish between vortices and general turbulence in the water. A second research team has therefore hypothesized that in low-visibility conditions, intermediate-headed fish will be more likely than wide-headed fish to detect obstructions that create large vortices.
 
@@ -1850,7 +1774,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+110.
 
 The bird species Myiobius barbatus (the bearded flycatcher) shares some territory in French Guiana with Thamnomanes caesius (the cinereous antshrike), which emits a loud alarm call when it detects predators. Biologist Ari Martínez and colleagues recorded T. caesius alarm calls and played them in the vicinity of wild M. barbatus. Finding that the birds often froze in place or scattered into vegetation upon hearing the calls, they concluded that M. barbatus associates T. caesius alarm calls with danger.
 
@@ -1865,7 +1789,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+111.
 
 Minimum and Maximum Depths of Stony Coral Species in Caribbean and Indo-Pacific Waters
 | Species | Minimum depth (meters) | Maximum depth (meters) |
@@ -1888,7 +1812,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+112.
 
 Many pastes contain copper oxide nanoparticles (CuO-NPs), which can leach into waterways and soils via wastewater. In a 2012 study, Superb K. Misra and colleagues found that CuO-NPs can accumulate in the bodies of great pond snails (Lymnaea stagnalis). While bioaccumulation of manufactured nanoparticles may be inherently worrisome, it has been hypothesized that CuO-NP bioaccumulation in invertebrates like L. stagnalis could serve a valuable proxy role, obviating the need for manufacturers to conduct costly and intrusive sampling of vertebrate species—such as African clawed frogs (Xenopus laevis), commonly used in regulatory compliance testing—for nanoparticle bioaccumulation, as environmental protection laws currently require.
 
@@ -1903,7 +1827,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+113.
 
 Uncle Vanya: Scenes from Country Life in Four Acts is an 1898 play by Anton Chekhov, originally written in Russian. In the play, Professor Serebryakov and his wife Helena have come to stay at their country estate, which Vanya manages with the help of Sonia, the professor's daughter from a previous marriage. Chekhov portrays the professor as being unable to adjust to living at the country estate, as is evident when ______.
 
@@ -1918,7 +1842,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+114.
 
 Male tungara frogs make complex calls to attract mates, but their calls also attract frog-biting midges, insects that feed on the frogs' blood. Researchers Ximena Bernal and Priyanka de Silva wondered if the calls alone are sufficient for midges to locate the frogs or if midges use carbon dioxide emitted by frogs as an additional cue to their prey's whereabouts, like mosquitoes do. In an experiment, the researchers placed two midge traps in a tungara frog breeding area. One trap played recordings of tungara frog calls and the other released carbon dioxide along with playing the calls. Bernal and de Silva concluded that carbon dioxide does not serve as an additional cue to frog-biting midges.
 
@@ -1933,7 +1857,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+115.
 
 “A Pair of Silk Stockings” is an 1897 short story written by Kate Chopin. In the story, Mrs. Sommers becomes engrossed in the decision of how she should spend a recently obtained sum of money: ______
 
@@ -1948,7 +1872,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+116.
 
 Most Native languages belong to language families, or groups of languages whose similarities in vocabulary and grammar suggest shared descent from a single language spoken long ago. In contrast, the language spoken by the Chimariko people in a mountainous area of Northern California was an isolate, or a language with no demonstrated relationship to other languages. Isolates are more prevalent in mountainous regions, likely because challenging terrain inhibits the geographical expansion of language families. <u>Yet factors other than geographical barriers also influenced the distribution of Indigenous languages in California and elsewhere in the present-day United States.</u>
 
@@ -1963,7 +1887,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-121.
+117.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-419.svg)
 
@@ -1980,7 +1904,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-122.
+118.
 
 Over time, marine mollusks called nautiloids continually add segments to their shells, and the chemical composition of each segment is influenced by the available materials in the surrounding water when the segment forms. Paleontologist Amane Tajika and colleagues analyzed the septa (the walls between shell chambers) of one male (samples labeled “M”) and one female (samples labeled “F”) nautiloid, finding that sample F04 had the same concentration of oxygen-18 as did water approximately 90 meters deep and that the oxygen-18 concentration in sample M17 matched that of water at approximately 385 meters deep. Tajika et al. concluded that sample F04 formed at a higher point in the water column than did M17.
 
@@ -1995,7 +1919,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-123.
+119.
 
 The Virgin Group's introduction of the Virgin Atlantic airline in 1984 is an instance of brand extension—the company leveraged its brand recognition as a music retailer to enter a product category where it had not previously competed. To determine if perceived category similarity predicts consumers' likelihood of purchasing brand extensions, Alicia Grasby et al. identified 30 extended-brand pairs (e.g., the same brand of vacuum cleaner and microwave) in 52 weeks of purchases by approximately 60,000 households; for each pair, Grasby et al. had consumers rate the similarity of the product categories and calculated the change in probability of a brand in one category being purchased if the same brand was purchased in the other category.
 
@@ -2010,7 +1934,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-124.
+120.
 
 ![Graph for this question|260](tests/images/bank-rw-vachuyende-command-of-evidence/fig-422.svg)
 

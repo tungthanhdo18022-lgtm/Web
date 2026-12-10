@@ -11210,21 +11210,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 77.
 
-Generally, sleek vehicles are more aerodynamic than bulkier ones. For example, the streamlined nose of the Cessna 310 twin-engine airplane helps it glide through wind with relative ease. ______ a boxy semitruck encounters more wind resistance, making it less aerodynamic.
-
-Which choice completes the text with the most logical transition?
-A. Specifically,
-B. On the other hand,
-C. In conclusion,
-D. As a result,
-Answer: B
-Domain: Expression of Ideas
-Skill: Transitions
-Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-78.
-
 Pioneered by Les Paul in the mid-twentieth century, multitrack recording allows music producers to record songs by layering separate musical tracks on top of one another. For example, producers can first record the drums. ______ they can record the guitars on top of the drums. Last, they can record the singer’s vocals on top of the drum and guitar tracks to complete a rough mix of the song.
 
 Which choice completes the text with the most logical transition?
@@ -11238,7 +11223,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+78.
 
 Researchers in France claim that lions and koalas are among the twenty most “charismatic” animals (defined as “attractive, fascinating, or appealing”). To create their top-twenty list, researchers used survey data from Western Europe. European attitudes toward lions and koalas might not be shared around the world, ______
 
@@ -11253,7 +11238,7 @@ Skill: Transitions
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+79.
 
 At the Museum of Natural History in Washington, DC, a single specimen of the planktonic marine organism B. pumilio is preserved as the reference organism for the species. This specimen is a holotype, meaning it was the basis of the first formal scientific description of B. pumilio. ______ the reference organism for the planktonic G. inflata, preserved at the Natural History Museum in London, is a neotype, meaning it acts as a reference organism but is not the exact specimen originally described.
 

@@ -1134,30 +1134,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 47.
 
-In a study by Mika R. Moran, Daniel A. Rodriguez, and colleagues, residents of Caracas, Venezuela, and of Fortaleza, Brazil, were surveyed about parks in their cities. Of the 1,043 respondents from Caracas, 44.7% indicated that they use the city parks, and of the 938 respondents from Fortaleza, 35.7% indicated using city parks. <u>It may be tempting to assume the difference is due to different levels of access to parks:</u> however, given that the percentage of Caracas respondents who reported living within a 10-minute walk of a park was much lower than that reported by Fortaleza respondents, greater proximity alone can't explain the difference in park use.
-
-Which choice best describes the function of the underlined portion in the text as a whole?
-
-A. It introduces a counterexample to the scenario described earlier in the text.
-
-B. It provides context to help understand the scope of the researchers' survey.
-
-C. It marks a shift from a discussion of the researchers' conclusion to a discussion of their methods.
-
-D. It presents a potential explanation for the team's findings that the text goes on to refute.
-
-Answer: D
-
-Domain: Craft and Structure
-
-Skill: Text Structure and Purpose
-
-Difficulty: Medium
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-48.
-
 The following text is excerpted from the poem “Two Songs of Solitude” written by American poet Sara Teasdale in 1922:
 
 Let them think I love them more than I do,
@@ -1188,7 +1164,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-49.
+48.
 
 Wenheng Zhang and colleagues have explored how convergent evolution – a phenomenon that occurs when the same trait evolves independently in two reproductively separate lineages – can result from genetic mechanisms shared by both lineages. Meanwhile, Armin F. Moczek and colleagues have investigated how convergence occurs through different genetic mechanisms, <u>but the relative prevalence of convergence through shared and different genetic processes is poorly understood.</u> This motivated biologists Delbert A. Green II and Cassandra G. Extavour to evaluate both types of convergence in a single study for their 2012 paper.
 
@@ -1212,31 +1188,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-50.
-
-Though John Crowley, author of The Translator, is not as well known as the most widely read American writers of the past fifty years, his work has had several influential champions, including the poet James Merrill and the literary critic Harold Bloom. In his afterword to Crowley's book Little, Big, Bloom argues that the novel adroitly blends what playwright Friedrich Schiller termed the naive and sentimental modes—while Schiller thought works could be classified as either naive (seeking to describe reality) or sentimental (seeking to develop ideas), Little, Big fuses both modes of writing.
-
-Which choice best describes the overall structure of the text?
-
-A. It accounts for a writer's lack of popular appeal, cites a literary figure who appreciates that writer, and summarizes the qualities that make the writer's work unique.
-
-B. It identifies a writer whose work is regarded as difficult to read, brings up two admirers of that writer's work, and gives information that may make the writer's work more accessible to new readers.
-
-C. It mentions a writer whose work is not widely known, presents two people who hold a positive opinion of that writer, and gives a reason why one of those people holds that opinion.
-
-D. It describes a writer's successful career, presents two literary figures who were supporters of that writer's career, and explains why the writer was able to achieve what he did.
-
-Answer: C
-
-Domain: Craft and Structure
-
-Skill: Text Structure and Purpose
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-51.
+49.
 
 The following text is adapted from Adib Khorram's 2018 novel Darius the Great Is Not Okay. Darius, a teenager from the United States, is visiting his grandparents, Babou and Mamou, in Iran. They are preparing for a holiday celebration.
 
@@ -1266,7 +1218,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-52.
+50.
 
 The following text is adapted from Jason Reynolds's 2016 novel Ghost. The narrator, who is in middle school, is at a bus stop.
 
@@ -1292,7 +1244,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-53.
+51.
 
 In 1967, Ed Bradley was hired by CBS News and eventually became the first Black White House correspondent for CBS. Bradley's accomplishment is just one example of the rich history of Black journalism in the United States. <u>That history is preserved by the National Association of Black Journalists, which was founded in Washington, DC, in 1975 to support Black media professionals and honor people like Bradley.</u>
 
@@ -1316,7 +1268,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-54.
+52.
 
 In Washington State, the Tahoma Tribe's cultural center showcases its heritage, using traditional culture as a guiding principle for exhibit design. This approach provides tribal members with a deep connection to their history and culture. Similarly, the Chinook Tribe in Dakota follows this model in their cultural center, emphasizing a connection to their ancestral roots. These tribal-operated centers are distinct from conventional museums, which often target broader, non-tribal audiences and employ different strategies in presenting indigenous artifacts. This distinction highlights the unique role of tribal cultural centers in preserving and celebrating indigenous heritage.
 
@@ -1340,7 +1292,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-55.
+53.
 
 Scholars have long posited that the extinction of saber-toothed tigers in South America was primarily due to human hunting, specifically using Gainey point spears. To investigate this theory, an anthropologist conducted a unique experiment. He replicated the massive physique of a saber-toothed tiger using a substantial mound of clay and then propelled a Gainey point spear at it using a mechanical launcher. The spear managed to penetrate only a few inches into the clay, insufficient to inflict lethal damage on a saber-toothed tiger. This led the anthropologist to conclude that the use of these spears was unlikely the principal reason for the species' extinction.
 
@@ -1364,7 +1316,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-56.
+54.
 
 Like all species of baleen whales, the sei whale feeds on tiny creatures known as krill by filtering water through bristlelike keratin structures called baleen plates. In this way, baleen whales can eat up to 30 percent of their total mass per day. And while no one would call the sei whale small – <u>it can have a mass as high as 25,000 kg</u> – it is one of the smaller baleen whales and is much smaller than the northern right whale, which can weigh a whopping 80,000 kg and consume as much as 24,000 kg of krill per day.
 
@@ -1388,7 +1340,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-57.
+55.
 
 This text is written by John Hossack in his “Speech of John Hossack, convicted of a Violation of the Fugitive Slave Law, before Judge Drummond, of the United States District Court, Chicago, IL.”
 
@@ -1414,7 +1366,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-58.
+56.
 
 The following passage is excerpted from an autobiographical novel by Maya Angelou and describes an incident from her youth. When I finished the cookies she brushed off the table and brought a thick, small book from the bookcase. I had read A Tale of Two Cities and found it up to my standards as a romantic novel. She opened the first page and I heard poetry for the first time in my life. “It was the best of times and the worst of times...” Her voice slid in and curved down through and over the words. She was nearly singing. I wanted to look at the pages. <u>Were they the same that I had read? Or were there notes, music, lined on the pages, as in a hymn book?</u> “How do you like that?” It occurred to me that she expected a response.
 
@@ -1438,7 +1390,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-59.
+57.
 
 The text is from "Culture and Anarchy," an influential 19th-century critique of culture by the British poet and critic Matthew Arnold, written in 1869.
 
@@ -1464,7 +1416,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-60.
+58.
 
 Paul C. Griffiths and colleagues showed that high moonlight intensity inhibits the activity of the snowshoe hare (Lepus americanus), a result explicable in terms of benefits and costs: greater lunar intensity may not enable the hares to increase foraging success enough to offset the higher chance of detection by predatory wolves or hawks. Most other nocturnal mammals respond to lunar intensity variations similarly to snowshoe hares, but mongoose lemurs (Eulemur mongoz) display the opposite pattern, as their heavy reliance on visual foraging results in a different balance of reward and risk.
 
@@ -1488,7 +1440,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-61.
+59.
 
 The following text is adapted from Matthew Arnold’s 1869 nonfiction book Culture and Anarchy.
 
@@ -1514,7 +1466,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-62.
+60.
 
 This text is adapted from Jane Eyre ©1847. In this chapter, Jane, who works as a tutor and governess, describes a change in employment. A new chapter in a novel is something like a new scene in a play, and when I draw up the curtain this time, reader, you must fancy you see a room in the George Inn at Millcote, with such large figured papering on the walls as inn rooms have. Reader, though I look comfortably accommodated, I am not very tranquil in my mind. I thought when the coach stopped here there would be some one to meet me; I looked anxiously round as I descended the wooden steps the “boots” placed for my convenience, expecting to hear my name pronounced, and to see some description of carriage waiting to convey me to Thornfield. Nothing of the sort was visible, and when I asked a waiter if any one had been to inquire after a Miss Eyre, I was answered in the negative: so I had no resource but to request to be shown into a private room: and here I am waiting, while all sorts of doubts and fears are troubling my thoughts.
 
@@ -1538,7 +1490,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-63.
+61.
 
 “A memory” by Lola Ridge describes a speaker’s memories of a specific emotional night she spent with the listener on the shore of a tropic sea. I remember The crackle of the palm trees Over the mooned white roofs of the town... The shining town... And the tender fumbling of the surf [...] The moon hung above us like a golden mango, And the moist air clung to our faces, [...] And we watched the out-flung sea Rolling to the purple edge of the world, Yet ever back upon itself... As we... Inadequate night... And mooned white memory Of a tropic sea... How softly it comes up Like an ungathered lily.
 
@@ -1562,7 +1514,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-64.
+62.
 
 Robert Schumann’s orchestral music has been underappreciated and misunderstood for many years by critics and audiences alike. The nineteenth-century virtuoso’s works for the piano are acknowledged as brilliant masterworks. However, his large-scale orchestral works have always suffered by comparison to those of contemporaries such as Mendelssohn and Brahms. Perhaps this is because Schumann’s works should be measured with a different yardstick. His works are often considered poorly orchestrated, but they actually have an unusual aesthetic. He treats the orchestra as he does the piano: one grand instrument with a uniform sound. This is so different from the approach of most composers that, to many, it has seemed like a failing rather than a conscious artistic choice.
 
@@ -1586,7 +1538,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-65.
+63.
 
 This text is adapted from Meg Wolitzer, The Wife. Originally published in 2003. The narrator, a student at Smith College, a women’s college, is enrolled in a creative writing class in the 1950s. That night after dinner, I climbed to the upper reaches of the Neilson Library. On tall steel shelves around me were ancient bound volumes of scientific abstracts: Annals of Phytochemistry... I wondered if anyone would ever again open any of these books again, or whether they’d remain shut for eternity, like some spell-fastened door in a fairy tale. Should I be the one to open them, to plant kisses on their frail crisp pages and break the spell? Did it make sense to try and write? What if no one ever read what I wrote, what if it languished untouched on the chilled shelf of a college library forever? I sat down at a carrel, looking around at the <u>ignored</u> spines of books, the lightbulbs suspended in their little cages, and I listened to the <u>distant</u> scrapes of chair legs and the rumble of a <u>lone</u> book cart being rolled along one of the levels of the stacks.
 
@@ -1610,7 +1562,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-66.
+64.
 
 This text is excerpted from The House of the Seven Gables. ©1851. In this scene, set in the American Colonies when they were still governed by England, Colonel Pyncheon holds a party at his home for a visiting English dignitary. Accordingly, with such a tramp of his ponderous riding boots as might of itself have been audible in the remotest of the seven gables, he advanced to the door, which the servant pointed out, and made its new panels reecho with a loud, free knock. Then, looking round, with a smile, to the spectators, he awaited a response. As none came, however, he knocked again, but with the same unsatisfactory result as at first. And now, being a trifle choleric in his temperament, the lieutenant-governor uplifted the heavy hilt of his sword, wherewith he so beat and banged upon the door, that, as some of the bystanders whispered, the racket might have disturbed the dead. Be that as it might, it seemed to produce no awakening effect on Colonel Pyncheon. When the sound subsided, the silence through the house was deep, dreary, and oppressive, notwithstanding that the tongues of many of the guests had already been loosened by a surreptitious cup or two of wine or spirits.
 
@@ -1634,7 +1586,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-67.
+65.
 
 A US appeal court has said a Madrid museum has the right to retain a painting by Camille Pissarro that was stolen by the Nazis from a Jewish family, in the latest twist in a decades-long legal battle that has pitted the Spanish institution against the heirs of Jewish refugees. In a decision published on Tuesday, the ninth US circuit court of appeals in Pasadena, California, said the Thyssen-Bornemisza museum may keep the 1897 French impressionist work, Rue Saint-Honoré in the Afternoon, Effect of Rain. <u>While the decision was unanimous</u>, one of the judges said in a separate opinion that she had hoped Spain would voluntarily return the artwork to the family.
 
@@ -1658,7 +1610,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-68.
+66.
 
 Popularized in sixteenth- and seventeenth-century England by such poets as William Shakespeare and Philip Sidney, the sonnet sequence (a series of fourteen-line poems unified by overarching thematic concerns) remains a prevalent poetic genre. Although the sonnet’s intricate, rule-bound structure makes writing even one sonnet—let alone an entire series—intrinsically challenging, more recent poets from Gwendolyn Brooks to Terrance Hayes have undertaken sonnet sequences, likely in part because of the opportunity the genre presents for showcasing a poet’s virtuosity and ingenuity.
 
@@ -1682,7 +1634,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-69.
+67.
 
 Paintings by the Florida Highwaymen—an informal collective of prolific landscape artists active in Florida during the 1950s and ‘60s—are recognizable by their reiteration of the same general compositional structures and subjects: moonlit waters and grassy inland rivers, to name two. But there was room for individuation: Sylvester Wells’s Fire Sky Palms, for example, may resemble other Highwaymen paintings at first glance, but his works stand out for their occasional depictions of scenes from everyday life.
 
@@ -1706,7 +1658,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-70.
+68.
 
 The following text is excerpted from the poem Remembering Puerto Cabello written in 1844 by the 19th-century Venezuelan poet Don Abigail Razzano. Puerto Cabello is a port city in northern Venezuela that was founded in the 16th century.
 
@@ -1742,7 +1694,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-71.
+69.
 
 Berlin has high pedestrian traffic, but simply replicating a feature of Berlin associated with walkability—e.g., its dense concentration of services—may be insufficient to induce increased walking in other cities. As urbanist Mariela Alfonzo argues, our understanding of individuals' decision-making about whether to walk is insufficiently robust: <u>some studies emphasize the role of average commuting distance, others the role of perceived safety, and so on, but walking decisions are made in complex contexts in which multiple conditions and needs inform individuals' choices.</u>
 
@@ -1766,31 +1718,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-72.
-
-Catherine L. Cardelús is a researcher who studies canopy soil. Canopy soil is formed in a tree’s branches (its canopy) when dead leaves and other falling things collect. This material breaks down, becoming canopy soil. Canopy soil helps preserve a healthy water cycle (how water moves through the environment) in rainforests. This benefit is one reason Cardelús is interested in the canopy soils in large leafy trees in rainforests in Costa Rica.
-
-Which choice best describes the text’s overall structure?
-
-A. It introduces a researcher and gives information about what she researches.
-
-B. It presents an idea and mentions a researcher who disagrees with that idea.
-
-C. It compares the sizes of two types of trees over several years.
-
-D. It explains a disagreement between researchers and how it was resolved.
-
-Answer: A
-
-Domain: Craft and Structure
-
-Skill: Text Structure and Purpose
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-73.
+70.
 
 Extraterrestrial life, that familiar science-fiction trope, that kitschy fantasy, that CGI nightmare, has become a matter of serious discussion, a “risk factor,” a “scenario.” How has ET gone from sci-fi fairytale to a serious scientific endeavor modeled by macroeconomists, funded by fiscal conservatives, and discussed by theologians? Because, following a string of remarkable discoveries over the past two decades, the idea of alien life is not as far-fetched as it used to seem. Discovery now seems inevitable and possibly imminent.
 
@@ -1814,7 +1742,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-74.
+71.
 
 The debate over whether synthetic diamonds are more beneficial for the planet compared to mined diamonds is complex, with experts divided on the issue. <u>Synthetic diamonds are promoted as being both more socially ethical and environmentally friendly than their mined counterparts, grown in laboratories using modern techniques rather than extracted from the earth.</u> However, claims by the mining industry highlight socioeconomic benefits and dispute the environmental advantage, citing a report that lab-grown diamonds produce three times more greenhouse gases per carat than mined diamonds.
 
@@ -1838,31 +1766,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-75.
-
-Why do rusty-spotted cats purr but jaguars roar? Researchers hypothesize that this difference between the two feline species may be partly due to U-shaped bone in their throats called the hyoid. Rusty-spotted cats, which are much smaller than jaguars, have a rigid hyoid that rumbles when the cat’s larynx vibrates, resulting in a purr. By contrast, jaguars have a somewhat flexible hyoid, and the bone is attached to the skull with a stretchy ligament that rusty-spotted cats lack. These traits allow jaguars and most other species of big cats to produce powerful roars. The same traits may also prevent most big cats from purring.
-
-Which choice best describes the overall structure of the text?
-
-A. The text compares the habitats of two species, then explains how those habitats are changing.
-
-B. The text presents a theory about two species, then discusses facts that weaken it.
-
-C. The text poses a question about two species, then presents a possible answer.
-
-D. The text describes a behavior shared by two species, then discusses other behaviors shared by them.
-
-Answer: C
-
-Domain: Craft and Structure
-
-Skill: Text Structure and Purpose
-
-Difficulty: Easy
-
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-76.
+72.
 
 <u>We are</u> told that every atom has a tiny nucleus containing positively charged protons and uncharged neutrons, swarmed by a cloud of speedy electrons. We are also told that like charges, such as protons, repel each other with a force that shoots up to infinity as they get closer. Even worse, you can’t get much closer than two protons in the nucleus of an atom. So what’s keeping atomic nuclei from flying apart? Obviously, some other force must be at work inside the atom, something that we can’t detect at our human scale. Physicists call this the “strong nuclear force.” But where does it come from?
 
@@ -1886,7 +1790,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-77.
+73.
 
 There are all degrees of proficiency in knowledge of the world. It is sufficient to our present purpose to indicate three. One class lives to the utility of the symbol, esteeming health and wealth a final good. Another class lives above this mark, to the beauty of the symbol, as the poet and artist and the naturalist and man of science. A third class lives above the beauty of the symbol to the beauty of the thing signified; these are wise men. The first class has common sense; the second, taste; and the third, spiritual perception. Once in a long time, a man traverses the whole scale, and sees and enjoys the symbol solidly, then also has a clear eye for its beauty, and lastly, while he pitches his tent on this sacred volcanic isle of nature, does not offer to build <u>houses and barns</u> thereon, reverencing the splendor of the God which he sees bursting through each chink and cranny.
 
@@ -1910,7 +1814,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-78.
+74.
 
 The forbidding sea known as the Southern Ocean surrounds Antarctica with a chilly current, locking it in a deep freeze like a moat reaching to the ocean floor. <u>Dangerous icebergs hide in its gloom: its churning swells sometimes serve up freak waves that can easily flip ships.</u> In this violent place, Victor Smetacek hopes to transform Earth’s atmosphere. Since the 1980s, Smetacek has studied the plankton—tiny animals, protists, algae, and bacteria—that fill the Southern Ocean. Plankton is our planet’s most prolific life form, providing the base layer of the global food chain.
 
@@ -1934,7 +1838,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-79.
+75.
 
 Can tomato plants grow on Mars? Can pea plants? You might think the answer to these questions is obviously no, but researchers in Europe recently showed that many common plant species can thrive in soil designed to simulate Martian conditions, as long as water is supplied. In fact, some species actually did better in Martian soil than in Earth soil: 84 percent of tomato plants grown in simulated Martian soil developed leaves, compared with 57 percent that did when planted in soil from their home planet.
 
@@ -1958,7 +1862,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-80.
+76.
 
 Vertical gene transfer involves the transmission of genetic material from a parent to offspring; horizontal gene transfer, on the other hand, involves the exchange of genetic material between organisms not in a parent-offspring relationship. <u>While horizontal gene transfer is common among prokaryotes—single-celled organisms, such as the bacteria Brevundimonas diminuta and Massilia timonae—it has rarely been observed among eukaryotes (multicellular organisms).</u> However, new studies suggest that horizontal gene transfer is more common in eukaryotes than originally thought.
 
@@ -1982,7 +1886,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-81.
+77.
 
 Though John Crowley, author of Four Freedoms, is perhaps not as well known as the most commercially successful American writers of the past fifty years, influential figures have championed his work, including the poet James Merrill and the literary critic Harold Bloom. In his afterword to Crowley’s book Little, Big, Bloom praises the novel’s adroit blend of what playwright Friedrich Schiller termed the naive and sentimental modes—while Schiller thought works could be classified as either naive (seeking to describe reality) or sentimental (seeking to develop ideas), Little, Big demonstrates that a work can be both.
 
@@ -2006,7 +1910,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-82.
+78.
 
 The following text is from Lady Gregory’s 1904 play Spreading the News. Mrs. Tarpey, Bartley, and Mrs. Fallon have been buying and selling goods at the local fair.
 
@@ -2034,7 +1938,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-83.
+79.
 
 Three Men in a Boat is a humorous novel written by the British writer Jerome K. Jerome in 1889.
 
@@ -2060,7 +1964,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-84.
+80.
 
 Mexican textile artist Victoria Villasana weaves stories of triumph, using her unique method of applying colorful yarn to photographs of people. In some weeks, Villasana focuses on celebrating cultural icons who are people of color, as she does in her depiction of boxer Muhammad Ali. However, in other works, Villasana honored ordinary people, as she does in her cultivating portrayal of a woman making tortillas. Villasana sees both of these approaches as ways of depicting the power and interconnectedness of all people.
 
@@ -2084,7 +1988,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-85.
+81.
 
 When people think of dinosaurs with feathers, they typically think of winged dinosaurs, such as the bat-like Ambopteryx. However, many dinosaurs that didn’t have wings also had feathers on their bodies. For instance, research indicates that the wingless, large Yutyrannus likely had feathers.
 
@@ -2108,7 +2012,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-86.
+82.
 
 The body schema is the brain's internal model of the physical self: how it moves, what belongs to it, what doesn't, and so on. This is a complex and delicate piece of equipment. The neurologist Oliver Sacks tells of a man who wakes up in the hospital after a stroke to find that somebody has played a horrible joke. For some reason there's a rubbery, cadaverous leg in bed with him. Disgusted, he grabs the leg and throws it out of bed. Unfortunately, it is attached to him. A part of the man's body schema has become corrupted in such a way that he can no longer process the fact that his leg belongs to him.
 
@@ -2132,7 +2036,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-87.
+83.
 
 Recent advancements in ohmic heating were made through research in Mexico on the preservation of corn flour and tortillas. Ohmic heating is generally considered to be an improvement over more conventional thermal preservation methods: whereas conventional methods transfer energy from the surface of a food to its interior, ohmic heating passes electric current through food products to generate heat within the food itself, thus reducing industrial cooking times.
 
@@ -2156,7 +2060,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-88.
+84.
 
 The text is from President James Monroe's Seventh Annual Message to Congress on December 2, 1823, which explores a key U.S. foreign policy statement. The Monroe Doctrine declared that the Western Hemisphere was off-limits to new European colonization and that any attempt by European powers to control or influence states in the Americas would be viewed as a threat to U.S. security.
 
@@ -2182,7 +2086,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-89.
+85.
 
 The following text is from Annie Dillard's 1987 autobiographical novel An American Childhood. The narrator is a young girl living in Pittsburgh. I walked. My mother had given me the freedom of the streets as soon as I could say our telephone number. I walked and memorized the neighborhood. I made a mental map and located myself upon it. At night in bed, I rehearsed the small world's scheme and set challenges: <u>Find the store using backyards only. Imagine a route from the school to my friend's house.</u>
 
@@ -2206,7 +2110,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-90.
+86.
 
 Our dependence on unicellular opportunists goes deeper still: our digestive processes, blood pressure, and immune system depend on thousands of species of scavenger bacteria that live primarily in our gut and make up our microbiome. These organisms patrol the intricate chemical pathways of the gut and perform duties that, under normal circumstances, keep things running smoothly. The overuse of antibiotics, our favorite pharmaceutical pest-control system, often compromise healthy systemic function by destroying healthful bacteria as well as harmful ones. Research into how these microorganisms has exploded in recent years, particularly regarding how they interact with human chemistry to regulate our hormones, our blood sugar, and even our mood.
 
@@ -2230,7 +2134,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-91.
+87.
 
 As any good contractor will tell you, a sound structure requires stable materials. But atoms, the building blocks of everything we know and love – bunnies, brownies, and best friends – don’t appear to be models of stability. Why are some atoms, like sodium, so hyperactive while others, like helium, are so aloof? Why do the electrons that inhabit atoms jump around so strangely, from one bizarrely shaped orbital to another? And why do protons, the bits that give atoms their heft and personality, stick together at all?
 
@@ -2254,7 +2158,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-92.
+88.
 
 Jaak Panksepp, the founder of the new field of affective neuroscience, says animals do in fact have complex emotional lives. Humans who have had electrical stimulation in the corresponding brain locations also reported intense rage, which lends credence to the idea of animal subjectivity. Scientists who study animal behavior increasingly accept the idea that <u>fear</u> keeps animals away from predators, <u>lust</u> draws them toward each other, <u>panic</u> motivates their social solidarity, and <u>care</u> glues their parent - offspring bonds. Just like us, they have an inner life because it helps them navigate their outer life.
 
@@ -2278,7 +2182,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-93.
+89.
 
 The Federalist Papers are a collection of 85 essays written by Alexander Hamilton, John Jay, and James Madison. They were published pseudonymously in the Daily Advertiser and other New York newspapers in 1787-88 and argue that New Yorkers should vote to ratify the proposed United States Constitution. Though the authorship of most of the individual essays is certain, that of a few is in question: for instance, while No. 12, The Utility of the Union in Respect to Revenue, was surely penned by Hamilton, No. 52, The House of Representatives, may have been written by either Hamilton or Madison.
 
@@ -2302,7 +2206,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-94.
+90.
 
 The following text is adapted from Jean Webster's 1912 novel 'Daddy-Long-Legs.' The narrator, a young college student, writes in detail about her weekly experiences.
 
@@ -2328,7 +2232,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-95.
+91.
 
 Dubautia arborea is a plant species that is part of a plant family collectively <u>known as the Silversword Alliance</u>, which exclusively grows on the Hawaiian Islands. The plants in this alliance have exhibited a broad spectrum of phenotypes, with some species maturing into vines, while others diversify into forms such as shrubs and trees. All species within the Silversword Alliance have evolved from a single ancestor, the tarweed plant, which arrived in the Hawaiian Islands about 5 million years ago. As the tarweed adapted to the various habitats of the Hawaiian Islands, its progeny gradually evolved into the diverse species we see today.
 
@@ -2352,7 +2256,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-96.
+92.
 
 Many films from the early 1900s have been lost. These losses include several films by the first wave of Black women filmmakers. We know about these lost movies only from small pieces of evidence. For example, an advertisement for Jennie Louise Touissant Welcome’s documentary Doing Their Bit still exists. There’s a reference in a magazine to Tressie Souders’s film A Woman’s Error. And Maria P. Williams’s The Flames of Wrath is mentioned in a letter and a newspaper article, and one image from the movie was discovered in the 1990s.
 
@@ -2376,7 +2280,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-97.
+93.
 
 I am a shell. From me you shall not hear
 
@@ -2426,7 +2330,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-98.
+94.
 
 If done right, public transport can be faster, more comfortable, and cheaper than the private automobile. In Shanghai, German-made magnetic levitation trains skim over elevated tracks at 266 miles an hour, whisking people to the airport at a third of the speed of sound. In provincial French towns, electric-powered streetcars run silently on rubber tires, sliding through narrow streets along a single guide rail set into cobblestones. From Spain to Sweden, Wi-Fi equipped high-speed trains seamlessly connect with highly ramified metro networks, allowing commuters to work on laptops as they prepare for same-day meetings in once distant capital cities. In Latin America, China, and India, working people board fast-loading buses that move like subway trains along dedicated busways, leaving the sedans and SUVS of the rich mired in dawn-to-dusk traffic jams. And some cities have transformed their streets into cycle-path freeways, making giant strides in public health and safety and the sheer livability of their neighborhoods-in the process turning the workaday bicycle into a viable form of mass transit.
 
@@ -2450,7 +2354,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-99.
+95.
 
 The Jiroft culture is a hypothetical society that lived in the third millennium BC in Iran. The first indication of the culture was found in 2001 when scientists evaluated confiscated artefacts, but many were skeptical of the find because it did not have an archaeological context and may contain forgeries. However, the site of Konar Sandal in Iran is now being excavated, and archaeologists have discovered two mounds, a citadel, and tablets with an unknown script that might prove a vital link to understanding whether the Jiroft culture actually existed. What is the main purpose of the text? A. It casts doubt on the existence of an ancient culture. B. It reveals flaws in the theory that an ancient culture existed. C. It outlines the current understanding of an ancient culture. D. It presents incompatible findings regarding an ancient culture.
 
@@ -2464,7 +2368,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-100.
+96.
 
 While life is a special kind of complex chemistry, the elements involved are nothing special: carbon, hydrogen, oxygen and so on are among the most abundant elements in the universe. Complex organic chemistry is surprisingly common. Amino acids, just like those that make up every protein in our bodies, have been found in the tails of comets. There are other organic compounds in Martian soil. And 6,500 light years away a giant cloud of space alcohol floats among the stars. Habitable planets seem to be common too. The first planet beyond our Solar System was discovered in 1995. Since then astronomers have catalogued thousands.
 
@@ -2488,7 +2392,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-101.
+97.
 
 A recent study by Drs. Kronlund and Phillips of the University of Washington showed that most doctors’ assessments of the risks of various operations, procedures, and medications (even in their own specialties) were way off the mark, often by several orders of magnitude. I once had a conversation with a doctor who, within approximately 20 minutes, stated that a certain procedure he was contemplating (a) had a one-chance-in-a-million risk associated with it; (b) was 99 percent safe; and (c) usually went quite well. Given the fact that so many doctors seem to believe that there must be at least eleven people in the waiting room if they’re to avoid being idle, I’m not surprised at this new evidence of their innumeracy.
 
@@ -2512,7 +2416,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-102.
+98.
 
 Every work of art is the child of its age and, in many cases, the mother of our emotions. It follows that each period of culture produces an art of its own which can never be repeated. Efforts to revive the art-principles of the past will at best produce an art that is stillborn. It is impossible for us to live and feel as did the ancient Greeks. In the same way those who strive to follow the Greek methods in sculpture achieve only a similarity of form, the work remaining soulless for all time. Such imitation is mere aping. Externally the monkey completely resembles the human being; he will sit holding a book in front of his nose, and turn over the pages with a thoughtful aspect, but his actions have for him no real meaning.
 
@@ -2536,7 +2440,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-103.
+99.
 
 The gasoline lead hypothesis helps explain some things we might not have realized even needed explaining. For example, murder rates have always been higher in big cities than in towns and small cities. Nevin suggests that, because big cities have lots of cars in a small area, they also had high densities of atmospheric lead during the postwar era. But as lead levels in gasoline decreased, the differences between big and small cities largely went away. And guess what? The difference in murder rates went away too. Today, homicide rates are similar in cities of all sizes. It may be that violent crime isn't an inevitable consequence of being a big city after all.
 
@@ -2560,7 +2464,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-104.
+100.
 
 Algorithmic trading refers to entering and exiting trade orders programmatically based on predefined rules and signals. The algorithm monitors market data, detects opportunities based on its coded strategy, and automatically submits trades to capitalize – all without any manual intervention. As a stay at home parent, the appeal is setting up a system that can continuously trade the markets while you focus on family and other commitments. Algorithms remove emotional biases and never miss an opportunity within their strategy. With computing technology advancing rapidly, algorithmic trading has opened systematic money making avenues to those skilled in areas like analytics, programming, statistics, and quantitative reasoning. Intellectually stimulating with cutting edge tools!
 
@@ -2584,7 +2488,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-105.
+101.
 
 This paragraph is excerpted from Nathaniel Hawthorne, The House of the Seven Gables, published in 1851. Colonel Pyncheon holds a party at his home for a visiting English dignitary. One inauspicious circumstance there was, which awakened a hardly concealed displeasure in the breasts of a few of the more punctilious visitors. The founder of this stately mansion —a gentleman noted for the square and ponderous courtesy of his demeanor, ought surely to have stood in his own hall, and to have offered the first welcome to so many eminent personages as here presented themselves In honor of his solemn festival. He was as yet invisible; the most favored of the guests had not beheld him. This sluggishness on Colonel Pyncheon's part became still more unaccountable, when the second dignitary of the province made his appearance, and found no more ceremonious a reception. <u>The lieutenant-governor, although his visit was one of the anticipated glories of the day, had alighted from his horse, and assisted his lady from her side-saddle, and crossed the Colonel's threshold, without other greeting than that of the principal domestic.</u>
 
@@ -2608,7 +2512,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-106.
+102.
 
 This text is adapted from Michael Ondaatje, The Cat’s table. ©2011. The novel’s narrator reflects Mr. Fonseka, who travelled to England to be an English teacher.
 
@@ -2634,7 +2538,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-107.
+103.
 
 A large spread among existing global model simulations in representing monthly averaged CO₂ concentration profiles indicates a considerable knowledge gap in the estimations of fluxes even at a monthly scale. Ann Tate and her colleagues, scientists from Alaska on a research of CO₂ emission, have attributed this discrepancy to the coarse nature of their models. It can be argued that a significant part of these differences arises due to the lack of observational constraints over India which leads to a possible compensatory model artifact over this region in order to match the global mass constraint. For instance, <u>the researchers observe that the unresolved variations which are representation of error exist in global models with a spatial resolution ranging from 1 km² and 10 km².</u> The scientists stated that they knew about the variations, but the models were too coarse: While they know there is correlation, the models were not able to provide any supportive information for their conclusions.
 
@@ -2658,7 +2562,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-108.
+104.
 
 Next generation sequencing (NGS) technologies give scientists unprecedented access to comprehensive molecular datasets in fields such as cancer research, stem cell biology, and beyond. Bulk, single cell, spatial, and multiomic NGS methods allow researchers to explore cells’ inner workings in times of health, stress, and disease. And in this summit brought by Illumina, scientists will discuss their experiences working together on cutting-edge sequencing projects. Elsa Molina and Jessica Pham from the University of California, San Diego will highlight how they sequenced stem cells from astronauts after spaceflight. Ann Tate and Santiago Peralta from Cornell University will discuss their sequencing project that shed light on a unique cancer model.
 
@@ -2682,7 +2586,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-109.
+105.
 
 During the recent Global Geographical Summit in Berlin, discussions centered on managing transboundary water resources. Key participants included representatives from countries that share the Nile Basin, such as Egypt, Sudan, and Ethiopia. Egypt and Sudan advocated for a legally binding agreement on water allocation and usage, citing concerns over water scarcity and the impacts of the Grand Ethiopian Renaissance Dam (GERD). Ethiopia, on the other hand, emphasized its right to utilize Nile waters for developmental projects, arguing for more flexible, cooperative frameworks. The summit also touched on the broader challenges of climate change and its impact on shared water resources, with experts highlighting the need for sustainable management and equitable distribution.
 
@@ -2706,7 +2610,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-110.
+106.
 
 The observed pattern of laterality across species, and particularly the variation within species, is likely shaped by natural selection to suit contemporary ecological and social conditions. Large bodied parrots that use extractive foraging techniques tend to be strongly lateralized whereas small bodied species that graze on grass seeds and nectar are non- lateralized. In addition, the pattern of lateralization varies between populations subject to differential predation pressure. Fish from high predation regions are more strongly lateralized compared to fish from low predation regions and their pattern of laterality also differs. It has been argued that fish from high predation locations, or those that readily rely on schooling, show enhanced laterality so that they can keep track of their shoal mates and other stimuli simultaneously.
 
@@ -2730,7 +2634,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-111.
+107.
 
 Shifting our focus to the cosmos, the study of dark matter unveils a cosmic conundrum. Astronomers, armed with data from the Hubble Space Telescope, have mapped the gravitational lensing caused by dark matter, providing a visual manifestation of its presence. Yet, <u>the elusive nature of dark matter remains</u>, prompting scientists to explore the frontiers of particle physics in search of an answer. This cosmic mystery, akin to a celestial jigsaw puzzle missing critical pieces, invites scholars to delve into the depths of quantum physics and the enigmatic realm of hypothetical particles.
 
@@ -2754,7 +2658,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-112.
+108.
 
 Why do Iberian lynxes purr but leopards roar? Researchers hypothesize that this difference between the two feline species may be partly due to a U-shaped bone in their throats. <u>This bone is called the hyoid.</u> Iberian lynxes, which are much smaller than leopards, have a rigid hyoid that rumbles when the cat's larynx vibrates, resulting in a purr. By contrast, leopards have a somewhat flexible hyoid, and the bone is attached to the skull with a stretchy ligament that Iberian lynxes lack. These traits allow leopards and most other species of big cats to roar. The same traits may also prevent most big cats from purring.
 
@@ -2778,7 +2682,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-113.
+109.
 
 It took just an instant to spot three people reading the paper, his paper, and he thought that all three would soon pass or had already passed their eyes over the letters of his name in print and then his signature, that clear uppercase letter that soon deteriorated into a chaos of curves and ended up disintegrating into a corner. Everyone knew the space where his cartoon had always been: it was the first thing anyone’s eyes saw when they reached those pages, in the very centre of the first page of opinion columns, <u>that mythic place where Colombians go to hate their public figures or find out why they love them.</u>
 
@@ -2802,7 +2706,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-114.
+110.
 
 Eden Robinson is a novelist and a member of the Haisla Nation in Western Canada. Critics and fellow writers have praised her work for combining traditional Haisla stories with popular genres of literature, such as fantasy and mystery fiction. But Robinson is not the only Indigenous writer to blend traditional stories with popular literature. In the 2019 novel Empire of Wild, Cherie Dimaline successfully blended the oral storytelling tradition of her people, the Metis, with horror fiction.
 
@@ -2826,7 +2730,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-115.
+111.
 
 The following text is adapted from Daniyal Mueenuddin's 2009 short story “Nawabdin Electrician”. Another man might have thrown up his hands—but not Nawabdin. His twelve daughters acted as a spur to his genius, and he looked with satisfaction in the mirror each morning at the face of a warrior going out to do battle. Nawab of course knew that he must proliferate his sources of revenue—the salary he received from K. K. Harouni for tending the tube wells would not even begin to suffice. He set up a little one-room flour mill, run off a condemned electric motor—condemned by him. He tried his hand at fish-farming in a little pond at the edge of his master's fields. He bought broken radios, fixed them, and resold them. He did not demur even when asked to fix watches, though that enterprise did spectacularly badly, and in fact earned him more kicks than kudos, for no watch he took apart ever kept time again.
 
@@ -2850,7 +2754,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-116.
+112.
 
 Professional historians often struggle to understand those distant historical events that are 'lost in the mist of time.' Even those events that were depicted vividly in primary sources must often be reconsidered as new information is uncovered or old information is reinterpreted. For example, Richard III of England has long been regarded as one of the most vicious and heartless monarchs in history. Yet now the Richard III Society has uncovered facts suggesting that this image was distorted by Shakespeare's famous representation, which in turn was based solely on the Tudor version of Richard's reign. Since the Tudors were eager to vilify Richard and legitimize Henry VII's usurpation of the throne from the Plantagenets, their representations can hardly be regarded as historically objective.
 
@@ -2874,7 +2778,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-117.
+113.
 
 Kitty contemplated the scene with a mind equally divided between fear and anger. What should she do if he should so speak to her? Like the others, no doubt, smile sheepishly and obey him. But she did not like to believe it. She felt that the independence which she had known from babyhood would assert itself, and that she would talk back to him, even as Hattie Sterling did. She felt scared and discouraged, but every now and then her friend smiled encouragingly upon her across the ranks of moving singers.
 
@@ -2898,7 +2802,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-118.
+114.
 
 Over the past decade, there has been an explosion of scientific research on the gut microbiome. Scientists have explored the role of this complex microbial community in just about every aspect of human health, including cancer, immune function, and even neurodegenerative disease. By comparison, the vaginal microbiome has received very little attention, despite the prevalence of bacterial vaginosis (BV), which occurs when the vaginal microbiome shifts into a dysbiotic, or unhealthy, state. BV plagues approximately 30 percent of reproductive-age women in the United States; in some countries, more than 50 percent of women may be affected.
 
@@ -2922,7 +2826,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-119.
+115.
 
 Recent archaeological excavations in the valley of Oaxaca have uncovered a series of artifacts that provide new insights into the daily lives of the Zapotec civilization. Among the findings was a collection of pottery that bears unique iconography, suggesting a complex social structure. The artifacts were analyzed using both traditional ceramic analysis and novel 3D imaging techniques, which allowed for a more detailed examination of the inscriptions and images. The interpretations of these findings have sparked a conversation among archaeologists regarding the significance of these symbols in understanding the Zapotec's cultural practices, religious beliefs, and governance systems.
 
@@ -2946,7 +2850,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-120.
+116.
 
 Soon after it formed about 4.5 billion years ago, liquid water seems to have flowed over the surface of the planet. Its climate may also have been warmer than it is today, courtesy of an atmosphere much thicker than its wispy modern counterpart. But what the Curiosity rover [which landed on Mars in 2012] has done is to suggest that all the ingredients for life were present in one specific place, and for a reasonably long stretch of time.
 
@@ -2970,7 +2874,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-121.
+117.
 
 To educate the wiseman, the State exists; and with the appearance of the wise man, the State expires. The wise man is the State. He needs no army, fort, or navy, — he loves men too well; no bribe, or feast, or palace, to draw friends to him; no vantage ground, no favorable circumstance. He needs no library, for he has not done thinking; no church, for he is a prophet; no statute book, for he has the lawgiver; no money, for he is value; no road, for he is at home where he is; no experience, for the life of the creator shoots through him, and looks from his eyes. He has no personal friends, for he who has the spell to draw the prayer and piety of all men unto him, needs not husband and educate a few, to share with him a select and poetic life. His relation to men is angelic; his memory is myrrh to them; his presence, frankincense and flowers.
 
@@ -2994,7 +2898,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-122.
+118.
 
 She was one of those children possessed by a desire to have the world just so. Whereas her big sister's room was a stew of unclosed books, unfolded clothes,unmade bed, unemptied ashtrays, Briony's was a shrine to her controlling demon: the model farm spread across a deep window ledge consisted of the usual animals, but all facing one way--towards their owner--as if about to break into song, and even the farmyard hens were neatly corralled. In fact, Briony's was the only tidy upstairs room in the house. Her straight-backed dolls in their many-roomed mansion appeared to be under strict instructions not to touch the walls; the various thumb-sized figures to be found standing about her dressing table--cowboys, deep-sea divers, humanoid mice-- suggested by their even ranks and spacing a citizen's army awaiting orders.
 
@@ -3018,7 +2922,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-123.
+119.
 
 Unstructured play is also an essential part of childhood which enables children to develop a relationship with their surrounding environment and enhances social skills, coordination and strength. Outdoor environments facilitate play and are associated with increased levels of PA. Thus, children should be provided with daily opportunities to play outdoors. The school environment provides such an opportunity through the provision of playtime, which normally takes place on the concrete school playground and lasts for at least one hour per day. However, universally playtime is reported to make relatively small contributions to children's overall daily activity requirements. In the UK, only one known study has reported the contribution of playtime to overall activity requirements, with contributions being as low as 4.5%.
 
@@ -3042,7 +2946,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-124.
+120.
 
 In 1966, United States President Lyndon Johnson shipped wheat to India to avert a famine on the condition that the country accelerate its already vigorous family planning campaign. Johnson was part of an unbroken series of US presidents concerned with the harmful effects of rapid population growth in developing countries. This line extended (at least) from John F. Kennedy to Jimmy Carter. George H. W. Bush was also sympathetic to this view, prior to becoming vice president in 1981. But the 1970s surprised population watchers: instead of being a period shadowed by calamitous famine, the new crop strains introduced by the Green Revolution (especially grains such as rice, wheat, and maize) caused a dramatic increase in the global production of cereals, the main source of energy in the global diet.
 
@@ -3066,7 +2970,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-125.
+121.
 
 My love is of a birth as rare As 'tis for object strange and high; It was begotten by Despair Upon Impossibility. Magnanimous Despair alone Could show me so divine a thing Where feeble Hope could ne'er have flown, But vainly flapp'd its tinsel wing. And yet I quickly might arrive Where my extended soul is fixt, But Fate does iron wedges drive,
 
@@ -3090,7 +2994,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-126.
+122.
 
 This passage is excerpted from Louisa May Alcott, Rose in Bloom, originally published in 1876. During the confusion that reigned for a moment as the steamer settled to her moorings, Rose looked down into the four faces upturned to hers and seemed to read in them something that both pleased and pained her. It was only a glance, and her own eyes were full, but through the mist of happy tears she received the impression that Archie was about the same, that Mac had decidedly improved, and that something was amiss with Charlie. There was no time for observation, however, for in a moment the shoreward rush began, and before she could grasp her traveling bag, Jamie was clinging to her like an ecstatic young bear. She was with difficulty released from his embrace to fall into the gentler ones of the elder cousins, who took advantage of the general excitement to welcome both blooming girls with affectionate impartiality. Then the wanderers were borne ashore in a triumphal procession, while Jamie danced rapturous jigs before them even on the gangway.
 
@@ -3114,7 +3018,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-127.
+123.
 
 This text is adapted from Gustave Flaubert, A Simple Soul (1877). Felicite, one of the primary characters, is an elderly woman who has long served as the maid to Madame Aubain. Loulou is her parrot. As if to divert her mind, he reproduced for her the tick-tack of the spit in the kitchen, the shrill cry of the fish-vendors, the saw of the carpenter who had a shop opposite, and when the door-bell rang, he would imitate Madame Aubain: “Felicite! go to the front door.” They held conversations together, Loulou repeating the three phrases of his repertory over and over, Felicite replying by words that had no greater meaning, but in which she poured out her feelings. In her isolation, the parrot was almost a son, a love. He climbed upon her fingers, pecked at her lips, clung to her shawl, and when she rocked her head to and from like a nurse, the big wings of her cap and the wings of the bird flapped in unison.
 
@@ -3138,7 +3042,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-128.
+124.
 
 William Butler Yeats published “Among School Children” in his famous 1928 collection of poems, The Tower. Yeats was in his 60s at the time and, like the speaker in this poem, served as an Irish senator whose responsibilities included inspecting public schools. I walk through the long schoolroom questioning; A kind old nun in a white hood replies; The children learn to cipher and to sing, To study reading-books and history, To cut and sew, be neat in everything In the best modern way—the children's eyes In momentary wonder stare upon A sixty-year-old smiling public man.
 
@@ -3162,7 +3066,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-129.
+125.
 
 In her study on the impact of urban green spaces on community health, Dr. Sophia Lee explores the correlation between park areas and the physical well-being of residents. Her research encompasses a decade of public health data across several metropolitan areas. Dr. Lee's findings suggest that neighborhoods with more accessible green spaces see significant improvements in mental health, reduced stress levels, and lower rates of heart disease. The study also examines socioeconomic factors and local policies that contribute to the uneven distribution of green spaces. Dr. Lee advocates for urban planning that prioritizes green areas as a public health measure.
 
@@ -3186,7 +3090,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-130.
+126.
 
 The following text is from Louise Erdrich's 1986 novel The Beet Queen. The narrator discusses her relationship with her young niece, Dot. Celestine, the narrator's sister-in-law, is Dot's mother.
 
@@ -3214,7 +3118,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-131.
+127.
 
 Charles Fuller's award-winning play A Soldier's Play was produced in 1981 by the groundbreaking Negro Ensemble Company (NEC). NEC cofounder Douglas Turner Ward, who worked as an actor, director, and playwright, had met actor and producer Robert Hooks while they were performing in a 1960 touring production of Lorraine Hansberry's play A Raisin in the Sun. Together, they envisioned a theater company that would nurture and showcase the work of Black theater professionals. Since NEC's founding in 1967, its workshops and performances have given Black playwrights, including Fuller, a forum for their compelling stories.
 
@@ -3238,7 +3142,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-132.
+128.
 
 This excerpt is from To Kill A Mocking Bird by Harper Lee. When he was nearly thirteen, my brother Jem got his arm badly broken at the elbow. When it healed, and Jem's fears of never being able to play football were assuaged, he was seldom self-conscious about his injury. His left arm was somewhat shorter than his right; when he stood or walked, the back of his hand was at right angles to his body, his thumb parallel to his thigh. He couldn't have cared less, so long as he could pass and punt.
 
@@ -3262,7 +3166,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-133.
+129.
 
 New Zealand's new government is facing criticism from scientists for planning to cancel the Te Ara Paerangi Future Pathways reform, which aimed to overhaul research funding and improve career opportunities for researchers. The reform intended to increase science funding to 2% of GDP and enhance support for early- and midcareer researchers, including better representation of Indigenous Maori. However, <u>the government's austerity measures and plans to cut annual spending by NZ\$1.5 billion</u> have raised concerns about potential cuts to science funding.
 
@@ -3286,7 +3190,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-134.
+130.
 
 Electroreception is the ability of an animal to sense the flow of electricity around it by using special organs known as electroreceptors. Most species known to use electroreception are fish, including sharks, elephant fishes, and eels. However, electroreception is not limited to fish. Monotremes, a group of mammals that includes the platypus and some echidnas, have electroreceptors on or near their bills to help locate prey. There is also some evidence that bees can detect static electricity on flowers.
 
@@ -3310,7 +3214,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-135.
+131.
 
 <u>President Richard Nixon is most famous for his participation in the 1970s Watergate political scandal, a convoluted tale of criminality and eroded ethics involving a constellation of associates such as Attorney General Richard Kleindienst and Secretary of State Henry Kissinger.</u> But Nixon's legacy is complex: he has been praised for his role in affirming the sovereignty of tribal nations, and he once made an attempt at reforming United States health care policy that is arguably a precursor to the Affordable Care Act that became law during the Barack Obama administration.
 
@@ -3334,7 +3238,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-136.
+132.
 
 The following text is from Yung Wing's 1909 memoir My Life in China and America. Yung Wing was the first American college graduate of Chinese heritage; Phoebe Brown was the first prominent female hymn writer in the United States.
 
@@ -3360,7 +3264,7 @@ Difficulty: Medium
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-137.
+133.
 
 The following text is from Sarojini Naidu's 1896 poem Alabaster.
 
@@ -3392,7 +3296,7 @@ Difficulty: Hard
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-138.
+134.
 
 The following text is from Virginia Woolf's 1922 novel, Jacob's Room. The house was flat, dark, and silent. Jacob was at home engaged upon a chess problem, the board being on a stool between his knees. One hand was fingering the hair at the back of his head. He slowly brought it forward and raised the white queen from her square; then put her down again on the same spot. He filled his pipe; ruminated; moved two pawns; advanced the white knight; then ruminated with one finger upon the bishop. Now Fanny Elmer passed beneath the window.
 
@@ -3416,7 +3320,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-139.
+135.
 
 In a study by Mika R. Moran, Daniel A. Rodriguez, and colleagues, residents of Mexico City, Mexico, and Lima, Peru, were surveyed about parks in their cities. Of the 562 respondents from Mexico City, 77.6% indicated that they use the city's parks, and of the 663 respondents from Lima, 72.7% indicated using city parks. Given that the percentage of Mexico City respondents who reported having access to desired nonpark amenities near parks was much lower than that reported by Lima respondents, the difference in park use can't be explained by Mexico City residents having more access to desired nonpark amenities near parks.
 
@@ -3440,7 +3344,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-140.
+136.
 
 In what is now New Mexico, the Pueblo of Pojoaque operates the Poeh Cultural Center. Relying on traditional knowledge to guide the design of exhibits, this institution presents Pojoaque history and culture to the tribe's citizens. The Choctaw Nation, a tribe in Oklahoma, employs a similar strategy in its town cultural center. Both centers contrast with museums that aren't Indigenous-led; when displaying Indigenous artifacts, such museums tend to anticipate mainly non-Indigenous audiences and rely on Euro-centric strategies for designing exhibits.
 
@@ -3464,7 +3368,7 @@ Difficulty: Easy
 
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-141.
+137.
 
 This text is adapted from Oscar's Wilde's The Canterville Ghost (1887). In this scene, Mr. Hiram B. Otis, the American Minister, bought Canterville Chase. It was a lovely July evening, and the air was delicate with the scent of the pine-woods. Now and then they heard a wood pigeon brooding over its own sweet voice, or saw, deep in the rustling fern, the burnished breast of the pheasant. Little squirrels peered at them from the beech-trees as they went by, and the rabbits scudded away through the brushwood and over the mossy knolls, with their white tails in the air. As they entered the avenue of Canterville Chase, however, the sky became suddenly overcast with clouds, a curious stillness seemed to hold the atmosphere, a great flight of rooks passed silently over the heads, and, before they reached the house, some big drops of rain had fallen.
 

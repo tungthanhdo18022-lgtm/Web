@@ -2601,22 +2601,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 152.
 
-I Know Why the Caged Bird Sings is a 1969 novel written by Maya Angelou. In the novel, the main character struggles to accept her African American race while growing up in the Southern United States.
-
-Which quotation from I Know Why the Caged Bird Sings most effectively illustrates this claim?
-
-A. “The dress I wore was light purple. As I’d watched Momma make it, putting fancy stitching on the waist, I knew that when I put it on I’d look like one of the sweet little white girls who were everyone’s dream of what was right with the world.”
-B. “When people saw me wearing it, they were going to run up to me and say, ‘Marguerite [sometimes it was ‘dear Marguerite’], forgive us, please, we didn’t know who you were,’ and I would answer generously, ‘No, you couldn’t have known. Of course I forgive you.’”
-C. “Wouldn’t they be surprised when one day I woke out of my black ugly dream, and my real hair, which was long and blonde, would take the place of the kinky mass that Momma wouldn’t let me straighten?”
-D. “If growing up is painful for the Southern Black girl, being aware of her difference is worse. It is an unnecessary insult.”
-Answer: C
-Domain: Information and Ideas
-Skill: Command of Evidence
-Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
-
-153.
-
 ![Stacked bar chart: Average Start-Up Costs for Selected Legitimate Franchises. Dark segment = insufficient funds to open business; top of stack = top of average range (approximate readings). Beef o Brady's: about 820,000 / 2,080,000. Great Steak: 150,000 / 660,000. Haagen Dazs: 180,000 / 720,000. Jimmy Johns: 320,000 / 880,000. Wings, etc: 300,000 / 2,020,000.|260](tests/images/bank-rw-curated-command-of-evidence/isat-english-q50-franchise.svg)
 
 Note: the original chart prints no numeric labels for each bar or point; the values shown on this chart are approximate readings from the axis.
@@ -2637,7 +2621,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-154.
+153.
 
 Comparison of Average Heights by Year for Adults
 
@@ -2657,7 +2641,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-155.
+154.
 
 ![Bar chart: Amount of Chocolate Consumed per Person in 2021, in kilograms (approximate readings). Switzerland: 11.6. U.S.: 9.0. Germany: 5.7. France: 3.6. U.K.: 3.0. India: 0.9. China: 0.4.|260](tests/images/bank-rw-curated-command-of-evidence/isat-english-q62-chocolate.svg)
 
@@ -2677,7 +2661,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-156.
+155.
 
 In her essay entitled, “Slouching Towards Bethlehem,” Joan Didion describes her experiences in California during the 1960s and 1970s while proving a darker side of this period existed even though it is often admired for its claimed pursuit of peace and love.
 
@@ -2693,7 +2677,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-157.
+156.
 
 Estimated Human Injuries and Deaths Caused by Captive Exotic Animals From 1990–2022
 
@@ -2715,7 +2699,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-158.
+157.
 
 The vegan diet is one that is chosen by individuals for various reasons, including health and/or ethical reasons. In addition, it is evident that the vegan diet is much more than a diet itself, but has developed into a lifestyle, often associated with animal rights and environmental advocacy as well as a greater concern for physical activity and mindfulness. Findings suggest that a well–rounded vegan diet is healthy and such is evidenced by the variety of whole foods and increased vegetable and fruit intake. Health benefits include a decrease in cholesterol, lipid levels, blood pressure, weight, and a reduced risk for a variety of diseases including obesity, diabetes, cardiovascular disease, and cancer. Despite the benefits, health concerns do exist, especially in regard to nutrient deficiencies, without a well–planned and varied diet. Nutrient concerns include possible deficiencies in calcium, vitamin D, iron, and particularly vitamin B–12, for which supplements should be taken.
 
@@ -2731,7 +2715,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-159.
+158.
 
 Most Expensive Prices for Paintings in the World (as of 2021)
 
@@ -2751,7 +2735,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-160.
+159.
 
 ![Pie chart: 2021 Global Lithium Market (US\$6.62 billion), approximate shares. Automotive: 46%. Glass and ceramics: 19%. Other: 16%. Consumer electronics: 15%. Grid storage: 4%.|260](tests/images/bank-rw-curated-command-of-evidence/isat-english-q58-lithium.svg)
 
@@ -2771,7 +2755,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-161.
+160.
 
 Figure 1: Chili Peppers Exposed to Salt Stress
 
@@ -2791,7 +2775,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-162.
+161.
 
 ![Stacked bar chart: Panda Population in China, by year (wild segment below, captivity above; approximate readings). 1976: 1,000 wild, 0 in captivity. 1985: 800 / 0. 1994: 1,180 / 0. 1995: 1,000 / 0. 2003: 1,610 / 170. 2013: 1,880 / 430.|260](tests/images/bank-rw-curated-command-of-evidence/isat-english-q56-pandas.svg)
 
@@ -2811,7 +2795,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-163.
+162.
 
 ![Line graph: Percentage of US Residents who Speak a Language Other than English in the Home, by year (approximate readings). 1980: 9.4%. 1990: 11.9%. 2000: 16.2%. 2010: 19.7%. 2019: 19.9%.|260](tests/images/bank-rw-curated-command-of-evidence/isat-english-q55-language.svg)
 
@@ -2831,7 +2815,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-164.
+163.
 
 It's fascinating and somewhat surprising that the average person sheds around 40 pounds of skin throughout his or her lifetime. This substantial loss results from the body's continuous renewing and regenerating its outermost layer, the epidermis. Our skin is constantly shedding dead cells and producing new ones to replace them in a process called desquamation. In fact, we shed around 30,000 to 40,000 dead skin cells per minute. This natural process helps maintain a protective barrier against external factors like bacteria, viruses, and environmental irritants. Additionally, shedding dead skin cells aids in maintaining the skin's overall health, appearance, and texture. The accumulation of all these shed cells over a lifetime amounts to that staggering 40 pounds, a testament to the body's amazing regenerative capabilities.
 
@@ -2847,7 +2831,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-165.
+164.
 
 ![Chart titled 'GDP as a Share of World GDP'. 1st Opium War: 1839–1842 · 2nd Opium War: 1856–1860. Categories: 1760, 1780, 1800, 1820, 1840, 1860, 1880, 1900. Y-axis: Share of World GDP (%). China: 1760 27, 1780 30, 1800 34, 1820 37, 1840 27, 1860 23.5, 1880 16, 1900 10.5. United Kingdom, France and Germany: 1760 14, 1780 15.5, 1800 16.5, 1820 18.5, 1840 20, 1860 20.5, 1880 23.5, 1900 27.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q1.svg)
 
@@ -2865,7 +2849,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-166.
+165.
 
 Recent studies indicate that creative pursuits, including art, music, and performance, can positively influence mental health. Research from the University of Westminster in London suggests that engaging in artistic activities like painting, playing musical instruments, and performing can decrease stress and anxiety while enhancing self-confidence and focus. The three-month study required participants to dedicate a minimum of two hours per week to creative endeavors. The findings highlight the value of allocating time for artistic activities to promote mental well-being.
 
@@ -2881,7 +2865,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-167.
+166.
 
 The financial crisis that occurred in the years 2007 and 2008 was a time of immense financial instability, marked by the most serious financial downturn since the Great Depression of the 1920s and 1930s. As some economists have contended, the severity of the crisis may have been exacerbated by the repeal of the Glass-Steagall legislation, which represented a set of provisions aimed at constraining banks from consolidating their commercial and proprietary operations. The repeal of this legislation, according to some experts, allowed banks to undertake excessive risks in the market, resulting in the catastrophic economic ramifications of the crisis.
 
@@ -2897,7 +2881,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-168.
+167.
 
 ![Bar chart. Categories: 30 days, 90 days. Y-axis: Weight loss (%). Control: 30 days 0.05, 90 days 0.05. Marinobacter sp. (H-244): 30 days 0.31, 90 days 1.46. Marinobacter sp. (H-246): 30 days 0.7, 90 days 1.68. Bacillus subtilis (H-248): 30 days 0.31, 90 days 1.54.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q4.svg)
 
@@ -2915,7 +2899,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-169.
+168.
 
 The Moonlit Road is a 1907 short story by Ambrose Bierce. This story relates the tale of the murder of a character in the story, Julia Hetman, from the perspective of her son. In the story, the narrator implies that, as a boy, he did not fully recognize how badly he would suffer from his mother's death; _____.
 
@@ -2931,7 +2915,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-170.
+169.
 
 ![Chart titled 'Reef Herbivore Mass'. Categories: 1 year, 1.5 year, 2 year, 2.5 year. Y-axis: Herbivore biomass (g plot⁻¹). Layered Cakes: 1 year 460, 1.5 year 240, 2 year 140, 2.5 year 195. Reef Balls: 1 year 85, 1.5 year 125, 2 year 100, 2.5 year 150.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q6.svg)
 
@@ -2949,7 +2933,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-171.
+170.
 
 ![Bar chart. Categories: Lullaby, Playsong. Y-axis: Looking Time per Trial (Seconds). High pitch: Lullaby 4, Playsong 5.8. Low pitch: Lullaby 5.4, Playsong 4.6.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q7.svg)
 
@@ -2967,7 +2951,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-172.
+171.
 
 "The Going" is an early 1900s poem by Thomas Hardy in which he refers to his recently departed wife. In the poem, the speaker describes the feeling of being able to briefly detect her presence: _____
 
@@ -2983,7 +2967,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-173.
+172.
 
 The following text is excerpted from a novel describing the author's memory of a childhood experience. He remembers how he reacted to a fearful situation while a student in the New York City public school system during the late 1930s. In the novel, a taller classmate named "McCahty" gives the author an Indian club, a wooden club used in exercise and juggling, because the author was not tall enough to reach the club: _____.
 
@@ -2999,7 +2983,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-174.
+173.
 
 ![Bar chart. Panel 'Immune capacity': pH 8.05: 0 µg L⁻¹ 31.5, 2.5 µg L⁻¹ 22, 25 µg L⁻¹ 22. pH 7.75: 0 µg L⁻¹ 17.5, 2.5 µg L⁻¹ 9, 25 µg L⁻¹ 9. Panel 'Byssus thread production': pH 8.05: 0 µg L⁻¹ 4.5, 2.5 µg L⁻¹ 2.5, 25 µg L⁻¹ 1.5. pH 7.75: 0 µg L⁻¹ 2.9, 2.5 µg L⁻¹ 1.7, 25 µg L⁻¹ 1.4.|260](tests/images/bank-rw-curated-command-of-evidence/mussel-ph-microplastics.svg)
 
@@ -3017,7 +3001,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-175.
+174.
 
 ![Table titled 'NATIONAL SPENDING ON INFRASTRUCTURE BY COUNTRY'. Columns: , US, Germany, Canada, Japan. Rows: 1940, 3.1%, 2.9%, 2.0%, 4.0%; 1950, 3.2%, 2.2%, 3.5%, 2.2%; 1960, 4.0%, 3.5%, 3.8%, 4.3%; 1970, 3.0%, 4.1%, 4.7%, 4.5%; 1980, 3.5%, 3.7%, 4.5%, 3.7%; 1990, 3.6%, 4.0%, 4.9%, 3.5%; 2000, 4.0%, 4.0%, 4.3%, 4.0%; 2010, 3.0%, 4.0%, 4.5%, 5.0%.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q11.svg)
 
@@ -3035,7 +3019,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-176.
+175.
 
 ![Bar chart. Panel 'Body mass (kg)': C — control group: 26w 1.2, 30w 1.33, 34w 1.49. Ca — treated group: 26w 1.22, 30w 1.31, 34w 1.31. Panel 'Egg production (%)': C — control group: 26w 33, 30w 62, 34w 73. Ca — treated group: 26w 36, 30w 50, 34w 47. Panel 'Feed Intake (kg)': C — control group: 26w 124, 30w 131, 34w 115. Ca — treated group: 26w 118, 30w 98, 34w 79. Panel 'Broken Egg Rate (%)': C — control group: 26w 9, 30w 3, 34w 0.5. Ca — treated group: 26w 13, 30w 15.5, 34w 18.5.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q12.svg)
 
@@ -3053,7 +3037,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-177.
+176.
 
 The psychology of mindfulness-based stress reduction therapy, a form of meditation and yoga that combines mindfulness techniques to help individuals manage stress, pain, and illness, has been studied extensively in recent years. The results of the studies have been encouraging: the therapy has been shown to be effective in reducing stress and improving overall mental health. In particular it was found that mindfulness helps individuals develop greater awareness of their thoughts and feelings, which can help them manage their emotions more effectively and respond more skillfully to stressors in their lives. One study published in the journal Mindfulness in 2019 claimed that mindfulness-based stress reduction therapy is associated with significant improvement in overall levels of psychological distress, anxiety, and depression.
 
@@ -3069,7 +3053,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-178.
+177.
 
 Many economic researchers have been intrigued by the possible effects of providing individuals with a universal basic income (UBI). Those who have explored the topic frequently propose that implementing a universal basic Income policy would considerably lower poverty rates and reduce economic disparities in society. In a recent study at the University of Washington, researchers focused on a rural community characterized by high poverty and income inequality. They randomly assigned 500 residents to receive a monthly \$1,000 UBI (treatment group) or no extra support (control group) for 18 months. Socioeconomic and employment data were collected before and after the trial to assess the effectiveness of UBI in alleviating poverty and diminishing income inequality within the community.
 
@@ -3085,7 +3069,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-179.
+178.
 
 ![Bar chart. Panel 'Fe': P. stratiotes: 0 2, 1 20, 2 45, 3 67, 4 73, 5 84. E. crassipes: 0 2, 1 26, 2 48, 3 68, 4 75, 5 87. Panel 'Mn': P. stratiotes: 0 2, 1 31, 2 36, 3 59, 4 62, 5 71. E. crassipes: 0 2, 1 33, 2 42, 3 59, 4 66, 5 74.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q15.svg)
 
@@ -3103,7 +3087,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-180.
+179.
 
 This text is adapted from a novel, "A Respectable Woman," by Kate Chopin written in 1894. In the novel, the author portrays Gouvernail, a close friend of Mr. Baroda, to be polite and cordial towards Mrs. Baroda but did not make any effort to impress her or get her attention: _____.
 
@@ -3119,7 +3103,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-181.
+180.
 
 Medical anthropology is a field of study that examines the cultural and biological aspects of health and illness. A recent study conducted by the University of California, San Francisco, found that medical anthropology can help to identify and address health disparities among different populations. The research analyzed the experiences of individuals from different cultural backgrounds and found that cultural beliefs, values, and practices can have a significant impact on health outcomes. This suggests that medical anthropology can be used to better understand and address health disparities.
 
@@ -3135,7 +3119,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-182.
+181.
 
 Published in 1859, A Tale of Two Cities is a novel by Charles Dickens that portrays the lives of both English and French characters amidst the tumultuous backdrop of the French Revolution. In the novel, the character Carton is portrayed as capricious as when Dickinson writes of the character: _____.
 
@@ -3151,7 +3135,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-183.
+182.
 
 ![Bar chart. Categories: A, B, C. Y-axis: Colony Forming Units (CFU). 10 seconds: A 25, B 200, C 33. 20 seconds: A 43, B 300, C 50.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q4.svg)
 
@@ -3169,7 +3153,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-184.
+183.
 
 When David Hollister introduced a seat belt bill in Michigan in the early 1980s that levied a fine for not buckling up, the state representative received hate mail comparing him to Hitler. At the time, only 14 percent of Americans regularly wore seat belts, even though the federal government required lap and shoulder belts in all new cars starting in 1968. Opponents of laws that require automobile drivers and passengers to wear seat belts argue that in a free society people have the right to take risks as long as the people do not harm others as a result of taking the risks. As a result, they conclude that it should be each person's decision whether or not to wear a seat belt.
 
@@ -3185,7 +3169,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-185.
+184.
 
 ![Chart titled 'Arctic Sea Ice Minimum Area'. Millions of Square Kilometers: 1980: 7.4, 1982: 7, 1984: 6.7, 1986: 7.2, 1988: 7.6, 1990: 7.5, 1992: 7.7, 1994: 7.8, 1996: 7.9, 1998: 7.3, 2000: 6.2, 2002: 6.1, 2004: 6, 2006: 5.8, 2008: 5.5, 2010: 4.6, 2012: 3.5.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q6.svg)
 
@@ -3203,7 +3187,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-186.
+185.
 
 Probiotics and prebiotics are beneficial bacteria and dietary fibers that may have positive effects on health. A recent study conducted by the University of Chicago Medical Center suggests that the combination of both probiotics and prebiotics is more effective than either supplement alone in improving the gut microbiome and reducing inflammation. Additionally, the study showed that supplementation with probiotics and prebiotics can lead to improved digestion, stronger immune system function, and a decreased risk of certain chronic diseases. These findings suggest that probiotics and prebiotics may be useful for maintaining gut health and overall health and well-being.
 
@@ -3219,7 +3203,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-187.
+186.
 
 Shirley, A Tale is a social novel by the English novelist Charlotte Brontë, first published in 1849. In the novel, Shirley Keeldar, a young woman of twenty-one who has inherited a fortune and land in Yorkshire, England regards love as an essential requirement for a fulfilling marriage: _____
 
@@ -3235,7 +3219,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-188.
+187.
 
 The effects of parental divorce on child development have been the subject of extensive research over the years. Some researchers have suggested that divorce can have negative effects on children's emotional, behavioral, and academic outcomes, while others have proposed that the impact of divorce may depend on a variety of factors, such as the child's age, gender, and temperament, as well as the quality of the parent-child relationship both before and after the divorce. In particular, some researchers have hypothesized that children who experience high levels of conflict between their parents before the divorce may experience greater negative effects than those who come from families with lower levels of conflict.
 
@@ -3251,7 +3235,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-189.
+188.
 
 ![Chart titled 'Second Languages of EU (European Union) Population'. Percentage (%): English: 46, German: 30, French: 24, Esperanto: 1.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q10.svg)
 
@@ -3269,7 +3253,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-190.
+189.
 
 Different factors influence the longevity of certain cultural traditions. Researchers of a study published in the journal Evolution and Human Behavior claim that traditions that require more investment cost in terms of time, money, or effort are more likely to persist over time. This could be due to the fact that these traditions are seen as more meaningful and valuable to individuals and communities who practice them. As such, they are more likely to be passed down from one generation to the next. This hypothesis was tested by asking over 500 participants from the US and Europe to rate the costliness of various cultural traditions, such as religious practices, holidays, and family rituals.
 
@@ -3285,7 +3269,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-191.
+190.
 
 The National Institutes of Health conducted a study on the effects of a plant-based diet on cardiovascular disease risk factors. The study followed participants over a year and found that those on the plant-based diet had significantly lower blood pressure and cholesterol levels than those on the control diet. They also had lower body weights and body fat percentages. These results suggest that a plant-based diet can lead to significant reductions in cardiovascular disease risk factors and should be recommended as part of a healthy diet. Further research, however, is needed to understand the mechanisms behind this effect.
 
@@ -3301,7 +3285,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-192.
+191.
 
 Les Misérables is a French novel written by Victor Hugo first published in 1862. The novel tells the story of ex-convict Jean Valjean, who, after serving a nineteen-year prison sentence, breaks his parole and starts a new life. But before he breaks his parole the benevolent Bishop Myriel invites the ex-convict Jean Valjean to dine and lodge with him, inadvertently sparking Valjean's covetous thoughts toward the valuable silverware and utensils. The novel suggests that Valjean's labor during his incarceration did not earn him much, as in _____.
 
@@ -3317,7 +3301,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-193.
+192.
 
 For many years, it was thought that the advent of agriculture led early farmers to establish settlements near their fields. However, recent findings by archaeologist Arlene Rosen at Catalhoyuk, a significant Neolithic farming community in Turkey, have challenged this notion. Although Catalhoyuk was situated in marshy wetlands, Rosen's examination of fossilized wheat and barley remains suggests that the crops were grown in a dry area. Some specialists dispute the __idea__ that farmers from Catalhoyuk cultivated remote fields, as this would require transporting large amounts of grain. Nonetheless, archaeobotanist Eleni Asouti has determined that the wood used in the village's construction originated more than twelve kilometers from the settlement.
 
@@ -3333,7 +3317,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-194.
+193.
 
 ![Bar chart. Categories: Nov, Dec, Feb, Mar, Apr, May, Jun. Y-axis: Methane Emission (g/m²·day). No Termite Mound: Nov -0.3, Dec -0.3, Feb -0.1, Mar -0.4, Apr 0.15, May -0.7, Jun -0.3. With Termite Mound: Nov 1, Dec 0.5, Feb 0.75, Mar 2, Apr 2, May 1.9, Jun 1.|260](tests/images/bank-rw-curated-command-of-evidence/scoreshake-q16.svg)
 
@@ -3351,7 +3335,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-195.
+194.
 
 For decades, the only confirmed sightings of the elusive snow leopard in the Himalayas were limited to the northern region of Nepal. This led many to believe that the species was primarily confined to that specific territory. However, in a groundbreaking revelation, biologist Dr. Anaya Verma and her team discovered undeniable evidence of snow leopard habitats in the southern Himalayan region, dispelling prior assumptions and underscoring the broader range of these mysterious creatures.
 
@@ -3367,7 +3351,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-196.
+195.
 
 In her novel 'Whispers from the Horizon', Elena Martinez explores the idea that personal experiences, no matter how small, play a vital role in shaping one's perspective. The protagonist, Clara, often reflects on her past, pondering, _______.
 Which quotation from 'Whispers from the Horizon' most effectively illustrates the claim?
@@ -3382,7 +3366,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-197.
+196.
 
 In the late 1990s, acclaimed musicologist Elena Rodriguez was disturbed by the absence of Latin American composers in mainstream classical music programs in Europe. In her interviews, Rodriguez emphasized that her mission was not only to highlight Latin American composers but to demonstrate their significant contributions to the evolution of global classical music.
 Which finding, if true, would most directly support Rodriguez's mission?
@@ -3397,7 +3381,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-198.
+197.
 
 Marine biologist Dr. Helena Ross and her team studied the migration patterns of humpback whales in the South Pacific Ocean. By using tracking devices and satellite imagery, the team observed that the humpback whales spent a significant amount of time in areas rich in krill, their primary food source. Interestingly, these krill-rich zones were located near underwater volcanic ridges. The team hypothesized that underwater volcanic activity might play a role in attracting or producing abundant krill populations, which in turn attracts humpback whales.
 Which finding, if true, would most strongly support the team's hypothesis?
@@ -3412,7 +3396,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-199.
+198.
 
 ![Filled area spectrum chart. The horizontal axis shows wavelength in nanometers from 300 to 700; the vertical axis shows intensity (a.u.) with no numeric tick labels. The shaded spectrum rises from low at 300 nm, rises steeply around 400-450 nm, reaches a peak plateau around 500-550 nm, then declines through 600 nm to a moderate level at 700 nm. The left region (about 300-420 nm) is labeled 'Ultraviolet' with a large down arrow at about 350 nm labeled 'UV absorption'; the right region (about 625-700 nm) is labeled 'Red'; at top right, 'with WCM films' appears with a large up arrow at about 640 nm and a narrow vertical spike at about 620 nm.|260](tests/images/bank-rw-curated-command-of-evidence/workbook-coe-quant-02.svg)
 
@@ -3430,7 +3414,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-200.
+199.
 
 Many dietitians believe that personalized nutrition, based on an individual's genetics, microbiome, and lifestyle factors, is the future of healthy eating. In a recent experiment, a team of researchers developed a machine-learning algorithm trained on thousands of personal dietary data points. The goal was to predict optimal diets for individuals based on their unique factors. While the algorithm demonstrated a high degree of accuracy in its recommendations, many dietitians assert that they won't be replaced by such technology.
 Which finding, if true, would most directly support the dietitians' claim?
@@ -3445,7 +3429,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-201.
+200.
 
 In the arid landscapes of Arizona, the Agave murpheyi plant has evolved to thrive. Botanists Rachel Turner and Hugo Mendez studied the Agave's mechanisms for surviving long periods without water. Their research revealed that the Agave's leaves store water in a gel-like substance, which is then slowly released when the plant requires hydration. The botanists further postulate that this gel acts as a protective barrier against evaporation, thereby conserving the plant's water reserves during prolonged dry spells.
 Which finding, if true, would most directly support the botanists' hypothesis?
@@ -3460,7 +3444,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-202.
+201.
 
 Megalodon sharks were massive marine predators that existed roughly 23 to 3.6 million years ago. Paleontologist Dr. Rebecca Stone, along with colleagues Dr. Maxwell Jenkins and Dr. Clara Webb, studied the wear patterns on Megalodon teeth to infer their diet. Their findings suggest that Megalodons primarily fed on large marine mammals rather than bony fishes. Stone, Jenkins, and Webb argue that this specialized diet made Megalodons more vulnerable to changes in marine mammal populations, which may have contributed to their eventual extinction.
 Which finding, if true, would most directly support Stone, Jenkins, and Webb’s claim?
@@ -3475,7 +3459,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-203.
+202.
 
 ![Grouped bar chart titled 'Yearly Rainfall in Los Angeles (mm)'. The horizontal axis shows the months Jul, Aug, Sept, Oct, Nov, Dec, Jan, Feb, Mar, Apr, May, Jun; the vertical axis shows rainfall in millimeters from 0 to 200. Dark bars (average): Jul about 2, Aug about 15, Sept about 22, Oct about 15, Nov about 30, Dec about 60, Jan about 80, Feb about 82, Mar about 63, Apr about 23, May about 11, Jun about 3. Light bars (El Nino years): Jul about 0, Aug about 7, Sept about 15, Oct about 17, Nov about 20, Dec about 63, Jan about 120, Feb about 160, Mar about 115, Apr about 50, May about 11, Jun about 6.|260](tests/images/bank-rw-curated-command-of-evidence/workbook-coe-quant-01.svg)
 
@@ -3493,7 +3477,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-204.
+203.
 
 Dr. Amelia Rosen and her team of neuroscientists suggest that listening to calming music can reduce stress levels and enhance cognitive performance. In a study conducted by Rosen's team, participants were randomly divided into two groups: one listened to instrumental classical music for ten minutes, while the other group sat in silence for the same duration. Immediately after this, both groups were given a series of cognitive tests, which evaluated memory, attention, and problem-solving skills.
 Which finding from Rosen's study, if true, would most strongly support her team's claim?
@@ -3508,7 +3492,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-205.
+204.
 
 In a literary review, a critic argues that many scholars of Victorian literature have portrayed author Emily Brontë as a recluse who was detached from her society, rather than focusing on the sociopolitical nuances present in her novel "Wuthering Heights."
 Which quotation from a work by a literary scholar would best illustrate the critic’s claim?
@@ -3523,7 +3507,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-206.
+205.
 
 "Hamlet" is a circa 1600 play by William Shakespeare. In the play, the character of Hamlet grapples with the death of his father and the discovery of his uncle's treachery. His internal turmoil and contemplation of life and death are evident when he _______
 Which choice most effectively uses a quotation from "Hamlet" to illustrate the claim?
@@ -3538,7 +3522,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-207.
+206.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Study</th><th>No. of Participants</th><th>Sample</th></tr></thead><tbody><tr><td>Erickson, 2010</td><td>39</td><td>Young adults, 18-28</td></tr><tr><td>Basek, 2011</td><td>20</td><td>Older adults, avg. 70.1</td></tr><tr><td>Vo, 2011</td><td>34</td><td>Young adults, 18-22</td></tr><tr><td>McGarry, 2013</td><td>7</td><td>Older adults, avg. 85</td></tr><tr><td>Kühn and Gallinat, 2014</td><td>62</td><td>Young adults, avg. 28.4</td></tr><tr><td>Szabo, 2015</td><td>56</td><td>Adults, avg. 36.8</td></tr><tr><td>Zhang, 2015</td><td>45</td><td>Adolescents, avg. 16.9</td></tr><tr><td>Takeushi, 2016</td><td>189</td><td>Children, 5-16</td></tr><tr><td>Takeushi, 2016</td><td>240</td><td>Children, avg. 11.1</td></tr></tbody></table></div>
 
@@ -3556,7 +3540,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-208.
+207.
 
 Born in 1905 in Kyoto, Japan, Soseki Kuroyama was one of the pioneering figures in modern Japanese literature. In a seminar discussion, a student argues that Kuroyama's novels highlight the conflicts and tensions between traditional Japanese values and the encroaching influence of Western culture.
 Which evidence, if true, would most directly support the student's claim?
@@ -3571,7 +3555,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-209.
+208.
 
 During the early 20th century, historians studied the cultural influences on Indian classical music. Some historians, such as Vinay K. Gupta, posited that Indian classical music was largely rooted in ancient Vedic traditions, predating most foreign influences. Conversely, other scholars, like Priya S. Menon, contended that while the Vedic influence is substantial, Indian classical music was also significantly shaped by interactions with Persian, Central Asian, and other foreign musical traditions over centuries.
 Which finding, if true, would most directly support Priya S. Menon’s argument?
@@ -3586,7 +3570,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-210.
+209.
 
 Biologists believe that a sharp decline in the population of sunbirds in a particular tropical forest is directly related to a decrease in the number of blooming native flowers. Sunbirds primarily feed on nectar and play a vital role in pollinating these flowers. However, they also feed on a specific type of insect that harms these flowers.
 Which finding, if true, would most directly support the biologists' hypothesis?
@@ -3601,7 +3585,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-211.
+210.
 
 ![Grouped vertical bar chart titled 'Average Fundamental Frequency of Seal Pup Calls (Hz)'. X-axis categories: Seal A, Seal B, Seal C, Seal D, Seal E, Seal F. Y-axis: 0 to 500 Hz, ticks at 0/100/200/300/400/500. Legend (bottom): No Noise (dark gray solid bars), Low Noise (light gray solid bars), High Noise (medium gray solid bars).|260](tests/images/bank-rw-curated-command-of-evidence/pt4561-pt45-rw1-q10.svg)
 
@@ -3619,7 +3603,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-212.
+211.
 
 In many coastal regions, coral reefs serve as barriers that reduce the impact of ocean waves and protect the coastline from erosion. Some scientists suggest that healthy coral reefs with diverse marine life also play a crucial role in strengthening the health of nearby marine ecosystems. Their hypothesis is based on the observation that areas with flourishing coral reefs often exhibit increased fish populations and marine biodiversity.
 Which finding, if true, would most directly weaken the scientists’ claim?
@@ -3634,7 +3618,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-213.
+212.
 
 ![Bar chart titled 'Effects of Sea Otter Presence on Kelp and Sea Urchin Density in Coastal Areas'. Density (number per square meter) by coastal area: no otters present: sea urchins approx. 6, kelp approx. 4; otters present for 2 years or less: sea urchins approx. 1, kelp approx. 11; otters present for 10 years or more: sea urchins 0, kelp approx. 50.|260](tests/images/bank-rw-curated-command-of-evidence/workbook-trans-08.svg)
 
@@ -3650,7 +3634,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-214.
+213.
 
 The Peruvian marinera, a traditional coastal dance, has evolved into various regional styles. In Northern Peru, the marinera norteña is characterized by its elegance and intricate footwork, while the marinera Limeña from Lima has a more subdued tempo and focuses on graceful upper body movements.
 Which finding, if true, would best support the claim that the marinera norteña and marinera Limeña are distinct regional styles of the Peruvian marinera?
@@ -3665,7 +3649,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-215.
+214.
 
 John Dalton, an English chemist, developed the atomic theory in the early 19th century. He proposed that elements are composed of identical atoms with unique masses, and that chemical reactions involve the rearrangement of these atoms.
 Which finding, if true, would most directly challenge the validity of Dalton’s atomic theory?
@@ -3680,7 +3664,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-216.
+215.
 
 The Falklands War, a 1982 conflict between Argentina and the UK, resulted in a British victory. It has been suggested that advanced British technology played a pivotal role in the outcome, while others argue that strategic planning was the key factor.
 Which finding, if true, would most directly support the argument that advanced British technology was crucial to their victory in the Falklands War?
@@ -3695,7 +3679,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-217.
+216.
 
 C.S. Lewis, a British writer and scholar, is known for his work in Christian apologetics. However, his academic focus was on medieval and Renaissance literature. He served as a professor at both Oxford and Cambridge Universities, where he made significant contributions to the study of these literary periods.
 Which finding, if true, would most strongly support the claim that C.S. Lewis had a profound impact on the study of medieval and Renaissance literature?
@@ -3710,7 +3694,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-218.
+217.
 
 A recent study found that runners who incorporated interval training into their routine improved their overall performance more than those who only focused on distance running. The researchers concluded that the variety in training routines played a significant role in the observed improvements.
 Which finding, if true, would most directly undermine the researcher’s conclusion?
@@ -3725,7 +3709,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-219.
+218.
 
 Smart lighting systems can detect human presence and adjust the lighting accordingly, thus conserving energy. A recent study analyzed the energy consumption of buildings with and without smart lighting technology.
 Which finding, if true, would most strongly support the claim that smart lighting systems contribute to energy conservation?
@@ -3740,7 +3724,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-220.
+219.
 
 During the Napoleonic Wars, British naval officer Thomas Cochrane successfully utilized deception tactics. His innovative use of ruses and false signals helped the British Navy secure crucial victories, ultimately contributing to the defeat of Napoleon’s forces.
 Which finding, if true, would most strongly support the claim that Cochrane’s deception tactics played a significant role in the British Navy’s success?
@@ -3755,7 +3739,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-221.
+220.
 
 George Orwell’s novel, 1984, portrays a dystopian society in which the government suppresses individualism and free thinking. Critics suggest Orwell wrote the novel as a cautionary tale about the potential consequences of totalitarianism.
 Which finding, if true, would most directly support the claim that Orwell intended 1984 as a cautionary tale about totalitarianism?
@@ -3770,7 +3754,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-222.
+221.
 
 Paper engineers have developed a new technique to enhance the strength of paper products by adding a specialized polymer. This method not only improves the durability of paper items but also reduces environmental impact, as the modified paper can be recycled without compromising quality.
 Which finding, if true, would most directly support the effectiveness of the new technique?
@@ -3785,7 +3769,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-223.
+222.
 
 A recent study found that the installation of offshore wind farms positively impacts marine biodiversity. Researchers observed an increase in fish populations around the wind turbines, which provided new habitats and attracted more prey species.
 Which finding, if true, would most directly support the claim that offshore wind farms positively impact marine biodiversity?
@@ -3800,7 +3784,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-224.
+223.
 
 In network engineering, the implementation of the Border Gateway Protocol (BGP) improves routing between autonomous systems (ASes). However, it’s been observed that some networks experience increased latency when utilizing BGP. Network engineer Alex Johnson proposes that using BGP in combination with optimized routing algorithms can counteract latency issues.
 Which finding, if true, would most strongly support Alex Johnson’s proposal?
@@ -3815,7 +3799,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-225.
+224.
 
 Snowboarding’s popularity has surged since the 1980s. Recently, studies have suggested that the increase in the number of snowboarders has led to a decline in ski resort profits. A researcher argues that snowboarders’ spending habits may be contributing to this trend.
 Which finding, if true, would most directly support the researcher’s claim?
@@ -3830,7 +3814,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-226.
+225.
 
 During the Napoleonic Wars, French forces under Napoleon Bonaparte faced difficulties in maintaining supply lines. The British Royal Navy’s dominance of the seas hindered the French army’s ability to transport goods and resources, ultimately affecting their military campaigns.
 Which finding, if true, would most strongly support the argument that the British Royal Navy significantly impacted the French army’s campaigns?
@@ -3845,7 +3829,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-227.
+226.
 
 In the aftermath of Brexit, many UK-based companies shifted their operations to other EU countries. A study examined the impact of this relocation on the economies of the countries where these companies moved.
 Which finding, if true, would most strongly support the claim that Brexit has positively impacted the economies of other EU countries?
@@ -3860,7 +3844,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-228.
+227.
 
 Sylvia Townsend Warner, a British novelist and poet, was known for her strong political beliefs. She joined the Communist Party in 1935 and actively participated in the Spanish Civil War. Her literary works often reflected her political views, making her a prominent figure in leftist circles.
 Which finding, if true, would most strongly support the claim that Sylvia Townsend Warner’s political beliefs significantly impacted her literary works?
@@ -3875,7 +3859,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-229.
+228.
 
 Elon Musk recently proposed a futuristic mode of transportation called the Hyperloop. The concept involves high-speed pods traveling within vacuum tubes, offering a quicker alternative to conventional transportation methods. Musk believes the Hyperloop could revolutionize modern travel and contribute to sustainability.
 Which finding, if true, would most directly support Musk’s belief that the Hyperloop could revolutionize modern travel and contribute to sustainability?
@@ -3890,7 +3874,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-230.
+229.
 
 Zadie Smith, a renowned British author, is known for exploring themes of cultural, racial, and social identity in her novels. Her first novel, White Teeth, was published in 2000 and has since garnered critical acclaim and numerous awards.
 Which finding, if true, would most strongly support the claim that Zadie Smith’s novels have had a significant impact on contemporary literature?
@@ -3905,7 +3889,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-231.
+230.
 
 In the Superman comics, many fans believed that Superman’s powers were derived solely from Earth’s yellow sun. However, a recent article suggests that his Kryptonian physiology may play a more significant role in his superhuman abilities.
 Which finding, if true, would best support the article’s argument?
@@ -3920,7 +3904,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-232.
+231.
 
 Modern sailboats often feature a keel, a structure that extends into the water to provide stability and prevent capsizing. Some sailboat designers argue that a heavier keel improves a sailboat’s overall performance.
 Which finding, if true, would most directly undermine the designers’ argument?
@@ -3935,7 +3919,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-233.
+232.
 
 The Lion King musical, directed by Julie Taymor, has been praised for its innovative use of puppetry and costumes. Taymor’s creative direction is said to have contributed significantly to the show’s success and longevity, making it one of the longest-running Broadway shows in history.
 Which finding, if true, would most strongly support the claim that Julie Taymor’s direction played a significant role in the success of The Lion King musical?
@@ -3950,7 +3934,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-234.
+233.
 
 The Mercosur, a regional trade bloc in South America, aims to promote economic cooperation among its members. However, critics argue that the bloc has not achieved its full potential due to internal disputes and protectionist policies.
 Which finding, if true, would most strongly support the critics’ argument?
@@ -3965,7 +3949,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-235.
+234.
 
 Caving enthusiasts often rely on natural light sources to navigate, but sometimes use artificial lighting in deep cave systems. A recent study examines the impact of artificial light on cave-dwelling organisms, exploring potential negative effects on their behavior and ecology.
 Which finding, if true, would most significantly undermine the claim that artificial light negatively affects cave-dwelling organisms?
@@ -3980,7 +3964,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-236.
+235.
 
 In geotechnical engineering, soil classification is essential for determining the suitability of soil for construction projects. A recent study investigated the accuracy of various classification methods across diverse soil types and regions.
 Which finding, if true, would most strongly support the claim that a specific soil classification method is highly accurate?
@@ -3995,7 +3979,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-237.
+236.
 
 Country X has experienced a significant trade surplus in recent years, primarily due to the rapid growth of its manufacturing sector. This sector’s expansion has been fueled by increased foreign investments and advancements in technology.
 Which finding, if true, would most directly support the assertion that the growth of Country X’s manufacturing sector is the primary reason for its trade surplus?
@@ -4010,7 +3994,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-238.
+237.
 
 This text is adapted from Joshua Foer, Moonwalking with Einstein: The Art and Science of Remembering Everything. ©2011 by Joshua Foer.
 
@@ -4028,7 +4012,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-239.
+238.
 
 ![Horizontal bar chart titled “Perceived Effect of Coworking on Business Skills,” comparing the percentages reporting a positive impact and a negative impact for several business skills.|260](tests/images/bank-rw-curated-command-of-evidence/pt1-q1.svg)
 
@@ -4048,7 +4032,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-240.
+239.
 
 Soft Drink Descriptions by State — Highest Percentage Reported
 
@@ -4068,7 +4052,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-241.
+240.
 
 "On Time" is a 1633 poem by John Milton. In the poem, the poet implies that the passage of time cannot destroy anything of real importance:
 
@@ -4086,7 +4070,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-242.
+241.
 
 ![Point-and-error-bar chart titled “Artificially Up-Voted Comments versus Control Comments,” comparing the mean scores of artificially up-voted comments and control comments.|260](tests/images/bank-rw-curated-command-of-evidence/pt1-q4.svg)
 
@@ -4107,7 +4091,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-243.
+242.
 
 “The Author to Her Book” is a 1678 poem by Anne Bradstreet. In the poem, Anne implies that If perfection can’t be achieved, the artist at some point has to accept what they’ve made—and be done with it, ______________
 
@@ -4123,7 +4107,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-244.
+243.
 
 ![Line graph titled “Average Daily High and Low Temperatures Recorded at Nuuk Weather Station, Greenland (1961–1990),” showing average daily high and low temperatures by month.|260](tests/images/bank-rw-curated-command-of-evidence/pt1-q6.svg)
 
@@ -4143,7 +4127,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-245.
+244.
 
 ![Horizontal bar chart titled “Estimated Recycling Rates in the United States,” showing the percent recycled for several materials, with percent recycled on the horizontal axis.|260](tests/images/bank-rw-curated-command-of-evidence/pt1-q7.svg)
 
@@ -4161,7 +4145,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-246.
+245.
 
 In 2022, researchers rediscovered ancient indigenous glyphs, or drawings, on the walls of a cave in Alabama. The cave's ceiling was only a few feet high, affording no position from which the glyphs, being as wide as ten feet, could be viewed or photographed in their entirety. However, the researchers used a technique called photogrammetry to assemble numerous photos of the walls into a 3D model. They then worked with representatives of tribes originally from the region, including the Chickasaw Nation, to understand the significance of the animal and humanoid figures adorning the cave.
 
@@ -4177,7 +4161,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-247.
+246.
 
 Tadpole Body Mass and Toxin Production after Three Weeks in Ponds
 
@@ -4197,7 +4181,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-248.
+247.
 
 ![Grouped bar chart: Municipalities' Responses to Inquiries about Potential Incentives for Firm. Number of municipalities (0 to 1,300): no response, about 1,250 for announcement before election and about 1,235 for announcement after election; responded to inquiry, about 205 before and about 195 after; offered incentive, about 115 before and about 110 after. Gray bars are announcement before election, dark bars are announcement after election, and the paired bars are nearly identical.|260](tests/images/bank-rw-curated-command-of-evidence/pt3-m1-q14.svg)
 
@@ -4215,7 +4199,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-249.
+248.
 
 Several studies of sediment (e.g., dirt, pieces of rock, etc.) in streams have shown an inverse correlation between sediment grain size and downstream distance from the primary sediment source, suggesting that stream length has a sorting effect on sediment. In a study of sediment sampled at more than a dozen sites in Alpine streams, however, geologists Camille Litty and Fritz Schlunegger found that cross-site variations in grain size were not associated with differences in downstream distance, though they did not conclude that downstream distance is irrelevant to grain size. Rather, they concluded that sediment influx in these streams may have been sufficiently spatially diffuse to prevent the typical sorting effect from being observed.
 
@@ -4231,7 +4215,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-250.
+249.
 
 A researcher conducted an experiment inspired by studies suggesting that people may benefit from feeling frightened in certain circumstances, such as when watching scary movies or visiting haunted attractions. The researcher recruited several participants and had them walk through a local haunted house attraction. Immediately after exiting the attraction, each participant completed a survey about their experience. Based on the survey responses, the researcher claims that feeling frightened in controlled situations can boost a person's mood and confidence.
 
@@ -4247,7 +4231,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-251.
+250.
 
 Electra is a circa 420–410 BCE play by Sophocles, translated in 1870 by R.C. Jebb. Electra, who is in mourning for her dead father and her long-absent brother, is aware of the intensity of her grief but believes it to be justified: ____________________
 
@@ -4263,7 +4247,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-252.
+251.
 
 The Milky Way galaxy is composed of millions of stars in a relatively flat structure containing a thin disk and a thick disk. Based on computer simulations and analysis of data on the brightness, position, and chemical composition of about 250,000 stars in the thick disk (collected from two telescopes, one in China and one orbiting in space), astrophysicists Maosheng Xiang and Hans-Walter Rix claim that the thick disk of the Milky Way formed in two distinct phases rather than a single one.
 
@@ -4279,7 +4263,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-253.
+252.
 
 A property management company that operates a large townhouse complex has recently implemented a strict new policy that prohibits tenants from having certain breeds of dogs that it deems overly aggressive. The policy will apply only to new tenants and tenants who renew their leases. There has been a steep increase in the number of dog attacks associated with these breeds over the last two years, and the property manager has concluded that the new policy is the only way to reduce the number of attacks. The tenants’ association disagrees, claiming that the new policy will not significantly remedy the situation in the long run.
 
@@ -4295,7 +4279,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-254.
+253.
 
 ![Oscar wins matrix for Best Picture winners 1960-1975: rows are year + winning film (The Apartment, West Side Story, Lawrence of Arabia, Tom Jones, My Fair Lady, The Sound of Music, A Man For All Seasons, In the Heat of the Night, Oliver!, Midnight Cowboy, Patton, The French Connection, The Godfather, The Sting, The Godfather Part II, One Flew Over the Cuckoo’s Nest).|360](tests/images/bank-rw-curated-command-of-evidence/pt16-rw1-q13.svg)
 
@@ -4313,7 +4297,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-255.
+254.
 
 Hybrid Job Openings in the US IT Sector
 
@@ -4335,7 +4319,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-256.
+255.
 
 Online retail sales have been increasing annually for a number of years. When packages fulfilling these sales are delivered to homes, the dogs in those homes bark both when the delivery truck approaches the home and when the doorbell is rung. Because the dogs perceive the delivery activities as a threat to their territory, they bark more loudly and for a longer time than they do when they bark for other reasons. Consequently, there is bound to be an increase in the number of barking-dog nuisance complaints called in to local police departments.
 
@@ -4351,7 +4335,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-257.
+256.
 
 *The Last Hurrah* tells the story of Skeffington's final campaign as witnessed through the eyes of his nephew, who learns a great deal about politics as he follows his uncle to fundraisers, wakes, and into smoke-filled rooms, ultimately coming—almost against his will—to admire the man. In the novel, the narrator characterizes Skeffington as competitive and confident: ____
 
@@ -4367,7 +4351,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-258.
+257.
 
 What Katy Did is an 1872 children's book written by Sarah Chauncey Woolsey under her pen name Susan Coolidge. It follows the adventures of a twelve-year-old American girl, Katy Carr, and her family who live in the fictional lakeside Ohio town of Burnet in the 1860s. Clover Carr: the second-eldest sister adores Katy and follows her in everything she does. It is indicated that Clover is attending a sort of coming-of-age or milestone event: ______
 
@@ -4383,7 +4367,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-259.
+258.
 
 A physically active lifestyle has been shown to help increase longevity. In the Wistar region of Bellaria,the average age at death is considerably higher than in any other part of the country. Wistar is the only mountainous part of Bellaria. A mountainous terrain makes even such basic activities as walking relatively strenuous; it essentially imposes a physically active lifestyle on people. Clearly, this circumstance explains the long lives of people in Wistar.
 
@@ -4399,7 +4383,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-260.
+259.
 
 ![Grouped bar chart of DNA damage in UVB-exposed Rana temporaria frogs by altitude in the French Alps: MNE frequency (0−12 per 100 erythrocytes) at 294, 410, 450, 800, 1250, 1,340, 2,050 and 2450 m, dark bars with UVB (about 4.5, 8, 9, 6.5, 3.5, 1, 1.5) and light bars without UVB (all about 0.3−0.6).|260](tests/images/bank-rw-curated-command-of-evidence/pt161718-pt18-rw1-q12.svg)
 
@@ -4417,7 +4401,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-261.
+260.
 
 A Study in Scarlet is Sir Arthur Conan Doyle's first story in his acclaimed Sherlock Holmes series. In the novel, Dr. Watson expresses surprise that Holmes is ignorant of Copernican theory and the composition of the solar system. This strongly suggests that Holmes believes that the brain is limited in capacity, so you should prioritize what you learn.
 
@@ -4433,7 +4417,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-262.
+261.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th></th><th>One Remove</th><th>Two Removes</th><th>Three Removes</th><th>Four Removes</th><th>Five Removes</th><th>Six Removes</th><th>Seven Removes</th></tr></thead><tbody><tr><td>Raven</td><td>80%</td><td>75%</td><td>70%</td><td>25%</td><td>20%</td><td>5%</td><td>0%</td></tr><tr><td>Siberian Jay</td><td>95%</td><td>90%</td><td>90%</td><td>85%</td><td>80%</td><td>80%</td><td>75%</td></tr><tr><td>Magpie</td><td>85%</td><td>75%</td><td>60%</td><td>60%</td><td>35%</td><td>10%</td><td>10%</td></tr><tr><td>Blue Jay</td><td>65%</td><td>50%</td><td>40%</td><td>25%</td><td>10%</td><td>0%</td><td>0%</td></tr></tbody></table></div>
 
@@ -4451,7 +4435,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-263.
+262.
 
 Banksy, humor and whimsy British-born artist, has made a name for himself by challenging people’s perceptions of the relevance of street art. Despite his popularity, Banksy has not given in to the hype. He does not reproduce and sell prints of his images for profit. He also continues to communicate with the public through his street art, which is possible in part because he has managed to keep his identity secret.
 
@@ -4467,7 +4451,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-264.
+263.
 
 ![Line graph: 'U.S. Meat Consumption' 1909–2008 in pounds per person, with three lines — 1 pork, 2 chicken, 3 turkey.|260](tests/images/bank-rw-curated-command-of-evidence/pt161718-pt17-rw2-10.svg)
 
@@ -4485,7 +4469,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-265.
+264.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>World's fairs held in the US</th><th>Cost (in US dollars)</th><th>Number of visitors</th></tr></thead><tbody><tr><td>Century 21 Exposition (1962)</td><td>\$47 million</td><td>9.60 million</td></tr><tr><td>HemisFair '68</td><td>\$156 million</td><td>6.40 million</td></tr><tr><td>1984 World's Fair</td><td>\$350 million</td><td>7.35 million</td></tr><tr><td>Expo '74</td><td>\$78 million</td><td>5.60 million</td></tr></tbody></table></div>
 
@@ -4503,7 +4487,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-266.
+265.
 
 ![Two stacked 100% bars from the 2015 Survey of VISTA Alumni: managing self and work helped a great deal 66%, somewhat 30%, very little or not at all 4%; worthwhile experience strongly agree 48%, agree 28%, neutral or disagree 24%.|260](tests/images/bank-rw-curated-command-of-evidence/pt161718-pt18-rw1-q13.svg)
 
@@ -4521,7 +4505,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-267.
+266.
 
 ![Bar chart: 'Effects of Sea Otter Presence on Kelp and Sea Urchin Density in Coastal Areas' (number per square meter) — no otters present: sea urchins about 5.5, kelp about 3; otters present for 2 years or less: sea urchins about 0.4, kelp about 11; otters present for 10 years or more: sea urchins about 0.4, kelp about 50.|260](tests/images/bank-rw-curated-command-of-evidence/pt161718-pt17-rw1-12.svg)
 
@@ -4539,7 +4523,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-268.
+267.
 
 In the January 8, 1918, address to Congress, President Woodrow Wilson proposed a 14-point program for world peace. These points were later taken as the basis for peace negotiations at the end of World War I. In the speech, Wilson argues that to preserve peace, nations must work to resolve conflicts originating from imperial conquests:
 ________
@@ -4556,7 +4540,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-269.
+268.
 
 Guillemots are birds of Arctic regions. They feed on fish that gather beneath thin sheets of floating ice,and they nest on nearby land. Guillemots need 80 consecutive snow‐free days in a year to raise their chicks, so until average temperatures in the Arctic began to rise recently, the guillemots’ range was limited to the southernmost Arctic coast. Therefore, if the warming continues, the guillemots’ range will probably be enlarged by being extended northward along the coast.
 
@@ -4572,7 +4556,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-270.
+269.
 
 Motorists in a certain country frequently complain that traffic congestion is much worse now than it was 20 years ago. No real measure of how much traffic congestion there was 20 years ago exists, but the motorists’ complaints are almost certainly unwarranted. The country’s highway capacity has tripled in the last twenty years, thanks to a vigorous highway construction program, whereas the number of automobiles registered in the country has increased by only 75 percent.
 
@@ -4588,7 +4572,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-271.
+270.
 
 ![Bar chart 'Improvements After Employee Meditation Program' showing improvement percentage after the third year at a Detroit chemical plant: Productivity about 59%, Absenteeism about 44%, Injuries about 34%.|260](tests/images/bank-rw-curated-command-of-evidence/pt161718-pt18-rw2-q10.svg)
 
@@ -4606,7 +4590,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-272.
+271.
 
 "The Promise We Live By" is a poem by Simon J. Ortiz. In this poem, the poet expresses that human cannot exhaust their knowledge of the natural world: ______
 
@@ -4622,7 +4606,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-273.
+272.
 
 ![Title: Mean Number of D Notes per Chick-a-dee Call Relation to Body Length of Predator Model. Scatter plot. X-axis: Body length of predator model (centimeters), 20 to 60. Y-axis: Mean number of D notes per call, 2 to 8.|260](tests/images/bank-rw-curated-command-of-evidence/pt192326-pt19-m1-q12.svg)
 
@@ -4640,7 +4624,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-274.
+273.
 
 ![Line graph titled "Annual Funding for Manhattan Project, Apollo Program, and DOE Energy Technology R&D Program". Y-axis: 0 to 18 (tick marks at 0, 2, 4, 6, 8, 10, 12, 14, 16, 18). Legend: "Current Dollars" (dark diamond markers) and "Constant 2008 Dollars" (light diamond markers); series: Manhattan Project (FY1942–FY1946), Apollo Program (FY1960–FY1973), DOE Energy Technology Programs (FY1974–FY2008).|260](tests/images/bank-rw-curated-command-of-evidence/pt192326-pt23-m1-q10.svg)
 
@@ -4658,7 +4642,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-275.
+274.
 
 Because theater was often under fire from religious and political leaders, Shakespeare took the opportunity to show its value in his metatheatrical tragedy Hamlet. The couplet that sets up the climax of the play is actually an argument about the moral usefulness of drama: ______
 
@@ -4674,7 +4658,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-276.
+275.
 
 As a person sleeps, the motor cortex—the part of the brain that controls movements—replays skills that it learned during the day. In a recent experiment run by the BrainGate consortium, researchers observed that the pattern of firing neurons sped up during sleep, echoing findings from previous animal studies. The scientists were also interested to note that replay took place not during REM sleep, which is when people normally dream, but during deep, slow-wave sleep, which occurs in the first three or four hours of the night. They theorize that replay during this period helps the brain consolidate new information, moving it from short-term to long-term memory.
 
@@ -4690,7 +4674,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-277.
+276.
 
 Tendons are tough tissues that connect muscle to bone. Strong tendons are valuable for many functions including jumping and running. Until recently, the proteins that control the creation of tendon tissue, called transcription factors, were unknown. Dr. Hiroshi Asahara identified a protein called MKX that is a central transcription factor for the health of tendons. Another protein, Piezo1, found on the surface of tendons, can stimulate the MKX transcription factor. Once this relationship was identified, Dr. Asahara used genetically engineered mice to investigate the role of Piezo1 in athletic performance. He found the mice with added Piezo1 proteins were able to jump 1.6 times farther and run 1.2 times faster than those without. Based on these results, Dr. Asahara claims that additional Piezo1 improves the functionality of tendons.
 
@@ -4706,7 +4690,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-278.
+277.
 
 ![Horizontal bar graph titled "Sleep Duration of U.S. Adults Aged 20+". X-axis: percentage, with tick marks at 0%, 5%, 10%, 15%, 20%, 25%, 30%, 35%. Bars (top to bottom): More than 9 hours — 2.4%; 9 hours — 4.6%; 8 hours — 26.0%; 7 hours — 29.9%; 6 hours — 23.0%; 5 hours — 9.1%; Less than 5 hours — 5.0%.|260](tests/images/bank-rw-curated-command-of-evidence/pt192326-pt26-m1-q13.svg)
 
@@ -4724,7 +4708,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-279.
+278.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th></th><th>Population</th><th>Media Ownership</th></tr></thead><tbody><tr><td>African American</td><td>13.0%</td><td>0.6%</td></tr><tr><td>Hispanic American</td><td>15.0%</td><td>1.3%</td></tr><tr><td>Asian American</td><td>4.5%</td><td>0.9%</td></tr><tr><td>Other Minority</td><td>1.5%</td><td>0.4%</td></tr><tr><td>White Non-Minority</td><td>66.0%</td><td>96.8%</td></tr></tbody></table></div>
 
@@ -4744,7 +4728,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-280.
+279.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Symptoms</th><th>Cold</th><th>Flu</th><th>Airborne Allergy</th></tr></thead><tbody><tr><td>Fever</td><td>Rare</td><td>Usual, high (100&deg;-102&deg; F or sometimes higher in young children), lasts 3-4 days</td><td>Never</td></tr><tr><td>Headache</td><td>Uncommon</td><td>Common</td><td>Uncommon</td></tr><tr><td>General aches and pains</td><td>Slight</td><td>Usual, often severe</td><td>Never</td></tr><tr><td>Fatigue or weakness</td><td>Occasional</td><td>Usual, can last up to 3 weeks</td><td>Occasional</td></tr><tr><td>Extreme exhaustion</td><td>Never</td><td>Usual, at onset of illness</td><td>Never</td></tr><tr><td>Congested or runny nose</td><td>Common</td><td>Occasional</td><td>Common</td></tr><tr><td>Sneezing</td><td>Usual</td><td>Occasional</td><td>Usual</td></tr><tr><td>Sore throat</td><td>Common</td><td>Occasional</td><td>Occasional</td></tr><tr><td>Cough</td><td>Common</td><td>Common, can be severe</td><td>Occasional</td></tr><tr><td>Chest discomfort</td><td>Mild to moderate</td><td>Common</td><td>Rare, except with allergic asthma</td></tr></tbody></table></div>
 
@@ -4764,7 +4748,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-281.
+280.
 
 The Old World and Its Ways is a travel narrative published by American activist and politician William Jennings Bryan in 1907. In the book, Bryan characterizes travelers in foreign lands as uninformed about important aspects of their surroundings: ______
 
@@ -4780,7 +4764,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-282.
+281.
 
 In a marketing study, consumers were given two unlabeled cartons of laundry detergent. One carton was bright green and yellow; the other was drab brown and gray. After using the detergent in the two cartons for one month, 83 percent of the consumers in the study reported that the detergent in the bright green and yellow carton cleaned better. This study shows that packaging has a significant impact on consumers' judgment of the effectiveness of a laundry detergent.
 
@@ -4796,7 +4780,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-283.
+282.
 
 ![Title: Body Fat Changes in Mice. Line graph. X-axis: Age (Days), 0 to 40. Y-axis: Percent of Total Body Fat, 0 to 100. Legend: dark line = Brown Adipose Tissue; light line = White Adipose Tissue. Brown Adipose Tissue: about 100% at age 0, about 79% at age 10, about 62% at age 20, about 66% at age 30, about 65% at age 40. White Adipose Tissue: about 1% at age 0, about 26% at age 10, about 40% at age 20, about 37% at age 30, about 38% at age 40.|260](tests/images/bank-rw-curated-command-of-evidence/pt192326-pt19-m1-q13.svg)
 
@@ -4814,7 +4798,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-284.
+283.
 
 Mapmakers are more than just GIS experts and designers, though: they're storytellers who craft narratives through the selection, arrangement, and juxtaposition of spatial information. In Infinite City: A San Francisco Atlas, a 2010 collection by Rebecca Solnit, each of the atlas's twenty-two maps tells a distinct story. A map pinpointing the city's coffee shops also charts sewer lines and reservoirs to show how commerce, infrastructure, and natural resources are interrelated. Another relays the rise and decline of cinema culture in San Francisco by juxtaposing sites where Alfred Hitchcock filmed his iconic movie Vertigo with locations where movie theaters have recently closed. Of this collection, L.A. Times reviewer Lynell George wrote, ______
 
@@ -4830,7 +4814,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-285.
+284.
 
 Northanger Abbey is a 1803 novel by Jane Austen. In this novel, the narrator implies that Catherine did not have an enjoyable time at the ball.
 
@@ -4846,7 +4830,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-286.
+285.
 
 Peanut allergies are on the rise in the United States. Nearly one in 200 people has an allergy to peanuts. Many restaurant meals and prepackaged foods contain whole peanuts or peanut products, such as peanut butter or peanut oil. Allergic reactions are therefore difficult to avert for people who suffer from this allergy. Children with this allergy are often at serious risk when eating foods outside the home, away from the watchful eyes of their parents and guardians. Many schools are adopting no-tolerance policies for peanuts on school premises. __It is the only effective approach to protecting children who are allergic from suffering a fatal reaction.__
 
@@ -4862,7 +4846,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-287.
+286.
 
 The burden of maintaining the U.S. highway system falls disproportionately on the trucking industry. Trucks represent only about 10 percent of the vehicles on U.S. roads. Yet road use taxes assessed on trucks amount to almost half the taxes paid for highway upkeep and repair.
 
@@ -4878,7 +4862,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-288.
+287.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Antibiotic</th><th>General Effectiveness %</th><th>MRSA Effectiveness %</th></tr></thead><tbody><tr><td>Erythromycin</td><td>31.94</td><td>26.92</td></tr><tr><td>Vancomycin</td><td>100</td><td>100</td></tr><tr><td>Mupirocin</td><td>90.28</td><td>73.08</td></tr><tr><td>Penicillin</td><td>5</td><td>0</td></tr><tr><td>Clindamycin</td><td>83.33</td><td>69.23</td></tr><tr><td>Rifampicin</td><td>86.11</td><td>61.54</td></tr></tbody></table></div>
 
@@ -4896,7 +4880,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-289.
+288.
 
 Art restorers who have been studying the factors that cause Renaissance oil paintings to deteriorate physically when subject to climatic changes have found that the oil paint used in these paintings actually adjusts to these changes well. The restorers therefore hypothesize that it is a layer of material called gesso, which is under the paint, that causes the deterioration.
 
@@ -4912,7 +4896,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-290.
+289.
 
 ![Stacked bar chart titled "Print vs. Electronic Books: Reader Preferences (%)". Y-axis 0-100%. Five 100%-stacked bars: Read to child, Quick access, Range of titles, Travel, Share books. Legend: dark gray = Print, light gray = Electronic. Values: Read to child — Print 85%, Electronic 15%; Quick access — Print 15%, Electronic 85%; Range of titles — Print 55%, Electronic 45%; Travel — Print 22%, Electronic 78%; Share books — Print 70%, Electronic 30%.|260](tests/images/bank-rw-curated-command-of-evidence/pt192326-pt25-m1-q13.svg)
 
@@ -4930,7 +4914,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-291.
+290.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Red List Category</th><th>Number of Species</th></tr></thead><tbody><tr><td>Critically Endangered</td><td>455</td></tr><tr><td>Endangered</td><td>768</td></tr><tr><td>Vulnerable</td><td>670</td></tr><tr><td>Near Threatened</td><td>369</td></tr><tr><td>Least Concern</td><td>2236</td></tr><tr><td>Data Deficient</td><td>1382</td></tr><tr><td>Extinct</td><td>35</td></tr><tr><td><b>Total Number of Species</b></td><td><b>5915</b></td></tr></tbody></table></div>
 
@@ -4950,7 +4934,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-292.
+291.
 
 As an experienced labor organizer and the former head of one of the nation's most powerful labor unions, Grayson is an excellent choice to chair the new council on business-labor relations.
 
@@ -4966,7 +4950,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-293.
+292.
 
 In 2009, two Dutch researchers explored whether temperature could affect how close people thought they were to others. The researchers had participants hold warm or cold beverages. The experimenter asked each participant to hold a beverage for a few minutes while he was pretending to install a questionnaire on the computer. The experimenter then took the beverages from the participants and asked them to think of a real person they knew and rate how close they were to that person. Participants who were holding a warm beverage perceived the person in mind as closer emotionally to them than did those who were holding a cold beverage. This is surprising because most of us believe that our most intimate connections are stable on a day-to-day basis. We don't expect them to be influenced by the temperature of the drink we hold.
 
@@ -4982,7 +4966,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-294.
+293.
 
 “Marching to Conquest” is an 1911 poem by Carrie Williams Clifford. In the poem, the speaker illustrates that despite their persistence and courage, they are fighting a tough battle: ______
 
@@ -4998,7 +4982,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-295.
+294.
 
 Yet do I marvel is a 1925 sonnet by Countee Cullen. The sonnet deals with the awesome and awful power of God in relation to the challenging lives of humans and animals. In the poem, the speaker implied that he sees his poetic talent as one of God’s inexplicable decisions.
 
@@ -5014,7 +4998,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-296.
+295.
 
 Since the passage of the state’s Clean Air Act ten years ago, the level of industrial pollutants in the air has fallen by an average of 18 percent. This suggests that the restrictions on industry embodied in the act have worked effectively. However, during the same period the state has also suffered through a period of economic decline. The number of businesses in the state has fallen by 10 percent, and the number of workers employed has fallen by 12 percent. It is probable that business decline, rather than the regulations in the act, is responsible for at least half of the decline in the pollution.
 
@@ -5030,7 +5014,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-297.
+296.
 
 Racetrack Playa Average vs. Maximum Wind Speed
 
@@ -5050,7 +5034,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-298.
+297.
 
 ![Line chart titled 'Number of Young Fish Collected at Mangrove Sites in the Egyptian Red Sea During Three Seasons of 2010'. X-axis: Season (Winter, Spring, Fall). Y-axis: Number of individual young fish (0-40).|360](tests/images/bank-rw-curated-command-of-evidence/pt2041-t2041-t41_rwm1-q12.svg)
 
@@ -5068,7 +5052,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-299.
+298.
 
 ![Grouped vertical bar chart titled 'Relative Size Ratios of Different Brain Regions to Brain Stem in Selected Bird Species'; y-axis 'Relative size ratio (brain region:brain stem)' from 0 to 8:1; x-axis groups: pheasant, house sparrow (bracketed 'noncorvids'), European jay, carrion crow (bracketed 'corvids'); three bars per group: hyperpallium (stippled), mesopallium (hatched), nidopallium (black). Approximate nidopallium ratios: pheasant ~1.9:1, house sparrow ~3.8:1, European jay ~4.6:1, carrion crow ~7.6:1. Approximate hyperpallium ratios: pheasant ~0.8:1, house sparrow ~1.4:1, European jay ~1.5:1, carrion crow ~2.1:1. Approximate mesopallium ratios: pheasant ~0.9:1, house sparrow ~1.5:1, European jay ~1.8:1, carrion crow ~2.9:1.|260](tests/images/bank-rw-curated-command-of-evidence/pt2041-t2041-t20_rwm1-q11.svg)
 
@@ -5086,7 +5070,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-300.
+299.
 
 “Rashōmon” is a 1915 short story by Ryūnosuke Akutagawa. The protagonist, a former servant struggling to make ends meet, has come to the realization that his survival depends on doing whatever it takes, even if it means engaging in morally questionable behavior: ______
 
@@ -5102,7 +5086,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-301.
+300.
 
 Percent Responses to the Statement, "I am in favor of a law in my community that allows for the ownership of chickens" in Select American Cities (2013)
 
@@ -5122,7 +5106,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-302.
+301.
 
 “Gerarda” is an 1895 poem by Eloise Bibb. In the poem, Bibb emphasizes the contrast between the way in which objects are depicted in Gerarda’s paintings and their true appearance, writing ______
 
@@ -5138,7 +5122,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-303.
+302.
 
 Percent of Residents of City Areas in Favor of Adding More Bike Paths
 
@@ -5158,7 +5142,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-304.
+303.
 
 ![Grouped bar chart titled 'Social Media Use Among US Teens'. X-axis: Social Media Platform (Facebook, YouTube, Instagram, Snapchat, Twitter). Y-axis: Percentage 0–100. Legend: dark bar = Year 2014, light bar = Year 2022.|360](tests/images/bank-rw-curated-command-of-evidence/pt2041-t2041-t41_rwm2-q10.svg)
 
@@ -5176,7 +5160,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-305.
+304.
 
 ![Log-log scatter plot titled 'Blood Flow Index Q1 (mm³)'; y-axis 10^-8 to 10^0; x-axis body mass (log scale): 1g, 10g, 100g, 1kg, 10kg, 100kg, 1t, 10t, 100t; three trend lines with point clouds: Dinosaurs (top, dashed line with dinosaur silhouettes), Mammals (middle, with mammal silhouettes), Reptiles (bottom, with r...|360](tests/images/bank-rw-curated-command-of-evidence/pt2041-t2041-t20_rwm1-q12.svg)
 
@@ -5194,7 +5178,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-306.
+305.
 
 One argument that is commonly cited to support the idea that birds lack a sense of smell is that some birds’ olfactory bulbs are relatively small. As a result, many scientists concluded that these creatures gave up smell in favor of improved eyesight. This notion became so pervasive that it once was repeated to avian expert Danielle Whittaker as fact by a prominent neurobiologist.
 
@@ -5210,7 +5194,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-307.
+306.
 
 My Last Duchess is a dramatic monologue written by Victorian poet Robert Browning in 1842. This poem is loosely based on historical events involving Alfonso, the Duke of Ferrara, who lived in the 16th century. The Duke is the speaker of the poem, and tells us he is entertaining an emissary who has come to negotiate the Duke’s marriage (he has recently been widowed) to the daughter of another powerful family. The poem demonstrates that the Duke thinks of himself as reasonable when he asks for dowry because he knows about the Count’s wealth and generosity.
 
@@ -5226,7 +5210,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-308.
+307.
 
 Most of the population in Sub-Saharan Africa works in subsistence agriculture to make a living and feed their typically large families. In recent decades, there has been enormous rural-to-urban migration to the major cities, which are extremely overcrowded. At the center of the main business districts are modern high-rise business offices well connected to the global economy, but outside are slums with no services and miserable, unsanitary conditions. The informal sector of the economy-that which is not regulated, controlled, or taxed-has become the primary system of doing business. The lack of government regulation prevents taxes from being assessed or collected, which, in turn, diminishes support for public services or infrastructure.
 
@@ -5242,7 +5226,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-309.
+308.
 
 A seller who makes a claim about how much money a person can earn opening a franchise must provide a document that says in big type: EARNINGS CLAIM STATEMENT REQUIRED BY LAW. This document has to include many statistics including the specifics of the claim; the start and end date those earnings were achieved; the number and percentage of people who got those results or better, and any information about those people that may differ from you- for example, the part of the country where they live. Since the Rule gives the right to see written proof for the seller's earnings claims, savvy buyers exercise that right and study those materials carefully.
 
@@ -5258,7 +5242,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-310.
+309.
 
 Annual Passengers on U.S. Airlines and on Foreign Airlines’ U.S. Flights (in millions), 2018–2019
 
@@ -5278,7 +5262,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-311.
+310.
 
 ![Cumulative BEVs in the UK (thousands): 2016 ~20k, 2017 ~40k, 2018 ~70k, 2019 ~90k, 2020 ~190k, 2021 ~380k, 2022 ~660k.|260](tests/images/bank-rw-curated-command-of-evidence/pt31-34-q4.svg)
 
@@ -5296,7 +5280,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-312.
+311.
 
 ![Bar chart of population change in EU countries: the five countries with the largest decreases are Bulgaria, Latvia, Romania, Croatia, and Italy.|260](tests/images/bank-rw-curated-command-of-evidence/pt31-34-q5.svg)
 
@@ -5314,7 +5298,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-313.
+312.
 
 Over the past 30 years, scientists have discovered many dinosaurs from the group known as Carcharodontosauridae, but a lack of complete fossils led to many assumptions about their structure and movement. However, a recent find in Argentina of a species named Meraxes gigas gives new insights. Standing 11 meters (36 feet) and weighing 4 tons, the carnivore probably appeared very much like the unrelated Tyrannosaurus rex . This conclusion is partly based on the discovery of an almost intact arm bone that is extremely short like those of T. rex .
 
@@ -5330,7 +5314,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-314.
+313.
 
 Published in 1794 by William Blake, "The Tyger" is a classic poem from a larger collection titled Songs of Experience. The poem uses the imagery of fire to delve into the question of who might have created such a dangerous creature: _______
 
@@ -5346,7 +5330,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-315.
+314.
 
 Body Length, Filter Time, and Lunges per Dive for Four Whale Species
 
@@ -5366,7 +5350,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-316.
+315.
 
 ![Bar chart: percentage of residents who commute by bicycle in five US cities, 2010 (light gray) vs 2015 (dark gray). Portland, OR: 5.3% in 2010, 6.4% in 2015; Minneapolis, MN: 3.6% in 2010, 4.2% in 2015; Washington, DC: 2.1% in 2010, 4.0% in 2015; San Francisco, CA: 3.0% in 2010, 4.0% in 2015; Seattle, WA: 2.7% in 2010, 3.7% in 2015.|260](tests/images/bank-rw-curated-command-of-evidence/pt31-34-q9.svg)
 
@@ -5384,7 +5368,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-317.
+316.
 
 Macbeth is a 1606 play by William Shakespeare. The protagonist Macbeth is a brave Scottish general. When receiving the news of the death of his wife Lady Macbeth, Macbeth reflects upon the futility of all his action and his life: _________________
 
@@ -5400,7 +5384,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-318.
+317.
 
 Jean Toomer’s 1923 story “Kabnis” focuses on Ralph Kabnis, a schoolteacher experiencing a crisis of identity. Throughout the story, Kabnis is described in ways that suggest he feels disconnected from his own humanity: ______
 
@@ -5416,7 +5400,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-319.
+318.
 
 Chili Peppers Exposed to Salt Stress
 
@@ -5436,7 +5420,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-320.
+319.
 
 Robin Williams (1951-2014) has often been considered one of the best American comedians of all time. Famous for creating engaging characters at the spur of the moment, Williams began his career as a stand-up comic and moved on to win many prestigious awards for his roles in motion pictures. Everyone who knew him described him as full of natural talent and energy:
 
@@ -5452,7 +5436,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-321.
+320.
 
 ![Opioid overdose deaths by year and drug type: in 2017, prescription opioids about 15,000, other opioids about 33,000, total opiate deaths about 48,000.|260](tests/images/bank-rw-curated-command-of-evidence/pt31-34-q17.svg)
 
@@ -5472,7 +5456,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-322.
+321.
 
 Source: ipcc.ch/report/ar5/wg3/
 
@@ -5492,7 +5476,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-323.
+322.
 
 ![Bar chart: Escape from frog vent (%). Pelophylax nigromaculatus (n = 15) about 92%; Pelophylax porosus (n = 3) about 65%; Glandirana rugosa (n = 4) about 74%; Fejervarya kawamurai (n = 8) about 86%; Hyla japonica (n = 10) about 99%.|260](tests/images/bank-rw-curated-command-of-evidence/pt3537-pt35-rwm2-q11.svg)
 
@@ -5510,7 +5494,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-324.
+323.
 
 Emily Dickinson's poems were edited by her friends before publication to match the tastes of the times. Her personal style still shines through, as in the way she personifies books in her poem "In a Library": ______
 
@@ -5526,7 +5510,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-325.
+324.
 
 ![Bar chart: Level of Iron in Groundwater Samples, concentration of iron in milligrams per liter. Sample 1: 0.80; Sample 2: 0.06; Sample 3: 0.48; Sample 4: 0.90; Sample 5: 0.60; Sample 6: 0.20.|260](tests/images/bank-rw-curated-command-of-evidence/pt3537-pt37-rwm1-q12.svg)
 
@@ -5544,7 +5528,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-326.
+325.
 
 ![Pie chart: Percentage of Registered Nurses by Field. Hospitals 60%; ambulatory (outpatient) care 18%; nursing homes/residential care 7%; government 5%; educational services 3%. Data from US Bureau of Labor Statistics, June 2021.|260](tests/images/bank-rw-curated-command-of-evidence/pt3537-pt35-rwm1-q10.svg)
 
@@ -5562,7 +5546,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-327.
+326.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Species</th><th>Swimming Speed (cm/s)</th><th>Body length (cm)</th><th>Water Temperature (°C)</th><th>Native Status</th></tr></thead><tbody><tr><td><i>Rutilus rutilus</i></td><td>84.1</td><td>111.0</td><td>17.1</td><td>Native</td></tr><tr><td><i>Salmo trutta</i></td><td>92.4</td><td>148.9</td><td>16.5</td><td>Native</td></tr><tr><td><i>Perca fluviatilis</i></td><td>97.7</td><td>163.7</td><td>17.4</td><td>Native</td></tr><tr><td><i>Phoxinus sp.</i></td><td>49.0</td><td>70.7</td><td>19.7</td><td>Non-native</td></tr></tbody></table></div>
 
@@ -5580,7 +5564,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-328.
+327.
 
 Human speech directed at infants, also known as baby talk, tends to use a higher pitch and slower tempo than standard speech and is known to accelerate language learning. Noting similarities between this infant-directed speech and the tone with which pet-owners address their dogs, researchers hypothesized that baby talk is not adopted due to the age of a given listener, but instead tends to be used when addressing any listener that is non-verbal.
 
@@ -5596,7 +5580,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-329.
+328.
 
 Biologists Emilie C. Snell-Rood and Naomi Wick have conducted research on the impact of the environment on the brain size and cognitive abilities of various rodent species such as mice and squirrels. They have found that, within the same species, urban populations generally have smaller skull and brain sizes compared to rural populations. Based on this observation, they have hypothesized that the urban environment negatively affects the skull size of these species, as they require less cognitive capacity to survive, while the greater dangers found in rural areas lead to an increase in brain growth over time.
 
@@ -5612,7 +5596,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-330.
+329.
 
 The consumption of meat is rapidly increasing throughout the world, so food and animal scientists are researching more efficient methods to produce the animal feed required. Since fish and chicken, two popular meat animals, eat insect larvae in their natural environments, one possible sustainable source for animal feed is the larvae of the black soldier fly (Hermetia illucens). In the wild, Hermetia illucens feeds on rotting fruit, preferring a diet rich in carbohydrates and low in protein. Niels Eriksen claims that brewery waste, despite being low in carbohydrates and high in protein, could be recycled as food for Hermetia illucens.
 
@@ -5628,7 +5612,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-331.
+330.
 
 ![Horizontal bar chart: Sound Levels, in decibels (dB). Air gun arrays about 250; sonar about 200; tanker ship about 170; thunder about 120; concert about 110; hurricane about 90; car traffic about 80; human conversation about 60; ambient noise about 55.|260](tests/images/bank-rw-curated-command-of-evidence/pt3537-pt35-rwm1-q11.svg)
 
@@ -5646,7 +5630,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-332.
+331.
 
 In questionnaire-based studies, students typically self-report that they perceive themselves as having different psychological responses to online learning compared to in-person learning. But a team led by Morris Gellisch and Beate Brand-Saber hypothesized that students also experience differing physiological stress responses in the two learning environments. To evaluate their hypothesis, the researchers conducted various physiological measures of students in a blended learning anatomy course, in which students alternated between attending class sessions remotely and in-person. One measure conducted, for instance, was the students' concentration of cortisol in saliva; a lower concentration indicates a lower level of physiological stress. The researchers also administered questionnaires for students to complete at the end of the course.
 
@@ -5662,7 +5646,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-333.
+332.
 
 ![Bar chart: Median Income — median annual wages for urban and regional planners in selected industries in the United States, May 2018. Federal government about 92,000 dollars; architectural and engineering services about 75,000 dollars; state government about 72,000 dollars; management and consulting services about 71,000 dollars; local government about 70,000 dollars.|260](tests/images/bank-rw-curated-command-of-evidence/pt3537-pt35-rwm2-q10.svg)
 
@@ -5680,7 +5664,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-334.
+333.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Nucleobase</th><th>Murchison meteorite sample 1</th><th>Murchison meteorite sample 2</th><th>Murchison soil sample</th></tr></thead><tbody><tr><td>Isoguanine</td><td>0.5</td><td>0.04</td><td>not detected</td></tr><tr><td>Purine</td><td>0.2</td><td>0.02</td><td>not detected</td></tr><tr><td>Xanthine</td><td>39</td><td>3</td><td>1</td></tr><tr><td>Adenine</td><td>15</td><td>1</td><td>40</td></tr><tr><td>Hypoxanthine</td><td>24</td><td>1</td><td>2</td></tr></tbody></table></div>
 
@@ -5698,7 +5682,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-335.
+334.
 
 John Milton is one of the most famous poets from the 1600s. Though his writing is sometimes archaic to modern readers, the sentiments still ring close to the heart. For instance, he claims at the preface of his 1637 poem "Lycidas" that "the Author bewails a learned Friend": _______
 
@@ -5714,7 +5698,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-336.
+335.
 
 ![Line graph of US price changes 1998 to 2018: hospital services rise about 235 percent, college tuition about 195 percent, child care about 110 percent, while new cars stay near 0 and wireless phone services fall about 60 percent.|360](tests/images/bank-rw-curated-command-of-evidence/pt4249-t42-rwm2-q10.svg)
 
@@ -5732,7 +5716,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-337.
+336.
 
 About 3 billion years ago, Earth was filled with microbial life capable of photosynthesis and producing oxygen. However, for hundreds of millions of years, oxygen did not accumulate in the atmosphere. According to Shintaro Kadoya, lead researcher on a study of early Earth at the University of Washington, the Earth's mantle held the key to this mystery. This period of time was an era of high volcanic activity, and the Earth's mantle is the source of molten rock and volcanic gases. Studying ancient volcanic rocks, Kadoya discovered that, until about 2.4 billion years ago, volcanoes spewed gases like hydrogen and nitrogen, which combine easily with oxygen. Kadoya hypothesized that the volcanic gases effectively removed almost all the oxygen from the atmosphere.
 
@@ -5748,7 +5732,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-338.
+337.
 
 ![Stacked bar chart of top 5 wind-generating states in TWh: Texas wind about 90 of 300 total, Iowa about 30, Oklahoma about 25, Kansas about 22, and Illinois about 15, with the remainder from other sources.|260](tests/images/bank-rw-curated-command-of-evidence/pt4249-t42-rwm1-q13.svg)
 
@@ -5766,7 +5750,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-339.
+338.
 
 It has long been understood by behavioral scientists that people will exert more effort if they are expecting a larger reward. If this is true, then effort itself can be considered a "cost": if a certain outcome "costs" too much effort, it may not be worth it. This sounds logical. However, researchers Michael Inzlicht and his colleagues claim that often the opposite is true: effort can add value to an activity, not detract from it. Their research has found that many outcomes are actually perceived to be more valuable when they require more effort. In fact, people will often pursue an object or outcome just because the effort to obtain it is so high.
 
@@ -5782,7 +5766,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-340.
+339.
 
 In the narrative poem "Goblin Market," Christina Rossetti presents various contrasts between her two primary characters, Lizzie and Laura. A notable contrast of this sort occurs when the two women _______
 
@@ -5798,7 +5782,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-341.
+340.
 
 E-book Sales as a Percentage of Total Unit Sales in All Book Formats for a Large US Trade Publisher, by Genre, 2006, 2011, 2016
 
@@ -5818,7 +5802,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-342.
+341.
 
 ![Chart of water quality at sites 1 to 8: BOD bars peak at 8.0 at site 3 then generally fall but rise again at site 7, while the H prime diversity line dips at site 3, recovers, then dips again at site 7 before reaching its highest at site 8.|260](tests/images/bank-rw-curated-command-of-evidence/pt4249-tx2-rwm1-q10.svg)
 
@@ -5836,7 +5820,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-343.
+342.
 
 "Beachy Head" was written by Charlotte Turner Smith in the early years of the 1800s. In this poem, a narrator evokes a seaside landscape that settles into a sense of peacefulness: _______
 
@@ -5852,7 +5836,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-344.
+343.
 
 ![Grouped bar chart of tree share from pollen: comparing 10,000 and 5,000 years ago, red maple rises about 15 to 25 percent, birch 4 to 10, ash 6 to 14, oak 13 to 24, while beech stays near 10 percent.|260](tests/images/bank-rw-curated-command-of-evidence/pt4249-tx2-rwm2-q13.svg)
 
@@ -5870,7 +5854,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-345.
+344.
 
 "Paper Pills" is a 1919 short story by Sherwood Anderson. In the story, Anderson depicts Dr. Reefy, a man whose mysterious behavior is ignored by the other residents of the small town of Winesburg: _______
 
@@ -5886,7 +5870,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-346.
+345.
 
 In December 1917, American journalist H.L. Mencken published a story entitled "A Neglected Anniversary." In it, he lamented the fact that the 75th anniversary of the first American bathtub had gone entirely unnoticed. According to Mencken, when bathtubs first became fashionable in the United States, some doctors believed they were a danger to public health. He also claimed President Millard Fillmore ordered the installation of the first White House bathtub. None of this was true—the article was a complete fabrication. Mencken simply wanted to add some humor into the lives of his readers during World War I. However, much to Mencken's alarm, the public believed it. His concern grew when the article was widely reprinted and the so-called facts even made their way into encyclopedias and scholarly writing, as evident when he claims, _______
 
@@ -5902,7 +5886,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-347.
+346.
 
 Of the many ways that community activists and politicians have attempted to address urban "food deserts," areas where fresh produce is not readily available, urban agricultural development has seen the most success. In a 2023 study, Alicia Papanek, Catherine G. Campbell, and Hannah Wooten suggest urban agriculture improves access to fresh produce and positively impacts the environment.
 
@@ -5918,7 +5902,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-348.
+347.
 
 ![Grouped bar chart titled “Weather Fatalities 2021”. Y-axis 0–200. Legend: dark bars = “Weather Fatalities for 2021”; medium-gray bars = “10-Year Average (2012–2021)”; light-gray bars = “30-Year Average (1992–2021)”. X-axis categories with values (2021 / 10-year / 30-year): Flood 146/98/88; Lightning 11/23/37; Tornado 104/49/71; Hurricane 12/8/45; Heat 190/105/148; Winter 40/30/35; Cold 106/38/30; Wind 56/58 (2021/10-year only, no 30-year bar); Rip Currents 111/69 (2021/10-year only, no 30-year bar).|260](tests/images/bank-rw-curated-command-of-evidence/pt4561-pt61-rw2-q10.svg)
 
@@ -5936,7 +5920,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-349.
+348.
 
 Jude the Obscure is an 1895 novel by Thomas Hardy. In the novel, Jude aspires to leave his small rural hometown and study at the revered Christminster college. He becomes confident in his ability to achieve this goal, as his reflections indicate: _____
 
@@ -5952,7 +5936,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-350.
+349.
 
 "The Life of Ma Parker" is a 1922 short story by Katherine Mansfield. In the story, Ma Parker is responsible for cleaning the apartment of a young intellectual, whose habits Ma Parker finds unfortunate: ______
 
@@ -5968,7 +5952,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-351.
+350.
 
 ![Vertical bar chart titled 'Estimated Temperatures to which Evron Quarry Artifacts Were Exposed'. Y-axis labeled 'Temperature (°C)' with tick marks at 0, 100, 200, 300, 400, 500, 600, 700. X-axis has four artifact labels (rotated ~45 degrees): L5_239, K5_106, K3_18, K3_9. Four vertical gray bars with approximate values: L5_239 ~550°C, K5_106 ~150°C, K3_18 ~650°C, K3_9 ~190°C.|260](tests/images/bank-rw-curated-command-of-evidence/pt4561-pt55-rw1-q12.svg)
 
@@ -5986,7 +5970,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-352.
+351.
 
 Plants like potatoes, tomatoes, and soybeans are susceptible to bacterial wilt disease caused by the bacteria *Ralstonia solanacearum*. A multinational team of scientists led by Zhong Wei studied whether other microbes in the soil might influence the degree to which plants are affected by the disease. The team sampled soil surrounding individual tomato plants over time and compared the results of plants that became diseased with those that remained healthy. They concluded that the presence of certain microbes in the soil might explain the difference between healthy and diseased plants.
 
@@ -6002,7 +5986,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-353.
+352.
 
 ![Grouped vertical bar chart titled "Tiger Population by Year". X-axis: years 2006, 2010, 2014, 2018. Y-axis: 0 to 3,500 in increments of 500 (0, 500, 1,000, 1,500, 2,000, 2,500, 3,000, 3,500). Legend: dark gray bar = India, light gray bar = Russia. Approximate values: India — 2006 ≈1,450; 2010 ≈1,700; 2014 ≈2,200; 2018 ≈2,950. Russia — 2006 ≈450; 2010 ≈480; 2014 ≈450; 2018 ≈550.|260](tests/images/bank-rw-curated-command-of-evidence/pt4561-pt61-rw1-q12.svg)
 
@@ -6020,7 +6004,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-354.
+353.
 
 ![Line graph titled "Monthly Hours of Sunshine from April to September in Anchorage and Fairbanks, Alaska". X-axis: Month (April, May, June, July, August, September, diagonal labels). Y-axis: "Hours of sunshine", 0 to 350 in increments of 50. Legend: solid line with filled square markers = Anchorage; dashed line = Fairbanks. Approximate monthly hours: Anchorage — April 250, May 270, June 290, July 258, August 185, September 128; Fairbanks — April 300, May 320, June 335, July 275, August 165, September 125.|360](tests/images/bank-rw-curated-command-of-evidence/pt4561-pt55-rw2-q10.svg)
 
@@ -6038,7 +6022,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-355.
+354.
 
 Adam Bede is an 1859 novel by George Eliot. In the novel, the narrator describes the intense affection that Adam Bede’s mother, Lisbeth, feels for Adam: ______
 
@@ -6054,7 +6038,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-356.
+355.
 
 Nutrients Found Primarily in Animal Tissues
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Nutrient</th><th>Function</th><th>Natural source</th><th>Alternate source</th></tr></thead><tbody><tr><td>B12</td><td>Used by nervous and circulatory systems</td><td>Fish, meat, dairy, eggs</td><td>Enriched grain products; some nutritional yeast</td></tr><tr><td>Creatine</td><td>Increases muscle performance</td><td>Animal tissue</td><td>Supplements; the body naturally makes small amounts</td></tr><tr><td>DHA</td><td>Mental health and brain development, especially in children</td><td>Fatty fish, fish oil</td><td>Microalgae</td></tr><tr><td>Taurine</td><td>Muscle function, bile production</td><td>Fish, meat, poultry, dairy products</td><td>Synthetic supplements</td></tr></tbody></table></div>
@@ -6073,7 +6057,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-357.
+356.
 
 The Picture of Dorian Gray is an 1891 novel by Oscar Wilde. In this gothic tale, the story revolves around themes of beauty, its superficial nature, and the inflated value one might place on this quality over others, as evident when the self-indulgent Lord Henry states the following: _____
 
@@ -6089,7 +6073,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-358.
+357.
 
 In a research paper, a student is reporting on the problems associated with sleep deprivation. The student has found anecdotal evidence that sleep deprivation is detrimental to physical and mental health, and that it can even be a causative factor in the onset of serious diseases.
 
@@ -6105,7 +6089,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-359.
+358.
 
 Effect of Paywall Introduction on Newspaper Companies' Revenues
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Newspaper</th><th>Total revenue change (\$ in thousands)</th><th>Percent change (%)</th><th>Newspaper size</th></tr></thead><tbody><tr><td>Los Angeles Times</td><td>93,966</td><td>12.5</td><td>large</td></tr><tr><td>The New York Times</td><td>235,788</td><td>20</td><td>large</td></tr><tr><td>The Denver Post</td><td>-3,765</td><td>-1</td><td>small</td></tr><tr><td>Sun Sentinel</td><td>-24,899</td><td>-11.9</td><td>small</td></tr><tr><td>Chicago Tribune</td><td>94,492</td><td>19</td><td>large</td></tr></tbody></table></div>
@@ -6124,7 +6108,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-360.
+359.
 
 As a monthly newsletter formed in 1969 by a group of Asian American students at the University of California, Los Angeles, Gidra helped raise awareness about social and political issues concerning the Asian American community on campus and at large. The newsletter had an expansive reach for a publication of its kind: around 4,000 copies were published each month. A student writing a history paper, however, hypothesizes that Gidra's influence cannot be measured by the number of newsletters published monthly alone.
 
@@ -6140,7 +6124,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-361.
+360.
 
 ![Line graph titled 'Worldwide Economic Growth 1975–2021'. X-axis: 'Years' (1975, 1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020); Y-axis: 'GDP in Trillions of Dollars' (\$0, \$5, \$10, \$15, \$20, \$25). Four series per legend: United States (solid line, square markers) rises steadily from ~\$1.8T in 1975 to ~\$21.3T in 2020; China (dashed line) stays near \$0.3T until 1990, then rises to ~\$14.8T in 2020; Japan (dotted line, triangle markers) rises to ~\$5.8T in 1995, then stays near \$5T; India (dash-dot line) rises slowly to ~\$2.8T in 2020.|260](tests/images/bank-rw-curated-command-of-evidence/pt4561-pt46-rw2-q10.svg)
 
@@ -6158,7 +6142,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-362.
+361.
 
 Some residents in a neighborhood in Atlanta recently founded a community garden inside a local park. The residents agreed to volunteer to take care of the garden together. Students at a local high school surveyed some of the volunteers as part of a project to understand the impact of the new garden. The students concluded that the new garden benefited the community overall by fostering connections and relationships between the volunteers and other residents of the neighborhood who werenʼt volunteering at the garden.
 
@@ -6174,7 +6158,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-363.
+362.
 
 Accomplished printmaker and sculptor Elizabeth Catlett (1915–2012) used her art to explore the Black experience in the United States. In a paper for an art history class, a student claims that Catlett had a particular talent for unifying various artistic traditions and styles in her work.
 
@@ -6190,7 +6174,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-364.
+363.
 
 Hopscotching from the British Isles to the Shetland Islands to the Faroe Islands, the Vikings arrived in Iceland about A.D. 870. Around 985 a colorful character known as Erik the Red discovered Greenland and led settlers there. Like so many things in human history, the Vikings’ first visits to the North American continent were [probably] by accident.
 
@@ -6206,7 +6190,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-365.
+364.
 
 *The Land of Enchantment* is a 1906 travel book by Lilian Whiting. In the book, which describes the experience of traveling through the southwestern United States by train, Whiting reflects on the escape from everyday life that such a journey provides: _______
 
@@ -6222,7 +6206,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-366.
+365.
 
 A nutritionist conducted an experiment inspired by studies suggesting that intermittent fasting can lead to positive health outcomes, such as weight loss and improved glucose control. The nutritionist recruited several participants and had them follow a 16:8 intermittent fasting protocol, in which they fasted for 16 hours and ate within an 8-hour window. After four weeks of following the protocol, each participant completed a survey about their experience. Based on the survey responses, the nutritionist claims that intermittent fasting can improve a person's energy levels, mental clarity, and overall well-being.
 
@@ -6238,7 +6222,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-367.
+366.
 
 “The Stranger” is a 1921 short story by Katherine Mansfield. In the story, the protagonist Mr. Hammond is eager to reconnect with his wife who is back from Europe. In describing Mrs. Hammond's reluctance to his attempts, Mansfield frequently uses interpretations of Mrs. Hammond's body language, as when Mansfield writes of her, ______
 
@@ -6254,7 +6238,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-368.
+367.
 
 Daily Distance Traveled by Adult Mountain Lions in Three Seasons
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Season</th><th>Kilometers per day traveled by adult females</th><th>Kilometers per day traveled by adult males</th></tr></thead><tbody><tr><td>cold-dry</td><td>9.28</td><td>15.81</td></tr><tr><td>monsoon</td><td>12.64</td><td>18.93</td></tr><tr><td>hot-dry</td><td>12.48</td><td>18.87</td></tr></tbody></table></div>
@@ -6273,7 +6257,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-369.
+368.
 
 ![Grouped vertical bar chart titled "Percentage of Kuwait Workers With Protective Gear" (verified against PDF page 5 render). X-axis labeled "Industries" with three categories: Construction, Manufacturing, Chemical. Y-axis labeled "Percentage of responses from workers", scale 0–100 in increments of 25.|260](tests/images/bank-rw-curated-command-of-evidence/pt4561-pt46-rw1-q12.svg)
 
@@ -6291,7 +6275,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-370.
+369.
 
 A group of students conducted an experiment to test their hypothesis: people are less accurate in recognizing emotions from facial expressions if the lower halves of the faces (nose and mouth area) are covered with a mask. The students took photos of volunteers showing five emotions—happiness, fear, disgust, anger, and sadness—with and without the mask. The students recruited research participants from their school and asked them to identify each emotion shown in the picture. Participants' accuracy and the time they took to answer each question were recorded.
 
@@ -6307,7 +6291,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-371.
+370.
 
 Vaclav Havel is best known as a resistance leader and a politician, but it is worth noting that he was first—if not foremost—a writer. Indeed, many of his memorable writings and famous quotes speak directly about the political moment of his own time in Eastern Europe. But he also spoke often about the power of words themselves, reflecting his belief in their importance in his roles as both a writer and as a leader.
 
@@ -6323,7 +6307,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-372.
+371.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Heating system</th><th>Cost to deliver 1 MBtu (dollars)</th></tr></thead><tbody><tr><td>geothermal heat pump</td><td>~11</td></tr><tr><td>electrical resistance</td><td>~44</td></tr><tr><td>natural gas furnace</td><td>~15</td></tr><tr><td>propane furnace</td><td>~33</td></tr><tr><td>fuel oil furnace</td><td>~35</td></tr></tbody></table></div>
 
@@ -6343,7 +6327,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-373.
+372.
 
 “A Haunted House” is a 1921 short story written by Virginia Woolf. One of the key elements of this story is the human-like qualities attributed to the house itself: ______
 
@@ -6359,7 +6343,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-374.
+373.
 
 Total Published Works By Author
 
@@ -6379,7 +6363,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-375.
+374.
 
 Narrative of the Life of Frederick Douglass, an American Slave is an 1845 autobiography by Frederick Douglass. In his memoir, Douglass exposes the prevalent failure of slaveholders to recognize or acknowledge the inherent humanity of those they enslaved. He describes how one such slaveholder, Mistress Hugh, became corrupted by the power and authority that came with her role: ______
 
@@ -6395,7 +6379,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-376.
+375.
 
 ![Bar chart titled “2014 Moldovan First Language Survey” showing the share of speakers by first language.|260](tests/images/bank-rw-curated-command-of-evidence/ex162833-t8-rwm1-q11.svg)
 
@@ -6415,7 +6399,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-377.
+376.
 
 <div class="q-table-wrap"><table class="q-table"><thead><tr><th>Country</th><th>Annual production in million hectoliters</th><th>Annual consumption per capita</th></tr></thead><tbody><tr><td>Italy</td><td>44.5</td><td>46.6</td></tr><tr><td>Spain</td><td>35.0</td><td>19.8</td></tr><tr><td>France</td><td>34.2</td><td>46.0</td></tr><tr><td>United States</td><td>24.1</td><td>11.3</td></tr><tr><td>Australia</td><td>14.2</td><td>27.8</td></tr><tr><td>Chile</td><td>13.4</td><td>9.8</td></tr><tr><td>Argentina</td><td>12.5</td><td>27.6</td></tr><tr><td>Portugal</td><td>6.5</td><td>51.9</td></tr></tbody></table></div>
 
@@ -6435,7 +6419,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-378.
+377.
 
 Plutarch’s Lives is a second-century anthology of biographies written by Plutarch. In the preface, he explains that his work focuses on his subjects’ personalities rather than accomplishments: ______
 
@@ -6451,7 +6435,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-379.
+378.
 
 Originally, “Luddites” were industrial workers who resisted the popularization of factory technologies in Britain during the 1800s. The word “Luddite” is most often employed as an insult today—one leveled at those who resist the adoption of new technologies. Historian Andrew Maynard, however, claims that the term possesses a complex history and that the 19th-century Luddites themselves were not completely averse to the use of technology.
 
@@ -6467,7 +6451,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-380.
+379.
 
 “Concord Hymn” is an 1837 poem written by Ralph Waldo Emerson. In the poem, Emerson acknowledges the extraordinary sacrifice of soldiers who fought for a higher cause in the American Revolutionary War: ______
 
@@ -6483,7 +6467,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-381.
+380.
 
 ![Bar chart titled “Salary Distribution: General Population vs. Actors” showing the percentage of each workforce in each earnings range.|260](tests/images/bank-rw-curated-command-of-evidence/ex162833-t8-rwm2-q12.svg)
 
@@ -6503,7 +6487,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-382.
+381.
 
 The Annals are a 2nd-century work by the Roman historian Tacitus. In Book XV of the Annals, Tacitus describes the emperor Nero as an indulgent, arrogant ruler who pursues self-gratification without regard for his people’s needs.
 
@@ -6519,7 +6503,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-383.
+382.
 
 Scientists theorized that the introduction of the non-native insect species Vespa mandarinia (the Asian giant hornet) to the northwest region of the US has resulted in a concerning decline in the area’s population of strawberry plants. However, Asian giant hornets do not feed on strawberry plants but instead prey on the plants’ primary pollinator, the honey bee.
 
@@ -6535,7 +6519,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-384.
+383.
 
 ![Line graph titled “Fatality Density by Distance” showing fatality density (deaths per million) by distance.|260](tests/images/bank-rw-curated-command-of-evidence/ex162833-t9-rwm1-q11.svg)
 
@@ -6555,7 +6539,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-385.
+384.
 
 Bar graphs are widely used in scientific papers to help readers visualize the results of data. However, researcher Nico Riedel suggests that these graphs are not always optimal because they obscure important nuances. Riedel recommends dot plots for smaller datasets, box plots for larger datasets, and flow charts for animal and human studies.
 
@@ -6571,7 +6555,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-386.
+385.
 
 ![Bar graph titled “Plant Growth Over 12 Days With Different Liquids” showing plant height in millimeters over 12 days.|260](tests/images/bank-rw-curated-command-of-evidence/ex162833-t9-rwm2-q12.svg)
 
@@ -6591,7 +6575,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-387.
+386.
 
 “Flotsam” is a 1918 poem by Lola Ridge. In the poem, Ridge suggests that New York City is not merely a collection of buildings and streets but a living, vibrant, and pulsating entity: ______.
 
@@ -6607,7 +6591,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-388.
+387.
 
 Hui Zhao and Ming Zhang, researchers from Henan Normal University, conducted a study to explore the connection between middle school students’ growth mindset and their perception of the meaning of life. A growth mindset pertains to the extent to which an individual believes that their intelligence and abilities can improve through education and effort; in the study, a growth mindset was measured on an 8-point scale. On the other hand, a sense of life purpose is tied to how one perceives goals as contributing to the enrichment and significance of one’s life; in the study, it was measured on a 10-point scale. Zhao and Zhang’s study suggested a positive correlation between a growth mindset and how middle schoolers perceive meaning in their lives.
 
@@ -6623,7 +6607,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-389.
+388.
 
 ![Line graph titled “Employment by Sector in Rwanda and Ethiopia, 1991–2021” showing percent of total employment by sector.|360](tests/images/bank-rw-curated-command-of-evidence/ex162833-t9-rwm2-q15.svg)
 
@@ -6643,7 +6627,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-390.
+389.
 
 ![Line graph titled “US Diet Trends 2011–2023” showing Google Trend Index by year.|260](tests/images/bank-rw-curated-command-of-evidence/ex162833-t9-rwm2-q16.svg)
 
@@ -6663,7 +6647,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-391.
+390.
 
 ![Table: United States dairy product production for January 1999, December 1999, and January 2000, with percent changes, in two unit blocks (1,000 pounds and 1,000 gallons).|260](tests/images/bank-rw-curated-command-of-evidence/barrons600-barrons600-q12.svg)
 
@@ -6681,7 +6665,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-392.
+391.
 
 ![Tile map of territorial acquisitions of the United States, 1781–1867: the original thirteen states and state cessions in the East, the Louisiana Purchase (1803) in the center, the Oregon Compromise (1846) in the Northwest, the Mexican Cession (1848) in the Southwest, Texas, the 1850 purchase from Texas shown hatched across parts of New Mexico, Oklahoma, Colorado, Wyoming, and Kansas, Florida from Spain (1819), and Alaska purchased from Russia (1867).|260](tests/images/bank-rw-curated-command-of-evidence/barrons600-barrons600-q25.svg)
 
@@ -6699,7 +6683,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-393.
+392.
 
 ![Table: vital statistics by month, 2003–2004 — live births, marriages, deaths, and infant deaths, with rates. Marriages jump to 229,000 in June and stay above 200,000 through October, far above the winter months.|260](tests/images/bank-rw-curated-command-of-evidence/barrons600-barrons600-q09.svg)
 
@@ -6717,7 +6701,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-394.
+393.
 
 ![Tile map of the United States: age-adjusted death rates by state. The lowest range (607.7–719.3 per 100,000) covers much of the Upper Midwest and Mountain West; the highest range (834.3–951.7) covers the Southeast and Appalachia; California, Texas, and Georgia did not meet the reporting criterion.|260](tests/images/bank-rw-curated-command-of-evidence/barrons600-barrons600-q15.svg)
 
@@ -6735,7 +6719,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-395.
+394.
 
 Hip-hop pedagogy is a form of teaching that's gaining popularity across school subjects. It involves incorporating hip-hop and rap music into lessons as well as using hip-hop elements when teaching other subject matters. For example, Quan Neloms's students look for college-level vocabulary and historical events in rap songs. Researchers claim that in addition to developing students' social justice awareness, __hip-hop pedagogy encourages student success by raising students' interest and engagement__.
 
@@ -6751,7 +6735,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-396.
+395.
 
 Maxim Vengerov, a Russian who is probably the most admired of the younger generation of violinists, is even more direct about his relationship with his Strad: “It is a marriage.” The violin is such a feminine instrument that the metaphor seems almost inescapable, at least for men. __Women are more likely to regard their violins as an extension of themselves. One friend told me this is why she does not use a shoulder-rest. The German virtuosa Anne-Sophie Mutter rests her Stradivarius on her bare shoulder: even clothes are too great a barrier.__ The exception only seems to prove the rule. When the young Soviet violinist Viktoria Mullova took a taxi across the border from Finland into Sweden in 1983, she left her government-owned Strad on the hotel-room bed. As a result her KGB* minders wasted valuable hours on the assumption that she could not possibly be defecting.
 
@@ -6767,7 +6751,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-397.
+396.
 
 During the 1980s, many economic historians studying Latin America focused on the impact of the Great Depression of the 1930s. Most of these historians argued that although the Depression began earlier in Latin America than in the United States, it was less severe in Latin America and did not significantly impede industrial growth there. The historians’ argument was grounded in national government records concerning tax revenues and exports and in government-sponsored industrial censuses, from which historians have drawn conclusions about total manufacturing output and profit levels across Latin America. However, economic statistics published by Latin American Governments in the early twentieth century are neither reliable nor consistent; this is especially true of manufacturing data, which were gathered from factory owners for taxation purposes and which therefore may well be distorted. Moreover, one cannot assume a direct correlation between the output level and the profit level of a given industry as these variables often move in opposite directions. __Finally, national and regional economies are composed of individual firms and industries, and relying on general, sweeping economic indicators may mask substantial variations among these different enterprises.__ For example, recent analyses of previously unexamined data on textile manufacturing in Brazil and Mexico suggest that the Great Depression had a more severe impact on this Latin American industry than scholars had recognized.
 
@@ -6783,7 +6767,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-398.
+397.
 
 A 2019 study published in Nature Ecology & Evolution looked at data from more than 1,500 species of birds, mammals, and fish in order to determine whether their rate of evolutionary change was linked to species survival. The study found that while some species did evolve faster than others, there was no clear relationship between evolutionary rate and survival. Instead, the study suggests that __previous species success predicts species survival much more accurately than speed of adaptation does.__
 
@@ -6799,7 +6783,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-399.
+398.
 
 Neural networks are computer models intended to reflect the organization of human brains and are often used in studies of brain function. According to an analysis of 11,000 such networks, Rylan Schaffer and colleagues advise caution when drawing conclusions about brains from observations of neural networks. They found that when attempting to mimic grid cells (brain cells used in navigation), while 90% of the networks could accomplish navigation-related tasks, only about 10% of those exhibited any behaviors similar to those of grid cells. <u>But</u> <u>even</u> <u>this</u> <u>approximation</u> <u>of</u> <u>grid</u> <u>cell</u> <u>activity</u> <u>has</u> <u>less</u> <u>to</u> <u>do</u> <u>with</u> <u>similarity</u> <u>between</u> <u>the</u> <u>neural</u> <u>networks</u> <u>and</u> <u>biological</u> <u>brains</u> <u>than</u> <u>it</u> <u>does</u> <u>with</u> <u>the</u> <u>rules</u> <u>programmed</u> <u>into</u> <u>the</u> <u>networks.</u>
 
@@ -6815,7 +6799,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Answer key only; the source PDF does not include an explanation for this question.
 
-400.
+399.
 
 Marketers assume that the more choices they offer, the more likely customers will be able to find just the right thing. They assume, for instance, that offering 50 styles of jeans instead of two increases the chances that shoppers will come across a pair they really like. <u>Nevertheless,</u> <u>research</u> <u>now</u> <u>shows</u> <u>that</u> <u>there</u> <u>can</u> <u>be</u> <u>too</u> <u>much</u> <u>choice:</u> <u>when</u> <u>there</u> <u>is,</u> <u>consumers</u> <u>are</u> <u>less</u> <u>likely</u> <u>to</u> <u>buy</u> <u>anything</u> <u>at</u> <u>all;</u> <u>and</u> <u>if</u> <u>they</u> <u>do</u> <u>buy,</u> <u>they</u> <u>are</u> <u>less</u> <u>satisfied</u> <u>with</u> <u>their</u> <u>selection.</u>
 
