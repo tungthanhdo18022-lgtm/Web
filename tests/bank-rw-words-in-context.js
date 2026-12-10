@@ -3081,8 +3081,6 @@ The following text is adapted from Jhumpa Lahiri’s 2003 novel The Namesake. Go
 
 In art class, his favorite hour of the week, he <u>carves</u> his name with paper clips into the bottoms of clay cups and bowls. He pastes uncooked pasta to cardboard, and <u>leaves</u> his signature in fat brush strokes below paintings.
 
-©2003 by Jhumpa Lahiri
-
 As used in the text, what do the words “carves” and “leaves” both most nearly mean?
 A. Marks
 B. Passes
@@ -3249,8 +3247,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Lilliam Rivera’s 2020 novel Never Look Back. The text describes the narrator’s friend Pheus, a young musician, after finishing a performance during a church service.
 
 Pheus pulls a handkerchief from his back pocket and wipes his forehead. I mime a quiet clap for him. He does a slight bow and flashes his dimples. This is where Pheus <u>truly</u> shines. When Pheus is in front of an audience, it’s as if he becomes another person, a more heightened version of himself.
-
-©2020 by Lilliam Rivera
 
 As used in the text, what does the word “truly” most nearly mean?
 A. Obediently
@@ -13595,8 +13591,11 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 110.
 
 The following text is adapted from Karel Čapek’s 1920 play R.U.R. (Rossum’s Universal Robots), translated by Paul Selver and Nigel Playfair in 1923. Fabry and Busman are telling Miss Glory why their company manufactures robots.
+
 FABRY: One Robot can replace two and a half workmen. The human machine, Miss Glory, was terribly imperfect. It had to be removed sooner or later.
+
 BUSMAN: It was too expensive.
+
 FABRY: It was not effective. It no longer <u>answers</u> the requirements of modern engineering. Nature has no idea of keeping pace with modern labor.
 
 As used in the text, what does the word “answers” most nearly mean?
@@ -13877,8 +13876,6 @@ The following text is from Jhumpa Lahiri’s 2003 novel The Namesake. Gogol, a c
 
 On the beach Gogol <u>collects</u> rocks, digs tunnels in the sand. He and his father wander barefoot, their pant legs rolled halfway up their calves.
 
-©2003 by Jhumpa Lahiri
-
 As used in the text, what does the word “collects” most nearly mean?
 A. Increases
 B. Makes
@@ -13987,8 +13984,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Alice Kaplan’s 1993 memoir French Lessons.
 
 When I started to talk on my own, <u>I couldn’t be stopped</u>. When I was in first grade, my sister’s friends could hardly stand to ride to school with me in the car. I was loud and unrelenting.
-
-©1993 by The University of Chicago
 
 As used in the text, what does the author most nearly mean by “I couldn’t be stopped”?
 A. She had a hard time sitting still.
@@ -14574,8 +14569,6 @@ The following text is from Anita Desai’s 2011 novella Translator Translated. W
 
 I tried to distract myself with these sights of the ordinary world, but in my mind it was the lines I had been translating and the lines that I had been writing that remained in the forefront. I longed for sleep to obliterate them but it eluded me. Perhaps everything would be normal again once I had sent off the manuscript, I thought, and looked forward to <u>completing</u> the work.
 
-©2011 by Anita Desai
-
 As used in the text, what does the word “completing” most nearly mean?
 A. Destroying
 B. Finishing
@@ -14697,8 +14690,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from the 1989 novel The Ancient Child by Kiowa writer N. Scott Momaday. The main character has achieved tremendous commercial success as a painter.
 
 More and more often he was asked to compromise his art or himself in one way or another, and more often than not he did so, for he was inclined to be passive and naïve; it was difficult for him to say no. Those who exhibited his work, who praised and purchased it, and who demanded its proliferation began to <u>determine</u> it.
-
-©1989 by N. Scott Momaday
 
 As used in the text, what does the word “determine” most nearly mean?
 A. Conclude
@@ -14916,8 +14907,6 @@ The following text is adapted from Ida B. Wells’s 1970 autobiography A Crusade
 
 [Manchester’s] art galleries are so <u>arranged</u> that the name of every picture is plainly seen and one has no need of a catalogue to pick out the name and the artist. This is a convenience to the general public, which other art galleries, which shall be nameless, might copy to advantage. To her treasure of art Manchester has added Mr. Watts’ latest picture, the Good Samaritan.
 
-©1970 by the University of Chicago Press
-
 As used in the text, what does the word “arranged” most nearly mean?
 A. Organized
 B. Ranked
@@ -15058,8 +15047,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Yann Martel’s 2001 novel Life of Pi. The narrator’s family owned a zoo when he was a child.
 
 It was a huge zoo, <u>spread</u> over numberless acres, big enough to require a train to explore it, though it seemed to get smaller as I grew older, train included.
-
-©2001 by Yann Martel
 
 As used in the text, what does the word “spread” most nearly mean?
 A. Hidden
@@ -15319,8 +15306,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is adapted from Mohsin Hamid’s 2017 novel Exit West. Saeed lives with his mother and father.
 
 On cloudless nights after a daytime rain, Saeed’s father would sometimes bring out the telescope, and the family would sip green tea on their balcony, enjoying a breeze, and take turns to look up at objects whose light, often, had been emitted before any of these three viewers had been born—light from other centuries, only now <u>reaching</u> Earth.
-
-©2017 by Mohsin Hamid
 
 As used in the text, what does the word “reaching” most nearly mean?
 A. Arriving at

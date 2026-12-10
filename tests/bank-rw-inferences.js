@@ -2675,8 +2675,6 @@ The following text is adapted from Rupa Bajwa’s 2004 novel The Sari Shop. Ramc
 
 Even at ten in the morning, the bazaar was throbbing with activity. The halwai [baker] was already installed in front of the Mishthaan Sweet Shop, pressing jalebi batter into squiggly shapes that floated and simmered in the oil in a big iron cauldron. All the shops had opened for the day and, Ramchand noted guiltily, all the shop assistants were already in place, trying to sell things with fixed, attentive smiles on their shiny, bathed faces.
 
-©2004 by Rupa Bajwa
-
 Based on the text, what can most reasonably be inferred about Ramchand?
 A. Ramchand is remorseful about arriving to work later than other shop assistants he sees.
 B. Ramchand is mesmerized by frying jalebi batter while walking to work as a shop assistant.

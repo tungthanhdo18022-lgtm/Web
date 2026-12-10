@@ -2017,11 +2017,17 @@ Text 1 is T.L. Hulme’s 1912 poem “Above the Dock.” Text 2 is from Amy Lowe
 
 Text 1
 
-Above the quiet dock in mid night, Tangled in the tall mast’s corded height, Hangs the moon. What seemed so far away Is but a child’s balloon, forgotten after play.
+Above the quiet dock in mid night,
+Tangled in the tall mast’s corded height,
+Hangs the moon. What seemed so far away
+Is but a child’s balloon, forgotten after play.
 
 Text 2
 
-Slipping softly through the sky Little horned, happy moon, Can you hear me up so high? Will you come down soon?
+Slipping softly through the sky
+Little horned, happy moon,
+Can you hear me up so high?
+Will you come down soon?
 
 Which choice best describes a notable difference in how the speaker of Text 1 and the speaker of Text 2 portray the moon?
 A. While both speakers characterize the moon as an entrapped figure, only the speaker of Text 2 describes the moon as being content with this fate.

@@ -222,32 +222,32 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-words-in-context.js",
-    "v": "7",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-rw-text-structure-and-purpose.js",
-    "v": "6",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-rw-cross-text-connections.js",
-    "v": "5",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-rw-central-ideas-and-details.js",
     "v": "8",
     "added": "2026-10-29"
   },
   {
+    "file": "bank-rw-text-structure-and-purpose.js",
+    "v": "7",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-rw-cross-text-connections.js",
+    "v": "6",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-rw-central-ideas-and-details.js",
+    "v": "9",
+    "added": "2026-10-29"
+  },
+  {
     "file": "bank-rw-command-of-evidence.js",
-    "v": "10",
+    "v": "11",
     "added": "2026-10-29"
   },
   {
     "file": "bank-rw-inferences.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
@@ -307,7 +307,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-math-mean-median-mode-range.js",
-    "v": "8",
+    "v": "9",
     "added": "2026-10-29"
   },
   {

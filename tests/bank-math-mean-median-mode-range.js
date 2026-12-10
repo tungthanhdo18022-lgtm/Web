@@ -33,7 +33,11 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 2.
 
-A list of 10 data values is shown. $10, 14, 22, 6, 24, 26, 14, 8, 8, 8$ What is the mean of these data?
+A list of 10 data values is shown.
+
+$$10, 14, 22, 6, 24, 26, 14, 8, 8, 8$$
+
+What is the mean of these data?
 A. 8
 B. 12
 C. 14
@@ -150,7 +154,11 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 8.
 
-The list gives the mass, in grams, of 5 ruffed lemurs. $3{,}910; 3{,}910; 3{,}130; 3{,}950; 3{,}150$ What is the mean mass, in grams, of these 5 ruffed lemurs?
+The list gives the mass, in grams, of 5 ruffed lemurs.
+
+$$3{,}910; 3{,}910; 3{,}130; 3{,}950; 3{,}150$$
+
+What is the mean mass, in grams, of these 5 ruffed lemurs?
 Answer: 3610
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
@@ -160,8 +168,9 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 9.
 
-Data set A: 8, 11, 12, 15, 21, 27
+Data set A: 8, 11, 12, 15, 21, 27<br>
 Data set B: 9, 12, 13, 16, 22, $h$
+
 Data sets A and B each consist of 6 values as shown, where $h$ is a constant. If the standard deviation of data set A is greater than the standard deviation of data set B, which of the following could be the value of $h$?
 I. 23
 II. 28
@@ -179,7 +188,9 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 10.
 
-Data set A: $24, 34, 44, 54, 64$ Data set A, which consists of the $5$ values shown, has a mean of $44$ and a standard deviation of approximately $14.10$. Data set B consists of the $5$ values from data set A and one additional value, $k$. For which of the following values of $k$ will the standard deviation of data set B be less than the standard deviation of data set A?
+Data set A: $24, 34, 44, 54, 64$
+
+Data set A, which consists of the $5$ values shown, has a mean of $44$ and a standard deviation of approximately $14.10$. Data set B consists of the $5$ values from data set A and one additional value, $k$. For which of the following values of $k$ will the standard deviation of data set B be less than the standard deviation of data set A?
 A. 14
 B. 49
 C. 74
@@ -219,8 +230,9 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 13.
 
-Data set A: 5, 8, 11, 11, 14, 20
+Data set A: 5, 8, 11, 11, 14, 20<br>
 Data set B: 5, 8, 11, 11, 14, 20, 41
+
 Two data sets are shown. Which statement best compares the medians of the data sets?
 A. The median of data set A is greater than the median of data set B.
 B. The median of data set A is less than the median of data set B.
@@ -401,7 +413,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 23.
 
-Data set A: 2, 2, 2, 5, 5, 8, 11, 11, 14, 14, 14
+Data set A: 2, 2, 2, 5, 5, 8, 11, 11, 14, 14, 14<br>
 Data set B: 2, 5, 5, 8, 8, 8, 8, 8, 11, 11, 14
 
 Data set A and data set B each have 11 values. Which of the following statements best compares the median of data set A and the median of data set B?
@@ -495,7 +507,9 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 27.
 
 The list gives the number of individuals in each of $6$ groups of ring-tailed lemurs.
-$19, 7, 22, 19, 20, 9$
+
+$$19, 7, 22, 19, 20, 9$$
+
 What is the range of the numbers of individuals for the $6$ groups of ring-tailed lemurs?
 Answer: 15
 Domain: Problem-Solving and Data Analysis
@@ -605,7 +619,9 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 34.
 
 The list gives the mass, in grams, of 5 ruffed lemurs.
-$3{,}810;\ 3{,}810;\ 3{,}530;\ 3{,}850;\ 3{,}550$
+
+$$3{,}810;\ 3{,}810;\ 3{,}530;\ 3{,}850;\ 3{,}550$$
+
 What is the mean mass, in grams, of these 5 ruffed lemurs?
 Answer: 3710
 Domain: Problem-Solving and Data Analysis
@@ -826,8 +842,10 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 47.
 
 A farmer gave two groups of chickens different types of chicken feed for a month to measure the effect on egg production. The lists give the number of eggs collected from each chicken in each of the two groups.
-Group G: 8, 16, 18, 18, 24
+
+Group G: 8, 16, 18, 18, 24<br>
 Group H: 16, 18, 18, 24
+
 Which statement correctly compares the median number of eggs collected for group G and the median number of eggs collected for group H?
 A. The median number of eggs collected for group G is equal to the median number of eggs collected for group H.
 B. The median number of eggs collected for group G is greater than the median number of eggs collected for group H.
@@ -1035,7 +1053,9 @@ Explanation: The total height of all $570$ penguins is $380(87) + 190(93) = 33{,
 58.
 
 The list gives the speeds, in miles per hour, of $7$ serves made by a professional tennis player.
-$121, 123, 123, 125, 151, 154, 155$
+
+$$121, 123, 123, 125, 151, 154, 155$$
+
 What is the mean speed, in miles per hour, of these $7$ serves?
 Answer: 136
 Domain: Problem-Solving and Data Analysis
@@ -1205,8 +1225,10 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 67.
 
 Two participants solved a puzzle cube during timed competitions. The lists give the times, to the nearest second, that participant A and participant B took to solve the cube at various competitions.
-Participant A: 23, 23, 24, 26
+
+Participant A: 23, 23, 24, 26<br>
 Participant B: 23, 23, 24, 26, 39
+
 Which statement correctly compares the mean solve times, to the nearest second, of participant A and participant B at these competitions?
 A. The mean solve time of participant A is greater than the mean solve time of participant B.
 B. The mean solve time of participant A is less than the mean solve time of participant B.
@@ -1263,8 +1285,9 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 70.
 
-Data set X: 13, 16, 19, 21, 24, 25, 25, 26, 38
+Data set X: 13, 16, 19, 21, 24, 25, 25, 26, 38<br>
 Data set Y: 13, 16, 19, 21, 24, 25, 25, 26, 33
+
 Data set Y is created by replacing the number 38 in data set X with the number 33. Which of the following statements is true about the means and medians of data set X and data set Y?
 A. The mean of data set X is greater than the mean of data set Y, and the median of data set X equals the median of data set Y.
 B. The mean of data set X is greater than the mean of data set Y, and the median of data set X is greater than the median of data set Y.
@@ -1509,7 +1532,9 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 84.
 
 A list of $10$ data values is shown:
-$6, 10, 11, 2, 13, 16, 10, 4, 4, 4$
+
+$$6, 10, 11, 2, 13, 16, 10, 4, 4, 4$$
+
 What is the mean of these data?
 Answer: 8
 Domain: Problem-Solving and Data Analysis

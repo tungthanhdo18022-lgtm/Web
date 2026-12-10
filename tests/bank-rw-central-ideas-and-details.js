@@ -16,8 +16,6 @@ The following text is from Julia Alvarez’s 2000 novel <i>In the Name of Salom�
 
 It was evening when the two men got up to leave. Tía Ana had already come into the room several times to see if these guests had departed yet. The front parlor had always been her special province, as she used it for her little school. Now, every evening, it turned into Salomé’s salon, as Ramona called it, and it was never in order for its transformation back to a classroom the following morning.
 
-©2000 by Julia Alvarez
-
 Based on the text, what most likely motivates Tía Ana’s behavior during Salomé’s salon?
 A. She considers the guests to be uninteresting and is trying to convince them to leave.
 B. She is anxious for the gathering to disperse so that she can ready the space for her own needs.
@@ -793,8 +791,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Mick Herron’s 2023 novel <i>The Secret Hours</i>. The narrator is describing members of a government committee.
 
 Finally, and adding much-needed gravitas, was Sir Winston Day, whose features seemed moulded to adorn a bust, or possibly a stamp, and whose forehead was so evidently bulging with grey matter that it would have been impertinent to inquire too closely into the actual achievements his half century of public service had produced. His recently published memoirs possibly cast light on this enigma, but given that such details were not provided until after the thirty-page mark, they might as well have remained state secrets.
-
-©2023 by Mick Herron
 
 Based on the text, which choice best describes Sir Winston Day?
 A. He looks like a person worthy of respect, but his memoirs reveal that some of his actions were dishonorable.
@@ -1945,8 +1941,6 @@ The following text is from Mark Haber’s 2022 novel <i>Saint Sebastian’s Abys
 
 When my first wife admitted to Schmidt over dinner that she didn’t find art, painting in particular, especially compelling, Schmidt winced, set down his fork, and sighed dramatically; he then excused himself, explaining an appointment he’d forgotten about had suddenly and inexplicably been remembered, while making it abundantly clear there was no appointment at all.
 
-©2022 by Mark Haber
-
 Based on the text, what is notable about Schmidt’s behavior?
 A. Schmidt’s departure is occasioned by the resumption of a previous disagreement with the narrator’s first wife about a particular painting.
 B. Schmidt is only given to theatrical behavior when in the company of the narrator and his first wife.
@@ -2260,8 +2254,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is adapted from Ann Petry’s 1946 novel <i>The Street</i>.
 
 Lutie lives in an apartment in Harlem, New York. The glow from the sunset was making the street radiant. The street is nice in this light, [Lutie] thought. It was swarming with children who were playing ball and darting back and forth across the sidewalk in complicated games of tag. Girls were skipping double dutch rope, going tirelessly through the exact center of a pair of ropes, jumping first on one foot and then the other.
-
-©1946 by Ann Petry
 
 Which choice best describes what is happening in the text?
 A. Lutie is observing the appearance of the street at a particular time of day and the events occurring on it.
@@ -3108,8 +3100,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Angeline Boulley’s 2021 novel <i>Firekeeper’s Daughter</i>.
 
 The narrator is an Ojibwe teenager who runs in the morning before going to school. Levi is her younger brother. My brother complains about my lengthy warm-up routine whenever he runs with me. I keep telling Levi that my longer, bigger, and therefore vastly superior muscles require more intensive preparation for peak performance. The real reason, which he would think is dorky, is that I recite the correct anatomical name for each muscle as I stretch.
-
-©2021 by Angeline Boulley
 
 What is the main topic of the text?
 A. The narrator’s feelings about moving to a new town
@@ -3981,8 +3971,6 @@ The following text is adapted from the 1940 novel <i>The Hamlet</i> by William F
 
 In rural Mississippi, a man referred to as the stranger is walking among a group of untamed and calico (spotted) horses that he has penned in a lot. [The horses] whipped and whirled about the lot like dizzy fish in a bowl. It had seemed like a big lot until now, but now the very idea that all that fury and motion should be transpiring inside any one fence was something to be repudiated with contempt, like a mirror trick. From the ultimate dust the stranger, carrying the wire-cutters and his vest completely gone now, emerged. He was not running, he merely moved with a light-poised and watchful celerity, weaving among the calico rushes of the animals, feinting and dodging like a boxer until he reached the gate and crossed the yard.
 
-©1967 by Estelle Faulkner and Jill Faulkner Summers
-
 Which statement about the stranger is best supported by the text?
 A. He remains composed even while navigating the potentially dangerous situation in the pen.
 B. The manner in which he crosses the pen is intended to calm the horses but has the opposite effect.
@@ -4014,8 +4002,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is adapted from Neal Shusterman and Jarrod Shusterman’s 2018 novel <i>Dry</i>.
 
 The narrator, Alyssa, describes a scene with her mother. [The faucet] spits once, and then goes silent. Our dog, Kingston, raises his ears, but still keeps his distance from the sink, unsure if it might unexpectedly come back to life, but no such luck. Mom just stands there holding Kingston’s water bowl beneath the faucet, puzzling. Then she moves the handle to the off position, and says, “Alyssa, go get your father.”
-
-©2018 by Neal Shusterman and Jarrod Shusterman
 
 According to the text, what object is Alyssa’s mother holding?
 A. A puzzle
@@ -4978,10 +4964,6 @@ The following text is from a translation of María Dueñas’s 2009 novel <i>The
 
 Over the years there have been many times when my destiny has delivered me unexpected moments, unforeseen twists and turns that I’ve had to handle on the fly as they appeared. Occasionally I was ready for them: very often I wasn’t. Never, however, was I so aware of entering a new stage as I was that afternoon in October when I finally dared to cross the threshold and my steps sounded hollowly in the unfurnished apartment. Behind me was a complicated past, and in front of me, like an omen, I could see a space opening out, a great empty space that time would take care of filling up.
 
-©2009 by María Dueñas. Translation
-
-©2011 by Daniel Hahn.
-
 Which choice best states the main idea of the text?
 A. The narrator feels optimistic about the future success of a new business.
 B. The narrator has always had a plan for how to handle big moments in her life.
@@ -5090,8 +5072,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Mary Crow Dog’s 1990 autobiography Lakota Woman, written in collaboration with Richard Erdoes.
 
 At the center of the old Sioux society was the tiyospaye, the extended family group, the basic hunting band, which included grandparents, uncles, aunts, in-laws, and cousins. The tiyospaye was like a warm womb cradling all within it. Kids were never alone, always fussed over by not one but several mothers, watched and taught by several fathers.
-
-©1990 by Mary Crow Dog and Richard Erdoes
 
 What does the text most strongly suggest about the function of the tiyospaye?
 A. It operated as a formal network for maintaining cultural practices.
@@ -6041,12 +6021,15 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 17.
 
-The following text is Baron George Gordon Byron’s poem “Answer to <i>_</i><i>_</i>_’s Professions of Affection,” written around 1814. The poem is addressed to an unknown person.
+The following text is Baron George Gordon Byron’s poem “Answer to ___’s Professions of Affection,” written around 1814. The poem is addressed to an unknown person.
 
 In hearts like thine ne’er may I hold a place
-Till I renounce all sense, all shame, all grace—That seat, like seats, the bane of Freedom’s realm,
-But dear to those presiding at the helm—Is basely purchased, not with gold alone;
-Add Conscience, too, this bargain is your own—’Tis thine to offer with corrupting art
+Till I renounce all sense, all shame, all grace—
+That seat, like seats, the bane of Freedom’s realm,
+But dear to those presiding at the helm—
+Is basely purchased, not with gold alone;
+Add Conscience, too, this bargain is your own—
+’Tis thine to offer with corrupting art
 The rotten borough of the human heart.
 
 What is the main idea of the text?
@@ -6129,8 +6112,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Julia Alvarez’s 2000 novel <i>In the Name of Salomé</i>. The narrator and her sister, daughters of a famous poet, are being tutored by Alejandro Román.
 
 Our tutor, Alejandro Román, brought his younger brother, Miguel, to class one day. By now I was eighteen and had learned everything Alejandro had to teach me, so I was glad for a new face. Miguel was an aspiring poet, and he had heard from his brother that the Ureña girls were none other than the daughters of Nicolás Ureña, and they were smart as clockwork. Miguel was hoping not only to meet us but to make the acquaintance of the poet himself at Mamá’s house.
-
-©2000 by Julia Alvarez
 
 Based on the text, why does Miguel accompany his brother to the sisters’ house one day?
 A. Miguel anticipates having the opportunity to be introduced to both the sisters and their father.
@@ -6233,7 +6214,8 @@ Range at their moorings, veer with tide about;
 When race of wind is stilled and sails are furled,
 And underneath our single riding-light
 The curve of black-ribbed deck gleams palely white,
-And slumbrous waters pool a slumbrous world;—Then, and then only, have I thought how sweet
+And slumbrous waters pool a slumbrous world;—
+Then, and then only, have I thought how sweet
 Old age might sink upon a windy youth,
 Quiet beneath the riding-light of truth,
 Weathered through storms, and gracious in retreat.
@@ -6317,7 +6299,8 @@ Weary with toil, I [hurry] to my bed,
 The dear repose for limbs with travel tired;
 But then begins a journey in my head
 To work my mind, when body’s work’s expired:
-For then my thoughts, from far where I abide, [Begin] a zealous pilgrimage to thee,
+For then my thoughts, from far where I abide,
+[Begin] a zealous pilgrimage to thee,
 And keep my drooping eyelids open wide,
 Looking on darkness which the blind do see.
 
@@ -6352,10 +6335,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Milan Kundera’s 1984 novel <i>The Unbearable Lightness of Being</i> (translated by Michael Henry Heim in 1984). Karenin is a dog that belongs to Tomas and Tereza.
 
 Karenin was not overjoyed by the move to Switzerland [from Prague]. Karenin hated change. Dog time cannot be plotted along a straight line; it does not move on and on, from one thing to the next. It moves in a circle like the hands of a clock, which—they, too, unwilling to dash madly ahead—turn round and round the face, day in and day out following the same path. In Prague, when Tomas and Tereza bought a new chair or moved a flower pot, Karenin would look on in displeasure. It disturbed his sense of time. It was as though they were trying to dupe the hands of the clock by changing the numbers on its face.
-
-©1984 by Milan Kundera. Translation
-
-©1984 by Harper & Row, Publishers, Inc.
 
 Which choice best states the main idea of the text?
 A. As a dog, Karenin possesses a sense of time that involves a strong preference for predictability and an aversion to disruption.
@@ -6529,7 +6508,14 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The following text is from Ezra Pound’s 1909 poem “Hymn III,” based on the work of Marcantonio Flaminio.
 
-As a fragile and lovely flower unfolds its gleaming foliage on the breast of the fostering earth, if the dew and the rain draw it forth; So doth my tender mind flourish, if it be fed with the sweet dew of the fostering spirit, Lacking this, it beginneth straightway to languish, even as a floweret born upon dry earth, if the dew and the rain tend it not.
+As a fragile and lovely flower unfolds its gleaming
+foliage on the breast of the fostering earth, if
+the dew and the rain draw it forth;
+So doth my tender mind flourish, if it be fed with the
+sweet dew of the fostering spirit,
+Lacking this, it beginneth straightway to languish,
+even as a floweret born upon dry earth, if the
+dew and the rain tend it not.
 
 Based on the text, in what way is the human mind like a flower?
 A. It becomes increasingly vigorous with the passage of time.
@@ -6572,7 +6558,20 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The following text is a 1976 poem “Eagle Feather Fan” by Navarre Scott Momaday, who was a citizen of the Kiowa Indian Tribe of Oklahoma.
 
-The eagle is my power, And my fan is an eagle. It is strong and beautiful In my hand. And it is real. My fingers hold upon it As if the beaded handle Were the twist of bristlecone. The bones of my hand are fine And hollow; the fan bears them. My hand veers in the thin air Of the summits. All morning It scuds on the cold currents; All afternoon it circles To the singing, to the drums.
+The eagle is my power,
+And my fan is an eagle.
+It is strong and beautiful
+In my hand. And it is real.
+My fingers hold upon it
+As if the beaded handle
+Were the twist of bristlecone.
+The bones of my hand are fine
+And hollow; the fan bears them.
+My hand veers in the thin air
+Of the summits. All morning
+It scuds on the cold currents;
+All afternoon it circles
+To the singing, to the drums.
 
 Which choice best states the main idea of the text?
 A. The speaker draws spiritual strength from the eagle fan, which symbolizes his deep connection to nature and ancestral power.

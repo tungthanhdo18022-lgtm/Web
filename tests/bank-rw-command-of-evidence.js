@@ -7015,7 +7015,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 18.
 
-![Graph for this question. combtooth blenny [62,3,3,1], barred flagtail [14,9,7,16], striated rockskipper [0,0,5,4]|260](tests/images/bank-rw-command-of-evidence/fish.svg)
+![Graph for this question. combtooth blenny 62,3,3,1, barred flagtail 14,9,7,16, striated rockskipper 0,0,5,4|260](tests/images/bank-rw-command-of-evidence/fish.svg)
 
 Lin-Tai Ho and colleagues counted fish in a tide pool in Taiwan at several times during the year and found that some species had a significantly higher maximum population count than others. For example, the highest count for the combtooth blenny was 62 individuals in January of 2001, whereas the highest count for the striated rockskipper was ______
 

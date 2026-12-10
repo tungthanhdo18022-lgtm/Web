@@ -3313,19 +3313,12 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Anne Spencer’s 1922 poem “Translation.”
 
 We trekked into a far country,
-
 My friend and I.
-
 Our deeper content was never spoken,
-
 But each knew all the other said.
-
 He told me how calm his soul was laid
-
 By the lack of <u>anvil and strife</u>.
-
 “The wooing kestrel,” I said, “mutes his mating-note
-
 To please the harmony of this sweet silence.”
 
 Which choice best describes the function of the reference to “anvil and strife” in the text as a whole?
@@ -4876,7 +4869,10 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The following text is from Robert Lowell’s 1964 poem “For the Union Dead.” The South Boston Aquarium closed permanently in 1954.
 
-The old South Boston Aquarium stands in a Sahara of snow now. Its broken windows are boarded. The bronze weathervane cod has lost half its scales. The airy tanks are dry.
+The old South Boston Aquarium stands  
+in a Sahara of snow now. Its broken windows are boarded.  
+The bronze weathervane cod has lost half its scales.  
+The airy tanks are dry.
 
 Which choice best states the main purpose of the text?
 A. To contrast the effects of different kinds of weather on a building
@@ -4939,8 +4935,6 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 The following text is from Hope Jahren’s 2016 memoir <i>Lab Girl</i>. The author, a scientist, discusses her childhood in a rural part of the United States.
 
 My strongest memory of our garden is not how it smelled, or even looked, but how it sounded. It might strike you as fantastic, but you really can hear plants growing in the Midwest. At its peak, sweet corn grows a whole inch every single day and as the layers of husk shift slightly to accommodate this expansion, you can hear it as a low continuous rustle if you stand inside the rows of a cornfield on a perfectly still August day.
-
-©2016 by A. Hope Jahren
 
 Which choice best describes the main purpose of the text?
 A. To consider how people’s reactions to a common experience are different from the author’s own reaction
@@ -7312,12 +7306,12 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The following text is from Walt Whitman’s 1860 poem “Calamus 24.”
 
-I HEAR it is charged against me that I seek to destroy institutions;
-But really I am neither for nor against institutions
-(What indeed have I in common with them?—Or what with the destruction of them?),
-Only I will establish in the Mannahatta [Manhattan] and in every city of These States, inland and seaboard,
-And in the fields and woods, and above every keel [ship] little or large, that dents the water,
-Without edifices, or rules, or trustees, or any argument,
+I HEAR it is charged against me that I seek to destroy institutions;  
+But really I am neither for nor against institutions  
+(What indeed have I in common with them?—Or what with the destruction of them?),  
+Only I will establish in the Mannahatta [Manhattan] and in every city of These States, inland and seaboard,  
+And in the fields and woods, and above every keel [ship] little or large, that dents the water,  
+Without edifices, or rules, or trustees, or any argument,  
 The institution of the dear love of comrades.
 
 Which choice best describes the overall structure of the text?
@@ -7479,7 +7473,20 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The following text is a 2018 poem “A Center” by Ha Jin.
 
-You must hold your quiet center, where you do what only you can do. If others call you a maniac or a fool, just let them wag their tongues. If some praise your perseverance, don’t feel too happy about it— only solitude is a lasting friend. You must hold your distant center. Don’t move even if earth and heaven quake. If others think you are insignificant, that’s because you haven’t held on long enough. As long as you stay put year after year, eventually you will find a world beginning to revolve around you.
+You must hold your quiet center,
+where you do what only you can do.
+If others call you a maniac or a fool,
+just let them wag their tongues.
+If some praise your perseverance,
+don’t feel too happy about it—
+only solitude is a lasting friend.
+You must hold your distant center.
+Don’t move even if earth and heaven quake.
+If others think you are insignificant,
+that’s because you haven’t held on long enough.
+As long as you stay put year after year,
+eventually you will find a world
+beginning to revolve around you.
 
 Which choice best describes the overall structure of the text?
 A. The speaker advises staying true to oneself despite external opinions, then encourages perseverance over time to gain personal fulfillment.
@@ -7496,7 +7503,16 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The following text is adapted from Louise Glück’s 2012 poem “Afterword.”
 
-Reading what I have just written, I now believe I stopped precipitously, so that my story seems to have been slightly distorted, ending, as it did, not abruptly but in a kind of artificial mist of the sort sprayed onto stages to allow for difficult set changes. Why did I stop? Did some instinct discern a shape, the artist in me intervening to stop traffic, as it were? A shape. Or fate, as the poets say, intuited in those few long ago hours—
+Reading what I have just written, I now believe
+I stopped precipitously, so that my story seems to have been
+slightly distorted, ending, as it did, not abruptly
+but in a kind of artificial mist of the sort
+sprayed onto stages to allow for difficult set changes.
+Why did I stop? Did some instinct
+discern a shape, the artist in me
+intervening to stop traffic, as it were?
+A shape. Or fate, as the poets say,
+intuited in those few long ago hours—
 
 Which choice best states the overall structure of the text?
 A. The text begins with a reflection on past actions, shifts to an analysis of those actions, and concludes with a contemplation of possible motivations.
