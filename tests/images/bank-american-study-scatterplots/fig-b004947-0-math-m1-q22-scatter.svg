@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="420" viewBox="0 0 460 420">
+<line x1="55.0" y1="350.0" x2="55.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="101.2" y1="350.0" x2="101.2" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="147.5" y1="350.0" x2="147.5" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="193.8" y1="350.0" x2="193.8" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="240.0" y1="350.0" x2="240.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="286.2" y1="350.0" x2="286.2" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="332.5" y1="350.0" x2="332.5" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="378.8" y1="350.0" x2="378.8" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="425.0" y1="350.0" x2="425.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="350.0" x2="425.0" y2="350.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="312.5" x2="425.0" y2="312.5" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="275.0" x2="425.0" y2="275.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="237.5" x2="425.0" y2="237.5" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="200.0" x2="425.0" y2="200.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="162.5" x2="425.0" y2="162.5" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="125.0" x2="425.0" y2="125.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="87.5" x2="425.0" y2="87.5" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="50.0" x2="425.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="350.0" x2="55.0" y2="42.0" stroke="black" stroke-width="1.6"/>
+<polygon points="55.0,36.0 51.0,46.0 59.0,46.0" fill="black"/>
+<line x1="55.0" y1="350.0" x2="417.0" y2="350.0" stroke="black" stroke-width="1.6"/>
+<polygon points="423.0,350.0 413.0,346.0 413.0,354.0" fill="black"/>
+<text x="63.0" y="342.0" font-size="13">O</text>
+<text x="55.0" y="367.0" font-size="12" text-anchor="middle">0</text>
+<text x="101.2" y="367.0" font-size="12" text-anchor="middle">1</text>
+<text x="147.5" y="367.0" font-size="12" text-anchor="middle">2</text>
+<text x="193.8" y="367.0" font-size="12" text-anchor="middle">3</text>
+<text x="240.0" y="367.0" font-size="12" text-anchor="middle">4</text>
+<text x="286.2" y="367.0" font-size="12" text-anchor="middle">5</text>
+<text x="332.5" y="367.0" font-size="12" text-anchor="middle">6</text>
+<text x="378.8" y="367.0" font-size="12" text-anchor="middle">7</text>
+<text x="425.0" y="367.0" font-size="12" text-anchor="middle">8</text>
+<text x="48.0" y="354.0" font-size="12" text-anchor="end">0</text>
+<text x="48.0" y="316.5" font-size="12" text-anchor="end">2</text>
+<text x="48.0" y="279.0" font-size="12" text-anchor="end">4</text>
+<text x="48.0" y="241.5" font-size="12" text-anchor="end">6</text>
+<text x="48.0" y="204.0" font-size="12" text-anchor="end">8</text>
+<text x="48.0" y="166.5" font-size="12" text-anchor="end">10</text>
+<text x="48.0" y="129.0" font-size="12" text-anchor="end">12</text>
+<text x="48.0" y="91.5" font-size="12" text-anchor="end">14</text>
+<text x="48.0" y="54.0" font-size="12" text-anchor="end">16</text>
+<text x="240.0" y="384.0" font-size="13" text-anchor="middle">x</text>
+<text x="14" y="200.0" font-size="13" text-anchor="middle" transform="rotate(-90 14 200.0)">y</text>
+<line x1="55.0" y1="50.0" x2="425.0" y2="350.0" stroke="black" stroke-width="2"/>
+<circle cx="101.2" cy="68.8" r="4.5" fill="black"/>
+<circle cx="147.5" cy="162.5" r="4.5" fill="black"/>
+<circle cx="193.8" cy="200.0" r="4.5" fill="black"/>
+<circle cx="240.0" cy="200.0" r="4.5" fill="black"/>
+<circle cx="286.2" cy="275.0" r="4.5" fill="black"/>
+<circle cx="332.5" cy="293.8" r="4.5" fill="black"/>
+<circle cx="378.8" cy="331.2" r="4.5" fill="black"/>
+</svg>

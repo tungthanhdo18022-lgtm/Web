@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="280" viewBox="0 0 340 280" font-family="Georgia, serif">
+<polyline points="90,230 90,60 240,90 280,180 90,230" fill="none" stroke="#000000" stroke-width="1.8" />
+<polyline points="106,60 106,76 90,76" fill="none" stroke="#000000" stroke-width="1.2" />
+<text x="76" y="250" font-size="13" text-anchor="middle" font-weight="normal">A</text>
+<text x="76" y="52" font-size="13" text-anchor="middle" font-weight="normal">B</text>
+<text x="252" y="86" font-size="13" text-anchor="middle" font-weight="normal">C</text>
+<text x="292" y="184" font-size="13" text-anchor="middle" font-weight="normal">D</text>
+<text x="118" y="208" font-size="12" text-anchor="middle" font-weight="normal">x°</text>
+<text x="213" y="73" font-size="12" text-anchor="middle" font-weight="normal">(2x-5)°</text>
+<text x="248" y="168" font-size="12" text-anchor="middle" font-weight="normal">(x+35)°</text>
+</svg>

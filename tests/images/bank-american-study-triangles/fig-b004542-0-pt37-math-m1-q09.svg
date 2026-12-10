@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="280" viewBox="0 0 320 280" font-family="Georgia, serif">
+<polyline points="90,230 90,60 260,230 90,230" fill="none" stroke="#000000" stroke-width="1.8" />
+<polyline points="108,230 108,212 90,212" fill="none" stroke="#000000" stroke-width="1.2" />
+<text x="74" y="248" font-size="13" text-anchor="middle" font-weight="normal">A</text>
+<text x="74" y="52" font-size="13" text-anchor="middle" font-weight="normal">B</text>
+<text x="272" y="248" font-size="13" text-anchor="middle" font-weight="normal">C</text>
+<text x="200" y="222" font-size="12" text-anchor="middle" font-weight="normal">30°</text>
+<text x="185" y="130" font-size="13" text-anchor="middle" font-weight="normal">4</text>
+</svg>

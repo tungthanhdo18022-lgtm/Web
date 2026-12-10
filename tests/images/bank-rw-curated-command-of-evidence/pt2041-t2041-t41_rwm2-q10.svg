@@ -1,0 +1,37 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='920' height='660' viewBox='0 0 920 660'>
+<rect width='920' height='660' fill='white'/>
+<text x='460' y='40' font-size='18.2' text-anchor='middle' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>Social Media Use Among US Teens</text>
+<text x='400' y='72' font-size='12.8' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'></text>
+<rect x='330' y='60' width='16' height='14' fill='#3f3f3f'/>
+<text x='354' y='72' font-size='12.8' text-anchor='start' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Year 2014</text>
+<rect x='460' y='60' width='16' height='14' fill='#b3b3b3'/>
+<text x='484' y='72' font-size='12.8' text-anchor='start' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Year 2022</text>
+<line x1='85' y1='520.0' x2='880' y2='520.0' stroke='#cccccc' stroke-width='1'/>
+<text x='75' y='524.0' font-size='12.8' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>0</text>
+<line x1='85' y1='417.5' x2='880' y2='417.5' stroke='#cccccc' stroke-width='1'/>
+<text x='75' y='421.5' font-size='12.8' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>25</text>
+<line x1='85' y1='315.0' x2='880' y2='315.0' stroke='#cccccc' stroke-width='1'/>
+<text x='75' y='319.0' font-size='12.8' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>50</text>
+<line x1='85' y1='212.5' x2='880' y2='212.5' stroke='#cccccc' stroke-width='1'/>
+<text x='75' y='216.5' font-size='12.8' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>75</text>
+<line x1='85' y1='110.0' x2='880' y2='110.0' stroke='#cccccc' stroke-width='1'/>
+<text x='75' y='114.00000000000006' font-size='12.8' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>100</text>
+<line x1='85' y1='520' x2='880' y2='520' stroke='black' stroke-width='2'/>
+<text x='32' y='315' font-size='15' text-anchor='middle' font-weight='normal' transform='rotate(-90 32 315)' font-family='DejaVu Sans, Arial, sans-serif'>Percentage</text>
+<rect x='105.5' y='228.9' width='54' height='291.1' fill='#3f3f3f'/>
+<rect x='169.5' y='388.8' width='54' height='131.2' fill='#b3b3b3'/>
+<text x='164.5' y='544' font-size='12.8' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Facebook</text>
+<rect x='264.5' y='132.6' width='54' height='387.4' fill='#3f3f3f'/>
+<rect x='328.5' y='132.6' width='54' height='387.4' fill='#b3b3b3'/>
+<text x='323.5' y='544' font-size='12.8' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>YouTube</text>
+<rect x='423.5' y='306.8' width='54' height='213.2' fill='#3f3f3f'/>
+<rect x='487.5' y='265.8' width='54' height='254.2' fill='#b3b3b3'/>
+<text x='482.5' y='544' font-size='12.8' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Instagram</text>
+<rect x='582.5' y='351.9' width='54' height='168.1' fill='#3f3f3f'/>
+<rect x='646.5' y='278.1' width='54' height='241.9' fill='#b3b3b3'/>
+<text x='641.5' y='544' font-size='12.8' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Snapchat</text>
+<rect x='741.5' y='384.7' width='54' height='135.3' fill='#3f3f3f'/>
+<rect x='805.5' y='425.7' width='54' height='94.3' fill='#b3b3b3'/>
+<text x='800.5' y='544' font-size='12.8' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Twitter</text>
+<text x='482' y='576' font-size='15' text-anchor='middle' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>Social Media Platform</text>
+</svg>

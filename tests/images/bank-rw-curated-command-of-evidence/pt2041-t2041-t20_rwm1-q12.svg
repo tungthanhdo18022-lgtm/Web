@@ -1,0 +1,151 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='960' height='730' viewBox='0 0 960 730'>
+<rect width='960' height='730' fill='white'/>
+<text x='480' y='44' font-size='20.2' text-anchor='middle' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>Blood Flow Index Q₁ (mm³)</text>
+<line x1='95.0' y1='90' x2='95.0' y2='600' stroke='#d8d8d8' stroke-width='1'/>
+<line x1='95' y1='90.0' x2='855' y2='90.0' stroke='#d8d8d8' stroke-width='1'/>
+<text x='95.0' y='622' font-size='13.4' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>1g</text>
+<text x='83' y='94.0' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10⁰</text>
+<line x1='190.0' y1='90' x2='190.0' y2='600' stroke='#d8d8d8' stroke-width='1'/>
+<line x1='95' y1='153.8' x2='855' y2='153.8' stroke='#d8d8d8' stroke-width='1'/>
+<text x='190.0' y='622' font-size='13.4' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10g</text>
+<text x='83' y='157.75' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10⁻¹</text>
+<line x1='285.0' y1='90' x2='285.0' y2='600' stroke='#d8d8d8' stroke-width='1'/>
+<line x1='95' y1='217.5' x2='855' y2='217.5' stroke='#d8d8d8' stroke-width='1'/>
+<text x='285.0' y='622' font-size='13.4' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>100g</text>
+<text x='83' y='221.5' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10⁻²</text>
+<line x1='380.0' y1='90' x2='380.0' y2='600' stroke='#d8d8d8' stroke-width='1'/>
+<line x1='95' y1='281.2' x2='855' y2='281.2' stroke='#d8d8d8' stroke-width='1'/>
+<text x='380.0' y='622' font-size='13.4' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>1kg</text>
+<text x='83' y='285.25' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10⁻³</text>
+<line x1='475.0' y1='90' x2='475.0' y2='600' stroke='#d8d8d8' stroke-width='1'/>
+<line x1='95' y1='345.0' x2='855' y2='345.0' stroke='#d8d8d8' stroke-width='1'/>
+<text x='475.0' y='622' font-size='13.4' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10kg</text>
+<text x='83' y='349.0' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10⁻⁴</text>
+<line x1='570.0' y1='90' x2='570.0' y2='600' stroke='#d8d8d8' stroke-width='1'/>
+<line x1='95' y1='408.8' x2='855' y2='408.8' stroke='#d8d8d8' stroke-width='1'/>
+<text x='570.0' y='622' font-size='13.4' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>100kg</text>
+<text x='83' y='412.75' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10⁻⁵</text>
+<line x1='665.0' y1='90' x2='665.0' y2='600' stroke='#d8d8d8' stroke-width='1'/>
+<line x1='95' y1='472.5' x2='855' y2='472.5' stroke='#d8d8d8' stroke-width='1'/>
+<text x='665.0' y='622' font-size='13.4' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>1t</text>
+<text x='83' y='476.5' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10⁻⁶</text>
+<line x1='760.0' y1='90' x2='760.0' y2='600' stroke='#d8d8d8' stroke-width='1'/>
+<line x1='95' y1='536.2' x2='855' y2='536.2' stroke='#d8d8d8' stroke-width='1'/>
+<text x='760.0' y='622' font-size='13.4' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10t</text>
+<text x='83' y='540.25' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10⁻⁷</text>
+<line x1='855.0' y1='90' x2='855.0' y2='600' stroke='#d8d8d8' stroke-width='1'/>
+<line x1='95' y1='600.0' x2='855' y2='600.0' stroke='#d8d8d8' stroke-width='1'/>
+<text x='855.0' y='622' font-size='13.4' text-anchor='middle' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>100t</text>
+<text x='83' y='604.0' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10⁻⁸</text>
+<line x1='95' y1='90' x2='95' y2='600' stroke='black' stroke-width='2'/>
+<line x1='95' y1='600' x2='855' y2='600' stroke='black' stroke-width='2'/>
+<circle cx='482.5' cy='153.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='505.7' cy='167.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='360.6' cy='185.7' r='3.2' fill='#8c8c8c'/>
+<circle cx='715.4' cy='155.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='353.7' cy='166.7' r='3.2' fill='#8c8c8c'/>
+<circle cx='370.8' cy='191.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='620.5' cy='148.7' r='3.2' fill='#8c8c8c'/>
+<circle cx='296.1' cy='198.0' r='3.2' fill='#8c8c8c'/>
+<circle cx='393.0' cy='192.1' r='3.2' fill='#8c8c8c'/>
+<circle cx='495.2' cy='182.3' r='3.2' fill='#8c8c8c'/>
+<circle cx='545.1' cy='147.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='617.7' cy='159.7' r='3.2' fill='#8c8c8c'/>
+<circle cx='845.2' cy='132.0' r='3.2' fill='#8c8c8c'/>
+<circle cx='651.1' cy='165.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='475.5' cy='194.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='511.9' cy='157.7' r='3.2' fill='#8c8c8c'/>
+<circle cx='785.3' cy='135.1' r='3.2' fill='#8c8c8c'/>
+<circle cx='422.7' cy='174.5' r='3.2' fill='#8c8c8c'/>
+<circle cx='789.8' cy='138.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='620.1' cy='142.9' r='3.2' fill='#8c8c8c'/>
+<circle cx='313.4' cy='237.1' r='3.2' fill='#8c8c8c'/>
+<circle cx='694.4' cy='158.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='382.0' cy='205.9' r='3.2' fill='#8c8c8c'/>
+<circle cx='365.2' cy='180.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='391.8' cy='177.3' r='3.2' fill='#8c8c8c'/>
+<circle cx='640.6' cy='170.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='397.5' cy='236.3' r='3.2' fill='#8c8c8c'/>
+<circle cx='691.5' cy='183.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='371.0' cy='209.1' r='3.2' fill='#8c8c8c'/>
+<circle cx='674.3' cy='190.9' r='3.2' fill='#8c8c8c'/>
+<circle cx='738.1' cy='235.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='761.6' cy='229.4' r='3.2' fill='#8c8c8c'/>
+<circle cx='542.6' cy='351.4' r='3.2' fill='#8c8c8c'/>
+<circle cx='355.5' cy='432.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='568.8' cy='320.4' r='3.2' fill='#8c8c8c'/>
+<circle cx='714.7' cy='235.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='677.9' cy='244.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='331.2' cy='427.7' r='3.2' fill='#8c8c8c'/>
+<circle cx='732.2' cy='189.4' r='3.2' fill='#8c8c8c'/>
+<circle cx='511.6' cy='317.3' r='3.2' fill='#8c8c8c'/>
+<circle cx='369.7' cy='424.5' r='3.2' fill='#8c8c8c'/>
+<circle cx='667.4' cy='274.0' r='3.2' fill='#8c8c8c'/>
+<circle cx='302.8' cy='436.4' r='3.2' fill='#8c8c8c'/>
+<circle cx='336.7' cy='456.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='250.7' cy='482.3' r='3.2' fill='#8c8c8c'/>
+<circle cx='468.1' cy='371.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='705.3' cy='261.0' r='3.2' fill='#8c8c8c'/>
+<circle cx='521.5' cy='362.3' r='3.2' fill='#8c8c8c'/>
+<circle cx='479.5' cy='360.4' r='3.2' fill='#8c8c8c'/>
+<circle cx='559.7' cy='386.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='386.2' cy='409.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='743.4' cy='233.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='466.6' cy='412.1' r='3.2' fill='#8c8c8c'/>
+<circle cx='286.1' cy='448.3' r='3.2' fill='#8c8c8c'/>
+<circle cx='382.0' cy='419.0' r='3.2' fill='#8c8c8c'/>
+<circle cx='194.8' cy='483.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='574.6' cy='347.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='206.2' cy='506.1' r='3.2' fill='#8c8c8c'/>
+<circle cx='675.6' cy='251.5' r='3.2' fill='#8c8c8c'/>
+<circle cx='456.3' cy='357.5' r='3.2' fill='#8c8c8c'/>
+<circle cx='445.7' cy='412.3' r='3.2' fill='#8c8c8c'/>
+<circle cx='301.9' cy='468.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='650.1' cy='391.4' r='3.2' fill='#8c8c8c'/>
+<circle cx='440.3' cy='427.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='403.7' cy='462.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='498.1' cy='439.9' r='3.2' fill='#8c8c8c'/>
+<circle cx='462.1' cy='462.7' r='3.2' fill='#8c8c8c'/>
+<circle cx='517.0' cy='419.4' r='3.2' fill='#8c8c8c'/>
+<circle cx='618.1' cy='351.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='303.4' cy='553.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='341.0' cy='539.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='573.2' cy='411.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='309.9' cy='510.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='442.1' cy='466.1' r='3.2' fill='#8c8c8c'/>
+<circle cx='286.2' cy='523.9' r='3.2' fill='#8c8c8c'/>
+<circle cx='620.1' cy='349.0' r='3.2' fill='#8c8c8c'/>
+<circle cx='258.0' cy='541.7' r='3.2' fill='#8c8c8c'/>
+<circle cx='362.3' cy='498.1' r='3.2' fill='#8c8c8c'/>
+<circle cx='301.4' cy='543.1' r='3.2' fill='#8c8c8c'/>
+<circle cx='396.8' cy='465.4' r='3.2' fill='#8c8c8c'/>
+<circle cx='460.1' cy='429.0' r='3.2' fill='#8c8c8c'/>
+<circle cx='205.1' cy='547.6' r='3.2' fill='#8c8c8c'/>
+<circle cx='607.7' cy='418.2' r='3.2' fill='#8c8c8c'/>
+<circle cx='176.2' cy='551.9' r='3.2' fill='#8c8c8c'/>
+<circle cx='371.0' cy='473.8' r='3.2' fill='#8c8c8c'/>
+<circle cx='242.4' cy='526.4' r='3.2' fill='#8c8c8c'/>
+<line x1='285.0' y1='160.1' x2='817.0' y2='90.0' stroke='#666' stroke-width='1.4' stroke-dasharray='3,4'/>
+<line x1='285.0' y1='243.0' x2='817.0' y2='172.9' stroke='#666' stroke-width='1.4' stroke-dasharray='3,4'/>
+<line x1='285.0' y1='201.6' x2='817.0' y2='131.4' stroke='black' stroke-width='2.6'/>
+<line x1='199.5' y1='475.7' x2='769.5' y2='182.4' stroke='#666' stroke-width='1.4' stroke-dasharray='3,4'/>
+<line x1='199.5' y1='539.4' x2='769.5' y2='246.2' stroke='#666' stroke-width='1.4' stroke-dasharray='3,4'/>
+<line x1='199.5' y1='507.6' x2='769.5' y2='214.3' stroke='black' stroke-width='2.6' stroke-dasharray='9,5'/>
+<line x1='180.5' y1='533.1' x2='693.5' y2='309.9' stroke='#666' stroke-width='1.4' stroke-dasharray='3,4'/>
+<line x1='180.5' y1='596.8' x2='693.5' y2='373.7' stroke='#666' stroke-width='1.4' stroke-dasharray='3,4'/>
+<line x1='180.5' y1='564.9' x2='693.5' y2='341.8' stroke='black' stroke-width='2.6' stroke-dasharray='14,4,3,4'/>
+<g transform='translate(204.2,475.7) scale(1.0)' fill='black' stroke='black'><ellipse cx='18' cy='12' rx='14' ry='8.5'/><polygon points='5,12 -3,15 5,18'/><circle cx='15' cy='4.5' r='3'/><path d='M31,14 q9,3 12,11' fill='none' stroke='black' stroke-width='2'/><line x1='12' y1='20' x2='12' y2='25' stroke='black' stroke-width='2'/><line x1='24' y1='20' x2='24' y2='25' stroke='black' stroke-width='2'/></g>
+<g transform='translate(669.8,207.9) scale(1.0)' fill='black' stroke='black'><ellipse cx='45' cy='28' rx='24' ry='18'/><circle cx='18' cy='22' r='12'/><polygon points='8,28 2,40 0,54 6,54 10,40 14,28'/><ellipse cx='27' cy='19' rx='7' ry='10'/><rect x='28' y='42' width='8' height='18'/><rect x='40' y='42' width='8' height='18'/><rect x='52' y='42' width='8' height='18'/><path d='M68,28 q6,8 3,16' fill='none' stroke='black' stroke-width='2.5'/></g>
+<g transform='translate(289.8,558.6) scale(0.9)' fill='black' stroke='black'><ellipse cx='30' cy='10' rx='17' ry='5.5'/><polygon points='13,10 3,7 3,13'/><polygon points='47,10 66,6 66,14'/><line x1='22' y1='14' x2='20' y2='22' stroke='black' stroke-width='2.5'/><line x1='38' y1='14' x2='40' y2='22' stroke='black' stroke-width='2.5'/></g>
+<g transform='translate(622.2,338.6) scale(0.95)' fill='black' stroke='black'><ellipse cx='40' cy='12' rx='24' ry='7'/><polygon points='62,12 90,7 90,17'/><polygon points='16,12 -8,7 -8,17'/><polygon points='30,5 34,0 38,5'/><polygon points='44,5 48,0 52,5'/><polygon points='58,5 62,0 66,5'/><rect x='28' y='17' width='5' height='9'/><rect x='40' y='17' width='5' height='9'/><rect x='52' y='17' width='5' height='9'/></g>
+<g transform='translate(475.0,176.1) scale(0.95)' fill='black' stroke='black'><ellipse cx='30' cy='24' rx='15' ry='9'/><polygon points='18,20 10,8 5,3 12,1 19,9 25,18'/><ellipse cx='8' cy='4' rx='6.5' ry='4.5'/><polygon points='3,6 14,7 3,10'/><polygon points='44,24 64,15 64,33'/><path d='M26,32 L21,46 M21,46 L14,46 M19,46 L26,46' fill='none' stroke='black' stroke-width='3.5'/><path d='M35,32 L37,46 M37,46 L30,46 M35,46 L42,46' fill='none' stroke='black' stroke-width='3.5'/><path d='M20,26 l-6,6' fill='none' stroke='black' stroke-width='2.5'/></g>
+<g transform='translate(660.2,109.1) scale(0.95)' fill='black' stroke='black'><ellipse cx='38' cy='26' rx='20' ry='13'/><ellipse cx='15' cy='15' rx='9' ry='11'/><polygon points='8,8 4,0 10,5'/><polygon points='14,5 13,-3 18,4'/><polygon points='20,8 22,1 24,8'/><rect x='26' y='34' width='7' height='14'/><rect x='50' y='34' width='7' height='14'/></g>
+<g transform='translate(764.8,116.8) scale(1.0)' fill='black' stroke='black'><ellipse cx='52' cy='34' rx='22' ry='14'/><polygon points='34,30 24,12 17,4 24,1 32,10 40,26'/><ellipse cx='19' cy='4' rx='5' ry='3.5'/><polygon points='73,34 92,29 92,39'/><rect x='38' y='42' width='8' height='16'/><rect x='62' y='42' width='8' height='16'/></g>
+<line x1='603.2' y1='455.0' x2='647.2' y2='455.0' stroke='black' stroke-width='2.6'/>
+<text x='655.25' y='459.0' font-size='13.4' text-anchor='start' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Dinosaurs</text>
+<line x1='603.2' y1='481.0' x2='647.2' y2='481.0' stroke='black' stroke-width='2.6' stroke-dasharray='9,5'/>
+<text x='655.25' y='485.0' font-size='13.4' text-anchor='start' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Mammals</text>
+<line x1='603.2' y1='507.0' x2='647.2' y2='507.0' stroke='black' stroke-width='2.6' stroke-dasharray='14,4,3,4'/>
+<text x='655.25' y='511.0' font-size='13.4' text-anchor='start' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Reptiles</text>
+<text x='849' y='706' font-size='13.4' text-anchor='end' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Seymour et al 2011</text>
+</svg>

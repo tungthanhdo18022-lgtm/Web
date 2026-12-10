@@ -1,0 +1,17 @@
+rules_version = '2';
+// Paste into Firebase console → Firestore → Rules, replace ADMIN_EMAIL, then Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() { return request.auth != null && request.auth.token.email == 'ADMIN_EMAIL'; }
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+      allow read: if isAdmin();
+      // Also used by assets/js/sync.js: documents s_<id> (tests in progress and finished results, synced across the
+      // student's devices). No rule change is needed for sync; only the owner (and the admin, read-only) can touch them.
+      match /attempts/{attemptId} {
+        allow read, write: if request.auth != null && request.auth.uid == uid;
+        allow read: if isAdmin();
+      }
+    }
+  }
+}

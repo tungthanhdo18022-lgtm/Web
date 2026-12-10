@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="480" viewBox="0 0 790 480">
+<rect width="100%" height="100%" fill="white"/>
+<text x="355.0" y="30.0" text-anchor="middle" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:15px;font-weight:bold;">Plant Growth Over 12 Days With Different Liquids</text>
+<g transform="rotate(-90 28.0 215.0)"><text x="28.0" y="215.0" text-anchor="middle" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:12px;">Plant Height in Millimeters</text></g>
+<line x1="79.0" y1="370.0" x2="85.0" y2="370.0" stroke="black" stroke-width="1.5"/>
+<text x="73.0" y="374.0" text-anchor="end" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">0</text>
+<line x1="85.0" y1="370.0" x2="565.0" y2="370.0" stroke="#bbb" stroke-width="0.75"/>
+<line x1="79.0" y1="325.7" x2="85.0" y2="325.7" stroke="black" stroke-width="1.5"/>
+<text x="73.0" y="329.7" text-anchor="end" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">2</text>
+<line x1="85.0" y1="325.7" x2="565.0" y2="325.7" stroke="#bbb" stroke-width="0.75"/>
+<line x1="79.0" y1="281.4" x2="85.0" y2="281.4" stroke="black" stroke-width="1.5"/>
+<text x="73.0" y="285.4" text-anchor="end" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">4</text>
+<line x1="85.0" y1="281.4" x2="565.0" y2="281.4" stroke="#bbb" stroke-width="0.75"/>
+<line x1="79.0" y1="237.1" x2="85.0" y2="237.1" stroke="black" stroke-width="1.5"/>
+<text x="73.0" y="241.1" text-anchor="end" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">6</text>
+<line x1="85.0" y1="237.1" x2="565.0" y2="237.1" stroke="#bbb" stroke-width="0.75"/>
+<line x1="79.0" y1="192.9" x2="85.0" y2="192.9" stroke="black" stroke-width="1.5"/>
+<text x="73.0" y="196.9" text-anchor="end" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">8</text>
+<line x1="85.0" y1="192.9" x2="565.0" y2="192.9" stroke="#bbb" stroke-width="0.75"/>
+<line x1="79.0" y1="148.6" x2="85.0" y2="148.6" stroke="black" stroke-width="1.5"/>
+<text x="73.0" y="152.6" text-anchor="end" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">10</text>
+<line x1="85.0" y1="148.6" x2="565.0" y2="148.6" stroke="#bbb" stroke-width="0.75"/>
+<line x1="79.0" y1="104.3" x2="85.0" y2="104.3" stroke="black" stroke-width="1.5"/>
+<text x="73.0" y="108.3" text-anchor="end" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">12</text>
+<line x1="85.0" y1="104.3" x2="565.0" y2="104.3" stroke="#bbb" stroke-width="0.75"/>
+<line x1="79.0" y1="60.0" x2="85.0" y2="60.0" stroke="black" stroke-width="1.5"/>
+<text x="73.0" y="64.0" text-anchor="end" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">14</text>
+<line x1="85.0" y1="60.0" x2="565.0" y2="60.0" stroke="#bbb" stroke-width="0.75"/>
+<line x1="85.0" y1="60.0" x2="85.0" y2="370.0" stroke="black" stroke-width="2"/>
+<line x1="85.0" y1="370.0" x2="565.0" y2="370.0" stroke="black" stroke-width="2"/>
+<rect x="90.0" y="347.9" width="22.0" height="22.1" fill="black" stroke="black" stroke-width="1.5"/>
+<rect x="114.0" y="325.7" width="22.0" height="44.3" fill="#888" stroke="black" stroke-width="1.5"/>
+<rect x="138.0" y="325.7" width="22.0" height="44.3" fill="#555555" stroke="black" stroke-width="1.5"/>
+<text x="125.0" y="392.0" text-anchor="middle" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">2</text>
+<rect x="170.0" y="303.6" width="22.0" height="66.4" fill="black" stroke="black" stroke-width="1.5"/>
+<rect x="194.0" y="281.4" width="22.0" height="88.6" fill="#888" stroke="black" stroke-width="1.5"/>
+<rect x="218.0" y="303.6" width="22.0" height="66.4" fill="#555555" stroke="black" stroke-width="1.5"/>
+<text x="205.0" y="392.0" text-anchor="middle" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">4</text>
+<rect x="250.0" y="259.3" width="22.0" height="110.7" fill="black" stroke="black" stroke-width="1.5"/>
+<rect x="274.0" y="215.0" width="22.0" height="155.0" fill="#888" stroke="black" stroke-width="1.5"/>
+<rect x="298.0" y="259.3" width="22.0" height="110.7" fill="#555555" stroke="black" stroke-width="1.5"/>
+<text x="285.0" y="392.0" text-anchor="middle" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">6</text>
+<rect x="330.0" y="237.1" width="22.0" height="132.9" fill="black" stroke="black" stroke-width="1.5"/>
+<rect x="354.0" y="170.7" width="22.0" height="199.3" fill="#888" stroke="black" stroke-width="1.5"/>
+<rect x="378.0" y="215.0" width="22.0" height="155.0" fill="#555555" stroke="black" stroke-width="1.5"/>
+<text x="365.0" y="392.0" text-anchor="middle" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">8</text>
+<rect x="410.0" y="237.1" width="22.0" height="132.9" fill="black" stroke="black" stroke-width="1.5"/>
+<rect x="434.0" y="104.3" width="22.0" height="265.7" fill="#888" stroke="black" stroke-width="1.5"/>
+<rect x="458.0" y="148.6" width="22.0" height="221.4" fill="#555555" stroke="black" stroke-width="1.5"/>
+<text x="445.0" y="392.0" text-anchor="middle" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">10</text>
+<rect x="490.0" y="215.0" width="22.0" height="155.0" fill="black" stroke="black" stroke-width="1.5"/>
+<rect x="514.0" y="82.1" width="22.0" height="287.9" fill="#888" stroke="black" stroke-width="1.5"/>
+<rect x="538.0" y="82.1" width="22.0" height="287.9" fill="#555555" stroke="black" stroke-width="1.5"/>
+<text x="525.0" y="392.0" text-anchor="middle" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">12</text>
+<text x="325.0" y="414.0" text-anchor="middle" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:12px;">Day</text>
+<rect x="590.0" y="130.0" width="16.0" height="12.0" fill="black" stroke="black" stroke-width="1.5"/>
+<text x="614.0" y="140.0" text-anchor="start" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">Concentrated Energy Drink</text>
+<rect x="590.0" y="160.0" width="16.0" height="12.0" fill="#888" stroke="black" stroke-width="1.5"/>
+<text x="614.0" y="170.0" text-anchor="start" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">Diluted Energy Drink</text>
+<rect x="590.0" y="190.0" width="16.0" height="12.0" fill="#555555" stroke="black" stroke-width="1.5"/>
+<text x="614.0" y="200.0" text-anchor="start" fill="black" stroke="none" stroke-width="3.5" style="font-family:'DejaVu Sans',sans-serif;font-size:11px;">Plain Water</text>
+</svg>

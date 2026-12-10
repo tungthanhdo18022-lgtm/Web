@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="410" viewBox="0 0 420 410">
+<rect x="0" y="0" width="420" height="410" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#000"/></marker></defs>
+<defs><pattern id="hatch" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#999" stroke-width="1.2"/></pattern></defs>
+<line x1="56.0" y1="16.0" x2="56.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="84.0" y1="16.0" x2="84.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="112.0" y1="16.0" x2="112.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="140.0" y1="16.0" x2="140.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="168.0" y1="16.0" x2="168.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="196.0" y1="16.0" x2="196.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="224.0" y1="16.0" x2="224.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="252.0" y1="16.0" x2="252.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="280.0" y1="16.0" x2="280.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="308.0" y1="16.0" x2="308.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="336.0" y1="16.0" x2="336.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="364.0" y1="16.0" x2="364.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="392.0" y1="16.0" x2="392.0" y2="377.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="42.0" y1="350.8" x2="406.0" y2="350.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="42.0" y1="296.8" x2="406.0" y2="296.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="42.0" y1="242.8" x2="406.0" y2="242.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="42.0" y1="188.8" x2="406.0" y2="188.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="42.0" y1="134.8" x2="406.0" y2="134.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="42.0" y1="80.8" x2="406.0" y2="80.8" stroke="#bbb" stroke-width="0.7"/>
+<line x1="42.0" y1="26.8" x2="406.0" y2="26.8" stroke="#bbb" stroke-width="0.7"/>
+<polygon points="42.0,16.0 299.6,16.0 112.0,377.8 42.0,377.8" fill="url(#hatch)"/>
+<line x1="224.0" y1="377.8" x2="224.0" y2="16.0" stroke="#000" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="42.0" y1="80.8" x2="406.0" y2="80.8" stroke="#000" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="230.0" y="10.0" font-family="Times New Roman, Times, serif" font-style="italic" font-size="16">y</text>
+<text x="410.0" y="85.8" font-family="Times New Roman, Times, serif" font-style="italic" font-size="16">x</text>
+<text x="210.0" y="94.0" font-family="Times New Roman, Times, serif" font-style="italic" font-size="13">O</text>
+<text x="56.0" y="393.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">-6</text>
+<text x="112.0" y="393.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">-4</text>
+<text x="168.0" y="393.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">-2</text>
+<text x="224.0" y="393.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">0</text>
+<text x="280.0" y="393.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">2</text>
+<text x="336.0" y="393.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">4</text>
+<text x="392.0" y="393.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">6</text>
+<text x="36.0" y="354.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">-50</text>
+<text x="36.0" y="300.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">-40</text>
+<text x="36.0" y="246.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">-30</text>
+<text x="36.0" y="192.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">-20</text>
+<text x="36.0" y="138.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">-10</text>
+
+<text x="36.0" y="30.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">10</text>
+<line x1="126.0" y1="350.8" x2="294.0" y2="26.8" stroke="#000" stroke-width="2" stroke-dasharray="8,5"/>
+</svg>

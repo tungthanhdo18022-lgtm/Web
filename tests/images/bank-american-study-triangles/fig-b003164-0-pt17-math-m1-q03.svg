@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="603" height="213" viewBox="0 0 603 213">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<path d="M94 185 L94 90 L219 185 L94 185" stroke="#000" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M319 185 L319 42 L505 185 L319 185" stroke="#000" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94 167 L112 167 L112 185" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M319 167 L337 167 L337 185" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="88" y="82" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">B</text>
+<text x="78" y="142" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">6</text>
+<text x="150" y="110" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">10</text>
+<text x="82" y="205" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">A</text>
+<text x="224" y="205" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">C</text>
+<text x="313" y="34" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">Y</text>
+<text x="307" y="205" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">X</text>
+<text x="510" y="205" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">Z</text>
+</svg>

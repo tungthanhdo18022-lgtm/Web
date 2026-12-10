@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="310" viewBox="0 0 470 310">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<text x="250" y="24" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="middle" >Average Daily High and Low Temperatures</text>
+<text x="250" y="44" font-family="Times New Roman, Times, serif" font-size="14" text-anchor="middle" >Recorded in Miami, Florida (1966–1992)</text>
+<line x1="70" y1="268.0" x2="450" y2="268.0" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="272.0" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >50°</text>
+<line x1="70" y1="226.4" x2="450" y2="226.4" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="230.4" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >60°</text>
+<line x1="70" y1="184.8" x2="450" y2="184.8" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="188.8" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >70°</text>
+<line x1="70" y1="143.2" x2="450" y2="143.2" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="147.2" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >80°</text>
+<line x1="70" y1="101.6" x2="450" y2="101.6" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="105.6" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >90°</text>
+<line x1="70" y1="60.0" x2="450" y2="60.0" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="64.0" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >100°</text>
+<line x1="70" y1="60" x2="450" y2="60" stroke="black" stroke-width="1.2"/>
+<line x1="70" y1="268" x2="450" y2="268" stroke="black" stroke-width="1.2"/>
+<line x1="70" y1="60" x2="70" y2="268" stroke="black" stroke-width="1.2"/>
+<line x1="450" y1="60" x2="450" y2="268" stroke="black" stroke-width="1.2"/>
+<text x="22" y="164" font-family="Times New Roman, Times, serif" font-size="13" text-anchor="middle" transform="rotate(-90 22 164)">Temperature (°F)</text>
+<text x="70.0" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Jan</text>
+<text x="104.54545454545455" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Feb</text>
+<text x="139.0909090909091" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Mar</text>
+<text x="173.63636363636363" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Apr</text>
+<text x="208.1818181818182" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >May</text>
+<text x="242.72727272727272" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Jun</text>
+<text x="277.27272727272725" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Jul</text>
+<text x="311.8181818181818" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Aug</text>
+<text x="346.3636363636364" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Sep</text>
+<text x="380.90909090909093" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Oct</text>
+<text x="415.45454545454544" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Nov</text>
+<text x="450.0" y="286" font-family="Times New Roman, Times, serif" font-size="11" text-anchor="middle" >Dec</text>
+<polyline points="70.0,164.0 104.54545454545455,159.84 139.0909090909091,143.2 173.63636363636363,130.72 208.1818181818182,114.08000000000001 242.72727272727272,101.6 277.27272727272725,93.28 311.8181818181818,97.44 346.3636363636364,101.6 380.90909090909093,114.08000000000001 415.45454545454544,130.72 450.0,159.84" fill="none" stroke="black" stroke-width="1.6" stroke-dasharray="4 3"/>
+<polyline points="70.0,230.56 104.54545454545455,230.56 139.0909090909091,218.07999999999998 173.63636363636363,201.44 208.1818181818182,184.8 242.72727272727272,159.84 277.27272727272725,151.51999999999998 311.8181818181818,155.68 346.3636363636364,155.68 380.90909090909093,168.16 415.45454545454544,188.95999999999998 450.0,222.24" fill="none" stroke="black" stroke-width="1.6"/>
+</svg>

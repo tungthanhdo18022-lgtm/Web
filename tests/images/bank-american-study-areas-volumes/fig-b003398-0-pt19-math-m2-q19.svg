@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="380" viewBox="0 0 330 380" font-family="Georgia, serif">
+<rect x="110" y="40" width="150" height="300" fill="none" stroke="#000000" stroke-width="2" />
+<rect x="140" y="70" width="90" height="240" fill="none" stroke="#000000" stroke-width="1.5" />
+<line x1="110" y1="24" x2="260" y2="24" stroke="#000000" stroke-width="1" />
+<line x1="110" y1="18" x2="110" y2="30" stroke="#000000" stroke-width="1" />
+<line x1="260" y1="18" x2="260" y2="30" stroke="#000000" stroke-width="1" />
+<text x="185" y="20" font-size="13" text-anchor="middle" font-weight="normal">x</text>
+<line x1="276" y1="40" x2="276" y2="340" stroke="#000000" stroke-width="1" />
+<line x1="270" y1="40" x2="282" y2="40" stroke="#000000" stroke-width="1" />
+<line x1="270" y1="340" x2="282" y2="340" stroke="#000000" stroke-width="1" />
+<text x="292" y="195" font-size="13" text-anchor="middle" font-weight="normal">2x</text>
+<line x1="118" y1="190" x2="140" y2="190" stroke="#000000" stroke-width="1" />
+<polygon points="118,190 126,187 126,193" fill="#000000" />
+<polygon points="140,190 132,187 132,193" fill="#000000" />
+<text x="129" y="178" font-size="12" text-anchor="middle" font-weight="normal">2</text>
+</svg>

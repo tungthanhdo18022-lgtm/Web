@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" font-family="Arial, Helvetica, sans-serif">
+<text x="210" y="22" font-size="17.8" fill="#222" text-anchor="middle">Example</text>
+<rect x="60" y="35" width="140" height="180" rx="8" fill="none" stroke="#222" stroke-width="1.5"/>
+<rect x="230" y="35" width="140" height="180" rx="8" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="75" y="65" font-size="27.9" fill="#222">4</text>
+<text x="105" y="120" font-size="50.8" fill="#222">♣</text>
+<text x="245" y="65" font-size="27.9" fill="#222">2</text>
+<text x="275" y="120" font-size="50.8" fill="#222">♦</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="319" height="340" viewBox="0 0 319 340">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<line x1="39" y1="39" x2="39" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="39" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">-7</text>
+<line x1="55" y1="39" x2="55" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="55" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">-6</text>
+<line x1="71" y1="39" x2="71" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="71" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">-5</text>
+<line x1="87" y1="39" x2="87" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="87" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">-4</text>
+<line x1="103" y1="39" x2="103" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="103" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">-3</text>
+<line x1="119" y1="39" x2="119" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="119" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">-2</text>
+<line x1="135" y1="39" x2="135" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="135" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">-1</text>
+<line x1="151" y1="39" x2="151" y2="313" stroke="#000" stroke-width="1.5"/>
+<text x="144" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">0</text>
+<line x1="167" y1="39" x2="167" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="167" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">1</text>
+<line x1="183" y1="39" x2="183" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="183" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">2</text>
+<line x1="199" y1="39" x2="199" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="199" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">3</text>
+<line x1="215" y1="39" x2="215" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="215" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">4</text>
+<line x1="231" y1="39" x2="231" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="231" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">5</text>
+<line x1="247" y1="39" x2="247" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="247" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">6</text>
+<line x1="263" y1="39" x2="263" y2="313" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="263" y="330" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">7</text>
+<line x1="39" y1="39.0" x2="263" y2="39.0" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="43.0" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">20</text>
+<line x1="39" y1="52.69999999999999" x2="263" y2="52.69999999999999" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="56.69999999999999" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">19</text>
+<line x1="39" y1="66.4" x2="263" y2="66.4" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="70.4" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">18</text>
+<line x1="39" y1="80.10000000000002" x2="263" y2="80.10000000000002" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="84.10000000000002" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">17</text>
+<line x1="39" y1="93.80000000000001" x2="263" y2="93.80000000000001" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="97.80000000000001" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">16</text>
+<line x1="39" y1="107.5" x2="263" y2="107.5" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="111.5" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">15</text>
+<line x1="39" y1="121.20000000000002" x2="263" y2="121.20000000000002" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="125.20000000000002" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">14</text>
+<line x1="39" y1="134.9" x2="263" y2="134.9" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="138.9" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">13</text>
+<line x1="39" y1="148.60000000000002" x2="263" y2="148.60000000000002" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="152.60000000000002" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">12</text>
+<line x1="39" y1="162.3" x2="263" y2="162.3" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="166.3" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">11</text>
+<line x1="39" y1="176.0" x2="263" y2="176.0" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="180.0" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">10</text>
+<line x1="39" y1="189.7" x2="263" y2="189.7" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="193.7" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">9</text>
+<line x1="39" y1="203.4" x2="263" y2="203.4" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="207.4" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">8</text>
+<line x1="39" y1="217.10000000000002" x2="263" y2="217.10000000000002" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="221.10000000000002" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">7</text>
+<line x1="39" y1="230.8" x2="263" y2="230.8" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="234.8" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">6</text>
+<line x1="39" y1="244.5" x2="263" y2="244.5" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="248.5" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">5</text>
+<line x1="39" y1="258.2" x2="263" y2="258.2" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="262.2" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">4</text>
+<line x1="39" y1="271.9" x2="263" y2="271.9" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="275.9" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">3</text>
+<line x1="39" y1="285.6" x2="263" y2="285.6" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="289.6" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">2</text>
+<line x1="39" y1="299.3" x2="263" y2="299.3" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="32" y="303.3" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<line x1="39" y1="313.0" x2="263" y2="313.0" stroke="#000" stroke-width="1.5"/>
+<text x="22" y="317.0" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">0</text>
+<line x1="151" y1="325" x2="151" y2="25" stroke="#000" stroke-width="1.5"/>
+<polygon points="151,25 155.0,33.0 147.0,33.0" fill="#000"/>
+<line x1="25" y1="313" x2="275" y2="313" stroke="#000" stroke-width="1.5"/>
+<polygon points="275,313 267.0,317.0 267.0,309.0" fill="#000"/>
+<text x="151" y="20" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">y</text>
+<text x="280" y="317" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">x</text>
+<text x="143" y="308" font-family="Liberation Serif, serif" font-size="12" text-anchor="middle" fill="#000">O</text>
+<path d="M40 313 L52 312.0 L54 312.0 L56 312.0 L58 312.0 L60 312.0 L62 312.0 L64 312.0 L66 311.0 L68 311.0 L70 311.0 L72 311.0 L76 310.0 L78 310.0 L82 309.0 L88 308.0 L92 307.0 L94 306.0 L96 306.0 L98 305.0 L100 304.0 L102 304.0 L104 303.0 L106 302.0 L108 301.0 L110 300.0 L112 299.0 L118 295.0 L120 294.0 L122 292.0 L124 290.0 L126 288.0 L128 286.0 L130 283.5 L132 281.0 L134 278.0 L136 275.0 L138 272.0 L140 268.5 L142 265.0 L144 259.0 L146 259.0 L156 226.0 L158 218.0 L160 207.5 L162 198.5 L164 188.0 L166 177.5 L168 165.0 L170 152.0 L172 140 L174 124 L176 104 L178 80 L180 55 L182 39" stroke="#000" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

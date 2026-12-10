@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="520" viewBox="0 0 680 520">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="340" y="32" text-anchor="middle" font-size="17" font-weight="bold" font-family="Georgia, serif" fill="#000">Decrease in Penguin Population</text>
+<text x="340" y="56" text-anchor="middle" font-size="17" font-weight="bold" font-family="Georgia, serif" fill="#000">in Different Colonies over Decades</text>
+<line x1="90" y1="100" x2="90" y2="430" stroke="#000" stroke-width="1.2"/>
+<line x1="90" y1="430" x2="640" y2="430" stroke="#000" stroke-width="1.2"/>
+<line x1="90" y1="430.0" x2="640" y2="430.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="435.0" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">50</text>
+<line x1="90" y1="404.61538461538464" x2="640" y2="404.61538461538464" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="409.61538461538464" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">60</text>
+<line x1="90" y1="379.2307692307692" x2="640" y2="379.2307692307692" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="384.2307692307692" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">70</text>
+<line x1="90" y1="353.8461538461538" x2="640" y2="353.8461538461538" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="358.8461538461538" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">80</text>
+<line x1="90" y1="328.46153846153845" x2="640" y2="328.46153846153845" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="333.46153846153845" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">90</text>
+<line x1="90" y1="303.0769230769231" x2="640" y2="303.0769230769231" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="308.0769230769231" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">100</text>
+<line x1="90" y1="277.6923076923077" x2="640" y2="277.6923076923077" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="282.6923076923077" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">110</text>
+<line x1="90" y1="252.30769230769232" x2="640" y2="252.30769230769232" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="257.3076923076923" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">120</text>
+<line x1="90" y1="226.9230769230769" x2="640" y2="226.9230769230769" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="231.9230769230769" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">130</text>
+<line x1="90" y1="201.53846153846155" x2="470" y2="201.53846153846155" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="206.53846153846155" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">140</text>
+<line x1="90" y1="176.15384615384613" x2="470" y2="176.15384615384613" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="181.15384615384613" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">150</text>
+<line x1="90" y1="150.76923076923077" x2="470" y2="150.76923076923077" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="155.76923076923077" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">160</text>
+<line x1="90" y1="125.38461538461536" x2="640" y2="125.38461538461536" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="130.38461538461536" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">170</text>
+<line x1="90" y1="100.0" x2="640" y2="100.0" stroke="#ccc" stroke-width="0.6"/>
+<text x="82" y="105.0" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">180</text>
+<text x="90.0" y="454" text-anchor="middle" font-size="13" font-family="Georgia, serif" fill="#000">1970</text>
+<text x="200.0" y="454" text-anchor="middle" font-size="13" font-family="Georgia, serif" fill="#000">1980</text>
+<text x="310.0" y="454" text-anchor="middle" font-size="13" font-family="Georgia, serif" fill="#000">1990</text>
+<text x="420.0" y="454" text-anchor="middle" font-size="13" font-family="Georgia, serif" fill="#000">2000</text>
+<text x="530.0" y="454" text-anchor="middle" font-size="13" font-family="Georgia, serif" fill="#000">2010</text>
+<text x="640.0" y="454" text-anchor="middle" font-size="13" font-family="Georgia, serif" fill="#000">2020</text>
+<text x="365" y="478" text-anchor="middle" font-size="14" font-family="Georgia, serif" fill="#000">Decade (Year)</text>
+<text x="24" y="265" text-anchor="middle" font-size="14" transform="rotate(-90 24 265)" font-family="Georgia, serif" fill="#000">Penguin Population (in thousands)</text>
+<polyline points="90,290 200,303 310,341 420,354 530,379 640,389" fill="none" stroke="#000" stroke-width="2.2"/>
+<polyline points="90,176 200,202 310,227 420,273 530,311 640,341" fill="none" stroke="#333" stroke-width="2.2" stroke-dasharray="8 4"/>
+<polyline points="90,202 200,227 310,252 420,303 530,354 640,400" fill="none" stroke="#666" stroke-width="2.2" stroke-dasharray="2 4"/>
+<rect x="470" y="120" width="150" height="94" fill="#fff" stroke="#000" stroke-width="1"/>
+<line x1="480" y1="144" x2="512" y2="144" stroke="#000" stroke-width="2.2"/>
+<text x="520" y="149" font-size="14" font-family="Georgia, serif" fill="#000">Colony A</text>
+<line x1="480" y1="170" x2="512" y2="170" stroke="#333" stroke-width="2.2" stroke-dasharray="8 4"/>
+<text x="520" y="175" font-size="14" font-family="Georgia, serif" fill="#000">Colony B</text>
+<line x1="480" y1="196" x2="512" y2="196" stroke="#666" stroke-width="2.2" stroke-dasharray="2 4"/>
+<text x="520" y="201" font-size="14" font-family="Georgia, serif" fill="#000">Colony C</text>
+</svg>

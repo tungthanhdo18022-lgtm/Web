@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="380" viewBox="0 0 340 380" font-family="Arial, Helvetica, sans-serif">
+<rect width="340" height="380" fill="white"/>
+<polygon points="270,30 270,340 165,185" fill="#c8c8c8" stroke="none"/>
+<line x1="60.0" y1="340.0" x2="270.0" y2="30.0" stroke="#000" stroke-width="1.5" stroke-dasharray="7 5"/>
+<line x1="60.0" y1="-47.5" x2="270.0" y2="417.5" stroke="#000" stroke-width="1.5" stroke-dasharray="7 5"/>
+<line x1="40" y1="107.5" x2="276.0" y2="107.5" stroke="#000" stroke-width="1.5"/><polygon points="274.0,103.5 282.0,107.5 274.0,111.5" fill="#000"/>
+<line x1="112.5" y1="348.0" x2="112.5" y2="22.0" stroke="#000" stroke-width="1.5"/><polygon points="108.5,24.0 112.5,16.0 116.5,24.0" fill="#000"/>
+<text x="290.0" y="112.5" font-size="15" text-anchor="start" fill="#000" font-style="italic">x</text>
+<text x="110.5" y="10.0" font-size="15" text-anchor="middle" fill="#000" font-style="italic">y</text>
+<text x="104.5" y="123.5" font-size="13" text-anchor="end" fill="#000">O</text>
+<text x="165.0" y="125.5" font-size="12" text-anchor="middle" fill="#000">1</text>
+<text x="102.5" y="72.75" font-size="12" text-anchor="end" fill="#000">1</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="378" y="34" text-anchor="middle" font-size="17" font-weight="bold" font-family="Georgia, serif" fill="#000">Number of Books Read and Student Performance</text>
+<text x="22" y="248" text-anchor="middle" font-size="14" transform="rotate(-90 22 248)" font-family="Georgia, serif" fill="#000">Performance Score</text>
+<line x1="95" y1="400.0" x2="660" y2="400.0" stroke="#999" stroke-width="0.8"/>
+<text x="87" y="405.0" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">0</text>
+<line x1="95" y1="332.2" x2="660" y2="332.2" stroke="#999" stroke-width="0.8"/>
+<text x="87" y="337.2" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">20</text>
+<line x1="95" y1="264.4" x2="660" y2="264.4" stroke="#999" stroke-width="0.8"/>
+<text x="87" y="269.4" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">40</text>
+<line x1="95" y1="196.7" x2="660" y2="196.7" stroke="#999" stroke-width="0.8"/>
+<text x="87" y="201.7" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">60</text>
+<line x1="95" y1="128.9" x2="660" y2="128.9" stroke="#999" stroke-width="0.8"/>
+<text x="87" y="133.9" text-anchor="end" font-size="13" font-family="Georgia, serif" fill="#000">80</text>
+<line x1="95" y1="95" x2="95" y2="400" stroke="#000" stroke-width="1.2"/>
+<line x1="95" y1="400" x2="660" y2="400" stroke="#000" stroke-width="1.2"/>
+<rect x="122.5" y="223.8" width="26" height="176.2" fill="#9a9a9a" stroke="#000" stroke-width="0.8"/>
+<rect x="154.5" y="200.1" width="26" height="199.9" fill="#161616" stroke="#000" stroke-width="0.8"/>
+<text x="151.5" y="426" text-anchor="middle" font-size="14" font-family="Georgia, serif" fill="#000">1</text>
+<rect x="235.5" y="196.7" width="26" height="203.3" fill="#9a9a9a" stroke="#000" stroke-width="0.8"/>
+<rect x="267.5" y="162.8" width="26" height="237.2" fill="#161616" stroke="#000" stroke-width="0.8"/>
+<text x="264.5" y="426" text-anchor="middle" font-size="14" font-family="Georgia, serif" fill="#000">2</text>
+<rect x="348.5" y="179.7" width="26" height="220.3" fill="#9a9a9a" stroke="#000" stroke-width="0.8"/>
+<rect x="380.5" y="139.1" width="26" height="260.9" fill="#161616" stroke="#000" stroke-width="0.8"/>
+<text x="377.5" y="426" text-anchor="middle" font-size="14" font-family="Georgia, serif" fill="#000">3</text>
+<rect x="461.5" y="162.8" width="26" height="237.2" fill="#9a9a9a" stroke="#000" stroke-width="0.8"/>
+<rect x="493.5" y="122.1" width="26" height="277.9" fill="#161616" stroke="#000" stroke-width="0.8"/>
+<text x="490.5" y="426" text-anchor="middle" font-size="14" font-family="Georgia, serif" fill="#000">4</text>
+<rect x="574.5" y="156.0" width="26" height="244.0" fill="#9a9a9a" stroke="#000" stroke-width="0.8"/>
+<rect x="606.5" y="111.9" width="26" height="288.1" fill="#161616" stroke="#000" stroke-width="0.8"/>
+<text x="603.5" y="426" text-anchor="middle" font-size="14" font-family="Georgia, serif" fill="#000">5</text>
+<text x="377.5" y="452" text-anchor="middle" font-size="14" font-family="Georgia, serif" fill="#000">Number of Books Read (per month)</text>
+<rect x="250" y="480" width="220" height="60" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="260" y="490" width="24" height="14" fill="#9a9a9a" stroke="#000" stroke-width="0.8"/>
+<text x="292" y="502" font-size="14" font-family="Georgia, serif" fill="#000">Low-income</text>
+<rect x="260" y="516" width="24" height="14" fill="#161616" stroke="#000" stroke-width="0.8"/>
+<text x="292" y="528" font-size="14" font-family="Georgia, serif" fill="#000">High-income</text>
+</svg>

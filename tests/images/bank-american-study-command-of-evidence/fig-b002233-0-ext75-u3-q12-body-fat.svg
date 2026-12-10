@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="430" viewBox="0 0 660 430" font-family="DejaVu Sans, sans-serif">
+<title>Percentage of Body Weight Composed of Fat in Humans</title>
+<rect x="0" y="0" width="660" height="430" fill="#ffffff"/>
+<text x="330" y="26" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">Percentage of Body Weight</text>
+<text x="330" y="46" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">Composed of Fat in Humans</text>
+<text x="16" y="210" font-size="13" text-anchor="middle" fill="#000" transform="rotate(-90 16 210)">Fat percentage of body weight</text>
+<line x1="60" y1="360.0" x2="510" y2="360.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="364.0" font-size="12" text-anchor="end" fill="#000">0</text>
+<line x1="60" y1="310.0" x2="510" y2="310.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="314.0" font-size="12" text-anchor="end" fill="#000">5</text>
+<line x1="60" y1="260.0" x2="510" y2="260.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="264.0" font-size="12" text-anchor="end" fill="#000">10</text>
+<line x1="60" y1="210.0" x2="510" y2="210.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="214.0" font-size="12" text-anchor="end" fill="#000">15</text>
+<line x1="60" y1="160.0" x2="510" y2="160.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="164.0" font-size="12" text-anchor="end" fill="#000">20</text>
+<line x1="60" y1="110.0" x2="510" y2="110.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="114.0" font-size="12" text-anchor="end" fill="#000">25</text>
+<line x1="60" y1="60.0" x2="510" y2="60.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="64.0" font-size="12" text-anchor="end" fill="#000">30</text>
+<rect x="60" y="60" width="450" height="300" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="60.0,210.0 97.5,100.0 135.0,120.0 210.0,150.0 285.0,170.0 360.0,180.0 435.0,185.0 510.0,190.0" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="0"/>
+<polyline points="60.0,210.0 97.5,110.0 135.0,140.0 210.0,170.0 285.0,190.0 360.0,205.0 435.0,215.0 510.0,215.0" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="60.0" y="380" font-size="12" text-anchor="middle" fill="#000">0</text>
+<text x="135.0" y="380" font-size="12" text-anchor="middle" fill="#000">10</text>
+<text x="210.0" y="380" font-size="12" text-anchor="middle" fill="#000">20</text>
+<text x="285.0" y="380" font-size="12" text-anchor="middle" fill="#000">30</text>
+<text x="360.0" y="380" font-size="12" text-anchor="middle" fill="#000">40</text>
+<text x="435.0" y="380" font-size="12" text-anchor="middle" fill="#000">50</text>
+<text x="510.0" y="380" font-size="12" text-anchor="middle" fill="#000">60</text>
+<text x="285" y="418" font-size="13" text-anchor="middle" fill="#000">Age (months)</text>
+<line x1="525" y1="210" x2="565" y2="210" stroke="#000" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="573" y="214" font-size="13" text-anchor="start" fill="#000">male</text>
+<line x1="525" y1="240" x2="565" y2="240" stroke="#000" stroke-width="2"/>
+<text x="573" y="244" font-size="13" text-anchor="start" fill="#000">female</text>
+</svg>

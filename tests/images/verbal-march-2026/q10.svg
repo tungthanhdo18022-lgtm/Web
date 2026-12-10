@@ -1,0 +1,39 @@
+<svg width="460.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460.0 465" font-family="Noto Serif, Source Serif 4, Georgia, Times New Roman, serif">
+<!-- y gridlines 0-90 -->
+<g stroke="#bbb" stroke-width="0.5">
+<line x1="63.9" y1="44.7" x2="434.4" y2="44.7"/><line x1="63.9" y1="70.3" x2="434.4" y2="70.3"/><line x1="63.9" y1="95.8" x2="434.4" y2="95.8"/><line x1="63.9" y1="121.4" x2="434.4" y2="121.4"/><line x1="63.9" y1="146.9" x2="434.4" y2="146.9"/><line x1="63.9" y1="172.5" x2="434.4" y2="172.5"/><line x1="63.9" y1="198.1" x2="434.4" y2="198.1"/><line x1="63.9" y1="223.6" x2="434.4" y2="223.6"/><line x1="63.9" y1="249.2" x2="434.4" y2="249.2"/>
+</g>
+<g stroke="#333" stroke-width="0.8">
+<line x1="63.9" y1="44.7" x2="63.9" y2="274.7"/><line x1="63.9" y1="274.7" x2="434.4" y2="274.7"/>
+</g>
+<g font-size="14" fill="#222" text-anchor="end">
+<text x="57.5" y="277.9">0</text><text x="57.5" y="252.4">10</text><text x="57.5" y="226.8">20</text><text x="57.5" y="201.2">30</text><text x="57.5" y="175.7">40</text><text x="57.5" y="150.1">50</text><text x="57.5" y="124.6">60</text><text x="57.5" y="99">70</text><text x="57.5" y="73.5">80</text><text x="57.5" y="47.9">90</text>
+</g>
+<text x="23" y="159.7" text-anchor="middle" font-size="16" fill="#222" transform="rotate(-90 23 159.7)">Percentage</text>
+<!-- bars: values measured from source gridlines (4 px per unit) -->
+<!-- percentage of forms: self-dealing 9, taxable expenditures 3, undistributed income 88.5 -->
+<g stroke="#333" stroke-width="0.6">
+<rect x="134.2" y="251.7" width="30.7" height="23" fill="#909090"/>
+<rect x="169.9" y="267.1" width="30.7" height="7.7" fill="#555555"/>
+<rect x="205.7" y="48.6" width="30.7" height="226.2" fill="#1a1a1a"/>
+<!-- percentage of penalties: self-dealing 40, taxable expenditures 4, undistributed income 54.5 -->
+<rect x="281.1" y="172.5" width="30.7" height="102.2" fill="#909090"/>
+<rect x="316.9" y="264.5" width="30.7" height="10.2" fill="#555555"/>
+<rect x="352.7" y="135.4" width="30.7" height="139.3" fill="#1a1a1a"/>
+</g>
+<!-- diagonal group labels -->
+<g font-size="14" fill="#222">
+<text x="191.7" y="286.2" text-anchor="end" transform="rotate(-38 191.7 286.2)">percentage of forms</text>
+<text x="338.6" y="286.2" text-anchor="end" transform="rotate(-38 338.6 286.2)">percentage of penalties</text>
+</g>
+<!-- legend -->
+<g font-size="14" fill="#222">
+<rect x="127.8" y="391" width="210.8" height="70" fill="none" stroke="#333" stroke-width="0.6"/>
+<rect x="140.6" y="396.1" width="15.3" height="10.2" fill="#909090" stroke="#333" stroke-width="0.6"/>
+<text x="162.3" y="404.4">self-dealing</text>
+<rect x="140.6" y="416.1" width="15.3" height="10.2" fill="#555555" stroke="#333" stroke-width="0.6"/>
+<text x="162.3" y="424.4">taxable expenditures</text>
+<rect x="140.6" y="436.1" width="15.3" height="10.2" fill="#1a1a1a" stroke="#333" stroke-width="0.6"/>
+<text x="162.3" y="444.4">undistributed income</text>
+</g>
+</svg>

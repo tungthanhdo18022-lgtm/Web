@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="500" viewBox="0 0 700 500" role="img" aria-label="Age-adjusted death rates, by state and the District of Columbia: United States, preliminary 2007">
+<rect width="700" height="500" fill="#ffffff"/>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="1.4"/></pattern><pattern id="hatch2" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#dddddd"/><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="1.2"/></pattern></defs>
+<text x="350.0" y="18.0" font-size="12" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Age-adjusted death rates, by state and the District of Columbia: United</text>
+<text x="350.0" y="32.0" font-size="12" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >States, preliminary 2007</text>
+<rect x="92.0" y="58" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="112.0" y="82.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >AK</text>
+<rect x="565.0" y="58" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="585.0" y="82.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >ME</text>
+<rect x="92.0" y="101" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="112.0" y="125.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >WA</text>
+<rect x="135.0" y="101" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="155.0" y="125.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >MT</text>
+<rect x="178.0" y="101" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="198.0" y="125.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >ND</text>
+<rect x="221.0" y="101" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="241.0" y="125.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >MN</text>
+<rect x="264.0" y="101" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="284.0" y="125.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >WI</text>
+<rect x="307.0" y="101" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="327.0" y="125.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >MI</text>
+<rect x="393.0" y="101" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="413.0" y="125.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >NY</text>
+<rect x="479.0" y="101" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="499.0" y="125.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >VT</text>
+<rect x="522.0" y="101" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="542.0" y="125.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >NH</text>
+<rect x="92.0" y="144" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="112.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >OR</text>
+<rect x="135.0" y="144" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="155.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >ID</text>
+<rect x="178.0" y="144" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="198.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >SD</text>
+<rect x="221.0" y="144" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="241.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >IA</text>
+<rect x="264.0" y="144" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="284.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >IL</text>
+<rect x="307.0" y="144" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="327.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >IN</text>
+<rect x="350.0" y="144" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="370.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >OH</text>
+<rect x="393.0" y="144" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="413.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >PA</text>
+<rect x="436.0" y="144" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="456.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >NJ</text>
+<rect x="479.0" y="144" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="499.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >CT</text>
+<rect x="522.0" y="144" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="542.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >MA</text>
+<rect x="565.0" y="144" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="585.0" y="168.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >RI</text>
+<rect x="92.0" y="187" width="40" height="40" fill="url(#hatch)" stroke="#000" stroke-width="0.8"/>
+<text x="112.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >CA</text>
+<rect x="135.0" y="187" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="155.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >NV</text>
+<rect x="178.0" y="187" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="198.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >WY</text>
+<rect x="221.0" y="187" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="241.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >NE</text>
+<rect x="264.0" y="187" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="284.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >MO</text>
+<rect x="307.0" y="187" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="327.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >KY</text>
+<rect x="350.0" y="187" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="370.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >WV</text>
+<rect x="393.0" y="187" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="413.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >VA</text>
+<rect x="436.0" y="187" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="456.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >MD</text>
+<rect x="479.0" y="187" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="499.0" y="211.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >DE</text>
+<rect x="135.0" y="230" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="155.0" y="254.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >AZ</text>
+<rect x="178.0" y="230" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="198.0" y="254.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >UT</text>
+<rect x="221.0" y="230" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="241.0" y="254.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >CO</text>
+<rect x="264.0" y="230" width="40" height="40" fill="#787878" stroke="#000" stroke-width="0.8"/>
+<text x="284.0" y="254.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >KS</text>
+<rect x="307.0" y="230" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="327.0" y="254.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >AR</text>
+<rect x="350.0" y="230" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="370.0" y="254.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >TN</text>
+<rect x="393.0" y="230" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="413.0" y="254.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >NC</text>
+<rect x="436.0" y="230" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="456.0" y="254.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >SC</text>
+<rect x="178.0" y="273" width="40" height="40" fill="#b5b5b5" stroke="#000" stroke-width="0.8"/>
+<text x="198.0" y="297.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >NM</text>
+<rect x="221.0" y="273" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="241.0" y="297.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >OK</text>
+<rect x="264.0" y="273" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="284.0" y="297.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >LA</text>
+<rect x="307.0" y="273" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="327.0" y="297.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >MS</text>
+<rect x="350.0" y="273" width="40" height="40" fill="#2b2b2b" stroke="#000" stroke-width="0.8"/>
+<text x="370.0" y="297.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >AL</text>
+<rect x="393.0" y="273" width="40" height="40" fill="url(#hatch)" stroke="#000" stroke-width="0.8"/>
+<text x="413.0" y="297.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >GA</text>
+<rect x="135.0" y="316" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="155.0" y="340.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >HI</text>
+<rect x="221.0" y="316" width="40" height="40" fill="url(#hatch)" stroke="#000" stroke-width="0.8"/>
+<text x="241.0" y="340.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >TX</text>
+<rect x="436.0" y="316" width="40" height="40" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<text x="456.0" y="340.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >FL</text>
+<rect x="92.0" y="364" width="16" height="10" fill="#e8e8e8" stroke="#000" stroke-width="0.7"/>
+<text x="113.0" y="373.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >607.7-719.3 per 100,000</text>
+<rect x="92.0" y="381" width="16" height="10" fill="#b5b5b5" stroke="#000" stroke-width="0.7"/>
+<text x="113.0" y="390.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >722.8-770.6 per 100,000</text>
+<rect x="92.0" y="398" width="16" height="10" fill="#787878" stroke="#000" stroke-width="0.7"/>
+<text x="113.0" y="407.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >772.9-830.8 per 100,000</text>
+<rect x="92.0" y="415" width="16" height="10" fill="#2b2b2b" stroke="#000" stroke-width="0.7"/>
+<text x="113.0" y="424.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >834.3-951.7 per 100,000</text>
+<rect x="92.0" y="432" width="16" height="10" fill="url(#hatch)" stroke="#000" stroke-width="0.7"/>
+<text x="113.0" y="441.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Did not meet completeness-of-reporting criterion</text>
+<text x="92.0" y="466.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Tile map: each square is one state, placed in its approximate geographic position. Some small-state</text>
+<text x="92.0" y="480.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >assignments are approximate.</text>
+</svg>

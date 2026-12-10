@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="385" viewBox="0 0 520 385" font-family="Arial, Helvetica, sans-serif">
+<rect id="bg" width="100%" height="100%" fill="white"/>
+<text x="260" y="22" font-size="27.5" text-anchor="middle" fill="#000">Stopping Distances</text>
+<line x1="60.0" y1="35.0" x2="60.0" y2="315.0" stroke="#888" stroke-width="0.7"/>
+<line x1="132.5" y1="35.0" x2="132.5" y2="315.0" stroke="#888" stroke-width="0.7"/>
+<line x1="205.0" y1="35.0" x2="205.0" y2="315.0" stroke="#888" stroke-width="0.7"/>
+<line x1="277.5" y1="35.0" x2="277.5" y2="315.0" stroke="#888" stroke-width="0.7"/>
+<line x1="350.0" y1="35.0" x2="350.0" y2="315.0" stroke="#888" stroke-width="0.7"/>
+<line x1="422.5" y1="35.0" x2="422.5" y2="315.0" stroke="#888" stroke-width="0.7"/>
+<line x1="495.0" y1="35.0" x2="495.0" y2="315.0" stroke="#888" stroke-width="0.7"/>
+<line x1="60.0" y1="315.0" x2="495.0" y2="315.0" stroke="#888" stroke-width="0.7"/>
+<line x1="60.0" y1="275.0" x2="495.0" y2="275.0" stroke="#888" stroke-width="0.7"/>
+<line x1="60.0" y1="235.0" x2="495.0" y2="235.0" stroke="#888" stroke-width="0.7"/>
+<line x1="60.0" y1="195.0" x2="495.0" y2="195.0" stroke="#888" stroke-width="0.7"/>
+<line x1="60.0" y1="155.0" x2="495.0" y2="155.0" stroke="#888" stroke-width="0.7"/>
+<line x1="60.0" y1="115.0" x2="495.0" y2="115.0" stroke="#888" stroke-width="0.7"/>
+<line x1="60.0" y1="75.0" x2="495.0" y2="75.0" stroke="#888" stroke-width="0.7"/>
+<line x1="60.0" y1="35.0" x2="495.0" y2="35.0" stroke="#888" stroke-width="0.7"/>
+<line x1="60.0" y1="315.0" x2="495.0" y2="315.0" stroke="#000" stroke-width="1.5"/>
+<line x1="60.0" y1="315.0" x2="60.0" y2="35.0" stroke="#000" stroke-width="1.5"/>
+<text x="60.0" y="335.0" font-size="22.0" text-anchor="middle" fill="#000">0</text>
+<text x="132.5" y="335.0" font-size="22.0" text-anchor="middle" fill="#000">20</text>
+<text x="205.0" y="335.0" font-size="22.0" text-anchor="middle" fill="#000">40</text>
+<text x="277.5" y="335.0" font-size="22.0" text-anchor="middle" fill="#000">60</text>
+<text x="350.0" y="335.0" font-size="22.0" text-anchor="middle" fill="#000">80</text>
+<text x="422.5" y="335.0" font-size="22.0" text-anchor="middle" fill="#000">100</text>
+<text x="495.0" y="335.0" font-size="22.0" text-anchor="middle" fill="#000">120</text>
+<text x="52.0" y="319.0" font-size="22.0" text-anchor="end" fill="#000">0</text>
+<text x="52.0" y="279.0" font-size="22.0" text-anchor="end" fill="#000">20</text>
+<text x="52.0" y="239.0" font-size="22.0" text-anchor="end" fill="#000">40</text>
+<text x="52.0" y="199.0" font-size="22.0" text-anchor="end" fill="#000">60</text>
+<text x="52.0" y="159.0" font-size="22.0" text-anchor="end" fill="#000">80</text>
+<text x="52.0" y="119.0" font-size="22.0" text-anchor="end" fill="#000">100</text>
+<text x="52.0" y="79.0" font-size="22.0" text-anchor="end" fill="#000">120</text>
+<text x="52.0" y="39.0" font-size="22.0" text-anchor="end" fill="#000">140</text>
+<text x="280" y="378" font-size="25.6" text-anchor="middle" fill="#000">Vehicle speed (km/hr)</text>
+<text x="18" y="190" font-size="25.6" text-anchor="middle" fill="#000" transform="rotate(-90 18 190)">Stopping distance (m)</text>
+<path d="M 168.75,287.0 C 174.8,284.0 194.1,274.3 205.0,269.0 C 215.9,263.7 224.9,260.3 234.0,255.0 C 243.1,249.7 250.9,243.3 259.375,237.0 C 267.8,230.7 275.7,224.7 284.75,217.0 C 293.8,209.3 304.7,200.3 313.75,191.0 C 322.8,181.7 330.1,172.0 339.125,161.0 C 348.2,150.0 360.3,136.0 368.125,125.0 C 376.0,114.0 379.0,105.7 386.25,95.0 C 393.5,84.3 407.4,66.7 411.625,61.0" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="168.75" cy="287.0" r="3.2" fill="#000"/>
+<circle cx="205.0" cy="269.0" r="3.2" fill="#000"/>
+<circle cx="234.0" cy="255.0" r="3.2" fill="#000"/>
+<circle cx="259.375" cy="237.0" r="3.2" fill="#000"/>
+<circle cx="284.75" cy="217.0" r="3.2" fill="#000"/>
+<circle cx="313.75" cy="191.0" r="3.2" fill="#000"/>
+<circle cx="339.125" cy="161.0" r="3.2" fill="#000"/>
+<circle cx="368.125" cy="125.0" r="3.2" fill="#000"/>
+<circle cx="386.25" cy="95.0" r="3.2" fill="#000"/>
+<circle cx="411.625" cy="61.0" r="3.2" fill="#000"/>
+</svg>

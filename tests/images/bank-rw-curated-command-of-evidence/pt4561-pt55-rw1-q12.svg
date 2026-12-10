@@ -1,0 +1,31 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 420' width='660' height='420'>
+<rect width='660' height='420' fill='white'/>
+<text x='330.0' y='24' font-size='16' font-weight='bold' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Estimated Temperatures to which Evron Quarry Artifacts Were Exposed</text>
+<line x1='58' y1='342.0' x2='644' y2='342.0' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='346.0' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>0</text>
+<line x1='58' y1='299.42857142857144' x2='644' y2='299.42857142857144' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='303.42857142857144' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>100</text>
+<line x1='58' y1='256.8571428571429' x2='644' y2='256.8571428571429' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='260.8571428571429' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>200</text>
+<line x1='58' y1='214.28571428571428' x2='644' y2='214.28571428571428' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='218.28571428571428' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>300</text>
+<line x1='58' y1='171.71428571428572' x2='644' y2='171.71428571428572' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='175.71428571428572' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>400</text>
+<line x1='58' y1='129.14285714285714' x2='644' y2='129.14285714285714' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='133.14285714285714' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>500</text>
+<line x1='58' y1='86.57142857142858' x2='644' y2='86.57142857142858' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='90.57142857142858' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>600</text>
+<line x1='58' y1='44.0' x2='644' y2='44.0' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='48.0' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>700</text>
+<line x1='58' y1='44' x2='58' y2='342' stroke='#111' stroke-width='1.4'/>
+<line x1='58' y1='342' x2='644' y2='342' stroke='#111' stroke-width='1.4'/>
+<text x='16' y='193.0' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111' transform='rotate(-90 16 193.0)'>Temperature (°C)</text>
+<rect x='118.2' y='107.9' width='26' height='234.1' fill='#444' stroke='#111' stroke-width='0.6'/>
+<text x='131.25' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>L5_239</text>
+<rect x='264.8' y='278.1' width='26' height='63.9' fill='#444' stroke='#111' stroke-width='0.6'/>
+<text x='277.75' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>K5_106</text>
+<rect x='411.2' y='65.3' width='26' height='276.7' fill='#444' stroke='#111' stroke-width='0.6'/>
+<text x='424.25' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>K3_18</text>
+<rect x='557.8' y='261.1' width='26' height='80.9' fill='#444' stroke='#111' stroke-width='0.6'/>
+<text x='570.75' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>K3_9</text>
+</svg>

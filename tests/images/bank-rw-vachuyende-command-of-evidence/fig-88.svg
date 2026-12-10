@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" font-family="Liberation Serif, serif">
+<rect x="0" y="0" width="520" height="360" fill="white"/>
+<text x="260.0" y="20" text-anchor="middle" font-size="14" font-weight="bold">Days per Winter That Lakes Have Surface Ice</text>
+<line x1="58" y1="290.0" x2="506" y2="290.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="294.0" text-anchor="end" font-size="12">0</text>
+<line x1="58" y1="226.5" x2="506" y2="226.5" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="230.5" text-anchor="end" font-size="12">50</text>
+<line x1="58" y1="163.0" x2="506" y2="163.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="167.0" text-anchor="end" font-size="12">100</text>
+<line x1="58" y1="99.5" x2="506" y2="99.5" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="103.5" text-anchor="end" font-size="12">150</text>
+<line x1="58" y1="36.0" x2="506" y2="36.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="40.0" text-anchor="end" font-size="12">200</text>
+<line x1="58" y1="36" x2="58" y2="290" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="58" y1="290" x2="506" y2="290" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="16" y="163.0" text-anchor="middle" font-size="12" transform="rotate(-90 16 163.0)">Days</text>
+<text x="95.3" y="308" text-anchor="middle" font-size="12">1980-81</text>
+<text x="170.0" y="308" text-anchor="middle" font-size="12">1985-86</text>
+<text x="244.7" y="308" text-anchor="middle" font-size="12">1990-91</text>
+<text x="319.3" y="308" text-anchor="middle" font-size="12">1995-96</text>
+<text x="394.0" y="308" text-anchor="middle" font-size="12">2000-01</text>
+<text x="468.7" y="308" text-anchor="middle" font-size="12">2005-06</text>
+<polyline points="95.3,163.0 170.0,116.0 244.7,140.1 319.3,124.9 394.0,108.4 468.7,140.1" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="95.3" cy="163.0" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="170.0" cy="116.0" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="244.7" cy="140.1" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="319.3" cy="124.9" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="394.0" cy="108.4" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="468.7" cy="140.1" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<polyline points="95.3,178.2 170.0,150.3 244.7,180.8 319.3,160.5 394.0,160.5 468.7,178.2" fill="none" stroke="#555555" stroke-width="2" stroke-dasharray="6 3"/>
+<circle cx="95.3" cy="178.2" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<circle cx="170.0" cy="150.3" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<circle cx="244.7" cy="180.8" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<circle cx="319.3" cy="160.5" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<circle cx="394.0" cy="160.5" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<circle cx="468.7" cy="178.2" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<polyline points="95.3,67.8 170.0,83.0 244.7,74.1 319.3,67.8 394.0,137.6 468.7,116.0" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="2 2"/>
+<circle cx="95.3" cy="67.8" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<circle cx="170.0" cy="83.0" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<circle cx="244.7" cy="74.1" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<circle cx="319.3" cy="67.8" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<circle cx="394.0" cy="137.6" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<circle cx="468.7" cy="116.0" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<line x1="101" y1="330" x2="115" y2="330" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="108" cy="330" r="3" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="119" y="334" font-size="12">Spirit Lake</text>
+<line x1="200" y1="330" x2="214" y2="330" stroke="#555555" stroke-width="2" stroke-dasharray="6 3"/>
+<circle cx="207" cy="330" r="3" fill="white" stroke="#555555" stroke-width="1.5"/>
+<text x="218" y="334" font-size="12">Lake Monona</text>
+<line x1="299" y1="330" x2="313" y2="330" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="2 2"/>
+<circle cx="306" cy="330" r="3" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="317" y="334" font-size="12">Lake Kallavesi</text>
+</svg>

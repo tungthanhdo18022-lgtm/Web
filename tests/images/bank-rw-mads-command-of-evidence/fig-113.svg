@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="276" viewBox="0 0 420 276" font-family="Liberation Serif, serif">
+<text x="210" y="16" text-anchor="middle" font-size="13" font-weight="bold">Average number of TVs tuning to news programming</text>
+<text x="210" y="30" text-anchor="middle" font-size="13" font-weight="bold">during the prime news time slot for CNN, Fox News</text>
+<text x="210" y="44" text-anchor="middle" font-size="13" font-weight="bold">and MSNBC</text>
+<line x1="58" y1="220.0" x2="408" y2="220.0" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="224.0" text-anchor="end" font-size="11">0</text>
+<line x1="58" y1="180.1" x2="408" y2="180.1" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="184.1" text-anchor="end" font-size="11">1</text>
+<line x1="58" y1="140.1" x2="408" y2="140.1" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="144.1" text-anchor="end" font-size="11">2</text>
+<line x1="58" y1="100.2" x2="408" y2="100.2" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="104.2" text-anchor="end" font-size="11">3</text>
+<line x1="58" y1="60.2" x2="408" y2="60.2" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="64.2" text-anchor="end" font-size="11">4</text>
+<line x1="58" y1="50" x2="58" y2="220" stroke="#000" stroke-width="1"/>
+<line x1="58" y1="220" x2="408" y2="220" stroke="#000" stroke-width="1"/>
+<text x="58.0" y="234" text-anchor="middle" font-size="11">2016</text>
+<text x="116.3" y="234" text-anchor="middle" font-size="11">2017</text>
+<text x="174.7" y="234" text-anchor="middle" font-size="11">2018</text>
+<text x="233.0" y="234" text-anchor="middle" font-size="11">2019</text>
+<text x="291.3" y="234" text-anchor="middle" font-size="11">2020</text>
+<text x="349.7" y="234" text-anchor="middle" font-size="11">2021</text>
+<text x="408.0" y="234" text-anchor="middle" font-size="11">2022</text>
+<polyline points="58.0,166.1 116.3,180.1 174.7,180.1 233.0,178.1 291.3,148.1 349.7,176.1 408.0,186.0" fill="none" stroke="#1f1f1f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="58.0" cy="166.1" r="3.5" fill="#1f1f1f"/>
+<circle cx="116.3" cy="180.1" r="3.5" fill="#1f1f1f"/>
+<circle cx="174.7" cy="180.1" r="3.5" fill="#1f1f1f"/>
+<circle cx="233.0" cy="178.1" r="3.5" fill="#1f1f1f"/>
+<circle cx="291.3" cy="148.1" r="3.5" fill="#1f1f1f"/>
+<circle cx="349.7" cy="176.1" r="3.5" fill="#1f1f1f"/>
+<circle cx="408.0" cy="186.0" r="3.5" fill="#1f1f1f"/>
+<polyline points="58.0,144.1 116.3,162.1 174.7,156.1 233.0,142.1 291.3,98.2 349.7,142.1 408.0,134.1" fill="none" stroke="#5f5f5f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 3"/>
+<rect x="54.5" y="140.6" width="7" height="7" fill="#5f5f5f"/>
+<rect x="112.8" y="158.6" width="7" height="7" fill="#5f5f5f"/>
+<rect x="171.2" y="152.6" width="7" height="7" fill="#5f5f5f"/>
+<rect x="229.5" y="138.6" width="7" height="7" fill="#5f5f5f"/>
+<rect x="287.8" y="94.7" width="7" height="7" fill="#5f5f5f"/>
+<rect x="346.2" y="138.6" width="7" height="7" fill="#5f5f5f"/>
+<rect x="404.5" y="130.6" width="7" height="7" fill="#5f5f5f"/>
+<polyline points="58.0,180.1 116.3,178.1 174.7,170.1 233.0,170.1 291.3,156.1 349.7,184.0 408.0,186.0" fill="none" stroke="#8c8c8c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 2"/>
+<polygon points="58.0,176.1 54.0,183.1 62.0,183.1" fill="#8c8c8c"/>
+<polygon points="116.3,174.1 112.3,181.1 120.3,181.1" fill="#8c8c8c"/>
+<polygon points="174.7,166.1 170.7,173.1 178.7,173.1" fill="#8c8c8c"/>
+<polygon points="233.0,166.1 229.0,173.1 237.0,173.1" fill="#8c8c8c"/>
+<polygon points="291.3,152.1 287.3,159.1 295.3,159.1" fill="#8c8c8c"/>
+<polygon points="349.7,180.0 345.7,187.0 353.7,187.0" fill="#8c8c8c"/>
+<polygon points="408.0,182.0 404.0,189.0 412.0,189.0" fill="#8c8c8c"/>
+<rect x="58" y="241" width="12" height="12" fill="#1f1f1f"/>
+<text x="74" y="252" font-size="11">CNN</text>
+<rect x="110.6" y="241" width="12" height="12" fill="#5f5f5f"/>
+<text x="126.6" y="252" font-size="11">Fox News</text>
+<rect x="194.2" y="241" width="12" height="12" fill="#8c8c8c"/>
+<text x="210.2" y="252" font-size="11">MSNBC</text>
+<text x="210" y="272" text-anchor="middle" font-size="11" font-style="italic" fill="#555">Values are approximate; read from marker centres.</text>
+</svg>

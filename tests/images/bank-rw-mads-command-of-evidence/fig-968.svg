@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="258" viewBox="0 0 420 258" font-family="Liberation Serif, serif">
+<text x="210" y="16" text-anchor="middle" font-size="13" font-weight="bold">Results of Treatment to Control Browning of Empire</text>
+<text x="210" y="30" text-anchor="middle" font-size="13" font-weight="bold">Apples</text>
+<line x1="58" y1="206.0" x2="408" y2="206.0" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="210.0" text-anchor="end" font-size="11">0</text>
+<line x1="58" y1="152.7" x2="408" y2="152.7" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="156.7" text-anchor="end" font-size="11">20</text>
+<line x1="58" y1="99.5" x2="408" y2="99.5" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="103.5" text-anchor="end" font-size="11">40</text>
+<line x1="58" y1="46.2" x2="408" y2="46.2" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="50.2" text-anchor="end" font-size="11">60</text>
+<line x1="58" y1="36" x2="58" y2="206" stroke="#000" stroke-width="1"/>
+<line x1="58" y1="206" x2="408" y2="206" stroke="#000" stroke-width="1"/>
+<text x="14" y="121" text-anchor="middle" font-size="11" transform="rotate(-90 14 121)">Percentage of flesh browning</text>
+<text x="145.5" y="220" text-anchor="middle" font-size="11">apples placed immediately</text>
+<text x="145.5" y="232" text-anchor="middle" font-size="11">in controlled atmosphere</text>
+<text x="320.5" y="220" text-anchor="middle" font-size="11">apples placed in controlled atmosphere</text>
+<text x="320.5" y="232" text-anchor="middle" font-size="11">after three weeks in open air</text>
+<rect x="75.5" y="72.8" width="69.0" height="133.2" fill="#1f1f1f"/>
+<text x="110.5" y="68.8" text-anchor="middle" font-size="11">50</text>
+<rect x="145.5" y="80.8" width="69.0" height="125.2" fill="#5f5f5f"/>
+<text x="180.5" y="76.8" text-anchor="middle" font-size="11">47</text>
+<rect x="250.5" y="184.7" width="69.0" height="21.3" fill="#1f1f1f"/>
+<text x="285.5" y="180.7" text-anchor="middle" font-size="11">8</text>
+<rect x="320.5" y="67.5" width="69.0" height="138.5" fill="#5f5f5f"/>
+<text x="355.5" y="63.5" text-anchor="middle" font-size="11">52</text>
+<rect x="58" y="239" width="12" height="12" fill="#1f1f1f"/>
+<text x="74" y="250" font-size="11">untreated</text>
+<rect x="147.8" y="239" width="12" height="12" fill="#5f5f5f"/>
+<text x="163.8" y="250" font-size="11">1-MCP</text>
+</svg>

@@ -1,0 +1,296 @@
+SATLibrary.register({
+  id: 'bank-math-mads-circles',
+  source: String.raw`---
+title: Circles — MADS Math
+section: topic
+subject: math
+category: Circles
+description: Question bank — MADS Math: 20 Circles questions from SAT-MADS-Math-21-subtype.pdf (curated collection).
+---
+
+## Math
+
+1.
+
+A circle in the $xy$-plane has equation $(x + 3)^2 + (y − 1)^2 = 25$. Which of the following points does NOT lie in the interior of the circle?
+A. (−7, 3)
+B. (−3, 1)
+C. (0, 0)
+D. (3, 2)
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+2.
+
+![Circle figure|260](tests/images/bank-math-mads-circles/fig-1.svg)
+
+The circle below has center $O$, the length of arc ADC is $5π$, and $x = 100$. What is the length of arc ABC?
+A. $9π$
+B. $13π$
+C. $18π$
+D. $(13/12)π$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+3.
+
+![Circle figure|260](tests/images/bank-math-mads-circles/fig-3.svg)
+
+In the figure below, $O$ is the center of the circle with radius 1, and line $CD$ is tangent to the circle at $A$. If the measure of $\angle AOC$ is $30°$ and the length of $\overline{CD}$ is 3, what is the length of $\overline{BD}$?
+A. 2.62
+B. 2.93
+C. 3.14
+D. 3.42
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Hard
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+4.
+
+In the coordinate plane, the circle whose equation is $(x + 10)^2 + (y + 2)^2 = 36$ is to be translated 3 units to the right, 2 units down and scale factor is $√2$. What is the equation of the translated circle?
+A. $(x + 7)^2 + (y + 4)^2 = 72$
+B. $(x + 13)^2 + (y + 4)^2 = 72$
+C. $(x − 7)^2 + (y − 4)^2 = 36√2$
+D. $(x − 7)^2 + (y + 4)^2 = 36√2$
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+5.
+
+![Circle figure|260](tests/images/bank-math-mads-circles/fig-4.svg)
+
+In the figure shown, $O$ is the center of the circle with radius 8 and $A$, $B$, and $C$ are points on the circle. If area of $AOB$ is $12.8π$, what is the measure of $\angle ACB$?
+A. 32°
+B. 36°
+C. 40°
+D. 72°
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+6.
+
+A circle in the $xy$-plane with center (1, −3) passes through point (7, 5). Which of the following is the equation of the circle?
+A. $(x − 7)^2 + (y − 5)^2 = 28$
+B. $(x + 7)^2 + (y + 5)^2 = 28$
+C. $(x − 1)^2 + (y + 3)^2 = 100$
+D. $(x + 1)^2 + (y − 3)^2 = 100$
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+7.
+
+$x^2 + 2x + y^2 − 6y = 6$
+The graph of the equation above on the $xy$-plane is a circle. What is the perimeter of the circle?
+A. $2π$
+B. $4π$
+C. $2√10π$
+D. $8π$
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+8.
+
+In the $xy$-plane, a circle has equation $x^2 + y^2 + 20x + 20y + 100 = 0$, is tangent to the $x$-axis at $R$ and the $y$-axis at $P$, and line $l$ passes through the points of tangency. If the area of the circle is $100\pi$, what is the equation of line $l$?
+A. $y = −x + 10$
+B. $y = −x − 10$
+C. $y = x + 10$
+D. $y = x − 10$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Hard
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+9.
+
+![Circles figure|260](tests/images/bank-math-mads-circles/fig-5.svg)
+
+In the figure below, the circles are tangent to each other and their radii are in a ratio of 1:2. If the sum of their areas is $180\pi$, what is the length of $AB$?
+A. $2\sqrt{15}$
+B. $12\sqrt{15}$
+C. 18
+D. 36
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Hard
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+10.
+
+A circle in the $xy$-plane has its center at ($−7, 3$) and has a radius of 9. An equation of this circle is $x^2 + y^2 + ax + by + c = 0$, where $a$, $b$, and $c$ are constants. What is the total value of $a$, $b$, $c$?
+A. −23
+B. −31
+C. −43
+D. −15
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+11.
+
+$(x − 3)^2 + (y + 1)^2 = 100$
+$y = 3 − 2k$
+What is the value of $k$ so the system has NO solution?
+A. −3
+B. 0
+C. 6
+D. 8
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+12.
+
+In the $xy$-plane, the point (6, 3) is the center of circle I. The line segment with endpoints $(x, 5)$ and $(9, y)$ and cross center I. What is the value of $x + y$?
+A. 4
+B. 9
+C. 14
+D. 18
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+13.
+
+$x^2 + 20x + y^2 + 16y = −20$
+The equation above defines a circle in the $xy$-plane. What is the radius of the circle?
+A. 6
+B. 12
+C. 13
+D. 26
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+14.
+
+A square is inscribed in a circle with a radius of $9\sqrt{2}$ inches. What is the perimeter of the square, in inches?
+Answer: 72
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+15.
+
+$(x + a)^2 + (y + b)^2 = 100$
+The given equation is a circle. If the given equation is tangent to both axes, what is the minimum value of $(a + b)$?
+Answer: -20
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+16.
+
+Which of the following is the equation of a circle in the $xy$-plane that has center $(4, 2)$ and a diameter with an endpoint at $(1, 4)$?
+A. $(x − 4)^2 + (y − 2)^2 = 13$
+B. $(x − 4)^2 + (y − 2)^2 = \sqrt{13}$
+C. $(x + 4)^2 + (y + 2)^2 = 13$
+D. $(x + 4)^2 + (y + 2)^2 = \sqrt{13}$
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+17.
+
+A circle has diameters $AC$ and $BD$. The circumference of the circle is $84\pi$, and the length of arc $DA$ is 2 times the length of arc $AB$. What is the length of arc $BC$?
+A. $2\pi$
+B. $14\pi$
+C. $21\pi$
+D. $28\pi$
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+18.
+
+A circle in the $xy$-plane has its center at $(−2, −4)$. Line $k$ is tangent to this circle at the point $(−5, −5)$. What is the slope of line $k$?
+A. −3
+B. −1/3
+C. 1/3
+D. 3
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Hard
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+19.
+
+$x^2 − 6x + y^2 − 12y − 36 = 0$
+In the $xy$-plane, the graph of the given equation is a circle. If this circle is inscribed in a square, what is the perimeter of the square?
+A. 24
+B. 36
+C. 72
+D. 144
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+20.
+
+![Circle figure|260](tests/images/bank-math-mads-circles/fig-6.svg)
+
+The diagram shows a cross-section of the Earth. Two cities, $X$ and $Y$, lie on the same longitude. Given that the radius of the Earth is 6371 km, calculate the distance, $XY$, between the two cities. Give your answer correct to one decimal place.
+Answer: 13343.4
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+`});

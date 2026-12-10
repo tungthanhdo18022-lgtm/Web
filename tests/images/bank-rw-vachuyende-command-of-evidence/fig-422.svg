@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" font-family="Liberation Serif, serif">
+<rect x="0" y="0" width="520" height="360" fill="white"/>
+<text x="260.0" y="20" text-anchor="middle" font-size="14" font-weight="bold">Correlation between Model-Predicted and</text>
+<text x="260.0" y="38" text-anchor="middle" font-size="14" font-weight="bold">Participant-Reported Enjoyment Ratings, by Painting Style</text>
+<line x1="58" y1="290.0" x2="506" y2="290.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="294.0" text-anchor="end" font-size="12">0</text>
+<line x1="58" y1="211.3" x2="506" y2="211.3" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="215.3" text-anchor="end" font-size="12">0.2</text>
+<line x1="58" y1="132.7" x2="506" y2="132.7" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="136.7" text-anchor="end" font-size="12">0.4</text>
+<line x1="58" y1="54.0" x2="506" y2="54.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="58.0" text-anchor="end" font-size="12">0.6</text>
+<line x1="58" y1="54" x2="58" y2="290" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="58" y1="290" x2="506" y2="290" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="16" y="172.0" text-anchor="middle" font-size="12" transform="rotate(-90 16 172.0)">Correlation</text>
+<text x="170.0" y="308" text-anchor="middle" font-size="12">Impressionist</text>
+<text x="394.0" y="308" text-anchor="middle" font-size="12">Color field</text>
+<rect x="128.0" y="199.5" width="27.0" height="90.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="156.0" y="61.9" width="27.0" height="228.1" fill="#4d4d4d" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="184.0" y="183.8" width="27.0" height="106.2" fill="#808080" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="352.0" y="203.5" width="27.0" height="86.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="380.0" y="234.9" width="27.0" height="55.1" fill="#4d4d4d" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="408.0" y="223.1" width="27.0" height="66.9" fill="#808080" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="206" y="325" width="14" height="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.5"/>
+<text x="224" y="334" font-size="12">P5</text>
+<rect x="242" y="325" width="14" height="10" fill="#4d4d4d" stroke="#1a1a1a" stroke-width="0.5"/>
+<text x="260" y="334" font-size="12">P1</text>
+<rect x="278" y="325" width="14" height="10" fill="#808080" stroke="#1a1a1a" stroke-width="0.5"/>
+<text x="296" y="334" font-size="12">P4</text>
+</svg>

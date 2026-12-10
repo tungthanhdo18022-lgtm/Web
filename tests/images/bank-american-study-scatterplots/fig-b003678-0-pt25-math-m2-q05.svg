@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="450" viewBox="0 -50 480 450">
+<rect id="bg" width="100%" height="100%" fill="white"/>
+<line x1="70" y1="330" x2="70" y2="-12" stroke="#bbb" stroke-width="1"/>
+<line x1="108" y1="330" x2="108" y2="-12" stroke="#bbb" stroke-width="1"/>
+<line x1="146" y1="330" x2="146" y2="-12" stroke="#bbb" stroke-width="1"/>
+<line x1="184" y1="330" x2="184" y2="-12" stroke="#bbb" stroke-width="1"/>
+<line x1="222" y1="330" x2="222" y2="-12" stroke="#bbb" stroke-width="1"/>
+<line x1="260" y1="330" x2="260" y2="-12" stroke="#bbb" stroke-width="1"/>
+<line x1="298" y1="330" x2="298" y2="-12" stroke="#bbb" stroke-width="1"/>
+<line x1="336" y1="330" x2="336" y2="-12" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="330" x2="336" y2="330" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="292" x2="336" y2="292" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="254" x2="336" y2="254" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="216" x2="336" y2="216" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="178" x2="336" y2="178" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="140" x2="336" y2="140" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="102" x2="336" y2="102" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="64" x2="336" y2="64" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="26" x2="336" y2="26" stroke="#bbb" stroke-width="1"/>
+<line x1="70" y1="-12" x2="336" y2="-12" stroke="#bbb" stroke-width="1"/>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#222"/></marker></defs><line x1="70" y1="330" x2="350" y2="330" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#222"/></marker></defs><line x1="70" y1="344" x2="70" y2="-26" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="364" y="335" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" font-style="italic">x</text>
+<text x="66" y="-34" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" font-style="italic">y</text>
+
+<text x="108" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">1</text>
+<text x="146" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">2</text>
+<text x="184" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">3</text>
+<text x="222" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">4</text>
+<text x="260" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">5</text>
+<text x="298" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">6</text>
+<text x="336" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">7</text>
+<text x="58" y="334" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">0</text>
+<text x="58" y="296" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">1</text>
+<text x="58" y="258" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">2</text>
+<text x="58" y="220" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">3</text>
+<text x="58" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">4</text>
+<text x="58" y="144" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">5</text>
+<text x="58" y="106" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">6</text>
+<text x="58" y="68" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">7</text>
+<text x="58" y="30" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">8</text>
+<text x="58" y="-8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal">9</text>
+<circle cx="70" cy="292" r="4.5" fill="#222"/>
+<circle cx="108" cy="216" r="4.5" fill="#222"/>
+<circle cx="146" cy="216" r="4.5" fill="#222"/>
+<circle cx="184" cy="254" r="4.5" fill="#222"/>
+<circle cx="222" cy="178" r="4.5" fill="#222"/>
+<circle cx="260" cy="178" r="4.5" fill="#222"/>
+<circle cx="298" cy="102" r="4.5" fill="#222"/>
+<circle cx="336" cy="26" r="4.5" fill="#222"/>
+<line x1="70" y1="292" x2="336" y2="64" stroke="#222" stroke-width="2.5"/>
+<text x="70" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#ffffff" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round" data-halo="1">0</text><text x="70" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal">0</text></svg>

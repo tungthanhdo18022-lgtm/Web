@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400" font-family="DejaVu Sans, sans-serif">
+<title>Organic Yield as a Percentage of Conventional Yield</title>
+<rect x="0" y="0" width="680" height="400" fill="#ffffff"/>
+<text x="340" y="26" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">Organic Yield as a Percentage of</text>
+<text x="340" y="46" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">Conventional Yield, by Crop Type</text>
+<line x1="397.5" y1="60" x2="397.5" y2="290" stroke="#000" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text x="60.0" y="310" font-size="12" text-anchor="middle" fill="#000">40%</text>
+<line x1="60.0" y1="290" x2="60.0" y2="298" stroke="#000" stroke-width="1"/>
+<text x="172.5" y="310" font-size="12" text-anchor="middle" fill="#000">60%</text>
+<line x1="172.5" y1="290" x2="172.5" y2="298" stroke="#000" stroke-width="1"/>
+<text x="285.0" y="310" font-size="12" text-anchor="middle" fill="#000">80%</text>
+<line x1="285.0" y1="290" x2="285.0" y2="298" stroke="#000" stroke-width="1"/>
+<text x="397.5" y="310" font-size="12" text-anchor="middle" fill="#000">100%</text>
+<line x1="397.5" y1="290" x2="397.5" y2="298" stroke="#000" stroke-width="1"/>
+<text x="510.0" y="310" font-size="12" text-anchor="middle" fill="#000">120%</text>
+<line x1="510.0" y1="290" x2="510.0" y2="298" stroke="#000" stroke-width="1"/>
+<line x1="60" y1="290" x2="510" y2="290" stroke="#000" stroke-width="1.5"/>
+<circle cx="245.6" cy="90" r="8" fill="#161616"/>
+<circle cx="380.6" cy="150" r="8" fill="#6f6f6f"/>
+<polygon points="330.0,181 322.0,197 338.0,197" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="210.5" y="233" width="14" height="14" fill="#6f6f6f" stroke="#000" stroke-width="1"/>
+<circle cx="189.375" cy="290" r="8" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="525" y="52" font-size="13" text-anchor="start" font-weight="bold" fill="#000">Crop Type</text>
+<rect x="525" y="60" width="150" height="170" fill="none" stroke="#000" stroke-width="1"/>
+<circle cx="541" cy="88" r="7" fill="#161616"/>
+<text x="555" y="92" font-size="12" text-anchor="start" fill="#000">all crops (316)</text>
+<circle cx="541" cy="120" r="7" fill="#6f6f6f"/>
+<text x="555" y="124" font-size="12" text-anchor="start" fill="#000">fruits (14)</text>
+<polygon points="541,144 534,158 548,158" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="555" y="156" font-size="12" text-anchor="start" fill="#000">oilseed crops (28)</text>
+<rect x="535" y="178" width="12" height="12" fill="#6f6f6f" stroke="#000" stroke-width="1"/>
+<text x="555" y="188" font-size="12" text-anchor="start" fill="#000">cereals (161)</text>
+<circle cx="541" cy="216" r="7" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="555" y="220" font-size="12" text-anchor="start" fill="#000">vegetables (82)</text>
+<text x="70" y="350" font-size="12" text-anchor="start" fill="#000">At 100%, the organic yield is the same as</text>
+<text x="70" y="368" font-size="12" text-anchor="start" fill="#000">the conventional yield. The number of</text>
+<text x="70" y="386" font-size="12" text-anchor="start" fill="#000">observations for each crop type is shown in parentheses.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='700' height='450' viewBox='0 0 700 450'>
+<rect width='100%' height='100%' fill='white'/>
+<text x='350.0' y='24' font-size='15' font-weight='bold' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>Amount of Chocolate Consumed per Person (2021)</text>
+<line x1='84' y1='386.0' x2='680' y2='386.0' stroke='#cccccc' stroke-width='1'/>
+<text x='78' y='390.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>0</text>
+<line x1='84' y1='337.1' x2='680' y2='337.1' stroke='#cccccc' stroke-width='1'/>
+<text x='78' y='341.1' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>2</text>
+<line x1='84' y1='288.3' x2='680' y2='288.3' stroke='#cccccc' stroke-width='1'/>
+<text x='78' y='292.3' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>4</text>
+<line x1='84' y1='239.4' x2='680' y2='239.4' stroke='#cccccc' stroke-width='1'/>
+<text x='78' y='243.4' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>6</text>
+<line x1='84' y1='190.6' x2='680' y2='190.6' stroke='#cccccc' stroke-width='1'/>
+<text x='78' y='194.6' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>8</text>
+<line x1='84' y1='141.7' x2='680' y2='141.7' stroke='#cccccc' stroke-width='1'/>
+<text x='78' y='145.7' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>10</text>
+<line x1='84' y1='92.9' x2='680' y2='92.9' stroke='#cccccc' stroke-width='1'/>
+<text x='78' y='96.9' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>12</text>
+<line x1='84' y1='44.0' x2='680' y2='44.0' stroke='#cccccc' stroke-width='1'/>
+<text x='78' y='48.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>14</text>
+<line x1='84' y1='44' x2='84' y2='386' stroke='black' stroke-width='1.5'/>
+<line x1='84' y1='386' x2='680' y2='386' stroke='black' stroke-width='1.5'/>
+<text x='16' y='215.0' font-size='12' text-anchor='middle' transform='rotate(-90 16 215.0)' font-family='Arial, Helvetica, sans-serif'>Kilograms</text>
+<rect x='101.9' y='102.6' width='49.4' height='283.4' fill='white' stroke='black' stroke-width='1.4'/>
+<text x='126.6' y='97.6' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>11.6</text>
+<text x='126.6' y='402' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>Switzerland</text>
+<rect x='187.0' y='166.1' width='49.4' height='219.9' fill='white' stroke='black' stroke-width='1.4'/>
+<text x='211.7' y='161.1' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>9</text>
+<text x='211.7' y='402' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>U.S.</text>
+<rect x='272.2' y='246.8' width='49.4' height='139.2' fill='white' stroke='black' stroke-width='1.4'/>
+<text x='296.9' y='241.8' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>5.7</text>
+<text x='296.9' y='402' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>Germany</text>
+<rect x='357.3' y='298.1' width='49.4' height='87.9' fill='white' stroke='black' stroke-width='1.4'/>
+<text x='382.0' y='293.1' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>3.6</text>
+<text x='382.0' y='402' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>France</text>
+<rect x='442.5' y='312.7' width='49.4' height='73.3' fill='white' stroke='black' stroke-width='1.4'/>
+<text x='467.1' y='307.7' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>3</text>
+<text x='467.1' y='402' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>U.K.</text>
+<rect x='527.6' y='364.0' width='49.4' height='22.0' fill='white' stroke='black' stroke-width='1.4'/>
+<text x='552.3' y='359.0' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>0.9</text>
+<text x='552.3' y='402' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>India</text>
+<rect x='612.7' y='376.2' width='49.4' height='9.8' fill='white' stroke='black' stroke-width='1.4'/>
+<text x='637.4' y='371.2' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>0.4</text>
+<text x='637.4' y='402' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>China</text>
+</svg>

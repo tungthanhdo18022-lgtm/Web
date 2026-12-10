@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect x="0" y="0" width="520" height="300" fill="#ffffff"/>
+  <title>Circle with tangents PQ and PR (test4 Math Module 2 Q14)</title>
+  <!-- Circle center S (180,150), r=80; P/R at +/-40deg from center toward Q; angle PSR = 80deg; Q = (284.4,150) -->
+  <circle cx="180" cy="150" r="80" fill="none" stroke="#000" stroke-width="2"/>
+  <line x1="180" y1="150" x2="241.3" y2="98.6" stroke="#000" stroke-width="1.5"/>
+  <line x1="180" y1="150" x2="241.3" y2="201.4" stroke="#000" stroke-width="1.5"/>
+  <line x1="241.3" y1="98.6" x2="284.4" y2="150" stroke="#000" stroke-width="1.5"/>
+  <line x1="241.3" y1="201.4" x2="284.4" y2="150" stroke="#000" stroke-width="1.5"/>
+  <!-- angle arc at S (80 degrees, facing Q) -->
+  <path d="M 216.8 119.1 A 48 48 0 0 1 216.8 180.9" fill="none" stroke="#000" stroke-width="1.5"/>
+  <!-- angle arc at Q -->
+  <path d="M 262.5 124 A 34 34 0 0 0 262.5 176" fill="none" stroke="#000" stroke-width="1.5"/>
+  <g font-family="serif" font-size="18" font-weight="bold">
+    <text x="160" y="155">S</text>
+    <text x="245" y="90">P</text>
+    <text x="245" y="220">R</text>
+    <text x="292" y="155">Q</text>
+  </g>
+</svg>

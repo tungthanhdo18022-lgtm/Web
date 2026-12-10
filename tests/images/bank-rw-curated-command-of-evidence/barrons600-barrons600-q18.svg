@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-label="Projected Percentage Change in Public Elementary and Secondary School Enrollment, by Region: Fall 1988-2008">
+<rect width="640" height="420" fill="#ffffff"/>
+<text x="320.0" y="18.0" font-size="12" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Projected Percentage Change in Public Elementary and Secondary School</text>
+<text x="320.0" y="32.0" font-size="12" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Enrollment, by Region: Fall 1988-2008</text>
+<line x1="58" y1="340.0" x2="620" y2="340.0" stroke="#e3e3e3"/>
+<text x="51.0" y="344.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >-5</text>
+<line x1="58" y1="300.0" x2="620" y2="300.0" stroke="#e3e3e3"/>
+<text x="51.0" y="304.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >0</text>
+<line x1="58" y1="260.0" x2="620" y2="260.0" stroke="#e3e3e3"/>
+<text x="51.0" y="264.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >5</text>
+<line x1="58" y1="220.0" x2="620" y2="220.0" stroke="#e3e3e3"/>
+<text x="51.0" y="224.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >10</text>
+<line x1="58" y1="180.0" x2="620" y2="180.0" stroke="#e3e3e3"/>
+<text x="51.0" y="184.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >15</text>
+<line x1="58" y1="140.0" x2="620" y2="140.0" stroke="#e3e3e3"/>
+<text x="51.0" y="144.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >20</text>
+<line x1="58" y1="100.0" x2="620" y2="100.0" stroke="#e3e3e3"/>
+<text x="51.0" y="104.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >25</text>
+<line x1="58" y1="60.0" x2="620" y2="60.0" stroke="#e3e3e3"/>
+<text x="51.0" y="64.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >30</text>
+<line x1="58" y1="300.0" x2="620" y2="300.0" stroke="#000" stroke-width="1.2"/>
+<line x1="58" y1="340" x2="58" y2="60" stroke="#000"/>
+<rect x="84.25" y="84.0" width="41" height="216.0" fill="#222222" stroke="#000" stroke-width="0.5"/>
+<text x="104.8" y="80.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >27</text>
+<rect x="128.25" y="212.0" width="41" height="88.0" fill="#888888" stroke="#000" stroke-width="0.5"/>
+<text x="148.8" y="208.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >11</text>
+<text x="128.2" y="356.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >West</text>
+<rect x="224.75" y="228.0" width="41" height="72.0" fill="#222222" stroke="#000" stroke-width="0.5"/>
+<text x="245.2" y="224.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >9</text>
+<rect x="268.75" y="300.0" width="41" height="24.0" fill="#888888" stroke="#000" stroke-width="0.5"/>
+<text x="289.2" y="338.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >-3</text>
+<text x="268.8" y="356.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Midwest</text>
+<rect x="365.25" y="188.0" width="41" height="112.0" fill="#222222" stroke="#000" stroke-width="0.5"/>
+<text x="385.8" y="184.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >14</text>
+<rect x="409.25" y="260.0" width="41" height="40.0" fill="#888888" stroke="#000" stroke-width="0.5"/>
+<text x="429.8" y="256.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >5</text>
+<text x="409.2" y="356.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Northeast</text>
+<rect x="505.75" y="164.0" width="41" height="136.0" fill="#222222" stroke="#000" stroke-width="0.5"/>
+<text x="526.2" y="160.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >17</text>
+<rect x="549.75" y="260.0" width="41" height="40.0" fill="#888888" stroke="#000" stroke-width="0.5"/>
+<text x="570.2" y="256.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >5</text>
+<text x="549.8" y="356.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >South</text>
+<text x="15" y="200.0" font-size="11" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" transform="rotate(-90 15 200.0)">Projected percentage change in enrollment</text>
+<rect x="500" y="53" width="16" height="10" fill="#222222" stroke="#000" stroke-width="0.7"/>
+<text x="521.0" y="62.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1988–98</text>
+<rect x="500" y="70" width="16" height="10" fill="#888888" stroke="#000" stroke-width="0.7"/>
+<text x="521.0" y="79.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1998–2008</text>
+</svg>

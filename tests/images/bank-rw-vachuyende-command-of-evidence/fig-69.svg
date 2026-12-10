@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" font-family="Liberation Serif, serif">
+<rect x="0" y="0" width="520" height="360" fill="white"/>
+<text x="260.0" y="20" text-anchor="middle" font-size="14" font-weight="bold">Women Judges and Magistrates on the High Courts, 1980–2010</text>
+<line x1="58" y1="290.0" x2="506" y2="290.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="294.0" text-anchor="end" font-size="12">0</text>
+<line x1="58" y1="205.3" x2="506" y2="205.3" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="209.3" text-anchor="end" font-size="12">2</text>
+<line x1="58" y1="120.7" x2="506" y2="120.7" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="124.7" text-anchor="end" font-size="12">4</text>
+<line x1="58" y1="36.0" x2="506" y2="36.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="40.0" text-anchor="end" font-size="12">6</text>
+<line x1="58" y1="36" x2="58" y2="290" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="58" y1="290" x2="506" y2="290" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="16" y="163.0" text-anchor="middle" font-size="12" transform="rotate(-90 16 163.0)">Number</text>
+<text x="114.0" y="308" text-anchor="middle" font-size="12">1980</text>
+<text x="226.0" y="308" text-anchor="middle" font-size="12">1990</text>
+<text x="338.0" y="308" text-anchor="middle" font-size="12">2000</text>
+<text x="450.0" y="308" text-anchor="middle" font-size="12">2010</text>
+<polyline points="114.0,247.7 226.0,163.0 338.0,163.0 450.0,163.0" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="114.0" cy="247.7" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="226.0" cy="163.0" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="338.0" cy="163.0" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="450.0" cy="163.0" r="3.5" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<polyline points="114.0,205.3 226.0,78.3 338.0,205.3 450.0,163.0" fill="none" stroke="#555555" stroke-width="2" stroke-dasharray="6 3"/>
+<circle cx="114.0" cy="205.3" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<circle cx="226.0" cy="78.3" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<circle cx="338.0" cy="205.3" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<circle cx="450.0" cy="163.0" r="3.5" fill="white" stroke="#555555" stroke-width="1.5"/>
+<polyline points="114.0,290.0 226.0,290.0 338.0,205.3 450.0,163.0" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="2 2"/>
+<circle cx="114.0" cy="290.0" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<circle cx="226.0" cy="290.0" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<circle cx="338.0" cy="205.3" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<circle cx="450.0" cy="163.0" r="3.5" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<line x1="154" y1="330" x2="168" y2="330" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="160" cy="330" r="3" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="172" y="334" font-size="12">Philippines</text>
+<line x1="252" y1="330" x2="266" y2="330" stroke="#555555" stroke-width="2" stroke-dasharray="6 3"/>
+<circle cx="260" cy="330" r="3" fill="white" stroke="#555555" stroke-width="1.5"/>
+<text x="270" y="334" font-size="12">Mexico</text>
+<line x1="316" y1="330" x2="330" y2="330" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="2 2"/>
+<circle cx="324" cy="330" r="3" fill="white" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="334" y="334" font-size="12">Peru</text>
+</svg>

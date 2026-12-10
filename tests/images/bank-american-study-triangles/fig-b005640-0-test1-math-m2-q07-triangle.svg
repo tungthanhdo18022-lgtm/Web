@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260">
+  <rect x="0" y="0" width="420" height="260" fill="#ffffff"/>
+  <title>Right triangle, 24 feet by 10 inches (test1 Math Module 2 Q7)</title>
+  <polygon points="90,30 90,210 370,210" fill="none" stroke="#000" stroke-width="2"/>
+  <rect x="90" y="186" width="24" height="24" fill="none" stroke="#000" stroke-width="1.5"/>
+  <text x="30" y="125" font-family="serif" font-size="16" transform="rotate(-90 30 125)" text-anchor="middle">24 feet</text>
+  <text x="230" y="240" text-anchor="middle" font-family="serif" font-size="16">10 inches</text>
+</svg>

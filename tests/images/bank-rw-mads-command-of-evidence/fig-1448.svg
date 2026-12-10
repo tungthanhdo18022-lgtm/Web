@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="248" viewBox="0 0 420 248" font-family="Liberation Serif, serif">
+<text x="210" y="16" text-anchor="middle" font-size="13" font-weight="bold">Average density by doses of vaccine</text>
+<line x1="58" y1="192.0" x2="408" y2="192.0" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="196.0" text-anchor="end" font-size="11">0</text>
+<line x1="58" y1="138.7" x2="408" y2="138.7" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="142.7" text-anchor="end" font-size="11">10</text>
+<line x1="58" y1="85.5" x2="408" y2="85.5" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="89.5" text-anchor="end" font-size="11">20</text>
+<line x1="58" y1="32.2" x2="408" y2="32.2" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="36.2" text-anchor="end" font-size="11">30</text>
+<line x1="58" y1="22" x2="58" y2="192" stroke="#000" stroke-width="1"/>
+<line x1="58" y1="192" x2="408" y2="192" stroke="#000" stroke-width="1"/>
+<text x="14" y="107" text-anchor="middle" font-size="11" transform="rotate(-90 14 107)">Average density (hundreds per mL)</text>
+<text x="93.0" y="206" text-anchor="middle" font-size="11">0</text>
+<text x="163.0" y="206" text-anchor="middle" font-size="11">1</text>
+<text x="233.0" y="206" text-anchor="middle" font-size="11">2</text>
+<text x="303.0" y="206" text-anchor="middle" font-size="11">3</text>
+<text x="373.0" y="206" text-anchor="middle" font-size="11">4</text>
+<text x="233" y="220" text-anchor="middle" font-size="11">Doses of vaccine</text>
+<rect x="65.0" y="101.4" width="27.0" height="90.6" fill="#1f1f1f"/>
+<text x="79.0" y="97.4" text-anchor="middle" font-size="11">17</text>
+<rect x="93.0" y="58.8" width="27.0" height="133.2" fill="#5f5f5f"/>
+<text x="107.0" y="54.8" text-anchor="middle" font-size="11">25</text>
+<rect x="135.0" y="106.8" width="27.0" height="85.2" fill="#1f1f1f"/>
+<text x="149.0" y="102.8" text-anchor="middle" font-size="11">16</text>
+<rect x="163.0" y="85.5" width="27.0" height="106.5" fill="#5f5f5f"/>
+<text x="177.0" y="81.5" text-anchor="middle" font-size="11">20</text>
+<rect x="205.0" y="101.4" width="27.0" height="90.6" fill="#1f1f1f"/>
+<text x="219.0" y="97.4" text-anchor="middle" font-size="11">17</text>
+<rect x="233.0" y="112.1" width="27.0" height="79.9" fill="#5f5f5f"/>
+<text x="247.0" y="108.1" text-anchor="middle" font-size="11">15</text>
+<rect x="275.0" y="181.3" width="27.0" height="10.7" fill="#1f1f1f"/>
+<text x="289.0" y="177.3" text-anchor="middle" font-size="11">2</text>
+<rect x="303.0" y="138.7" width="27.0" height="53.3" fill="#5f5f5f"/>
+<text x="317.0" y="134.7" text-anchor="middle" font-size="11">10</text>
+<rect x="345.0" y="186.7" width="27.0" height="5.3" fill="#1f1f1f"/>
+<text x="359.0" y="182.7" text-anchor="middle" font-size="11">1</text>
+<rect x="373.0" y="165.4" width="27.0" height="26.6" fill="#5f5f5f"/>
+<text x="387.0" y="161.4" text-anchor="middle" font-size="11">5</text>
+<rect x="58" y="229" width="12" height="12" fill="#1f1f1f"/>
+<text x="74" y="240" font-size="11">listeria</text>
+<rect x="141.6" y="229" width="12" height="12" fill="#5f5f5f"/>
+<text x="157.6" y="240" font-size="11">clostridia</text>
+</svg>

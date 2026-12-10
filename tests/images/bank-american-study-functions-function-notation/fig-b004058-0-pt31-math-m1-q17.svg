@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="420" viewBox="0 0 460 420" font-family="Arial, Helvetica, sans-serif">
+<rect width="460" height="420" fill="white"/>
+<line x1="46.0" y1="26.0" x2="46.0" y2="386.0" stroke="#888" stroke-width="0.7"/>
+<line x1="110.0" y1="26.0" x2="110.0" y2="386.0" stroke="#888" stroke-width="0.7"/>
+<line x1="174.0" y1="26.0" x2="174.0" y2="386.0" stroke="#888" stroke-width="0.7"/>
+<line x1="238.0" y1="26.0" x2="238.0" y2="386.0" stroke="#888" stroke-width="0.7"/>
+<line x1="302.0" y1="26.0" x2="302.0" y2="386.0" stroke="#888" stroke-width="0.7"/>
+<line x1="366.0" y1="26.0" x2="366.0" y2="386.0" stroke="#888" stroke-width="0.7"/>
+<line x1="430.0" y1="26.0" x2="430.0" y2="386.0" stroke="#888" stroke-width="0.7"/>
+<line x1="46.0" y1="26.0" x2="430.0" y2="26.0" stroke="#888" stroke-width="0.7"/>
+<line x1="46.0" y1="80.54545454545456" x2="430.0" y2="80.54545454545456" stroke="#888" stroke-width="0.7"/>
+<line x1="46.0" y1="135.09090909090912" x2="430.0" y2="135.09090909090912" stroke="#888" stroke-width="0.7"/>
+<line x1="46.0" y1="189.63636363636368" x2="430.0" y2="189.63636363636368" stroke="#888" stroke-width="0.7"/>
+<line x1="46.0" y1="244.18181818181824" x2="430.0" y2="244.18181818181824" stroke="#888" stroke-width="0.7"/>
+<line x1="46.0" y1="298.7272727272728" x2="430.0" y2="298.7272727272728" stroke="#888" stroke-width="0.7"/>
+<line x1="46.0" y1="353.27272727272737" x2="430.0" y2="353.27272727272737" stroke="#888" stroke-width="0.7"/>
+<line x1="46.0" y1="222.3636363636364" x2="438.0" y2="222.3636363636364" stroke="#000" stroke-width="1.5"/><polygon points="436.0,218.3636363636364 444.0,222.3636363636364 436.0,226.3636363636364" fill="#000"/>
+<line x1="238.0" y1="394.0" x2="238.0" y2="18.0" stroke="#000" stroke-width="1.5"/><polygon points="234.0,20.0 238.0,12.0 242.0,20.0" fill="#000"/>
+<text x="452.0" y="227.3636363636364" font-size="16" text-anchor="start" fill="#000" font-style="italic">x</text>
+<text x="236.0" y="6.0" font-size="16" text-anchor="middle" fill="#000" font-style="italic">y</text>
+<text x="46.0" y="242.3636363636364" font-size="13" text-anchor="middle" fill="#000">−3</text>
+<text x="110.0" y="242.3636363636364" font-size="13" text-anchor="middle" fill="#000">−2</text>
+<text x="174.0" y="242.3636363636364" font-size="13" text-anchor="middle" fill="#000">−1</text>
+<text x="302.0" y="242.3636363636364" font-size="13" text-anchor="middle" fill="#000">1</text>
+<text x="366.0" y="242.3636363636364" font-size="13" text-anchor="middle" fill="#000">2</text>
+<text x="430.0" y="242.3636363636364" font-size="13" text-anchor="middle" fill="#000">3</text>
+<text x="228.0" y="390.0" font-size="13" text-anchor="end" fill="#000">−3</text>
+<text x="228.0" y="335.45454545454544" font-size="13" text-anchor="end" fill="#000">−2</text>
+<text x="228.0" y="280.9090909090909" font-size="13" text-anchor="end" fill="#000">−1</text>
+<text x="228.0" y="171.81818181818184" font-size="13" text-anchor="end" fill="#000">1</text>
+<text x="228.0" y="117.27272727272728" font-size="13" text-anchor="end" fill="#000">2</text>
+<text x="228.0" y="62.727272727272734" font-size="13" text-anchor="end" fill="#000">3</text>
+<text x="230.0" y="242.3636363636364" font-size="13" text-anchor="end" fill="#000">O</text>
+<line x1="84.4" y1="375.1" x2="286.0" y2="31.5" stroke="#000" stroke-width="1.8"/>
+<line x1="212.4" y1="375.1" x2="414.0" y2="31.5" stroke="#000" stroke-width="1.8"/>
+<text x="248" y="75" font-size="14" text-anchor="end" fill="#000" font-style="italic">y = f(x)</text>
+<text x="392" y="75" font-size="14" text-anchor="start" fill="#000" font-style="italic">y = g(x)</text>
+</svg>

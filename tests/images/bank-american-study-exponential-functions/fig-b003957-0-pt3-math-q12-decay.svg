@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="460" viewBox="0 0 600 460" font-family="Liberation Serif, Georgia, serif" font-size="13">
+<line x1="90" y1="390.0" x2="540" y2="390.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="394.0" text-anchor="end">0</text>
+<line x1="90" y1="350.0" x2="540" y2="350.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="354.0" text-anchor="end">25</text>
+<line x1="90" y1="310.0" x2="540" y2="310.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="314.0" text-anchor="end">50</text>
+<line x1="90" y1="270.0" x2="540" y2="270.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="274.0" text-anchor="end">75</text>
+<line x1="90" y1="230.0" x2="540" y2="230.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="234.0" text-anchor="end">100</text>
+<line x1="90" y1="190.0" x2="540" y2="190.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="194.0" text-anchor="end">125</text>
+<line x1="90" y1="150.0" x2="540" y2="150.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="154.0" text-anchor="end">150</text>
+<line x1="90" y1="110.0" x2="540" y2="110.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="114.0" text-anchor="end">175</text>
+<line x1="90" y1="70.0" x2="540" y2="70.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="74.0" text-anchor="end">200</text>
+<line x1="90" y1="30.0" x2="540" y2="30.0" stroke="#ddd" stroke-width="0.5"/>
+<text x="82" y="34.0" text-anchor="end">225</text>
+<line x1="90.0" y1="30" x2="90.0" y2="390" stroke="#ddd" stroke-width="0.5"/>
+<text x="90.0" y="408" text-anchor="middle">0</text>
+<line x1="240.0" y1="30" x2="240.0" y2="390" stroke="#ddd" stroke-width="0.5"/>
+<text x="240.0" y="408" text-anchor="middle">4.5</text>
+<line x1="390.0" y1="30" x2="390.0" y2="390" stroke="#ddd" stroke-width="0.5"/>
+<text x="390.0" y="408" text-anchor="middle">9.0</text>
+<line x1="540.0" y1="30" x2="540.0" y2="390" stroke="#ddd" stroke-width="0.5"/>
+<text x="540.0" y="408" text-anchor="middle">13.5</text>
+<line x1="90" y1="390" x2="552" y2="390" stroke="#161616" stroke-width="1.5"/>
+<line x1="90" y1="390" x2="90" y2="18" stroke="#161616" stroke-width="1.5"/>
+<polyline points="90,70 98,82 107,94 115,105 123,116 132,126 140,136 148,146 157,155 165,164 173,172 182,180 190,188 198,196 207,203 215,210 223,217 232,224 240,230 248,236 257,242 265,247 273,253 282,258 290,263 298,268 307,272 315,277 323,281 332,285 340,289 348,293 357,297 365,300 373,304 382,307 390,310 398,313 407,316 415,319 423,321 432,324 440,327 448,329 457,331 465,333 473,336 482,338 490,340 498,342 507,343 515,345 523,347 532,348 540,350" fill="none" stroke="#161616" stroke-width="2"/>
+<circle cx="90.0" cy="70.0" r="4" fill="#161616"/>
+<circle cx="240.0" cy="230.0" r="4" fill="#161616"/>
+<circle cx="390.0" cy="310.0" r="4" fill="#161616"/>
+<circle cx="540.0" cy="350.0" r="4" fill="#161616"/>
+<text x="70" y="20">y</text><text x="556" y="394">x</text>
+<text x="356.66666666666663" y="238.0">y = f(x)</text>
+<line x1="364.66666666666663" y1="242.0" x2="376.66666666666663" y2="274.8" stroke="#161616" stroke-width="1"/>
+<text x="20" y="210.0" text-anchor="middle" transform="rotate(-90 20 210.0)">Amount remaining (grams)</text>
+<text x="315.0" y="430" text-anchor="middle">Years (in billions)</text>
+</svg>

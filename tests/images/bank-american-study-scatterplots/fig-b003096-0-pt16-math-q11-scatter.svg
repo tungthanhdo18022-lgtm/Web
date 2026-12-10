@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="430" viewBox="0 -20 520 450" font-family="Liberation Serif, Georgia, serif" font-size="13">
+<line x1="95" y1="330.0" x2="475" y2="330.0" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="85" y="335.0" text-anchor="end">0</text>
+<line x1="95" y1="287.14285714285717" x2="475" y2="287.14285714285717" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="85" y="292.14285714285717" text-anchor="end">2</text>
+<line x1="95" y1="244.28571428571428" x2="475" y2="244.28571428571428" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="85" y="249.28571428571428" text-anchor="end">4</text>
+<line x1="95" y1="201.42857142857144" x2="475" y2="201.42857142857144" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="85" y="206.42857142857144" text-anchor="end">6</text>
+<line x1="95" y1="158.57142857142858" x2="475" y2="158.57142857142858" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="85" y="163.57142857142858" text-anchor="end">8</text>
+<line x1="95" y1="115.71428571428572" x2="475" y2="115.71428571428572" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="85" y="120.71428571428572" text-anchor="end">10</text>
+<line x1="95" y1="72.85714285714289" x2="475" y2="72.85714285714289" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="85" y="77.85714285714289" text-anchor="end">12</text>
+<line x1="95" y1="30.0" x2="475" y2="30.0" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="85" y="35.0" text-anchor="end">14</text>
+<line x1="95" y1="330.0" x2="475" y2="330.0" stroke="#161616" stroke-width="1.8"/><polygon points="489,330.0 478,325.0 478,335.0" fill="#161616"/>
+<line x1="95" y1="330.0" x2="95" y2="18" stroke="#161616" stroke-width="1.8"/><polygon points="95,4 90,15 100,15" fill="#161616"/>
+<line x1="95.0" y1="330.0" x2="95.0" y2="337.0" stroke="#161616" stroke-width="1.2"/>
+<text x="95.0" y="356.0" text-anchor="middle">0</text>
+<line x1="153.46153846153845" y1="330.0" x2="153.46153846153845" y2="337.0" stroke="#161616" stroke-width="1.2"/>
+<text x="153.46153846153845" y="356.0" text-anchor="middle">1</text>
+<line x1="211.92307692307693" y1="330.0" x2="211.92307692307693" y2="337.0" stroke="#161616" stroke-width="1.2"/>
+<text x="211.92307692307693" y="356.0" text-anchor="middle">2</text>
+<line x1="270.38461538461536" y1="330.0" x2="270.38461538461536" y2="337.0" stroke="#161616" stroke-width="1.2"/>
+<text x="270.38461538461536" y="356.0" text-anchor="middle">3</text>
+<line x1="328.84615384615387" y1="330.0" x2="328.84615384615387" y2="337.0" stroke="#161616" stroke-width="1.2"/>
+<text x="328.84615384615387" y="356.0" text-anchor="middle">4</text>
+<line x1="387.3076923076923" y1="330.0" x2="387.3076923076923" y2="337.0" stroke="#161616" stroke-width="1.2"/>
+<text x="387.3076923076923" y="356.0" text-anchor="middle">5</text>
+<line x1="445.7692307692308" y1="330.0" x2="445.7692307692308" y2="337.0" stroke="#161616" stroke-width="1.2"/>
+<text x="445.7692307692308" y="356.0" text-anchor="middle">6</text>
+<text x="495" y="335.0">x</text><text x="103" y="0">y</text>
+<circle cx="95" cy="51" r="4.5" fill="#161616"/>
+<circle cx="153" cy="51" r="4.5" fill="#161616"/>
+<circle cx="212" cy="94" r="4.5" fill="#161616"/>
+<circle cx="270" cy="116" r="4.5" fill="#161616"/>
+<circle cx="329" cy="137" r="4.5" fill="#161616"/>
+<circle cx="387" cy="201" r="4.5" fill="#161616"/>
+<text x="28" y="180.0" text-anchor="middle" transform="rotate(-90 28 180.0)">Population (in tens of thousands)</text>
+<text x="285.0" y="382.0" text-anchor="middle">Years since 1990</text>
+</svg>

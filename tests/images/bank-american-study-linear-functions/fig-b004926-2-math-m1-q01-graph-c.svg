@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="420" viewBox="0 0 460 420">
+<line x1="55.0" y1="350.0" x2="55.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="101.2" y1="350.0" x2="101.2" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="147.5" y1="350.0" x2="147.5" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="193.8" y1="350.0" x2="193.8" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="240.0" y1="350.0" x2="240.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="286.2" y1="350.0" x2="286.2" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="332.5" y1="350.0" x2="332.5" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="378.8" y1="350.0" x2="378.8" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="425.0" y1="350.0" x2="425.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="350.0" x2="425.0" y2="350.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="312.5" x2="425.0" y2="312.5" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="275.0" x2="425.0" y2="275.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="237.5" x2="425.0" y2="237.5" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="200.0" x2="425.0" y2="200.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="162.5" x2="425.0" y2="162.5" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="125.0" x2="425.0" y2="125.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="87.5" x2="425.0" y2="87.5" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="50.0" x2="425.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="240.0" y1="350.0" x2="240.0" y2="42.0" stroke="black" stroke-width="1.6"/>
+<polygon points="240.0,36.0 236.0,46.0 244.0,46.0" fill="black"/>
+<line x1="55.0" y1="200.0" x2="417.0" y2="200.0" stroke="black" stroke-width="1.6"/>
+<polygon points="423.0,200.0 413.0,196.0 413.0,204.0" fill="black"/>
+<text x="248.0" y="192.0" font-size="13">O</text>
+<text x="55.0" y="367.0" font-size="12" text-anchor="middle">-8</text>
+<text x="147.5" y="367.0" font-size="12" text-anchor="middle">-4</text>
+<text x="332.5" y="367.0" font-size="12" text-anchor="middle">4</text>
+<text x="425.0" y="367.0" font-size="12" text-anchor="middle">8</text>
+<text x="48.0" y="354.0" font-size="12" text-anchor="end">-8</text>
+<text x="48.0" y="279.0" font-size="12" text-anchor="end">-4</text>
+<text x="48.0" y="129.0" font-size="12" text-anchor="end">4</text>
+<text x="48.0" y="54.0" font-size="12" text-anchor="end">8</text>
+<polyline points="177.6,350.0 425.0,50.0" fill="none" stroke="black" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="10" y="22" font-family="Liberation Serif, serif" font-size="20" font-weight="bold" fill="#000">Graph C</text>
+</svg>

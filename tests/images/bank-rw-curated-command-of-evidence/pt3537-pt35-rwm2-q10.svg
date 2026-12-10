@@ -1,0 +1,38 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 500'>
+<text x='330.0' y='34' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='bold' >Median Income</text>
+<line x1='110' y1='60.0' x2='630' y2='60.0' stroke='#cccccc' stroke-width='1'/>
+<text x='102' y='64.0' font-size='12' text-anchor='end' font-family='sans-serif'  >$120,000</text>
+<line x1='110' y1='108.3' x2='630' y2='108.3' stroke='#cccccc' stroke-width='1'/>
+<text x='102' y='112.33333333333334' font-size='12' text-anchor='end' font-family='sans-serif'  >$100,000</text>
+<line x1='110' y1='156.7' x2='630' y2='156.7' stroke='#cccccc' stroke-width='1'/>
+<text x='102' y='160.66666666666666' font-size='12' text-anchor='end' font-family='sans-serif'  >$80,000</text>
+<line x1='110' y1='205.0' x2='630' y2='205.0' stroke='#cccccc' stroke-width='1'/>
+<text x='102' y='209.0' font-size='12' text-anchor='end' font-family='sans-serif'  >$60,000</text>
+<line x1='110' y1='253.3' x2='630' y2='253.3' stroke='#cccccc' stroke-width='1'/>
+<text x='102' y='257.3333333333333' font-size='12' text-anchor='end' font-family='sans-serif'  >$40,000</text>
+<line x1='110' y1='301.7' x2='630' y2='301.7' stroke='#cccccc' stroke-width='1'/>
+<text x='102' y='305.6666666666667' font-size='12' text-anchor='end' font-family='sans-serif'  >$20,000</text>
+<line x1='110' y1='350.0' x2='630' y2='350.0' stroke='#cccccc' stroke-width='1'/>
+<text x='102' y='354.0' font-size='12' text-anchor='end' font-family='sans-serif'  >$0</text>
+<rect x='124.0' y='127.7' width='76.0' height='222.3' fill='#888888' stroke='black' stroke-width='1'/>
+<text x='162.0' y='372' font-size='11' text-anchor='middle' font-family='sans-serif'  >Federal</text>
+<text x='162.0' y='387' font-size='11' text-anchor='middle' font-family='sans-serif'  >government</text>
+<rect x='228.0' y='168.8' width='76.0' height='181.2' fill='#888888' stroke='black' stroke-width='1'/>
+<text x='266.0' y='372' font-size='11' text-anchor='middle' font-family='sans-serif'  >Architectural,</text>
+<text x='266.0' y='387' font-size='11' text-anchor='middle' font-family='sans-serif'  >engineering and</text>
+<text x='266.0' y='402' font-size='11' text-anchor='middle' font-family='sans-serif'  >related services</text>
+<rect x='332.0' y='176.0' width='76.0' height='174.0' fill='#888888' stroke='black' stroke-width='1'/>
+<text x='370.0' y='372' font-size='11' text-anchor='middle' font-family='sans-serif'  >State</text>
+<text x='370.0' y='387' font-size='11' text-anchor='middle' font-family='sans-serif'  >government</text>
+<rect x='436.0' y='178.4' width='76.0' height='171.6' fill='#888888' stroke='black' stroke-width='1'/>
+<text x='474.0' y='372' font-size='11' text-anchor='middle' font-family='sans-serif'  >Management,</text>
+<text x='474.0' y='387' font-size='11' text-anchor='middle' font-family='sans-serif'  >scientific and technical</text>
+<text x='474.0' y='402' font-size='11' text-anchor='middle' font-family='sans-serif'  >consulting services</text>
+<rect x='540.0' y='180.8' width='76.0' height='169.2' fill='#888888' stroke='black' stroke-width='1'/>
+<text x='578.0' y='372' font-size='11' text-anchor='middle' font-family='sans-serif'  >Local</text>
+<text x='578.0' y='387' font-size='11' text-anchor='middle' font-family='sans-serif'  >government</text>
+<line x1='110' y1='60' x2='110' y2='350' stroke='black' stroke-width='1.5'/>
+<line x1='110' y1='350' x2='630' y2='350' stroke='black' stroke-width='1.5'/>
+<rect x='300.0' y='476' width='14' height='14' fill='#888888' stroke='black'/>
+<text x='322.0' y='488' font-size='12' text-anchor='start' font-family='sans-serif'  >Median Income</text>
+</svg>

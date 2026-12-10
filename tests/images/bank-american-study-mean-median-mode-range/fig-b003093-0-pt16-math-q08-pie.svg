@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="430" viewBox="0 0 580 430" font-family="Liberation Serif, Georgia, serif" font-size="24.6">
+<path d="M 270,205 L 270.0,75.0 A 130,130 0 0,1 317.9,84.1 Z" fill="none" stroke="#161616" stroke-width="1.8"/>
+<text x="283" y="135" text-anchor="middle">6%</text>
+<path d="M 270,205 L 317.9,84.1 A 130,130 0 0,1 379.8,135.3 Z" fill="none" stroke="#161616" stroke-width="1.8"/>
+<text x="316" y="150" text-anchor="middle">10%</text>
+<path d="M 270,205 L 379.8,135.3 A 130,130 0 0,1 310.2,328.6 Z" fill="none" stroke="#161616" stroke-width="1.8"/>
+<text x="337" y="229" text-anchor="middle">29%</text>
+<path d="M 270,205 L 310.2,328.6 A 130,130 0 0,1 146.4,245.2 Z" fill="none" stroke="#161616" stroke-width="1.8"/>
+<text x="238" y="269" text-anchor="middle">25%</text>
+<path d="M 270,205 L 146.4,245.2 A 130,130 0 0,1 149.1,157.1 Z" fill="none" stroke="#161616" stroke-width="1.8"/>
+<text x="199" y="203" text-anchor="middle">11%</text>
+<path d="M 270,205 L 149.1,157.1 A 130,130 0 0,1 270.0,75.0 Z" fill="none" stroke="#161616" stroke-width="1.8"/>
+<text x="230" y="146" text-anchor="middle">19%</text>
+<line x1="294" y1="77" x2="294" y2="42" stroke="#161616" stroke-width="1"/>
+<text x="294" y="30" text-anchor="middle">4 or more hours</text>
+<polyline points="353,105 415,72 435,72" fill="none" stroke="#161616" stroke-width="1"/>
+<text x="440" y="66">less than</text><text x="440" y="82">30 minutes</text>
+<line x1="392" y1="249" x2="450" y2="249" stroke="#161616" stroke-width="1"/>
+<text x="455" y="247">30 to 59</text><text x="455" y="263">minutes</text>
+<line x1="262" y1="335" x2="262" y2="368" stroke="#161616" stroke-width="1"/>
+<text x="268" y="378">1 hour to 1 hour</text><text x="268" y="394">29 minutes</text>
+<polyline points="146,245 146,370" fill="none" stroke="#161616" stroke-width="1"/>
+<text x="18" y="378">1 hour 30 minutes to</text><text x="18" y="394">1 hour 59 minutes</text>
+<polyline points="197,97 118,150 112,150" fill="none" stroke="#161616" stroke-width="1"/>
+<text x="18" y="140">2 hours to</text><text x="18" y="156">3 hours 59</text><text x="18" y="172">minutes</text>
+</svg>

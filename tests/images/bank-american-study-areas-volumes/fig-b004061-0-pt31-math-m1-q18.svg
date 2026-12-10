@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="280" viewBox="0 0 520 280" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="280" fill="white"/>
+<line x1="70" y1="100" x2="450" y2="100" stroke="#000" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="70" y1="100" x2="70" y2="254" stroke="#000" stroke-width="1.5"/>
+<line x1="450" y1="100" x2="450" y2="254" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="254" x2="450" y2="254" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="100" x2="260" y2="23" stroke="#000" stroke-width="1.5"/>
+<line x1="260" y1="23" x2="450" y2="100" stroke="#000" stroke-width="1.5"/>
+<line x1="260" y1="23" x2="260" y2="100" stroke="#000" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M 70 100 L 80 100 L 80 110 L 70 110 Z" fill="none" stroke="#000" stroke-width="1.2"/>
+<path d="M 450 100 L 440 100 L 440 110 L 450 110 Z" fill="none" stroke="#000" stroke-width="1.2"/>
+<path d="M 70 254 L 80 254 L 80 244 L 70 244 Z" fill="none" stroke="#000" stroke-width="1.2"/>
+<path d="M 450 254 L 440 254 L 440 244 L 450 244 Z" fill="none" stroke="#000" stroke-width="1.2"/>
+<path d="M 260 100 L 270 100 L 270 110 L 260 110 Z" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="250" y="56" font-size="15" text-anchor="end" fill="#000" font-style="italic">x</text>
+<text x="260" y="276" font-size="15" text-anchor="middle" fill="#000">x + 2</text>
+<text x="460" y="182" font-size="15" text-anchor="start" fill="#000">x − 3</text>
+</svg>

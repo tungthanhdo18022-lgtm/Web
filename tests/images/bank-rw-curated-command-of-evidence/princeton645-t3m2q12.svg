@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 548" font-family="Georgia, serif">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<text x="320" y="26" text-anchor="middle" font-size="17">Concentration of Circulating Leukocytes</text>
+<text x="320" y="50" text-anchor="middle" font-size="17">Before and After Administration of</text>
+<text x="320" y="74" text-anchor="middle" font-size="17">Probiotics</text>
+<g stroke="#bbb" stroke-width="0.7">
+<line x1="92" y1="442.0" x2="610" y2="442.0"/>
+<line x1="92" y1="359.5" x2="610" y2="359.5"/>
+<line x1="92" y1="277.0" x2="610" y2="277.0"/>
+<line x1="92" y1="194.5" x2="610" y2="194.5"/>
+<line x1="92" y1="112.0" x2="610" y2="112.0"/>
+</g>
+<g stroke="#999" stroke-width="1.2"><line x1="92" y1="112" x2="92" y2="442"/><line x1="92" y1="442" x2="610" y2="442"/></g>
+<g font-size="14" fill="#333" text-anchor="end">
+<text x="84" y="446.0">0</text>
+<text x="84" y="363.5">2</text>
+<text x="84" y="281.0">4</text>
+<text x="84" y="198.5">6</text>
+<text x="84" y="116.0">8</text>
+</g>
+<rect x="168.0" y="153.2" width="52.0" height="288.8" fill="#1a1a1a" stroke="#333" stroke-width="1.2"/>
+<rect x="223.0" y="235.8" width="52.0" height="206.2" fill="#d9d9d9" stroke="#333" stroke-width="1.2"/>
+<text x="221.5" y="462" text-anchor="middle" font-size="13.5" fill="#333">Lp299</text>
+<rect x="427.0" y="194.5" width="52.0" height="247.5" fill="#1a1a1a" stroke="#333" stroke-width="1.2"/>
+<rect x="482.0" y="235.8" width="52.0" height="206.2" fill="#d9d9d9" stroke="#333" stroke-width="1.2"/>
+<text x="480.5" y="462" text-anchor="middle" font-size="13.5" fill="#333">CURE21</text>
+<text x="30" y="277" text-anchor="middle" font-size="15" transform="rotate(-90 30 277)">Concentration of leukocytes (10^9/L)</text>
+<rect x="223" y="506" width="194" height="30" fill="none" stroke="#666" stroke-width="1.2"/>
+<rect x="231" y="514" width="16" height="14" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+<text x="253" y="526" font-size="14" fill="#333">Before</text>
+<rect x="324" y="514" width="16" height="14" fill="#d9d9d9" stroke="#333" stroke-width="1"/>
+<text x="346" y="526" font-size="14" fill="#333">After</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 420' width='660' height='420'>
+<rect width='660' height='420' fill='white'/>
+<text x='330.0' y='24' font-size='16' font-weight='bold' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Percentage of Kuwait Workers With Protective Gear</text>
+<line x1='58' y1='342.0' x2='644' y2='342.0' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='346.0' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>0</text>
+<line x1='58' y1='267.5' x2='644' y2='267.5' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='271.5' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>25</text>
+<line x1='58' y1='193.0' x2='644' y2='193.0' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='197.0' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>50</text>
+<line x1='58' y1='118.5' x2='644' y2='118.5' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='122.5' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>75</text>
+<line x1='58' y1='44.0' x2='644' y2='44.0' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='48.0' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>100</text>
+<line x1='58' y1='44' x2='58' y2='342' stroke='#111' stroke-width='1.4'/>
+<line x1='58' y1='342' x2='644' y2='342' stroke='#111' stroke-width='1.4'/>
+<text x='16' y='193.0' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111' transform='rotate(-90 16 193.0)'>Percentage of responses (%)</text>
+<rect x='113.7' y='285.4' width='26' height='56.6' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='142.7' y='291.3' width='26' height='50.7' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='171.7' y='130.4' width='26' height='211.6' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='155.66666666666669' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Construction</text>
+<rect x='309.0' y='187.0' width='26' height='155.0' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='338.0' y='276.4' width='26' height='65.6' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='367.0' y='246.6' width='26' height='95.4' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='351.0' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Manufacturing</text>
+<rect x='504.3' y='327.1' width='26' height='14.9' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='533.3' y='273.5' width='26' height='68.5' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='562.3' y='124.5' width='26' height='217.5' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='546.3333333333334' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Chemical</text>
+<rect x='198.5' y='376' width='14' height='10' fill='#333' stroke='#111' stroke-width='0.6'/>
+<text x='217.5' y='386' font-size='12' font-family='Arial, Helvetica, sans-serif' fill='#111'>Coverall</text>
+<rect x='283.7' y='376' width='14' height='10' fill='#888' stroke='#111' stroke-width='0.6'/>
+<text x='302.7' y='386' font-size='12' font-family='Arial, Helvetica, sans-serif' fill='#111'>Respirator</text>
+<rect x='383.7' y='376' width='14' height='10' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='402.7' y='386' font-size='12' font-family='Arial, Helvetica, sans-serif' fill='#111'>Goggles</text>
+</svg>

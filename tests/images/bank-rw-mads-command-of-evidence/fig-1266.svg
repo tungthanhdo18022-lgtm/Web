@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="278" viewBox="0 0 420 278" font-family="Liberation Serif, serif">
+<text x="210" y="16" text-anchor="middle" font-size="13" font-weight="bold">Purchasing Drivers for Global Customers</text>
+<line x1="58" y1="192.0" x2="408" y2="192.0" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="196.0" text-anchor="end" font-size="11">0</text>
+<line x1="58" y1="152.1" x2="408" y2="152.1" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="156.1" text-anchor="end" font-size="11">20</text>
+<line x1="58" y1="112.1" x2="408" y2="112.1" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="116.1" text-anchor="end" font-size="11">40</text>
+<line x1="58" y1="72.2" x2="408" y2="72.2" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="76.2" text-anchor="end" font-size="11">60</text>
+<line x1="58" y1="32.2" x2="408" y2="32.2" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="36.2" text-anchor="end" font-size="11">80</text>
+<line x1="58" y1="22" x2="58" y2="192" stroke="#000" stroke-width="1"/>
+<line x1="58" y1="192" x2="408" y2="192" stroke="#000" stroke-width="1"/>
+<text x="14" y="107" text-anchor="middle" font-size="11" transform="rotate(-90 14 107)">Percent of respondents favoring products</text>
+<text x="101.8" y="206" text-anchor="middle" font-size="11">made by a</text>
+<text x="101.8" y="218" text-anchor="middle" font-size="11">brand I trust</text>
+<text x="189.2" y="206" text-anchor="middle" font-size="11">made from</text>
+<text x="189.2" y="218" text-anchor="middle" font-size="11">natural materials</text>
+<text x="276.8" y="206" text-anchor="middle" font-size="11">made by an environmentally</text>
+<text x="276.8" y="218" text-anchor="middle" font-size="11">friendly company</text>
+<text x="364.2" y="206" text-anchor="middle" font-size="11">made by a company</text>
+<text x="364.2" y="218" text-anchor="middle" font-size="11">committed to my community</text>
+<text x="233" y="232" text-anchor="middle" font-size="11">Purchasing drivers</text>
+<rect x="66.8" y="68.2" width="34.0" height="123.8" fill="#1f1f1f"/>
+<text x="84.2" y="64.2" text-anchor="middle" font-size="11">62</text>
+<rect x="101.8" y="48.2" width="34.0" height="143.8" fill="#5f5f5f"/>
+<text x="119.2" y="44.2" text-anchor="middle" font-size="11">72</text>
+<rect x="154.2" y="78.1" width="34.0" height="113.9" fill="#1f1f1f"/>
+<text x="171.8" y="74.1" text-anchor="middle" font-size="11">57</text>
+<rect x="189.2" y="54.2" width="34.0" height="137.8" fill="#5f5f5f"/>
+<text x="206.8" y="50.2" text-anchor="middle" font-size="11">69</text>
+<rect x="241.8" y="102.1" width="34.0" height="89.9" fill="#1f1f1f"/>
+<text x="259.2" y="98.1" text-anchor="middle" font-size="11">45</text>
+<rect x="276.8" y="76.1" width="34.0" height="115.9" fill="#5f5f5f"/>
+<text x="294.2" y="72.1" text-anchor="middle" font-size="11">58</text>
+<rect x="329.2" y="112.1" width="34.0" height="79.9" fill="#1f1f1f"/>
+<text x="346.8" y="108.1" text-anchor="middle" font-size="11">40</text>
+<rect x="364.2" y="88.1" width="34.0" height="103.9" fill="#5f5f5f"/>
+<text x="381.8" y="84.1" text-anchor="middle" font-size="11">52</text>
+<rect x="58" y="241" width="12" height="12" fill="#1f1f1f"/>
+<text x="74" y="252" font-size="11">all respondents</text>
+<rect x="58" y="257" width="12" height="12" fill="#5f5f5f"/>
+<text x="74" y="268" font-size="11">respondents willing to pay more for su</text>
+</svg>

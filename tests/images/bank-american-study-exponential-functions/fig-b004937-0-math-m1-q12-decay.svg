@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="420" viewBox="0 0 460 420">
+<line x1="55.0" y1="350.0" x2="55.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="92.0" y1="350.0" x2="92.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="129.0" y1="350.0" x2="129.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="166.0" y1="350.0" x2="166.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="203.0" y1="350.0" x2="203.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="240.0" y1="350.0" x2="240.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="277.0" y1="350.0" x2="277.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="314.0" y1="350.0" x2="314.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="351.0" y1="350.0" x2="351.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="388.0" y1="350.0" x2="388.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="425.0" y1="350.0" x2="425.0" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="350.0" x2="425.0" y2="350.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="321.4" x2="425.0" y2="321.4" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="292.9" x2="425.0" y2="292.9" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="264.3" x2="425.0" y2="264.3" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="235.7" x2="425.0" y2="235.7" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="207.1" x2="425.0" y2="207.1" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="178.6" x2="425.0" y2="178.6" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="150.0" x2="425.0" y2="150.0" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="121.4" x2="425.0" y2="121.4" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="92.9" x2="425.0" y2="92.9" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="55.0" y1="64.3" x2="425.0" y2="64.3" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="240.0" y1="350.0" x2="240.0" y2="42.0" stroke="black" stroke-width="1.6"/>
+<polygon points="240.0,36.0 236.0,46.0 244.0,46.0" fill="black"/>
+<line x1="55.0" y1="207.1" x2="417.0" y2="207.1" stroke="black" stroke-width="1.6"/>
+<polygon points="423.0,207.14285714285714 413.0,203.14285714285714 413.0,211.14285714285714" fill="black"/>
+<text x="248.0" y="199.1" font-size="13">O</text>
+<text x="55.0" y="367.0" font-size="12" text-anchor="middle">-5</text>
+<text x="425.0" y="367.0" font-size="12" text-anchor="middle">5</text>
+<text x="48.0" y="354.0" font-size="12" text-anchor="end">-5</text>
+<text x="48.0" y="68.3" font-size="12" text-anchor="end">5</text>
+<polyline points="145.7,50.0 154.9,66.4 164.2,88.8 173.4,107.7 182.7,123.5 191.9,136.8 201.2,148.0 210.4,157.4 219.7,165.3 228.9,172.0 238.2,177.6 247.4,182.3 256.6,186.2 265.9,189.6 275.1,192.4 284.4,194.7 293.6,196.7 302.9,198.3 312.2,199.7 321.4,200.9 330.6,201.9 339.9,202.7 349.2,203.4 358.4,204.0 367.6,204.5 376.9,204.9 386.1,205.3 395.4,205.6 404.6,205.8 413.9,206.0 423.1,206.2" fill="none" stroke="black" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

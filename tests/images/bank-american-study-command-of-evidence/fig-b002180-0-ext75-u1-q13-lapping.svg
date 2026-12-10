@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="450" viewBox="0 0 660 450" font-family="DejaVu Sans, sans-serif">
+<title>Lapping Frequency by Feline Mass</title>
+<rect x="0" y="0" width="660" height="450" fill="#ffffff"/>
+<text x="330" y="30" font-size="16" text-anchor="middle" font-weight="bold" fill="#000">Lapping Frequency by Feline Mass</text>
+<text x="16" y="215" font-size="13" text-anchor="middle" fill="#000" transform="rotate(-90 16 215)">Frequency (laps per second)</text>
+<line x1="70" y1="370.0" x2="480" y2="370.0" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="374.0" font-size="12" text-anchor="end" fill="#000">1.0</text>
+<line x1="70" y1="318.3333333333333" x2="480" y2="318.3333333333333" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="322.3333333333333" font-size="12" text-anchor="end" fill="#000">1.5</text>
+<line x1="70" y1="266.6666666666667" x2="480" y2="266.6666666666667" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="270.6666666666667" font-size="12" text-anchor="end" fill="#000">2.0</text>
+<line x1="70" y1="215.0" x2="480" y2="215.0" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="219.0" font-size="12" text-anchor="end" fill="#000">2.5</text>
+<line x1="70" y1="163.33333333333334" x2="480" y2="163.33333333333334" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="167.33333333333334" font-size="12" text-anchor="end" fill="#000">3.0</text>
+<line x1="70" y1="111.66666666666663" x2="480" y2="111.66666666666663" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="115.66666666666663" font-size="12" text-anchor="end" fill="#000">3.5</text>
+<line x1="70" y1="60.0" x2="480" y2="60.0" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="64.0" font-size="12" text-anchor="end" fill="#000">4.0</text>
+<rect x="70" y="60" width="410" height="310" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="70.0" y="390" font-size="12" text-anchor="middle" fill="#000">1</text>
+<line x1="70.0" y1="370" x2="70.0" y2="378" stroke="#000" stroke-width="1"/>
+<text x="206.66666666666666" y="390" font-size="12" text-anchor="middle" fill="#000">10</text>
+<line x1="206.7" y1="370" x2="206.7" y2="378" stroke="#000" stroke-width="1"/>
+<text x="343.3333333333333" y="390" font-size="12" text-anchor="middle" fill="#000">100</text>
+<line x1="343.3" y1="370" x2="343.3" y2="378" stroke="#000" stroke-width="1"/>
+<text x="480.0" y="390" font-size="12" text-anchor="middle" fill="#000">1,000</text>
+<line x1="480.0" y1="370" x2="480.0" y2="378" stroke="#000" stroke-width="1"/>
+<text x="275" y="438" font-size="13" text-anchor="middle" fill="#000">Mass (kilograms)</text>
+<line x1="152.3" y1="65.2" x2="408.5" y2="318.3" stroke="#000" stroke-width="2"/>
+<polygon points="165.52590059258927,98.5 158.52590059258927,112.5 172.52590059258927,112.5" fill="#000"/>
+<rect x="232.1613525883641" y="152.16666666666669" width="12" height="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="307.8495675642133" cy="199.50000000000003" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<polygon points="313.01400421909796,258.6666666666667 306.01400421909796,272.6666666666667 320.01400421909796,272.6666666666667" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="381.4296587968866" cy="302.83333333333337" r="6" fill="#000"/>
+<rect x="497" y="74" width="12" height="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519" y="84" font-size="13" text-anchor="start" fill="#000">bobcat</text>
+<polygon points="503,102 496,116 510,116" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519" y="114" font-size="13" text-anchor="start" fill="#000">leopard</text>
+<polygon points="503,132 496,146 510,146" fill="#000"/>
+<text x="519" y="144" font-size="13" text-anchor="start" fill="#000">house cat</text>
+<circle cx="503" cy="170" r="6" fill="#000"/>
+<text x="519" y="174" font-size="13" text-anchor="start" fill="#000">lion</text>
+<circle cx="503" cy="200" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519" y="204" font-size="13" text-anchor="start" fill="#000">cheetah</text>
+</svg>

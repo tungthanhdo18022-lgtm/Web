@@ -1,0 +1,1581 @@
+SATLibrary.register({
+  id: 'real-2026-10-asia-v6',
+  source: String.raw`---
+title: October 2026 Asia-v6
+author: tunn.sat
+date: 2026-10
+description: Full-length Digital SAT test — 54 Reading and Writing and 44 Math questions.
+section: real
+time: 134
+---
+
+## Reading and Writing Module 1 | 32
+
+1.
+
+The success of the 606 Trail in Chicago, Illinois—an elevated park and trail showcasing various community public art projects—exemplifies how collaborative art initiatives can ______ their communities in multiple ways, including enhancing public spaces and encouraging local shopping.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+A. avoid
+B. deny
+C. predict
+D. enrich
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: The sentence describes art initiatives improving public spaces and encouraging shopping — that is, benefiting their communities. “Enrich” is the only choice meaning to improve or benefit.
+
+2.
+
+Commercial truck drivers sometimes transport temperature-sensitive goods like fresh produce through a variety of external conditions that can affect temperatures inside cargo areas, ______ the use of specialized equipment to continuously and automatically monitor and adjust refrigeration settings to prevent the goods from spoiling.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+A. necessitating
+B. obviating
+C. rescinding
+D. extolling
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Because external conditions can affect cargo temperatures, drivers need equipment that monitors and adjusts refrigeration — the conditions make such equipment necessary. “Necessitating” fits.
+
+3.
+
+The following text is from William Shakespeare's circa 1601 play Twelfth Night. Viola is speaking to a ship captain who has come to her aid.
+
+There is a <u>fair</u> behaviour in thee, Captain; And though that nature with a beauteous wall Doth oft close in pollution, yet of thee I will believe thou hast a mind that suits With this thy <u>fair</u> and outward character. As used in the text, what do the first and second instances, respectively, of “fair” most nearly mean?
+
+A. Honorable, pleasing
+B. Light, lawful
+C. Impartial. ample
+D. Satisfactory, evenhanded
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Viola says she believes the Captain has a mind matching his outward appearance: the first “fair” describes his honorable character, the second his pleasing looks. “Honorable, pleasing” captures both.
+
+4.
+
+Environmental regulations now require HVAC (heating, ventilation, and air conditioning) technicians to ______ R-22 refrigerant from existing cooling systems rather than venting it during repairs; this careful collection process prevents the ozone-depleting substance from causing atmospheric damage and allows for proper disposal or reclamation later.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+A. shield
+B. measure
+C. release
+D. recover
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Technicians must collect the refrigerant rather than venting it, so it can be disposed of or reclaimed. “Recover” means to get back or reclaim.
+
+5.
+
+The following text is adapted from John Matheus's 1925 short story “Fog.”
+
+The fog extended its tentacles over city and river, gradually obliterating traces of familiar landscapes. At five-thirty the old Panhandle bridge, supported by massive sandstone pillars, stalwart, as when erected fifty years before to serve a generation now passed behind the portals of life, had become a spectral outline against the sky.
+
+As used in the text, what does the word “traces” most nearly mean?
+
+A. Copies
+B. Indications
+C. Debris
+D. Reminiscences
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: The fog gradually hid the familiar landscape, so “traces” means the visible signs or indications of it. “Indications” fits.
+
+6.
+
+The Reckoning and Resilience (2022) exhibition at Duke University's Nasher Museum of Art in Durham, North Carolina, was curated to feature the work of thirty North Carolina artists. The included artists represent a wide variety of artistic disciplines, from painters such as Jessica Clark to the videographer Jibade-Khalil Huffman. In its inclusion of many borrowed works, the exhibition is atypical for the Nasher Museum, which tends to curate its exhibitions around the permanent collection of contemporary art that it owns.
+
+Which choice best describes the overall structure of the text?
+
+A. It presents the unusual goals curators had for an art exhibition, then evaluates whether the curators achieved those goals.
+B. It discusses the wide range of disciplines represented in an art exhibition, then explains why curators included works in those disciplines.
+C. It provides an overview of an art exhibition, then explains what makes the exhibition unusual for the institution that organized it.
+D. It explains how an art exhibition differs from many other exhibitions, then analyzes the significance of that difference.
+Answer: C
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: The text first gives an overview of the exhibition and then explains what makes it unusual for the Nasher Museum — it features borrowed works rather than the permanent collection.
+
+7.
+
+Text 1 is adapted from Charles Baudelaire's circa 1860 prose poem “Crowds,” translated by Arthur Symons in 1919. Text 2 is a work of literary criticism about Baudelaire.
+
+Text 1
+
+It is not given to every man to take a bath of multitude: to play upon crowds is an art.... Multitude, solitude: equal terms mutually convertible by the active and begetting poet. He who does not know how to people his solitude, does not know either how to be alone in a busy crowd. The poet enjoys this incomparable privilege, to be at once himself and others.... He enters at will the personality of every man. For him alone, every place is vacant; and if certain places seem to be closed against him, that is because in his eyes they are not worth the trouble of visiting.
+
+Text 2
+
+As ubiquitous as he is indolent, the quintessentially Parisian (and always male) figure of the flâneur pervades Baudelaire's early prose poems. The flâneur is defined by his privilege and leisure but above all by his detached but all-consuming gaze, through which he partakes of—without fully taking part in—the dense urban milieu.
+
+Based on the texts, which choice best explains why the poet depicted in Text 1 exemplifies the figure of the flâneur described in Text 2?
+
+A. The poet can be present among crowds even as he maintains the stance of a somewhat removed observer.
+B. The poet ultimately prefers solitude but finds himself imagining the presence of crowds when he is alone.
+C. The poet chooses to spend most of his leisure time among crowds rather than with individual acquaintances.
+D. The poet draws artistic inspiration from the emotions he experiences while among crowds.
+Answer: A
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Hard
+Explanation: Text 1’s poet is “at once himself and others” in a crowd, entering others’ personalities at will while remaining apart; Text 2 defines the flâneur by a detached but all-consuming gaze through which he partakes of urban life without fully taking part in it. The poet therefore exemplifies the flâneur by being present among crowds as a somewhat removed observer.
+
+8.
+
+Through the Urban Wildlife Information Network, citizen scientists systematically document animals they observe in metropolitan areas. Participants record not just which species they see but also the species' behaviors and nearby urban features, such as artificial lighting, buildings, and green spaces. The resulting database helps researchers understand how animals adapt to human-dominated landscapes and informs city planning and conservation efforts that benefit both people and wildlife.
+
+What does the text indicate is a benefit of the information collected by participants in the Urban Wildlife Information Network?
+
+A. It ranks the popularity of green spaces with city residents.
+B. It identifies which animal species are becoming extinct.
+C. It informs city planning and conservation efforts.
+D. It inspires tourists to visit metropolitan areas.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: The text says the database “informs city planning and conservation efforts that benefit both people and wildlife.”
+
+9.
+
+Life Among the Paiutes is an 1882 autobiographical narrative by Sarah Winnemucca Hopkins. In the work, Winnemucca creates suspense by emphasizing her physical response to an event, writing ______
+
+Which quotation from Life Among the Paiutes most effectively illustrates the claim?
+
+A. “That same fall, after my grandfather came home, he told my father to take charge of his people and hold the tribe, as he was going back to California with as many of his people as he could get to go with him.”
+B. “So ended our feast, and every family went to its own home in the pine-nut mountains, and remained there till the pine-nuts were ripe. They ripen about the last of June.”
+C. “Oh, how my heart jumped when I heard a noise close by. It was a horse running towards us. We had to lie down close to the ground. It came close to us and stopped. Oh, how my heart beat! I thought whoever it was would hear my heart beat.”
+D. “Late in that fall, there came news that my grandfather was on his way home. Then my father took a great many of his men and went to meet his father, and there came back a runner, saying, that all our people must come together.”
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Winnemucca creates suspense by emphasizing her physical response — her heart jumping and beating. The quotation about her heart jumping when she heard a noise illustrates that claim.
+
+10.
+
+Latino Population Share and Share of LOBs in Four US Metropolitan Areas
+| Metropolitan area | Latino population | Latino population share | Number of LOBs | Share of LOBs |
+| --- | --- | --- | --- | --- |
+| Los Angeles–Long Beach–Anaheim | 5,979,000 | 45.1% | 393,051 | 26.5% |
+| Miami–Fort Lauderdale–West Palm Beach | 2,554,000 | 43.3% | 423,163 | 47.0% |
+| Houston–The Woodlands–Sugar Land | 2,335,000 | 36.4% | 164,923 | 27.2% |
+| Phoenix–Mesa–Scottsdale | 1,347,000 | 30.1% | 54,393 | 16.0% |
+
+In their chapter of Advancing U.S. Latino Entrepreneurship (2020), Iliana Perez and her coauthor analyze data on the Latino population share and the share of Latino-owned businesses (LOBs) in US metropolitan areas with Latino populations that are among the largest in the country. The authors note for nearly all the metropolitan areas included in their analysis, the Latino population share is larger than the share of LOBs. The exception is ______
+
+Which choice most effectively uses data from the table to complete the statement?
+
+A. Houston–The Woodlands–Sugar Land.
+B. Miami–Fort Lauderdale–West Palm Beach.
+C. Los Angeles–Long Beach–Anaheim.
+D. Phoenix–Mesa–Scottsdale.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Easy
+Explanation: In the table, the Latino population share exceeds the LOB share for every area except Miami–Fort Lauderdale–West Palm Beach, where the LOB share (47.0%) is larger than the population share (43.3%).
+
+11.
+
+To measure whether countries in free trade agreements (FTAs)—agreements among nations to reduce tariffs, duties, and other trade barriers—experience changes in total agricultural exports, economist Kayode Ajewole and colleagues calculated average export growth rates for several countries over the five years before and the five years after entering an FTA with the United States. The graph shows the results for three countries in the study. Consulting the graph, a student claims that joining an FTA increases the rate of growth of a country's total agricultural exports.
+
+![Average Total Agricultural Export Growth Rate|260](tests/images/real-2026-10-asia-v6/rw1-q11.svg)
+
+Which choice best describes data from the graph that weaken the student's claim?
+
+A. Over the five years after Honduras joined CAFTA-DR, agricultural exports from Honduras grew at a rate of about 28.8 percent, which is higher than the rate over the five years before Honduras joined the agreement.
+B. All the countries shown had positive growth in agricultural exports over the five years after joining their respective FTAs, but their rates of export growth varied.
+C. Although agricultural exports from Chile grew over the five years after Chile joined CLFTA, their growth rate was even higher in the five years before CLFTA.
+D. Although agricultural exports from Jordan decreased over the five years before JOFTA, a reversal in this trend was observed over the five years after Jordan joined JOFTA.
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Chile’s export growth was about 26% before CLFTA but only about 10% after it, so joining the FTA did not increase its growth rate — this weakens the claim.
+
+12.
+
+The writer and illustrator of Moominsummer Madness (1970) and many other Moomin stories for children didn't initially set out to be known as a children's author. While Tove Jansson accomplished a great deal as a painter and cartoonist, she became widely popular as the creator of the Moomin characters she is still best remembered for today—Moomintroll, Little My, and other eccentric figures. A student who is researching children's literature asserts that even though this outcome wasn't what Jansson had intended, <u>she committed to the role she found herself in.</u>
+
+Which statement, if true, would best illustrate the student's claim in the underlined text?
+
+A. Jansson created her own magazine when she was thirteen years old and sold copies of it at her school.
+B. Jansson resigned from creating a daily Moomin comic strip in 1959 after working on it for seven years, and her brother Lars took her place.
+C. Jansson wrote Moominsummer Madness and other Moomin stories but also published many memorable political cartoons.
+D. Jansson was an intensely private person but still responded personally to thousands of letters from fans writing about the Moomins.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Jansson “committed to the role she found herself in” — she embraced being a children’s author. Responding personally to thousands of letters from Moomin fans illustrates that commitment.
+
+13.
+
+Blue holes, such as the Great Blue Hole near Belize, are large seawater sinkholes that tend to have varying water density and irregularities in their steep walls. In 2021, researchers studied the previously unexplored Taam Ja' Blue Hole (TJBH) in Chetumal Bay, Mexico; using echo sounder mapping, they determined its maximum depth to be about 274 meters. In the complex environments of blue holes, however, echo sounder mapping has limitations. So, in 2023, Laura Carrillo and colleagues employed a conductivity, temperature, and depth (CTD) profiler to remeasure the depth of the TJBH. The profiler recorded depths around 420 meters but was unable to confirm detection of the bottom of the hole, suggesting that ______
+
+Which choice most logically completes the text?
+
+A. although the maximum depth of the TJBH has yet to be conclusively detected, the bottom of the hole is most likely between 274 and 420 meters below sea level.
+B. although both echo sounder mapping and the CTD profiler have known limitations, they produce reliable estimations of the depth of blue holes when used together.
+C. while the CTD profiler can discern the properties of underwater terrains more comprehensively than echo sounder mapping can, echo sounder mapping produces more accurate measurements at greater underwater depths.
+D. while the CTD profiler may be better suited than echo sounder mapping for measuring the depth of blue holes, another measurement approach is likely needed to ascertain the maximum depth of the TJBH.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: The CTD profiler recorded depths around 420 meters but could not confirm the bottom, so another measurement approach is likely needed to ascertain the maximum depth.
+
+14.
+
+Given a growing market in organic foods, grocery stores want to understand what factors make organic food options more appealing to customers than nonorganic foods, including placement in a store, pricing, and advertising. According to some studies, social media posts and dedicated organic product sections are among the most effective ways to increase sales of organic foods. However, most interventions have had varied success: for instance, price reductions and in-store promotional messaging have been found to be effective only for certain categories of customers buying organic foods of only certain types, and only in some stores. This finding suggests that grocery stores hoping to improve their performance in the growing market would most benefit from ______
+
+Which choice most logically completes the text?
+
+A. instituting rotating price reductions on organic foods to draw customers' attention to different products at different times.
+B. combining in-store promotional messaging with social media messaging to ensure customers are aware of certain features of organic products.
+C. ensuring that organic products are clearly distinguished from nonorganic products in terms of messaging, placement, and price.
+D. gathering information about localized customer preferences to deploy sales tactics for organic foods more strategically at each store.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Because interventions work only for certain customers, products, and stores, stores would benefit most from gathering information about localized customer preferences to deploy tactics more strategically.
+
+15.
+
+Trade with other societies was vital to the Aksumite Empire, which reigned in northeast Africa from around 100 CE to 940 CE. Its people profited by selling wheat, gold, and salt, items that ______ greatly in demand.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. were
+B. is
+C. has been
+D. was
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: “Items” is plural, so the verb must be plural: “were greatly in demand.”
+
+16.
+
+Self-Portrait at a Spinet is one of dozens of remaining works by the Italian Renaissance artist Sofonisba Anguissola. ______ in 1554, her painting can now be found at the Museo Nazionale di Capodimonte in Naples.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. Was completed
+B. Completed
+C. Will complete
+D. Completes
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: The blank needs a participle modifying “her painting”: “Completed in 1554, her painting can now be found…” Only “Completed” works; “Was completed” would leave the opening clause without a subject to carry the sentence.
+
+17.
+
+Charya Burt is a US-based Cambodian classical dance performer. In 2018, she created Silenced, a tribute to Cambodian pop icon Ros ______ performance pairs large video projections with 1960s Cambodian pop music to create an immersive visual and musical backdrop.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. Sereysothea the
+B. Sereysothea. The
+C. Sereysothea, the
+D. Sereysothea but the
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Easy
+Explanation: The sentence needs a period after “Sereysothea” to end the first sentence, then “The performance pairs…” begins a new one.
+
+18.
+
+Japanese bonsai artist Masashi Hirao has crafted an approach that transforms the acts of pruning, wiring, and planting into dynamic public performances. Audiences are entertained as they watch his creative process unfold, with Hirao rhythmically ______ trees to music.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. shape
+B. shaped
+C. shaping
+D. shapes
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: The phrase “with Hirao rhythmically ______ trees to music” needs the present participle “shaping” to parallel “pruning, wiring, and planting.”
+
+19.
+
+Emory Sekaquaptewa, a Hopi anthropologist and lexicographer, helped compile a bilingual Hopi-English dictionary published in 1998. Containing almost 30,000 entries, ______
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. knowledge of the Hopi language was preserved by the dictionary, which was considered a model for future lexicographers.
+B. the dictionary's preservation of knowledge of the Hopi language was considered a model for future lexicographers.
+C. the dictionary preserved knowledge of the Hopi language and was considered a model for future lexicographers.
+D. future lexicographers considered the dictionary, which preserved knowledge of the Hopi language, as a model.
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: The participial phrase “Containing almost 30,000 entries” must modify “the dictionary”: only “the dictionary preserved knowledge…” has “the dictionary” as the subject.
+
+20.
+
+In their 2019 study of butterfly diversity at Rupa Lake in Nepal, researcher Hari Adhikari and his colleagues counted eight Paris peacock ______ to the Papilionidae family, the Paris peacock (Papilio paris) is known to be rare.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. butterflies and belonging
+B. butterflies belonging
+C. butterflies, belonging
+D. butterflies. Belonging
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Easy
+Explanation: The first sentence ends after “butterflies”; the participial phrase “Belonging to the Papilionidae family” then modifies “the Paris peacock” in a new sentence.
+
+21.
+
+The frogfish's sophisticated hunting strategy relies on a modified dorsal spine called the illicium that features a specialized terminal appendage at its ______ potential food items, like worms, shrimp, or small fish, the appendage evolved to function as a fishing rod to lure prey.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. tip and mimicking
+B. tip, mimicking
+C. tip mimicking
+D. tip. Mimicking
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: The first sentence ends after “tip”; “Mimicking potential food items…” begins a new sentence describing the appendage.
+
+22.
+
+Plant species known as metal hyperaccumulators can help remove heavy metal pollutants from soil. Phalaris arundinacea, or reed canary grass, for instance, can absorb a large quantity of cadmium and store it safely in its roots and shoots. ______ its roots may not reach far enough into the soil and could leave trace amounts of cadmium.
+
+Which choice completes the text with the most logical transition?
+
+A. On the contrary, a pollutant such as cadmium can be removed from the soil;
+B. Moreover, the plant is potentially useful in removing accumulated metals;
+C. For this reason, the plant has useful applications in soil quality restoration;
+D. That said, the plant may not always be able to remove all of the pollutant;
+Answer: D
+Domain: Standard English Conventions
+Skill: Transitions
+Difficulty: Easy
+Explanation: “That said” introduces the limitation that the plant may not always remove all of the pollutant, contrasting with its usefulness.
+
+23.
+
+In 2022 the EQUULEUS satellite, which observes near-Earth asteroids and lunar meteoroid impacts, maintained an orbit at the Earth-Moon L2 Lagrange point—a position on the opposite side of the Moon from Earth. ______ the gravitational forces of Earth and the Moon reach an equilibrium found in very few other locations, allowing spacecraft such as EQUULEUS to remain in the same position relative to the Moon as they orbit Earth.
+
+Which choice completes the text with the most logical transition?
+
+A. Admittedly,
+B. Regardless,
+C. There,
+D. For example,
+Answer: C
+Domain: Standard English Conventions
+Skill: Transitions
+Difficulty: Easy
+Explanation: “There” points to the L2 Lagrange point just described, where the gravitational forces reach equilibrium.
+
+24.
+
+It's tempting to think that the chaotic scene depicted in Joseph Heintz the Younger's painting Competition on the Ponte dei Pugni in Venice (1673) could only have existed in the artist's imagination: a bridge is covered with dozens of brawling men, some tumbling into the canal below, and throngs of excited spectators crowd the sidewalks, gondolas, and windows of surrounding buildings. ______ such dramatic competitions between rival neighborhood factions were regular occurrences in seventeenth-century Venice.
+
+Which choice completes the text with the most logical transition?
+
+A. In other words,
+B. In reality,
+C. As a result,
+D. Similarly,
+Answer: B
+Domain: Standard English Conventions
+Skill: Transitions
+Difficulty: Medium
+Explanation: “In reality” contrasts the assumption that the scene existed only in the artist’s imagination with the fact that such competitions were regular occurrences.
+
+25.
+
+As a sculptor, Robert Browning didn't possess skills beyond those of a hobbyist, though the time he spent sculpting likely inspired his tactile portrayal of abstract concepts in his poetry. ______ in his 1855 poem “Bishop Blougram's Apology,” Browning presents thought and consciousness as having a texture that can be altered by hand: “the great bishop rolled him out a mind / Long crumpled, till creased consciousness lay smooth.”
+
+Which choice completes the text with the most logical transition?
+
+A. Even so,
+B. Likewise,
+C. Indeed,
+D. Additionally,
+Answer: C
+Domain: Standard English Conventions
+Skill: Transitions
+Difficulty: Hard
+Explanation: “Indeed” confirms and reinforces the preceding point: Browning’s sculpting inspired his tactile portrayal, as shown in the poem.
+
+26.
+
+While researching a topic, a student has taken the following notes:
+- Lobsters, sea urchins, and horseshoe crabs are sea creatures.
+- Lobsters have ten legs, two large claws, and a hard outer covering.
+- Sea urchins have no arms and a hard outer covering.
+- Horseshoe crabs have a horseshoe-shaped body and a hard outer covering.
+
+The student wants to say what physical feature is the same for all three sea creatures. Which choice best uses information from the notes to do this?
+
+A. All three sea creatures have no arms.
+B. All three sea creatures have horseshoe-shaped bodies.
+C. All three sea creatures have a hard outer covering.
+D. All three sea creatures have two large claws.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: All three creatures — lobsters, sea urchins, and horseshoe crabs — are described as having a hard outer covering.
+
+27.
+
+While researching a topic, a student has taken the following notes:
+- In a 2021 study, researchers showed participants an unaltered image of a popular character or logo alongside two slightly altered versions.
+- Kirby is a cartoon creature with ovals on its cheeks.
+- In the first alteration, the creature had nothing on its cheeks.
+- In the second alteration, the creature had pink rings on its cheeks.
+- Participants were asked to identify the correct version.
+- 68.7% of participants selected the unaltered image.
+
+The student wants to present a finding from the study. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+A. When participants were asked to identify the correct version of Kirby, 68.7% selected the unaltered image.
+B. Participants were asked to identify the correct version of Kirby, who is a cartoon creature with ovals on its cheeks.
+C. In a 2021 study, researchers asked participants to identify the correct version of Kirby.
+D. Kirby is a cartoon creature with ovals on its cheeks, but in one of the altered versions, the creature had nothing on its cheeks.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: The finding to present is that 68.7% of participants selected the unaltered image when asked to identify the correct version of Kirby.
+
+## Reading and Writing Module 2 | 32
+
+1.
+
+Weather patterns, market trends, input costs, labor availability, equipment maintenance, and biological cycles are all variables that farmers must consider separately and in terms of how they may affect each other, and it is this ______ of factors in particular that makes successful farm management so challenging.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+A. neglect
+B. interplay
+C. misinterpretation
+D. resolution
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: The many variables interact, and it is this interplay of factors that makes farm management challenging.
+
+2.
+
+To maximize ______, package distribution centers employ advanced scheduling systems and strategic staging areas that allow for goods received from warehouses to be immediately transferred to trucks for delivery to their final destinations. Some centers are so efficient that even the largest delivery trucks can be filled in a matter of minutes.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+A. staffing
+B. throughput
+C. liability
+D. overhead
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Distribution centers move goods quickly to trucks; “throughput” is the rate at which goods pass through the system.
+
+3.
+
+While modern composers may often get inspiration from past greats like Ludwig van Beethoven, the extent of their influences is broad. The music of Gabriela Montero, for example, can be said to ______ elements of both the classical European tradition and the social, political, and cultural landscape of her native Venezuela.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+A. foretell
+B. exhibit
+C. defy
+D. neglect
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Montero’s music shows elements of both the classical tradition and Venezuelan culture — it exhibits them.
+
+4.
+
+Researchers have developed algorithms that take into account how various ______ influence production schedules, allowing rapid solution generation for manufacturing planning problems. The algorithms help identify efficient production schedules by processing those quantifiable inputs (e.g., demand patterns and capacity constraints) without exhaustively testing all possible scenarios.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+A. anomalies
+B. parameters
+C. predictions
+D. optimizations
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: The algorithms process quantifiable inputs such as demand patterns and capacity constraints; “parameters” are such measurable factors.
+
+5.
+
+Triplicate Girl's ability to split into three identical versions of herself is illustrative of the lamentably lackluster powers bestowed on many female superheroes, but even those with more formidable powers have been subject to unflattering portrayals that often serve as ______: as the Scarlet Witch, Wanda Maximoff loses control of her reality-altering powers and robs countless fellow mutants of their unique abilities, showing the dangers of possessing great power.
+
+Which choice completes the text with the most logical and precise word or phrase?
+
+A. exonerations
+B. admonitions
+C. obfuscations
+D. venerations
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: The unflattering portrayals of powerful women serve as warnings about the dangers of great power — “admonitions.”
+
+6.
+
+Research on minor solar eruptions in magnetically quiet regions revealed an interesting pattern. <u>Material expelled during these events follows a narrow arc trajectory back to the Sun's surface.</u> High-resolution images show these eruptions produce thin streams of hot gas moving at speeds between 55 and 200 kilometers per second. Although these are impressive velocities, they are not sufficient to overcome the confining forces of the Sun's gravity and magnetic field, so the material is pulled back down.
+
+Which choice best describes the function of the underlined sentence in the text as a whole?
+
+A. It acknowledges an exception to the pattern described in the first sentence of the text.
+B. It presents a research finding that challenges the view mentioned in the first sentence of the text.
+C. It describes a natural phenomenon that is explained later in the text.
+D. It discusses a natural occurrence that leads to the consequences explained later in the text.
+Answer: C
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Easy
+Explanation: The underlined sentence describes the material following a narrow arc back to the Sun — a phenomenon the rest of the text then explains (gravity and the magnetic field pull it back).
+
+7.
+
+Using data from a global consumer-to-consumer retail website, Alfio Ventura, Eve Sarah Troll, and colleagues evaluated whether pricing approaches vary across countries. Although the website will convert prices to the buyers' home currency, most sellers target local markets, so <u>the researchers used virtual private networks to collect prices in each country's predominant currency.</u> They found some striking inter-country differences in pricing strategy, such as the fact that 84.0% of sellers in Puerto Rico price their goods in whole numbers (e.g., \$17) but only 0.3% of sellers in Indonesia do.
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+
+A. It explains a step that the researchers took to ensure that their data accurately reflected sellers' intended prices.
+B. It presents a component of the researchers' methodology that enabled them to convert all prices to the same currency for comparison.
+C. It discusses how the researchers controlled for the possibility that pricing strategies could change depending on the goods being sold.
+D. It describes an aspect of the study design that allowed the researchers to see how buyers in a given country reacted to pricing strategies rarely used in that country.
+Answer: A
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Using VPNs to collect prices in each country’s predominant currency ensured the data reflected sellers’ intended prices rather than converted ones.
+
+8.
+
+Text 1 is from George Eliot's 1860 novel The Mill on the Floss. Text 2 is from Rabindranath Tagore's 1921 nonfiction book Glimpses of Bengal.
+
+Text 1
+
+The wood I walk in on this mild May day, with the young yellow-brown foliage of the oaks between me and the blue sky, the white star-flowers and the blue-eyed speedwell and the ground ivy at my feet, what grove of tropic <u>palms</u>, what strange ferns or splendid broad-petalled blossoms, could ever thrill such deep and delicate fibres within me as this home scene?
+
+Text 2
+
+My feelings seem to be those of our ancient earth in the daily ecstasy of its sun-kissed life; my own consciousness seems to stream through each blade of grass, each sucking root, to rise with the sap through the trees, to break out with joyous thrills in the waving fields of corn, in the rustling <u>palm</u> leaves.
+
+Which choice best describes a notable difference in how the references to palm trees function in Text 1 and Text 2?
+
+A. While the narrator of Text 1 and the author of Text 2 both discuss palm trees to suggest the value of experiencing the natural world, only the narrator of Text 1 alludes to the labor that goes into cultivating real palm trees.
+B. While the narrator of Text 1 and the author of Text 2 both refer to metaphorical palm trees, only the narrator of Text 1 suggests that the palm trees are representative of home.
+C. While palm trees serve to evoke natural beauty in both texts, only the author of Text 2 expresses a close sense of identification with palm trees.
+D. While palm trees form part of a series conveying the variety of the natural world in both texts, only the author of Text 2 recognizes how closely interconnected palm trees are with other plants in their environment.
+Answer: C
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Medium
+Explanation: In both texts palm trees evoke natural beauty, but only Tagore’s author expresses a close sense of identification with them (“my own consciousness seems to stream through each blade of grass”).
+
+9.
+
+Many linguists support the steppe hypothesis, which holds that the Indo-European language family originated approximately 6,000 years before present (YBP) on the Pontic-Caspian Steppe. Using the novel linguistics approach of computational phylogenetics, a research team proposed an age of approximately 8,120 YBP. As part of their findings, the team also presented a hypothesis as to how Indo-European spread, proposing that a major branch of Indo-European traveled northward from the language family's source to the Pontic-Caspian Steppe, expanding from there across much of Europe.
+
+What does the text most strongly suggest about the steppe hypothesis?
+
+A. It is weakened by the team's findings, though the team's hypothesis nevertheless accounts for the slight possibility that a minor branch of Indo-European originated on the Pontic-Caspian Steppe.
+B. It is incompatible with the team's findings, though the team's hypothesis nevertheless accords a position of importance to the Pontic-Caspian Steppe in the spread of Indo-European.
+C. It is more popular among linguists than other, competing hypotheses, which are better supported by the team's findings than the steppe hypothesis is.
+D. It is based on older and less reliable research approaches than those used by the team, which included the innovative method of computational phylogenetics.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: The team’s older origin (8,120 YBP) contradicts the steppe hypothesis, but their hypothesis still gives the Pontic-Caspian Steppe a key role in the spread of Indo-European.
+
+10.
+
+Highest Major Summits in India
+| Summit | Elevation (meters) | Mountain range | Prominence (meters) |
+| --- | --- | --- | --- |
+| Mount Lakshmi | 6,983 | Rimo Karakoram | 800 |
+| Rishi Pahar | 6,992 | Garhwal Himalaya | 622 |
+| Jongsong Peak | 7,462 | Kangchenjunga Himalaya | 1,298 |
+| Nun-Kun | 7,135 | Zanskar Himalaya | 2,404 |
+| Teram Kangri III | 7,382 | Siachen Karakoram | 520 |
+
+Mountain summits are often described in terms of their elevation, or height above sea level. But a summit's elevation may not be as good an indication of how high the mountain appears to observers as is the summit's prominence, or its height above its surroundings, and these values can differ significantly. For example, the Indian mountain of ______
+
+Which choice most effectively uses data from the table to complete the example?
+
+A. Jongsong Peak has an elevation of 7,462 meters and is considered the highest mountain from the Kangchenjunga Himalaya range.
+B. Nun-Kun has a much higher prominence than does Teram Kangri III.
+C. Nun-Kun has a high prominence but is from a different mountain range than Rishi Pahar, which has a lower prominence.
+D. Jongsong Peak has an elevation of 7,462 meters but a considerably lower prominence of 1,298 meters.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Jongsong Peak’s elevation (7,462 m) is high, but its prominence (1,298 m) is considerably lower — the contrast the passage sets up.
+
+11.
+
+Editor Jared Shurin's enormous 2023 anthology The Big Book of Cyberpunk comprises 108 stories. Shurin's volume is chronologically expansive, featuring such stories as James Tiptree Jr.'s “The Girl Who Was Plugged In” (1973) and Yudhanjaya Wijeratne's “The State Machine” (2020). In his introduction, Shurin defines cyberpunk as a subgenre of speculative fiction concerning “the influence of technology on the scale, the pace, or the pattern of human affairs”; however, some critics assert that <u>cyberpunk is a literary movement that is in large part aesthetic rather than idea driven</u>.
+
+Which quotation from a literary critic would be the most effective evidence in support of the underlined claim?
+
+A. “The stories in The Big Book of Cyberpunk share a number of common themes indicative of cyberpunk as a whole: body modification; resistance to authority; the ways in which technological advancements alter human behavior.”
+B. “Not all the stories anthologized in The Big Book of Cyberpunk were first published as stand-alone short stories in magazines or journals: for example, qntm's 2021 story ‘Lena’ was originally self-published on the author's site qntm.org.”
+C. “Shurin's characterization of cyberpunk is remarkably generous: it is a categorization that might well serve for the entire field of science fiction in general, rather than cyberpunk in particular.”
+D. “A key component of cyberpunk that differentiates it from other subgenres of science fiction is an affection for the totems of 1980s pop culture, such as the mirrored sunglasses that were then popular.”
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: The claim is that cyberpunk is largely aesthetic; a quotation about affection for 1980s pop-culture totems (mirrored sunglasses) supports that.
+
+12.
+
+Cover crops, such as barley, are planted by many farmers between main growing seasons. While these crops are known for increasing biodiversity, Axel Don and his coauthor argued in a 2015 study that cover crops' role in supporting soil carbon sequestration deserves more attention. Cover crops remove carbon dioxide (CO₂) from the air and convert it to organic compounds; some of these compounds are stored in the soil as soil organic carbon (SOC), which contributes to the buildup of SOC stocks over time. Based on data from numerous farm fields, Don and his coauthor concluded that cover crops contribute meaningfully to soil carbon sequestration and, if widely adopted, could help offset agricultural emissions of atmospheric CO₂ and other greenhouse gases.
+
+Which finding, if true, would be most consistent with Don and his coauthor's conclusion?
+
+A. SOC stocks tend to be significantly lower in fields without cover crops compared with fields where cover crops have been grown for several years.
+B. Barley captures considerably more CO in fields where it is the sole cover crop compared with fields where it is grown alongside other species of cover crops.
+C. SOC stocks vary more in fields where cover crops have been grown for decades compared with fields where cover crops have only recently been introduced.
+D. Cover crops generally exhibit reduced carbon sequestration rates in fields exposed to high levels of greenhouse gas emissions compared with fields exposed to low levels of those emissions.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: If cover crops meaningfully build soil organic carbon, fields without them should have lower SOC stocks — exactly what choice A reports.
+
+13.
+
+Employment in Tribal Economies in December 2017 and December 2023 by Sector
+| Economic sector | Approximate total number of employees, 2017 | Percentage of workforce, 2017 | Approximate total number of employees, 2023 | Percentage of workforce, 2023 |
+| --- | --- | --- | --- | --- |
+| Business sector (all tribal businesses) | 220,700 | 66.0% | 232,300 | 65.4% |
+| Leisure and hospitality businesses | 185,100 | 55.3% | 192,300 | 54.2% |
+| Education and healthcare businesses | 19,100 | 5.7% | 21,600 | 6.1% |
+| Other businesses | 16,500 | 5.0% | 18,400 | 5.1% |
+| Public sector (tribal government and public administration) | 113,800 | 34.0% | 122,700 | 34.6% |
+
+Tribal nations employ a large percentage of their populations in tribally owned businesses as well as in government and public administration. This is especially true in Oklahoma and other states with robust tribal economies and large Native populations. Between end-of-year 2017 and end-of-year 2023, the percentage of tribal employees working in the public sector increased, from 34.0% to 34.6%, while the percentage working in the business sector declined from 66.0% to 65.4%.
+
+Which statement about the decline in the percentage of tribal employees working in the business sector is best supported by information in the table?
+
+A. It was offset by changes in leisure and hospitality businesses, since the percentage of employees working in those businesses increased during this period.
+B. It didn't result from an overall contraction of that sector, since the total number of employees in that sector increased by several thousand during this period.
+C. It resulted from widespread workforce redistributions, since several thousand employees left that sector to take new jobs in the public sector during this period.
+D. It was driven primarily by changes in businesses classified as “other,” since those businesses had the lowest number of employees by the end of 2023.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: The business sector’s share fell, but its total employees rose from 220,700 to 232,300 — so the decline did not result from an overall contraction of the sector.
+
+14.
+
+In a 2018 study, Wee-Lee Tan and Yen-Nee Goh found that Malaysian consumers who reported more positive attitudes toward environmentally sustainable residences also reported greater intentions to purchase such properties. Subsequently, another team of researchers surveyed the attitudes of members of various demographic groups in Turkey about a new skin-care product that is environmentally sustainable. Finding that parents of small children had the most positive attitude toward the skin-care product, the researchers, citing the results of Tan and Goh's study, concluded that parents of small children are more likely than other groups to purchase the skin-care product, suggesting that the researchers may have assumed that ______
+
+Which choice most logically completes the text?
+
+A. the perception that goods are environmentally sustainable and the resulting increase in purchase intention are independent of those goods' actual environmental sustainability.
+B. regardless of consumers' demographic characteristics, consumers' attitudes toward goods are strongly influenced by their perceptions of the environmental sustainability of those goods.
+C. the relationship between attitude and purchase intention for environmentally sustainable goods is not substantially affected by the type of good being purchased.
+D. parents of small children in Turkey and parents of small children in Malaysia are similar in their attitudes toward environmentally sustainable goods.
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: The researchers assume the attitude–purchase relationship found for homes in Malaysia applies to a skin-care product in Turkey — that is, that the relationship is not substantially affected by the type of good.
+
+15.
+
+Rare species advantage (RSA) describes the situation in which there are few conspecifics (other members of the same species) in an organism's immediate surroundings, enabling the organism to avoid competition with conspecifics for the same resources; RSA is widely believed to play a crucial role in maintaining ecological stability. Among tree species in the Barro Colorado Island plot (latitude 9.15° N) and other tropical forest sites, there is little correlation between conspecific aggregation and the abundance of a given species in the wider local area, so RSA is expected, but in the Tyson Research Center (latitude 38.52° N) and other temperate forest sites, the aggregation-abundance correlation for tree species is strongly negative. Mathematical modeling suggests, however, that ecological niche distinction may mitigate the apparent risk to temperate ecological stability engendered by this pattern: ______
+
+Which choice most logically completes the text?
+
+A. even though rare tree species in temperate forests tend to cluster with conspecifics more than rare tree species in tropical forests do, they are sufficiently rare locally that they benefit from RSA more than rare tropical species do.
+B. although rare tree species in temperate forests encounter relatively high local competition from conspecifics, they can thrive by exploiting resources that are underexploited by other local species.
+C. while an increase in abundance in one tree species often leads to a reduction in abundance of nearby species, temperate tree species tend to play different roles in the same ecosystem, reducing the expected effect of abundance on aggregation.
+D. as a tree species in temperate forests becomes more abundant, individuals of that species are more likely to be found near conspecifics, enabling abundant species to exploit localized resources to a greater extent than rare species can.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Rare temperate trees face high local competition, but niche distinction lets them thrive by exploiting resources other species underuse.
+
+16.
+
+Sean Carroll, a cosmology expert at the California Institute of Technology, provides a balanced assessment of the theory of quantum mechanics, emphasizing the ______ while also noting that our current understanding of it is severely limited when applied to cosmology as a whole.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. theory's revolutionary insight's
+B. theories' revolutionary insights
+C. theories revolutionary insights'
+D. theory's revolutionary insights
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Hard
+Explanation: The blank needs the possessive singular “theory’s” with the plural “insights”: “the theory’s revolutionary insights.”
+
+17.
+
+To more easily balance the weight of her body on her toes while performing the demanding pointe work that became increasingly common in early 20th-century ballet, internationally known ballerina Anna Pavlova redesigned her pointe shoes. The modifications she made—adding a stiffened leather sole and hardened toe ______ began the modernization of ballet's iconic footwear.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. box
+B. box:
+C. box—
+D. box,
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: The em dash after “toe” closes the parenthetical (“adding a stiffened leather sole and hardened toe”), so “box—” is correct.
+
+18.
+
+Machinists must account for multiple parameters—including material properties, cutting tool geometry, and machine capabilities—when setting up a machining project. Experienced ______ that tool speed and workpiece feed rate recommendations from manufacturer charts are only the first considerations, learn to balance these competing factors by adjusting their parameters based on specific variables, such as the cutting depth, desired surface finish, and workpiece rigidity.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. operators, recognizing
+B. operators, have recognized
+C. operators recognize
+D. operators can recognize
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Hard
+Explanation: The sentence needs a participial phrase: “Experienced operators, recognizing that … recommendations are only the first considerations, learn to balance…”
+
+19.
+
+During a recent investigation, archaeologists ______ an explanation for the consistent and seemingly deliberate placement of petroglyphs (rock carvings) near water analyzed several sites on Caribbean islands. They discovered that many of the pools near petroglyphs had consistent water levels year-round, creating perfect reflecting surfaces for the carved symbols on the rocks.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. sought
+B. seeking
+C. had sought
+D. were seeking
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: The archaeologists were “seeking” an explanation when they analyzed the sites — the present participle fits the ongoing investigation.
+
+20.
+
+For his mash-up “Smells Like Rockin' Robin,” DJ Mark Vidler layered Kurt Cobain's minor-key vocals from “Smells Like Teen Spirit” over the Jackson 5's major-key blues progression from “Rockin' ______ by inserting the grunge singer's vocal melody as pitch-shifted “blue notes” within the pop-soul group's harmonic framework, creates an intensified “bluesy” feeling and subverts the expectations of listeners familiar with either musical source.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. Robin”; a technique that,
+B. Robin.” A technique that
+C. Robin”—a technique that,
+D. Robin,” a technique that
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: The quotation ends with an em dash introducing the appositive “a technique that…”: “Robin”—a technique that, …”
+
+21.
+
+Named for the year in which it was detected by American astronomers, SN 2005gl was a supernova (the explosion of a massive ______ in the constellation Pisces, 200 million light-years from Earth, the transient yet powerful blast propelled particles and debris into space at extremely high speeds.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+
+A. star). Occurring
+B. star) occurring
+C. star), occurring
+D. star) and occurring
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: The parenthetical closes with “)” and the participial phrase follows: “star), occurring 200 million light-years from Earth, the transient yet powerful blast…”
+
+22.
+
+The Hornbostel-Sachs system classifies musical instruments by how they produce sound. For example, an instrument that is popular in Russia called the balalaika produces sound primarily through the vibration of its strings. ______ under the Hornbostel-Sachs system, the balalaika is a chordophone.
+
+Which choice completes the text with the most logical transition?
+
+A. Instead,
+B. Furthermore,
+C. Thus,
+D. Similarly,
+Answer: C
+Domain: Standard English Conventions
+Skill: Transitions
+Difficulty: Medium
+Explanation: “Thus” draws the conclusion: since the balalaika produces sound through vibrating strings, it is a chordophone.
+
+23.
+
+The Republic of Genoa, a sea power based in the Mediterranean port city of Genoa that reached its height around 1600 CE, is considered a thalassocracy—a geopolitical entity whose hegemony resulted from control of the sea rather than of land. Historians classify thalassocracies as distinct from tellurocracies, or land-based powers. ______ the British Empire (1600s–1900s CE) is known for both land and sea supremacy.
+
+Which choice completes the text with the most logical transition?
+
+A. For example, tellurocracies have long overpowered their rivals:
+B. Likewise, thalassocracies are sea-based powers:
+C. Of course, the distinction is not always so neat:
+D. In other words, empires are classified according to their source of power:
+Answer: C
+Domain: Standard English Conventions
+Skill: Transitions
+Difficulty: Hard
+Explanation: “Of course, the distinction is not always so neat” acknowledges that the British Empire fits neither category cleanly.
+
+24.
+
+On July 10, 2015, the US women's national soccer team received a ticker-tape parade in New York City in recognition of their winning the 2015 World Cup. Of the 206 ticker-tape parades held between 1886 and 2022, a number were for achievements in sports. ______ the 2015 soccer team's parade was just one of 26 honoring sports champions.
+
+Which choice completes the text with the most logical transition?
+
+A. In addition.
+B. Nevertheless,
+C. Therefore,
+D. Indeed,
+Answer: D
+Domain: Standard English Conventions
+Skill: Transitions
+Difficulty: Hard
+Explanation: “Indeed” confirms the point: the 2015 parade was just one of 26 honoring sports champions.
+
+25.
+
+Between September 1854 and January 1855, Elizabeth Gaskell's novel North and South was serialized in twenty parts in the magazine Household Words. Scholars typically regard the serial version of Gaskell's novel as less authoritative than the version later published in book form. ______ as scholar Philip Allingham notes, serialized texts were the versions in which the nineteenth-century readership first “saw itself and its world reflected, and to which it responded, often with great emotion.”
+
+Which choice completes the text with the most logical transition?
+
+A. Accordingly, they emphasize the appeal of the serial version for Victorian audiences;
+B. However, others regard the serial version as a more faithful representation of Gaskell's intentions;
+C. Consequently, the book version of the novel is often favored over the serial version;
+D. Still, the serial version is important to an understanding of the novel's historical context;
+Answer: D
+Domain: Standard English Conventions
+Skill: Transitions
+Difficulty: Hard
+Explanation: “Still, the serial version is important to an understanding of the novel’s historical context” concedes the book version’s authority while insisting on the serial version’s importance.
+
+26.
+
+While researching a topic, a student has taken the following notes:
+- Refrigerants are chemical compounds used in cooling technologies, such as air conditioners.
+- Air conditioners can use refrigerants to absorb heat and release cold air.
+- The refrigerant dichloromethane is a hydrochlorocarbon (HCC).
+- HCCs are composed of the elements hydrogen, chlorine, and carbon.
+- The refrigerant tetradecafluorohexane is a perfluorocarbon (PFC).
+- PFCs are composed of fluorine and carbon.
+
+The student wants to contrast dichloromethane and tetradecafluorohexane. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+A. Dichloromethane and tetradecafluorohexane are chemical compounds used in cooling technologies; the compounds are known as refrigerants.
+B. Dichloromethane, a hydrochlorocarbon, is composed of hydrogen, chlorine, and carbon; tetradecafluorohexane, a perfluorocarbon, is composed of fluorine and carbon.
+C. The hydrochlorocarbon dichloromethane and the perfluorocarbon tetradecafluorohexane are both refrigerants that can be used in cooling technologies like air conditioners.
+D. Tetradecafluorohexane, a refrigerant, can be used in cooling technologies to absorb heat and release cold air.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Dichloromethane is a hydrochlorocarbon (hydrogen, chlorine, carbon); tetradecafluorohexane is a perfluorocarbon (fluorine and carbon) — the contrast is in their composition.
+
+27.
+
+While researching a topic, a student has taken the following notes:
+- Researchers William J. Pestle, Carmen Laguer-Díaz, and colleagues compared two archaeological sites in Puerto Rico.
+- Finding: The Ortiz site (in use from 2330 BCE to 310 CE) featured a wide variety of shells, marine animal remains, and stone artifacts.
+- The researchers hypothesize that the site was a habitation site.
+- Finding: The CRNWR_P13 site (in use from 810 BCE to 280 CE) primarily featured a midden of shells from the local environment.
+- The researchers hypothesize that the site was used for collecting marine resources.
+
+The student wants to challenge the claim that the sites served identical functions. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+A. The researchers suggest different functions for the Ortiz and CRNWR_P13 sites, but further evidence is likely to refute these hypotheses entirely.
+B. Although both sites featured shells, evidence suggests that the Ortiz site was more than just a place to collect marine resources.
+C. Given the presence of shells at both sites, one should be careful not to dismiss the fact that they were both used as sites for collecting marine resources.
+D. As the researchers hypothesize, the Ortiz site was in use longer and featured a wider variety of artifacts than did CRNWR_P13, suggesting that the former served only one function—habitation—instead of several.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Although both sites featured shells, the Ortiz site’s wide variety of artifacts suggests it was more than just a place to collect marine resources.
+
+## Math Module 1 | 35
+
+1.
+
+The function $f$ is defined by $f(x) = 8x + 3$. What is the value of $f(x)$ when $x = 100$?
+
+Answer: 803
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Easy
+Explanation: Substitute $x = 100$: $f(100) = 8(100) + 3 = 803$.
+
+2.
+
+Each face of a fair 18-sided die is labeled with a number from 1 through 18, with a different number appearing on each face. If the die is rolled one time, what is the probability of rolling a 2?
+
+A. $\dfrac{1}{18}$
+B. $\dfrac{2}{18}$
+C. $\dfrac{16}{18}$
+D. $\dfrac{17}{18}$
+Answer: A
+Domain: Problem-Solving and Data Analysis
+Skill: Probability
+Difficulty: Easy
+Explanation: Only one of the 18 faces shows a 2, so the probability is $\frac{1}{18}$.
+
+3.
+
+Which expression is equivalent to $8x(x + 7)$?
+
+A. $8x^2 + 7$
+B. $8x^2 + 56x$
+C. $9x^2 + 7$
+D. $9x^2 + 15x$
+Answer: B
+Domain: Algebra
+Skill: Expressions
+Difficulty: Easy
+Explanation: Distribute: $8x(x + 7) = 8x^2 + 56x$.
+
+4.
+
+In triangle $ABC$, the measure of angle $B$ is $24^\circ$ and the measure of angle $C$ is $16^\circ$. What is the measure of angle $A$?
+
+A. $8^\circ$
+B. $40^\circ$
+C. $50^\circ$
+D. $140^\circ$
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Easy
+Explanation: The angles sum to $180^\circ$: $180 - 24 - 16 = 140$.
+
+5.
+
+A rectangle has a length of 7 centimeters and a width of 3 centimeters. What is the perimeter, in centimeters, of this rectangle?
+
+Answer: 20
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: Perimeter $= 2(7 + 3) = 20$ centimeters.
+
+6.
+
+If $5x = 4$, what is the value of $35x$?
+
+A. $\dfrac{28}{5}$
+B. $7$
+C. $28$
+D. $140$
+Answer: C
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: $35x = 7(5x) = 7(4) = 28$.
+
+7.
+
+Line $p$ is defined by $y = 3x - 9$. Line $s$ is parallel to line $p$ in the $xy$-plane. What is the slope of line $s$?
+
+Answer: 3
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Parallel lines have equal slopes, so line $s$ has slope 3.
+
+8.
+
+![Scatterplot|260](tests/images/bank-math-scatterplots/fig-4443.svg)
+
+The scatterplot shows the relationship between two variables, $x$ and $y$. A line of best fit is also shown.
+
+Which of the following is closest to the slope of this line of best fit?
+
+A. $-3.5$
+B. $-1.1$
+C. $1.1$
+D. $3.5$
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Scatterplots
+Difficulty: Medium
+Explanation: The line passes through about $(0, 10)$ and $(9, 0)$, so its slope is about $(0 - 10)/(9 - 0) \approx -1.1$.
+
+9.
+
+For the linear function $f$, the table shows three values of $x$ and their corresponding values of $f(x)$. Which equation defines $f$?
+
+| $x$ | $f(x)$ |
+| --- | --- |
+| 1 | $−10$ |
+| 5 | $−18$ |
+| 10 | $−28$ |
+
+A. $f(x) = -2(x - 5)$
+B. $f(x) = -2(x + 4)$
+C. $f(x) = -2(2x - 5)$
+D. $f(x) = -2(2x - 4)$
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: The slope is $(-18 - (-10))/(5 - 1) = -2$; $f(1) = -10$ gives $f(x) = -2x - 8 = -2(x + 4)$.
+
+10.
+
+In 2010, a skating team had a total of 44 skaters, each classified as either advanced or intermediate. From 2010 to 2020, the number of advanced skaters on the team increased by approximately 61%, and the number of intermediate skaters on the team increased by approximately 27%. The total number of skaters on the team increased by approximately 41%. Which equation best represents this situation, where $a$ represents the number of advanced skaters on the team in 2010 and $b$ represents the number of intermediate skaters on the team in 2010?
+
+A. $1.27a + 1.61b = 44(1.41)$
+B. $1.61a + 1.27b = 44(1.41)$
+C. $1.41a + 0.61b = 44(1.27)$
+D. $1.61a + 1.41b = 44(1.27)$
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: Advanced skaters grow by 61% (factor 1.61) and intermediate skaters by 27% (factor 1.27); the 2020 total is $44(1.41)$, so $1.61a + 1.27b = 44(1.41)$.
+
+11.
+
+$y = 9x^2 - 54x + 45$
+
+The given equation represents a parabola in the $xy$-plane. Which of the following equations that represent the same parabola displays the $x$-intercepts as constants or coefficients?
+
+A. $y = 9(x - 1)(x - 5)$
+B. $y = 9(x - 3)^2 - 36$
+C. $y = 9x(x - 6) + 45$
+D. $y = 9(x^2 - 6x) + 45$
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: Factor: $9x^2 - 54x + 45 = 9(x^2 - 6x + 5) = 9(x - 1)(x - 5)$, showing intercepts 1 and 5.
+
+12.
+
+Which of the following lists represents a data set with the smallest standard deviation?
+
+A. $70, 71, 73, 75, 76$
+B. $71, 71, 73, 75, 75$
+C. $71, 72, 73, 74, 75$
+D. $72, 73, 73, 73, 74$
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Medium
+Explanation: The values 72, 73, 73, 73, 74 are clustered most tightly around their mean (73), so their spread — and standard deviation — is smallest.
+
+13.
+
+What is the $y$-intercept of the graph of $y = 28^x$ in the $xy$-plane?
+
+A. $(0, 1)$
+B. $(0, 27)$
+C. $(0, 28)$
+D. $(0, 0)$
+Answer: A
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Easy
+Explanation: At $x = 0$, $y = 28^0 = 1$, so the $y$-intercept is $(0, 1)$.
+
+14.
+
+$\sqrt{40} = \sqrt{\dfrac{1}{x}}$
+
+What is the solution to the given equation?
+
+A. $\dfrac{1}{1,600}$
+B. $\dfrac{1}{40}$
+C. $40$
+D. $1,600$
+Answer: B
+Domain: Advanced Math
+Skill: Exponents & Radicals
+Difficulty: Easy
+Explanation: Squaring both sides gives $40 = \frac{1}{x}$, so $x = \frac{1}{40}$.
+
+15.
+
+$f(x) = 525(0.91)^x$ gives the estimated remaining mass, in grams, of the paper bags $x$ days after they are placed in an environment with this bacteria, where $0 \le x \le 30$. If this function is graphed in the $xy$-plane, where $y = f(x)$, which statement is the best interpretation of the point $(1, 477.75)$ on the graph?
+
+A. The estimated remaining mass of the paper bags 1 day after they are placed in an environment with this bacteria is 477.75 grams less than it was the day before.
+B. The estimated remaining mass of the paper bags after they are placed in an environment with this bacteria is decreasing by 477.75 grams per day.
+C. The estimated remaining mass of the paper bags 1 day after they are placed in an environment with this bacteria is 477.75 grams.
+D. The estimated remaining mass of the paper bags 477.75 days after they are placed in an environment with this bacteria is 1 gram.
+Answer: C
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Medium
+Explanation: The point $(1, 477.75)$ means $f(1) = 477.75$: after 1 day, the estimated remaining mass is 477.75 grams.
+
+16.
+
+The graph of the polynomial function $f$ in the $xy$-plane, where $y = f(x)$, passes through the point $(5, 7)$. What is the value of $f(5)$?
+
+A. $5$
+B. $7$
+C. $12$
+D. $35$
+Answer: B
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Easy
+Explanation: Passing through $(5, 7)$ means $f(5) = 7$.
+
+17.
+
+For two acute angles $X$ and $Y$, the measure of angle $Y$ is $28^\circ$ and $\dfrac{\sin X}{\cos Y} = 1$. What is the measure, in degrees, of angle $X$?
+
+A. $28$
+B. $45$
+C. $62$
+D. $73$
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Medium
+Explanation: $\sin X = \cos 28^\circ = \sin 62^\circ$, and $X$ is acute, so $X = 62$.
+
+18.
+
+The product of a positive number $x$ and the number that is 5 more than $x$ is 204. What is the value of $x$?
+
+Answer: 12
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: $x(x + 5) = 204$ gives $x^2 + 5x - 204 = 0$, i.e. $(x + 17)(x - 12) = 0$; $x$ is positive, so $x = 12$.
+
+19.
+
+$F(x) = \dfrac{9}{5}(x - 273.15) + 32$
+
+The function $F$ gives the temperature, in degrees Fahrenheit, that corresponds to a temperature of $x$ kelvins. If a temperature increased by 8.20 kelvins, by how much did the temperature increase, in degrees Fahrenheit?
+
+A. $14.76$
+B. $46.76$
+C. $476.91$
+D. $508.91$
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: The increase in Fahrenheit equals $\frac{9}{5}$ times the increase in kelvins: $\frac{9}{5}(8.20) = 14.76$.
+
+20.
+
+On a plot of land, 44.0% of the square footage is farmland and the remaining square footage is pasture. There are buildings on exactly 28.5% of the square footage of the farmland, and there are buildings on exactly 11.0% of the square footage of the pasture. If there are buildings on exactly $p\%$ of the square footage of the plot of land, what is the value of $p$?
+
+Answer: 18.7
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: Buildings cover $0.44(28.5\%) + 0.56(11.0\%) = 12.54\% + 6.16\% = 18.7\%$ of the plot, so $p = 18.7$.
+
+21.
+
+![Triangle|260](tests/images/real-2026-10-asia-v6/m1-q21.svg)
+
+Note: Figure not drawn to scale.
+
+In triangle $QRS$ shown, $QR < RS$. Which expression represents the length of $\overline{QS}$?
+
+A. $26\cos Q$
+B. $26\sin Q$
+C. $\dfrac{26}{\cos Q}$
+D. $\dfrac{26}{\sin Q}$
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Medium
+Explanation: In the right triangle, $\sin Q = 26/QS$, so $QS = 26/\sin Q$.
+
+22.
+
+![Graph|260](tests/images/real-2026-10-asia-v6/m1-q22.svg)
+
+The shaded region shown represents the solutions to which inequality?
+
+A. $y > 3x - 35$
+B. $y < 3x - 35$
+C. $y > 15x - 35$
+D. $y < 15x - 35$
+Answer: C
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Medium
+Explanation: The dashed boundary passes through $(0, -35)$ and $(2, -5)$, so its slope is 15 and its equation is $y = 15x - 35$; the shading lies above the line, giving $y > 15x - 35$.
+
+## Math Module 2 | 35
+
+1.
+
+A restaurant can seat up to 60 people for an event using tables of two different sizes. The inequality $4S + 8L \le 60$ represents this situation, where $S$ is the number of small tables and $L$ is the number of large tables used for an event. What is the best interpretation of 4 in this context?
+
+A. Each large table can seat 4 people.
+B. Each small table can seat 4 people.
+C. The restaurant can hold at most 4 large tables.
+D. The restaurant can hold at most 4 small tables.
+Answer: B
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Easy
+Explanation: The coefficient 4 multiplies $S$, the number of small tables, so each small table seats 4 people.
+
+2.
+
+![Scatterplot|260](tests/images/bank-math-scatterplots/fig-4709.svg)
+
+During a chemistry experiment, the temperature of a mixture is measured every minute. The scatterplot shows the temperature $y$, in $^\circ\text{C}$, of the mixture at various times $x$, in minutes, since the start of the experiment.
+
+During which of the following time periods was the average rate of change of the temperature of the mixture over time, in $^\circ\text{C}$ per minute, negative?
+
+A. From $x = 3$ to $x = 7$
+B. From $x = 3$ to $x = 5$
+C. From $x = 2$ to $x = 4$
+D. From $x = 1$ to $x = 3$
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Scatterplots
+Difficulty: Easy
+Explanation: The temperature falls from $14^\circ\text{C}$ at $x = 3$ to $9^\circ\text{C}$ at $x = 5$, so the average rate of change is negative only over that period.
+
+3.
+
+If $4(2t - 5) + t = 60 + 7t$, what is the value of $2t$?
+
+Answer: 80
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Expanding gives $9t - 20 = 60 + 7t$, so $2t = 80$.
+
+4.
+
+$x + 6y = -2$ $6x - y = 25$
+
+The solution to the given system of equations is $(x, y)$. What is the value of $5x - 7y$?
+
+Answer: 27
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Easy
+Explanation: Solving gives $x = 4$ and $y = -1$, so $5x - 7y = 20 + 7 = 27$.
+
+5.
+
+For a function $f$, $f(-8) = \dfrac{15}{4}$ and $f(20) = -\dfrac{13}{4}$. Which equation could define $f$?
+
+A. $f(x) = -4x - \dfrac{113}{4}$
+B. $f(x) = -4x + \dfrac{307}{4}$
+C. $f(x) = -\dfrac{1}{4}x + \dfrac{23}{4}$
+D. $f(x) = -\dfrac{1}{4}x + \dfrac{7}{4}$
+Answer: D
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Medium
+Explanation: The slope is $(-13/4 - 15/4)/(20 - (-8)) = -1/4$, and $f(-8) = 2 + b = 15/4$ gives $b = 7/4$.
+
+6.
+
+$2x^2 = k$
+
+In the given equation, $k$ is a constant. The equation has no real solution. Which of the following could be the value of $k$?
+
+A. $-92$
+B. $0$
+C. $46$
+D. $55$
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: $2x^2 \ge 0$ for all real $x$, so $k$ must be negative; only $-92$ is negative.
+
+7.
+
+A linear function $g$ is defined by $g(x) = ax + b$, where $a$ and $b$ are constants. If $g(-1) = -7$ and $g(4) = 8$, what is the value of $a$?
+
+Answer: 3
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: The slope is $a = (8 - (-7))/(4 - (-1)) = 15/5 = 3$.
+
+8.
+
+A researcher created a data set by recording the daily average temperature, to the nearest tenth of a degree Fahrenheit, for each of the 31 days in December 2022 in a town in Illinois. The frequency table summarizes these data.
+
+| Average temperature (degrees Fahrenheit) | Frequency |
+| --- | --- |
+| below 0.0 | 1 |
+| 0.0 to 9.9 | 0 |
+| 10.0 to 19.9 | 4 |
+| 20.0 to 29.9 | 8 |
+| 30.0 to 39.9 | 10 |
+| 40.0 to 49.9 | 6 |
+| 50.0 to 59.9 | 2 |
+
+Based on the frequency table, the greatest possible number of days that the daily average temperature in this town could have been more than 35.0 degrees Fahrenheit is $p\%$ of the number of days in December 2022. Which of the following is closest to the value of $p$?
+
+A. $8$
+B. $18$
+C. $26$
+D. $58$
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Hard
+Explanation: At most all 10 days in the 30.0–39.9 bin, all 6 in the 40.0–49.9 bin, and both in the 50.0–59.9 bin could exceed 35.0, giving 18 of 31 days, or about 58%.
+
+9.
+
+What is the $x$-intercept of the graph of $px + 18y = 1$ in the $xy$-plane, where $p$ is a positive constant?
+
+A. $(p, 0)$
+B. $(\dfrac{p}{18}, 0)$
+C. $(\dfrac{1}{p}, 0)$
+D. $(\dfrac{1}{18}, 0)$
+Answer: C
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Setting $y = 0$ gives $px = 1$, so $x = 1/p$.
+
+10.
+
+A moving truck rental company charges its customers \$165 for the first hour of renting a truck and \$95 for each additional hour, plus the cost of gas used. Which equation represents this situation, where $y$ is the total cost, in dollars, of renting a truck from this company for $x$ hours, $w$ is the cost, in dollars, of gas used, and $x \ge 1$?
+
+A. $y = 95(x - 1) + w$
+B. $y = 165 + 95 + w$
+C. $y = 165 + 95x + w$
+D. $y = 165 + 95(x - 1) + w$
+Answer: D
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Medium
+Explanation: The cost is \$165 for the first hour plus \$95 for each of the $x - 1$ additional hours plus gas: $y = 165 + 95(x - 1) + w$.
+
+11.
+
+If $\dfrac{5a}{b} = 3.2$ and $\dfrac{a}{bn} = 12.8$, what is the value of $n$?
+
+Answer: 0.05
+Domain: Algebra
+Skill: Expressions
+Difficulty: Easy
+Explanation: From the first equation, $a/b = 0.64$; then $0.64/n = 12.8$ gives $n = 0.05$.
+
+12.
+
+Which system of linear equations has no solution?
+
+A. $-8x + 2y = -7$
+$8x - 2y = 7$
+B. $8x - 2y = 7$
+$9x + 3y = 8$
+C. $8x - 2y = 7$
+$-24x + 6y = -21$
+D. $-8x + 2y = 7$
+$16x - 4y = 14$
+Answer: D
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Medium
+Explanation: In (D) the second equation is $-2$ times the first except for the constant ($14$ vs. $-14$), so the lines are parallel and distinct; the other systems are either the same line or intersecting lines.
+
+13.
+
+$y = -\dfrac{1}{9}(x + 15)(x^2 - 49)$
+
+In the $xy$-plane, the graph of the given equation contains the point $(s, t)$. If $-7 \le s \le 7$, which of the following is NOT a possible value of $t$?
+
+A. $15$
+B. $7$
+C. $0$
+D. $-7$
+Answer: D
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Hard
+Explanation: For $-7 \le s \le 7$, $s + 15 > 0$ and $s^2 - 49 \le 0$, so $t = -\frac{1}{9}(s+15)(s^2-49) \ge 0$; $t = -7$ is impossible, while 0, 7, and 15 all occur.
+
+14.
+
+![Triangle|260](tests/images/bank-math-triangles/fig-4703.svg)
+
+Note: Figure not drawn to scale.
+
+For triangle $ABC$, segment $CD$ (not shown) is drawn such that point $D$ lies on segment $AB$ and segment $CD$ is perpendicular to segment $AB$ at point $D$. If the ratio of $AD$ to $DB$ is 59 to 28, what is the length of segment $CD$?
+
+A. $\sqrt{4,265}$
+B. $\sqrt{1,652}$
+C. $\sqrt{87}$
+D. $28\sqrt{59}$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Hard
+Explanation: $AB = 87 = AD + DB$ with $AD:DB = 59:28$ gives $AD = 59$ and $DB = 28$; by the geometric mean, $CD^2 = AD \cdot DB = 1652$.
+
+15.
+
+$x^2 - 12x + y^2 + 16y = 44$
+
+In the $xy$-plane, the graph of the given equation is a circle. What is the length of the circle's diameter?
+
+A. $22$
+B. $24$
+C. $88$
+D. $144$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Completing the square gives $(x-6)^2 + (y+8)^2 = 144$, so the radius is 12 and the diameter is 24.
+
+16.
+
+The solutions to $x^2 + px + 75 = 0$, where $p$ is a constant, are $r$ and $s$. The solutions to $x^2 + 8x + 10 = 0$ are $r + 5$ and $s + 5$. What is the value of $p$?
+
+Answer: 18
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: By Vieta, $(r+5) + (s+5) = -8$, so $r + s = -18$, and $p = -(r+s) = 18$.
+
+17.
+
+What is 5% of 880?
+
+A. $44$
+B. $176$
+C. $440$
+D. $875$
+Answer: A
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: $0.05 \times 880 = 44$.
+
+18.
+
+The edge length, in millimeters (mm), of cube Y is 178 times the edge length, in mm, of cube X. The surface area, in $\text{mm}^2$, of cube Y is $n$ times the surface area, in $\text{mm}^2$, of cube X. What is the value of $n$?
+
+A. $178$
+B. $1,068$
+C. $31,684$
+D. $190,104$
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Medium
+Explanation: Surface area scales by the square of the edge ratio: $178^2 = 31,684$.
+
+19.
+
+Layla is planning to build a raised garden bed in the shape of a right triangle. The garden bed will have two perpendicular sides, where one of these sides is 58 feet longer than twice the length of the other side. The function $a$ represents the area, in square feet, of the garden bed in terms of the length $x$, in feet, of the longer perpendicular side. Which equation defines $a$?
+
+A. $a(x) = \dfrac{1}{4}x^2 - \dfrac{29}{2}x$
+B. $a(x) = \dfrac{1}{2}x^2 + x + 29$
+C. $a(x) = x^2 + 29x$
+D. $a(x) = \dfrac{5}{4}x^2 - 29x + 841$
+Answer: A
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Medium
+Explanation: The shorter side is $(x - 58)/2$, so the area is $\frac{1}{2}x\frac{x-58}{2} = \frac{1}{4}x^2 - \frac{29}{2}x$.
+
+20.
+
+The function $f(n) = 7(20.42)^{\frac{n}{5}}$ gives each term of a sequence as a function of the term's position, $n$, in the sequence, where $n$ is a whole number. The value of the term in position 15 is $p\%$ more than the value of the term in position 10. What is the value of $p$?
+
+A. $2,042$
+B. $1,942$
+C. $42$
+D. $20.42$
+Answer: B
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Medium
+Explanation: The ratio of the terms is $20.42^{(15-10)/5} = 20.42$, so the term in position 15 is 1942% more than the term in position 10.
+
+21.
+
+The function $f$ is defined by $f(x) = \dfrac{|x|}{a} - 18$, where $a < 0$. What is the product of $f(19a)$ and $f(5a)$?
+
+Answer: 851
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Hard
+Explanation: Since $a < 0$, $f(19a) = -19 - 18 = -37$ and $f(5a) = -5 - 18 = -23$, so the product is $(-37)(-23) = 851$.
+
+22.
+
+![Triangle|260](tests/images/bank-math-triangles/fig-4712.svg)
+
+Note: Figure not drawn to scale.
+
+In the figure, the length of $\overline{RT}$ is 63 units, the length of $\overline{LK}$ is 21 units, and the area of triangle $RST$ is 252 square units. What is the length, in units, of $\overline{KT}$?
+
+A. $\dfrac{8}{3}$
+B. $\dfrac{16}{3}$
+C. $8$
+D. $16$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Hard
+Explanation: From the area, $TS = 2(252)/63 = 8$; $LK \parallel RT$ gives $KS/TS = 21/63 = 1/3$, so $KT = 8 - 8/3 = 16/3$.
+`
+});

@@ -1,0 +1,42 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='470' viewBox='0 0 720 470'>
+<rect width='720' height='470' fill='white'/>
+<text x='360.0' y='26' text-anchor='middle' font-size='17' font-family='Times New Roman, Liberation Serif, serif'>The Distribution of Photographers Contributing Photos of the 2005 Coney Island Mermaid Parade</text>
+<line x1='80' y1='330.0' x2='690' y2='330.0' stroke='#bbb' stroke-width='1'/>
+<text x='72' y='335.0' text-anchor='end' font-size='13' font-family='Times New Roman, Liberation Serif, serif'>0</text>
+<line x1='80' y1='274.0' x2='690' y2='274.0' stroke='#bbb' stroke-width='1'/>
+<text x='72' y='279.0' text-anchor='end' font-size='13' font-family='Times New Roman, Liberation Serif, serif'>50</text>
+<line x1='80' y1='218.0' x2='690' y2='218.0' stroke='#bbb' stroke-width='1'/>
+<text x='72' y='223.0' text-anchor='end' font-size='13' font-family='Times New Roman, Liberation Serif, serif'>100</text>
+<line x1='80' y1='162.0' x2='690' y2='162.0' stroke='#bbb' stroke-width='1'/>
+<text x='72' y='167.0' text-anchor='end' font-size='13' font-family='Times New Roman, Liberation Serif, serif'>150</text>
+<line x1='80' y1='106.0' x2='690' y2='106.0' stroke='#bbb' stroke-width='1'/>
+<text x='72' y='111.0' text-anchor='end' font-size='13' font-family='Times New Roman, Liberation Serif, serif'>200</text>
+<line x1='80' y1='50.0' x2='690' y2='50.0' stroke='#bbb' stroke-width='1'/>
+<text x='72' y='55.0' text-anchor='end' font-size='13' font-family='Times New Roman, Liberation Serif, serif'>250</text>
+<text x='80.0' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>0</text>
+<text x='136.864406779661' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>11</text>
+<text x='188.5593220338983' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>21</text>
+<text x='240.25423728813558' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>31</text>
+<text x='291.9491525423729' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>41</text>
+<text x='343.64406779661016' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>51</text>
+<text x='395.33898305084745' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>61</text>
+<text x='447.03389830508473' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>71</text>
+<text x='498.728813559322' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>81</text>
+<text x='550.4237288135594' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>91</text>
+<text x='643.4745762711865' y='352' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>101-118</text>
+<line x1='80' y1='50' x2='80' y2='330' stroke='black' stroke-width='1.5'/>
+<line x1='80' y1='330' x2='690' y2='330' stroke='black' stroke-width='1.5'/>
+<polyline points='85.2,63.4 90.3,153.0 95.5,206.8 105.8,251.6 121.4,274.0 136.9,287.4 188.6,300.9 240.3,308.7 291.9,313.2 395.3,318.8 498.7,323.3 602.1,326.6 690.0,328.9' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round'/>
+<line x1='85.2' y1='63.4' x2='183.4' y2='63.4' stroke='black' stroke-width='1'/>
+<text x='188.6' y='57.4' font-size='13' font-family='Times New Roman, Liberation Serif, serif'>#1 contributor: 238 photos</text>
+<line x1='90.3' y1='153.0' x2='183.4' y2='153.0' stroke='black' stroke-width='1'/>
+<text x='188.6' y='147.0' font-size='13' font-family='Times New Roman, Liberation Serif, serif'>#2 contributor: 158 photos</text>
+<line x1='260.9' y1='300.9' x2='260.9' y2='330.0' stroke='black' stroke-width='1'/>
+<text x='260.9' y='292.9' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>average: 26</text>
+<line x1='364.3' y1='317.7' x2='364.3' y2='330.0' stroke='black' stroke-width='1'/>
+<text x='364.3' y='309.7' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>median: 11</text>
+<line x1='612.5' y1='328.9' x2='612.5' y2='330.0' stroke='black' stroke-width='1'/>
+<text x='612.5' y='320.9' text-anchor='middle' font-size='12' font-family='Times New Roman, Liberation Serif, serif'>mode: 1</text>
+<text x='26' y='190.0' text-anchor='middle' font-size='13' transform='rotate(-90 26 190.0)' font-family='Times New Roman, Liberation Serif, serif'>Number of photographs</text>
+<text x='385.0' y='462' text-anchor='middle' font-size='14' font-family='Times New Roman, Liberation Serif, serif'>Ranking of photographers</text>
+</svg>

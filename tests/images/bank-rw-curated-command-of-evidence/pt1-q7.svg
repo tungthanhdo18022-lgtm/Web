@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="470" font-family="DejaVu Serif, serif">
+<rect x="0" y="0" width="620" height="470" fill="white"/>
+<text x="310.0" y="26" text-anchor="middle" font-size="15" font-weight="bold">Estimated Recycling Rates in the United States</text>
+<line x1="170.0" y1="60" x2="170.0" y2="410" stroke="#bbb"/>
+<text x="170.0" y="428" text-anchor="middle" font-size="11">0</text>
+<line x1="240.0" y1="60" x2="240.0" y2="410" stroke="#bbb"/>
+<text x="240.0" y="428" text-anchor="middle" font-size="11">10</text>
+<line x1="310.0" y1="60" x2="310.0" y2="410" stroke="#bbb"/>
+<text x="310.0" y="428" text-anchor="middle" font-size="11">20</text>
+<line x1="380.0" y1="60" x2="380.0" y2="410" stroke="#bbb"/>
+<text x="380.0" y="428" text-anchor="middle" font-size="11">30</text>
+<line x1="450.0" y1="60" x2="450.0" y2="410" stroke="#bbb"/>
+<text x="450.0" y="428" text-anchor="middle" font-size="11">40</text>
+<line x1="520.0" y1="60" x2="520.0" y2="410" stroke="#bbb"/>
+<text x="520.0" y="428" text-anchor="middle" font-size="11">50</text>
+<line x1="590.0" y1="60" x2="590.0" y2="410" stroke="#bbb"/>
+<text x="590.0" y="428" text-anchor="middle" font-size="11">60</text>
+<text x="380.0" y="462" text-anchor="middle" font-size="12">Percent Recycled</text>
+<text x="30" y="235.0" text-anchor="middle" font-size="12" transform="rotate(-90 30,235.0)">Type of Waste</text>
+<line x1="170" y1="60" x2="170" y2="410" stroke="#000" stroke-width="1.5"/>
+<line x1="170" y1="410" x2="590" y2="410" stroke="#000" stroke-width="1.5"/>
+<rect x="170" y="66.0" width="308.0" height="26.9" fill="#999" stroke="#000"/>
+<text x="162" y="83.4" text-anchor="end" font-size="11">Paper</text>
+<rect x="170" y="104.9" width="210.0" height="26.9" fill="#999" stroke="#000"/>
+<text x="162" y="122.3" text-anchor="end" font-size="11">Glass</text>
+<rect x="170" y="143.8" width="294.0" height="26.9" fill="#999" stroke="#000"/>
+<text x="162" y="161.2" text-anchor="end" font-size="11">Steel</text>
+<rect x="170" y="182.7" width="259.0" height="26.9" fill="#999" stroke="#000"/>
+<text x="162" y="200.1" text-anchor="end" font-size="11">Aluminum</text>
+<rect x="170" y="221.6" width="35.0" height="26.9" fill="#999" stroke="#000"/>
+<text x="162" y="239.0" text-anchor="end" font-size="11">Plastics</text>
+<rect x="170" y="260.4" width="364.0" height="26.9" fill="#999" stroke="#000"/>
+<text x="162" y="277.9" text-anchor="end" font-size="11">Yard trimmings</text>
+<rect x="170" y="299.3" width="98.0" height="26.9" fill="#999" stroke="#000"/>
+<text x="162" y="316.8" text-anchor="end" font-size="11">Rubber and Leather</text>
+<rect x="170" y="338.2" width="63.0" height="26.9" fill="#999" stroke="#000"/>
+<text x="162" y="355.7" text-anchor="end" font-size="11">Wood</text>
+<rect x="170" y="377.1" width="98.0" height="26.9" fill="#999" stroke="#000"/>
+<text x="162" y="394.6" text-anchor="end" font-size="11">Clothing</text>
+</svg>

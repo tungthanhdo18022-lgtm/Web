@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect x="0" y="0" width="640" height="480" fill="#ffffff"/>
+<text x="350" y="30" font-family="serif" font-size="20" fill="#000000" text-anchor="middle">VPN Usage Over the Past Decade</text>
+<text x="22" y="220" font-family="serif" font-size="17" fill="#000000" text-anchor="middle" transform="rotate(-90 22 220)">Percentage of Internet Users Using VPNs (%)</text>
+<!-- gridlines and y labels: 0-55 step 5; plot top y=60 (55%), bottom y=380 (0%) -->
+<g stroke="#b0b0b0" stroke-width="1">
+<line x1="90" y1="60" x2="610" y2="60"/><line x1="90" y1="89" x2="610" y2="89"/><line x1="90" y1="118" x2="610" y2="118"/><line x1="90" y1="147" x2="610" y2="147"/><line x1="90" y1="176" x2="610" y2="176"/><line x1="90" y1="205" x2="610" y2="205"/><line x1="90" y1="234" x2="610" y2="234"/><line x1="90" y1="263" x2="610" y2="263"/><line x1="90" y1="292" x2="610" y2="292"/><line x1="90" y1="321" x2="610" y2="321"/><line x1="90" y1="351" x2="610" y2="351"/><line x1="90" y1="380" x2="610" y2="380"/>
+</g>
+<g font-family="serif" font-size="16" fill="#000000" text-anchor="end">
+<text x="82" y="66">55</text><text x="82" y="95">50</text><text x="82" y="124">45</text><text x="82" y="153">40</text><text x="82" y="182">35</text><text x="82" y="211">30</text><text x="82" y="240">25</text><text x="82" y="269">20</text><text x="82" y="298">15</text><text x="82" y="327">10</text><text x="82" y="356">5</text><text x="82" y="385">0</text>
+</g>
+<!-- vertical gridlines at year positions -->
+<g stroke="#b0b0b0" stroke-width="1">
+<line x1="90" y1="60" x2="90" y2="380"/><line x1="148" y1="60" x2="148" y2="380"/><line x1="206" y1="60" x2="206" y2="380"/><line x1="263" y1="60" x2="263" y2="380"/><line x1="321" y1="60" x2="321" y2="380"/><line x1="379" y1="60" x2="379" y2="380"/><line x1="437" y1="60" x2="437" y2="380"/><line x1="494" y1="60" x2="494" y2="380"/><line x1="552" y1="60" x2="552" y2="380"/><line x1="610" y1="60" x2="610" y2="380"/>
+</g>
+<rect x="90" y="60" width="520" height="320" fill="none" stroke="#000000" stroke-width="1.5"/>
+<!-- line: approx reads (no data labels in source): 2012~10, 2013~12, 2014~15, 2015~18, 2016~22, 2017~26, 2018~31, 2019~35, 2020~40, 2021~45 -->
+<polyline points="90,322 148,310 206,293 263,275 321,252 379,229 437,200 494,176 552,147 610,118" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<g font-family="serif" font-size="16" fill="#000000" text-anchor="end">
+<text x="100" y="415" transform="rotate(-35 100 415)">2012</text>
+<text x="158" y="415" transform="rotate(-35 158 415)">2013</text>
+<text x="216" y="415" transform="rotate(-35 216 415)">2014</text>
+<text x="273" y="415" transform="rotate(-35 273 415)">2015</text>
+<text x="331" y="415" transform="rotate(-35 331 415)">2016</text>
+<text x="389" y="415" transform="rotate(-35 389 415)">2017</text>
+<text x="447" y="415" transform="rotate(-35 447 415)">2018</text>
+<text x="504" y="415" transform="rotate(-35 504 415)">2019</text>
+<text x="562" y="415" transform="rotate(-35 562 415)">2020</text>
+<text x="620" y="415" transform="rotate(-35 620 415)">2021</text>
+</g>
+<text x="350" y="460" font-family="serif" font-size="17" fill="#000000" text-anchor="middle">Year</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" font-family="Liberation Serif, Georgia, serif">
+  <text x="24" y="210" text-anchor="middle" font-size="14" transform="rotate(-90 24 210)">Compression Ratio</text>
+  <!-- legend -->
+  <rect x="400" y="48" width="16" height="16" fill="#9a9a9a" stroke="#000" stroke-width="1"/>
+  <text x="422" y="61" font-size="14">Engine A</text>
+  <rect x="500" y="48" width="16" height="16" fill="#161616" stroke="#000" stroke-width="1"/>
+  <text x="522" y="61" font-size="14">Engine B</text>
+  <!-- gridlines + y labels: chart y 70..350 = 280px for 0-10 -> 28/unit -->
+  <g stroke="#bbb" stroke-width="1">
+    <line x1="70" y1="350" x2="610" y2="350" stroke="#000" stroke-width="1.5"/>
+    <line x1="70" y1="210" x2="610" y2="210"/><line x1="70" y1="70" x2="610" y2="70"/>
+  </g>
+  <g font-size="13" text-anchor="end">
+    <text x="64" y="355">0</text><text x="64" y="215">5</text><text x="64" y="75">10</text>
+  </g>
+  <line x1="70" y1="70" x2="70" y2="350" stroke="#000" stroke-width="1.5"/>
+  <!-- lowest: A 7.5 -> h210 y140; B 6.5 -> h182 y168 -->
+  <rect x="150" y="140" width="70" height="210" fill="#9a9a9a" stroke="#000" stroke-width="1"/>
+  <rect x="230" y="168" width="70" height="182" fill="#161616" stroke="#000" stroke-width="1"/>
+  <!-- highest: A 10 -> h280 y70; B 8.5 -> h238 y112 -->
+  <rect x="390" y="70" width="70" height="280" fill="#9a9a9a" stroke="#000" stroke-width="1"/>
+  <rect x="470" y="112" width="70" height="238" fill="#161616" stroke="#000" stroke-width="1"/>
+  <g font-size="14" text-anchor="middle">
+    <text x="225" y="378">lowest</text>
+    <text x="225" y="396">compression ratio</text>
+    <text x="465" y="378">highest</text>
+    <text x="465" y="396">compression ratio</text>
+  </g>
+  <text x="345" y="422" text-anchor="middle" font-size="14">Engine Model</text>
+</svg>

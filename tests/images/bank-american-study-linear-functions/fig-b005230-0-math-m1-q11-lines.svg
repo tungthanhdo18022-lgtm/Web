@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="270" viewBox="0 0 320 270">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="black"/></marker></defs>
+<line x1="20" y1="200" x2="305" y2="200" stroke="black" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="110" y1="255" x2="110" y2="12" stroke="black" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="310" y="194" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="start">x</text>
+<text x="122" y="20" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="start">y</text>
+<line x1="26" y1="231" x2="142" y2="44" stroke="black" stroke-width="1.8"/>
+<line x1="71" y1="71" x2="298" y2="214" stroke="black" stroke-width="1.8"/>
+<circle cx="45" cy="200" r="4" fill="black"/>
+<text x="62" y="238" font-family="Times New Roman, Times, serif" font-size="13" text-anchor="middle">(−5, 0)</text>
+<circle cx="110" cy="96" r="4" fill="black"/>
+<text x="135" y="95" font-family="Times New Roman, Times, serif" font-size="13" text-anchor="middle">(0, 8)</text>
+<circle cx="276.4" cy="200" r="4" fill="black"/>
+<text x="276.4" y="220" font-family="Times New Roman, Times, serif" font-size="13" text-anchor="middle">(a, 0)</text>
+<text x="60" y="60" font-family="Times New Roman, Times, serif" font-size="16" text-anchor="middle">l</text>
+<text x="150" y="30" font-family="Times New Roman, Times, serif" font-size="16" text-anchor="middle">m</text>
+</svg>

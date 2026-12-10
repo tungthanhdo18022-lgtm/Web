@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" font-family="Liberation Serif, serif">
+<rect x="0" y="0" width="520" height="360" fill="white"/>
+<text x="260.0" y="20" text-anchor="middle" font-size="14" font-weight="bold">Days per Winter That Lakes Have Surface Ice</text>
+<line x1="58" y1="290.0" x2="506" y2="290.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="294.0" text-anchor="end" font-size="12">0</text>
+<line x1="58" y1="226.5" x2="506" y2="226.5" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="230.5" text-anchor="end" font-size="12">50</text>
+<line x1="58" y1="163.0" x2="506" y2="163.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="167.0" text-anchor="end" font-size="12">100</text>
+<line x1="58" y1="99.5" x2="506" y2="99.5" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="103.5" text-anchor="end" font-size="12">150</text>
+<line x1="58" y1="36.0" x2="506" y2="36.0" stroke="#cccccc" stroke-width="1"/>
+<text x="52" y="40.0" text-anchor="end" font-size="12">200</text>
+<line x1="58" y1="36" x2="58" y2="290" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="58" y1="290" x2="506" y2="290" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="16" y="163.0" text-anchor="middle" font-size="12" transform="rotate(-90 16 163.0)">Days</text>
+<text x="170.0" y="308" text-anchor="middle" font-size="12">1980–81</text>
+<text x="394.0" y="308" text-anchor="middle" font-size="12">2005–06</text>
+<rect x="128.0" y="169.4" width="27.0" height="120.6" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="156.0" y="42.3" width="27.0" height="247.7" fill="#4d4d4d" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="184.0" y="173.2" width="27.0" height="116.8" fill="#808080" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="352.0" y="156.7" width="27.0" height="133.3" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="380.0" y="93.2" width="27.0" height="196.8" fill="#4d4d4d" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="408.0" y="165.5" width="27.0" height="124.5" fill="#808080" stroke="#1a1a1a" stroke-width="0.5"/>
+<rect x="115" y="325" width="14" height="10" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.5"/>
+<text x="133" y="334" font-size="12">Lake Baikal</text>
+<rect x="214" y="325" width="14" height="10" fill="#4d4d4d" stroke="#1a1a1a" stroke-width="0.5"/>
+<text x="232" y="334" font-size="12">Oulujärvi</text>
+<rect x="299" y="325" width="14" height="10" fill="#808080" stroke="#1a1a1a" stroke-width="0.5"/>
+<text x="317" y="334" font-size="12">Lake Kegonsa</text>
+</svg>

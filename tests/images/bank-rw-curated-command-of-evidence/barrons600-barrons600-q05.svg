@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="430" viewBox="0 0 700 430" role="img" aria-label="Number of Doctorates Awarded by U.S. Universities, 1970-2000">
+<rect width="700" height="430" fill="#ffffff"/>
+<text x="350.0" y="18.0" font-size="12" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Number of Doctorates Awarded by U.S. Universities, 1970-2000</text>
+<line x1="62" y1="372" x2="686" y2="372" stroke="#000" stroke-width="1"/>
+<line x1="62" y1="372" x2="62" y2="68" stroke="#000" stroke-width="1"/>
+<line x1="58" y1="372.0" x2="62" y2="372.0" stroke="#000"/>
+<line x1="62" y1="372.0" x2="686" y2="372.0" stroke="#e3e3e3" stroke-width="0.7"/>
+<text x="55.0" y="376.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >25000</text>
+<line x1="58" y1="296.0" x2="62" y2="296.0" stroke="#000"/>
+<line x1="62" y1="296.0" x2="686" y2="296.0" stroke="#e3e3e3" stroke-width="0.7"/>
+<text x="55.0" y="300.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >30000</text>
+<line x1="58" y1="220.0" x2="62" y2="220.0" stroke="#000"/>
+<line x1="62" y1="220.0" x2="686" y2="220.0" stroke="#e3e3e3" stroke-width="0.7"/>
+<text x="55.0" y="224.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >35000</text>
+<line x1="58" y1="144.0" x2="62" y2="144.0" stroke="#000"/>
+<line x1="62" y1="144.0" x2="686" y2="144.0" stroke="#e3e3e3" stroke-width="0.7"/>
+<text x="55.0" y="148.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >40000</text>
+<line x1="58" y1="68.0" x2="62" y2="68.0" stroke="#000"/>
+<line x1="62" y1="68.0" x2="686" y2="68.0" stroke="#e3e3e3" stroke-width="0.7"/>
+<text x="55.0" y="72.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >45000</text>
+<line x1="62.0" y1="372" x2="62.0" y2="376" stroke="#000"/>
+<text x="62.0" y="388.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1970</text>
+<line x1="166.0" y1="372" x2="166.0" y2="376" stroke="#000"/>
+<text x="166.0" y="388.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1975</text>
+<line x1="270.0" y1="372" x2="270.0" y2="376" stroke="#000"/>
+<text x="270.0" y="388.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1980</text>
+<line x1="374.0" y1="372" x2="374.0" y2="376" stroke="#000"/>
+<text x="374.0" y="388.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1985</text>
+<line x1="478.0" y1="372" x2="478.0" y2="376" stroke="#000"/>
+<text x="478.0" y="388.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1990</text>
+<line x1="582.0" y1="372" x2="582.0" y2="376" stroke="#000"/>
+<text x="582.0" y="388.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >1995</text>
+<line x1="686.0" y1="372" x2="686.0" y2="376" stroke="#000"/>
+<text x="686.0" y="388.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >2000</text>
+<text x="374.0" y="404.0" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Year</text>
+<text x="16" y="220.0" font-size="11" text-anchor="middle" fill="#000" font-family="Arial, Helvetica, sans-serif" transform="rotate(-90 16 220.0)">Number of Doctorates</text>
+<path d="M62.0,303.6 L82.8,265.6 L124.4,238.2 L166.0,251.9 L186.8,251.9 L228.4,285.4 L270.0,277.8 L311.6,279.3 L353.2,276.2 L394.8,274.7 L415.6,267.1 L457.2,235.2 L478.0,204.8 L519.6,165.3 L561.2,131.8 L602.8,110.6 L644.4,104.5 L665.2,128.8 L686.0,124.2" fill="none" stroke="#000" stroke-width="1.8" />
+<circle cx="62.0" cy="303.6" r="2.4" fill="#000"/>
+<circle cx="82.8" cy="265.6" r="2.4" fill="#000"/>
+<circle cx="124.4" cy="238.2" r="2.4" fill="#000"/>
+<circle cx="166.0" cy="251.9" r="2.4" fill="#000"/>
+<circle cx="186.8" cy="251.9" r="2.4" fill="#000"/>
+<circle cx="228.4" cy="285.4" r="2.4" fill="#000"/>
+<circle cx="270.0" cy="277.8" r="2.4" fill="#000"/>
+<circle cx="311.6" cy="279.3" r="2.4" fill="#000"/>
+<circle cx="353.2" cy="276.2" r="2.4" fill="#000"/>
+<circle cx="394.8" cy="274.7" r="2.4" fill="#000"/>
+<circle cx="415.6" cy="267.1" r="2.4" fill="#000"/>
+<circle cx="457.2" cy="235.2" r="2.4" fill="#000"/>
+<circle cx="478.0" cy="204.8" r="2.4" fill="#000"/>
+<circle cx="519.6" cy="165.3" r="2.4" fill="#000"/>
+<circle cx="561.2" cy="131.8" r="2.4" fill="#000"/>
+<circle cx="602.8" cy="110.6" r="2.4" fill="#000"/>
+<circle cx="644.4" cy="104.5" r="2.4" fill="#000"/>
+<circle cx="665.2" cy="128.8" r="2.4" fill="#000"/>
+<circle cx="686.0" cy="124.2" r="2.4" fill="#000"/>
+<line x1="70" y1="78" x2="86" y2="78" stroke="#000" stroke-width="1.8" />
+<text x="91.0" y="82.0" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Doctorates awarded</text>
+</svg>

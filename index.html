@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>tunn.sat — Bluebook-style Digital SAT practice</title>
+<meta name="description" content="tunn.sat: free Bluebook-style Digital SAT practice tests with Desmos, a reference sheet, timing and instant scoring. Real monthly tests, topic drills, Elite and Advanced Math.">
+<meta name="theme-color" content="#3B2C22">
+<link rel="canonical" href="https://tunnsat.site/">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="tunn.sat — Digital SAT practice">
+<meta property="og:description" content="Bluebook-style Digital SAT practice tests with Desmos, timing and instant scoring.">
+<meta property="og:url" content="https://tunnsat.site/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"tunn.sat","alternateName":["tunnsat","tunnsat.site"],"url":"https://tunnsat.site/"}</script>
+<!-- Slow-load fix (2026-11-08, staged): katex.min.css + exam.css are no longer
+     render-blocking here. app.css alone styles the shell/home; exam.css and
+     KaTeX load in the background from boot (app.js warmExamAssets) and are
+     awaited by exam.js before the first question renders. -->
+<link rel="stylesheet" href="assets/css/app.css?v=3.1.5">
+<!-- Slow-load fix (2026-11-08, staged): Firebase SDKs are fetched by Auth.init()
+     on every boot and used to load SEQUENTIALLY (3 round trips). Preload them
+     here so the three downloads overlap; the sequential execution order in
+     auth.js is unchanged. NOTE: keep the version in sync with FB_VER in
+     assets/js/auth.js (currently 10.12.2) — a stale preload is harmless
+     (just an unused download) but loses the benefit. -->
+<link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js">
+<link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js">
+<link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js">
+<link rel="stylesheet" href="assets/css/studio.css?v=champagne5">
+</head>
+<body>
+<div id="app"><noscript>tunn.sat needs JavaScript to run the practice tests.</noscript></div>
+<!-- Slow-load fix (2026-11-08, staged): katex.min.js was a 272KB parser-blocking
+     script on every page, but math only renders inside the exam/review views.
+     It now loads on demand via Latex.ensure() (latex.js), warmed in the
+     background from boot. -->
+<script src="assets/js/config.js?v=3.1.2"></script>
+<script src="assets/js/util.js?v=3.0.1"></script>
+<script src="assets/js/taxonomy.js?v=3.0.14"></script>
+<script src="assets/js/latex.js?v=3.0.19"></script>
+<script src="assets/js/grading.js?v=3.1.3-spr1"></script>
+<script src="assets/js/irt.js?v=3.0.0"></script>
+<script src="assets/js/parser.js?v=3.1.3-spr1"></script>
+<script src="assets/js/store.js?v=3.1.3"></script>
+<script src="assets/js/streak.js?v=3.0.1"></script>
+<script src="assets/js/auth.js?v=3.1.0"></script>
+<script src="assets/js/sync.js?v=3.1.0"></script>
+<script src="assets/js/premium.js?v=3.1.6-champagne1"></script>
+<script src="assets/js/views/common.js?v=3.0.9"></script>
+<script src="assets/js/views/home.js?v=3.1.3-champagne5"></script>
+<script src="assets/js/views/sections.js?v=3.0.8-champagne1"></script>
+<script src="assets/js/views/topicmap.js?v=3.0.8-champagne1"></script>
+<script src="assets/js/views/intro.js?v=3.1.2-champagne2"></script>
+<script src="assets/js/views/exam.js?v=3.1.4-spr1"></script>
+<script src="assets/js/results.js?v=3.1.4-spr1"></script>
+<script src="assets/js/views/help.js?v=3.1.0"></script>
+<script src="assets/js/views/admin.js?v=3.1.0"></script>
+<script src="assets/js/app.js?v=3.1.4-champagne1"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="425" viewBox="0 0 640 425" font-family="Arial, Helvetica, sans-serif">
+<rect width="640" height="400" fill="white"/>
+<line x1="76.0" y1="24.0" x2="76.0" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<line x1="143.5" y1="24.0" x2="143.5" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<line x1="211.0" y1="24.0" x2="211.0" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<line x1="278.5" y1="24.0" x2="278.5" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<line x1="346.0" y1="24.0" x2="346.0" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<line x1="413.5" y1="24.0" x2="413.5" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<line x1="481.0" y1="24.0" x2="481.0" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<line x1="548.5" y1="24.0" x2="548.5" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<line x1="616.0" y1="24.0" x2="616.0" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="24.0" x2="616.0" y2="24.0" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="78.0" x2="616.0" y2="78.0" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="132.0" x2="616.0" y2="132.0" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="186.0" x2="616.0" y2="186.0" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="240.0" x2="616.0" y2="240.0" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="294.0" x2="616.0" y2="294.0" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="348.0" x2="616.0" y2="348.0" stroke="#888" stroke-width="0.7"/>
+<text x="76.0" y="368.0" font-size="27.1" text-anchor="middle" fill="#000">0</text>
+<text x="143.5" y="368.0" font-size="27.1" text-anchor="middle" fill="#000">10</text>
+<text x="211.0" y="368.0" font-size="27.1" text-anchor="middle" fill="#000">20</text>
+<text x="278.5" y="368.0" font-size="27.1" text-anchor="middle" fill="#000">30</text>
+<text x="346.0" y="368.0" font-size="27.1" text-anchor="middle" fill="#000">40</text>
+<text x="413.5" y="368.0" font-size="27.1" text-anchor="middle" fill="#000">50</text>
+<text x="481.0" y="368.0" font-size="27.1" text-anchor="middle" fill="#000">60</text>
+<text x="548.5" y="368.0" font-size="27.1" text-anchor="middle" fill="#000">70</text>
+<text x="616.0" y="368.0" font-size="27.1" text-anchor="middle" fill="#000">80</text>
+<text x="68.0" y="352.0" font-size="27.1" text-anchor="end" fill="#000">1,500</text>
+<text x="68.0" y="298.0" font-size="27.1" text-anchor="end" fill="#000">1,750</text>
+<text x="68.0" y="244.0" font-size="27.1" text-anchor="end" fill="#000">2,000</text>
+<text x="68.0" y="190.0" font-size="27.1" text-anchor="end" fill="#000">2,250</text>
+<text x="68.0" y="136.0" font-size="27.1" text-anchor="end" fill="#000">2,500</text>
+<text x="68.0" y="82.0" font-size="27.1" text-anchor="end" fill="#000">2,750</text>
+<text x="68.0" y="28.0" font-size="27.1" text-anchor="end" fill="#000">3,000</text>
+<text x="346" y="414" font-size="29.4" text-anchor="middle" fill="#000">Time (minutes)</text>
+<text x="18" y="186" font-size="29.4" text-anchor="middle" transform="rotate(-90 18,186)">Elevation (feet)</text>
+<polyline points="76.0,24.0 143.5,67.2 211.0,24.0 278.5,78.0 346.0,132.0 413.5,186.0 616.0,132.0" fill="none" stroke="#000" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

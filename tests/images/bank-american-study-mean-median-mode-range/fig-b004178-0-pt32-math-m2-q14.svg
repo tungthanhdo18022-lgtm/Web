@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360" font-family="Arial, Helvetica, sans-serif">
+<rect width="560" height="360" fill="white"/>
+<text x="54" y="312.0" font-size="23.6" text-anchor="end" fill="#000">0</text>
+<line x1="60" y1="308.0" x2="540" y2="308.0" stroke="#bbb" stroke-width="0.7"/>
+<line x1="60" y1="289.4666666666667" x2="540" y2="289.4666666666667" stroke="#bbb" stroke-width="0.7"/>
+<text x="54" y="274.93333333333334" font-size="23.6" text-anchor="end" fill="#000">10</text>
+<line x1="60" y1="270.93333333333334" x2="540" y2="270.93333333333334" stroke="#bbb" stroke-width="0.7"/>
+<line x1="60" y1="252.4" x2="540" y2="252.4" stroke="#bbb" stroke-width="0.7"/>
+<text x="54" y="237.86666666666665" font-size="23.6" text-anchor="end" fill="#000">20</text>
+<line x1="60" y1="233.86666666666665" x2="540" y2="233.86666666666665" stroke="#bbb" stroke-width="0.7"/>
+<line x1="60" y1="215.33333333333331" x2="540" y2="215.33333333333331" stroke="#bbb" stroke-width="0.7"/>
+<text x="54" y="200.79999999999998" font-size="23.6" text-anchor="end" fill="#000">30</text>
+<line x1="60" y1="196.79999999999998" x2="540" y2="196.79999999999998" stroke="#bbb" stroke-width="0.7"/>
+<line x1="60" y1="178.26666666666665" x2="540" y2="178.26666666666665" stroke="#bbb" stroke-width="0.7"/>
+<text x="54" y="163.73333333333335" font-size="23.6" text-anchor="end" fill="#000">40</text>
+<line x1="60" y1="159.73333333333335" x2="540" y2="159.73333333333335" stroke="#bbb" stroke-width="0.7"/>
+<line x1="60" y1="141.2" x2="540" y2="141.2" stroke="#bbb" stroke-width="0.7"/>
+<text x="54" y="126.66666666666666" font-size="23.6" text-anchor="end" fill="#000">50</text>
+<line x1="60" y1="122.66666666666666" x2="540" y2="122.66666666666666" stroke="#bbb" stroke-width="0.7"/>
+<line x1="60" y1="104.13333333333333" x2="540" y2="104.13333333333333" stroke="#bbb" stroke-width="0.7"/>
+<text x="54" y="89.6" font-size="23.6" text-anchor="end" fill="#000">60</text>
+<line x1="60" y1="85.6" x2="540" y2="85.6" stroke="#bbb" stroke-width="0.7"/>
+<line x1="60" y1="67.06666666666666" x2="540" y2="67.06666666666666" stroke="#bbb" stroke-width="0.7"/>
+<text x="54" y="52.53333333333333" font-size="23.6" text-anchor="end" fill="#000">70</text>
+<line x1="60" y1="48.53333333333333" x2="540" y2="48.53333333333333" stroke="#bbb" stroke-width="0.7"/>
+<line x1="60" y1="30.0" x2="540" y2="30.0" stroke="#bbb" stroke-width="0.7"/>
+<rect x="62.0" y="44.82666666666667" width="76.0" height="263.17333333333335" fill="#3f3f3f" stroke="#000" stroke-width="1"/>
+<text x="100.0" y="328.0" font-size="23.6" text-anchor="middle" fill="#000">0</text>
+<rect x="142.0" y="185.68" width="76.0" height="122.32" fill="#3f3f3f" stroke="#000" stroke-width="1"/>
+<text x="180.0" y="328.0" font-size="23.6" text-anchor="middle" fill="#000">10</text>
+<rect x="222.0" y="196.79999999999998" width="76.0" height="111.20000000000002" fill="#3f3f3f" stroke="#000" stroke-width="1"/>
+<text x="260.0" y="328.0" font-size="23.6" text-anchor="middle" fill="#000">20</text>
+<rect x="302.0" y="200.50666666666666" width="76.0" height="107.49333333333334" fill="#3f3f3f" stroke="#000" stroke-width="1"/>
+<text x="340.0" y="328.0" font-size="23.6" text-anchor="middle" fill="#000">30</text>
+<rect x="382.0" y="230.16" width="76.0" height="77.84" fill="#3f3f3f" stroke="#000" stroke-width="1"/>
+<text x="420.0" y="328.0" font-size="23.6" text-anchor="middle" fill="#000">40</text>
+<rect x="462.0" y="248.69333333333333" width="76.0" height="59.30666666666667" fill="#3f3f3f" stroke="#000" stroke-width="1"/>
+<text x="500.0" y="328.0" font-size="23.6" text-anchor="middle" fill="#000">50</text>
+<line x1="60" y1="308.0" x2="540" y2="308.0" stroke="#000" stroke-width="1.2"/>
+<text x="18" y="169" font-size="25.6" text-anchor="middle" transform="rotate(-90 18,169)">Frequency</text>
+<text x="300" y="352" font-size="25.6" text-anchor="middle" fill="#000">Time spent on computer at work (hours)</text>
+</svg>

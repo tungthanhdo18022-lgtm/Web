@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="350" viewBox="0 0 430 350" font-family="Liberation Serif, Georgia, serif" font-size="13">
+<line x1="40" y1="180" x2="350" y2="180" stroke="#161616" stroke-width="1.8"/><polygon points="364,180 353,175 353,185" fill="#161616"/>
+<line x1="180" y1="310" x2="180" y2="40" stroke="#161616" stroke-width="1.8"/><polygon points="180,26 175,37 185,37" fill="#161616"/>
+<text x="370" y="185">x</text><text x="188" y="22">y</text>
+<text x="120" y="120">II</text><text x="240" y="120">I</text>
+<text x="120" y="250">III</text><text x="240" y="250">IV</text>
+<line x1="200" y1="280" x2="310" y2="80" stroke="#161616" stroke-width="2.2"/>
+<circle cx="250" cy="180" r="5" fill="#161616"/>
+<text x="268" y="206">(3, 0)</text>
+<text x="330" y="62">y = f(x)</text>
+<path d="M 322,72 Q 308,92 298,100" fill="none" stroke="#161616" stroke-width="1.5"/>
+<polygon points="298,100 306,96 300,108" fill="#161616"/>
+</svg>

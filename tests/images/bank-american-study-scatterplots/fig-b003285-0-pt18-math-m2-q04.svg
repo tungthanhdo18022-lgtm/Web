@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="275" viewBox="0 0 476 275">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<line x1="42" y1="12" x2="42" y2="214" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="42" y="232" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">0</text>
+<line x1="125" y1="12" x2="125" y2="214" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="125" y="232" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">5</text>
+<line x1="208" y1="12" x2="208" y2="214" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="208" y="232" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">10</text>
+<line x1="293" y1="12" x2="293" y2="214" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="293" y="232" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">15</text>
+<line x1="376" y1="12" x2="376" y2="214" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="376" y="232" font-family="Liberation Serif, serif" font-size="11" text-anchor="middle" fill="#000">20</text>
+<line x1="42" y1="214" x2="459" y2="214" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="35" y="218" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">0</text>
+<line x1="42" y1="185" x2="459" y2="185" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="35" y="189" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">100</text>
+<line x1="42" y1="156" x2="459" y2="156" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="35" y="160" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">200</text>
+<line x1="42" y1="127" x2="459" y2="127" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="35" y="131" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">300</text>
+<line x1="42" y1="98" x2="459" y2="98" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="35" y="102" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">400</text>
+<line x1="42" y1="70" x2="459" y2="70" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="35" y="74" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">500</text>
+<line x1="42" y1="41" x2="459" y2="41" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="35" y="45" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">600</text>
+<line x1="42" y1="12" x2="459" y2="12" stroke="#c8c8c8" stroke-width="0.7"/>
+<text x="35" y="16" font-family="Liberation Serif, serif" font-size="11" text-anchor="end" fill="#000">700</text>
+<line x1="42" y1="12" x2="42" y2="214" stroke="#000" stroke-width="1.5"/>
+<line x1="42" y1="214" x2="459" y2="214" stroke="#000" stroke-width="1.5"/>
+<text x="18" y="120" font-family="Liberation Serif, serif" font-size="12" text-anchor="middle" fill="#000" transform="rotate(-90 18 120)">Yeast population (billions)</text>
+<text x="250" y="252" font-family="Liberation Serif, serif" font-size="12" text-anchor="middle" fill="#000">Hour</text>
+<path d="M42.0 211.15463811913898 L50.35 210.50635332905426 L58.7 209.71352710711133 L67.05 208.74552048385473 L75.4 207.56598863657436 L83.75 206.1322090996693 L92.1 204.39453392212164 L100.44999999999999 202.29609592123848 L108.8 199.77295148129926 L117.14999999999999 196.75489972166915 L125.5 193.16726956490757 L133.85 188.9339923359414 L142.2 183.982247065711 L150.55 178.24883861287353 L158.89999999999998 171.68820554848617 L167.25 164.2815374309066 L175.6 156.04594446805945 L183.95 147.0420850586683 L192.29999999999998 137.37832560047627 L200.65 127.20962778769236 L209.0 116.73009839225983 L217.35 106.15944199361591 L225.7 95.72508411709956 L234.04999999999998 85.64293843386409 L242.39999999999998 76.10018731084406 L250.75 67.24286048808284 L259.1 59.16968110690189 L267.45 51.93212571567682 L275.79999999999995 45.539434199012646 L284.15 39.96669418560964 L292.5 35.164112026021826 L300.84999999999997 31.065974531645224 L309.2 27.59835703093782 L317.55 24.6851525360442 L325.9 22.25238389374792 L334.25 20.230994210431902 L342.59999999999997 18.558415179716746 L350.95 17.179229097911843 L359.3 16.045207013563072 L367.65 15.114951355602159" stroke="#000" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="58.7" cy="209.65" r="4" fill="#000"/>
+<circle cx="75.4" cy="208.2" r="4" fill="#000"/>
+<circle cx="92.1" cy="209.65" r="4" fill="#000"/>
+<circle cx="108.8" cy="198.05" r="4" fill="#000"/>
+<circle cx="125.5" cy="200.95" r="4" fill="#000"/>
+<circle cx="158.89999999999998" cy="167.6" r="4" fill="#000"/>
+<circle cx="175.6" cy="134.25" r="4" fill="#000"/>
+<circle cx="192.29999999999998" cy="169.05" r="4" fill="#000"/>
+<circle cx="209.0" cy="112.5" r="4" fill="#000"/>
+<circle cx="225.7" cy="83.5" r="4" fill="#000"/>
+<circle cx="242.39999999999998" cy="71.9" r="4" fill="#000"/>
+<circle cx="259.1" cy="42.900000000000006" r="4" fill="#000"/>
+<circle cx="275.79999999999995" cy="34.20000000000002" r="4" fill="#000"/>
+<circle cx="292.5" cy="18.25" r="4" fill="#000"/>
+<circle cx="309.2" cy="29.850000000000023" r="4" fill="#000"/>
+<circle cx="325.9" cy="18.25" r="4" fill="#000"/>
+<circle cx="342.59999999999997" cy="19.700000000000017" r="4" fill="#000"/>
+<circle cx="359.3" cy="13.900000000000006" r="4" fill="#000"/>
+</svg>

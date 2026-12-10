@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="270" viewBox="0 0 400 270" font-family="Georgia, serif">
+<line x1="50" y1="180.0" x2="330" y2="180.0" stroke="#000000" stroke-width="1.2" />
+<line x1="96.66666666666666" y1="30" x2="96.66666666666666" y2="230" stroke="#000000" stroke-width="1.2" />
+<line x1="96.66666666666666" y1="26" x2="96.66666666666666" y2="16" stroke="#000000" stroke-width="1.2" />
+<polygon points="96.66666666666666,16 94.66666666666666,22 98.66666666666666,22" fill="#000000" />
+<line x1="324" y1="180.0" x2="340" y2="180.0" stroke="#000000" stroke-width="1.2" />
+<polygon points="340,180.0 334,182.0 334,178.0" fill="#000000" />
+<text x="70" y="168" font-size="12" text-anchor="middle" font-weight="normal">O</text>
+<text x="108.66666666666666" y="20" font-size="13" text-anchor="middle" font-weight="normal">y</text>
+<text x="344" y="184.0" font-size="13" text-anchor="middle" font-weight="normal">x</text>
+<polyline points="68.66666666666667,195.0 311.3333333333333,65.0" fill="none" stroke="#000000" stroke-width="1.8" />
+<text x="322" y="52" font-size="13" text-anchor="start" font-weight="normal">t</text>
+<circle cx="283.33333333333337" cy="80.0" r="3.5" fill="#000000" />
+<text x="293.33333333333337" y="55" font-size="12" text-anchor="start" font-weight="normal">(x, 2)</text>
+</svg>

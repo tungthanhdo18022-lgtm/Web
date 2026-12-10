@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" font-family="DejaVu Sans, sans-serif">
+<title>Mean Handedness Index, Bipedal Marsupials</title>
+<rect x="0" y="0" width="640" height="430" fill="#ffffff"/>
+<text x="320" y="26" font-size="16" text-anchor="middle" font-weight="bold" fill="#000">Mean Handedness Index</text>
+<text x="320" y="46" font-size="14" text-anchor="middle" font-weight="bold" fill="#000">Scores of One-Handed Feeding in Bipedal Marsupials</text>
+<text x="16" y="195" font-size="13" text-anchor="middle" fill="#000" transform="rotate(-90 16 195)">Mean handedness index</text>
+<line x1="70" y1="330.0" x2="610" y2="330.0" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="334.0" font-size="12" text-anchor="end" fill="#000">-0.6</text>
+<line x1="70" y1="291.42857142857144" x2="610" y2="291.42857142857144" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="295.42857142857144" font-size="12" text-anchor="end" fill="#000">-0.4</text>
+<line x1="70" y1="252.85714285714286" x2="610" y2="252.85714285714286" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="256.8571428571429" font-size="12" text-anchor="end" fill="#000">-0.2</text>
+<line x1="70" y1="214.2857142857143" x2="610" y2="214.2857142857143" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="218.2857142857143" font-size="12" text-anchor="end" fill="#000">0</text>
+<line x1="70" y1="175.71428571428572" x2="610" y2="175.71428571428572" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="179.71428571428572" font-size="12" text-anchor="end" fill="#000">0.2</text>
+<line x1="70" y1="137.14285714285717" x2="610" y2="137.14285714285717" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="141.14285714285717" font-size="12" text-anchor="end" fill="#000">0.4</text>
+<line x1="70" y1="98.57142857142858" x2="610" y2="98.57142857142858" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="102.57142857142858" font-size="12" text-anchor="end" fill="#000">0.6</text>
+<line x1="70" y1="60.0" x2="610" y2="60.0" stroke="#bbb" stroke-width="1"/>
+<text x="62" y="64.0" font-size="12" text-anchor="end" fill="#000">0.8</text>
+<line x1="70" y1="60" x2="70" y2="330" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="214.3" x2="610" y2="214.3" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="330" x2="610" y2="330" stroke="#000" stroke-width="1"/>
+<text x="600" y="80" font-size="12" text-anchor="end" fill="#000">left-forelimb preference</text>
+<text x="600" y="320" font-size="12" text-anchor="end" fill="#000">right-forelimb preference</text>
+<rect x="107.5" y="110.1" width="60" height="104.1" fill="#6f6f6f" stroke="#000" stroke-width="0.5"/>
+<text x="137.5" y="350" font-size="12" text-anchor="middle" fill="#000">brush-tailed</text>
+<text x="137.5" y="366" font-size="12" text-anchor="middle" fill="#000">bettong</text>
+<rect x="242.5" y="104.4" width="60" height="109.9" fill="#6f6f6f" stroke="#000" stroke-width="0.5"/>
+<text x="272.5" y="350" font-size="12" text-anchor="middle" fill="#000">red</text>
+<text x="272.5" y="366" font-size="12" text-anchor="middle" fill="#000">kangaroo</text>
+<rect x="377.5" y="125.6" width="60" height="88.7" fill="#6f6f6f" stroke="#000" stroke-width="0.5"/>
+<text x="407.5" y="350" font-size="12" text-anchor="middle" fill="#000">red-necked</text>
+<text x="407.5" y="366" font-size="12" text-anchor="middle" fill="#000">wallaby</text>
+<rect x="512.5" y="123.6" width="60" height="90.6" fill="#6f6f6f" stroke="#000" stroke-width="0.5"/>
+<text x="542.5" y="350" font-size="12" text-anchor="middle" fill="#000">eastern</text>
+<text x="542.5" y="366" font-size="12" text-anchor="middle" fill="#000">gray kangaroo</text>
+<text x="340" y="418" font-size="13" text-anchor="middle" fill="#000">Bipedal marsupial</text>
+</svg>

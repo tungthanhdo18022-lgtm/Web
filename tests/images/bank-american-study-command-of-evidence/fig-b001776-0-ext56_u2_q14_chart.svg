@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560" font-family="Georgia, serif">
+  <rect x="0" y="0" width="720" height="560" fill="#ffffff"/>
+  <title>Concentrations of Trace Elements in Arctic Ice and Antarctic Ice</title>
+  <text fill="#000000" x="360" y="28" text-anchor="middle" font-size="19">Concentrations of Trace Elements</text>
+  <text fill="#000000" x="360" y="52" text-anchor="middle" font-size="19">in Arctic Ice and Antarctic Ice</text>
+  <text fill="#000000" x="22" y="230" text-anchor="middle" font-size="16" transform="rotate(-90 22 230)">Concentrations of Trace Elements (in ng/g)</text>
+  <!-- gridlines and y ticks: baseline y=380 (0), 22.857 px per unit -->
+  <g font-size="14" stroke="#999" stroke-width="1">
+    <line x1="90" y1="380" x2="690" y2="380" stroke="#666"/>
+    <line x1="90" y1="334.3" x2="690" y2="334.3"/><line x1="90" y1="288.6" x2="690" y2="288.6"/>
+    <line x1="90" y1="242.9" x2="690" y2="242.9"/><line x1="90" y1="197.1" x2="690" y2="197.1"/>
+    <line x1="90" y1="151.4" x2="690" y2="151.4"/><line x1="90" y1="105.7" x2="690" y2="105.7"/>
+    <line x1="90" y1="60" x2="690" y2="60"/>
+  </g>
+  <g font-size="14" text-anchor="end">
+    <text fill="#000000" x="82" y="385">0</text><text fill="#000000" x="82" y="339">2</text><text fill="#000000" x="82" y="293">4</text>
+    <text fill="#000000" x="82" y="248">6</text><text fill="#000000" x="82" y="202">8</text><text fill="#000000" x="82" y="156">10</text>
+    <text fill="#000000" x="82" y="110">12</text><text fill="#000000" x="82" y="65">14</text>
+  </g>
+  <!-- bars: Arctic light gray #d9d9d9, Antarctic dark gray #333333 -->
+  <g stroke="#666" stroke-width="1">
+    <rect x="133" y="101" width="34" height="279" fill="#d9d9d9"/><rect x="173" y="321" width="34" height="59" fill="#333333"/>
+    <rect x="253" y="270" width="34" height="110" fill="#d9d9d9"/><rect x="293" y="353" width="34" height="27" fill="#333333"/>
+    <rect x="373" y="220" width="34" height="160" fill="#d9d9d9"/><rect x="413" y="346" width="34" height="34" fill="#333333"/>
+    <rect x="493" y="334" width="34" height="46" fill="#d9d9d9"/><rect x="533" y="369" width="34" height="11" fill="#333333"/>
+    <rect x="613" y="377" width="34" height="3" fill="#d9d9d9"/><rect x="653" y="378" width="34" height="2" fill="#333333"/>
+  </g>
+  <g font-size="15" text-anchor="middle">
+    <text fill="#000000" x="170" y="405">Lead (Pb)</text><text fill="#000000" x="290" y="405">Copper (Cu)</text>
+    <text fill="#000000" x="410" y="405">Zinc (Zn)</text><text fill="#000000" x="530" y="405">Nickel (Ni)</text>
+    <text fill="#000000" x="650" y="405">Cadmium (Cd)</text>
+  </g>
+  <text fill="#000000" x="410" y="432" text-anchor="middle" font-size="15">Element</text>
+  <text fill="#000000" x="410" y="452" text-anchor="middle" font-size="15">Element</text>
+  <g font-size="15">
+    <rect x="300" y="472" width="130" height="64" fill="none" stroke="#999"/>
+    <rect x="312" y="482" width="13" height="13" fill="#d9d9d9" stroke="#666"/><text fill="#000000" x="332" y="494">Arctic Ice</text>
+    <rect x="312" y="508" width="13" height="13" fill="#333333" stroke="#666"/><text fill="#000000" x="332" y="520">Antarctic Ice</text>
+  </g>
+</svg>

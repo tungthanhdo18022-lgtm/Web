@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="380" viewBox="0 0 400 380">
+<circle cx="200" cy="170" r="120" fill="none" stroke="black" stroke-width="2"/>
+<line x1="115.1" y1="254.9" x2="284.9" y2="85.1" stroke="black" stroke-width="2"/>
+<line x1="140.0" y1="66.1" x2="303.9" y2="230.0" stroke="black" stroke-width="2"/>
+<circle cx="200" cy="170" r="4.5" fill="black"/>
+<text x="191" y="195" font-size="14">O</text>
+<text x="99.14718625761428" y="274.8528137423857" font-size="14">A</text>
+<text x="290.8528137423857" y="77.14718625761431" font-size="14">C</text>
+<text x="136.00000000000003" y="56.07695154586736" font-size="14">B</text>
+<text x="311.92304845413264" y="234.0" font-size="14">D</text>
+<circle cx="221.9" cy="148.1" r="3.5" fill="black"/>
+<text x="242" y="156" font-size="14">E</text>
+<text x="200.0" y="368" font-size="13" text-anchor="middle">Note: Figure not drawn to scale.</text>
+</svg>

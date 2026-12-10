@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="430" viewBox="0 0 700 430" font-family="Liberation Serif, serif">
+<text x="350" y="28" text-anchor="middle" font-size="17" fill="#161616">Chlorophyll Content in Plants with and without Glyphosate Exposure</text>
+<line x1="90" y1="340.0" x2="660" y2="340.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="344.0" text-anchor="end" font-size="13" fill="#161616">0</text>
+<line x1="90" y1="312.0" x2="660" y2="312.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="316.0" text-anchor="end" font-size="13" fill="#161616">2</text>
+<line x1="90" y1="284.0" x2="660" y2="284.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="288.0" text-anchor="end" font-size="13" fill="#161616">4</text>
+<line x1="90" y1="256.0" x2="660" y2="256.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="260.0" text-anchor="end" font-size="13" fill="#161616">6</text>
+<line x1="90" y1="228.0" x2="660" y2="228.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="232.0" text-anchor="end" font-size="13" fill="#161616">8</text>
+<line x1="90" y1="200.0" x2="660" y2="200.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="204.0" text-anchor="end" font-size="13" fill="#161616">10</text>
+<line x1="90" y1="172.0" x2="660" y2="172.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="176.0" text-anchor="end" font-size="13" fill="#161616">12</text>
+<line x1="90" y1="144.0" x2="660" y2="144.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="148.0" text-anchor="end" font-size="13" fill="#161616">14</text>
+<line x1="90" y1="116.0" x2="660" y2="116.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="120.0" text-anchor="end" font-size="13" fill="#161616">16</text>
+<line x1="90" y1="88.0" x2="660" y2="88.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="92.0" text-anchor="end" font-size="13" fill="#161616">18</text>
+<line x1="90" y1="60.0" x2="660" y2="60.0" stroke="#cccccc" stroke-width="1"/>
+<text x="82" y="64.0" text-anchor="end" font-size="13" fill="#161616">20</text>
+<line x1="90" y1="340" x2="660" y2="340" stroke="#161616" stroke-width="1.5"/>
+<line x1="90" y1="60" x2="90" y2="340" stroke="#161616" stroke-width="1.5"/>
+<rect x="187.5" y="81.0" width="42.0" height="259.0" fill="#9a9a9a" stroke="#161616" stroke-width="0.5"/>
+<rect x="235.5" y="235.0" width="42.0" height="105.0" fill="#3f3f3f" stroke="#161616" stroke-width="0.5"/>
+<text x="232.5" y="362" text-anchor="middle" font-size="13" fill="#161616">Without Glyphosate</text>
+<rect x="472.5" y="165.0" width="42.0" height="175.0" fill="#9a9a9a" stroke="#161616" stroke-width="0.5"/>
+<rect x="520.5" y="284.0" width="42.0" height="56.0" fill="#3f3f3f" stroke="#161616" stroke-width="0.5"/>
+<text x="517.5" y="362" text-anchor="middle" font-size="13" fill="#161616">With Glyphosate</text>
+<text x="22" y="200" text-anchor="middle" font-size="14" fill="#161616" transform="rotate(-90 22 200)">Chlorophyll Content (mg/g)</text>
+<rect x="90" y="380" width="16" height="12" fill="#9a9a9a" stroke="#161616" stroke-width="0.5"/><text x="112" y="392" font-size="13" fill="#161616">Chlorophyll a</text>
+<rect x="320" y="380" width="16" height="12" fill="#3f3f3f" stroke="#161616" stroke-width="0.5"/><text x="342" y="392" font-size="13" fill="#161616">Chlorophyll b</text>
+<text x="90" y="418" font-size="11" fill="#555555">Bar values approximate (no exact labels in source).</text>
+</svg>

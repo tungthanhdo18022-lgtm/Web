@@ -1,0 +1,57 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 420' width='660' height='420'>
+<rect width='660' height='420' fill='white'/>
+<text x='330.0' y='24' font-size='16' font-weight='bold' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Weather Fatalities 2021</text>
+<line x1='58' y1='342.0' x2='644' y2='342.0' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='346.0' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>0</text>
+<line x1='58' y1='267.5' x2='644' y2='267.5' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='271.5' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>50</text>
+<line x1='58' y1='193.0' x2='644' y2='193.0' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='197.0' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>100</text>
+<line x1='58' y1='118.5' x2='644' y2='118.5' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='122.5' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>150</text>
+<line x1='58' y1='44.0' x2='644' y2='44.0' stroke='#bbb' stroke-width='0.7'/>
+<text x='52' y='48.0' font-size='12' text-anchor='end' font-family='Arial, Helvetica, sans-serif' fill='#111'>200</text>
+<line x1='58' y1='44' x2='58' y2='342' stroke='#111' stroke-width='1.4'/>
+<line x1='58' y1='342' x2='644' y2='342' stroke='#111' stroke-width='1.4'/>
+<text x='16' y='193.0' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111' transform='rotate(-90 16 193.0)'>Number of fatalities</text>
+<rect x='64.1' y='124.5' width='15.626666666666667' height='217.5' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='82.7' y='196.0' width='15.626666666666667' height='146.0' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='101.4' y='210.9' width='15.626666666666667' height='131.1' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='90.55555555555556' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Flood</text>
+<rect x='129.2' y='325.6' width='15.626666666666667' height='16.4' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='147.9' y='307.7' width='15.626666666666667' height='34.3' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='166.5' y='286.9' width='15.626666666666667' height='55.1' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='155.66666666666669' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Lightning</text>
+<rect x='194.3' y='187.0' width='15.626666666666667' height='155.0' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='213.0' y='269.0' width='15.626666666666667' height='73.0' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='231.6' y='236.2' width='15.626666666666667' height='105.8' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='220.77777777777777' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Tornado</text>
+<rect x='259.4' y='324.1' width='15.626666666666667' height='17.9' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='278.1' y='330.1' width='15.626666666666667' height='11.9' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='296.7' y='274.9' width='15.626666666666667' height='67.0' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='285.8888888888889' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Hurricane</text>
+<rect x='324.6' y='58.9' width='15.626666666666667' height='283.1' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='343.2' y='185.6' width='15.626666666666667' height='156.4' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='361.8' y='121.5' width='15.626666666666667' height='220.5' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='351.0' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Heat</text>
+<rect x='389.7' y='282.4' width='15.626666666666667' height='59.6' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='408.3' y='297.3' width='15.626666666666667' height='44.7' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='426.9' y='289.9' width='15.626666666666667' height='52.1' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='416.1111111111111' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Winter</text>
+<rect x='454.8' y='184.1' width='15.626666666666667' height='157.9' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='473.4' y='285.4' width='15.626666666666667' height='56.6' fill='#888' stroke='#111' stroke-width='0.6'/>
+<rect x='492.0' y='297.3' width='15.626666666666667' height='44.7' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='481.22222222222223' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Cold</text>
+<rect x='519.9' y='258.6' width='15.626666666666667' height='83.4' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='538.5' y='255.6' width='15.626666666666667' height='86.4' fill='#888' stroke='#111' stroke-width='0.6'/>
+<text x='546.3333333333334' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Wind</text>
+<rect x='585.0' y='176.6' width='15.626666666666667' height='165.4' fill='#333' stroke='#111' stroke-width='0.6'/>
+<rect x='603.6' y='239.2' width='15.626666666666667' height='102.8' fill='#888' stroke='#111' stroke-width='0.6'/>
+<text x='611.4444444444445' y='358' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' fill='#111'>Rip Currents</text>
+<rect x='10.3' y='376' width='14' height='10' fill='#333' stroke='#111' stroke-width='0.6'/>
+<text x='29.3' y='386' font-size='12' font-family='Arial, Helvetica, sans-serif' fill='#111'>Weather Fatalities for 2021</text>
+<rect x='217.09999999999997' y='376' width='14' height='10' fill='#888' stroke='#111' stroke-width='0.6'/>
+<text x='236.09999999999997' y='386' font-size='12' font-family='Arial, Helvetica, sans-serif' fill='#111'>10-Year Average (2012–2021)</text>
+<rect x='442.9' y='376' width='14' height='10' fill='#ccc' stroke='#111' stroke-width='0.6'/>
+<text x='461.9' y='386' font-size='12' font-family='Arial, Helvetica, sans-serif' fill='#111'>30-Year Average (1992–2021)</text>
+</svg>

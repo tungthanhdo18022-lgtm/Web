@@ -1,0 +1,56 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='700' height='440' viewBox='0 0 700 440'>
+<rect width='700' height='440' fill='white'/>
+<text x='350.0' y='24' font-size='15' font-weight='bold' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>Rate of Glucose Consumption In Vitro</text>
+<line x1='64' y1='348.0' x2='684' y2='348.0' stroke='#cccccc' stroke-width='1'/>
+<text x='58' y='352.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>0</text>
+<line x1='64' y1='310.0' x2='684' y2='310.0' stroke='#cccccc' stroke-width='1'/>
+<text x='58' y='314.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>0.5</text>
+<line x1='64' y1='272.0' x2='684' y2='272.0' stroke='#cccccc' stroke-width='1'/>
+<text x='58' y='276.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>1</text>
+<line x1='64' y1='234.0' x2='684' y2='234.0' stroke='#cccccc' stroke-width='1'/>
+<text x='58' y='238.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>1.5</text>
+<line x1='64' y1='196.0' x2='684' y2='196.0' stroke='#cccccc' stroke-width='1'/>
+<text x='58' y='200.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>2</text>
+<line x1='64' y1='158.0' x2='684' y2='158.0' stroke='#cccccc' stroke-width='1'/>
+<text x='58' y='162.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>2.5</text>
+<line x1='64' y1='120.0' x2='684' y2='120.0' stroke='#cccccc' stroke-width='1'/>
+<text x='58' y='124.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>3</text>
+<line x1='64' y1='82.0' x2='684' y2='82.0' stroke='#cccccc' stroke-width='1'/>
+<text x='58' y='86.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>3.5</text>
+<line x1='64' y1='44.0' x2='684' y2='44.0' stroke='#cccccc' stroke-width='1'/>
+<text x='58' y='48.0' font-size='11' text-anchor='end' font-family='Arial, Helvetica, sans-serif'>4</text>
+<line x1='64' y1='44' x2='64' y2='348' stroke='black' stroke-width='1.5'/>
+<line x1='64' y1='348' x2='684' y2='348' stroke='black' stroke-width='1.5'/>
+<rect x='75.8' y='78.2' width='38.4' height='269.8' fill='#000000' stroke='black' stroke-width='1.5'/>
+<text x='95.0' y='73.2' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>3.55</text>
+<text x='95.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 95.0 360)' font-family='Arial, Helvetica, sans-serif'>Colorectal*</text>
+<rect x='137.8' y='247.7' width='38.4' height='100.3' fill='white' stroke='black' stroke-width='1.5'/>
+<text x='157.0' y='242.7' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>1.32</text>
+<text x='157.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 157.0 360)' font-family='Arial, Helvetica, sans-serif'>Colorectal</text>
+<rect x='199.8' y='110.9' width='38.4' height='237.1' fill='#000000' stroke='black' stroke-width='1.5'/>
+<text x='219.0' y='105.9' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>3.12</text>
+<text x='219.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 219.0 360)' font-family='Arial, Helvetica, sans-serif'>Lymphatic*</text>
+<rect x='261.8' y='256.8' width='38.4' height='91.2' fill='white' stroke='black' stroke-width='1.5'/>
+<text x='281.0' y='251.8' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>1.2</text>
+<text x='281.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 281.0 360)' font-family='Arial, Helvetica, sans-serif'>Lymphatic</text>
+<rect x='323.8' y='133.7' width='38.4' height='214.3' fill='#000000' stroke='black' stroke-width='1.5'/>
+<text x='343.0' y='128.7' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>2.82</text>
+<text x='343.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 343.0 360)' font-family='Arial, Helvetica, sans-serif'>Prostate*</text>
+<rect x='385.8' y='240.1' width='38.4' height='107.9' fill='white' stroke='black' stroke-width='1.5'/>
+<text x='405.0' y='235.1' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>1.42</text>
+<text x='405.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 405.0 360)' font-family='Arial, Helvetica, sans-serif'>Prostate</text>
+<rect x='447.8' y='235.5' width='38.4' height='112.5' fill='#000000' stroke='black' stroke-width='1.5'/>
+<text x='467.0' y='230.5' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>1.48</text>
+<text x='467.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 467.0 360)' font-family='Arial, Helvetica, sans-serif'>Lung*</text>
+<rect x='509.8' y='235.5' width='38.4' height='112.5' fill='white' stroke='black' stroke-width='1.5'/>
+<text x='529.0' y='230.5' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>1.48</text>
+<text x='529.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 529.0 360)' font-family='Arial, Helvetica, sans-serif'>Lung</text>
+<rect x='571.8' y='68.3' width='38.4' height='279.7' fill='#000000' stroke='black' stroke-width='1.5'/>
+<text x='591.0' y='63.3' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>3.68</text>
+<text x='591.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 591.0 360)' font-family='Arial, Helvetica, sans-serif'>Liver*</text>
+<rect x='633.8' y='224.9' width='38.4' height='123.1' fill='white' stroke='black' stroke-width='1.5'/>
+<text x='653.0' y='219.9' font-size='11' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>1.62</text>
+<text x='653.0' y='360' font-size='11' text-anchor='end' transform='rotate(-32 653.0 360)' font-family='Arial, Helvetica, sans-serif'>Liver</text>
+<text x='374.0' y='434' font-size='12' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>Cell Type</text>
+<text x='15' y='196.0' font-size='12' text-anchor='middle' transform='rotate(-90 15 196.0)' font-family='Arial, Helvetica, sans-serif'>Average Rate of Change (mM/s)</text>
+</svg>

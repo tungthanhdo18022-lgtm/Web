@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="468" viewBox="0 0 420 468" font-family="Liberation Serif, serif">
+<text x="210" y="16" text-anchor="middle" font-size="13" font-weight="bold">Figure 1: Ponds Recolonized by Beavers (Group 1)</text>
+<line x1="58" y1="192.0" x2="408" y2="192.0" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="196.0" text-anchor="end" font-size="11">0</text>
+<line x1="58" y1="152.1" x2="408" y2="152.1" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="156.1" text-anchor="end" font-size="11">50</text>
+<line x1="58" y1="112.1" x2="408" y2="112.1" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="116.1" text-anchor="end" font-size="11">100</text>
+<line x1="58" y1="72.2" x2="408" y2="72.2" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="76.2" text-anchor="end" font-size="11">150</text>
+<line x1="58" y1="32.2" x2="408" y2="32.2" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="36.2" text-anchor="end" font-size="11">200</text>
+<line x1="58" y1="22" x2="58" y2="192" stroke="#000" stroke-width="1"/>
+<line x1="58" y1="192" x2="408" y2="192" stroke="#000" stroke-width="1"/>
+<text x="14" y="107" text-anchor="middle" font-size="11" transform="rotate(-90 14 107)">Total area of open water (hectares)</text>
+<text x="101.8" y="206" text-anchor="middle" font-size="11">1948</text>
+<text x="189.2" y="206" text-anchor="middle" font-size="11">1950</text>
+<text x="276.8" y="206" text-anchor="middle" font-size="11">1996</text>
+<text x="364.2" y="206" text-anchor="middle" font-size="11">2001</text>
+<text x="233" y="220" text-anchor="middle" font-size="11">Year</text>
+<rect x="77.7" y="180.0" width="48.1" height="12.0" fill="#1f1f1f"/>
+<text x="101.8" y="175.0" text-anchor="middle" font-size="11">15</text>
+<rect x="165.2" y="176.0" width="48.1" height="16.0" fill="#1f1f1f"/>
+<text x="189.2" y="171.0" text-anchor="middle" font-size="11">20</text>
+<rect x="252.7" y="72.2" width="48.1" height="119.8" fill="#1f1f1f"/>
+<text x="276.8" y="67.2" text-anchor="middle" font-size="11">150</text>
+<rect x="340.2" y="60.2" width="48.1" height="131.8" fill="#1f1f1f"/>
+<text x="364.2" y="55.2" text-anchor="middle" font-size="11">165</text>
+<text x="210" y="254" text-anchor="middle" font-size="13" font-weight="bold">Figure 2: Ponds Not Recolonized by Beavers (Group 2)</text>
+<line x1="58" y1="430.0" x2="408" y2="430.0" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="434.0" text-anchor="end" font-size="11">0</text>
+<line x1="58" y1="390.1" x2="408" y2="390.1" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="394.1" text-anchor="end" font-size="11">20</text>
+<line x1="58" y1="350.1" x2="408" y2="350.1" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="354.1" text-anchor="end" font-size="11">40</text>
+<line x1="58" y1="310.1" x2="408" y2="310.1" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="314.1" text-anchor="end" font-size="11">60</text>
+<line x1="58" y1="270.2" x2="408" y2="270.2" stroke="#e0e0e0" stroke-width="0.7"/>
+<text x="52" y="274.2" text-anchor="end" font-size="11">80</text>
+<line x1="58" y1="260" x2="58" y2="430" stroke="#000" stroke-width="1"/>
+<line x1="58" y1="430" x2="408" y2="430" stroke="#000" stroke-width="1"/>
+<text x="14" y="345" text-anchor="middle" font-size="11" transform="rotate(-90 14 345)">Total area of open water (hectares)</text>
+<text x="101.8" y="444" text-anchor="middle" font-size="11">1948</text>
+<text x="189.2" y="444" text-anchor="middle" font-size="11">1950</text>
+<text x="276.8" y="444" text-anchor="middle" font-size="11">1996</text>
+<text x="364.2" y="444" text-anchor="middle" font-size="11">2001</text>
+<text x="233" y="458" text-anchor="middle" font-size="11">Year</text>
+<rect x="77.7" y="410.0" width="48.1" height="20.0" fill="#1f1f1f"/>
+<text x="101.8" y="405.0" text-anchor="middle" font-size="11">10</text>
+<rect x="165.2" y="400.0" width="48.1" height="30.0" fill="#1f1f1f"/>
+<text x="189.2" y="395.0" text-anchor="middle" font-size="11">15</text>
+<rect x="252.7" y="280.2" width="48.1" height="149.8" fill="#1f1f1f"/>
+<text x="276.8" y="275.2" text-anchor="middle" font-size="11">75</text>
+<rect x="340.2" y="270.2" width="48.1" height="159.8" fill="#1f1f1f"/>
+<text x="364.2" y="265.2" text-anchor="middle" font-size="11">80</text>
+</svg>

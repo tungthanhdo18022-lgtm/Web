@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="493" height="403" viewBox="0 0 493 403" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<text x="246" y="22" text-anchor="middle" font-size="15" font-weight="bold" >Median Income</text>
+<line x1="85" y1="54" x2="472" y2="54" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="85" y1="82" x2="472" y2="82" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="85" y1="110" x2="472" y2="110" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="85" y1="138" x2="472" y2="138" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="85" y1="166" x2="472" y2="166" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="85" y1="194" x2="472" y2="194" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="85" y1="222" x2="472" y2="222" stroke="#9a9a9a" stroke-width="1"/>
+<rect x="112" y="89" width="23" height="133" fill="#b8b8b8"/>
+<rect x="194" y="115" width="23" height="107" fill="#b8b8b8"/>
+<rect x="278" y="119" width="22" height="103" fill="#b8b8b8"/>
+<rect x="359" y="121" width="23" height="101" fill="#b8b8b8"/>
+<rect x="441" y="122" width="23" height="100" fill="#b8b8b8"/>
+<text x="80" y="226" text-anchor="end" font-size="13" >$0</text>
+<text x="80" y="198" text-anchor="end" font-size="13" >$20,000</text>
+<text x="80" y="170" text-anchor="end" font-size="13" >$40,000</text>
+<text x="80" y="142" text-anchor="end" font-size="13" >$60,000</text>
+<text x="80" y="114" text-anchor="end" font-size="13" >$80,000</text>
+<text x="80" y="86" text-anchor="end" font-size="13" >$100,000</text>
+<text x="80" y="58" text-anchor="end" font-size="13" >$120,000</text>
+<g transform="rotate(45 105 238)">
+<text x="105" y="238" font-size="13">Federal</text>
+<text x="105" y="254" font-size="13">government</text>
+</g>
+<g transform="rotate(45 187 238)">
+<text x="187" y="238" font-size="13">Architectural</text>
+<text x="187" y="254" font-size="13">engineering and</text>
+<text x="187" y="270" font-size="13">related services</text>
+</g>
+<g transform="rotate(45 271 238)">
+<text x="271" y="238" font-size="13">State</text>
+<text x="271" y="254" font-size="13">government</text>
+</g>
+<g transform="rotate(45 352 238)">
+<text x="352" y="238" font-size="13">Management</text>
+<text x="352" y="254" font-size="13">scientific and technical</text>
+<text x="352" y="270" font-size="13">consulting services</text>
+</g>
+<g transform="rotate(45 434 238)">
+<text x="434" y="238" font-size="13">Local</text>
+<text x="434" y="254" font-size="13">government</text>
+</g>
+<rect x="195" y="372" width="14" height="12" fill="#b8b8b8"/>
+<text x="215" y="383" font-size="13" >Median Income</text>
+</svg>

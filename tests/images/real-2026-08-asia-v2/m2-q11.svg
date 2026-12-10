@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300"><rect x="0" y="0" width="360" height="300" fill="white" />
+<polygon points="60,240 285,240 335,170 110,170" fill="none" stroke="#111" stroke-width="2" />
+<line x1="175" y1="35" x2="60" y2="240" stroke="#111" stroke-width="2" />
+<line x1="175" y1="35" x2="285" y2="240" stroke="#111" stroke-width="2" />
+<line x1="175" y1="35" x2="335" y2="170" stroke="#111" stroke-width="2" />
+<line x1="175" y1="35" x2="110" y2="170" stroke="#111" stroke-width="2" />
+<line x1="175" y1="35" x2="195" y2="205" stroke="#111" stroke-width="1.5" stroke-dasharray="6,5" />
+<text stroke="#ffffff" stroke-width="3" x="135" y="120" font-family="Liberation Serif, Times New Roman, serif" font-size="15" text-anchor="start" fill="#ffffff">h = 13</text><text x="135" y="120" font-family="Liberation Serif, Times New Roman, serif" font-size="15" text-anchor="start" fill="#111">h = 13</text>
+<text x="322" y="218" font-family="Liberation Serif, Times New Roman, serif" font-size="15" text-anchor="start" fill="#111">w = 7</text>
+<text x="172" y="268" font-family="Liberation Serif, Times New Roman, serif" font-size="15" text-anchor="middle" fill="#111">ℓ = 14</text>
+</svg>

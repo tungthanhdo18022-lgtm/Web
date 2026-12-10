@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300">
+  <g stroke="black" stroke-width="1.5">
+    <line x1="60" y1="10" x2="60" y2="290"/><line x1="10" y1="240" x2="350" y2="240"/>
+    <polygon points="60,10 54,22 66,22" fill="black" stroke="none"/>
+    <polygon points="60,290 54,278 66,278" fill="black" stroke="none"/>
+    <polygon points="10,240 22,234 22,246" fill="black" stroke="none"/>
+    <polygon points="350,240 338,234 338,246" fill="black" stroke="none"/>
+  </g>
+  <g font-family="serif" font-size="18" font-style="italic">
+    <text x="68" y="22">p</text><text x="348" y="232">t</text>
+  </g>
+  <path d="M 62,200 C 120,190 180,160 230,110 C 270,70 300,40 330,15" fill="none" stroke="black" stroke-width="2"/>
+</svg>

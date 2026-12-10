@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="black"/></marker></defs>
+<line x1="58" y1="70" x2="58" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="84" y1="70" x2="84" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="110" y1="70" x2="110" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="136" y1="70" x2="136" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="162" y1="70" x2="162" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="188" y1="70" x2="188" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="214" y1="70" x2="214" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="240" y1="70" x2="240" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="266" y1="70" x2="266" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="292" y1="70" x2="292" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="58" y1="70" x2="292" y2="70" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="58" y1="96" x2="292" y2="96" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="58" y1="122" x2="292" y2="122" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="58" y1="148" x2="292" y2="148" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="58" y1="174" x2="292" y2="174" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="58" y1="200" x2="292" y2="200" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="58" y1="226" x2="292" y2="226" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="58" y1="252" x2="292" y2="252" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="58" y1="200" x2="300" y2="200" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="110" y1="252" x2="110" y2="62" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="100" y="216" font-family="Times New Roman, Times, serif" font-size="13" text-anchor="end" >O</text>
+<text x="310" y="205" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="start" >x</text>
+<text x="106" y="56" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="middle" >y</text>
+<text x="136" y="218" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" >1</text>
+<text x="100" y="178" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >1</text>
+<polyline points="58,127.2 292,220.8" fill="none" stroke="black" stroke-width="2.0"/>
+<text x="306" y="238.8" font-family="Times New Roman, Times, serif" font-size="16" text-anchor="start" >l</text>
+</svg>

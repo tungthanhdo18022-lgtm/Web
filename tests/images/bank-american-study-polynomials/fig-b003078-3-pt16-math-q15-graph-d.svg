@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="440" viewBox="0 0 440 440" font-family="Liberation Serif, Georgia, serif" font-size="18.6">
+<line x1="30" y1="30" x2="30" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="414" x2="414" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="62" y1="30" x2="62" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="382" x2="414" y2="382" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="94" y1="30" x2="94" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="350" x2="414" y2="350" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="126" y1="30" x2="126" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="318" x2="414" y2="318" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="158" y1="30" x2="158" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="286" x2="414" y2="286" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="190" y1="30" x2="190" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="254" x2="414" y2="254" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="222" y1="30" x2="222" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="222" x2="414" y2="222" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="254" y1="30" x2="254" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="190" x2="414" y2="190" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="286" y1="30" x2="286" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="158" x2="414" y2="158" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="318" y1="30" x2="318" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="126" x2="414" y2="126" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="350" y1="30" x2="350" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="94" x2="414" y2="94" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="382" y1="30" x2="382" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="62" x2="414" y2="62" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="414" y1="30" x2="414" y2="414" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="30" y1="30" x2="414" y2="30" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="20" y1="222" x2="414" y2="222" stroke="#161616" stroke-width="1.8"/><polygon points="428,222 417,217 417,227" fill="#161616"/>
+<line x1="222" y1="414" x2="222" y2="20" stroke="#161616" stroke-width="1.8"/><polygon points="222,6 217,17 227,17" fill="#161616"/>
+<text x="434" y="227">x</text><text x="230" y="2">y</text>
+<text x="22" y="244">-12</text>
+<text x="192" y="419">-12</text>
+<text x="86" y="244">-8</text>
+<text x="192" y="355">-8</text>
+<text x="150" y="244">-4</text>
+<text x="192" y="291">-4</text>
+<text x="278" y="244">4</text>
+<text x="192" y="163">4</text>
+<text x="342" y="244">8</text>
+<text x="192" y="99">8</text>
+<text x="406" y="244">12</text>
+<text x="192" y="35">12</text>
+<path d="M 190.0,414.0 C 191.3,403.3 195.3,368.7 198.0,350.0 C 200.7,331.3 203.3,302.0 206.0,302.0 C 208.7,302.0 209.2,332.4 214.0,350.0 C 218.8,367.6 228.7,428.9 234.8,407.6 C 240.9,386.3 246.3,284.9 250.8,222.0 C 255.3,159.1 260.1,62.0 262.0,30.0" fill="none" stroke="#161616" stroke-width="2"/>
+</svg>

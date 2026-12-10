@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="Liberation Serif, Georgia, serif">
+<title>Decrease in Penguin Population in Different Colonies over Decades</title>
+<text x="320" y="26" font-size="15" font-weight="bold" text-anchor="middle">Decrease in Penguin Population</text>
+<text x="320" y="46" font-size="15" font-weight="bold" text-anchor="middle">in Different Colonies over Decades</text>
+<!-- plot: x 130 (1970) to 550 (2020); y 330 (50) to 90 (180) -->
+<g font-size="12" text-anchor="end">
+<text x="124" y="94">180</text>
+<text x="124" y="131">160</text>
+<text x="124" y="168">140</text>
+<text x="124" y="205">120</text>
+<text x="124" y="242">100</text>
+<text x="124" y="279">80</text>
+<text x="124" y="316">60</text>
+<text x="124" y="334">50</text>
+</g>
+<g stroke="#161616" stroke-width="1">
+<line x1="130" y1="90" x2="550" y2="90"/>
+<line x1="130" y1="330" x2="550" y2="330"/>
+<line x1="130" y1="90" x2="130" y2="330"/>
+</g>
+<g stroke="#c8c8c8" stroke-width="0.5">
+<line x1="130" y1="127" x2="550" y2="127"/>
+<line x1="130" y1="164" x2="550" y2="164"/>
+<line x1="130" y1="201" x2="550" y2="201"/>
+<line x1="130" y1="238" x2="550" y2="238"/>
+<line x1="130" y1="275" x2="550" y2="275"/>
+<line x1="130" y1="312" x2="550" y2="312"/>
+</g>
+<g font-size="12" text-anchor="middle">
+<text x="130" y="352">1970</text>
+<text x="214" y="352">1980</text>
+<text x="298" y="352">1990</text>
+<text x="382" y="352">2000</text>
+<text x="466" y="352">2010</text>
+<text x="550" y="352">2020</text>
+</g>
+<text x="340" y="376" font-size="13" text-anchor="middle">Decade (Year)</text>
+<text x="28" y="210" font-size="13" text-anchor="middle" transform="rotate(-90 28 210)">Penguin Population (in thousands)</text>
+<!-- Colony A (solid): 105,100,85,80,70,65 -->
+<polyline points="130,228.5 214,237.7 298,265.4 382,274.6 466,293.1 550,302.3" fill="none" stroke="#161616" stroke-width="1.75"/>
+<!-- Colony B (dashed): 150,142,128,115,100,86 -->
+<polyline points="130,145.4 214,160.2 298,186 382,210 466,237.7 550,263.5" fill="none" stroke="#161616" stroke-width="1.75" stroke-dasharray="8,4"/>
+<!-- Colony C (dotted): 138,130,122,102,82,62 -->
+<polyline points="130,167.6 214,182.3 298,197.1 382,234 466,271 550,307.9" fill="none" stroke="#161616" stroke-width="1.75" stroke-dasharray="2,4"/>
+<!-- legend -->
+<g font-size="13">
+<rect x="360" y="96" width="150" height="72" fill="none" stroke="#161616"/>
+<line x1="372" y1="112" x2="402" y2="112" stroke="#161616" stroke-width="1.75"/>
+<text x="408" y="116">Colony A</text>
+<line x1="372" y1="132" x2="402" y2="132" stroke="#161616" stroke-width="1.75" stroke-dasharray="8,4"/>
+<text x="408" y="136">Colony B</text>
+<line x1="372" y1="152" x2="402" y2="152" stroke="#161616" stroke-width="1.75" stroke-dasharray="2,4"/>
+<text x="408" y="156">Colony C</text>
+</g>
+</svg>

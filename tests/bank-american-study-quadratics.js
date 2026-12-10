@@ -1,0 +1,3400 @@
+SATLibrary.register({
+  id: 'bank-american-study-quadratics',
+  source: String.raw`---
+title: Quadratics — American Study
+section: topic
+subject: math
+category: Quadratics
+source: curated
+description: Question bank — American Study: 153 Quadratics questions.
+---
+
+## Math
+
+
+1.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B000007-0-ext100_math1-math-math1-q07-parabola.svg)
+
+The figure above shows the graph of the quadratic function $y = f(x)$ on the $xy$-plane. How many different real root(s) does the quadratic equation $f(x) = 0$ have?
+
+A. 0
+
+B. 1
+
+C. 2
+
+D. Infinitely many
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+2.
+
+What is the correct set of solutions for equation $x^{2} − 12x + 27 = 0$?
+
+A. $x = 3$ or $x = 9$
+
+B. $x = −3$ or $x = 9$
+
+C. $x = 3$ or $x = −9$
+
+D. $x = −3$ or $x = −9$
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+3.
+
+$x^{2} + 16x + k = 0$
+
+The given equation has two distinct real solutions for $x$, where $k$ is a constant. Which of the following values can $k$ be to satisfy the condition above?
+
+A. 0
+
+B. 64
+
+C. 128
+
+D. 1,024
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+4.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B000187-0-ext16_pt5_math_m1_q08.svg)
+
+The graph of the function $f(x)$ is shown. What value(s) of $x$ satisfy $f(x) = 0$?
+
+A. 2.5
+
+B. 3.5
+
+C. −1 and 5
+
+D. There are no values of $x$ where $f(x) = 0$.
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+5.
+
+$y = 2x^{2} − 12x + 14$
+$y = −4$
+
+The given system of equations has exactly one solution at $(a, −4)$. What is the value of $a$?
+
+A. −4
+
+B. −3
+
+C. 3
+
+D. 6
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+6.
+
+$y = 57$
+$y = x^{2} + 8$
+
+The graphs of the given equations in the $xy$-plane intersect at the point $(x, y)$. What is a possible value of $x$?
+
+A. −7
+
+B. $\sqrt{\frac{57}{8}}$
+
+C. $\frac{57}{8}$
+
+D. $\sqrt{65}$
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+7.
+
+$−4x^{2} + 21 = 5x$
+
+What is the positive solution to the given equation?
+
+A. $−\frac{7}{4}$
+
+B. $\frac{7}{4}$
+
+C. 3
+
+D. 7
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+8.
+
+$x^{3}(x^{2} − 10) = −9x$
+
+What is a solution to the above equation, given that $x > 0$?
+
+Answer: 1, 3
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+9.
+
+$10x + 5 = 75$
+$x + y^2 = 43$
+The solution to the given system of equations is $(x, y)$. If $y > 0$, what is the value of $y$?
+
+A. $\sqrt{35}$
+
+B. 6
+
+C. 7
+
+D. 18
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+10.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B000533-0-ext28_33_pt8-math-1-q13.svg)
+
+The graph of $y = h(x)$ is shown in the $xy$-plane. Which of the following could be the equation of $h(x)$?
+
+A. $h(x) = −(x + 2)(x − 4)$
+
+B. $h(x) = −(x − 2)(x + 4)$
+
+C. $h(x) = (x + 2)(x − 4)$
+
+D. $h(x) = (x − 2)(x + 4)$
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+11.
+
+$x^2 − 6x + 7 = 0$
+Which values satisfy the given equation?
+
+A. $x = −3 + \sqrt{2}$ and $x = −3 − \sqrt{2}$
+
+B. $x = −1$ and $x = −7$
+
+C. $x = 1$ and $x = 7$
+
+D. $x = 3 + \sqrt{2}$ and $x = 3 − \sqrt{2}$
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+12.
+
+The function $g(x)$ is defined as $g(x) = ax^2 + 3x$, and $g(4) = −20$. What is the value of $g(3)$?
+
+A. −9
+
+B. −2
+
+C. $\frac{4}{5}$
+
+D. 18
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+13.
+
+$2x^2 − y = 293$
+$3x = y − 6$
+When graphed on the $xy$-plane, the graphs of the equations in the system intersect at the point $(x, y)$. What is a possible value of $x$?
+
+A. −28.5
+
+B. −12
+
+C. 6
+
+D. 13
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+14.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B000544-0-ext28_33_pt8-math-2-q02.svg)
+
+Two equations are graphed on the $xy$-coordinate plane as shown in the graph. Which coordinate point is the solution to the system of equations?
+
+A. (−6, 0)
+
+B. (−2, 0)
+
+C. (−2, 2)
+
+D. (0, 3)
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+15.
+
+$y = x^2 − 6x + 9$
+$y = 2x − 7$
+The coordinate point $(x, y)$ satisfies the given system of equations. What is the value of $x + y$?
+
+A. 1
+
+B. 3
+
+C. 4
+
+D. 5
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+16.
+
+$5x^2 + 16 = 41$
+Which of the following is a solution to the given equation?
+
+A. $\sqrt{5}$
+
+B. $\sqrt{\frac{57}{5}}$
+
+C. 5
+
+D. 625
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+17.
+
+If the expression $8x^2 − 18$ is equivalent to $a(4x^2 − 9)$, what is the value of $a$?
+
+A. 2
+
+B. 4
+
+C. 8
+
+D. 9
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+18.
+
+$f(x) = x^2 − 9x − 22$
+If the given function $f(x)$ is graphed in the $xy$-plane, where $y = f(x)$, what is the $x$-coordinate of an $x$-intercept of the graph?
+
+Answer: 11, -2
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+19.
+
+If $−3(x + 3)^{2} + 9 + x = ax^{2} + bx + c$, what is the value of $a + b + c$?
+
+Answer: -38
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+20.
+
+$g(x) = 3x^{2} − 16x + 48$
+
+The given equation defines the function $g$. For what value of $x$ does $g(x)$ reach its minimum?
+
+Answer: 8/3
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+21.
+
+If $2b^{2} − 12 = 60$ and $b > 0$, what is the value of $b$?
+
+Answer: 6
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+22.
+
+At how many points do the graphs of $y = 2x − 5$ and $y = x^{2} + 3$ intersect in the $xy$-plane?
+
+A. 0
+
+B. 1
+
+C. 2
+
+D. 4
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+23.
+
+$P(x) = −0.09x^{2} + 26.8x − 24.5$
+
+The function shown models the relationship between the profit $P(x)$, in thousands of dollars, a company makes, and $x$, the number of product units sold. Which of the following is the best interpretation of the value $−24.5$ in this context?
+
+A. The maximum profit, in thousands of dollars, the company can make from selling this product.
+
+B. The profit, in thousands of dollars, when 0 product units are sold.
+
+C. The number, in thousands, of product units sold to make a profit of 0 dollars.
+
+D. The number, in thousands, of product units sold to maximize the profit made.
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+24.
+
+$x^{2} + 4x + k = 0$
+
+In the equation shown, $k$ is a constant. If the equation has no real solutions, which of the following could be the value of $k$?
+
+A. 6
+
+B. 4
+
+C. 3
+
+D. 2
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+25.
+
+In the xy-plane, the graph of $y = x^{2} + bx + c$, where $b$ and $c$ are constants, has x-intercepts at $x = −2$ and $x = −6$. What is the value of $b$?
+
+Answer: 8
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+26.
+
+Which of the following equivalent forms of the function $f(x) = 4x^{2} + 4x − 24$ is the most suitable to indicate the x-coordinates of x-intercepts of the graph of $y = f(x)$ in the xy-plane?
+
+A. $f(x) = 4(x^{2} + x − 6)$
+
+B. $f(x) = 4(x − 2)(x + 3)$
+
+C. $f(x) = 2(x − 2)(2x + 6)$
+
+D. $f(x) = (2x − 4)(2x + 6)$
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+27.
+
+$4v^{2} + 6v + 1 = 0$
+
+Which of the following values is a solution to the equation above?
+
+A. $\frac{−3 + \sqrt{5}}{4}$
+
+B. $\frac{−3 + \sqrt{13}}{4}$
+
+C. $\frac{3 + \sqrt{5}}{4}$
+
+D. $\frac{3 + \sqrt{13}}{4}$
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+28.
+
+$h(t) = −16t^{2} + 104t + 3$
+
+At a baseball home run hitting contest, the trajectory of one home run was examined. The baseball's height $h$, in feet above the ground, $t$ seconds after being hit is modeled by the quadratic function above. Which of the following is the best interpretation of the number 3 in this context?
+
+A. The number of seconds it took to the baseball to reach its maximum height
+
+B. The number of seconds it took the baseball to hit the ground
+
+C. The number of feet above the ground the baseball was 16 seconds after it was hit
+
+D. The number of feet above the ground the baseball was when it was hit
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+29.
+
+$x^{2} − x − 2 = 0$
+
+Which of the following are the solutions to the equation above?
+
+A. $x = \frac{1}{4} ± \sqrt{\frac{1}{2}}$
+
+B. $x = \frac{1}{4} ± \sqrt{\frac{9}{4}}$
+
+C. $x = \frac{1}{2} ± \sqrt{\frac{1}{4}}$
+
+D. $x = \frac{1}{2} ± \sqrt{\frac{9}{4}}$
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+30.
+
+$y = x^{2} − 2x + 6$
+$y = 2x + 2$
+
+In the $xy$-plane, the graphs of the two equations above intersect at $(a, b)$. What is the value of $b$?
+
+A. 0
+
+B. 2
+
+C. 4
+
+D. 6
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+31.
+
+$2x^{2} − 22x + 56 = 0$
+
+If $x = k$ represents a solution to the quadratic equation above, what is one possible value of $k$?
+
+Answer: 4, 7
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+32.
+
+What values of $x$ satisfy $x^2 + 5x + 6 = 9x + 3$?
+
+A. 1 and 3
+
+B. 1 and −3
+
+C. 2 and 3
+
+D. 2 and −3
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+33.
+
+$y = x^2 + x − 2$
+$x + y = 1$. If $(x, y)$ is a solution of the system of equations above, which of the following is a possible value of $xy$?
+
+A. 7
+
+B. 1
+
+C. −1
+
+D. −12
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+34.
+
+In the $xy$-plane, the graph of $y = 5 − (x − 3)^2$ is the image of the graph of $y = 4 − x^2$ after which of the following transformations?
+
+A. A translation of 1 unit up and 3 units to the right
+
+B. A translation of 1 unit down and 3 units to the right
+
+C. A translation of 1 unit up and 3 units to the left
+
+D. A translation of 3 units down and 1 unit to the right
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+35.
+
+$f(x) = x^2 − 1$
+$g(x) = −x^2 + 3$. The function $f$ and $g$ are defined above. Which of the following graphs in the $xy$-plane is the graph of $y = g(x) − f(x)$?
+
+A. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003272-0-pt18-math-m1-q13-choice-a.svg)
+
+B. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003272-1-pt18-math-m1-q13-choice-b.svg)
+
+C. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003272-2-pt18-math-m1-q13-choice-c.svg)
+
+D. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003272-3-pt18-math-m1-q13-choice-d.svg)
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+36.
+
+$y = 3x^2 − kx$
+$y = 4 − 2x$. In the equations above, $k$ is a constant. One point at which the graphs of the equations intersect in the $xy$-plane is $(n, 0)$, where $n$ is a constant. What is the value of $k$?
+
+A. −3
+
+B. 2
+
+C. 3
+
+D. 6
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+37.
+
+$2x^2 + bx + 8 = 0$. In the equation above, $b$ is a constant. For what positive value of $b$ does the equation have exactly one real solution?
+
+Answer: 8
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+38.
+
+The height $h(t)$, in feet, reached by a projectile $t$ seconds after launch is described by the function $h(t) = −16t^2 + 48t + 22$. What is the height, in feet, of the projectile 3 seconds after launch?
+
+A. 22
+
+B. 58
+
+C. 118
+
+D. 2,470
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+39.
+
+Choice A
+| x | f(x) |
+| --- | --- |
+| −2 | −19 |
+| −1 | −12 |
+| 0 | −5 |
+| 1 | 2 |
+
+Choice B
+| x | f(x) |
+| --- | --- |
+| −2 | −13 |
+| −1 | −10 |
+| 0 | −5 |
+| 1 | 2 |
+
+Choice C
+| x | f(x) |
+| --- | --- |
+| −2 | −13 |
+| −1 | −10 |
+| 0 | −5 |
+| 1 | −10 |
+
+Choice D
+| x | f(x) |
+| --- | --- |
+| −2 | −13 |
+| −1 | −10 |
+| 0 | −7 |
+| 1 | −4 |
+
+Which of the following tables is consistent with the function $f(x) = x^2 + 6x − 5$?
+
+A. x: −2, −1, 0, 1; f(x): −19, −12, −5, 2
+
+B. x: −2, −1, 0, 1; f(x): −13, −10, −5, 2
+
+C. x: −2, −1, 0, 1; f(x): −13, −10, −5, −10
+
+D. x: −2, −1, 0, 1; f(x): −13, −10, −7, −4
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+40.
+
+P(x) = x^{2} − 11x + k In the function above, k is a constant. If^2 is a zero of the function, what is the value of k?
+
+A. -18
+
+B. -2
+
+C. 3
+
+D. 18
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+41.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B003462-0-pt20-math-m1-q07.svg)
+
+A system of one linear and one quadratic equation is graphed in the xy-plane above. How many solutions does the system of equations have?
+
+A. None
+
+B. One
+
+C. Two
+
+D. More than two
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+42.
+
+4x^{2} + 3x − 1 = 0 What are the solutions to the equation above?
+
+A. x = $\frac{−3 ± 5}{8}$
+
+B. x = $\frac{3 ± 5}{8}$
+
+C. x = $\frac{−3 ± 5}{4}$
+
+D. x = $\frac{−3 ± \sqrt{13}}{8}$
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+43.
+
+y = (x − a)(x − b) In the equation above, a and b are constants and a ≠ b. The graph of the equation in the xy-plane is a parabola. What must $\frac{a+b}{2}$ represent?
+
+A. The x -coordinate of the vertex of the parabola
+
+B. The y -coordinate of the vertex of the parabola
+
+C. The x -coordinate of one of the roots of the equation
+
+D. The y -coordinate of one of the roots of the equation
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+44.
+
+For the function g defined by g(x) = x^{2} + 2x + b, what must b represent?
+
+A. The minimum value of g
+
+B. The maximum value of g
+
+C. The x -intercept of the graph of g in the xy-plane
+
+D. The y -intercept of the graph of g in the xy-plane
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+45.
+
+If $y = x^2 + 1$ is graphed in the $xy$-plane, what are the coordinates of the $y$-intercept?
+
+A. $(0, −1)$
+
+B. $(−1, 0)$
+
+C. $(0, 1)$
+
+D. $(1, 0)$
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+46.
+
+$a^2 − b^2 = 40$
+$a + b = 8$
+
+If $(a, b)$ is the solution to the system of equations above, what is the value of $a − b$?
+
+A. $5$
+
+B. $10$
+
+C. $24$
+
+D. $32$
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+47.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B003566-0-pt23-math-q13-parabola.svg)
+
+The graph of the quadratic function $g$ is shown in the $xy$-plane below. Which of the following could define $g$?
+
+A. $g(x) = x^2$
+
+B. $g(x) = (x − 2)(x − 1)$
+
+C. $g(x) = (x + 2)(x − 1)$
+
+D. $g(x) = (x + 2)(x + 1)$
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+48.
+
+$\frac{2}{3t^2+2} = \frac{1}{5}$
+
+If $t$ is a solution to the equation above, what is the value of $t^2$?
+
+Answer: 8/3
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+49.
+
+In the $xy$-plane, the graph of the quadratic function $y = f(x)$ contains the points $(r, 0)$ and $(s, 0)$, where $r$ and $s$ are positive constants. Which of the following could define the function $f$?
+
+A. $f(x) = (x + r)(x + s)$
+
+B. $f(x) = (x − r)(x − s)$
+
+C. $f(x) = (x − r)^2 + s$
+
+D. $f(x) = x^2 + rx + s$
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+50.
+
+$y = x^2 − 4x + 2$
+$y = 3x − 10$
+
+Based on the system of equations above, which of the following is a possible value of $xy$?
+
+A. $−12$
+
+B. $3$
+
+C. $7$
+
+D. $8$
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+51.
+
+A management company uses the model $P(x) = −5x^2 + 1,250x − 50,000$ above to estimate the monthly profit, in dollars, from renting $x$ units in an apartment complex. If the company's monthly profit is maximized when $n$ units are rented, which of the following methods can be used to find the value of $n$?
+
+A. Rewrite as $P(x) = −5(x − 125)^2 + 28,125$. The constant 125 represents $n$.
+
+B. Rewrite as $P(x) = −5(x − 125)^2 + 28,125$. The constant 28,125 represents $n$.
+
+C. Rewrite as $P(x) = −5(x − 50)(x − 200)$. The constant 50 represents $n$.
+
+D. Rewrite as $P(x) = −5(x − 50)(x − 200)$. The constant 200 represents $n$.
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+52.
+
+The function f is defined by f(x) = x^{2}, and the function g is defined by g(x) = x^{2} + 3. Which of the following translations of the graph of f in the xy-plane results in the graph of g?
+
+A. A translation 3 units downward
+
+B. A translation 3 units upward
+
+C. A translation 3 units to the left
+
+D. A translation 3 units to the right
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+53.
+
+If t > 0 and (3t)^{2} − 5(3t) − 14 = 0, what is the value of t?
+
+Answer: 7/3
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+54.
+
+y = −16t^{2} + 64t + 80 The equation above gives the height of an object above the ground, y, in feet, t seconds after it is launched from a platform. How many seconds after it is launched does the object reach the ground?
+
+Answer: 5
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+55.
+
+x − y = 1; x + y = x^{2} − 3
+Which ordered pair is a solution to the system of equations above?
+
+A. (1 + √3, √3)
+
+B. (√3, −√3)
+
+C. (1 + √5, √5)
+
+D. (√5, −1 + √5)
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+56.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B003754-0-pt26-math-m1-q05.svg)
+
+The graph above shows the quadratic function f. The stopping distance f(x), in meters (m), is the distance required to stop a vehicle based on the speed x, in kilometers per hour (km/hr), of the vehicle. Which of the following is the best interpretation of the equation f(91) = 110 in the context of the problem?
+
+A. A vehicle traveling 91 km/hr requires 110m to stop.
+
+B. A vehicle traveling 110 km/hr requires 91m to stop.
+
+C. The vertex of the graph of f is (91, 110).
+
+D. The x- and y-intercepts of the graph of f are 91 and 110, respectively.
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+57.
+
+If (2x + 3)(x + 2) = ax^{2} + bx + c for all x, what is the value of a + b + c?
+
+Answer: 15
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+58.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B003758-0-pt26-math-m1-q09-stem.svg)
+
+The graph of y = f(x) is shown in the xy-plane. Which of the following graphs could be the graph of y = f(x) + 2 in the xy-plane?
+
+A. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003758-1-pt26-math-m1-q09-choice-a.svg)
+
+B. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003758-2-pt26-math-m1-q09-choice-b.svg)
+
+C. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003758-3-pt26-math-m1-q09-choice-c.svg)
+
+D. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003758-4-pt26-math-m1-q09-choice-d.svg)
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+59.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B003760-0-pt26-math-m1-q11.svg)
+
+Which of the following is an equation of the quadratic function graphed in the xy-plane above?
+
+A. y = −(x − 3)^{2} − 1
+
+B. y = −(x + 3)^{2} − 1
+
+C. y = (x + 3)^{2} + 1
+
+D. y = (x − 3)^{2} + 1
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+60.
+
+Which of the following is a solution of the equation $x^{2} + 2 = 5x$?
+
+A. $\frac{−5+\sqrt{21}}{2}$
+
+B. $\frac{−5+\sqrt{17}}{2}$
+
+C. $\frac{5−\sqrt{21}}{2}$
+
+D. $\frac{5−\sqrt{17}}{2}$
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+61.
+
+At a certain college, the economics club plans to sell T-shirts as a fund-raiser. The president of the club estimates that when the price of a T-shirt is \$18, there will be 60 T-shirts sold, and for every \$1 the price of the shirt is reduced, 10 additional T-shirts will be sold. Based on this estimate, what is the maximum amount of revenue, in dollars, the club can earn from T-shirt sales? (Revenue equals price times number sold. Disregard the \$ sign when gridding your answer.)
+
+Answer: 1440
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+62.
+
+y = 2x + a
+y = x^{2} + a
+In the system of equations above, a is a positive constant. If the system is graphed in the xy-plane, which of the following ordered pairs represents a point where the two graphs intersect?
+
+A. (0, a)
+
+B. (a, 0)
+
+C. (2, a)
+
+D. (a, 2)
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+63.
+
+The function $f(x) = 48.28x^2 − 334.70x + 785.96$ can be used to model the number of locations of a particular chain of grocery stores, where x is the number of years since 2005. If the same relationship was to be presented using a new function, g, such that g(y) predicts the number of locations y years since 2010, which of the following could define g?
+
+A. $g(y) = 48.28y^2 − 334.70y + 319.46$
+
+B. $g(y) = 48.28y^2 − 334.70y + 785.96$
+
+C. $g(y) = 48.28(y + 5)^2 − 33.70(y + 5) + 319.46$
+
+D. $g(y) = 48.28(y + 5)^2 − 334.70(y + 5) + 785.9$
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+64.
+
+The function k is defined as $k(x) = x^2 + 3x + n$, where n is a constant. If $k(2) = 9$, what is the value of $k(−4)$?
+
+Answer: 3
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+65.
+
+If the graph of $y = x^2 + 6x + c$ in the xy-plane does NOT cross the x-axis, which of the following is a possible value of c?
+
+A. −9
+
+B. 0
+
+C. 6
+
+D. 12
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+66.
+
+Let a and b be constants such that $\frac{6x^2+4x−9}{ax+b} = 2x + 4 + \frac{7}{ax+b}$ for all x. What is the product ab?
+
+A. −3
+
+B. −12
+
+C. −18
+
+D. 27
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+67.
+
+Which of the following equations has exactly one solution?
+
+A. $x(x + 4) = 0$
+
+B. $(x + 1)(x − 1) = 0$
+
+C. $(x + 3)(x + 3) = 0$
+
+D. $(x − 1)(x − 3) = 0$
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+68.
+
+$x^{2} − 10x + 25 = 0$
+
+What value of $x$ satisfies the given equation?
+
+A. −10
+
+B. −5
+
+C. 5
+
+D. 10
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+69.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B003948-0-pt3-math-q03-parabola.svg)
+
+The graph of the quadratic function $f$ is shown in the $xy$-plane. Which of the following are the coordinates of the $y$-intercept of $f$?
+
+A. $(4, 0)$
+
+B. $(0, 4)$
+
+C. $(0, −8)$
+
+D. $(0, −9)$
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+70.
+
+If the expression $\frac{x+7}{x^{2}−x−6}$ is equivalent to $\frac{2}{x−3} + \frac{a}{x+2}$, what is the value of $a$?
+
+A. −2
+
+B. −1
+
+C. 1
+
+D. 2
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+71.
+
+If $\frac{x+1}{x^{2}−1} = 3$, what is the value of $x$?
+
+Answer: 4/3
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+72.
+
+$(x + y)^{2} − (x − y)^{2}$
+
+The expression above is equivalent to $ax^{2} + bxy + cy^{2}$, where a, b, c are constants. What is the value of $b$?
+
+Answer: 4
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+73.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B003980-0-pt3-math-q13-parabola.svg)
+
+The graph of the function $f$ defined by $f(x) = (x + 2)^{2} − 1$ is shown in the $xy$-plane above. Line $l$ intersects the graph of $f$ at points $A$ and $B$, as shown. If point $A$ is the vertex of the graph of $f$, which of the following points does NOT lie on line $l$?
+
+A. $(4, 11)$
+
+B. $(1, 3)$
+
+C. $(−1, 1)$
+
+D. $(−3, −3)$
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+74.
+
+$h(t) = −16t^{2} + 96t + 52$
+
+The function above models the height $h$, in feet, of an object $t$ seconds after it is launched straight up in the air. Which of the following methods can be used to find $m$, the maximum height, in feet, of the object?
+
+A. Rewrite $h$ as $h(t) = −4(2t + 1)(2t − 13)$, with the constant 1 representing $m$.
+
+B. Rewrite $h$ as $h(t) = −4(2t + 1)(2t − 13)$, with the constant 13 representing $m$.
+
+C. Rewrite $h$ as $h(t) = −16(t − 3)^{2} + 196$, with the constant 3 representing $m$.
+
+D. Rewrite $h$ as $h(t) = −16(t − 3)^{2} + 196$, with the constant 196 representing $m$.
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+75.
+
+| x | m(x) |
+| --- | --- |
+| −1 | 8 |
+| 1 | 6 |
+| 3 | 8 |
+
+The table shows output values, m(x), of quadratic function m for corresponding input values x. If a is a positive constant, which of the following can define the function m?
+
+A. m(x) = −a(x − 1)^{2} + 6
+
+B. m(x) = −a(x + 1)^{2} + 6
+
+C. m(x) = a(x − 1)^{2} + 6
+
+D. m(x) = a(x + 1)^{2} + 6
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+76.
+
+If x^{2} + y^{2} = 15 and if x^{2} − y^{2} = 10, what is the value of x^{4} − y^{4}?
+
+Answer: 150
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+77.
+
+y = 2x^{2} − 12x + 22 In which of the following equivalent forms of the given equation do the coordinates of the vertex of its graph in the xy-plane appear as constants or coefficients?
+
+A. y = 2(x^{2} − 6x + 11)
+
+B. y = 2(x^{2} − 6x) + 22
+
+C. $\frac{1}{2}$y − 2 = (x − 3)^{2}
+
+D. y − 4 = 2(x − 3)^{2}
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+78.
+
+In the xy-plane, the point (−2, 6) lies on the graph of the function g(x) = 2x^{2} + kx + 18. What is the value of k?
+
+Answer: 10
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+79.
+
+x = y^{2}; 6x + 9 = −3(2y − 3)
+If (x, y) is a solution to the system of equations above and y < 0, what is the value of xy?
+
+A. −2
+
+B. −1
+
+C. 1
+
+D. 3
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+80.
+
+g(x) = (x − 10)(x + 4) Which of the following is an equivalent of the function g shown above in which the minimum value of g appears as a constant or coefficient?
+
+A. g(x) = (x + 3)^{2} − 31
+
+B. g(x) = (x − 3)^{2} − 49
+
+C. g(x) = x^{2} − 6x − 40
+
+D. g(x) = x^{2} − 40
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+81.
+
+4x^{2} − 5x = k In the equation above, k is a constant. If the equation has two real solutions, which of the following could be the value of k?
+
+A. −4
+
+B. −3
+
+C. −2
+
+D. −1
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+82.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B004172-0-pt32-math-m2-q09.svg)
+
+The xy-plane shows a point of intersection between a line and a parabola. The point of intersection has coordinates (p, q). If the vertex of the parabola is at (3, 14), what is the value of p?
+
+Answer: 5
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+83.
+
+2x^{2} − 5x + c = 0 In the equation above, c is a constant. If the equation has no real solutions, which of the following could be the value of c?
+
+A. −4
+
+B. −3
+
+C. 3
+
+D. 4
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+84.
+
+f(x) = x(x + 13)(x − 14) In the xy-plane, at how many points does the graph of the given function f intersect the x-axis?
+
+Answer: 3
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+85.
+
+Which of the following could be the graph of the equation y = (x + 1)(x + 5)?
+
+A. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B004355-0-pt34-math-m1-q18-choice-a.svg)
+
+B. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B004355-1-pt34-math-m1-q18-choice-b.svg)
+
+C. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B004355-2-pt34-math-m1-q18-choice-c.svg)
+
+D. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B004355-3-pt34-math-m1-q18-choice-d.svg)
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+86.
+
+If $x^2 − 8x + 16 = 0$, what is the value of x − 4?
+
+A. -8
+
+B. -4
+
+C. 0
+
+D. 4
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+87.
+
+The expression $y = −2(x + 3)^2 + 6$ is equivalent to $ax^2 + bx + c$, where $a < 0$ and $b < 0$. What is the value of $c$?
+
+Answer: -12
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+88.
+
+What is the value of $|f(2)|$ where $f(x) = x^2 − 20x + 9$?
+
+A. 27
+
+B. −27
+
+C. 53
+
+D. 35
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+89.
+
+If $m$ and $n$ are solutions to the equation $3x^2 + 9x − 27 = 0$, what is the value of $m + n$?
+
+A. 3
+
+B. −9
+
+C. −3
+
+D. 9
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+90.
+
+How many solutions does the following system of equations have? $y = 2x − 5$
+$y = 2x^2 − 18x + 45$
+
+A. 1
+
+B. 2
+
+C. 0
+
+D. Infinite
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+91.
+
+For what value of $x$ does the function $h(x) = \frac{3x − 5}{x^2 − 2x − 15}$ become undefined if $x < 0$?
+
+A. 5
+
+B. −5
+
+C. −3
+
+D. −4
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+92.
+
+What is the $x$ coordinate of the vertex for the parabola represented by the equation $y = 2x^2 + 8x + 12$?
+
+A. 6
+
+B. −4
+
+C. 2
+
+D. −2
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+93.
+
+If $\frac{x^2 − 6x + 10}{x + 2} = A + \frac{B}{x + 2}$, what is the value of $B$?
+
+Answer: 26
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+94.
+
+y = 8
+y =− 2 (x − 10) ^{2} + 6
+If the given equations are graphed in the xy − plane, at how many points do the graphs intersect?
+
+A. Zero
+
+B. One
+
+C. Two
+
+D. Infinitely many
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+95.
+
+x^{2} − 6x + c = 0 In the equation above, c is a constant such that^0 ≤ c ≤ 9. Which of the following is the greater of the two solutions to the equation, in terms of c?
+
+A. $\frac{6−\sqrt{36−4c}}{2}$
+
+B. $\frac{6+\sqrt{36−4c}}{2}$
+
+C. $\frac{−6−\sqrt{36−4c}}{2}$
+
+D. $\frac{−6+\sqrt{36−4c}}{2}$
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+96.
+
+Which of the following is (are) an x -intercept of the graph of y = $\frac{(x+3)(x−2)}{x}$ in the xy-plane?
+I. (− 3, 0)
+
+II. (2, 0)
+
+III. (0, 0)
+
+A. I only
+
+B. III only
+
+C. I and II only
+
+D. I, II and III
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+97.
+
+(x − 3) ^{2} = 81 What is the sum of the solutions to the given equation?
+
+A. 0
+
+B. 6
+
+C. 9
+
+D. 12
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+98.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B004671-0-pt38-math-m2-q18.svg)
+
+An equation for the graph shown is y = (x − 1)(x + b), where b is a constant. What is the value of b?
+
+A. 3
+
+B. 1
+
+C. -3
+
+D. -4
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+99.
+
+x^{2} − 2x − 10 = 0 A positive value x that satisfies the equation above can be written in the form x = a + a√c, where a and c are integers. What is the value of c?
+
+Answer: 11
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+100.
+
+x (x + 6) − k (x + 6) = 0 In the given equation, k is a positive constant. In terms of k, which of the following must be a solution to the equation?
+
+A. k − 6
+
+B. k + 6
+
+C. − k
+
+D. k
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+101.
+
+The graph of the equation y = 2 (x + r) ^{2} − s in the xy-plane is a parabola, where r and s are constants. What is the vertex of this parabola?
+
+A. (− 2r, − s)
+
+B. (− r, − s)
+
+C. (r, − s)
+
+D. (2r, − s)
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+102.
+
+The expression x^{2} + 6x + 13 can be written in the form a^{2} + b^{2}, where a is an expression and b is a constant. Which of the following gives an expression for a and the value of b?
+
+A. a = x + 3, b = 2
+
+B. a = x + 3, b = 4
+
+C. a = x + 6, b = 2
+
+D. a = x + 6, b = 4
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+103.
+
+x^{2} + 4x + c = 0 In the quadratic equation above, c is a constant. For which of the following values of c does the equation have two different integer solutions?
+
+A. 3
+
+B. 4
+
+C. 5
+
+D. 6
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+104.
+
+![Graph|260](tests/images/bank-american-study-quadratics/fig-B004829-0-math-m1-q02-graph-a.svg)
+
+![Graph|260](tests/images/bank-american-study-quadratics/fig-B004829-1-math-m1-q02-graph-b.svg)
+
+![Graph|260](tests/images/bank-american-study-quadratics/fig-B004829-2-math-m1-q02-graph-c.svg)
+
+![Graph|260](tests/images/bank-american-study-quadratics/fig-B004829-3-math-m1-q02-graph-d.svg)
+
+| x | −1 | 0 | 1 |
+| --- | --- | --- | --- |
+| f(x) | 0 | −4 | 0 |
+
+For the quadratic function f, the table shows some values of x and their corresponding values of f(x). Which of the following could be the graph of y = f(x)?
+
+A. Graph A
+
+B. Graph B
+
+C. Graph C
+
+D. Graph D
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+105.
+
+f(x) = 3x^{2} + 4x − c In the given quadratic function f, c is a constant and f(2) = 12. What is the value of c?
+
+A. 8
+
+B. 30
+
+C. 32
+
+D. 468
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+106.
+
+Which of the following functions has a maximum value of m, where m is a positive constant?
+
+A. f(x) = mx^{2}
+
+B. f(x) = −mx^{2}
+
+C. f(x) = −x^{2} + m
+
+D. f(x) = −(x + m)^{2}
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+107.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B004935-0-math-m1-q10-field.svg)
+
+Some football field surfaces in the United States are higher in the center than at the sides, as represented in the figure above, so that water drains from the field. The height difference, f(x), in feet, between the left side and a point x feet from the left side is represented by the function f(x) = −0.00026(x − 80)^{2} + 1.666. In the xy-plane, which of the following is the best interpretation of f(40) = 1.25 in this context?
+
+A. The surface 40 feet from the left side is approximately 1.25 feet higher than the surface at the left side.
+
+B. The surface 40 feet from the left side is approximately 1.25 times as high as the surface at the left side.
+
+C. The surface 40 feet from the left side is approximately 1.25 feet lower than the surface at the left side.
+
+D. The surface 40 feet from the right side is approximately 1.25 times as high as the surface at the left side.
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+108.
+
+| Year | Amount spent |
+| --- | --- |
+| 2008 | \$66 |
+| 2009 | \$56 |
+| 2010 | \$66 |
+
+The average amount spent, in dollars, by each attendee at a conference from 2008 to 2010 is shown in the table. Which of the following quadratic functions best models the average amount spent f(x), by attendees at the conference from 2008 to 2010, where x is the number of years after 2008?
+
+A. f(x) = 10(x − 1)^{2} − 56
+
+B. f(x) = 10(x − 1)^{2} + 56
+
+C. f(x) = 10(x + 1)^{2} − 56
+
+D. f(x) = 10(x + 1)^{2} + 56
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+109.
+
+Which quadratic equation has exactly one distinct real solution?
+
+A. x^{2} + 2 = 0
+
+B. x^{2} + x = 0
+
+C. x^{2} + x + 1 = 0
+
+D. x^{2} + 2x + 1 = 0
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+110.
+
+$f(x) = ax^{2} + b$
+In the function above, $a$ and $b$ are constants, $f(0) = 2$, and $f(1) = 5$. What is the value of $f(−3)$?
+
+A. -43
+
+B. -25
+
+C. 29
+
+D. 47
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+111.
+
+If $(x − a)(x − b) = x^{2} − 9x + 7$ for all values of $x$, what is the value of $a + b$?
+
+Answer: 9
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+112.
+
+$f(x) = x^{2} − 6x − 475$
+$g(x) = 3 − 4x$
+Given the definitions of the functions above, if $f(2a) = 3g(a)$, which of the following could be the value of $a$?
+
+A. -9
+
+B. 11
+
+C. 12
+
+D. 121
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+113.
+
+$y = x^{2} + k$
+$2x + y = 5$
+When the equations above are graphed in the xy-plane, they intersect in exactly one point. What is the value of $k$?
+
+A. 6
+
+B. 5
+
+C. 1
+
+D. 2.5
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+114.
+
+If t^{2} = 5t and t = 2x − 1, what is one possible value of x?
+
+Answer: 3, 0.5
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+115.
+
+If $\frac{x}{x^{2} − 9}$ − $\frac{1}{x + 3}$ = $\frac{1}{4x − 12}$, what is the value of x?
+
+Answer: 9
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+116.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B005137-0-math-m1-q16-parabola.svg)
+
+The figure above shows the graph of quadratic function y = g(x) in the xy-plane. If this graph were shifted up one unit, it would coincide with the function y = h(x) (not shown). Which of the following is the equation that defines h(x)?
+
+A. h(x) = (x − 2)^{2} + 1
+
+B. h(x) = (x + 2)^{2} + 1
+
+C. h(x) = (x − 1)^{2} + 1
+
+D. h(x) = x^{2} + 3
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+117.
+
+The equation t^{2} + 5t = 14 has solutions t = a and t = b. If a < b, what is the value of b − a?
+
+Answer: 9
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+118.
+
+If 18 − 2k^{2} = 16k, and k < 0, what is the value of k^{2}?
+
+A. 1
+
+B. 9
+
+C. 36
+
+D. 81
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+119.
+
+Which of the following expressions cannot have a positive value for any real value of x?
+
+A. 1 −|4 + x^{2}|
+
+B. 4 −|1 + x^{2}|
+
+C. 1 −|4 − x^{2}|
+
+D. 4 −|1 − x^{2}|
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+120.
+
+If x > 0 and x^{2} − 12 = 4x, what is the value of x?
+
+Answer: 6
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+121.
+
+If p(x) is a quadratic function and p(− 1) = p(7) = 2, which of the following could be the coordinate of the vertex of the parabola formed when y = p(x) is graphed in the xy − plane?
+
+A. (0,8)
+
+B. (4,3)
+
+C. (6,7)
+
+D. (3,9)
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+122.
+
+If (3x + a)(4x + b) = 12x^{2} + cx + 3 for all values of x, and a and b are negative integers, what are the two possible values for c?
+
+A. -15 and -13
+
+B. -15 and -10
+
+C. -13 and -9
+
+D. -10 and -9
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+123.
+
+2x^{2} (4x^{2} − 5) = 18 If x > 0, what is the solution to the equation above?
+
+Answer: 3/2
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+124.
+
+If f(x) = x^{2} + c, and f(2) = 9, what is the value of f(4)?
+
+A. 5
+
+B. 16
+
+C. 21
+
+D. 25
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+125.
+
+Which equation below represents a parabola in the xy-plane that passes through the origin and the point (4,0)?
+
+A. y = 2x^{2} + 4
+
+B. y =− 4x^{2} + 4
+
+C. y = x^{2} − 16
+
+D. y = 2x^{2} − 8x
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+126.
+
+y = a
+y = b x^{2} + 5
+In the system of equations above, a and b are constants. For which of the following values of a and b does the system of equations have no real solutions?
+
+A. a = 2, b = 4
+
+B. a =− 1, b =− 1
+
+C. a = 6, b = 1
+
+D. a = 2, b =− 1
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+127.
+
+In the equation y = A(x − 1)(x − k), A and k are nonzero constants. When this equation is graphed in the xy-plane, it forms a parabola with a vertex at (4,5). What is the value of k?
+
+A. 3
+
+B. 5
+
+C. 7
+
+D. 9
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+128.
+
+If a = b + 4, what is the value of $a^{2}$ − 2 ab + $b^{2}$?
+
+Answer: 16
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+129.
+
+y =− 6 x + 10
+y = $x^{2}$ − 7 x + 10
+If (x, y) is a solution to the system above, which choice is a possible value of x + y?
+
+A. 1
+
+B. 4
+
+C. 5
+
+D. 12
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+130.
+
+Which of the following is the simplified form of (3x^{2} − 4x + 2) − (4x^{2} − 3x − 1)?
+
+A. − $x^{2}$ − x + 3
+
+B. − $x^{2}$ − 7 x + 1
+
+C. $x^{2}$ − 7 x + 3
+
+D. − $x^{2}$ − x + 1
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+131.
+
+If x + y = 13 and x − y = 2, what is the value of $x^{2}$ − $y^{2}$?
+
+A. 4
+
+B. 26
+
+C. 121
+
+D. 165
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+132.
+
+Which of the following equations has a graph in the xy -plane with no x-intercepts?
+
+A. y = $x^{2}$ + 3 x + 4
+
+B. y = $x^{2}$ − 5 x − 6
+
+C. y = 3 $x^{2}$
+
+D. y = 2 x − 5
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+133.
+
+y = 5 x + 1
+y = x$^{2}$ + 3 x + 2
+What is the y -coordinate of the point of the intersection, in the xy -plane, of the graphs of the equations above?
+
+A. 1
+
+B. 2
+
+C. $\frac{9}{4}$
+
+D. 6
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+134.
+
+In the equations a = x − 4 and b = x + 4, a and b are expressions in x. When the product ab is written in the form x$^{2}$ − c, where c is a constant, what is the value of c?
+
+Answer: 16
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+135.
+
+Parabola 𝐷 in the xy - plane has equation x − 2 y$^{2}$ − 8 y − 11 = 0. Which equation shows the x -intercept(s) of the parabola as constants or coefficients?
+
+A. x = 2 y$^{2}$ + 8 y + 11
+
+B. x = 2 (y + 2)$^{2}$+ 3
+
+C. x − 3 = 2 (y + 2)$^{2}$
+
+D. y =− $\frac{x−3}{2}$ − 2
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+136.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B005453-0-pt55-math-2-q16.svg)
+
+The graph shown intercepts the x -axis at (x, 0). What is the value of x?
+
+Answer: -4
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+137.
+
+y = 4 x$^{2}$ − 12 x + c
+y = − 4
+The given system of equations has no real solutions. If c is a constant, which of the following is a possible value of c?
+
+A. − 0.5
+
+B. 2.5
+
+C. 5
+
+D. 6
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+138.
+
+How many distinct real solutions does the equation $2x^2 + 12x + 6 = 0$ have?
+
+A. Exactly one
+
+B. Exactly two
+
+C. Infinitely many
+
+D. Zero
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+139.
+
+Function f is defined by f (x) = − 2 x$^{2}$ + 8 x − 7. For what value of x does f (x) reach its maximum?
+
+Answer: 2
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+140.
+
+If x + 3 i s a factor of x$^{2}$ + kx + 2 k, where k is a constant, what is the value of k?
+
+A. − $\frac{5}{9}$
+
+B. − 3
+
+C. 3
+
+D. 9
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+141.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B005544-0-pt61-math-2-q09.svg)
+
+If the x-intercept of the graph shown is (a, 0), what is the value of a?
+
+Answer: -4
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+142.
+
+If the expression (6 x$^{2}$ − 7 x + 5) − 3 (x$^{2}$ − 5 x + 4) is written in the form a x$^{2}$ + bx + c, what is the value of a?
+
+Answer: 3
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+143.
+
+The function f (x) is defined by f (x) = x$^{2}$ − 88. If c is a constant and f (c) = 108, which of the following is a possible value of c?
+
+A. $\sqrt{20}$
+
+B. 14
+
+C. 20
+
+D. 98
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+144.
+
+The parabola with the equation y = a x$^{2}$ + bx + c, where a, b and c are constants, is graphed on the xy -plane. If the parabola passes through the point (− 1, − 1). Which of the following must be true?
+
+A. a − b + c =− 1
+
+B. a − b − c =− 1
+
+C. a + b = 1
+
+D. b − c =− 1
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+145.
+
+![Figure|260](tests/images/bank-american-study-quadratics/fig-B005710-0-test4-math-m1-q01-parabola.svg)
+
+Which of the following represents the equation of the graph below?
+
+A. $y = 3x^2 − 6x − 3$
+
+B. $y = −3x^2 + 6x − 3$
+
+C. $y = 3x^2 + 6x − 3$
+
+D. $y = −3x^2 − 6x − 3$
+
+Answer: C
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+146.
+
+What is the product of the solutions in the equation below? $3x^2 − 12x + 15 = 0$
+
+Answer: 5
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+147.
+
+If $x^2 − y^2 = 12$ and $x − y = 2$, what is the value of $x + y$?
+
+A. 6
+
+B. 4
+
+C. 2
+
+D. −2
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+148.
+
+If the system of equations below has one solution, what is the value of $k$? $y = 2x + k$ 
+$y = x^2 − 10x + 30$
+
+A. −6
+
+B. 3
+
+C. 6
+
+D. −3
+
+Answer: A
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+149.
+
+What is the greatest possible integer value of $k$ if the quadratic equation below has two distinct solutions? $4x^2 − 12x + k = 0$
+
+Answer: 8
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+150.
+
+If $3xy(5x + 2) + 2y(3x − 1) = ax^2y + bxy + cy$, what is the value of $b$?
+
+Answer: 12
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+151.
+
+If $xy = 5$ and $x^2 + y^2 = 45$, what is the value of $(x + y)^2$?
+
+A. 9
+
+B. 55
+
+C. 110
+
+D. 35
+
+Answer: B
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+152.
+
+Which value is a solution to the equation 𝑥 (𝑥 + 4) = 2?
+
+A. 4 + 2√6
+
+B. − 4 − 2√6
+
+C. 2 + √6
+
+D. − 2 − √6
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+153.
+
+What is the sum of all values of r that satisfy the equation 3r^{2} − 12r + 7 = 0?
+
+A. −4
+
+B. 0
+
+C. 2
+
+D. 4
+
+Answer: D
+
+Domain: Advanced Math
+
+Skill: Quadratics
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+`});

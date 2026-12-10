@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="222" viewBox="0 0 198 222" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<polygon points="28,0 28,202 198,202" fill="none" stroke="#161616" stroke-width="2"/>
+<text x="12" y="128" text-anchor="middle" font-size="14" transform="rotate(-90 12 128)">24 feet</text>
+<text x="113" y="220" text-anchor="middle" font-size="14" >10 inches</text>
+</svg>

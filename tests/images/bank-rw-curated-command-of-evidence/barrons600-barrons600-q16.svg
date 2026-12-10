@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="636" viewBox="0 0 760 636" role="img" aria-label="Percent distribution of five leading causes of death, by age group: United States, preliminary 2007">
+<rect width="760" height="636" fill="#ffffff"/>
+<text x="380.0" y="18.0" font-size="12" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Percent distribution of five leading causes of death, by age group: United</text>
+<text x="380.0" y="32.0" font-size="12" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >States, preliminary 2007</text>
+<text x="190.0" y="70.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Aged 1-24 Years (Number of Deaths = 44,530)</text>
+<path d="M190,228 L190.0,156.0 A72,72 0 0 1 220.7,293.1 Z" fill="#222222" stroke="#000" stroke-width="0.7"/>
+<text x="269.0" y="208.3" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Accidents</text>
+<text x="269.0" y="221.3" font-size="11" text-anchor="start" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >43%</text>
+<path d="M190,228 L220.7,293.1 A72,72 0 0 1 124.9,258.7 Z" fill="#777777" stroke="#000" stroke-width="0.7"/>
+<text x="162.6" y="302.2" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >All other causes</text>
+<text x="162.6" y="315.2" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >25%</text>
+<path d="M190,228 L124.9,258.7 A72,72 0 0 1 123.1,201.5 Z" fill="#bbbbbb" stroke="#000" stroke-width="0.7"/>
+<text x="109.0" y="228.5" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Homicide</text>
+<text x="109.0" y="241.5" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >13%</text>
+<path d="M190,228 L123.1,201.5 A72,72 0 0 1 147.7,169.8 Z" fill="#eeeeee" stroke="#000" stroke-width="0.7"/>
+<text x="126.0" y="176.4" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Suicide</text>
+<text x="126.0" y="189.4" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >9%</text>
+<path d="M190,228 L147.7,169.8 A72,72 0 0 1 176.5,157.3 Z" fill="#999999" stroke="#000" stroke-width="0.7"/>
+<line x1="161.4" y1="161.9" x2="151.1" y2="138.1" stroke="#000" stroke-width="0.7"/>
+<text x="151.1" y="136.1" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Cancer</text>
+<text x="151.1" y="149.1" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >7%</text>
+<path d="M190,228 L176.5,157.3 A72,72 0 0 1 190.0,156.0 Z" fill="#444444" stroke="#000" stroke-width="0.7"/>
+<line x1="183.2" y1="156.3" x2="179.5" y2="116.5" stroke="#000" stroke-width="0.7"/>
+<text x="179.5" y="114.5" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Heart disease</text>
+<text x="179.5" y="127.5" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >3%</text>
+<text x="570.0" y="70.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Aged 25-44 Years (Number of Deaths =</text>
+<text x="570.0" y="83.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >121,087)</text>
+<path d="M570,228 L570.0,156.0 A72,72 0 0 1 628.2,270.3 Z" fill="#222222" stroke="#000" stroke-width="0.7"/>
+<text x="642.2" y="189.2" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >All other causes</text>
+<text x="642.2" y="202.2" font-size="11" text-anchor="start" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >35%</text>
+<path d="M570,228 L628.2,270.3 A72,72 0 0 1 531.4,288.8 Z" fill="#777777" stroke="#000" stroke-width="0.7"/>
+<text x="585.2" y="305.6" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Accidents</text>
+<text x="585.2" y="318.6" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >24%</text>
+<path d="M570,228 L531.4,288.8 A72,72 0 0 1 498.6,237.0 Z" fill="#bbbbbb" stroke="#000" stroke-width="0.7"/>
+<text x="501.6" y="269.4" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Cancer</text>
+<text x="501.6" y="282.4" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >14%</text>
+<path d="M570,228 L498.6,237.0 A72,72 0 0 1 511.8,185.7 Z" fill="#eeeeee" stroke="#000" stroke-width="0.7"/>
+<text x="491.5" y="205.9" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Heart disease</text>
+<text x="491.5" y="218.9" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >12%</text>
+<path d="M570,228 L511.8,185.7 A72,72 0 0 1 543.5,161.1 Z" fill="#999999" stroke="#000" stroke-width="0.7"/>
+<text x="520.4" y="162.0" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Suicide</text>
+<text x="520.4" y="175.0" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >9%</text>
+<path d="M570,228 L543.5,161.1 A72,72 0 0 1 570.0,156.0 Z" fill="#444444" stroke="#000" stroke-width="0.7"/>
+<line x1="556.5" y1="157.3" x2="551.6" y2="131.7" stroke="#000" stroke-width="0.7"/>
+<text x="551.6" y="129.7" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Homicide</text>
+<text x="551.6" y="142.7" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >6%</text>
+<text x="190.0" y="362.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Aged 45-64 Years (Number of Deaths =</text>
+<text x="190.0" y="375.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >469,491)</text>
+<path d="M190,520 L190.0,448.0 A72,72 0 0 1 253.1,554.7 Z" fill="#222222" stroke="#000" stroke-width="0.7"/>
+<text x="259.7" y="476.8" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >All other causes</text>
+<text x="259.7" y="489.8" font-size="11" text-anchor="start" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >33%</text>
+<path d="M190,520 L253.1,554.7 A72,72 0 0 1 131.8,562.3 Z" fill="#777777" stroke="#000" stroke-width="0.7"/>
+<text x="195.1" y="598.8" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Cancer</text>
+<text x="195.1" y="611.8" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >32%</text>
+<path d="M190,520 L131.8,562.3 A72,72 0 0 1 134.5,474.1 Z" fill="#bbbbbb" stroke="#000" stroke-width="0.7"/>
+<text x="109.0" y="515.5" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Heart disease</text>
+<text x="109.0" y="528.5" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >21%</text>
+<path d="M190,520 L134.5,474.1 A72,72 0 0 1 155.3,456.9 Z" fill="#eeeeee" stroke="#000" stroke-width="0.7"/>
+<line x1="144.1" y1="464.5" x2="127.5" y2="444.5" stroke="#000" stroke-width="0.7"/>
+<text x="127.5" y="442.5" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Accidents</text>
+<text x="127.5" y="455.5" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >6%</text>
+<path d="M190,520 L155.3,456.9 A72,72 0 0 1 172.1,450.3 Z" fill="#999999" stroke="#000" stroke-width="0.7"/>
+<line x1="163.5" y1="453.1" x2="148.8" y2="415.9" stroke="#000" stroke-width="0.7"/>
+<text x="148.8" y="413.9" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Diabetes</text>
+<text x="148.8" y="426.9" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >4%</text>
+<path d="M190,520 L172.1,450.3 A72,72 0 0 1 190.0,448.0 Z" fill="#444444" stroke="#000" stroke-width="0.7"/>
+<line x1="181.0" y1="448.6" x2="177.7" y2="422.8" stroke="#000" stroke-width="0.7"/>
+<text x="177.7" y="396.8" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Chronic lower</text>
+<text x="177.7" y="408.8" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >respiratory</text>
+<text x="177.7" y="420.8" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >diseases</text>
+<text x="177.7" y="433.8" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >4%</text>
+<text x="570.0" y="362.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >Aged 65 and Over (Number of Deaths =</text>
+<text x="570.0" y="375.0" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >1,759,472)</text>
+<path d="M570,520 L570.0,448.0 A72,72 0 0 1 633.1,554.7 Z" fill="#222222" stroke="#000" stroke-width="0.7"/>
+<text x="639.7" y="476.8" font-size="11" text-anchor="start" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >All other causes</text>
+<text x="639.7" y="489.8" font-size="11" text-anchor="start" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >33%</text>
+<path d="M570,520 L633.1,554.7 A72,72 0 0 1 524.1,575.5 Z" fill="#777777" stroke="#000" stroke-width="0.7"/>
+<text x="585.2" y="597.6" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Heart disease</text>
+<text x="585.2" y="610.6" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >28%</text>
+<path d="M570,520 L524.1,575.5 A72,72 0 0 1 506.9,485.3 Z" fill="#bbbbbb" stroke="#000" stroke-width="0.7"/>
+<text x="490.4" y="533.2" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Cancer</text>
+<text x="490.4" y="546.2" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >22%</text>
+<path d="M570,520 L506.9,485.3 A72,72 0 0 1 527.7,461.8 Z" fill="#eeeeee" stroke="#000" stroke-width="0.7"/>
+<line x1="516.0" y1="472.4" x2="496.5" y2="455.2" stroke="#000" stroke-width="0.7"/>
+<text x="496.5" y="453.2" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Stroke</text>
+<text x="496.5" y="466.2" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >7%</text>
+<path d="M570,520 L527.7,461.8 A72,72 0 0 1 552.1,450.3 Z" fill="#999999" stroke="#000" stroke-width="0.7"/>
+<line x1="539.3" y1="454.9" x2="522.3" y2="418.7" stroke="#000" stroke-width="0.7"/>
+<text x="522.3" y="404.7" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Alzheimer&#x27;s</text>
+<text x="522.3" y="416.7" font-size="11" text-anchor="end" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >diseases</text>
+<text x="522.3" y="429.7" font-size="11" text-anchor="end" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >6%</text>
+<path d="M570,520 L552.1,450.3 A72,72 0 0 1 570.0,448.0 Z" fill="#444444" stroke="#000" stroke-width="0.7"/>
+<line x1="561.0" y1="448.6" x2="557.7" y2="422.8" stroke="#000" stroke-width="0.7"/>
+<text x="557.7" y="396.8" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >Chronic lower</text>
+<text x="557.7" y="408.8" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >respiratory</text>
+<text x="557.7" y="420.8" font-size="11" text-anchor="middle" fill="#000" font-weight="normal" font-family="Arial, Helvetica, sans-serif" >diseases</text>
+<text x="557.7" y="433.8" font-size="11" text-anchor="middle" fill="#000" font-weight="bold" font-family="Arial, Helvetica, sans-serif" >4%</text>
+</svg>

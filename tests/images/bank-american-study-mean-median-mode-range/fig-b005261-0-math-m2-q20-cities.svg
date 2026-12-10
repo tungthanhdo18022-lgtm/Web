@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="330" viewBox="0 0 520 330">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<text x="280" y="26" font-family="Times New Roman, Times, serif" font-size="20" text-anchor="middle">Average Daily Temperature</text>
+<line x1="70" y1="250.0" x2="490" y2="250.0" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="254.0" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="end">40°F</text>
+<line x1="70" y1="210.0" x2="123.186" y2="210.0" stroke="#cccccc" stroke-width="0.7"/><line x1="177.403" y1="210.0" x2="490" y2="210.0" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="214.0" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="end">50°F</text>
+<line x1="70" y1="170.0" x2="490" y2="170.0" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="174.0" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="end">60°F</text>
+<line x1="70" y1="130.0" x2="123.669" y2="130.0" stroke="#cccccc" stroke-width="0.7"/><line x1="176.194" y1="130.0" x2="490" y2="130.0" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="134.0" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="end">70°F</text>
+<line x1="70" y1="90.0" x2="490" y2="90.0" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="94.0" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="end">80°F</text>
+<line x1="70" y1="50.0" x2="490" y2="50.0" stroke="#cccccc" stroke-width="0.7"/>
+<text x="62" y="54.0" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="end">90°F</text>
+<rect x="70" y="50" width="420" height="200" fill="none" stroke="black" stroke-width="1.2"/>
+<text x="22" y="150" font-family="Times New Roman, Times, serif" font-size="16.25" text-anchor="middle" transform="rotate(-90 22 150)">Average Daily Temperature</text>
+<text x="70" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 70 282)">January</text>
+<text x="108.182" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 108.182 282)">February</text>
+<text x="146.364" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 146.364 282)">March</text>
+<text x="184.545" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 184.545 282)">April</text>
+<text x="222.727" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 222.727 282)">May</text>
+<text x="260.909" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 260.909 282)">June</text>
+<text x="299.091" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 299.091 282)">July</text>
+<text x="337.273" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 337.273 282)">August</text>
+<text x="375.455" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 375.455 282)">September</text>
+<text x="413.636" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 413.636 282)">October</text>
+<text x="451.818" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 451.818 282)">November</text>
+<text x="490" y="282" font-family="Times New Roman, Times, serif" font-size="13.75" text-anchor="middle" transform="rotate(-45 490 282)">December</text>
+<polyline points="70.0,258.0 108.18181818181819,258.0 146.36363636363637,242.0 184.54545454545456,210.0 222.72727272727272,170.0 260.9090909090909,138.0 299.0909090909091,90.0 337.27272727272725,94.0 375.45454545454544,122.0 413.6363636363636,178.0 451.8181818181818,230.0 490.0,250.0" fill="none" stroke="black" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="70.0,82.0 108.18181818181819,66.0 146.36363636363637,74.0 184.54545454545456,98.0 222.72727272727272,130.0 260.9090909090909,146.0 299.0909090909091,150.0 337.27272727272725,146.0 375.45454545454544,130.0 413.6363636363636,106.0 451.8181818181818,90.0 490.0,74.0" fill="none" stroke="black" stroke-width="1.6"/>
+<text x="150" y="130" font-family="Times New Roman, Times, serif" font-size="17.5" text-anchor="middle">City B</text>
+<text x="150" y="210" font-family="Times New Roman, Times, serif" font-size="17.5" text-anchor="middle">City A</text>
+</svg>

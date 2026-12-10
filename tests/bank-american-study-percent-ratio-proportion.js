@@ -1,0 +1,2192 @@
+SATLibrary.register({
+  id: 'bank-american-study-percent-ratio-proportion',
+  source: String.raw`---
+title: Percent/Ratio & Proportion — American Study
+section: topic
+subject: math
+category: Percent/Ratio & Proportion
+source: curated
+description: Question bank — American Study: 103 Percent/Ratio & Proportion questions.
+---
+
+## Math
+
+
+1.
+
+What is 16% of 25?
+
+A. 4
+
+B. 14
+
+C. 16
+
+D. 400
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+2.
+
+In a city, 60% of the population owns a car, and 40% of those car owners also own a motorcycle. If the city has a population of 50,000, how many people own both a car and a motorcycle?
+
+Answer: 12000
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+3.
+
+140 grams of white rice contains 42 grams of carbohydrates. What is the percentage of carbohydrates in white rice?
+
+A. 10%
+
+B. 20%
+
+C. 30%
+
+D. 42%
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+4.
+
+Bruce, an inventor, can produce a WhamPowZap for \$15. He sells each WhamPowZap on his website for a retail price that is 350% of what it costs him to produce it. However, buyers with a special promotional code can buy a WhamPowZap for a discounted price that is 80% of the retail price. What is this discounted price, in dollars?
+
+Answer: 42
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+5.
+
+Mario is cutting a pipe that is 66 inches long into three pieces. The second piece is 50 percent longer than the first, and the third piece is twice as long as the second. How long, in inches, is the longest piece?
+
+A. 12
+
+B. 18
+
+C. 24
+
+D. 36
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+6.
+
+In the first 20 days of a certain month, 8 days were cloudy. What percentage of the first 20 days of the month were not cloudy?
+
+Answer: 60
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+7.
+
+For a certain rectangular solid of height $h$, the ratio of its length to its width is 56 to 8. Assuming $h$ remains constant, if the width of the rectangular solid decreases by 1 unit, how must the length change to maintain this ratio?
+
+A. It must decrease by 1 unit
+
+B. It must increase by 1 unit
+
+C. It must decrease by 7 units
+
+D. It must increase by 7 units
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+8.
+
+What is the value when 80 is increased by 200%?
+
+A. 160
+
+B. 200
+
+C. 240
+
+D. 280
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+9.
+
+Vidal rides his bicycle at a constant speed of 0.13 miles per minute. At this rate, how many miles will he travel in 45 minutes?
+
+A. 3.46
+
+B. 5.77
+
+C. 5.85
+
+D. 351
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+10.
+
+20% of 24 is equal to 60% of what number?
+
+A. 2.88
+
+B. 8
+
+C. 12
+
+D. 72
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+11.
+
+In 2020, the island of Bermuda had a population of approximately 63,903 and a population density of 3,043 people per square mile. Based on these figures, if 6% of the land on the island is reserved for agriculture, how many square miles of land in Bermuda are reserved for agriculture?
+
+Answer: 1.26
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+12.
+
+Of the 52,000 seats in a baseball stadium, 44,200 are in foul territory. What percentage of the seats are in foul territory?
+
+A. 15%
+
+B. 44%
+
+C. 85%
+
+D. 118%
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+13.
+
+A video game is being released, and there is a line of people outside of a store. A special prize will be given to 2 out of every 45 people in the line. If there are 675 people in the line, how many will receive a prize?
+
+A. 15
+
+B. 30
+
+C. 45
+
+D. 54
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+14.
+
+A store-brand cereal has 40% fewer calories than does a name-brand cereal. The name-brand cereal has 150 calories per serving. How many calories per serving does the store-brand cereal have?
+
+Answer: 90
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+15.
+
+It took 90 hours to paint a building that has a surface area of 18,000 square feet. If the building was painted at a constant rate, at what rate, in square feet per hour, was the building painted?
+
+A. 100
+
+B. 200
+
+C. 400
+
+D. 500
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+16.
+
+A wheel rotates at a constant rate. If the wheel completes 2 rotations in 10 seconds, how many rotations does it complete in 30 seconds?
+
+A. 22
+
+B. 20
+
+C. 6
+
+D. 5
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+17.
+
+Kendall Park Daily Cabin Rental Fees
+| Season | Rustic cabin | Deluxe cabin |
+| --- | --- | --- |
+| Summer | \$115 | \$175 |
+| Fall | \$90 | \$140 |
+| Winter | \$70 | \$110 |
+| Spring | \$90 | \$140 |
+
+Kendall Park offers 2 cabins for rent. The rental fee for each cabin depends on the season of the year. The table above shows the daily rental fees for the 2 cabins this year.
+
+The rental fees this fall are 20% higher than they were last fall. If Jerome rented the rustic cabin for 6 days last fall, what was the total cost of his rental?
+
+A. \$450
+
+B. \$540
+
+C. \$575
+
+D. \$648
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+18.
+
+If $n > 0$, which of the following is equivalent to $n$ decreased by 20%?
+
+A. $0.2n$
+
+B. $0.8n$
+
+C. $1.2n$
+
+D. $1.8n$
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+19.
+
+Cars Registered in Town X
+| Car color | Percent of registered cars |
+| --- | --- |
+| Black | 13% |
+| Blue | 7% |
+| Gray | 7% |
+| Silver | 28% |
+| White | 32% |
+| Other | 13% |
+
+The table above shows the distribution of color for the 4000 cars registered in Town X. Based on the table, how many more white cars than black cars are registered in Town X?
+
+Answer: 760
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+20.
+
+A recipe that serves 4 people calls for $a$ apples and $m$ mangoes. According to this recipe, what is the total number of apples and mangoes needed to serve 20 people?
+
+A. $4a + 4m$
+
+B. $5a + 5m$
+
+C. $20a + 20m$
+
+D. $24a + 24m$
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+21.
+
+![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-B003194-0-pt17-math-m2-q11.svg)
+
+A pump can be set to extract water from a pool at one of three different rates: 1 gallon per minute, 4 gallons per minute, or 8 gallons per minute. The graph below shows the amount of water left in the pool from the time the pump was turned on. How many minutes after being turned on was the pump switched to a rate of 8 gallons per minute?
+
+A. 3
+
+B. 5
+
+C. 8
+
+D. 29
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+22.
+
+There are 16 full cartons of eggs in 2 full crates, and each full carton contains 12 eggs. How many eggs are needed to fill 11 crates?
+
+Answer: 1056
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+23.
+
+In the past, the US space program used rockoons rockets that were lifted to a certain height by high-altitude balloons before the rocket was ignited. After being released from the ground, one rockoon was lifted by the balloons at a constant rate of 690 feet per minute. Approximately how many minutes did it take the rockoon to reach 38,000 feet?
+
+A. 55
+
+B. 140
+
+C. 630
+
+D. 3,300
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+24.
+
+In a group of 400 people, 46% are adults and the rest are children. How many more children than adults are in the group?
+
+Answer: 32
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+25.
+
+If the speed of an airplane is now 127% of its previous speed, which of the following must also be true?
+
+A. The speed of the airplane has increased by 27% from its previous speed.
+
+B. The speed of the airplane has increased by 73% from its previous speed.
+
+C. The speed of the airplane is now 127 miles per hour.
+
+D. The speed of the airplane is now 27 miles per hour faster than its previous speed.
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+26.
+
+A museum built a scale model of an Apatosaurus dinosaur skeleton, where 1 centimeter in the model is equivalent to 16 centimeters of the actual skeleton. If the length of the femur bone of the actual skeleton is 184 centimeters, what is the length, to the nearest tenth of a centimeter, of the femur bone in the model?
+
+Answer: 11.5
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+27.
+
+Number of Flight Arrivals at Centerville Airport in a Month
+|  | On time | Delayed | Total |
+| --- | --- | --- | --- |
+| Airline A | 2,029 | 861 | 2,890 |
+| Airline B | 1,150 | 700 | 1,850 |
+| Total | 3,179 | 1,561 | 4,470 |
+
+Based on the table above, what fraction of the flights for Airline A were delayed?
+
+A. $\frac{700}{1,850}$
+
+B. $\frac{861}{1,561}$
+
+C. $\frac{861}{2,890}$
+
+D. $\frac{2,029}{2,890}$
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+28.
+
+| Description of dust particle | Number of dust particles |
+| --- | --- |
+| Orientation inconsistent with interstellar dust trajectories | 46 |
+| Fragment from dust collector cover | 9 |
+| Could not be analyzed | 1 |
+| Set aside for future study | 12 |
+| Possibility of interstellar origin | 3 |
+| Total | 71 |
+
+At the end of its mission, the cosmic dust collector from NASA’s Stardust probe was parachuted back to Earth for examination. Scientists searching for interstellar dust particles in the collector cataloged the following results. Which of the following is closest to the percent of the total number of dust particles that either had orientations inconsistent with interstellar dust trajectories or were fragments from the dust collector cover?
+
+A. 13%
+
+B. 55%
+
+C. 65%
+
+D. 77%
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+29.
+
+A certain car travels at a constant speed of 40 miles per hour. At this speed, the car can travel a distance of 25 miles for each gallon of fuel is used. How many gallons of fuel are used when car travels at this speed for 75 minutes?
+
+Answer: 2
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+30.
+
+Cary spent a total of \$7.00 on apples and bananas. Apples cost \$1.00 per pound, and bananas cost \$0.80 per pound. If Cary bought 3 pounds of bananas, how much money did he spend on apples?
+
+A. \$2.40
+
+B. \$4.60
+
+C. \$5.00
+
+D. \$7.00
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+31.
+
+| State | Farmer | Judge | Lawyer | Merchant | Other |
+| --- | --- | --- | --- | --- | --- |
+| CT | 0 | 2 | 1 | 1 | 0 |
+| MA | 0 | 1 | 1 | 2 | 1 |
+| MD | 0 | 2 | 1 | 1 | 0 |
+| NJ | 1 | 1 | 1 | 0 | 2 |
+| PA | 0 | 3 | 1 | 2 | 3 |
+| VA | 5 | 0 | 2 | 0 | 0 |
+
+The table below classifies the signers of the United States Declaration of Independence from six states by state and occupation. What fraction of the signers from Pennsylvania (PA) are classified as judges?
+
+Answer: 1/3
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+32.
+
+| Response | Frequency |
+| --- | --- |
+| Improved | 381 |
+| Stayed the same | 636 |
+| Worsened | 428 |
+
+In a survey, 1445 people were asked about a nation's economic status compared to the previous year. The results are summarized in the table below. If $p\%$ of people responded “improved”, what is the value of $p$, to the nearest tenth? (Disregard the % sign when gridding your answer. For example, if your answer is 42.1%, grid 42.1.)
+
+Answer: 26.4
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+33.
+
+| Response | Frequency |
+| --- | --- |
+| Improved | 381 |
+| Stayed the same | 636 |
+| Worsened | 428 |
+
+In a survey, 1445 people were asked about a nation's economic status compared to the previous year. The results are summarized in the table below. A second sample of 50 people were asked the same question about the same nation's economy as the participants in the original survey. If the proportion of people in the second sample who responded “stayed the same” was as close as possible to the proportion of people in the original survey who responded “stayed the same”, what is the best estimate of the number of people who responded “stayed the same” among the 50 people in the second sample?
+
+Answer: 22
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+34.
+
+Anita created a batch of green paint by mixing 2 ounces of blue paint with 3 ounces of yellow paint. She must mix a second batch using the same ratio of blue and yellow paint as the first batch. If she uses 5 ounces of blue paint for the second batch, how much yellow paint should Anita use?
+
+A. Exactly 5 ounces
+
+B. 3 ounces more than the amount of yellow paint used in the first batch
+
+C. 1.5 times the amount of yellow paint used in the first batch
+
+D. 1.5 times the amount of blue paint used in the second batch
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+35.
+
+A contractor is installing a new concrete runway at an airport, and 28,620 cubic yards of concrete will be required. The concrete supplier can pour 180 cubic yards of concrete per hour. If 4320 cubic yards of concrete have already been poured, how many more hours will it take to pour the rest of the concrete?
+
+Answer: 135
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+36.
+
+Every 1 inch on a scale model of a car represents 32 inches on the actual car. The diameter of a wheel on the scale model is 0.5 inch. Which of the following is the diameter, in inches, of a wheel on the actual car?
+
+A. 32
+
+B. 16
+
+C. 2
+
+D. 1
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+37.
+
+|  | Purchase equipment | Rent equipment | Total |
+| --- | --- | --- | --- |
+| Floor sander | 347 | 211 | 558 |
+| Power washer | 286 | 134 | 420 |
+| Total | 633 | 345 | 978 |
+
+The table above shows the numbers of customers who have purchased or rented either a floor sander or a power washer from a home-improvement store. Based on the table, what proportion of the floor-sander customers purchased their equipment?
+
+A. $\frac{347}{633}$
+
+B. $\frac{558}{978}$
+
+C. $\frac{347}{558}$
+
+D. $\frac{633}{978}$
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+38.
+
+A certain beverage contains 6% fruit juice by volume. How much fruit juice, in ounces, is in a bottle filled with 20 ounces of this beverage?
+
+A. 0.6
+
+B. 1.2
+
+C. 6.0
+
+D. 12.0
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+39.
+
+The 2010 population of Tulsa, Oklahoma, was 391,886. Three years later, the population had grown by 1.59%. The 2013 population was how many times the 2010 population?
+
+A. 1.0159
+
+B. 1.159
+
+C. 1.59
+
+D. 2.59
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+40.
+
+Due to a viral infection, the population of panda bears in a certain area in China was estimated to have decreased at an annual rate of 40 percent, for five consecutive years. After the five years, biologists developed a vaccine that helped the panda bears become immune to the virus. The population of panda bears in the region then began to increase at an annual rate of 20 percent. How many years after the population of panda bears reaches its lowest point will the population equal its original size? (Give your answer to the nearest integer)
+
+Answer: 14
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+41.
+
+Mass-Weight Relationship on Planet X
+|  | Mass of object (kg) | Weight of object (N) |
+| --- | --- | --- |
+| Object 1 | 10 | 37 |
+| Object 2 | 20 | 74 |
+
+The table above shows the mass, in kilograms (kg), and the weights, in newtons (N), of two objects on the surface of Planet X. The mass-weight relationship is proportional on the surface of Planet X. What is the weight, in newtons, of a 30 kg object on the surface of Planet X?
+
+A. 3.5
+
+B. 8.1
+
+C. 80
+
+D. 111
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+42.
+
+High School Language Club Membership
+|  | French | Mandarin | Spanish |
+| --- | --- | --- | --- |
+| Females | 24 | 4 | 36 |
+| Males | 11 | 7 | 28 |
+
+The table above shows the number of females and males in the three different language clubs at a high school. What fraction of the students in the Spanish club are males?
+
+Answer: 7/16
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+43.
+
+![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-B003886-0-pt27-math-2-q17.svg)
+
+The segmented bar graph above shows the distribution of students at a university by school in 2010 and 2011. There were 10,000 students enrolled at the university in 2010. If there were 3,000 more students enrolled at the School of Engineering in 2011 than in 2010, which of the following best approximates the increase in the total number of students enrolled at the university from 2010 to 2011?
+
+A. 2,000
+
+B. 3,000
+
+C. 4,000
+
+D. 5,000
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+44.
+
+A team of wildlife biologists estimated the population of adult male and adult female deer in a 250,000-square-meter forest. They estimated that there are 172 adult male deer in the forest. The ratio of adult male to adult female deer in the forest is 2 to 3. What is the estimated number of adult female deer in the forest?
+
+Answer: 258
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+45.
+
+A necklace is made of 24 beads that are either white or green. The ratio of white beads to green beads in this necklace is 5 to 1. A second necklace is made of 40 beads that are either white or green. The ratio of white beads to green beads in this second necklace is 5 to 3. How many more green beads are in the necklace with 40 beads than in the necklace with 24 beads?
+
+A. 2
+
+B. 5
+
+C. 7
+
+D. 11
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+46.
+
+A juvenile koala has a head length of $x$ millimeters. After a certain period of time, the juvenile koala's head length is predicted to increase by 92%. Multiplying the juvenile koala's head length of $x$ by which of the following best predicts the head length of the juvenile koala after this certain period of time?
+
+A. 0.92
+
+B. 1.92
+
+C. 2.92
+
+D. 92.26
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+47.
+
+![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-B004048-0-pt31-math-m1-q04.svg)
+
+In the figure shown, AB̅ ∥ CD̅, and AD̅ and BC̅ intersect at point E. If the ratio of AB̅ to CD̅ is 3 to 2 and CE̅ = 6, what is the length of BE̅?
+
+A. 12
+
+B. 9
+
+C. 6
+
+D. 4
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+48.
+
+During a chemical reaction, 1 mole of nitrogen is consumed for every 2 moles of ammonia produced. If a total of 250 moles of nitrogen are consumed during the reaction, what is the number of moles of ammonia produced?
+
+A. 1,000
+
+B. 500
+
+C. 125
+
+D. 31.25
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+49.
+
+What is 20% of 15,000?
+
+A. 3,000
+
+B. 2,500
+
+C. 2,000
+
+D. 1,500
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+50.
+
+Uche is a cartographer. He picks a scale to fit a map of India onto a page of an atlas. The page is 12 by 12 inches, with 0.75 inch margins on all 4 sides. India measures 3,214 kilometers from north to south and 2,933 kilometers from west to east. Uche wants the longest dimension of India to fit exactly in between the margins of the page. If k is the number of kilometers per inch in Uche’s scale, which equation best models the situation?
+
+A. $\frac{k}{12} = 3,214$
+
+B. 12k = 2,933
+
+C. $\frac{k}{10.5} = 2,933$
+
+D. 10.5k = 3,214
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+51.
+
+Jessica began an experiment with 196 milliliters (mL) of a liquid and ended the experiment one hour later when 41 mL had evaporated. Which of the following is closest to the percent of the original amount of liquid that remained at the end of the experiment?
+
+A. 20.9%
+
+B. 59.0%
+
+C. 79.1%
+
+D. 88.3%
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+52.
+
+What is the percent decrease from 100 to 90?
+
+A. 10%
+
+B. 20%
+
+C. 90%
+
+D. 100%
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+53.
+
+The weight of a certain object on Earth is 450 newtons. The weight of the object on Mars is 37.7% of its weight on Earth. Which of the following is closest to the object's weight, in newtons, on Mars?
+
+A. 170
+
+B. 412
+
+C. 488
+
+D. 620
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+54.
+
+Cause of Delays for Airline A, by Percent
+| Cause of delay | % of scheduled flights |
+| --- | --- |
+| Air carrier delay | 4.7% |
+| National aviation delay | 6.0% |
+| Weather delay | 0.5% |
+| Aircraft arrival delay | 3.5% |
+| Canceled or diverted | 1.2% |
+| Other | 0.1% |
+| Total | 16.0% |
+
+In May 2015, 16% of the 34,000 scheduled flights for Airline A were delayed. For each cause listed in the table above, the percent of the 34,000 flights that were delayed due to that cause is shown. Based on the table, how many of the airline's flights in May 2015 were delayed due to an aircraft arrival delay?
+
+Answer: 1190
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+55.
+
+After a certain city passed an extra tax on bottles of water, the quantity of bottles of water purchased in 2012 decreased by 6.4% compared to 2011. If 10,000 bottles of water were purchased in 2011, how many bottles of water were purchased in 2012?
+
+A. 10,640
+
+B. 10,006
+
+C. 9,994
+
+D. 9,360
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+56.
+
+Dai's company rents a 1,200-square-foot office space for \$25,000 per year. What is the best approximation of the yearly cost, per square foot, to rent this office space?
+
+A. \$4.80
+
+B. \$20.83
+
+C. \$30.30
+
+D. \$180.00
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+57.
+
+An object travels at a rate of 8 meters per second. What is the distance, in meters, that the object travels in 2 seconds?
+
+A. 4
+
+B. 6
+
+C. 10
+
+D. 16
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+58.
+
+Between 1749 and 1811, the population of China increased 100%. In 1811, China's population was 360 million. In 1749, what was China's population, in millions?
+
+Answer: 180
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+59.
+
+The quantity k is reduced by 20% of its value. Which expression is equivalent to the resulting value?
+
+A. 0.80k
+
+B. 0.20k
+
+C. 0.08k
+
+D. 0.02k
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+60.
+
+It takes 6 hours to travel m miles. At this rate, how much time, in hours, will it take to travel 5m miles?
+
+A. 30
+
+B. 24
+
+C. 15
+
+D. 12
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+61.
+
+![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-B004659-0-pt38-math-m2-q06.svg)
+
+What is the ratio of AB to BC?
+
+A. 25 to 1
+
+B. 20 to 5
+
+C. 20 to 4
+
+D. 5 to 4
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+62.
+
+What number is 1% greater than 7000?
+
+Answer: 7070
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+63.
+
+Percentage of Components in a Liquid Mixture, by Volume
+| A | 10.0% |
+| --- | --- |
+| B | 25.0% |
+| C | 20.0% |
+| D | 45.0% |
+
+A liquid mixture is composed of four components, and the table shows the percentage, by volume, of each component. The volume of each component prior to mixing is the same as the volume of that component in the mixture. A procedure can be used to extract the individual components that were combined to form the liquid mixture. When the procedure is applied to extract the components in the mixture, a portion of the volume of the components may be lost. If the volume of component B in the liquid mixture is 1.00 milliliter, what is the total volume, in milliliters, of the liquid mixture?
+
+Answer: 4
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+64.
+
+Percentage of Components in a Liquid Mixture, by Volume
+| A | 10.0% |
+| --- | --- |
+| B | 25.0% |
+| C | 20.0% |
+| D | 45.0% |
+
+A liquid mixture is composed of four components, and the table shows the percentage, by volume, of each component. The volume of each component prior to mixing is the same as the volume of that component in the mixture. A procedure can be used to extract the individual components that were combined to form the liquid mixture. When the procedure is applied to extract the components in the mixture, a portion of the volume of the components may be lost. The procedure was applied to a new sample of 9.00 milliliters of the liquid mixture to extract component C. Due to the loss of volume from the procedure, the extracted volume of component C was only 90.0% of the original volume of this component. What was the extracted volume of component C, in milliliters?
+
+Answer: 1.62
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+65.
+
+A Wisconsin government regulation for certain wildlife areas states that the optimal number of deer per square mile during the winter is at least 10. According to this regulation, what is the minimum optimal number of deer per 2 square miles?
+
+Answer: 20
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+66.
+
+The value of y is proportional to the value of x, where x > 0 and y > 0. If y increases by a factor of 5, which of the following is the factor by which x increases?
+
+A. $\frac{1}{25}$
+
+B. $\frac{1}{5}$
+
+C. 5
+
+D. 25
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+67.
+
+The expression 1.70x represents the result of increasing the quantity x by p%. What is the value of p?
+
+Answer: 70
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+68.
+
+11.5x + 3.5y = 265 A person used a total of 265 kilocalories (kcal) while walking and running on a treadmill. Running at a constant rate required 11.5 kcal per minute, and waking at a constant rate required 3.5 kcal per minute. The relationship between the number of minutes running, x, and the number of minutes walking, y, is given by the equation shown. If this person ran for 20 minutes, how many minutes did this person walk?
+
+A. 35
+
+B. 29
+
+C. 17
+
+D. 10
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+69.
+
+The ratio of students to teachers in a high school is 18 to 1. If the school has 105 teachers, how many students does it have?
+
+Answer: 1890
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+70.
+
+In 2007, US economists gathered data about money collected for the arts, entertainment, and recreation industries in eight states. The ratio of money collected in all eight states to the money collected in the state of Florida was 11 to 8. If a total of x dollars was collected in all eight states, which expression represents the total amount of money, in dollars, collected in Florida?
+
+A. $\frac{8x}{11}$
+
+B. $\frac{11x}{8}$
+
+C. 8
+
+D. 11
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+71.
+
+| Triangle | Area |
+| --- | --- |
+| W | 14 |
+| X | 30 |
+| Y | 17 |
+| Z | 19 |
+
+The table shows the areas, in square centimeters, for 4 triangles. What fraction of the triangles have areas less than 20 square centimeters?
+
+A. $\frac{1}{4}$
+
+B. $\frac{2}{4}$
+
+C. $\frac{3}{4}$
+
+D. $\frac{4}{4}$
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+72.
+
+The equation 5D − R = 40 gives the relationship between the dew point D, in degrees Celsius (°C), and relative humidity R, as a percent, when the air temperature is 28°C. At that temperature, what is the relative humidity, as a percent, when the dew point is 14°C?
+
+A. 30
+
+B. 42
+
+C. 70
+
+D. 110
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+73.
+
+When Shondra makes an online purchase, a 15% discount is applied to the retail price and then a 6.25% tax is added to this discounted price. Which of the following represents the amount Shondra pays, in dollars, for an item with a retail price of $x$ dollars?
+
+A. $x − 0.15 + 0.0625x$
+
+B. $1.0625x − 0.15x$
+
+C. $1.0625(0.85x)$
+
+D. $x − 0.15(1.0625x)$
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+74.
+
+Degrees Awarded by Hawthorne University in 2015
+|  | Bachelors | Masters | Doctorate | Total |
+| --- | --- | --- | --- | --- |
+| Male | 45 | 48 | 27 | 120 |
+| Female | 55 | 52 | 23 | 130 |
+| Total | 100 | 100 | 50 | 250 |
+
+The table above shows the numbers of bachelor's, master's, and doctoral degrees awarded by Hawthorne University in 2015, broken down by gender. What fraction of the males who earned a degree from Hawthorne University in 2015 earned doctorates?
+
+Answer: 9/40
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+75.
+
+Light travels through a vacuum at a speed of approximately 186,000 miles per second. Approximately how many miles will a ray of light travel through a vacuum in one day?
+
+A. $6.7 \times 10^{8}$ miles
+
+B. $1.6 \times 10^{10}$ miles
+
+C. $3.2 \times 10^{10}$ miles
+
+D. $4.6 \times 10^{13}$ miles
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+76.
+
+Ms. Hamid has established a trust fund for her daughter, Aisha. Aisha will be allowed to withdraw 4% annually from this fund once she reaches 21 years of age. Ms. Hamid uses the formula $A = 5,000r^{n}$ to approximate the amount of money, in dollars, remaining in the trust fund $n$ years after Aisha turns 21. To the nearest cent, how much more money, in dollars, can Aisha withdraw from the trust fund in the second year after she turns 21 than she can in the third year? (Note: Disregard the \$ sign when gridding your answer.)
+
+Answer: 7.68
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+77.
+
+As part of a presentation for a client, an architect constructs a model of a proposed building, using a scale of 1 inch to 64 feet. The architect wants to include a representation of an oak tree that would be preserved during the building process. If the oak tree is actually 96 feet tall, what is the height, in inches, of the model representation of this tree?
+
+Answer: 1.5
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+78.
+
+Among the registered voters in Curtsville, 30% are registered as Democrats, 25% are registered as Republicans, and 45% are registered as Independents. In this year's election, 58% of the registered Democrats, 60% of the registered Republicans, and 64% of registered Independents cast their votes. If 372 registered Republicans cast their votes in Curtsville in this year's election, how many registered voters does Curtsville have?
+
+Answer: 2480
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+79.
+
+Anton’s lemonade juice machine squeezes lemons at a constant rate of 75 lemons per hour. His brother, Luigi, has a lemonade juice machine that squeezes lemons at a constant rate of 80 lemons per hour. How many more minutes does it take Anton’s machine to squeeze 40 lemons than it takes Luigi’s machine?
+
+A. 2
+
+B. 3
+
+C. 4
+
+D. 5
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+80.
+
+The current price of unleaded gasoline is \$2.10 per gallon and is expected to rise about \$0.16 per month for the foreseeable future. The current price of a gallon of diesel fuel is 30% higher than that of gasoline but is expected to increase only \$0.09 per month. If these trends hold, in how many months will the per gallon price of the two fuels be equal?
+
+A. 9
+
+B. 10
+
+C. 11
+
+D. 12
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+81.
+
+If the depth of the water table at a particular farm increases at a rate of 0.15 meters per year, how many years will it take for the depth of the water table to increase by 3 meters?
+
+Answer: 20
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+82.
+
+Danielle is reading an 800-page book and has already read 120 pages. If she reads 16 pages a day for the next 15 days, what percentage of the book will she have read after those 15 days?
+
+A. 40%
+
+B. 45%
+
+C. 48%
+
+D. 54%
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+83.
+
+A researcher wants to conduct a study in which 50% of the subjects are male and 50% of the subjects are female. Currently, the ratio of males to females is 5:7. If there are 420 total subjects currently in the study, how many more male subjects are needed?
+
+A. 70
+
+B. 120
+
+C. 168
+
+D. 175
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+84.
+
+|  | Did not beat PR | Beat PR |
+| --- | --- | --- |
+| Rest | 76 | 114 |
+| Yoga | 51 | 59 |
+
+The table above shows the results of a study in which 300 sprinters competed in a 100-meter dash. The day before the race, each sprinter either took a day of rest or had a light yoga workout. It was then recorded whether or not each sprinter surpassed his or her personal record (PR) in the race. Of the sprinters who took a day of rest, what percentage did not beat their personal record? (Ignore the % symbol when gridding. For instance, enter 34.5% as 34.5.)
+
+Answer: 40
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+85.
+
+Priscilla is stocking her garden store with soil and fertilizer for the spring. She plans to buy 2 bags of fertilizer for every 6 bags of soil. If she buys a total of 132 bags of soil, how many bags of fertilizer did she buy?
+
+A. 22
+
+B. 44
+
+C. 68
+
+D. 396
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+86.
+
+The height of Jenna’s best pole vault last season was in the 85th percentile of all high school pole vaults in the country last season. Which choice is the best interpretation of this statistic?
+
+A. Jenna’s best pole vault was 15% lower than the best vault in the country last season.
+
+B. Jenna’s best pole vault was 85% higher than the nationwide average last season.
+
+C. Jenna’s vault was at least as high as the best vault of 85% of the pole vaulters in the country last season.
+
+D. Jenna won the pole vault event in 85% of the meets in which she participated last season.
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+87.
+
+Derrick has completed a training run in which he ascended a mountain by the north trail and descended the same mountain by the east trail. He averaged a rate of 3 kilometers per hour during the ascent and 5 kilometers per hour during the descent. If the ascent took him $\frac{5}{8}$ of the total time of the run, then the north trail was what percent of the total distance of his run?
+
+A. 37%
+
+B. 48%
+
+C. 50%
+
+D. 63%
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Hard
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+88.
+
+A bakery has a 52-pound supply of flour to make its swirled coffee cake fulfill holiday orders. The recipe calls for a 2:4:1 ratio, by weight, of sugar to flour to butter. How many pounds of sugar and butter combined does the bakery need to buy to complete the holiday orders for swirled coffee cake?
+
+A. 91
+
+B. 39
+
+C. 26
+
+D. 13
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+89.
+
+At her summer job, Paula earns the same amount of money for each hour she works. If she earns \$240 for working 20 hours, how much does she earn for 5 hours?
+
+A. \$12
+
+B. \$50
+
+C. \$60
+
+D. \$100
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+90.
+
+Yuna sold boxes of cookies and bags of candy. The ratio of the number of boxes of cookies she sold to the number of bags of candy she sold was 2 to 1. If Yuna sold 8 boxes of cookies, how many bags of candy did she sell?
+
+A. 4
+
+B. 8
+
+C. 10
+
+D. 16
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+91.
+
+Last year, Gary’s tomato plants produced 24 kilograms of tomatoes. This year, Gary increased the number of tomato plants in his garden by 25%. If his plants produce tomatoes this year at the same rate per plant as last year, how many kilograms of tomatoes can Gary expect the plants to produce this year?
+
+Answer: 30
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+92.
+
+An insect crawls 30 inches in 15 minutes. If the insect continues to crawl at the same rate, how many inches will it crawl in 1 hour?
+
+A. 8
+
+B. 120
+
+C. 200
+
+D. 450
+
+Answer: B
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+93.
+
+The price of oil increased by 20% at the beginning of May. Some policies were then put in place which reduced the price of oil by 14% two weeks after the initial increase. What is the overall percentage increase or decrease in the oil?
+
+Answer: 3.2
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+94.
+
+A study conducted by a school’s medical board found that 23 out of the 48 students surveyed practice sanitary routines such as washing their hands before meals. If there are 2,280 students in the school, approximately how many students in the school do not practice sanitary routines (rounded up to the nearest whole number)?
+
+Answer: 1188
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+95.
+
+The price of a dress, which originally cost \$200, increased by 15% on 15th May 2021. Mary bought the same dress on the 23rd of May 2021 at a 30% discount. How much did she pay for the dress?
+
+Answer: 161
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+
+96.
+
+A study was conducted on 1,200 residents in a particular town. 950 of the residents surveyed owned a dog or a cat and the rest owned a different type of pet. If there are 62,500 residents in the town, approximately how many of them own a different type of pet?
+
+A. 62,500
+
+B. 49,480
+
+C. 13,020
+
+D. 61,550
+
+Answer: C
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+97.
+
+In a bag of 20 treats, 8 are chocolate, 9 are lollipops, and the rest are gumballs. Gumballs are $p$ percent of the treats in the bag. What is the value of $p$?
+
+Answer: 15
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+98.
+
+42 is $a$% of 75. What is the value of $a$?
+
+Answer: 56
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+99.
+
+The expression $cx$, where $c$ is a constant, represents the result of increasing the quantity $x$ by 20%. What is the value of $c$?
+
+Answer: 1.2
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+100.
+
+If $p\%$ of 124 is 31, what is the value of $p$?
+
+A. 25
+
+B. 50
+
+C. 75
+
+D. 80
+
+Answer: A
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+101.
+
+|  | Total population of women (in millions) | Registered women voters (in millions) |
+| --- | --- | --- |
+| 18 to 24 years old | 15 | 8 |
+| 25 to 44 years old | 41 | 25 |
+| 45 to 64 years old | 42 | 30 |
+| 65 to 74 years old | 13 | 10 |
+| 75 years old and over | 11 | 8 |
+| Total | 122 | 81 |
+
+The table gives the age groups of the total population of women and the number of registered women voters in the United States in 2012, rounded to the nearest million. In 2012, the number of registered women voters was p% of the total population of women. What is the value of p, to the nearest whole number?
+
+Answer: 66
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Medium
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+102.
+
+28 is p% of 35. What is the value of p?
+
+Answer: 80
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+103.
+
+In a pool of $n$ students at a local college, 45% of these students identify themselves as liberals. Of these, 60% support universal health care. If 405 students of these students are liberals who support universal health care, what is the value of $n$?
+
+A. 109
+
+B. 675
+
+C. 900
+
+D. 1,500
+
+Answer: D
+
+Domain: Problem Solving and Data Analysis
+
+Skill: Percent/Ratio & Proportion
+
+Difficulty: Easy
+
+Explanation: Answer key only; the source PDF does not include an explanation for this question.
+
+`});

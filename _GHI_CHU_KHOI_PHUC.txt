@@ -1,0 +1,9 @@
+Ban sao code tunnsat.site - tai ngay 10/12/2026 tu ban deploy 6b1123d90869734d9b2feb71 (03/12/2026).
+
+- 2108/2110 file duoc tai ve va kiem tra SHA1 khop 100% voi ban goc tren Netlify.
+- 2 file Netlify khong cho tai tu ngoai nen da duoc VIET LAI (khong phai ban goc):
+  * _headers     : dung lai tu header thuc te cua web dang chay (cache + 2 header bao mat). Ban goc co 9 rule, ban nay cho ket qua tuong duong.
+  * netlify.toml : ban goc chi 34 byte, nhieu kha nang chi la [build] publish = "."
+- Ten file "cname" va "readme.md" Netlify luu bang chu thuong (ban goc co the la CNAME / README.md).
+
+De deploy lai: keo tha ca thu muc nay vao Netlify.

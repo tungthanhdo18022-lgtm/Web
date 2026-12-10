@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" font-family="Arial, Helvetica, sans-serif">
+<rect width="600" height="400" fill="white"/>
+<line x1="76.0" y1="24.0" x2="76.0" y2="352.0" stroke="#888" stroke-width="0.7"/>
+<line x1="147.42857142857144" y1="24.0" x2="147.42857142857144" y2="352.0" stroke="#888" stroke-width="0.7"/>
+<line x1="218.8571428571429" y1="24.0" x2="218.8571428571429" y2="352.0" stroke="#888" stroke-width="0.7"/>
+<line x1="290.28571428571433" y1="24.0" x2="290.28571428571433" y2="352.0" stroke="#888" stroke-width="0.7"/>
+<line x1="361.7142857142858" y1="24.0" x2="361.7142857142858" y2="352.0" stroke="#888" stroke-width="0.7"/>
+<line x1="433.1428571428572" y1="24.0" x2="433.1428571428572" y2="352.0" stroke="#888" stroke-width="0.7"/>
+<line x1="504.57142857142867" y1="24.0" x2="504.57142857142867" y2="352.0" stroke="#888" stroke-width="0.7"/>
+<line x1="576.0000000000001" y1="24.0" x2="576.0000000000001" y2="352.0" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="24.0" x2="576.0" y2="24.0" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="89.6" x2="576.0" y2="89.6" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="155.2" x2="576.0" y2="155.2" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="220.79999999999998" x2="576.0" y2="220.79999999999998" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="286.4" x2="576.0" y2="286.4" stroke="#888" stroke-width="0.7"/>
+<line x1="76.0" y1="352.0" x2="576.0" y2="352.0" stroke="#888" stroke-width="0.7"/>
+<text x="76.0" y="372.0" font-size="11" text-anchor="middle" fill="#000">2002</text>
+<text x="147.42857142857144" y="372.0" font-size="11" text-anchor="middle" fill="#000">2004</text>
+<text x="218.85714285714286" y="372.0" font-size="11" text-anchor="middle" fill="#000">2006</text>
+<text x="290.2857142857143" y="372.0" font-size="11" text-anchor="middle" fill="#000">2008</text>
+<text x="361.7142857142857" y="372.0" font-size="11" text-anchor="middle" fill="#000">2010</text>
+<text x="433.14285714285717" y="372.0" font-size="11" text-anchor="middle" fill="#000">2012</text>
+<text x="504.57142857142856" y="372.0" font-size="11" text-anchor="middle" fill="#000">2014</text>
+<text x="576.0" y="372.0" font-size="11" text-anchor="middle" fill="#000">2016</text>
+<text x="68.0" y="356.0" font-size="12" text-anchor="end" fill="#000">15</text>
+<text x="68.0" y="290.40000000000003" font-size="12" text-anchor="end" fill="#000">20</text>
+<text x="68.0" y="224.79999999999998" font-size="12" text-anchor="end" fill="#000">25</text>
+<text x="68.0" y="159.20000000000002" font-size="12" text-anchor="end" fill="#000">30</text>
+<text x="68.0" y="93.60000000000001" font-size="12" text-anchor="end" fill="#000">35</text>
+<text x="68.0" y="28.0" font-size="12" text-anchor="end" fill="#000">40</text>
+<text x="326" y="392" font-size="13" text-anchor="middle" fill="#000">Year</text>
+<text x="18" y="188" font-size="13" text-anchor="middle" transform="rotate(-90 18,188)">Average amount of bottled water consumed (gallons per person)</text>
+<line x1="147.42857142857144" y1="227.35999999999999" x2="576.0" y2="115.84" stroke="#000" stroke-width="1.8"/>
+<circle cx="147.42857142857144" cy="240.48000000000002" r="4" fill="#000"/>
+<circle cx="183.14285714285714" cy="214.23999999999998" r="4" fill="#000"/>
+<circle cx="218.85714285714286" cy="181.44" r="4" fill="#000"/>
+<circle cx="254.57142857142858" cy="168.32" r="4" fill="#000"/>
+<circle cx="290.2857142857143" cy="168.32" r="4" fill="#000"/>
+<circle cx="326.0" cy="181.44" r="4" fill="#000"/>
+<circle cx="361.7142857142857" cy="174.88" r="4" fill="#000"/>
+<circle cx="397.42857142857144" cy="168.32" r="4" fill="#000"/>
+<circle cx="433.14285714285717" cy="148.64" r="4" fill="#000"/>
+<circle cx="468.85714285714283" cy="135.52" r="4" fill="#000"/>
+<circle cx="504.57142857142856" cy="102.72" r="4" fill="#000"/>
+</svg>

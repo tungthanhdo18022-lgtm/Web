@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 530" font-family="Georgia, serif">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<text x="320" y="26" text-anchor="middle" font-size="17">A Comparison of Public and Private Hospital</text>
+<text x="320" y="50" text-anchor="middle" font-size="17">Social Media Accounts</text>
+<g stroke="#bbb" stroke-width="0.7">
+<line x1="92" y1="418.0" x2="610" y2="418.0"/>
+<line x1="92" y1="352.0" x2="610" y2="352.0"/>
+<line x1="92" y1="286.0" x2="610" y2="286.0"/>
+<line x1="92" y1="220.0" x2="610" y2="220.0"/>
+<line x1="92" y1="154.0" x2="610" y2="154.0"/>
+<line x1="92" y1="88.0" x2="610" y2="88.0"/>
+</g>
+<g stroke="#999" stroke-width="1.2"><line x1="92" y1="88" x2="92" y2="418"/><line x1="92" y1="418" x2="610" y2="418"/></g>
+<g font-size="14" fill="#333" text-anchor="end">
+<text x="84" y="422.0">0</text>
+<text x="84" y="356.0">50</text>
+<text x="84" y="290.0">100</text>
+<text x="84" y="224.0">150</text>
+<text x="84" y="158.0">200</text>
+<text x="84" y="92.0">250</text>
+</g>
+<rect x="110.2" y="385.0" width="32.1" height="33.0" fill="#1a1a1a" stroke="#333" stroke-width="1.2"/>
+<rect x="145.3" y="345.4" width="32.1" height="72.6" fill="#d9d9d9" stroke="#333" stroke-width="1.2"/>
+<text x="143.8" y="438" text-anchor="middle" font-size="13.5" fill="#333">health advice and</text>
+<text x="143.8" y="454" text-anchor="middle" font-size="13.5" fill="#333">education</text>
+<rect x="213.8" y="272.8" width="32.1" height="145.2" fill="#1a1a1a" stroke="#333" stroke-width="1.2"/>
+<rect x="248.9" y="206.8" width="32.1" height="211.2" fill="#d9d9d9" stroke="#333" stroke-width="1.2"/>
+<text x="247.4" y="454" text-anchor="middle" font-size="13.5" fill="#333">medical services</text>
+<rect x="317.4" y="187.0" width="32.1" height="231.0" fill="#1a1a1a" stroke="#333" stroke-width="1.2"/>
+<rect x="352.5" y="121.0" width="32.1" height="297.0" fill="#d9d9d9" stroke="#333" stroke-width="1.2"/>
+<text x="351.0" y="438" text-anchor="middle" font-size="13.5" fill="#333">hospital community</text>
+<rect x="421.0" y="325.6" width="32.1" height="92.4" fill="#1a1a1a" stroke="#333" stroke-width="1.2"/>
+<rect x="456.1" y="345.4" width="32.1" height="72.6" fill="#d9d9d9" stroke="#333" stroke-width="1.2"/>
+<text x="454.6" y="454" text-anchor="middle" font-size="13.5" fill="#333">seasonal occasions</text>
+<rect x="524.6" y="402.2" width="32.1" height="15.8" fill="#1a1a1a" stroke="#333" stroke-width="1.2"/>
+<rect x="559.7" y="299.2" width="32.1" height="118.8" fill="#d9d9d9" stroke="#333" stroke-width="1.2"/>
+<text x="558.2" y="438" text-anchor="middle" font-size="13.5" fill="#333">trivia</text>
+<text x="30" y="253" text-anchor="middle" font-size="15" transform="rotate(-90 30 253)">Number of Likes (average per post)</text>
+<text x="351" y="477" text-anchor="middle" font-size="15">Categories of content posted</text>
+<rect x="215" y="488" width="211" height="30" fill="none" stroke="#666" stroke-width="1.2"/>
+<rect x="223" y="496" width="16" height="14" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+<text x="248" y="507" font-size="14" fill="#333">public</text>
+<rect x="316" y="496" width="16" height="14" fill="#d9d9d9" stroke="#333" stroke-width="1"/>
+<text x="341" y="507" font-size="14" fill="#333">private</text>
+</svg>

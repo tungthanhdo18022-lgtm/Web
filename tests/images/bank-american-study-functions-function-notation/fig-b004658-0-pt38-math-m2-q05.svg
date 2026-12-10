@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="310" viewBox="0 0 440 310" font-family="Georgia, serif">
+<line x1="60.0" y1="30" x2="60.0" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="60.0" y="266" font-size="11" text-anchor="middle" font-weight="normal">0</text>
+<line x1="97.77777777777777" y1="30" x2="97.77777777777777" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="97.77777777777777" y="266" font-size="11" text-anchor="middle" font-weight="normal">2</text>
+<line x1="135.55555555555554" y1="30" x2="135.55555555555554" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="135.55555555555554" y="266" font-size="11" text-anchor="middle" font-weight="normal">4</text>
+<line x1="173.33333333333331" y1="30" x2="173.33333333333331" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="173.33333333333331" y="266" font-size="11" text-anchor="middle" font-weight="normal">6</text>
+<line x1="211.11111111111111" y1="30" x2="211.11111111111111" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="211.11111111111111" y="266" font-size="11" text-anchor="middle" font-weight="normal">8</text>
+<line x1="248.88888888888889" y1="30" x2="248.88888888888889" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="248.88888888888889" y="266" font-size="11" text-anchor="middle" font-weight="normal">10</text>
+<line x1="286.66666666666663" y1="30" x2="286.66666666666663" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="286.66666666666663" y="266" font-size="11" text-anchor="middle" font-weight="normal">12</text>
+<line x1="324.44444444444446" y1="30" x2="324.44444444444446" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="324.44444444444446" y="266" font-size="11" text-anchor="middle" font-weight="normal">14</text>
+<line x1="362.22222222222223" y1="30" x2="362.22222222222223" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="362.22222222222223" y="266" font-size="11" text-anchor="middle" font-weight="normal">16</text>
+<line x1="400.0" y1="30" x2="400.0" y2="250" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="400.0" y="266" font-size="11" text-anchor="middle" font-weight="normal">18</text>
+<line x1="60" y1="250.0" x2="400" y2="250.0" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="254.0" font-size="11" text-anchor="end" font-weight="normal">0</text>
+<line x1="60" y1="225.55555555555554" x2="400" y2="225.55555555555554" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="229.55555555555554" font-size="11" text-anchor="end" font-weight="normal">2000</text>
+<line x1="60" y1="201.11111111111111" x2="400" y2="201.11111111111111" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="205.11111111111111" font-size="11" text-anchor="end" font-weight="normal">4000</text>
+<line x1="60" y1="176.66666666666669" x2="400" y2="176.66666666666669" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="180.66666666666669" font-size="11" text-anchor="end" font-weight="normal">6000</text>
+<line x1="60" y1="152.22222222222223" x2="400" y2="152.22222222222223" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="156.22222222222223" font-size="11" text-anchor="end" font-weight="normal">8000</text>
+<line x1="60" y1="127.77777777777777" x2="400" y2="127.77777777777777" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="131.77777777777777" font-size="11" text-anchor="end" font-weight="normal">10000</text>
+<line x1="60" y1="103.33333333333334" x2="400" y2="103.33333333333334" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="107.33333333333334" font-size="11" text-anchor="end" font-weight="normal">12000</text>
+<line x1="60" y1="78.88888888888889" x2="400" y2="78.88888888888889" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="82.88888888888889" font-size="11" text-anchor="end" font-weight="normal">14000</text>
+<line x1="60" y1="54.44444444444446" x2="400" y2="54.44444444444446" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="58.44444444444446" font-size="11" text-anchor="end" font-weight="normal">16000</text>
+<line x1="60" y1="30.0" x2="400" y2="30.0" stroke="#bbbbbb" stroke-width="0.7" />
+<text x="52" y="34.0" font-size="11" text-anchor="end" font-weight="normal">18000</text>
+<line x1="60" y1="30" x2="60" y2="250" stroke="#000000" stroke-width="1.2" />
+<line x1="60" y1="250" x2="400" y2="250" stroke="#000000" stroke-width="1.2" />
+<text x="230.0" y="284" font-size="12" text-anchor="middle" font-weight="normal">Number of months after January 2015</text>
+<text x="14" y="140.0" font-size="12" text-anchor="middle" font-weight="normal" transform="rotate(-90 14 140.0)">Number of fish</text>
+<path d="M 60.0,154.66666666666666 C 66.3,153.9 85.2,151.6 97.77777777777777,149.77777777777777 C 110.4,147.9 123.0,145.9 135.55555555555554,143.66666666666669 C 148.1,141.4 160.7,139.0 173.33333333333331,136.33333333333331 C 185.9,133.7 198.5,131.2 211.11111111111111,127.77777777777777 C 223.7,124.3 236.3,119.6 248.88888888888889,115.55555555555554 C 261.5,111.5 274.1,108.4 286.66666666666663,103.33333333333334 C 299.3,98.2 311.9,91.1 324.44444444444446,85.0 C 337.0,78.9 349.6,73.4 362.22222222222223,66.66666666666666 C 374.8,59.9 393.7,48.3 400.0,44.66666666666666" fill="none" stroke="#000000" stroke-width="1.8" />
+</svg>

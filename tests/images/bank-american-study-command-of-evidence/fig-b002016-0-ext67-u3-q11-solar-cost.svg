@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="460" viewBox="0 0 680 460" font-family="DejaVu Sans, sans-serif">
+<title>Solar Photovoltaic Cost per Megawatt-Hour (MWh)</title>
+<rect x="0" y="0" width="680" height="460" fill="#ffffff"/>
+<text x="340" y="26" font-size="16" text-anchor="middle" font-weight="bold" fill="#000">Figure 2</text>
+<text x="340" y="46" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">Solar Photovoltaic Cost per Megawatt-Hour (MWh)</text>
+<text x="340" y="64" font-size="12" text-anchor="middle" fill="#000">(Projected beyond 2009. All data in 2009 dollars.)</text>
+<line x1="60" y1="380.0" x2="650" y2="380.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="384.0" font-size="12" text-anchor="end" fill="#000">$10</text>
+<line x1="60" y1="341.25" x2="650" y2="341.25" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="345.25" font-size="12" text-anchor="end" fill="#000">$60</text>
+<line x1="60" y1="302.5" x2="650" y2="302.5" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="306.5" font-size="12" text-anchor="end" fill="#000">$110</text>
+<line x1="60" y1="263.75" x2="650" y2="263.75" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="267.75" font-size="12" text-anchor="end" fill="#000">$160</text>
+<line x1="60" y1="225.0" x2="650" y2="225.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="229.0" font-size="12" text-anchor="end" fill="#000">$210</text>
+<line x1="60" y1="186.25" x2="650" y2="186.25" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="190.25" font-size="12" text-anchor="end" fill="#000">$260</text>
+<line x1="60" y1="147.5" x2="650" y2="147.5" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="151.5" font-size="12" text-anchor="end" fill="#000">$310</text>
+<line x1="60" y1="108.75" x2="650" y2="108.75" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="112.75" font-size="12" text-anchor="end" fill="#000">$360</text>
+<line x1="60" y1="70.0" x2="650" y2="70.0" stroke="#bbb" stroke-width="1"/>
+<text x="52" y="74.0" font-size="12" text-anchor="end" fill="#000">$410</text>
+<line x1="60" y1="70" x2="60" y2="380" stroke="#000" stroke-width="1.5"/>
+<line x1="60" y1="380" x2="650" y2="380" stroke="#000" stroke-width="1.5"/>
+<line x1="60" y1="294.8" x2="650" y2="294.8" stroke="#000" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text x="500" y="264.75" font-size="12" text-anchor="start" fill="#000">2009 US average electricity</text>
+<text x="500" y="280.75" font-size="12" text-anchor="start" fill="#000">cost: $120 / MWh</text>
+<line x1="590" y1="282.8" x2="620" y2="292.8" stroke="#000" stroke-width="1"/>
+<polyline points="60.0,70.0 83.6,71.6 107.2,73.9 130.8,104.9 154.4,178.5 178.0,187.8 201.6,201.8 225.2,213.4 248.8,225.0 272.4,235.8 296.0,246.7 319.6,256.0 343.2,266.9 366.8,275.4 390.4,285.4 414.0,294.8 437.6,302.5 461.2,310.2 484.8,318.0 508.4,324.2 532.0,329.6 555.6,333.5 579.2,337.4 602.8,341.2 626.4,342.8 650.0,345.1" fill="none" stroke="#000" stroke-width="2"/>
+<circle cx="60.0" cy="70.0" r="3" fill="#000"/>
+<circle cx="83.6" cy="71.6" r="3" fill="#000"/>
+<circle cx="107.2" cy="73.9" r="3" fill="#000"/>
+<circle cx="130.8" cy="104.9" r="3" fill="#000"/>
+<circle cx="154.4" cy="178.5" r="3" fill="#000"/>
+<circle cx="178.0" cy="187.8" r="3" fill="#000"/>
+<circle cx="201.6" cy="201.8" r="3" fill="#000"/>
+<circle cx="225.2" cy="213.4" r="3" fill="#000"/>
+<circle cx="248.8" cy="225.0" r="3" fill="#000"/>
+<circle cx="272.4" cy="235.8" r="3" fill="#000"/>
+<circle cx="296.0" cy="246.7" r="3" fill="#000"/>
+<circle cx="319.6" cy="256.0" r="3" fill="#000"/>
+<circle cx="343.2" cy="266.9" r="3" fill="#000"/>
+<circle cx="366.8" cy="275.4" r="3" fill="#000"/>
+<circle cx="390.4" cy="285.4" r="3" fill="#000"/>
+<circle cx="414.0" cy="294.8" r="3" fill="#000"/>
+<circle cx="437.6" cy="302.5" r="3" fill="#000"/>
+<circle cx="461.2" cy="310.2" r="3" fill="#000"/>
+<circle cx="484.8" cy="318.0" r="3" fill="#000"/>
+<circle cx="508.4" cy="324.2" r="3" fill="#000"/>
+<circle cx="532.0" cy="329.6" r="3" fill="#000"/>
+<circle cx="555.6" cy="333.5" r="3" fill="#000"/>
+<circle cx="579.2" cy="337.4" r="3" fill="#000"/>
+<circle cx="602.8" cy="341.2" r="3" fill="#000"/>
+<circle cx="626.4" cy="342.8" r="3" fill="#000"/>
+<circle cx="650.0" cy="345.1" r="3" fill="#000"/>
+<text x="60.0" y="400" font-size="12" text-anchor="middle" fill="#000">2005</text>
+<text x="178.0" y="400" font-size="12" text-anchor="middle" fill="#000">2010</text>
+<text x="296.0" y="400" font-size="12" text-anchor="middle" fill="#000">2015</text>
+<text x="414.0" y="400" font-size="12" text-anchor="middle" fill="#000">2020</text>
+<text x="532.0" y="400" font-size="12" text-anchor="middle" fill="#000">2025</text>
+<text x="650.0" y="400" font-size="12" text-anchor="middle" fill="#000">2030</text>
+</svg>

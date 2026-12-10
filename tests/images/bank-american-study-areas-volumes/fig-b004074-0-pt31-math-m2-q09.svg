@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="300" fill="white"/>
+<line x1="70" y1="60" x2="430" y2="60" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="140" x2="430" y2="140" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="260" x2="430" y2="260" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="60" x2="70" y2="260" stroke="#000" stroke-width="1.5"/>
+<line x1="190" y1="60" x2="190" y2="140" stroke="#000" stroke-width="1.5"/>
+<line x1="330" y1="140" x2="330" y2="260" stroke="#000" stroke-width="1.5"/>
+<line x1="430" y1="60" x2="430" y2="260" stroke="#000" stroke-width="1.5"/>
+<text x="130" y="105" font-size="16" text-anchor="middle" fill="#000">A</text>
+<text x="310" y="105" font-size="16" text-anchor="middle" fill="#000">B</text>
+<text x="200" y="205" font-size="16" text-anchor="middle" fill="#000">C</text>
+<text x="380" y="205" font-size="16" text-anchor="middle" fill="#000">D</text>
+<text x="130" y="48" font-size="14" text-anchor="middle" fill="#000">2</text>
+<text x="310" y="48" font-size="14" text-anchor="middle" fill="#000">4</text>
+<text x="56" y="105" font-size="14" text-anchor="end" fill="#000">2</text>
+<text x="444" y="105" font-size="14" text-anchor="middle" fill="#000">2</text>
+<text x="56" y="205" font-size="14" text-anchor="end" fill="#000">3</text>
+<text x="444" y="205" font-size="14" text-anchor="middle" fill="#000">3</text>
+<text x="200" y="282" font-size="14" text-anchor="middle" fill="#000">4</text>
+<text x="380" y="282" font-size="14" text-anchor="middle" fill="#000">2</text>
+</svg>

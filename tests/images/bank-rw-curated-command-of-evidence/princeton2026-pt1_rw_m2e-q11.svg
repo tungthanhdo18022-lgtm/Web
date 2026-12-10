@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420">
+<text x="260.0" y="26.0" font-size="15" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="black" font-weight="bold">Carrot Growth in Clay and Sandy Soil</text>
+<rect x="168" y="43" width="16" height="12" fill="#d9d9d9" stroke="black"/>
+<text x="189.2" y="54.0" font-size="12" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" fill="black">Bolero</text>
+<rect x="260" y="43" width="16" height="12" fill="#737373" stroke="black"/>
+<text x="281.0" y="54.0" font-size="12" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" fill="black">Nantes</text>
+<line x1="108" y1="342.0" x2="495" y2="342.0" stroke="black" stroke-width="1"/>
+<text x="101.0" y="346.0" font-size="12" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" fill="black">0</text>
+<line x1="108" y1="273.5" x2="495" y2="273.5" stroke="#d0d0d0" stroke-width="1"/>
+<text x="101.0" y="277.5" font-size="12" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" fill="black">2</text>
+<line x1="108" y1="205.0" x2="495" y2="205.0" stroke="#d0d0d0" stroke-width="1"/>
+<text x="101.0" y="209.0" font-size="12" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" fill="black">4</text>
+<line x1="108" y1="136.5" x2="495" y2="136.5" stroke="#d0d0d0" stroke-width="1"/>
+<text x="101.0" y="140.5" font-size="12" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" fill="black">6</text>
+<line x1="108" y1="68.0" x2="495" y2="68.0" stroke="#d0d0d0" stroke-width="1"/>
+<text x="101.0" y="72.0" font-size="12" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" fill="black">8</text>
+<line x1="108" y1="68" x2="108" y2="342" stroke="black"/>
+<text x="28" y="205" font-size="13" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" transform="rotate(-90 28 205)">Carrot length (inches)</text>
+<rect x="167.2" y="273.5" width="36" height="68.5" fill="#d9d9d9" stroke="black"/>
+<rect x="206.2" y="239.2" width="36" height="102.8" fill="#737373" stroke="black"/>
+<text x="204.8" y="360.0" font-size="12" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="black">in clay</text>
+<rect x="360.8" y="136.5" width="36" height="205.5" fill="#d9d9d9" stroke="black"/>
+<rect x="399.8" y="170.8" width="36" height="171.2" fill="#737373" stroke="black"/>
+<text x="398.2" y="360.0" font-size="12" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="black">in sand</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="400" viewBox="0 -20 380 400">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="black"/></marker></defs>
+<line x1="70" y1="8" x2="70" y2="320" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="96" y1="8" x2="96" y2="320" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="122" y1="8" x2="122" y2="320" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="148" y1="8" x2="148" y2="320" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="174" y1="8" x2="174" y2="320" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="200" y1="8" x2="200" y2="320" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="226" y1="8" x2="226" y2="320" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="252" y1="8" x2="252" y2="320" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="8" x2="252" y2="8" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="34" x2="252" y2="34" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="60" x2="252" y2="60" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="86" x2="252" y2="86" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="112" x2="252" y2="112" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="138" x2="252" y2="138" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="164" x2="252" y2="164" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="190" x2="252" y2="190" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="216" x2="252" y2="216" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="242" x2="252" y2="242" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="268" x2="252" y2="268" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="294" x2="252" y2="294" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="320" x2="252" y2="320" stroke="#bbbbbb" stroke-width="0.7"/>
+<line x1="70" y1="320" x2="260" y2="320" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="70" y1="320" x2="70" y2="0" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="60" y="336" font-family="Times New Roman, Times, serif" font-size="13" text-anchor="end" >O</text>
+<text x="270" y="325" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="start" >x</text>
+<text x="66" y="-6" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="middle" >y</text>
+<text x="96" y="338" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" >1</text>
+<text x="122" y="338" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" >2</text>
+<text x="148" y="338" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" >3</text>
+<text x="174" y="338" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" >4</text>
+<text x="200" y="338" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" >5</text>
+<text x="226" y="338" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" >6</text>
+<text x="252" y="338" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" >7</text>
+<text x="60" y="272" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >2</text>
+<text x="60" y="220" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >4</text>
+<text x="60" y="168" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >6</text>
+<text x="60" y="116" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >8</text>
+<text x="60" y="64" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >10</text>
+<text x="60" y="12" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end" >12</text>
+<circle cx="96" cy="307.0" r="5" fill="black"/>
+<circle cx="122" cy="294" r="5" fill="black"/>
+<circle cx="148" cy="268" r="5" fill="black"/>
+<circle cx="174" cy="203.0" r="5" fill="black"/>
+<circle cx="200" cy="177.0" r="5" fill="black"/>
+<circle cx="226" cy="73.0" r="5" fill="black"/>
+<circle cx="252" cy="21.0" r="5" fill="black"/>
+</svg>

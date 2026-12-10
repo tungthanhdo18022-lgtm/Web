@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='260' height='280' viewBox='0 0 260 280'><rect x='0' y='0' width='260' height='280' fill='white'/>
+<polygon points='80,30 80,230 230,230' fill='none' stroke='#111' stroke-width='2'/>
+<path d='M 96,230 L 96,214 L 80,214' fill='none' stroke='#111' stroke-width='1.5'/>
+<text x='76' y='20' font-family='Liberation Serif, Times New Roman, serif' font-size='16' text-anchor='middle' fill='#111' font-style='italic'>P</text>
+<text x='74' y='250' font-family='Liberation Serif, Times New Roman, serif' font-size='16' text-anchor='middle' fill='#111' font-style='italic'>R</text>
+<text x='234' y='250' font-family='Liberation Serif, Times New Roman, serif' font-size='16' text-anchor='middle' fill='#111' font-style='italic'>Q</text>
+<text x='58' y='135.0' font-family='Liberation Serif, Times New Roman, serif' font-size='15' text-anchor='middle' fill='#111' >32</text>
+</svg>

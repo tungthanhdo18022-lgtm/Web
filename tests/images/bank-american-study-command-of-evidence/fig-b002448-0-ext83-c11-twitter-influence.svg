@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" font-family="Liberation Serif, Georgia, serif">
+<title>Modeled Effect of Experimental News Stories on Twitter Posts, by User Influence</title>
+<text x="320" y="24" font-size="15" font-weight="bold" text-anchor="middle">Modeled Effect of Experimental</text>
+<text x="320" y="44" font-size="15" font-weight="bold" text-anchor="middle">News Stories on Twitter Posts,</text>
+<text x="320" y="64" font-size="15" font-weight="bold" text-anchor="middle">by User Influence</text>
+<!-- plot: x 130 (day1) to 550 (day6), 84 px/day; y 90 (100) to 330 (-20), 2 px per % -->
+<g font-size="12" text-anchor="end">
+<text x="124" y="94">100</text>
+<text x="124" y="134">80</text>
+<text x="124" y="174">60</text>
+<text x="124" y="214">40</text>
+<text x="124" y="254">20</text>
+<text x="124" y="294">0</text>
+<text x="124" y="334">-20</text>
+</g>
+<g stroke="#161616" stroke-width="1">
+<line x1="130" y1="90" x2="550" y2="90"/>
+<line x1="130" y1="330" x2="550" y2="330"/>
+<line x1="130" y1="90" x2="130" y2="330"/>
+</g>
+<g stroke="#c8c8c8" stroke-width="0.5">
+<line x1="130" y1="130" x2="550" y2="130"/>
+<line x1="130" y1="170" x2="550" y2="170"/>
+<line x1="130" y1="210" x2="550" y2="210"/>
+<line x1="130" y1="250" x2="550" y2="250"/>
+<line x1="130" y1="290" x2="550" y2="290"/>
+</g>
+<line x1="130" y1="290" x2="550" y2="290" stroke="#161616" stroke-width="0.75" stroke-dasharray="6,4"/>
+<g font-size="12" text-anchor="middle">
+<text x="130" y="352">1</text>
+<text x="214" y="352">2</text>
+<text x="298" y="352">3</text>
+<text x="382" y="352">4</text>
+<text x="466" y="352">5</text>
+<text x="550" y="352">6</text>
+</g>
+<text x="340" y="376" font-size="13" text-anchor="middle">Days following publication</text>
+<text x="340" y="394" font-size="13" text-anchor="middle">of experimental news stories</text>
+<text x="28" y="210" font-size="13" text-anchor="middle" transform="rotate(-90 28 210)">Percent change in number of</text>
+<text x="48" y="210" font-size="13" text-anchor="middle" transform="rotate(-90 48 210)">posts as compared to the average</text>
+<!-- high influence: 56,54,47,43,36,34 -> y 178,182,196,204,218,222 -->
+<polyline points="130,178 214,182 298,196 382,204 466,218 550,222" fill="none" stroke="#161616" stroke-width="1.5"/>
+<g fill="#e8e8e8" stroke="#161616" stroke-width="1.5">
+<rect x="125" y="173" width="10" height="10"/>
+<rect x="209" y="177" width="10" height="10"/>
+<rect x="293" y="191" width="10" height="10"/>
+<rect x="377" y="199" width="10" height="10"/>
+<rect x="461" y="213" width="10" height="10"/>
+<rect x="545" y="217" width="10" height="10"/>
+</g>
+<!-- all users: 67,55,38,27,18,10 -> y 156,180,214,236,254,270 -->
+<polyline points="130,156 214,180 298,214 382,236 466,254 550,270" fill="none" stroke="#161616" stroke-width="1.5"/>
+<g fill="#161616">
+<circle cx="130" cy="156" r="5"/>
+<circle cx="214" cy="180" r="5"/>
+<circle cx="298" cy="214" r="5"/>
+<circle cx="382" cy="236" r="5"/>
+<circle cx="466" cy="254" r="5"/>
+<circle cx="550" cy="270" r="5"/>
+</g>
+<!-- low influence: 80,49,32,16,0,-14 -> y 130,192,226,258,290,318 -->
+<polyline points="130,130 214,192 298,226 382,258 466,290 550,318" fill="none" stroke="#161616" stroke-width="1.5"/>
+<g fill="#e8e8e8" stroke="#161616" stroke-width="1.5">
+<circle cx="130" cy="130" r="5"/>
+<circle cx="214" cy="192" r="5"/>
+<circle cx="298" cy="226" r="5"/>
+<circle cx="382" cy="258" r="5"/>
+<circle cx="466" cy="290" r="5"/>
+<circle cx="550" cy="318" r="5"/>
+</g>
+<!-- legend -->
+<g font-size="13">
+<rect x="360" y="96" width="170" height="66" fill="none" stroke="#161616"/>
+<rect x="372" y="106" width="10" height="10" fill="#e8e8e8" stroke="#161616" stroke-width="1.5"/>
+<text x="388" y="116">high influence</text>
+<circle cx="377" cy="132" r="5" fill="#161616"/>
+<text x="388" y="136">all users</text>
+<circle cx="377" cy="152" r="5" fill="#e8e8e8" stroke="#161616" stroke-width="1.5"/>
+<text x="388" y="156">low influence</text>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "kid": "k2",
+  "jwk": {
+    "alg": "RSA-OAEP-256",
+    "e": "AQAB",
+    "ext": true,
+    "key_ops": [
+      "encrypt"
+    ],
+    "kty": "RSA",
+    "n": "wR5h1GD9ISbva2aqx-IsCfcSCNuczZz7AF9RzwE55usSuGtuT0tEaw2iBpU33McnrPiBNr_stXgd29N7XL7Sys7sLEKiynwHHF4fJXxfcSAX7VdCwELFdSAZac79lUn43ZAhzVI6V_LiJoMIfuQiqfjL1CYhPJDdlJKQxfP6-iBSmqb0IPmlihEHa_yHvklj9uvQFidYAVETfRipEDclS-qggGvu1rwNAuUXisLS8pKGyCp2W_TbDmZqglFOG9wICQPl1HZhpRAg3LQ3B4AOfWliB-vJaAvV6w-WIQi1Nct4je_dTCEKwhAU3KN3CBwFijK1Jj7G_j1h-dR9ddJ4cw",
+    "kid": "k2"
+  }
+}

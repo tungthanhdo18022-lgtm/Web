@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="452" viewBox="0 0 470 452">
+<rect x="0" y="0" width="470" height="452" fill="#fff"/>
+<text x="235" y="20" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">Prices of Nuts Sold by Growers</text>
+<text x="235" y="38" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">in the United States,</text>
+<text x="235" y="56" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">2016/17 to 2019/20 Seasons</text>
+<line x1="75" y1="320.0" x2="445" y2="320.0" stroke="#bbb" stroke-width="0.7"/>
+<text x="67" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">0</text>
+<line x1="75" y1="236.7" x2="445" y2="236.7" stroke="#bbb" stroke-width="0.7"/>
+<text x="67" y="240.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">1</text>
+<line x1="75" y1="153.3" x2="445" y2="153.3" stroke="#bbb" stroke-width="0.7"/>
+<text x="67" y="157.3" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">2</text>
+<line x1="75" y1="70.0" x2="445" y2="70.0" stroke="#bbb" stroke-width="0.7"/>
+<text x="67" y="74.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">3</text>
+<line x1="110.0" y1="70" x2="110.0" y2="320" stroke="#bbb" stroke-width="0.7"/>
+<line x1="215.0" y1="70" x2="215.0" y2="320" stroke="#bbb" stroke-width="0.7"/>
+<line x1="320.0" y1="70" x2="320.0" y2="320" stroke="#bbb" stroke-width="0.7"/>
+<line x1="425.0" y1="70" x2="425.0" y2="320" stroke="#bbb" stroke-width="0.7"/>
+<line x1="75" y1="320" x2="445" y2="320" stroke="#000" stroke-width="1.4"/>
+<line x1="75" y1="70" x2="75" y2="320" stroke="#000" stroke-width="1.4"/>
+<text x="22" y="195" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" transform="rotate(-90 22 195)">Price per pound (dollars)</text>
+<text x="110.0" y="342" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" transform="rotate(-45 110.0 342)">2016/17</text>
+<text x="215.0" y="342" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" transform="rotate(-45 215.0 342)">2017/18</text>
+<text x="320.0" y="342" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" transform="rotate(-45 320.0 342)">2018/19</text>
+<text x="425.0" y="342" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" transform="rotate(-45 425.0 342)">2019/20</text>
+<text x="260" y="378" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">Season</text>
+<polyline points="110.0,203.3 215.0,220.0 320.0,245.0 425.0,236.7" fill="none" stroke="#000" stroke-width="1.8" />
+<polygon points="110,198.33333333333334 105,207.33333333333334 115,207.33333333333334" fill="#000"/>
+<polygon points="215,215.0 210,224.0 220,224.0" fill="#000"/>
+<polygon points="320,240.0 315,249.0 325,249.0" fill="#000"/>
+<polygon points="425,231.66666666666669 420,240.66666666666669 430,240.66666666666669" fill="#000"/>
+<polyline points="110.0,178.3 215.0,178.3 320.0,103.3 425.0,86.7" fill="none" stroke="#888" stroke-width="1.8" stroke-dasharray="7,4"/>
+<rect x="106" y="174.33333333333334" width="8" height="8" fill="#888" stroke="#888"/>
+<rect x="211" y="174.33333333333334" width="8" height="8" fill="#888" stroke="#888"/>
+<rect x="316" y="99.33333333333331" width="8" height="8" fill="#888" stroke="#888"/>
+<rect x="421" y="82.66666666666669" width="8" height="8" fill="#888" stroke="#888"/>
+<polyline points="110.0,236.7 215.0,228.3 320.0,215.8 425.0,215.8" fill="none" stroke="#000" stroke-width="1.8" stroke-dasharray="2,3"/>
+<circle cx="110" cy="236.66666666666669" r="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="215" cy="228.33333333333331" r="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="320" cy="215.83333333333331" r="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="425" cy="215.83333333333331" r="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<polyline points="110.0,103.3 215.0,128.3 320.0,174.2 425.0,165.8" fill="none" stroke="#888" stroke-width="1.8" />
+<polygon points="110,97.33333333333331 111.8,101.53333333333332 116,101.53333333333332 112.9,104.53333333333332 113.7,108.73333333333332 110,105.93333333333331 106.3,108.73333333333332 107.1,104.53333333333332 104,101.53333333333332 108.2,101.53333333333332" fill="#888"/>
+<polygon points="215,122.33333333333334 216.8,126.53333333333335 221,126.53333333333335 217.9,129.53333333333333 218.7,133.73333333333335 215,130.93333333333334 211.3,133.73333333333335 212.1,129.53333333333333 209,126.53333333333335 213.2,126.53333333333335" fill="#888"/>
+<polygon points="320,168.16666666666666 321.8,172.36666666666665 326,172.36666666666665 322.9,175.36666666666665 323.7,179.56666666666666 320,176.76666666666665 316.3,179.56666666666666 317.1,175.36666666666665 314,172.36666666666665 318.2,172.36666666666665" fill="#888"/>
+<polygon points="425,159.83333333333331 426.8,164.0333333333333 431,164.0333333333333 427.9,167.0333333333333 428.7,171.23333333333332 425,168.4333333333333 421.3,171.23333333333332 422.1,167.0333333333333 419,164.0333333333333 423.2,164.0333333333333" fill="#888"/>
+<rect x="185" y="380" width="120" height="52" fill="none" stroke="#000" stroke-width="1"/>
+<line x1="193" y1="387" x2="213" y2="387" stroke="#000" stroke-width="1.8" />
+<polygon points="203,383 199,390 207,390" fill="#000"/>
+<text x="219" y="391" font-family="Arial, Helvetica, sans-serif" font-size="12">hazelnuts</text>
+<line x1="193" y1="398" x2="213" y2="398" stroke="#888" stroke-width="1.8" stroke-dasharray="5,3"/>
+<rect x="199.5" y="394.5" width="7" height="7" fill="#888"/>
+<text x="219" y="402" font-family="Arial, Helvetica, sans-serif" font-size="12">pistachios</text>
+<line x1="193" y1="409" x2="213" y2="409" stroke="#000" stroke-width="1.8" stroke-dasharray="2,2"/>
+<circle cx="203" cy="409" r="3.5" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="219" y="413" font-family="Arial, Helvetica, sans-serif" font-size="12">macadamias</text>
+<line x1="193" y1="420" x2="213" y2="420" stroke="#888" stroke-width="1.8" />
+<polygon points="203,415 204.5,418.5 208,418.5 205.4,421 206,424.5 203,422.2 200,424.5 200.6,421 198,418.5 201.5,418.5" fill="#888"/>
+<text x="219" y="424" font-family="Arial, Helvetica, sans-serif" font-size="12">pecans</text>
+</svg>

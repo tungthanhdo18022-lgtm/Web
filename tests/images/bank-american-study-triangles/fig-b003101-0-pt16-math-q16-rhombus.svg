@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" font-family="Liberation Serif, Georgia, serif" font-size="13">
+<polygon points="60,210 110,60 259,60 209,210" fill="none" stroke="#161616" stroke-width="2"/>
+<line x1="110" y1="60" x2="209" y2="210" stroke="#161616" stroke-width="2"/>
+<line x1="60" y1="210" x2="160" y2="135" stroke="#161616" stroke-width="2"/>
+<text x="38" y="216">A</text><text x="102" y="48">B</text>
+<text x="267" y="48">C</text><text x="205" y="234">D</text>
+<text x="168" y="139">E</text>
+<text x="152" y="82">70°</text>
+<text x="210.0" y="300" text-anchor="middle">Note: Figure not drawn to scale.</text>
+</svg>

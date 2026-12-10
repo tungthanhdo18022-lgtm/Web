@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" font-family="Liberation Serif, Georgia, serif" font-size="23.7">
+<text x="90" y="100" text-anchor="end">Data Set X</text>
+<line x1="100" y1="90" x2="520" y2="90" stroke="#161616" stroke-width="1.5"/>
+<line x1="110.0" y1="84" x2="110.0" y2="96" stroke="#161616" stroke-width="1.5"/>
+<text x="110.0" y="116" text-anchor="middle">1</text>
+<line x1="176.66666666666666" y1="84" x2="176.66666666666666" y2="96" stroke="#161616" stroke-width="1.5"/>
+<text x="176.66666666666666" y="116" text-anchor="middle">2</text>
+<line x1="243.33333333333331" y1="84" x2="243.33333333333331" y2="96" stroke="#161616" stroke-width="1.5"/>
+<text x="243.33333333333331" y="116" text-anchor="middle">3</text>
+<line x1="310.0" y1="84" x2="310.0" y2="96" stroke="#161616" stroke-width="1.5"/>
+<text x="310.0" y="116" text-anchor="middle">4</text>
+<line x1="376.66666666666663" y1="84" x2="376.66666666666663" y2="96" stroke="#161616" stroke-width="1.5"/>
+<text x="376.66666666666663" y="116" text-anchor="middle">5</text>
+<line x1="443.33333333333337" y1="84" x2="443.33333333333337" y2="96" stroke="#161616" stroke-width="1.5"/>
+<text x="443.33333333333337" y="116" text-anchor="middle">6</text>
+<line x1="510.0" y1="84" x2="510.0" y2="96" stroke="#161616" stroke-width="1.5"/>
+<text x="510.0" y="116" text-anchor="middle">7</text>
+<circle cx="110.0" cy="74" r="7" fill="#161616"/>
+<circle cx="176.66666666666666" cy="74" r="7" fill="#161616"/>
+<circle cx="176.66666666666666" cy="58" r="7" fill="#161616"/>
+<circle cx="176.66666666666666" cy="42" r="7" fill="#161616"/>
+<circle cx="243.33333333333331" cy="74" r="7" fill="#161616"/>
+<circle cx="243.33333333333331" cy="58" r="7" fill="#161616"/>
+<circle cx="243.33333333333331" cy="42" r="7" fill="#161616"/>
+<circle cx="243.33333333333331" cy="26" r="7" fill="#161616"/>
+<circle cx="310.0" cy="74" r="7" fill="#161616"/>
+<circle cx="510.0" cy="74" r="7" fill="#161616"/>
+<text x="90" y="230" text-anchor="end">Data Set Y</text>
+<line x1="100" y1="220" x2="520" y2="220" stroke="#161616" stroke-width="1.5"/>
+<line x1="110.0" y1="214" x2="110.0" y2="226" stroke="#161616" stroke-width="1.5"/>
+<text x="110.0" y="246" text-anchor="middle">1</text>
+<line x1="176.66666666666666" y1="214" x2="176.66666666666666" y2="226" stroke="#161616" stroke-width="1.5"/>
+<text x="176.66666666666666" y="246" text-anchor="middle">2</text>
+<line x1="243.33333333333331" y1="214" x2="243.33333333333331" y2="226" stroke="#161616" stroke-width="1.5"/>
+<text x="243.33333333333331" y="246" text-anchor="middle">3</text>
+<line x1="310.0" y1="214" x2="310.0" y2="226" stroke="#161616" stroke-width="1.5"/>
+<text x="310.0" y="246" text-anchor="middle">4</text>
+<line x1="376.66666666666663" y1="214" x2="376.66666666666663" y2="226" stroke="#161616" stroke-width="1.5"/>
+<text x="376.66666666666663" y="246" text-anchor="middle">5</text>
+<line x1="443.33333333333337" y1="214" x2="443.33333333333337" y2="226" stroke="#161616" stroke-width="1.5"/>
+<text x="443.33333333333337" y="246" text-anchor="middle">6</text>
+<line x1="510.0" y1="214" x2="510.0" y2="226" stroke="#161616" stroke-width="1.5"/>
+<text x="510.0" y="246" text-anchor="middle">7</text>
+<circle cx="110.0" cy="204" r="7" fill="#161616"/>
+<circle cx="176.66666666666666" cy="204" r="7" fill="#161616"/>
+<circle cx="176.66666666666666" cy="188" r="7" fill="#161616"/>
+<circle cx="176.66666666666666" cy="172" r="7" fill="#161616"/>
+<circle cx="243.33333333333331" cy="204" r="7" fill="#161616"/>
+<circle cx="243.33333333333331" cy="188" r="7" fill="#161616"/>
+<circle cx="243.33333333333331" cy="172" r="7" fill="#161616"/>
+<circle cx="243.33333333333331" cy="156" r="7" fill="#161616"/>
+<circle cx="310.0" cy="204" r="7" fill="#161616"/>
+</svg>

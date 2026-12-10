@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="326" height="192" viewBox="0 0 326 192">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<path d="M20 163 L283 20 L283 163 L20 163" stroke="#000" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="147" y1="94" x2="184" y2="163" stroke="#000" stroke-width="2"/>
+<path d="M271 151 L283 151 L283 163 L271 163 Z" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M147 94 L155.8 89.2 L160.6 98 L151.8 102.8 Z" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="8" y="170" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">A</text>
+<text x="132" y="88" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">B</text>
+<text x="290" y="18" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">C</text>
+<text x="292" y="178" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">D</text>
+<text x="180" y="180" font-family="Liberation Serif, serif" font-size="14" text-anchor="middle" fill="#000">E</text>
+</svg>

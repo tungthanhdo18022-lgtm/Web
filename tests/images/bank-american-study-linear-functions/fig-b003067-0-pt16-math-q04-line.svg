@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="430" viewBox="0 0 430 430" font-family="Liberation Serif, Georgia, serif" font-size="13">
+<line x1="70" y1="45" x2="70" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="365" x2="390" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="102" y1="45" x2="102" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="333" x2="390" y2="333" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="134" y1="45" x2="134" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="301" x2="390" y2="301" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="166" y1="45" x2="166" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="269" x2="390" y2="269" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="198" y1="45" x2="198" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="237" x2="390" y2="237" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="230" y1="45" x2="230" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="205" x2="390" y2="205" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="262" y1="45" x2="262" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="173" x2="390" y2="173" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="294" y1="45" x2="294" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="141" x2="390" y2="141" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="326" y1="45" x2="326" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="109" x2="390" y2="109" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="358" y1="45" x2="358" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="77" x2="390" y2="77" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="390" y1="45" x2="390" y2="365" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="70" y1="45" x2="390" y2="45" stroke="#c8c8c8" stroke-width="0.7"/>
+<line x1="58" y1="205" x2="390" y2="205" stroke="#161616" stroke-width="1.8"/><polygon points="404,205 393,200 393,210" fill="#161616"/>
+<line x1="230" y1="365" x2="230" y2="33" stroke="#161616" stroke-width="1.8"/><polygon points="230,19 225,30 235,30" fill="#161616"/>
+<text x="410" y="210">x</text><text x="238" y="15">y</text>
+<text x="66" y="227">−5</text><text x="386" y="227">5</text>
+<text x="206" y="50">5</text><text x="202" y="370">−5</text>
+<text x="238" y="225">O</text>
+<line x1="166" y1="365" x2="272.66666666666663" y2="45" stroke="#161616" stroke-width="2.2"/>
+</svg>

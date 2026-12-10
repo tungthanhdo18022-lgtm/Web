@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="768" viewBox="0 0 780 768" font-family="DejaVu Serif, Liberation Serif, serif">
+<rect x="0" y="0" width="780" height="768" fill="white"/>
+<rect x="0" y="0" width="230" height="64" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="37.0" font-size="13px" font-weight="bold" text-anchor="middle" fill="black">Year/Film</text>
+<rect x="230" y="0" width="110" height="64" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="285.0" y="29.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Best</text>
+<text x="285.0" y="45.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Picture</text>
+<rect x="340" y="0" width="110" height="64" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="395.0" y="29.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Best</text>
+<text x="395.0" y="45.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Director</text>
+<rect x="450" y="0" width="110" height="64" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="505.0" y="21.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Best Pro-</text>
+<text x="505.0" y="37.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">duction</text>
+<text x="505.0" y="53.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Design</text>
+<rect x="560" y="0" width="110" height="64" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="615.0" y="29.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Best</text>
+<text x="615.0" y="45.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Actor</text>
+<rect x="670" y="0" width="110" height="64" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="725.0" y="29.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Best</text>
+<text x="725.0" y="45.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">Actress</text>
+<rect x="0" y="64" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="83.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1960</text>
+<text x="115.0" y="99.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">The Apartment</text>
+<rect x="230" y="64" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="64" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="64" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="64" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="64" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="108" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="127.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1961</text>
+<text x="115.0" y="143.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">West Side Story</text>
+<rect x="230" y="108" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="108" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="108" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="108" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="108" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="152" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="171.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1962</text>
+<text x="115.0" y="187.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">Lawrence of Arabia</text>
+<rect x="230" y="152" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="152" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="152" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="152" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="152" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="196" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="215.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1963</text>
+<text x="115.0" y="231.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">Tom Jones</text>
+<rect x="230" y="196" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="196" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="196" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="196" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="196" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="240" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="259.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1964</text>
+<text x="115.0" y="275.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">My Fair Lady</text>
+<rect x="230" y="240" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="240" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="240" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="240" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="240" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="284" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="303.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1965</text>
+<text x="115.0" y="319.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">The Sound of Music</text>
+<rect x="230" y="284" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="284" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="284" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="284" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="284" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="328" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="347.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1966</text>
+<text x="115.0" y="363.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">A Man For All Seasons</text>
+<rect x="230" y="328" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="328" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="328" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="328" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="328" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="372" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="391.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1967</text>
+<text x="115.0" y="407.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">In the Heat of the Night</text>
+<rect x="230" y="372" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="372" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="372" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="372" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="372" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="416" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="435.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1968</text>
+<text x="115.0" y="451.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">Oliver!</text>
+<rect x="230" y="416" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="416" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="416" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="416" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="416" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="460" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="479.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1969</text>
+<text x="115.0" y="495.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">Midnight Cowboy</text>
+<rect x="230" y="460" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="460" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="460" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="460" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="460" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="504" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="523.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1970</text>
+<text x="115.0" y="539.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">Patton</text>
+<rect x="230" y="504" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="504" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="504" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="504" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="504" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="548" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="567.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1971</text>
+<text x="115.0" y="583.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">The French Connection</text>
+<rect x="230" y="548" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="548" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="548" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="548" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="548" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="592" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="611.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1972</text>
+<text x="115.0" y="627.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">The Godfather</text>
+<rect x="230" y="592" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="592" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="592" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="592" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="592" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="636" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="655.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1973</text>
+<text x="115.0" y="671.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">The Sting</text>
+<rect x="230" y="636" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="636" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="636" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="636" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="636" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="680" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="699.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1974</text>
+<text x="115.0" y="715.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">The Godfather Part II</text>
+<rect x="230" y="680" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="680" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="680" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="680" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="680" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="0" y="724" width="230" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="115.0" y="735.0" font-size="12px" font-weight="bold" text-anchor="middle" fill="black">1975</text>
+<text x="115.0" y="751.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">One Flew Over the</text>
+<text x="115.0" y="767.0" font-size="12px" font-weight="normal" text-anchor="middle" fill="black">Cuckoo's Nest</text>
+<rect x="230" y="724" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="340" y="724" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="450" y="724" width="110" height="44" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="560" y="724" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+<rect x="670" y="724" width="110" height="44" fill="#c9c9c9" stroke="black" stroke-width="1.5"/>
+</svg>

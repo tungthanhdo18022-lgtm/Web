@@ -1,0 +1,49 @@
+<svg width="460.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460.0 377.0" font-family="Noto Serif, Source Serif 4, Georgia, Times New Roman, serif"><rect x="0" y="0" width="460.0" height="370.2" fill="white"/>
+<text x="245.7" y="20" text-anchor="middle" font-size="16">Proportion of the Three Most Commonly</text>
+<text x="245.7" y="40" text-anchor="middle" font-size="16">Exhibited Mobility Patterns, in the US</text>
+<text x="245.7" y="60" text-anchor="middle" font-size="16">and Cote d&#8217;Ivoire</text>
+<rect x="52.3" y="77.5" width="386.8" height="209.1" fill="#dcdcdc"/>
+<g stroke="#999" stroke-width="0.5">
+<line x1="52.3" y1="244.8" x2="439.1" y2="244.8"/><line x1="52.3" y1="203.0" x2="439.1" y2="203.0"/><line x1="52.3" y1="161.1" x2="439.1" y2="161.1"/><line x1="52.3" y1="119.3" x2="439.1" y2="119.3"/>
+</g>
+<g stroke="#666" stroke-width="0.7">
+<line x1="52.3" y1="286.6" x2="439.1" y2="286.6"/><line x1="52.3" y1="286.6" x2="52.3" y2="77.5"/>
+</g>
+<g font-size="14" fill="#333" text-anchor="end">
+<text x="48.1" y="288.7">0</text><text x="48.1" y="246.9">0.2</text><text x="48.1" y="205.0">0.4</text><text x="48.1" y="163.2">0.6</text><text x="48.1" y="121.4">0.8</text><text x="48.1" y="79.6">1</text>
+</g>
+<g>
+<rect x="57" y="127.7" width="15.7" height="158.9" fill="#8a8a8a" stroke="#333" stroke-width="0.6"/>
+<rect x="76.8" y="148.6" width="15.7" height="138" fill="#555555" stroke="#333" stroke-width="0.6"/>
+<rect x="96.7" y="190.4" width="15.7" height="96.2" fill="#1a1a1a" stroke="#f2f2f2" stroke-width="0.6"/>
+<rect x="121.3" y="261.5" width="15.7" height="25.1" fill="#8a8a8a" stroke="#333" stroke-width="0.6"/>
+<rect x="141.1" y="249.0" width="15.7" height="37.6" fill="#555555" stroke="#333" stroke-width="0.6"/>
+<rect x="161" y="251.0" width="15.7" height="35.5" fill="#1a1a1a" stroke="#f2f2f2" stroke-width="0.6"/>
+<rect x="185.6" y="282.4" width="15.7" height="4.2" fill="#8a8a8a" stroke="#333" stroke-width="0.6"/>
+<rect x="205.4" y="278.2" width="15.7" height="8.4" fill="#555555" stroke="#333" stroke-width="0.6"/>
+<rect x="225.3" y="268.8" width="15.7" height="17.8" fill="#1a1a1a" stroke="#f2f2f2" stroke-width="0.6"/>
+<rect x="250.4" y="121.4" width="15.7" height="165.2" fill="#8a8a8a" stroke="#333" stroke-width="0.6"/>
+<rect x="270.2" y="108.9" width="15.7" height="177.7" fill="#555555" stroke="#333" stroke-width="0.6"/>
+<rect x="290.1" y="216.5" width="15.7" height="70" fill="#1a1a1a" stroke="#f2f2f2" stroke-width="0.6"/>
+<rect x="314.7" y="261.5" width="15.7" height="25.1" fill="#8a8a8a" stroke="#333" stroke-width="0.6"/>
+<rect x="334.5" y="276.1" width="15.7" height="10.5" fill="#555555" stroke="#333" stroke-width="0.6"/>
+<rect x="354.4" y="243.7" width="15.7" height="42.9" fill="#1a1a1a" stroke="#f2f2f2" stroke-width="0.6"/>
+<rect x="379" y="283.5" width="15.7" height="3.1" fill="#8a8a8a" stroke="#333" stroke-width="0.6"/>
+<rect x="398.8" y="285.5" width="15.7" height="1" fill="#555555" stroke="#333" stroke-width="0.6"/>
+<rect x="418.7" y="263.6" width="15.7" height="23" fill="#1a1a1a" stroke="#f2f2f2" stroke-width="0.6"/>
+</g>
+<g font-size="15" fill="#333" text-anchor="middle">
+<text x="84.7" y="300.2">US 2</text><text x="149" y="300.2">US 3</text><text x="213.3" y="300.2">US 4</text><text x="278.1" y="300.2">CI 2</text><text x="342.4" y="300.2">CI 3</text><text x="406.7" y="300.2">CI 4</text>
+</g>
+<text x="245.7" y="315.9" text-anchor="middle" font-size="15">Mobility pattern by country</text>
+<text x="17.8" y="182.0" text-anchor="middle" font-size="15" transform="rotate(-90 17.8 182.0)">Proportion</text>
+<g font-size="14" fill="#333">
+<rect x="52.3" y="324.2" width="184" height="46.0" fill="none" stroke="#666" stroke-width="0.6"/>
+<rect x="60.6" y="329.5" width="8.4" height="7.3" fill="#8a8a8a" stroke="#333" stroke-width="0.6"/>
+<text x="73.2" y="335.7">measured</text>
+<rect x="60.6" y="341.0" width="8.4" height="7.3" fill="#555555" stroke="#333" stroke-width="0.6"/>
+<text x="73.2" y="347.2">model: emphasis density</text>
+<rect x="60.6" y="359.1" width="8.4" height="7.3" fill="#1a1a1a" stroke="#333" stroke-width="0.6"/>
+<text x="73.2" y="365.3">model: emphasis preferences</text>
+</g>
+</svg>

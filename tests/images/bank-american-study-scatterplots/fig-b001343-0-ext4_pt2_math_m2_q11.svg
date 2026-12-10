@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="440" viewBox="0 0 460 440">
+  <!-- grid: x -2..12, y -2..17; origin (80,380), 28 px per unit in x, 20 px per unit in y -->
+  <g stroke="#dddddd" stroke-width="1">
+    <line x1="24" y1="40" x2="436" y2="40"/><line x1="24" y1="80" x2="436" y2="80"/><line x1="24" y1="120" x2="436" y2="120"/><line x1="24" y1="160" x2="436" y2="160"/><line x1="24" y1="200" x2="436" y2="200"/><line x1="24" y1="240" x2="436" y2="240"/><line x1="24" y1="280" x2="436" y2="280"/><line x1="24" y1="320" x2="436" y2="320"/><line x1="24" y1="360" x2="436" y2="360"/><line x1="24" y1="400" x2="436" y2="400"/>
+    <line x1="24" y1="20" x2="24" y2="420"/><line x1="52" y1="20" x2="52" y2="420"/><line x1="80" y1="20" x2="80" y2="420"/><line x1="108" y1="20" x2="108" y2="420"/><line x1="136" y1="20" x2="136" y2="420"/><line x1="164" y1="20" x2="164" y2="420"/><line x1="192" y1="20" x2="192" y2="420"/><line x1="220" y1="20" x2="220" y2="420"/><line x1="248" y1="20" x2="248" y2="420"/><line x1="276" y1="20" x2="276" y2="420"/><line x1="304" y1="20" x2="304" y2="420"/><line x1="332" y1="20" x2="332" y2="420"/><line x1="360" y1="20" x2="360" y2="420"/><line x1="388" y1="20" x2="388" y2="420"/><line x1="416" y1="20" x2="416" y2="420"/>
+  </g>
+  <g stroke="black" stroke-width="1.5">
+    <line x1="80" y1="0" x2="80" y2="440"/><line x1="0" y1="380" x2="440" y2="380"/>
+    <polygon points="80,0 74,12 86,12" fill="black" stroke="none"/>
+    <polygon points="80,440 74,428 86,428" fill="black" stroke="none"/>
+    <polygon points="0,380 12,374 12,386" fill="black" stroke="none"/>
+    <polygon points="440,380 428,374 428,386" fill="black" stroke="none"/>
+  </g>
+  <g font-family="serif" font-size="14">
+    <text x="86" y="284">5</text><text x="86" y="184">10</text><text x="86" y="84">15</text>
+    <text x="216" y="402">5</text><text x="356" y="402">10</text>
+    <text x="86" y="16">y</text><text x="444" y="374">x</text>
+  </g>
+  <!-- line of best fit from (-2.5,0.5) to (12,14.5) -->
+  <line x1="10" y1="370" x2="416" y2="90" stroke="black" stroke-width="2"/>
+  <polygon points="416,90 402,96 408,110" fill="black"/>
+  <polygon points="10,370 24,364 18,350" fill="black"/>
+  <!-- 9 data points (approx) -->
+  <g fill="black">
+    <circle cx="38" cy="344" r="4"/><circle cx="94" cy="256" r="4"/><circle cx="108" cy="312" r="4"/><circle cx="122" cy="318" r="4"/><circle cx="164" cy="230" r="4"/><circle cx="192" cy="136" r="4"/><circle cx="248" cy="56" r="4"/><circle cx="346" cy="332" r="4"/><circle cx="360" cy="80" r="4"/>
+  </g>
+</svg>

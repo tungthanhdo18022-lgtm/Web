@@ -1,0 +1,181 @@
+#!/usr/bin/env node
+// Premium on several devices: the REAL assets/js/premium.js (client) talking to the REAL backend/code.gs
+// (simulator) and a fake Firestore profile per student. Checks Premium on a second device, the 2-device
+// limit (also at server level) and freeing a slot.
+//   node scripts/test-devices.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import crypto from 'node:crypto';
+import { webcrypto } from 'node:crypto';
+import { ROOT } from '../tools/premium/lib.mjs';
+import { createSim } from '../tools/premium/sim.mjs';
+
+let pass = 0, fail = 0;
+function ok(c, m) { if (c) pass++; else { fail++; console.error('  ✗ ' + m); } }
+const settle = async () => { for (let i = 0; i < 40; i++) await new Promise((r) => setTimeout(r, 25)); };   // the simulator does real RSA in BigInt: give it time
+
+const kp = crypto.generateKeyPairSync('rsa', { modulusLength: 2048, publicExponent: 65537 });
+const sim = createSim({ privateJwk: kp.privateKey.export({ format: 'jwk' }) });
+const profiles = new Map();      // 'u1' -> users/u1 document (fake Firestore, shared by all devices)
+const fakeDb = {
+  collection: () => ({ doc: (uid) => ({
+    get: async () => ({ exists: profiles.has(uid), data: () => profiles.get(uid) }),
+    set: async (data, opts) => { profiles.set(uid, opts && opts.merge ? { ...(profiles.get(uid) || {}), ...data } : data); }
+  }) })
+};
+
+function makeDevice(name, uaString) {
+  const store = new Map(), idb = new Map(), toasts = [], modals = [];
+  const win = {
+    console: { log() {}, warn() {}, error: console.error },
+    localStorage: { getItem: (k) => (store.has(k) ? store.get(k) : null), setItem: (k, v) => store.set(k, String(v)), removeItem: (k) => store.delete(k), key: (i) => [...store.keys()][i] || null, get length() { return store.size; } },
+    document: { visibilityState: 'visible', addEventListener() {}, body: { contains: () => true } },
+    navigator: { userAgent: uaString },
+    crypto: webcrypto, TextEncoder, TextDecoder, Uint8Array, Promise, JSON, Date, Math, Object, Array, String, Number, Error,
+    setTimeout, clearTimeout, setInterval, clearInterval, atob: (s) => Buffer.from(s, 'base64').toString('binary'), btoa: (s) => Buffer.from(s, 'binary').toString('base64'),
+    addEventListener() {}, location: { hostname: 'node', hash: '' }
+  };
+  win.window = win;
+  const ctx = vm.createContext(win);
+  vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js/config.js'), 'utf8'), ctx);
+  win.APP_CONFIG.premium.api = 'http://sim/exec';
+  vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js/util.js'), 'utf8'), ctx);
+  win.U.idbGet = async (k) => idb.get(k);
+  win.U.idbSet = async (k, v) => { idb.set(k, v); };
+  win.U.toast = (m, kind) => toasts.push([m, kind]);
+  win.U.modal = (o) => { modals.push(o); return Promise.resolve(null); };
+  win.fetch = async (url, init) => { const out = sim.post(JSON.parse(init.body)); return { text: async () => JSON.stringify(out) }; };
+  let user = null; const authL = [];
+  win.Auth = { user: () => user, signedIn: () => !!user, onChange: (f) => authL.push(f), db: () => (user ? fakeDb : null), openDialog: () => Promise.resolve(false) };
+  win.SATLibrary = { all: () => [], relock() {}, unlock() {}, loadFile: async () => {} };
+  vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js/premium.js'), 'utf8'), ctx);
+  const P = win.Premium;
+  return {
+    name, P, store, toasts, modals, U: win.U,
+    async signIn(uid) { user = { uid, email: uid + '@x.com' }; authL.forEach((f) => f(user)); await settle(); },
+    async signOut() { user = null; authL.forEach((f) => f(null)); await settle(); },
+    async boot() { await P.init(); await settle(); },
+    lic: () => win.U.lsGet('tunn.license', null),
+    async dk() { return (await P.device()).spki; }
+  };
+}
+
+const UA_WIN = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
+const UA_IPHONE = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1';
+const UA_MAC = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
+
+console.log('Premium: second device unlocks by itself');
+const A = makeDevice('A', UA_WIN), B = makeDevice('B', UA_IPHONE), C = makeDevice('C', UA_MAC);
+const codeA = sim.createCode(1);                      // a code the owner gave to / sold to u1
+await A.boot(); await B.boot(); await C.boot();
+await A.signIn('u1');
+ok(!A.P.active() && !profiles.get('u1'), 'nothing yet: u1 has not used a code');
+await A.P.activate(codeA);                           // the student types the code (or pays) ONCE
+ok(A.P.active() && A.lic().code === codeA, 'device A: code activated');
+await settle();
+ok(profiles.get('u1') && profiles.get('u1').premium.code === codeA, 'the code is saved in u1\'s own profile');
+await B.signIn('u1');
+ok(B.P.active() && B.lic().code === codeA, 'device B signs in with the same account: Premium is on, no code typed');
+ok(B.toasts.some((t) => /active on this device/i.test(t[0])), 'and is told');
+await C.signIn('u1');
+ok(!C.P.active(), 'a third device does NOT get Premium');
+ok(C.modals.length === 1 && /2 devices/.test(C.modals[0].title), 'it is shown the "Premium is on 2 devices" window');
+const row = sim.sheets.Codes.find((r) => r[0] === codeA);
+ok(row[5].split(',').length === 2 && /Chrome on Windows/.test(row[5]) && /Safari on iOS/.test(row[5]), 'the sheet lists exactly 2 devices with readable names: ' + row[5]);
+ok((await C.P.restore({ manual: true })).reason === 'device_limit' && !C.P.active(), 'asking again changes nothing');
+const act = await C.P.api('activate', { code: codeA, account: 'u1', email: 'u1@x.com', deviceKey: await C.dk() }).catch((e) => e);
+ok(act.code === 'device_limit', 'typing the code on a third device is refused by the server too');
+
+console.log('Premium: licenses activated before this feature');
+const L1 = makeDevice('L1', UA_WIN); await L1.boot();
+const codeOld = sim.createCode(1);
+await L1.signIn('u9');
+await L1.P.activate(codeOld); profiles.delete('u9');          // as if the code had been activated by the old version
+await L1.P.init(); await settle();
+ok(profiles.get('u9') && profiles.get('u9').premium.code === codeOld, 'the next time the site opens, the existing license is saved to the profile');
+
+console.log('Premium: another account cannot take the code');
+const D = makeDevice('D', UA_WIN); await D.boot(); await D.signIn('u2');
+ok(!D.P.active() && D.modals.length === 0, 'another account gets nothing (and no device window)');
+profiles.set('u2', { premium: { code: codeA } });              // even a copied code is bound to u1 in the sheet
+const rd = await D.P.restore({ manual: true });
+ok(!D.P.active() && rd.reason === 'other_account', 'a code bound to u1 is refused for u2');
+
+console.log('Premium: freeing a slot');
+const dkC = await C.dk();
+const devs = await C.P.api('devices', { deviceKey: dkC, code: codeA, account: 'u1' });
+ok(devs.devices.length === 2 && devs.max === 2, 'C can list the 2 devices');
+ok((await C.P.api('devices', { deviceKey: dkC, code: codeA, account: 'u2' }).catch((e) => e)).code === 'other_account', 'another account cannot list them');
+ok((await C.P.api('devices', { deviceKey: dkC, code: 'TUNN-AAAA-BBBB-CCCC', account: 'u1' }).catch((e) => e)).code === 'not_found', 'a made-up code lists nothing');
+const iphone = devs.devices.find((d) => /iOS/.test(d.name));
+const rm = await C.P.api('removeDevice', { deviceKey: dkC, code: codeA, account: 'u1', remove: iphone.id });
+ok(rm.devices.length === 1, 'iPhone removed');
+ok((await C.P.restore({ manual: true })).restored && C.P.active(), 'C now takes the free slot');
+ok(sim.sheets.Codes.find((r) => r[0] === codeA)[5].split(',').length === 2, 'still 2 devices');
+B.U.lsSet('tunn.license', { ...B.lic(), checkedAt: 0 });
+await B.P.init(); await settle();
+ok(!B.P.active() && B.P.removedHere(), 'the removed device (B) is locked again at its next check and remembers it');
+ok((await B.P.restore()).reason === 'removed', 'B does not re-join on its own');
+const aDev = (await A.P.api('devices', { deviceKey: await A.dk(), code: codeA, account: 'u1' })).devices.find((d) => d.current);
+await C.P.api('removeDevice', { deviceKey: dkC, code: codeA, account: 'u1', remove: aDev.id });
+const rb = await B.P.restore(); ok(rb.reason === 'removed' && !B.P.active(), 'even with a free slot, B waits until the user asks');
+ok((await B.P.restore({ manual: true })).restored && B.P.active(), 'B comes back when the user taps "Use Premium on this device"');
+ok(sim.sheets.Codes.find((r) => r[0] === codeA)[5].split(',').length === 2, 'never above 2 devices');
+await B.signOut(); ok(!B.P.removedHere(), 'signing out clears the "removed" mark');
+// removal limit: 3 per 30 days
+const dkB = await B.dk();
+for (let i = 0; i < 6; i++) {
+  const list = (await C.P.api('devices', { deviceKey: dkC, code: codeA, account: 'u1' }));
+  const other = list.devices.find((d) => !d.current);
+  if (!other) break;
+  const r = await C.P.api('removeDevice', { deviceKey: dkC, code: codeA, account: 'u1', remove: other.id }).catch((e) => e);
+  if (r.code === 'remove_limit') { ok(true, ''); break; }
+  await B.P.api('activate', { code: codeA, account: 'u1', email: 'u1@x.com', deviceKey: dkB }).catch(() => {});
+  if (i === 5) ok(false, 'removal limit never reached');
+}
+const lastTry = await C.P.api('removeDevice', { deviceKey: dkC, code: codeA, account: 'u1', remove: 'k_nope' }).catch((e) => e);
+ok(lastTry.code === 'remove_limit' || lastTry.code === 'not_found', 'removals are limited (3 per 30 days)');
+
+console.log('Premium server: legacy cells, unregistered devices, revoked codes');
+{
+  const dk = await A.dk();
+  const c2 = sim.createCode(1); const r2 = sim.sheets.Codes.find((r) => r[0] === c2); r2[3] = 'u3'; r2[5] = 'k_old1,k_old2';
+  ok((await A.P.api('activate', { code: c2, account: 'u3', email: 'u3@x.com', deviceKey: dk }).catch((e) => e)).code === 'device_limit', 'an old-format device list (bare ids) still counts as 2 devices');
+  const c3 = sim.createCode(1); const r3 = sim.sheets.Codes.find((r) => r[0] === c3); r3[3] = 'u4'; r3[6] = 'revoked';
+  ok((await A.P.api('devices', { deviceKey: dk, code: c3, account: 'u4' }).catch((e) => e)).code === 'revoked', 'a revoked code lists nothing');
+  ok((await A.P.api('check', { code: codeA, account: 'u1', deviceKey: await (async () => { const x = makeDevice('X', UA_WIN); return x.dk(); })() }).catch((e) => e)).code === 'device_removed', 'check from an unregistered device is refused');
+}
+
+console.log('Premium: paid on one device, used on another');
+const E = makeDevice('E', UA_WIN), F = makeDevice('F', UA_IPHONE); await E.boot(); await F.boot();
+await F.signIn('u5'); await E.signIn('u5');
+ok(!F.P.active(), 'F (free so far) is signed in');
+const o = sim.post({ action: 'order', plan: '1m', account: 'u5', email: 'u5@x.com', deviceKey: await E.dk() });
+sim.pay(o.orderId);
+const st = sim.post({ action: 'orderStatus', orderId: o.orderId, account: 'u5', deviceKey: await E.dk() });
+ok(st.status === 'paid', 'payment arrives');
+await E.P.activate(st.code);                         // what the pay window does after "Payment successful"
+await settle();
+ok((await F.P.restore({ manual: true })).restored && F.P.active(), 'F unlocks Premium without a code as soon as it looks (focus / sign-in)');
+
+console.log('Premium server: payments are not affected');
+{
+  const dk = await E.dk();
+  const o2 = sim.post({ action: 'order', plan: '1m', account: 'u8', email: 'u8@x.com', deviceKey: dk });
+  ok(o2.ok && o2.orderId, 'creating an order works');
+  sim.pay(o2.orderId);
+  const s2 = sim.post({ action: 'orderStatus', orderId: o2.orderId, account: 'u8', deviceKey: dk });
+  ok(s2.status === 'paid' && /^TUNN-/.test(s2.code), 'the SePay payment is matched and the code is returned');
+  ok(sim.post({ action: 'activate', code: s2.code, account: 'u8', email: 'u8@x.com', deviceKey: dk }).ok, 'activating with the paid code works');
+  ok(sim.post({ action: 'check', code: s2.code, account: 'u8', deviceKey: dk }).ok, 'periodic check works');
+  ok(sim.post({ id: 1, transferType: 'in', transferAmount: 159000, content: 'TUNNZZZZZZZZ' }, { hook: 'simtoken' }).success === true, 'webhook still answers');
+  // a renewal extends the same code and keeps its devices
+  const before = sim.sheets.Codes.find((r) => r[0] === s2.code)[5];
+  const o3 = sim.post({ action: 'order', plan: '1m', account: 'u8', email: 'u8@x.com', deviceKey: dk }); sim.pay(o3.orderId);
+  const s3 = sim.post({ action: 'orderStatus', orderId: o3.orderId, account: 'u8', deviceKey: dk });
+  ok(s3.code === s2.code && sim.sheets.Codes.find((r) => r[0] === s2.code)[5] === before, 'a renewal extends the same code and keeps its device list');
+}
+
+console.log('\n' + pass + ' passed, ' + fail + ' failed');
+process.exit(fail ? 1 : 0);
