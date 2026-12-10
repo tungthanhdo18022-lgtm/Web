@@ -23,7 +23,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Compiled” is the verb of the subject “researchers,” and “climate data” is its object, so no punctuation belongs between them. Choices A, B and D all wrongly separate the verb from its object.
 
 2.
 
@@ -38,7 +38,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “with the breakout success of her 2020 novel Mexican Gothic” interrupts the clause “she’s become … best known as a novelist,” so it must be set off by matching commas; the comma before “with” requires a comma after “Gothic.” Choice A pairs a comma with a dash, Choice B leaves the phrase unclosed, and Choice D’s colon splits “become” from “best known.”
 
 3.
 
@@ -53,7 +53,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The title “St. Elmo’s Fire” identifies which painting is meant, so it is essential and takes no comma before it. The clause “which was created in 1944…” is nonessential, so a comma goes before “which.” Choices A and D wrongly put a comma before the title (A also ends the sentence early, leaving “which was created…” as a fragment), and Choice C omits the comma before the “which” clause.
 
 4.
 
@@ -68,7 +68,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Which sites to add next” is the object of the verb “select,” and no punctuation separates a verb from its object. Choices A, B and C all insert unneeded punctuation there.
 
 5.
 
@@ -83,7 +83,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first clause, “Not all plants benefit equally or from the same kind of mycorrhizae,” is complete, and what follows explains it with a series of examples separated by semicolons. A colon is the mark that introduces such an explanation. Choice A’s semicolon would make the general claim just one more item in that series, Choice B creates a comma splice, and Choice C runs two independent clauses together.
 
 6.
 
@@ -98,7 +98,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The phrase “including Dark Mane, Golden Mane, and Scar-Nose” is a nonessential interruption that closes with a dash after “Scar-Nose,” so it must open with a matching dash. Choice A leaves the closing dash unmatched, Choice B ends the sentence too early and leaves a fragment, and Choice C’s colon follows an incomplete clause and does not pair with the closing dash.
 
 7.
 
@@ -113,7 +113,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The main clause ending “a nickname that alludes to what the area is well known for” is complete, and a colon after it can introduce the explanation, “its chillier temperatures.” Choice B’s semicolon must be followed by an independent clause, Choice C runs the phrase into the sentence ungrammatically, and Choice D’s colon splits “known” from “for.”
 
 8.
 
@@ -128,7 +128,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Items in a series are separated by commas: “movies, commercials, Broadway musicals, and more.” Choice A uses semicolons, which are only needed when the items themselves contain commas, and Choices B and C leave out needed commas.
 
 9.
 
@@ -143,7 +143,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The clause before the blank is complete, and a colon can introduce an explanation of what “the ultimate goal” is: “catching an in-person glimpse of all 10,000-plus species.” Choice B’s semicolon and Choice C’s period need an independent clause after them, but the “catching” phrase has no main verb; Choice D runs the two parts together with no punctuation.
 
 10.
 
@@ -158,7 +158,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Two independent clauses (“the 2021 exhibition … set out to provide…” and “its efforts were largely successful”) are joined by the conjunction “and,” which needs a comma before it. Choice A is a run-on, Choice B lacks the comma before “and,” and Choice D is a comma splice.
 
 11.
 
@@ -173,7 +173,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After the colon, the first example of a pivotal event is “the founding of … the American GI Forum in 1948,” and “for one” marks it as the first of several examples, so it belongs in that sentence, set off by a comma. A period then ends the sentence, and a new sentence begins: “The Mendez v. Westminster court decision … is another such event.”
+
+Choice B attaches “for one” to the Mendez decision, which clashes with “another such event” in the same sentence. Choices C and D join the independent clause about the Mendez decision to the preceding sentence with only a comma, creating a comma splice; D also omits the comma before “for one.”
 
 12.
 
@@ -188,7 +190,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Roughly 2,330,000 km²” describes “Arabian Desert,” and “The roughly 2,330,000 km² Arabian Desert” is the subject of “is classified.” No punctuation belongs between a modifier and its noun or between a subject and its verb. Choices A, B and C add commas in one or both of those places.
 
 13.
 
@@ -203,7 +205,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “German biologist Gertrud Morlock and colleagues” is the subject of “found.” The title “German biologist” directly before the name takes no comma, and no comma may separate the subject from its verb. Choices A, B and C all add unneeded commas.
 
 14.
 
@@ -218,7 +220,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The impact of Simpson’s work is threefold” is a complete clause, and a colon can introduce the three parts it promises: “expanding…, challenging…, and shedding light….” Choice A leaves the “expanding” phrase as a fragment, Choice C’s semicolon needs an independent clause after it, and Choice D runs the list into the clause with no punctuation.
 
 15.
 
@@ -233,7 +235,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text contains two independent clauses: “The Gorno-Altai … Republic … was one of many nominally autonomous Soviet republics established along ethnolinguistic lines” and “President Mikhail Gorbachev likely hastened the Soviet Union’s breakup.” “Established along ethnolinguistic lines” tells which republics, so it is essential and takes no comma before it. A semicolon then correctly joins the two independent clauses.
+
+Choice A puts the semicolon too early, so “established along ethnolinguistic lines by giving these restive republics the right…” would illogically describe Gorbachev. Choice B joins the two independent clauses with only a comma, a comma splice. Choice C’s period and commas create the same illogical modifier, “Established, along ethnolinguistic lines, by giving…,” describing Gorbachev.
 
 16.
 
@@ -248,7 +252,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Montana resident Judy Martz” is the subject of “made history,” and the descriptor “Montana resident” directly before the name takes no comma. Choices A, C and D put a comma between the descriptor and the name or between the subject and its verb.
 
 17.
 
@@ -263,7 +267,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Krotite is an example of a mineral classified by its ability to transmit light, so “for example” belongs with the first clause and is set off from it by a comma. That clause and “other minerals … are classified as opaque…” are both independent, so a semicolon must join them.
+
+Choice A joins the two independent clauses with only the comma after “for example,” a comma splice, and does not set “for example” off from “transparent.” Choice B attaches “for example” to the second clause, illogically presenting opaque minerals as an example of krotite being transparent. Choice C joins two independent clauses with only a comma, a comma splice.
 
 18.
 
@@ -278,7 +284,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence makes a statement, so it ends with a period, and in a statement the subject comes before the verb: “Soto would see.” Choices B and C wrongly end with a question mark, and Choices C and D use question word order (“would Soto see”).
 
 19.
 
@@ -293,7 +299,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The analysis of Earth’s sediment layers (strata)” defines “stratigraphy” and interrupts the sentence “scientists turn to stratigraphy … to estimate how old a fossil is.” The interruption ends with a dash after “(strata),” so it must begin with a matching dash.
+
+Choice A opens a parenthesis that is never closed (the parentheses around “strata” are a separate pair) and leaves the closing dash unmatched. Choices C and D pair a colon or a comma with the closing dash; a nonessential element must be set off by matching punctuation.
 
 20.
 
@@ -308,7 +316,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That dot the island of Puerto Rico” is an essential clause telling which cities and towns are meant, and a “that” clause takes no commas. The whole phrase “Many of the cities and towns that dot the island of Puerto Rico” is the subject of “are known,” so no comma may follow it either. Choices A, C and D each add an unneeded comma.
 
 21.
 
@@ -323,7 +331,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Through community involvement and scientific study” interrupts the clause “efforts that … aim to bring adjutants back,” and it opens with a comma after “that,” so it must close with a matching comma. Choices A and D pair the opening comma with a dash or a colon, and Choice C leaves the interruption unclosed.
 
 22.
 
@@ -353,7 +361,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Which is 4 miles long” is a nonessential clause adding information about the El Dorado Park bicycle path, so it is set off with matching commas before the verb “have become.” Choice A leaves the clause unclosed, Choice B leaves out the opening comma and closes with a dash, and Choice D’s colon cannot open the clause.
 
 24.
 
@@ -368,7 +376,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Through community involvement and scientific study” interrupts the clause “efforts that … aim to bring adjutants back,” and it closes with a comma after “study,” so it must open with a matching comma after “that.” Choices A, B and D use a dash, semicolon or colon, none of which pairs with the closing comma.
 
 25.
 
@@ -383,7 +391,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the interrupting clause “claims dendrochronologist Valerie Trouet,” the title “dendrochronologist” directly before the name identifies her and takes no punctuation. Choices A, B and D all wrongly separate the title from the name.
 
 26.
 
@@ -398,7 +406,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In “linguist Sandra Chung of UC Santa Cruz,” the title directly before the name takes no punctuation. Choices A, B and C add a comma or colon between the title and the name, and Choice C also wrongly separates the name from “of UC Santa Cruz.”
 
 27.
 
@@ -413,7 +421,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The clause “the city of Dortmund was a member of a powerful mercantile alliance … between the 13th and 17th centuries” is complete, and a colon can introduce the name of that alliance: “the Hanseatic League.” Choices B and D need an independent clause after the semicolon or period, but “the Hanseatic League, a loose confederation…” has no main verb; Choice C runs the name into the clause without punctuation.
 
 28.
 
@@ -428,7 +436,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The lions Slitnose and Ginger” is the subject of “prowled.” The names directly follow and identify “the lions,” so they take no commas, and no comma separates a subject from its verb. Choices A, C and D add unneeded commas.
 
 29.
 
@@ -443,7 +451,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Fulfilling one of the criteria…” is a participial phrase describing the situation stated in the main clause, and a comma correctly attaches it. Choices A and C need an independent clause after the semicolon or period, but the “fulfilling” phrase has no main verb; Choice B’s colon wrongly treats this modifier as an explanation or list.
 
 30.
 
@@ -458,7 +466,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the interrupting clause “claims dendrochronologist Valerie Trouet,” the title “dendrochronologist” directly before the name identifies her and takes no punctuation. Choices A, B and C all wrongly separate the title from the name.
 
 31.
 
@@ -473,7 +481,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Which is 4.36 miles long” is a nonessential clause adding information about the San Francisquito Trail, so it is set off with matching commas before the verb “have become.” Choice A leaves out the opening comma and closes with a dash, Choice B’s colon cannot open the clause, and Choice C leaves the clause unclosed.
 
 32.
 
@@ -488,7 +496,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Which sites to add next” is the object of the verb “select,” and no punctuation separates a verb from its object. Choices A, B and C all insert unneeded punctuation there.
 
 33.
 
@@ -503,7 +511,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the interrupting clause “claims dendrochronologist Valerie Trouet,” the title “dendrochronologist” directly before the name identifies her and takes no punctuation. Choices A, B and C all wrongly separate the title from the name.
 
 34.
 
@@ -518,7 +526,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The phrase “through community involvement and scientific study” interrupts the clause “efforts that … aim to bring adjutants back from near extinction.” It opens with a dash after “that,” so it must close with a matching dash after “study.”
+
+Choice A leaves the interruption unclosed, running “study aim” together. Choices B and C close a dash-opened interruption with a comma or a colon; a nonessential element must be set off by matching punctuation.
 
 35.
 
@@ -533,7 +543,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Lawyer and cycling advocate Ernesto Hernandez-Lopez” is the subject of “has identified.” The title directly before the name takes no comma, and no comma may separate the subject from its verb. Choices A, B and C add a comma in one or both places.
 
 36.
 
@@ -548,7 +558,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The International Criminal Police Organization” is a nonessential appositive explaining “Interpol.” It opens with a dash, so it must close with a matching dash before “in 1923.” Choices B, C and D close it with a comma, nothing, or a colon.
 
 37.
 
@@ -563,7 +573,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says Proto-Indo-European “is said to be the common ancestor” of the Indo-European languages. The next sentence qualifies that claim, so “however” belongs with “This is a hypothetical designation,” set off by a comma. The following clause, “Proto-Indo-European is only postulated…,” is independent and explains why the designation is hypothetical, so a semicolon joins it to the first.
+
+Choices B and C attach “however” to the explanatory clause, but being “only postulated” does not contrast with being a hypothetical designation; it supports it. Choice A runs the two independent clauses together and does not set off “however.”
 
 38.
 
@@ -578,7 +590,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The title “Oh What a Day” identifies which hit song is meant, so it is essential and takes no punctuation before it. Choices A, B and C wrongly separate “song” from the title.
 
 39.
 
@@ -593,7 +605,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says behavioral economists explore “a variety of topics,” and Macchia’s study of socioeconomic inequality is an example of that, so “for instance” belongs with the Macchia clause, set off by a comma. That clause and “other researchers investigate areas such as…” are both independent, so a semicolon joins them.
+
+Choice B attaches “for instance” to the second clause, illogically making other researchers’ work an example of Macchia’s. Choice C joins two independent clauses with only a comma, a comma splice. Choice D does not set “for instance” off with a comma.
 
 40.
 
@@ -608,7 +622,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says Kittredge’s essay is in Home Ground; the next says the book wasn’t written “solely” by him. “However” marks that contrast, so it belongs with “The book wasn’t written solely by Kittredge,” set off by a comma. The next clause, “other authors … also contributed essays,” is independent and explains that point, so a semicolon joins the two.
+
+Choices B and C attach “however” to the explanatory clause, but other authors contributing does not contrast with the book not being written solely by Kittredge; it supports it. Choice D joins two independent clauses with only a comma, a comma splice.
 
 41.
 
@@ -623,7 +639,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The first woman to serve in that role in the state’s history” is a nonessential phrase that closes with a dash before “took office,” so it must open with a matching dash. Choices B, C and D open it with a comma, nothing, or a colon, none of which pairs with the closing dash.
 
 42.
 
@@ -638,7 +654,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says behavioral economists explore “a variety of topics,” and Shurchkov’s study of worker productivity is an example, so “for instance” belongs with that clause, set off by a comma. The next clause, “other researchers investigate areas such as…,” is also independent, so a semicolon joins the two.
+
+Choice A does not set “for instance” off with a comma. Choice C attaches “for instance” to the second clause, illogically making other researchers’ work an example of Shurchkov’s. Choice D joins two independent clauses with only a comma, a comma splice.
 
 43.
 
@@ -653,7 +671,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says Allen’s essay is in Home Ground; the next says the book wasn’t written “solely” by him. “However” marks that contrast, so it belongs with “The book wasn’t written solely by Allen,” set off by a comma. The next clause, “other authors … also contributed essays,” is independent and explains that point, so a semicolon joins the two.
+
+Choices A and C attach “however” to the explanatory clause, but other authors contributing does not contrast with the book not being written solely by Allen; it supports it. Choice D joins two independent clauses with only a comma, a comma splice.
 
 44.
 
@@ -668,7 +688,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Lawmakers” is the plural subject of “designated,” so it needs no apostrophe. The official fossil belongs to the state, so “state’s” is possessive. Choices C and D wrongly make “lawmaker’s” possessive, and Choices A and D use the plural “states” where a possessive is needed.
 
 45.
 
@@ -683,7 +703,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Works” and “writers” are simple plurals (many works by many writers), and nothing belongs to them in this phrase, so neither takes an apostrophe. Choices A, C and D wrongly add possessive apostrophes.
 
 46.
 
@@ -698,7 +718,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “This is why many ranching terms come from Spanish” is a complete statement, so it ends with a period, and the examples begin a new sentence. Choice B opens a parenthesis that never closes, Choice C runs two independent clauses together, and Choice D ends a statement with a question mark.
 
 47.
 
@@ -713,7 +733,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Claims dendrochronologist Valerie Trouet” interrupts the sentence “a single tree like this … can tell the history of the world,” and it closes with a comma after “Trouet,” so it must open with a matching comma after “this.” Choices A, B and C open it with a colon, a semicolon, or nothing.
 
 48.
 
@@ -728,7 +748,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says Frank and Schmidt suggest the record “may contain evidence of prehuman advanced civilizations.” The second sentence contrasts that sensational idea with their real purpose, so “however” belongs with “This sensational hypothesis obscures the scientists’ practical aim,” set off by a comma. The next clause, “Frank and Schmidt don’t believe…,” is independent and explains what that practical aim is, so a semicolon joins the two.
+
+Choice A joins two independent clauses with only commas, a comma splice. Choice C attaches “However” to the explanation, which does not contrast with the hypothesis obscuring their aim but spells that aim out. Choice D puts “however” at the start of the explanation after a colon, which is illogical for the same reason.
 
 49.
 
@@ -743,7 +765,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Researcher Alex D.K. Dittrich” is a title directly followed by a name, which takes no comma, and the subject “A 2012 study led by researcher Alex D.K. Dittrich” must not be separated from its verb “studied.” Choices A, B and D add a comma in one or both places.
 
 50.
 
@@ -758,7 +780,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “French abstract painter Louise Bourgeois” is the subject of “was known.” The title directly before the name takes no comma, and no comma separates a subject from its verb. Choices B, C and D add a comma in one or both places.
 
 51.
 
@@ -773,7 +795,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The title “Mexican Gothic” identifies which novel is meant, so it is essential and takes no punctuation before it. Choice A opens a parenthesis that never closes, and Choices C and D wrongly separate “novel” from its title.
 
 52.
 
@@ -788,7 +810,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence names the four main types of desert, and the Australian Desert is given as an example of an arid desert, so “for example” belongs with the first clause, set off by a comma. The next clause, “it is one of the largest such deserts…,” is independent, so a semicolon joins the two.
+
+Choices A and B join two independent clauses with only a comma, a comma splice. Choice D attaches “for example” to the second clause, but the desert’s size is not an example of the point before it.
 
 53.
 
@@ -803,7 +827,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Or SuperDARN, as space physicists like Tadahiko Ogawa call it” interrupts the subject and its verb “number,” and it closes with a dash, so it must open with a matching dash. Choices A, B and D open it with a colon, nothing, or a comma.
 
 54.
 
@@ -818,7 +842,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Lawmakers” is the plural subject of “designated,” so it needs no apostrophe. The official fossil belongs to the state, so “state’s” is possessive. Choices A and C wrongly make “lawmaker’s” possessive, and Choices A and D use the plural “states” where a possessive is needed.
 
 55.
 
@@ -833,7 +857,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Works” and “writers” are simple plurals (many works by many writers), and nothing belongs to them in this phrase, so neither takes an apostrophe. Choices A, B and D wrongly add possessive apostrophes.
 
 56.
 
@@ -848,7 +872,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence uses the structure “has increased so drastically … that…,” and the phrase “cores now number in the dozens, hundreds, or even thousands” interrupts it. That interruption opens with a dash after “drastically,” so it must close with a matching dash after “thousands.” Then “that the once-revolutionary dual-core technology … can be found…” completes the “so … that” structure.
+
+Choice B places the closing dash after “that,” splitting “that” from its own clause. Choice C’s period breaks the “so … that” structure and leaves the “That…” sentence a fragment. Choice D closes a dash-opened interruption with a comma.
 
 57.
 
@@ -863,7 +889,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The clause “the student discovered biographical sketches of two other Black Americans who served in Congress” is complete, and a colon can introduce the two names that specify those Americans. Choice A’s comma does not properly introduce the names, Choice C’s semicolon needs an independent clause after it, and Choice D runs the names into the clause.
 
 58.
 
@@ -878,7 +904,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In “the novelist Stephen Graham Jones,” the name directly follows and identifies “the novelist,” so no comma separates them, and no comma belongs before “to craft.” Choices A, C and D add a comma in one or both places.
 
 59.
 
@@ -893,7 +919,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In “fellow OECD member nation Finland,” the descriptor directly before the name works like a title (there is no “a” or “the”), so the name is essential and takes no punctuation. Choices A, B and C wrongly separate “nation” from “Finland” with a dash, colon or comma.
 
 60.
 
@@ -908,7 +934,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Which assume that people are consistently rational decision-makers” is a nonessential clause describing “neoclassical economic models.” It closes with a dash after “decision-makers,” so it must open with a matching dash before “which.” With it removed, the sentence reads “anomalies that neoclassical economic models … cannot explain.”
+
+Choice A puts the dash after “which,” separating the word from its own clause. Choice B leaves out the opening mark, so the closing dash is unmatched. Choice D opens the clause with a comma but closes it with a dash; matching punctuation is required.
 
 61.
 
@@ -923,7 +951,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the colon, the first example of a pivotal event is “the founding of … El Teatro Campesino in 1965,” and “for one” marks it as the first of several examples, so it belongs in that sentence, set off by a comma. A period then ends the sentence, and a new sentence begins: “The Serna v. Portales Schools court decision … is another such event.”
+
+Choice D attaches “for one” to the Serna decision, which clashes with “another such event” in the same sentence. Choices A and C join the independent clause about the Serna decision to the preceding sentence with only a comma, a comma splice; C also omits the comma before “for one.”
 
 62.
 
@@ -938,7 +968,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Some of these appear as lists” is a complete clause, and a colon can introduce an example of such a list. The example is itself a complete clause that begins with the introductory phrase “in ‘Splendid Things,’” followed by “Shōnagon catalogs….”
+
+Choice A runs the two clauses together, turning “lists in ‘Splendid Things’” into one phrase and leaving a comma splice. Choice B joins two independent clauses with only a comma, a comma splice. Choice C puts the colon between “in” and its object, which is never correct.
 
 63.
 
@@ -953,7 +985,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Conveyed sharply yet simply” is a nonessential phrase describing “such lists,” so it is set off by matching commas between the subject and the verb “paint.” Choice A leaves the phrase unclosed, Choice C splits “sharply” and “yet simply” with unneeded commas, and Choice D separates “conveyed” from the words that modify it.
 
 64.
 
@@ -968,7 +1000,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence names the four main types of desert, and the Ferlo Desert is given as an example of an arid desert, so “for example” belongs with the first clause, set off by a comma. The next clause, “it is one of the largest such deserts…,” is independent, so a semicolon joins the two.
+
+Choices A and D join two independent clauses with only a comma, a comma splice. Choice B attaches “for example” to the second clause, but the desert’s size is not an example of the point before it.
 
 65.
 
@@ -983,7 +1017,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Images of African American women” is the object of the verb “juxtapose,” and no punctuation separates a verb from its object. Choices A, B and C all insert a mark there.
 
 66.
 
@@ -998,7 +1032,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “through community involvement and scientific study” interrupts the clause “efforts that … aim to bring adjutants back from near extinction.” It opens with a dash after “that,” so it must close with a matching dash after “study.”
+
+Choices A and C close a dash-opened interruption with a comma or a colon; a nonessential element must be set off by matching punctuation. Choice D leaves the interruption unclosed, running “study aim” together.
 
 67.
 
@@ -1013,7 +1049,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says the gray color suggests “an icy composition”; the second sentence pushes back on that, so “though” (meaning “however”) belongs with “Such interpretations are ultimately speculative,” set off by a comma. The next clause, “the object’s gray coloration may be an incidental effect…,” is independent and explains why the interpretation is speculative, so a semicolon joins the two.
+
+Choice A turns “though” into a conjunction introducing a concession, but the possible incidental cause of the color supports the claim of speculation rather than conceding against it. Choice B joins two independent clauses with only a comma, a comma splice. Choice C’s semicolon is followed by “though the object’s gray coloration may be…,” a dependent clause, so it creates a fragment.
 
 68.
 
@@ -1028,7 +1066,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Artists of Latin American descent” is the object of the preposition “of,” and no punctuation separates a preposition from its object. Choices A, B and C all insert a mark after “of.”
 
 69.
 
@@ -1043,7 +1081,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Ann Quinby of Kentucky” is the subject of “played,” and no punctuation may separate a subject from its verb. Choices A, B and C place a period, colon or semicolon there, cutting the verb off from its subject.
 
 70.
 
@@ -1058,7 +1096,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “One might assume cases like this … to be rare” and “they are counted among a litany of examples…” are independent clauses, and “on the contrary” introduces the second, which contradicts the assumption. A semicolon joins the clauses, and a comma follows “on the contrary.” Choice A is a comma splice, Choice B attaches “on the contrary” to the wrong clause, and Choice C runs the clauses together.
 
 71.
 
@@ -1073,7 +1111,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “When a picture of Silas Wright was printed on \$50 banknotes in 1882” is a dependent clause introducing the main clause “the former governor of New York became…,” and a comma separates them. Choices A and D leave the “When” clause as a fragment, and Choice B leaves out the needed comma.
 
 72.
 
@@ -1088,7 +1126,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence lists three units, and each item contains its own comma (“the khefa, a unit of length”). When list items contain commas, semicolons separate the items so the reader can tell where each one ends: “the khefa, a unit of length; the khar, a unit of volume; and the sa, a unit of area.”
+
+Choice B leaves out the separating punctuation, running the first two items together. Choice C puts the semicolon inside the second item, splitting “the khar” from its description. Choice D adds a semicolon between “the khar” and its description, which also breaks that item apart.
 
 73.
 
@@ -1103,7 +1143,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In “the languages Tagalog and Malagasy,” the names directly follow and identify “the languages,” so no punctuation separates them. Choices B, C and D wrongly insert a dash, a colon or a comma.
 
 74.
 
@@ -1118,7 +1158,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Maseno, Ayem, and Jamame” is a series of three items, and items in a series are separated by commas. Choices A, B and C leave out the comma or use a colon or semicolon instead.
 
 75.
 
@@ -1133,7 +1173,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Flemish cartographer Abraham Ortelius” takes no comma between the title and the name. The comma after “Ortelius” opens the nonessential phrase “known for showing the world in a cordiform projection,” which closes with the comma before “are.” Choice C omits that opening comma, and Choices B and D wrongly put a comma between the title and the name.
 
 76.
 
@@ -1148,7 +1188,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Two of the most celebrated examples … were completed in 1570 and 1712, respectively” and “such allegorical artwork was particularly popular…” are independent clauses, so a semicolon joins them, and a comma sets off “respectively.” Choices A and C create a comma splice, and Choice D puts the semicolon before “respectively,” cutting it off from the clause it belongs to.
 
 77.
 
@@ -1163,7 +1203,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Ternate, Kisumu, and Nueva Loja” is a series of three items, and commas separate items in a series. Choices A, C and D use a semicolon, a colon, or no mark instead.
 
 78.
 
@@ -1178,7 +1218,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The human shoulder contains the infraspinatus, a skeletal muscle that is attached to the scapula” and “this muscle plays a role in rotating the upper arm” are independent clauses, so a semicolon joins them. Choice A is a comma splice, Choice C is a run-on, and Choice D adds “that,” which makes the sentence ungrammatical.
 
 79.
 
@@ -1193,7 +1233,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “A durable and flexible material” is a nonessential appositive describing “black ash.” It opens with a dash, so it must close with a matching dash before “to craft baskets.” Choices A, B and D close it with a colon, semicolon or period, which also cut off “to craft…” as if it could stand on its own.
 
 80.
 
@@ -1208,7 +1248,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says researchers “have employed several collection methods,” and Hartley’s team’s use of sweep nets is an example, so “for instance” belongs with that clause, set off by a comma. The next clause, “another research team … gathered them with bug vacuums,” is also independent, so a semicolon joins the two.
+
+Choice B places “for instance” after the semicolon, illogically presenting the bug-vacuum team as an example of Hartley’s sweep-net method. Choice C runs the clauses together with no punctuation. Choice D joins two independent clauses with only a comma, a comma splice.
 
 81.
 
@@ -1223,7 +1265,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says researchers “have employed several collection methods,” and Song’s team collecting by hand is an example, so “for instance” belongs with that clause, set off by a comma. The next clause, “another research team … gathered them with pitfall traps,” is also independent, so a semicolon joins the two.
+
+Choice B places “for instance” after the semicolon, illogically presenting the pitfall-trap team as an example of Song’s hand-collecting method. Choice C runs the clauses together with no punctuation. Choice D joins two independent clauses with only a comma, a comma splice.
 
 82.
 
@@ -1238,7 +1282,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The sand at Papakolea Beach in Hawai’i is a strikingly different shade” is a complete clause, and a colon can introduce the explanation that follows. That explanation is one sentence: a dependent clause (“though most sand gets its shade from … quartz and feldspar”) followed by the main clause (“deposits of crushed olivine crystal … lend the sand … a colorful green tint”).
+
+Choice A joins independent clauses with only commas, a comma splice. Choice B ends the first sentence after “though,” and the next sentence then joins two independent clauses with only a comma. Choice D attaches the “though” clause to the first sentence, leaving “deposits … lend the sand…” joined to it with just a comma, a comma splice.
 
 83.
 
@@ -1253,7 +1299,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “A strong and flexible material” is a nonessential appositive describing “willow.” It opens with a dash, so it must close with a matching dash before “to craft baskets.” Choices A, B and C close it with a period, colon or semicolon, which also cut off “to craft…” as if it could stand on its own.
 
 84.
 
@@ -1268,7 +1314,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The sand at Kaihalulu Beach in Hawai’i is a strikingly different shade” is a complete clause, and a colon can introduce the explanation that follows. That explanation is one sentence: a dependent clause (“though most sand gets its shade from … quartz and feldspar”) followed by the main clause (“deposits of iron oxide … lend the sand … a colorful red tint”).
+
+Choice B attaches the “though” clause to the first sentence, leaving “deposits … lend the sand…” joined to it with just a comma, a comma splice. Choice C joins independent clauses with only commas, a comma splice. Choice D ends the first sentence after “though,” and the next sentence then joins two independent clauses with only a comma.
 
 85.
 
@@ -1283,7 +1331,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “The Freeloaders” identifies which photograph is meant, so it is essential and takes no punctuation before it. Choices A, B and D wrongly separate “photograph” from its title.
 
 86.
 
@@ -1298,7 +1346,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says researchers “have employed several collection methods,” and Lee’s team’s use of sweep nets is an example, so “for instance” belongs with that clause, set off by a comma. The next clause, “another research team … gathered them by hand,” is also independent, so a semicolon joins the two.
+
+Choice A runs the clauses together with no punctuation. Choice C places “for instance” after the semicolon, illogically presenting the hand-collecting team as an example of Lee’s sweep-net method. Choice D joins two independent clauses with only a comma, a comma splice.
 
 87.
 
@@ -1313,7 +1363,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “A lawyer and cycling advocate” is a nonessential appositive describing Ernesto Hernandez-Lopez, so it is set off by matching commas between the subject and the verb “has identified.” Choice A leaves out both commas, and Choices C and D each have only one of the pair.
 
 88.
 
@@ -1328,7 +1378,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says the particles enter the atmosphere at high speed; “however” marks the contrast that relatively few of them reach the ground, so it belongs with “Relatively few of these particles are likely to reach Earth’s surface,” set off by commas. The “since…” clause that follows is dependent: it gives the reason and cannot stand alone, so it stays attached to the main clause.
+
+Choices A, C and D all put a semicolon or a period before the “since” clause, leaving it as a fragment; A and C also move “however” onto that fragment.
 
 89.
 
@@ -1343,7 +1395,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The gaseous compounds thymol and methane” is the subject of “have.” The names directly follow and identify “the gaseous compounds,” so they take no commas, and no comma may separate the subject from its verb. Choices A, B and D add a comma in one or both places.
 
 90.
 
@@ -1358,7 +1410,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Paxillus panuoides fungi have a well-documented association with alder trees” is a complete sentence, so it ends with a period. The next sentence opens with “By forming mycorrhizal relations,” which is followed by the definition “that is, symbiotic bonds between fungal hyphae and host tree roots.” That definition closes with a dash, so it must open with a matching dash before “that is,” and the main clause, “the organisms can create extensive nutrient exchange networks,” follows.
+
+Choice A joins two independent clauses with only a comma, a comma splice. Choice B runs the clauses together and opens the definition with a comma that does not match the closing dash. Choice D ends the first sentence after “relations,” so the next sentence (“That is, symbiotic bonds…—the organisms can create…”) is garbled, with an unmatched dash.
 
 91.
 
@@ -1373,7 +1427,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says the particles enter the atmosphere at high speed; “however” marks the contrast that relatively few of them reach the ground, so it belongs with “Relatively few of these particles are likely to reach Earth’s surface,” set off by commas. The “since…” clause that follows is dependent: it gives the reason and cannot stand alone, so it stays attached to the main clause.
+
+Choices A, B and C all put a period or a semicolon before the “since” clause, leaving it as a fragment; A and B also move “however” onto that fragment.
 
 92.
 
@@ -1388,7 +1444,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The liquid compounds chloroform and undecane” is the subject of “have.” The names directly follow and identify “the liquid compounds,” so they take no commas, and no comma may separate the subject from its verb. Choices B, C and D add a comma in one or both places.
 
 93.
 
@@ -1403,7 +1459,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The sand at Tangsi Beach in Indonesia is an exception” is a complete clause, and a colon can introduce the explanation that follows. That explanation is one sentence: a dependent clause (“though most sand gets its shade from … quartz and feldspar”) followed by the main clause (“deposits of crushed coral … lend the sand … a colorful pink tint”).
+
+Choice B ends the first sentence after “though,” and the next sentence then joins two independent clauses with only a comma. Choice C joins independent clauses with only commas, a comma splice. Choice D attaches the “though” clause to the first sentence, leaving “deposits … lend the sand…” joined to it with just a comma, a comma splice.
 
 94.
 
@@ -1418,7 +1476,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Americans” and “elections” are simple plurals, and nothing in the phrase belongs to them, so neither takes an apostrophe. Choices A, B and C all add unneeded apostrophes.
 
 95.
 
@@ -1433,7 +1491,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence lists three programming languages, and each item contains its own comma (“COBOL, developed by Grace Hopper in 1959”). When list items contain commas, semicolons separate the items: “COBOL, developed…; Clojure, developed…; and Swift, developed by Chris Lattner in 2014.” The comma after “Swift” separates the name from its description, as in the other items, and the comma after “2014” closes that description before the verb “are.”
+
+Choice B uses commas, a semicolon and a colon inconsistently, splitting “Clojure” from its description. Choice C uses a comma instead of a semicolon after the first item and omits the comma between “Clojure” and its description. Choice D uses a comma instead of a semicolon before “and Swift,” so the items are not separated consistently.
 
 96.
 
@@ -1448,7 +1508,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The poem … contains three signature elements of Gwendolyn Brooks’s poetic style” is a complete clause, and a colon can introduce the list of those three elements, which are separated by semicolons. Choice B’s semicolon needs an independent clause after it, Choice C leaves the list as a fragment, and Choice D’s comma does not properly introduce a list whose items are separated by semicolons.
 
 97.
 
@@ -1463,7 +1523,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Wildlife biologist Dr. Purnima Devi Barman” is the subject of “is,” and the title directly before the name takes no comma. Choices A and D put a comma between the title and the name (D also drops the period in “Dr.” and separates the subject from its verb), and Choice C uses a colon and the incorrect “Dr,”.
 
 98.
 
@@ -1478,7 +1538,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The clause “the student discovered biographical sketches of two other Black Americans who served in Congress” is complete, and a colon can introduce the two names that specify those Americans. Choice B’s semicolon and Choice D’s period need an independent clause after them, but the names have no verb; Choice C runs the names into the clause.
 
 99.
 
@@ -1493,7 +1553,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Some of these appear as lists” is a complete clause, and a colon can introduce an example of such a list. The example is itself a complete clause that begins with the introductory phrase “in ‘Hateful Things,’” followed by “Shonagon catalogs….”
+
+Choice A puts the colon between “in” and its object, which is never correct. Choice B runs the two clauses together, turning “lists in ‘Hateful Things’” into one phrase and leaving a comma splice. Choice D joins two independent clauses with only a comma, a comma splice.
 
 100.
 
@@ -1508,7 +1570,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In “the fashion designers Henriette Nigrin and Mariano Fortuny y Madrazo,” the names directly follow and identify “the fashion designers,” so no commas separate them, and no comma belongs before the verb “developed.” Choices A, C and D add a comma in one or both places.
 
 101.
 
@@ -1523,7 +1585,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Spoken by roughly 640,000 and 6,000 people, respectively” is a nonessential phrase that opens with a dash after “Nauruan,” so it must close with a matching dash before the verb “are.” Choices A, B and C close it with a comma, nothing, or a colon.
 
 102.
 
@@ -1538,7 +1600,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says Chambers is best known as Sugar Hill Records’ house drummer; “however” marks the contrast that he did not play on the label’s classic song, so it belongs with that clause, set off by a comma (placed inside the closing quotation mark). The next clause, “he joined the label after the song’s release,” is independent and explains why, so a semicolon joins the two.
+
+Choice A attaches “However” to the explanation, which does not contrast with his not playing on the song but explains it. Choice B runs the clauses together without punctuation. Choice D joins two independent clauses with only a comma, a comma splice.
 
 103.
 
@@ -1553,7 +1617,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The comparison requires the Cavendish balance to take its name from “a natural philosopher … who was not the first to construct the device.” The phrase “in this case, Henry Cavendish” interrupts that, identifying the philosopher. It opens with a dash after “natural philosopher,” so it must close with a matching dash after “Cavendish” before “who.”
+
+Choice A’s colon and comma do not form a matching pair, and the colon cuts “a natural philosopher” off from the “who” clause that completes the comparison. Choice B opens with a dash but closes with a comma. Choice C has no opening mark, so “in this case” runs into “natural philosopher.”
 
 104.
 
@@ -1568,7 +1634,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In “the poet Emily Hiestand,” the name directly follows and identifies “the poet,” so no comma separates them. “Author of The Very Rich Hours” is a nonessential appositive describing Hiestand, so a comma sets it off. Choices A and B wrongly separate “poet” from the name, and Choice C leaves out the comma before the appositive.
 
 105.
 
@@ -1583,7 +1649,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The comparison requires the Chernoff bound to take its name from “a polymath … who was not the first to identify the mathematical bound.” The phrase “in this case, Herman Chernoff” interrupts that, identifying the polymath. It opens with a dash after “polymath,” so it must close with a matching dash after “Chernoff” before “who.”
+
+Choice B’s colon and comma do not form a matching pair, and the colon cuts “a polymath” off from the “who” clause that completes the comparison. Choice C opens with a dash but closes with a comma. Choice D has no opening mark, so “in this case” runs into “polymath.”
 
 106.
 
@@ -1598,7 +1666,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “American drummer Dennis Chambers” is the subject of “may be,” and the title directly before the name takes no comma; no comma may separate the subject from its verb. Choices A, B and D add a comma in one or both places.
 
 107.
 
@@ -1613,7 +1681,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says Jones’s essay is in Home Ground; the next says the book wasn’t written “solely” by him. “However” marks that contrast, so it belongs with “The book wasn’t written solely by Jones,” set off by a comma. The next clause, “other authors … also contributed essays,” is independent and explains that point, so a semicolon joins the two.
+
+Choices C and D attach “however” to the explanatory clause, but other authors contributing does not contrast with the book not being written solely by Jones; it supports it. Choice B joins two independent clauses with only a comma, a comma splice.
 
 108.
 
@@ -1628,7 +1698,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “American drummer Dennis Chambers” is the subject of the verb “may be.” The title “drummer” identifies the name without commas, and no punctuation may separate the subject from its verb. Choices A and D put a comma before “may be,” and Choices B and D wrongly split “drummer” from the name.
 
 109.
 
@@ -1643,7 +1713,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The sand at Talofofo Beach in Guam is an exception” is a complete clause, and what follows explains why: most sand is beige, but olivine deposits make this sand green. A colon can introduce such an explanation after a complete clause. After the colon, “though most sand gets its shade from…” is a dependent clause attached to the main clause “deposits … lend the sand … a colorful green tint.”
+
+Choice A joins two independent clauses (“The sand … is an exception” and “deposits … lend”) with only a comma, a comma splice. Choice C turns “most sand gets its shade…” into a main clause, which is then joined to “deposits … lend…” with only a comma, another comma splice. Choice D creates a new sentence, “Most sand gets its shade … , deposits … lend…,” which is also a comma splice.
 
 110.
 
@@ -1658,7 +1730,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The private collections” is the object of the preposition “from,” and no punctuation belongs between a preposition and its object. Choices A, C and D all insert punctuation there.
 
 111.
 
@@ -1673,7 +1745,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The previous sentence says these particles are best known for medical uses. The next clause contrasts with that: their utility is “not just limited to nanomedicine, however.” So “however” belongs with this first clause and is set off by a comma. A semicolon then joins it to the second independent clause, “they are also leveraged….”
+
+Choices A and C place “however” at the start of the second clause, signaling a contrast between “not just limited to nanomedicine” and “also leveraged” for other uses. Those ideas agree, so the contrast is illogical. Choice D joins two independent clauses with only commas, a comma splice.
 
 112.
 
@@ -1688,7 +1762,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In “American artist Joan Brown,” the title “artist” is followed directly by the name it identifies, so no punctuation belongs between them. Choices A, C and D all wrongly separate the title from the name.
 
 113.
 
@@ -1703,7 +1777,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Tan sweatpants take on the form of a camel as they dangle from a clothesline” and “the red handles of a pair of pliers become the thongs of flip-flops” are two independent clauses giving two parallel examples, and a semicolon correctly joins them. Choice A is a comma splice. Choices B and C would signal that the second clause explains or elaborates on the first, but it is a separate example.
 
 114.
 
@@ -1718,7 +1792,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “researchers studying connections between [the location where a post] was created and the post’s content,” and its verb is “analyzed.” The pair “between X and Y” takes no comma before “and,” and no punctuation may separate a subject from its verb.
+
+Choices A and C put an unneeded comma before “and” in the “between … and” pair. Choices A and B put a comma between the subject and its verb “analyzed.”
 
 115.
 
@@ -1733,7 +1809,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “According to legal researchers James Melton and Tom Ginsburg” is a nonessential phrase that interrupts the subject “Zambia’s constitution” and its verb “contains,” so it must be set off by matching commas. The title “researchers” comes right before the names with no comma. Choices A and B lack the closing comma before “contains,” and Choices B and D wrongly separate “researchers” from the names.
 
 116.
 
@@ -1748,7 +1824,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “While the greater adjutant … can be found in places like … Pakistan” is an introductory dependent clause, and a comma marks where it ends and the main clause “more than 80 percent … is found in Assam” begins. Choices B and C leave the “While…” clause as a fragment, and Choice D omits the comma needed after the long introductory clause.
 
 117.
 
@@ -1763,7 +1839,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In “American artist Will Barnet,” the title “artist” is followed directly by the name it identifies, so no punctuation belongs between them. Choices A, C and D all wrongly separate the title from the name.
 
 118.
 
@@ -1778,7 +1854,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Revealing how the personal and political authority … influenced the first suffragists” is a participial phrase that adds information about what the documentary explores, and it is separated from the main clause with a comma. Choice A omits the needed comma. Choice B uses a semicolon, but “revealing…” is not an independent clause, and Choice C makes “Revealing…” a sentence fragment.
 
 119.
 
@@ -1793,7 +1869,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The main clause is “Power plants like Platanares supply only a small fraction of Honduras’s electricity, though,” where “though” (meaning “however”) contrasts with the previous sentence’s praise of the plant as dependable. The rest, “the scarcity of sites … limiting the widespread development of such systems,” has no main verb (“limiting” is a participle), so it is an absolute phrase, not an independent clause. A comma correctly attaches it to the main clause.
+
+Choices A and B use a semicolon, which must join two independent clauses, but the absolute phrase is not one. Choice C makes “though” a conjunction introducing “the scarcity … limiting…,” but a “though” clause needs a full verb, so the sentence is ungrammatical.
 
 120.
 
@@ -1808,7 +1886,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Round Rock Chapter … is one of the 110 chapters of the Navajo Nation” and “In Diné bizaad …, the chapter is called Tsé Nikání” are two independent clauses, so a period correctly separates them. Choice A joins them with “and” but no comma, Choice B is a run-on, and Choice C is a comma splice.
 
 121.
 
@@ -1823,7 +1901,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The title “A Tear” identifies which hit song is meant, so it is essential and takes no punctuation between “song” and the title. Choices A, B and C all wrongly separate “song” from the title.
 
 122.
 
@@ -1838,7 +1916,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In “British artist Chris Killip,” the title “artist” is followed directly by the name it identifies, so no punctuation belongs between them. Choices A, B and D all wrongly separate the title from the name.
 
 123.
 
@@ -1853,7 +1931,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “That aims to bring adjutants back from near extinction” is an essential clause identifying which conservation effort is meant, so no punctuation goes between “effort” and “that.” Choices B, C and D all wrongly separate the noun from its essential clause.
 
 124.
 
@@ -1868,7 +1946,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says the poles have stayed roughly in place for 20 million years. The next clause contrasts with that, “This has not always been the case, though,” so “though” (meaning “however”) belongs with this clause and is set off by a comma. A semicolon then joins it to the second independent clause, which explains the point: the poles have swapped places several times.
+
+Choice B makes “though” a conjunction introducing the second clause, which creates an illogical contrast; the pole swaps support “not always the case,” they do not contrast with it. Choice C places “though” at the start of the second clause, with the same illogical contrast. Choice D joins two independent clauses with only a comma, a comma splice.
 
 125.
 
@@ -1883,7 +1963,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The US Geological Survey compiles such data in several ways” is a complete clause, and a colon can introduce the list that follows: “by exchanging…, by linking…, and by maintaining….” Choice B uses a semicolon, but the list is not an independent clause, and Choice C leaves the list as a fragment. Choice D places the colon between the preposition “by” and its object, which is not allowed.
 
 126.
 
@@ -1898,7 +1978,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Since 1985, such de jure judicial independence has become more prevalent among constitutions” is an independent clause, and so is “enacted in 1995, Armenia’s constitution contains four such features.” A semicolon joins them. Placing “enacted in 1995” at the start of the second clause makes it an introductory modifier of “Armenia’s constitution,” giving that constitution’s date as an example of a post-1985 constitution.
+
+Choice A joins the two independent clauses with only a comma, a comma splice. Choices B and C attach “enacted in 1995” to “constitutions” in the first clause, so the sentence illogically says the trend “since 1985” concerns constitutions enacted in 1995, and Armenia’s example loses its date.
 
 127.
 
@@ -1913,7 +1995,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Her work … often references at least one of several themes” is a complete clause, and a colon can introduce the list that names those themes: “movement, the environment, and Kalabari culture.” Choice A uses a semicolon, but the list is not an independent clause. Choice B leaves the list as a fragment, and Choice C runs “themes movement” together with no punctuation.
 
 128.
 
@@ -1928,7 +2010,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “According to legal researchers James Melton and Tom Ginsburg” is a nonessential phrase that interrupts the subject “Iceland’s constitution” and its verb “contains,” so it must be set off by matching commas. The title “researchers” comes right before the names with no comma. Choices A and B lack the closing comma before “contains,” and Choices B and D wrongly separate “researchers” from the names.
 
 129.
 
@@ -1943,7 +2025,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Ratified in 1804” is a nonessential phrase between the subject “The 12th amendment” and its verb “separated,” so it is set off by matching commas; the comma after “amendment” needs a partner after “1804.” Choice A uses a dash, which does not match the opening comma, Choice C omits the closing comma, and Choice D uses a colon, which cannot close the phrase.
 
 130.
 
@@ -1958,7 +2040,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Artists” and “years” are simple plural nouns here: the style was developed by Navajo Nation artists, over 160 years ago. Neither word owns anything that follows it, so neither takes an apostrophe. Choices B, C and D add possessive apostrophes (“years’,” “artist’s,” “year’s,” “artists’”) where no possession exists, and Choice C also makes “artist” singular.
 
 131.
 
@@ -1973,7 +2055,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says many of Homer’s works are lost. The next clause pushes back on that worry, “Scholars … needn’t despair, though,” so “though” (meaning “however”) belongs with this clause and is set off by a comma. A semicolon then joins it to the second independent clause, “they can still procure a copy of Homer’s Odyssey,” which explains why they need not despair.
+
+Choices A and C make “though” a conjunction introducing “they can still procure…,” which creates an illogical contrast; being able to get the Odyssey is the reason not to despair, not a contrast with it. Choice D joins two independent clauses with only a comma, a comma splice.
 
 132.
 
@@ -1988,7 +2072,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Egyptologists have commonly divided ancient Egyptian history into three primary periods” is a complete clause, and a colon can introduce the list that names those periods: “the Old Kingdom…, the Middle Kingdom…, and the New Kingdom.” Choice B leaves the list as a fragment, and Choice C uses a semicolon, but the list is not an independent clause. Choice D’s comma does not clearly signal that what follows names the three periods.
 
 133.
 
@@ -2003,7 +2087,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence lists three factors, and the items themselves contain commas (for example, “velocity upon entering Earth’s mesosphere, with higher-velocity meteoroids releasing more energy”). When list items contain commas, semicolons separate the items. The text already uses “; and atmospheric fluctuations” before the third item, so a semicolon must also separate the first item (“the size and composition of the meteoroids”) from the second (“their velocity…”).
+
+Choice A uses a comma, which makes the separators inconsistent and blurs where each item ends. Choice B uses a dash, which also breaks the semicolon pattern. Choice D uses a period, which cuts the list into fragments.
 
 134.
 
@@ -2018,7 +2104,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “photographer” comes directly before the name “Mária Švarbová” with no comma. The name already identifies the person, so “who aptly describes her photos…” is a nonessential clause and is set off with a comma. Choice A omits that comma, and Choices B and D wrongly separate “photographer” from the name.
 
 135.
 
@@ -2033,7 +2119,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Puerto Rico’s museums” is the subject of the verb “showcase,” and no punctuation may separate a subject from its verb. Choices B, C and D all insert punctuation between them.
 
 136.
 
@@ -2048,7 +2134,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “These are just two examples of … what is arguably the most prestigious award for a person of letters” is a complete clause, and a colon can introduce the name of that award, “the Nobel Prize in Literature.” The phrase “for a person of letters” describes “award,” so it must stay attached to it with no punctuation.
+
+Choices A and B use a semicolon, but “the Nobel Prize in Literature” is not an independent clause. Choice A also separates “award” from “for a person of letters.” Choice C puts the colon between “award” and its modifier “for a person of letters” and leaves no punctuation before “the Nobel Prize in Literature.”
 
 137.
 
@@ -2063,7 +2151,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “chemistry professor Yugang Sun and his colleagues at Temple University,” and its verb is “developed.” The title “professor” comes directly before the name with no comma, and no comma is needed between the two parts of the compound subject. Choice B adds an unneeded comma inside the subject, and Choices C and D wrongly separate “professor” from the name.
 
 138.
 
@@ -2078,7 +2166,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A dash after “that” opens the interrupting phrase “assuming solar panel installers’ cooperation.” A second dash must close it, so the main clause can continue: “this practice has the potential to increase….” Matching punctuation is required for an interrupting element.
+
+Choice A leaves the dash unclosed and runs “cooperation this practice” together. Choice B uses a colon, and Choice D uses a comma; neither matches the opening dash, so the interruption is never properly closed.
 
 139.
 
@@ -2093,7 +2183,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The author-as-juggler performs a routine” is a complete clause, and a colon can introduce the list that explains the routine: “the gathering…, the tossing…, and the catching….” Choice A uses a semicolon, but the list is not an independent clause, and Choice C leaves the list as a fragment. Choice B’s comma does not clearly signal that the list explains what the routine is.
 
 140.
 
@@ -2108,7 +2198,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “essayist” comes directly before the name “Carolyn Servid” with no comma. “Author of Of Landscape and Longing” is a nonessential appositive that adds information about Servid, so a comma sets it off. Choice A omits that comma, and Choices B and D wrongly separate “essayist” from the name.
 
 141.
 
@@ -2123,7 +2213,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The title “Little Marie” identifies which hit song is meant, so it is essential and takes no punctuation between “song” and the title. Choices B, C and D all wrongly separate “song” from the title.
 
 142.
 
@@ -2138,7 +2228,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence lists three factors, and the items themselves contain commas (for example, “velocity upon entering Earth’s mesosphere, with higher-velocity meteoroids releasing more energy”). When list items contain commas, semicolons separate the items. The text already uses “; and atmospheric fluctuations” before the third item, so a semicolon must also separate the first item (“the size and composition of the meteoroids”) from the second (“their velocity…”).
+
+Choice A uses a dash and Choice B uses a comma; both break the semicolon pattern and blur where each item ends. Choice D uses a period, which cuts the list into fragments.
 
 143.
 
@@ -2153,7 +2245,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The modeling belongs to astronomers, a plural group, so the plural possessive “astronomers’” is needed. The trajectory belongs to one object, 55576 Amycus, so the singular possessive “object’s” is needed.
+
+Choice A uses the singular possessive “astronomer’s,” which would need an article (“an astronomer’s”) and does not fit a general reference to astronomers. Choices C and D leave “astronomers” without the possessive apostrophe it needs before “modeling,” and Choice C also makes “objects” a plural with no possessive, even though there is only one object.
 
 144.
 
@@ -2168,7 +2262,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says many of Agatharchides’s works are lost. The next clause pushes back on that worry, “Scholars … needn’t despair, though,” so “though” (meaning “however”) belongs with this clause and is set off by a comma. A semicolon then joins it to the second independent clause, “they can still procure a copy of … De Mari Erythraeo,” which explains why they need not despair.
+
+Choices C and D make “though” a conjunction introducing “they can still procure…,” which creates an illogical contrast; being able to get the treatise is the reason not to despair, not a contrast with it. Choice A joins two independent clauses with only a comma, a comma splice.
 
 145.
 
@@ -2183,7 +2279,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Exemplars of Stigler’s law abound” is a complete clause, and a colon can introduce the examples that follow. The examples share one pattern, field then example: “in mathematics, there is the Argand diagram; in astronomy, the Cassegrain reflector; and in physics, the Fermi paradox.” So “in mathematics” must start the first item and be followed by a comma, matching the later items.
+
+Choice A joins the independent clauses “Exemplars … abound” and “in mathematics, there is the Argand diagram” with only a comma, a comma splice. Choices B and D attach “in mathematics” to “abound,” so the first item no longer matches the “in astronomy, …” and “in physics, …” pattern, and the sentence says exemplars abound in mathematics alone; Choice D also uses a semicolon where a colon is needed to introduce the examples.
 
 146.
 
@@ -2198,7 +2296,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says Scheme is called a compiled language because it uses a compiler. The next clause qualifies that, “Compiling isn’t exclusive to certain programming languages, however,” so “however” belongs with this clause and is set off by a comma. A semicolon then joins it to the second independent clause, “any language can incorporate this tool,” which explains the point.
+
+Choices A and C place “however” at the start of the second clause, signaling a contrast between “isn’t exclusive to certain languages” and “any language can incorporate this tool.” Those ideas agree, so the contrast is illogical. Choice B joins two independent clauses with only commas, a comma splice.
 
 147.
 
@@ -2213,7 +2313,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence is a statement, so it ends with a period, and “what has earned him his enduring fame” keeps normal statement word order (subject “what,” verb “has earned”). Choices A and B wrongly end a statement with a question mark, and Choices B and C scramble the word order so that the fame illogically earns him something.
 
 148.
 
@@ -2228,7 +2328,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A dash after “NATO” opens the interrupting list of examples: “including Iceland…; Hungary…; and Bulgaria, which joined in 2004.” A second dash must close it, so the main clause continues with its verb: “All member nations … are committed….”
+
+Choice A uses a semicolon, which would wrongly suggest another list item. Choice B uses a comma and Choice C uses no punctuation; neither matches the opening dash, so the interruption is never properly closed.
 
 149.
 
@@ -2243,7 +2345,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Hanseatic League member city Rostock” is the subject of the verb “was … located.” The name “Rostock” directly follows “city” with no comma, and no punctuation may separate a subject from its verb. Choices A, B and C add commas inside the subject or between the subject and the verb.
 
 150.
 
@@ -2258,7 +2360,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the deep and humorous voice behind the character Tamatoa the crab,” and its verb is “belongs.” The name “Tamatoa the crab” identifies which character, so it is essential and takes no comma, and no punctuation may separate a subject from its verb. Choice B puts a comma between the subject and “belongs,” Choice C adds a colon and a comma, and Choice D wrongly separates “character” from the name.
 
 151.
 
@@ -2273,7 +2375,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In “French portrait artist Marie-Denise Villers,” the title is followed directly by the name it identifies, so no punctuation belongs between them. Choices A, C and D all wrongly separate the title from the name.
 
 152.
 
@@ -2288,7 +2390,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A dash after “photographs” opens an interrupting description: “both of interviewees and the items they described, from hair to grass to sculptures.” A second dash must close it, so the sentence can continue, “to powerful effect.” Within the interruption, a comma correctly sets off “from hair to grass to sculptures,” which gives examples of the items described.
+
+Choice A never closes the dash interruption, so “sculptures to powerful effect” runs together. Choice C closes the interruption too early, after “described,” leaving “from hair to grass to sculptures,” outside it with a comma that matches nothing. Choice D uses a colon and still never closes the dash.
 
 153.
 
@@ -2303,7 +2407,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The student discovered biographical sketches of two other Black Americans who served in Congress” is a complete clause, and a colon can introduce the two people it refers to: “Ralph Harold Metcalfe … and Alton R. Waldon Jr.” Choice B uses a semicolon, but the names are not an independent clause, Choice C leaves the names as a fragment, and Choice D runs “Congress Ralph Harold Metcalfe” together.
 
 154.
 
@@ -2318,7 +2422,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says most sand is beige. The next clause contrasts with that, “The sand at Balos Beach … is a more unusual shade, though,” so “though” (meaning “however”) belongs with this clause and is set off by a comma. A semicolon then joins it to the second independent clause, “deposits of crushed coral … lend the sand a unique pink hue,” which explains the unusual shade.
+
+Choice A makes “though” a conjunction introducing the second clause, which creates an illogical contrast; the coral deposits explain the unusual shade rather than contrast with it. Choice B puts “though deposits … lend…,” a dependent clause, after a semicolon, leaving it as a fragment. Choice C joins two independent clauses with only commas, a comma splice.
 
 155.
 
@@ -2333,7 +2439,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Wildlife biologist Dr. Purnima Devi Barman” is the subject of the verb “is.” The title comes directly before the name with no comma, and no punctuation may separate a subject from its verb. Choices A, B and C all wrongly separate the title from the name.
 
 156.
 
@@ -2348,7 +2454,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The relative clause “which are skeletal muscles” describes the two muscles, so it must come right after the compound subject “The vastus lateralis and the infraspinatus.” Set off by matching commas, it leaves the main clause intact: the muscles “are cylindrical in shape and help move the femur and scapula, respectively.”
+
+Choices A, B and D place “which are skeletal muscles” after “cylindrical,” “help,” or “shape,” so the clause seems to describe the wrong word and also breaks up the phrases “cylindrical in shape” or “help move.”
 
 157.
 
@@ -2363,7 +2471,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “It was February of 1886 when Vincent van Gogh completed Behind the Hedge” is a complete sentence, so a period ends it. The next sentence has the subject “The drawing,” a nonessential appositive set off by matching commas (“one of dozens to be featured in the upcoming exhibition”), and the verb “is.”
+
+Choice A joins two independent clauses with only commas, a comma splice. Choice B runs “Behind the Hedge the drawing” together and starts the next sentence with “One of dozens …, is,” which puts a comma between a subject and its verb. Choice C makes the same error in its second sentence.
 
 158.
 
@@ -2378,7 +2488,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Exemplars of Stigler’s law abound” is a complete clause, and a colon can introduce the examples that follow. The examples share one pattern, field then example: “in probability theory, there is the Chernoff bound; in mathematics, Euler’s number; and in physics, the Cavendish balance.” So “in probability theory” must start the first item and be followed by a comma, matching the later items.
+
+Choice A joins the independent clauses “Exemplars … abound” and “in probability theory, there is the Chernoff bound” with only a comma, a comma splice. Choices C and D attach “in probability theory” to “abound,” so the first item no longer matches the “in mathematics, …” and “in physics, …” pattern; Choice C also uses a semicolon where a colon is needed to introduce the examples.
 
 159.
 
@@ -2393,7 +2505,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “With over two millennia of climate data in its tree rings” is an introductory phrase, and a comma separates it from the main clause “a single tree like this … can tell the history of the world.” Choices B and D leave the introductory phrase as a fragment, and Choice C uses “and,” which cannot join a phrase to a clause.
 
 160.
 
@@ -2408,7 +2520,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The transit method … has detected previously unknown exoplanets at vast distances from Earth” is a complete clause, and a colon can introduce the list of examples. Each item follows one pattern, distance then planet: “at 41 light-years away, the super Earth TRAPPIST-1 b; at 352 light-years away, the super Earth Kepler-102 f; and….” So “at 41 light-years away” must begin the first item and be followed by a comma.
+
+Choices B and D attach “at 41 light-years away” to “Earth,” breaking the parallel pattern and implying that Earth is 41 light-years away; Choice D also gives no colon to introduce the list. Choice C sets the distance off with commas but has no colon, so nothing introduces the semicolon-separated list.
 
 161.
 
@@ -2423,7 +2537,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “By being passed down through private libraries” tells how the manuscripts survived, so it attaches to the verb with no punctuation, and no punctuation goes between the preposition “by” and its object. Choice B puts a comma right after “by,” and Choices C and D make “By being passed down…” a fragment.
 
 162.
 
@@ -2438,7 +2552,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “such as ‘erg,’ which refers to … sand dunes” is closed by a dash before the verb “illustrate,” so it must be opened by a dash too; matching dashes set off an interrupting element. Choices A, C and D use a comma, a colon, or no punctuation, none of which matches the closing dash.
 
 163.
 
@@ -2453,7 +2567,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “In addition to having hard hooves that can dig into nearly any groove or crack” is an introductory phrase, and a comma separates it from the main clause “mountain goats have slender bodies….” Choices A and B add “or,” which makes “mountain goats” read as another item after “groove or crack,” and Choice C runs “crack mountain goats” together.
 
 164.
 
@@ -2468,7 +2582,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “such as ‘karst,’ which refers to … sinkholes” is closed by a dash before the verb “illustrate,” so it must be opened by a dash too; matching dashes set off an interrupting element. Choices A, B and D use a comma, a colon, or no punctuation, none of which matches the closing dash.
 
 165.
 
@@ -2483,7 +2597,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “the explosion of a massive star, which blasts … debris into space” is closed by a dash before “that was first detected,” so it must be opened by a dash after “supernova.” Matching dashes set off this definition of a supernova. Choices A, B and D use a colon, a period, or a comma, none of which matches the closing dash.
 
 166.
 
@@ -2498,7 +2612,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The temperatures form a series of three items: “15.4°C at 1:00 a.m., 18.6°C at 11:30 a.m., and 16°C at 5:00 p.m.” Commas separate the items in a series, so a comma follows each of the first two items. Choice A has no commas between items, Choice B omits the comma after the first item, and Choice C wrongly puts commas between each temperature and its time.
 
 ## Reading and Writing
 
@@ -2515,7 +2629,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three deserts, and each item contains an internal comma (“the Syrian Desert, ranked ninth in size”). When list items contain commas, semicolons separate the items. So a semicolon follows “ninth in size,” a comma separates “the Kyzylkum Desert” from “ranked sixteenth,” and another semicolon ends that item before “and the Chalbi Desert, ranked twenty-ninth.”
+
+Choice A swaps the marks, putting a comma between items and a semicolon inside an item. Choice C has no separator between the first two items and no punctuation before “and the Chalbi Desert.” Choice D puts a semicolon inside the second item, splitting “the Kyzylkum Desert” from its rank.
 
 2.
 
@@ -2530,7 +2646,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The radial velocity method … has detected previously unknown exoplanets at vast distances from Earth” is a complete clause, and a colon can introduce the list of examples. Each item follows one pattern, distance then planet: “at 204 light-years away, the Neptune-like planet DMPP-1 b; at 296 light-years away, the gas giant 42 Draconis b; and….” So “at 204 light-years away” must begin the first item and be followed by a comma.
+
+Choices B and C attach “at 204 light-years away” to “Earth,” breaking the parallel pattern and implying that Earth is 204 light-years away; Choice B also gives no colon to introduce the list. Choice A sets the distance off with commas but has no colon, so nothing introduces the semicolon-separated list.
 
 3.
 
@@ -2545,7 +2663,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A dash after the essay’s title opens the interrupting phrase “first published in 1689,” so a second dash must close it before the verb “is.” Choices B, C and D use no punctuation, a comma, or a colon, none of which matches the opening dash.
 
 4.
 
@@ -2560,7 +2678,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence lists three deserts, and each item contains an internal comma (“the Great Basin Desert, ranked tenth in size”). When list items contain commas, semicolons separate the items. So a semicolon follows “tenth in size,” a comma separates “the Namib Desert” from “ranked twenty-third,” and another semicolon ends that item before “and the Registan Desert, ranked twenty-fifth.”
+
+Choice A puts a semicolon inside the second item, splitting “the Namib Desert” from its rank. Choice B swaps the marks, putting a comma between items and a semicolon inside an item. Choice C has no separator between the first two items and no punctuation before “and the Registan Desert.”
 
 5.
 
@@ -2575,7 +2695,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Hundreds” and “exhibits” are simple plurals; nothing belongs to them, so neither takes an apostrophe. Choices A, B and D add possessive apostrophes where no possession exists.
 
 6.
 
@@ -2590,7 +2710,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Craters” and “rocks” are simple plurals (the many craters and rocks on Mars); nothing belongs to them, so neither takes an apostrophe. Choices A, C and D add possessive apostrophes where no possession exists.
 
 7.
 
@@ -2605,7 +2725,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Also known as the greater adjutant” is a nonessential phrase between the subject “Leptoptilos dubius” and its verb “can be found.” It opens with a comma, so a matching comma must close it. Choice A uses a semicolon, Choice B omits the closing punctuation, and Choice D uses a dash, which does not match the opening comma.
 
 8.
 
@@ -2620,7 +2740,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “According to data from the Organisation for Economic Co-operation and Development” is a phrase giving the source of the claim, and a comma correctly attaches it to the main clause. Choice B uses a semicolon and Choice C a period, but the phrase is not an independent clause, so both leave it as a fragment. Choice D adds “and,” which cannot join a clause to a phrase.
 
 9.
 
@@ -2635,7 +2755,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “the gaseous compound quindoxin (C₈H₆N₂O₂),” and its verb is “has.” The name identifies which compound, so it is essential and takes no commas, and no punctuation may separate a subject from its verb. Choices A and D wrongly set the name off from “compound,” and Choices A and C put a comma before “has.”
 
 10.
 
@@ -2650,7 +2770,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “the explosion of a massive star, which blasts … debris into space” is closed by a dash before “that was first detected,” so it must be opened by a dash after “supernova.” Matching dashes set off this definition of a supernova. Choices A, B and D use a comma, a period, or a colon, none of which matches the closing dash.
 
 11.
 
@@ -2665,7 +2785,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “the liquid compound dodecane (C₁₂H₂₆),” and its verb is “has.” The name identifies which compound, so it is essential and takes no commas, and no punctuation may separate a subject from its verb. Choices A and B wrongly set the name off from “compound,” and Choices A and C put a comma before “has.”
 
 12.
 
@@ -2680,7 +2800,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “By supplying grain, textiles, and tin to societies that lacked these valuable items” is an introductory phrase, and a comma separates it from the main clause “the Neo-Assyrian Empire grew….” Choices A and C leave the introductory phrase as a fragment, and Choice B runs “items the Neo-Assyrian Empire” together with no punctuation.
 
 13.
 
@@ -2695,7 +2815,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “By being passed down through private libraries” tells how the manuscripts survived, so it attaches to the verb with no punctuation, and no punctuation goes between the preposition “by” and its object. Choice A puts a comma right after “by,” and Choices C and D make “By being passed down…” a fragment.
 
 14.
 
@@ -2710,7 +2830,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “such as ‘hueco,’ which refers to a water-retaining depression in a rock face” is closed by a dash before the verb “illustrate,” so it must be opened by a dash too; matching dashes set off an interrupting element. Choices A, C and D use a comma, a colon, or no punctuation, none of which matches the closing dash.
 
 15.
 
@@ -2725,7 +2845,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Among the small magazines … was Broom” is a complete sentence (in inverted order: the subject “Broom” follows the verb “was”). “Edited by Harold Loeb and featuring artwork…; poetry…; and fiction…, this magazine publicized…” is a second complete sentence, with an introductory phrase modifying “this magazine.” A period correctly separates the two.
+
+Choice A runs the two clauses together with no punctuation. Choice C’s semicolon could join two clauses in principle, but the second clause already uses semicolons to separate its list items (“Juan Gris; poetry … ; and fiction”), so a semicolon after “Broom” would read as part of that list and make the structure unclear. Choice D joins two independent clauses with only a comma, a comma splice.
 
 16.
 
@@ -2740,7 +2862,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Social, commercial, and cultural” is a series of three adjectives describing “hubs,” and commas separate the items in a series. Choice A uses “and” between the first two items, which is redundant with the later “and,” Choice B uses a semicolon, which does not separate simple list items, and Choice C omits the comma after the first item.
 
 17.
 
@@ -2755,7 +2877,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Though it was designated as mission STS-43” is an introductory dependent clause, and a comma separates it from the main clause “the mission was actually the forty-second flight.” Choice A leaves the “Though…” clause as a fragment, Choice B adds “and,” which cannot follow a dependent clause this way, and Choice D omits the needed comma.
 
 18.
 
@@ -2770,7 +2892,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “By supplying silk, textiles, and leather to societies that lacked these valuable items” is an introductory phrase, and a comma separates it from the main clause “the Sasanian Empire grew….” Choices B and C leave the introductory phrase as a fragment, and Choice D runs “items the Sasanian Empire” together with no punctuation.
 
 19.
 
@@ -2785,7 +2907,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “In favor of a direct trade system that requires…” completes the verb phrase “eschew currency,” and “that requires…” is an essential clause identifying which system, so no punctuation is needed. Choices A and C add unneeded commas (Choice C separating “system” from its essential “that” clause), and Choice D adds a dash that is never closed.
 
 20.
 
@@ -2800,7 +2922,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The world’s many geothermal power plants leverage an array of technologies” is a complete clause, and a colon can introduce the examples. Each example follows one pattern, country then plant: “in Japan, the Kakkonda plant uses…; in Italy, the Larderello plant’s…; and in Iceland, the Husavik plant’s….” So “in Japan” must start the first example and be followed by a comma.
+
+Choice A joins the independent clauses with only a comma, a comma splice. Choices C and D attach “in Japan” to “technologies,” so the first example no longer matches the “in Italy, …” and “in Iceland, …” pattern; Choice D also uses a semicolon where a colon is needed to introduce the examples.
 
 21.
 
@@ -2815,7 +2939,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “In favor of a direct trade system that requires…” completes the verb phrase “eschew currency,” and “that requires…” is an essential clause identifying which system, so no punctuation is needed. Choices B and D add unneeded commas (Choice D separating “system” from its essential “that” clause), and Choice C adds a dash that is never closed.
 
 22.
 
@@ -2830,7 +2954,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The former in a repository at … and the latter in a repository at …” has no verb, so it is not an independent clause; it is a phrase that adds detail to the main clause and is attached with a comma. Choices B and C use a semicolon or period, which need an independent clause after them, and Choice D adds “and,” which would also need a full clause.
 
 23.
 
@@ -2845,7 +2969,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “New types of polymers have been engineered to repair themselves” and “Upon fracture, aided by embedded microcapsules, such materials begin to self-heal” are two independent clauses, so a period correctly separates them. Choices A, B and C all join the two clauses with only a comma (after “fracture” or after “microcapsules”), a comma splice.
 
 24.
 
@@ -2860,7 +2984,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The previous sentence says the researchers’ work “relies heavily on simulations.” The next clause contrasts with that, “Lai and Muñoz recognize the need for direct observation, however,” so “however” belongs with this clause and is set off by commas. What follows, “recommending evolving binary star systems…,” is a participial phrase, not an independent clause, so a comma attaches it.
+
+Choices B and D use a semicolon, and Choice C a period, before or after “however,” but “recommending…” is not an independent clause, so each leaves it as a fragment. Choices B and C also attach “however” to the recommendation, but the contrast is between relying on simulations and needing direct observation.
 
 25.
 
@@ -2875,7 +3001,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A dash after “postmodern dance” opens an interrupting description, “which demystifies traditional choreography … (such as clumsiness, weightiness, resistance, and gravity).” The parenthesis closes the examples, and then a second dash must close the whole interruption so the main clause can continue: “bringing the principles of postmodern dance … to video.”
+
+Choice A uses a comma and Choice B a semicolon, neither of which matches the opening dash; the semicolon also cuts off “to video” as a fragment. Choice D never closes the dash interruption.
 
 26.
 
@@ -2890,7 +3018,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first independent clause ends with “the Emmy, Grammy, Oscar, and Tony awards, respectively,” where “respectively” matches each award to television, music, film, and stage and so belongs with that clause, set off by a comma. A semicolon then joins the second independent clause, “the achievement is known as ‘winning the EGOT.’”
+
+Choice A joins the two independent clauses with only a comma, a comma splice. Choice B moves “respectively” into the second clause, where it makes no sense. Choice C’s dash would pair with the earlier dash after “entertainment,” enclosing the list of awards as an interruption and leaving the two independent clauses joined with no proper punctuation.
 
 27.
 
@@ -2905,7 +3035,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Renowned chef and culinary instructor Fu Pei-mei” is the subject of the verb “taught.” The titles come directly before the name with no comma, and no punctuation may separate a subject from its verb. Choices A, C and D add commas (or a dash) that split the titles from each other or from the name.
 
 28.
 
@@ -2920,7 +3050,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “To collect such data by means of social media does raise a serious ethical concern” is a complete clause, and a colon can introduce the explanation of that concern. After the colon, “though terms of service stipulate that platforms can analyze users’ accounts and posts” is a dependent clause attached to the main clause “users are not informed when their data are included in behavioral studies.”
+
+Choices A and B put “though” with the first clause and then a semicolon or colon, which turns “terms of service stipulate…” into an independent clause; it is then joined to “users are not informed…” with only a comma, a comma splice. Choice C makes “though terms of service stipulate…” a dependent clause between two independent clauses that are joined only by commas, also a comma splice.
 
 29.
 
@@ -2935,7 +3067,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Alberto Gabriele … tracks the transnational dissemination of works by … Braddon via the magazine Belgravia” is a complete sentence. “Published from 1866 to 1899 and distributed throughout … Melbourne, Adelaide, and Hobart; … Brussels, Paris, and Turin; and cities in Turkey, India, and Jamaica, this magazine helped…” is a second complete sentence, with an introductory phrase modifying “this magazine.” A period correctly separates the two.
+
+Choice A joins two independent clauses with only a comma, a comma splice, and Choice D runs them together with no punctuation. Choice B’s semicolon could join two clauses in principle, but the second clause already uses semicolons to separate its list of places, so a semicolon after “Belgravia” would read as part of that list and make the structure unclear.
 
 30.
 
@@ -2950,7 +3084,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence ends with the patent date, and the dash adds a comment on it: April 10, 1906, was “roughly six weeks earlier” than the Wright brothers’ May 22, 1906, patent. A period then ends that sentence, and a new sentence begins: “Page’s only model had been suspiciously destroyed….”
+
+Choice A’s second dash would set off “roughly six weeks earlier” as an interruption, leaving two independent clauses fused with no proper punctuation. Choice B is grammatical, but it attaches “roughly six weeks earlier” to the model’s destruction, which illogically dates that event to early 1906; the text says it happened en route to the 1904 World’s Fair. Choice C runs “1906 roughly six weeks earlier” together and has the same illogical meaning, along with a comma splice.
 
 31.
 
@@ -2965,7 +3101,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Because of its malleability” is a nonessential phrase inside the clause “that … could be easily carved.” It opens with a comma after “that,” so a matching comma must close it before “could.” Choices A and D use a dash, which does not match the opening comma, and Choice C omits the closing punctuation.
 
 32.
 
@@ -2980,7 +3116,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The relationship … was the focus of a 2007 study in the United States” and “Led by the researcher Maria K. Hartley, the study examined…” are two independent clauses, so a period correctly separates them. Choice B joins them with only a comma, a comma splice, Choice C is a run-on, and Choice D’s “and” creates an ungrammatical sentence because “the study examined” still has no proper connection.
 
 33.
 
@@ -2995,7 +3131,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The relationship … was the focus of a 2018 study in China” and “Led by the researcher Ming-Hua Song, the study examined…” are two independent clauses, so a period correctly separates them. Choice A joins them with only a comma, a comma splice, Choice C is a run-on, and Choice B’s “and” creates an ungrammatical sentence because “the study examined” still has no proper connection.
 
 34.
 
@@ -3010,7 +3146,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Novelist” is a title placed directly before the name, so no comma separates “novelist” from “Lan Samantha Chang.” The phrase “author of <i>Inheritance</i>” is a nonessential appositive that describes Chang, so a comma must set it off from the name. Choices A and C wrongly put a comma between “novelist” and the name, and choice D leaves out the comma before the appositive.
 
 35.
 
@@ -3025,7 +3161,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The relationship … was the focus of a 2002 study in Australia” and “Led by the researcher Tracy Z. Dawes-Gromadzki, the study examined…” are two independent clauses, so a period correctly separates them. Choice B joins them with only a comma, a comma splice, Choice A is a run-on, and Choice C’s “and” creates an ungrammatical sentence because “the study examined” still has no proper connection.
 
 36.
 
@@ -3040,7 +3176,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Also known as the greater adjutant” is a nonessential phrase between the subject “Leptoptilos dubius” and its verb “can be found.” It opens with a comma, so a matching comma must close it. Choice A omits the closing punctuation, Choice B uses a dash, which does not match the opening comma, and Choice C uses a semicolon.
 
 37.
 
@@ -3055,7 +3191,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Arecibo is well known for Antonio de los Reyes Correa, the 17th-century army captain who once defended the town” and “this distinction has earned it a fitting nickname” are two independent clauses. A comma followed by the conjunction “and” correctly joins them. Choice A is a run-on, Choice B is a comma splice, and Choice D omits the comma needed before “and” when it joins two independent clauses.
 
 38.
 
@@ -3070,7 +3206,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Alpine summits like these were little more than wastelands … as part of a broader aesthetic revolution” and “Initiated by Irish philosopher Edmund Burke, this shift framed mountains as sublime objects…” are two independent clauses, so a period correctly separates them. Choices A and C join them with only a comma, a comma splice, and Choice B’s “that” leaves the sentence ungrammatical because “this shift framed” has no proper connection.
 
 39.
 
@@ -3085,7 +3221,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Rogi André’s photograph ‘Dora Maar’” is the subject of the verb “offers.” The title identifies which photograph, so it is essential, and no punctuation may separate a subject from its verb. Choices B, C and D all wrongly separate “photograph” from its title.
 
 40.
 
@@ -3100,7 +3236,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Jayuya is well known for Los Tres Picachos, the mountain that towers above it” and “this distinction has earned it a fitting nickname” are two independent clauses. A comma followed by the conjunction “and” correctly joins them. Choice A is a run-on, Choice C is a comma splice, and Choice D omits the comma needed before “and” when it joins two independent clauses.
 
 41.
 
@@ -3115,7 +3251,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Cabo Rojo is well known for being the birthplace of Ramón Emeterio Betances y Alacán, one of the leaders of the Puerto Rican independence movement” and “this distinction has earned it a fitting nickname” are two independent clauses. A comma followed by the conjunction “and” correctly joins them. Choice B is a run-on, Choice D is a comma splice, and Choice C omits the comma needed before “and” when it joins two independent clauses.
 
 42.
 
@@ -3130,11 +3266,11 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “San Germán is well known for being home to one of Puerto Rico’s oldest basketball franchises” and “this distinction has earned it a fitting nickname” are two independent clauses. A comma followed by the conjunction “and” correctly joins them. Choice D is a run-on, Choice C is a comma splice, and Choice A omits the comma needed before “and” when it joins two independent clauses.
 
 43.
 
-For nearly nine years, Swedish runner Gunder Hägg held the world record for the mile, a record that stood at 4:01.4 until it was broken in 1954 by an English medical ______ who ran the first sub-four-minute mile.
+For nearly nine years, Swedish runner Gunder Hägg held the world record for the mile, a record that stood at 4:01.4 until it was broken in 1954 by English medical ______ who ran the first sub-four-minute mile.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
 A. student, Roger Bannister
@@ -3145,7 +3281,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “English medical student” is a descriptive title placed directly before the name, so no comma separates it from “Roger Bannister.” The clause “who ran the first sub-four-minute mile” adds information about Bannister, who is already identified by name, so it is nonessential and is set off with a comma.
+
+Choices A and D wrongly put a comma between the title and the name. Choice B leaves out the comma before the nonessential “who” clause.
 
 44.
 
@@ -3160,7 +3298,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Its rapid transit system” already identifies the system (the city’s own), so the name “the Dalian Metro” is a nonessential appositive and must be set off by matching commas before the sentence continues with “in 2003.” Choice A uses a colon and no closing comma, Choice B omits the opening comma, and Choice C omits the closing comma.
 
 45.
 
@@ -3175,7 +3313,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Following the bebop era …, cool jazz emerged as yet another innovative style in jazz music” and “Featuring larger ensembles than those of their predecessors, cool jazz composers like Dave Brubeck emphasized smooth melodies” are two independent clauses, so a period correctly separates them. Choices A and C join them with only a comma, a comma splice, and Choice D runs them together.
 
 46.
 
@@ -3190,7 +3328,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Forms mountains, creates volcanoes, and causes earthquakes” is a series of three verb phrases sharing the subject “the movement of tectonic plates,” and commas separate the items in a series. Choice A uses a semicolon and Choice D a colon, neither of which separates simple list items, and Choice C omits the comma after the first item.
 
 47.
 
@@ -3205,7 +3343,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A dash after “vocal abilities” opens the interrupting phrase “acquiring a sophisticated timbre and precise control over pitch, dynamics, and vibrato.” A second dash must close it so the main clause can continue: “she earned comparisons to opera icon Leontyne Price.”
+
+Choice B uses a colon and Choice D a comma, neither of which matches the opening dash. Choice C never closes the interruption, running “vibrato she earned” together.
 
 48.
 
@@ -3220,7 +3360,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence is complete at “the Poetry Review of America.” Everything after it forms a new sentence: “Edited by William Stanley Braithwaite and featuring poetry by…, essays by…, and reviews of recent books” is a long introductory phrase describing the main clause “this magazine publicized the work….” A period between the two independent clauses is correct.
+
+Choice A uses a semicolon, but the second sentence already uses semicolons to separate the items in its series (“Aldington; essays by…; and reviews”). Another semicolon at the clause boundary makes it unclear which semicolons separate clauses and which separate list items. Choice B runs the two clauses together with no punctuation. Choice C joins two independent clauses with only a comma, a comma splice.
 
 49.
 
@@ -3235,7 +3377,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Poet” is a title placed directly before the name, so no comma separates “poet” from “Eva Saulitis.” “Author of Becoming Earth” is a nonessential description of Saulitis, so a comma sets it off. Choices A and C wrongly put a comma between “poet” and the name, and B leaves out the comma before “author.”
 
 50.
 
@@ -3250,7 +3392,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Writer” is a title placed directly before the name, so no comma comes between “writer” and “Juan Felipe Herrera.” The clause “whose early career… informs the dialogue…” adds nonessential information about Herrera, so a comma sets it off. Choices B and C wrongly separate “writer” from the name, and A leaves out the comma before “whose.”
 
 51.
 
@@ -3265,7 +3407,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence is complete at “the New Freewoman.” The rest is a new sentence: “Edited by Dora Marsden and featuring poetry by…, essays by…, and fiction by Rebecca West” is a long introductory phrase describing the main clause “this magazine publicized the work….” A period between the two independent clauses is correct.
+
+Choice A joins the two independent clauses with only a comma, a comma splice. Choice B uses a semicolon, but the second sentence already uses semicolons to separate the items in its series (“Williams; essays by…; and fiction”), so another semicolon at the clause boundary makes it unclear which semicolons separate clauses and which separate list items. Choice D runs the clauses together with no punctuation.
 
 52.
 
@@ -3280,7 +3424,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Many works… are lost” and “his Elements… is an extant work” are independent clauses, so a period can separate them, and the transition “Conversely” at the start of the new sentence is followed by a comma. Choice A joins the clauses with “and” but no comma before it, B is a comma splice, and D leaves “conversely” without the comma that should follow it.
 
 53.
 
@@ -3295,7 +3439,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The leaves… feature a complex network of radiating veins that provide structural support” is a complete sentence. A new sentence begins with the introductory phrase “Decreasing in thickness from the center to the edges,” which describes “these veins.” Choice B runs the sentences together, and C and D join two independent clauses with only a comma (a comma splice).
 
 54.
 
@@ -3310,7 +3454,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Manatí is well known for its history as a cultural center in the early 20th century” and “this distinction has earned it… ‘the Athens of Puerto Rico’” are independent clauses, and a semicolon can join them. Choice A uses “and” without a comma before it, B runs the clauses together, and C is a comma splice.
 
 55.
 
@@ -3325,7 +3469,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Bertie Marshall… made several innovations to the steel drum” is a complete clause, and what follows is a list of those innovations (wheels, a cover, and amplification). A colon introduces such a list. Choice A’s comma and C’s lack of punctuation run the list into the clause unclearly, and D’s semicolon must be followed by an independent clause, but the list is not one.
 
 56.
 
@@ -3340,7 +3484,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The names “hexafluorobenzene (C6F6) and benzene (C₆H₆)” identify which liquid compounds are meant, so they are essential and are not set off with commas. They are also part of the subject, and no punctuation may come between the subject and its verb “have.” Choices A, B and C all add commas that wrongly set off the names or separate the subject from its verb.
 
 57.
 
@@ -3355,7 +3499,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Many works… are lost” and “his Geographica… is an extant work” are independent clauses, so a period can separate them, and the transition “Conversely” at the start of the new sentence is followed by a comma. Choice B joins the clauses with “and” but no comma before it, C is a comma splice, and D leaves “conversely” without the comma that should follow it.
 
 58.
 
@@ -3370,7 +3514,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Though” here means “however”: it contrasts the novel’s original title with the famous title, “David Copperfield,” given in the previous sentence, so it belongs at the end of the first clause, set off by a comma. The second clause (“while writing and editing, Dickens had planned to call the novel Mag’s Diversions”) is independent, and a semicolon correctly joins the two independent clauses.
+
+Choice B joins the two independent clauses with only commas, a comma splice. Choice C attaches “though” to the second clause, which turns that clause into a dependent clause; a semicolon cannot be followed by a dependent clause. Choice D also makes “though” introduce the second clause, which illogically presents Dickens’s planned title as contrasting with the fact that the novel had a different title, when it actually explains that fact.
 
 59.
 
@@ -3385,7 +3531,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The main clause is “the hands imply an out-of-frame figure.” Before it, “Clasping a microphone” and “one hand bare and the other covered in Persian script” are modifying phrases without full verbs, so commas can link them to the main clause. Choices A, B and D each add “is,” creating a second independent clause joined to the main clause with only a comma (a comma splice).
 
 60.
 
@@ -3400,7 +3546,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Landscape, climate, famous residents, or chief exports” is a simple series, so commas separate the items. The other choices use semicolons, which are not needed here, or leave out commas between items.
 
 61.
 
@@ -3415,7 +3561,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Landscape, climate, famous residents, or chief exports” is a simple series, so commas separate the items. The other choices leave out commas between items or use semicolons, which are not needed here.
 
 62.
 
@@ -3430,7 +3576,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Landscape, climate, famous residents, or chief exports” is a simple series, so commas separate the items. The other choices leave out commas between items or use semicolons, which are not needed here.
 
 63.
 
@@ -3445,7 +3591,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The Delhi Metro” is a nonessential appositive that renames “its rapid transit system,” so it is set off by a pair of matching commas. Choice A leaves out the first comma and D leaves out the second. Choice C’s colon cuts “in 2002” off from the verb “opened” that it modifies.
 
 64.
 
@@ -3460,7 +3606,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The American bison… has a species population of roughly 530,000 members” and “this amount is less than that of the white-tailed deer” are independent clauses, and a semicolon can join them. Choice B is a comma splice. Choices A and C put punctuation between the verb “is” and its complement “less,” which is not allowed.
 
 65.
 
@@ -3475,7 +3621,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence lists three units, and each unit is followed by a description set off by a comma (“the khefa, a unit of length”). Because the items already contain commas, semicolons separate the items: “the khefa, a unit of length; the heqat, a unit of volume; and the heseb, a unit of area.”
+
+Choice A reverses the pattern, using a comma between items and a semicolon inside an item. Choice B puts a semicolon between “the heqat” and its own description. Choice C leaves out the punctuation between the first two items and between the second item and the third, so the series is unclear.
 
 66.
 
@@ -3490,7 +3638,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “How a folktale begins depends largely on the language in which it originates” and “Many folktales told in the Pashto language open with…” are independent clauses, so a period separates them. Choice B is a comma splice, C runs the clauses together, and D also runs them together while adding a comma inside the subject “many folktales.”
 
 67.
 
@@ -3505,7 +3653,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “While analyzing nearly 400 biodiversity studies” tells when the researchers “discovered” the shortcomings, so it is an essential part of the clause and needs no punctuation. Choices A and D cut it off as a fragment or with an unneeded colon, and B’s comma wrongly separates the phrase from the verb it modifies.
 
 68.
 
@@ -3520,7 +3668,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text compares two novels, Northanger Abbey and The Mysteries of Udolpho, and their two protagonists, Catherine and Emily. The experiences belong to the protagonists, and the protagonists belong to the novels. Both words are plural and both are possessive, so each takes an apostrophe after the s: “novels’ protagonists’ experiences.”
+
+Choice A uses singular forms, which would refer to only one novel and one protagonist. Choice B leaves out the possessive apostrophe on “protagonists,” so “protagonists” no longer shows that the experiences belong to them. Choice D uses the singular “novel’s,” but two novels are involved.
 
 69.
 
@@ -3535,7 +3685,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence is one independent clause (“The Territory of Wyoming approved women’s suffrage… before attaining statehood in 1890”) followed by a dependent clause beginning with “while.” “For example” is a nonessential interruption that marks Wyoming as an example of the territories in the first sentence, so it is set off by a pair of commas.
+
+Choice B’s colon breaks the sentence before the dependent “while” clause, which does not work as an explanation or list. Choice C uses a semicolon, but what follows (“while eastern states… did not follow suit…”) is a dependent clause, not an independent one. Choice D also places a semicolon before that dependent clause, and it attaches “for example” to the eastern states instead of to Wyoming.
 
 70.
 
@@ -3550,7 +3702,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “A 2024 analysis has revealed that… maize’s genes can be traced to a second ancestor” is a complete clause, and what follows names that ancestor. A colon can introduce such an identification. Within it, “a highland subspecies of teosinte…” is an appositive describing “mexicana,” so a comma comes after “mexicana.”
+
+Choice A uses a semicolon, but what follows is a noun phrase, not an independent clause. Choice C leaves out all punctuation, running the name and its description into the clause. Choice D leaves the second part (“A highland subspecies of teosinte that was hybridized…”) as a fragment with no main verb.
 
 71.
 
@@ -3580,7 +3734,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A dash after “events” opens an interruption that lists the five prior extinction events. The interruption must close with a matching dash so that the subject “the five prior such events” connects to its verb “predate”: “events—the Ordovician-Silurian…, and the Cretaceous-Tertiary (65 mya)—all predate us.”
+
+Choice B’s semicolon cuts the subject off from its verb, leaving “all predate us” stranded. Choice C leaves the interruption open, running the list straight into “all predate us.” Choice D closes the interruption with a comma, which does not match the opening dash.
 
 73.
 
@@ -3595,7 +3751,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Contrast Panama with the Netherlands, which ceased to be part of the empire in 1648” is a complete clause, and the next clause explains the contrast. A colon can introduce such an explanation. Choice A uses “and” without a comma before it, C is a comma splice, and D turns the year into the number “1,648” and still leaves the clauses run together.
 
 74.
 
@@ -3610,7 +3766,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first part is a complete sentence ending with “rain or snow,” and “This process is called the water cycle” is another, so a period separates them. Choice A runs them together, B uses a question mark for a statement, and C is a comma splice.
 
 75.
 
@@ -3625,7 +3781,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “While analyzing nearly 400 biodiversity studies” tells when the researchers “discovered” the shortcomings, so it is an essential part of the clause and needs no punctuation. Choices A and D cut it off with an unneeded colon or as a fragment, and B’s comma wrongly separates the phrase from the verb it modifies.
 
 76.
 
@@ -3640,7 +3796,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The clause “that many travelers recommend” is essential: it tells which kind of European city Odessa is, so it uses “that” with no comma. Choice A’s “in which” does not fit, because “recommend” needs an object, and the comma is unneeded. Choice C treats the essential clause as nonessential, and D wrongly puts a comma before “that.”
 
 77.
 
@@ -3655,7 +3811,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “How a folktale begins depends largely on the language in which it originates” and “Many folktales told in the Korean language open with…” are independent clauses, so a period separates them. Choice B is a comma splice, C runs the clauses together, and D also runs them together while adding a comma inside the subject “many folktales.”
 
 78.
 
@@ -3670,7 +3826,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence is a direct question (“Why do children resemble…?”), so it ends with a question mark, and “The answer requires…” starts a new sentence. Choice B ends the question with a period, A is a comma splice, and D runs the two sentences together.
 
 79.
 
@@ -3685,7 +3841,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Had” is the verb and “three seasons” is its object, and no punctuation may separate a verb from its object. The colon after “seasons” already introduces the list.
 
 80.
 
@@ -3700,7 +3856,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three “continuations,” and each title is followed by a “which” clause set off by a comma. Because the items already contain commas, semicolons separate the items, as the semicolon after “tourists” shows. So a semicolon is needed after “return” to end the first item, “The Siege of Thebes, which purports to be a new tale told during the pilgrims’ return.”
+
+Choice A leaves no punctuation, running the first item into the second. Choice C uses a period, which would end the sentence in the middle of the list and leave the rest as a fragment. Choice D uses a comma, which is inconsistent with the semicolon after “tourists” and makes it unclear where one item ends and the next begins.
 
 81.
 
@@ -3715,7 +3873,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “During” is a preposition, and “the Late Cretaceous” is its object, so no punctuation may come between them. Choices A, B and D all split the preposition from its object.
 
 82.
 
@@ -3730,7 +3888,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence ends with “were manufactured goods.” The next sentence begins with the noun clause “That Bermuda relies on manufactured goods for the majority of its exports,” which is the subject of the verb “places.” In other words, the fact that Bermuda relies on manufactured goods places it in a more stable position.
+
+Choice A joins two independent clauses with only a comma, a comma splice. Choices B and C make “that” seem to begin a clause describing “goods,” so the sentence becomes one garbled run-on with two main verbs (“were” and “places”) and no boundary between them; C also adds an unneeded comma after “that.”
 
 83.
 
@@ -3745,7 +3905,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The title “Fisherman’s Dock” identifies which photograph is meant, so it is essential and needs no punctuation before it. Choices B, C and D all separate the noun “photograph” from the title that identifies it.
 
 84.
 
@@ -3760,7 +3920,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The human body has three types of muscle tissue” is a complete clause, and a colon introduces the list of the three types that follows. Choice A’s “and” makes no sense before the list, C runs the list into the clause, and D leaves “Smooth, cardiac, and skeletal” as a fragment.
 
 85.
 
@@ -3775,7 +3935,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “In an interview for the book Latina Authors and Their Muses” is an introductory phrase, and a comma separates it from the main clause “the fantasy author Dora Machado revealed….” Choice A’s “and” joins a phrase to a clause illogically, B leaves the phrase as a fragment, and C’s colon follows an incomplete clause.
 
 86.
 
@@ -3790,7 +3950,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence lists three scholars, and each name is followed by a description set off by a comma (“Jeff Todd Titon, a professor at Brown University”). Because the items already contain commas, semicolons separate the items: “…Brown University; George Starks, a professor at Drexel University; and Marisa Parham….”
+
+Choice A leaves out the comma between “George Starks” and his description. Choice B puts a comma after “Brown University,” which is inconsistent with the semicolon after “Drexel University” and makes the series confusing. Choice C also uses only commas between items and leaves out the comma between “George Starks” and his description.
 
 87.
 
@@ -3805,7 +3967,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Drive” is the verb and “their cars” is its object, and no punctuation may separate a verb from its object. Choices A, B and D all split the verb from its object.
 
 88.
 
@@ -3820,7 +3982,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence has two independent clauses: “Heather Sarsons… explores how psychological factors… influence the economic choices that individuals make” and “Sarsons’s research considers the broader effects….” A semicolon joins them. “Moreover” adds the second point, so it begins the second clause and is followed by a comma.
+
+Choice A joins the two clauses with only commas, a comma splice. Choices C and D attach “moreover” to the end of the first clause; but “moreover” signals that something is being added, and the added point is in the second clause. Choice D also leaves the second clause as a separate sentence beginning without a transition, with “moreover” illogically ending the first.
 
 89.
 
@@ -3835,7 +3999,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dash before “now known as” opens an interruption, so a matching dash must close it after “Maunder Minimum” before the sentence continues with “when sunspots were notably scarce.” Choices A, C and D fail to close the interruption with a matching dash.
 
 90.
 
@@ -3850,7 +4014,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “After” is a preposition and “her” is its object, so no punctuation may come between them. The other choices all split the preposition from its object.
 
 91.
 
@@ -3865,7 +4029,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “Mia Heavener’s 2019 novel Under Nushagak Bluff” and the verb is “tells.” The clause “which takes place in a… fishing village” is nonessential and opens with a comma, so a matching comma must close it before “tells.” Choice A makes a fragment, B leaves out the closing comma, and C uses a colon between the subject and its verb.
 
 92.
 
@@ -3880,7 +4044,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The United States Congress honored Cartagena… with one of its highest honors” is a complete clause, and a colon can introduce the specific honor it refers to, “the Congressional Gold Medal.” Choice A’s semicolon is followed by a phrase, not an independent clause; B runs the phrase into the clause unclearly; and D opens a parenthesis that never closes.
 
 93.
 
@@ -3895,7 +4059,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Dr. Rubén G. Mendoza” is the subject and “studies” is its verb, and no punctuation may separate a subject from its verb. Choices B, C and D all put punctuation between them.
 
 94.
 
@@ -3910,7 +4074,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence lists three units, and each unit is followed by a description set off by a comma (“the remen, a unit of area”). Because the items already contain commas, semicolons separate the items: “the remen, a unit of area; the djeba, a unit of length; and the heqat, a unit of volume.”
+
+Choice A reverses the pattern, using a comma between items and a semicolon inside an item. Choice B leaves out the punctuation between the first item and the second and between the second and the third. Choice C puts a semicolon between “the djeba” and its own description.
 
 95.
 
@@ -3925,7 +4091,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Though” here means “however”: it contrasts the novel’s original title with the famous title, “Pride and Prejudice,” given in the previous sentence, so it belongs at the end of the first clause, set off by a comma. The second clause (“while writing and editing, Austen had planned to call the novel First Impressions”) is independent, and a semicolon correctly joins the two independent clauses.
+
+Choice B joins the two independent clauses with only commas, a comma splice. Choice C attaches “though” to the second clause, which turns that clause into a dependent clause; a semicolon cannot be followed by a dependent clause. Choice D also makes “though” introduce the second clause, which illogically presents Austen’s planned title as contrasting with the fact that the novel had a different title, when it actually explains that fact.
 
 96.
 
@@ -3940,7 +4108,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence ends with “the state’s popular vote.” A new sentence begins with the introductory phrase “Inscribed in the US Constitution,” which describes its subject, “the Electoral College.” Choice B runs two independent clauses together, C does too while adding a stray comma, and D joins them with only a comma (a comma splice).
 
 97.
 
@@ -3955,7 +4123,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Writer” (as in “nonfiction writer”) is a title placed directly before the name, so no comma separates it from “Arturo Longoria.” Then “author of Adios to the Brushlands” is a nonessential description of Longoria, so a comma sets it off.
+
+Choice A leaves out the comma before “author.” Choices B and D put a comma between “writer” and the name, wrongly treating the name as nonessential even though it is needed to say which nonfiction writer the editors chose.
 
 98.
 
@@ -3970,7 +4140,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The closing dash after “prominent scholars” shows that “with input from Maureen Mahon, Michael Veal, and other prominent scholars” is an interruption, so it must open with a matching dash after “redesigned.” Choices A and C do not match the closing dash, and D leaves the first part as a fragment.
 
 99.
 
@@ -3985,7 +4155,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Though” here means “however”: it contrasts the reassurance “Scholars… needn’t despair” with the previous sentence, which says many of Varro’s works “have been lost to time.” So “though” belongs at the end of the first clause, set off by a comma. The second clause (“they can still procure a copy…”) is independent, and a semicolon joins the two independent clauses.
+
+Choice A makes “though” introduce the second clause, which illogically contrasts not despairing with being able to get a copy, when the second clause actually explains why scholars needn’t despair. Choice B joins the two independent clauses with only commas, a comma splice. Choice D also puts “though” at the start of the second clause, creating the same illogical contrast.
 
 100.
 
@@ -4060,7 +4232,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “No birder has ever achieved the ultimate goal” is a complete clause, and a colon can introduce an explanation of that goal: “catching an in-person glimpse of all 10,000-plus species.” Choice A runs the explanation into the clause, B leaves it as a fragment, and D’s semicolon is followed by a phrase, not an independent clause.
 
 105.
 
@@ -4075,7 +4247,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence, which defines the RSC and contrasts it with the EgSC, ends after “(EgSC).” The second sentence gives an example of how the RSC works: “With RSC classification, for instance, a population of apes… might be classified as a unique species.” The phrase “With RSC classification” introduces this example, telling which concept would classify the apes, and “for instance” is set off with commas.
+
+Choice B joins two independent clauses with only a comma, a comma splice. Choices C and D attach “with RSC classification” to the end of the first sentence, where it is redundant (that sentence is already about the RSC) and leaves the example without the phrase that sets it up.
 
 106.
 
@@ -4090,7 +4264,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first independent clause ends with “spatial harmony.” The second clause is “this mathematical precision still guides the arrangement….” It is introduced by the phrase “in contemporary iterations” and the phrase “the rooftop garden at Toronto’s Aga Khan Museum being one,” where “one” means one contemporary iteration. A semicolon joins the two independent clauses, and “in contemporary iterations” correctly begins the second, since it is the modern gardens that this precision “still” guides.
+
+Choice B attaches “in contemporary iterations” to the first clause, which is about the ancient charbagh, and leaves “being one” with nothing to refer to. Choice C joins two independent clauses with only commas, a comma splice. Choice D makes the same misattachment as B, with “in contemporary iterations” ending the first sentence.
 
 107.
 
@@ -4105,7 +4281,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends with “surprisingly modest.” The second sentence begins with an introductory phrase, “Compared to peer nation South Korea, a country that imports nearly all its crude oil,” where “a country that imports…” describes South Korea. The main clause is “Saudi Arabia refines only slightly more petroleum.”
+
+Choice A sets off “compared to peer nation South Korea” with dashes, so “a country that imports nearly all its crude oil” seems to describe Saudi Arabia, which contradicts the text; the clauses are also joined only by a comma. Choice C makes the same error, since “A country that imports nearly all its crude oil” now begins a sentence about Saudi Arabia. Choice D joins two independent clauses with only a comma, a comma splice.
 
 108.
 
@@ -4120,7 +4298,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “In 2018, she created Silenced, a tribute to Cambodian pop icon Ros Sereysothea” and “The performance pairs…” are independent clauses, so a period separates them. Choice B runs them together, C adds a “but” that signals a contrast the text does not have (and lacks a comma), and D is a comma splice.
 
 109.
 
@@ -4135,7 +4313,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The clause “whose chemical symbol is Mo” is nonessential and opens with a comma after “Molybdenum,” so a matching comma must close it before the verb “is classified.” Choices A, B and C fail to close it with a matching comma.
 
 110.
 
@@ -4150,7 +4328,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence ends with “at its tip.” The next begins with the introductory phrase “Mimicking potential food items, like worms, shrimp, or small fish,” which describes its subject, “the appendage.” Choice A is a comma splice, B runs the sentences together, and C’s “and” does not create a proper link between the two independent clauses.
 
 111.
 
@@ -4165,7 +4343,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The facsimile… system… coupled rapid message transmission with the ability to accurately render formatting and handwriting” is an independent clause, and so is “in legal transactions, for example, signed documents could now be transmitted across continents in minutes.” A semicolon joins two independent clauses.
+
+Choice A’s “which” has no role in the clause that follows, so the sentence becomes garbled. Choice B joins the two independent clauses with only a comma, a comma splice. Choice C runs the two clauses together with no punctuation.
 
 112.
 
@@ -4180,7 +4360,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends with “for example,” which marks the Great Salt Desert as an example of an arid desert. The new sentence begins with “With a total area of about 77,000 km²,” and its main clause is “it is also one of the largest deserts.” Choice A runs the sentences together, C is a comma splice, and D joins the clauses with “and” but no comma before it.
 
 113.
 
@@ -4195,7 +4375,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Among them Niue…” has no verb; it is a supplementary phrase naming one of the island nations, so a comma attaches it to the main clause. Choices A and D treat the phrase as if it were an independent clause or sentence, and B runs it into the clause with no punctuation.
 
 114.
 
@@ -4210,7 +4390,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The closing dash after “Makhulu” shows that “including Kinky Tail, Mr. T, and Makhulu” is an interruption, so it must open with a matching dash after “coalition.” Removing the interruption leaves the sentence “the lions of the Mapogo coalition… thrived within a part of the park.”
+
+Choice B opens the interruption with a comma, which does not match the closing dash. Choice C has no opening mark at all, so the dash after “Makhulu” separates the subject from its verb. Choice D’s semicolon cuts the subject off from its list and verb, creating fragments.
 
 115.
 
@@ -4225,7 +4407,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence is “This comprehensive resource was first published in 2003, revolutionizing the field of economic research,” where the phrase after the comma describes the resource’s effect. The next sentence begins with “Before its release,” which sets up the contrast with what research was like earlier: “gaps in historical records hindered researchers’ ability….”
+
+Choice A attaches “Revolutionizing the field of economic research before its release” to “gaps in historical records,” so the sentence illogically says the gaps revolutionized the field. Choice C makes the same error and also joins two independent clauses with only a comma. Choice D joins the two independent clauses with only a comma, a comma splice.
 
 116.
 
@@ -4240,7 +4424,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “In early European cartography” is a prepositional phrase modifying “developments,” so no punctuation should separate them. Choices A, C and D all split the phrase from the noun it modifies.
 
 117.
 
@@ -4255,7 +4439,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The comma after “that” opens an interruption, “because of its availability and recently discovered amino compounds.” A matching comma must close it so the relative clause can continue: “that… offered an economical alternative.”
+
+Choice B leaves out the closing comma, so the interruption runs into the verb “offered.” Choice C’s semicolon cuts “offered…” off from its subject “that,” leaving a fragment. Choice D closes with a dash, which does not match the opening comma.
 
 118.
 
@@ -4270,7 +4456,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Among them Palau…” has no verb; it is a supplementary phrase naming one of the island nations, so a comma attaches it to the main clause. Choices C and D treat the phrase as if it were an independent clause or sentence, and B runs it into the clause with no punctuation.
 
 119.
 
@@ -4285,7 +4471,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence ends with “James Joyce’s novel Ulysses.” The next sentence begins with a long introductory phrase, “Stamping all 4,311 ‘-ing’ verbs onto individual corks that capped empty wine bottles and creating 4,311 postcards…,” which describes the subject of the main clause, “she forged a visual connection….” Here “that capped empty wine bottles” correctly describes the corks.
+
+Choice A leaves “That capped empty wine bottles and creating… she forged…” as a garbled sentence. Choice B runs two independent clauses (“Elida Tessler extracted…” and “she forged…”) together with no boundary. Choice D joins those two independent clauses with only a comma, a comma splice.
 
 120.
 
@@ -4300,7 +4488,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “It was the kind of challenge that would set any art curator’s mind into motion” is a complete clause, and a colon can introduce the explanation of that challenge: “finding that elusive thread….” Choice B’s colon splits “finding” from its object, C’s semicolon is followed by a phrase, not an independent clause, and D leaves “Finding that elusive thread…” as a fragment.
 
 121.
 
@@ -4315,7 +4503,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The relative clause is “that… are important to US civil rights history,” which describes the two dates. It is essential, so no comma comes before “that.” Inside it, “given each group’s commitment to advancing Latino rights” is an interruption, and the comma after “rights” shows it must open with a matching comma after “that.”
+
+Choice B leaves out the opening comma, so the closing comma wrongly separates “that” from its verb “are.” Choice C puts a comma before the essential clause and still leaves the interruption unbalanced. Choice D opens the interruption with a dash, which does not match the closing comma.
 
 122.
 
@@ -4330,7 +4520,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dash after “made” opens an interruption, “adding a stiffened leather sole and hardened toe box,” which explains the modifications. A matching dash must close it so the subject “The modifications she made” connects to its verb “began.”
+
+Choice A closes with a colon, C with a comma, and neither matches the opening dash. Choice D does not close the interruption at all, so it runs into the verb “began.”
 
 123.
 
@@ -4345,7 +4537,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The purpose of these ancient games was threefold” is a complete clause, and a colon introduces the list of the three purposes. Choice A runs the list into the clause, B leaves the list as a fragment, and D’s semicolon is followed by a list, not an independent clause.
 
 124.
 
@@ -4360,7 +4552,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence lists three skills, and the second item contains a comma (“during aerial maneuvers, such as vertical loops”). Because of that, semicolons separate the items, as the semicolon before “and even walking” shows. So a semicolon belongs after “target” to end the first item, “standing on the wing… and shooting a bow and arrow at a target.”
+
+Choice A uses a period, which leaves the rest of the list as a fragment. Choice B leaves no punctuation, running the first item into the second. Choice C uses a comma, which is inconsistent with the later semicolon and makes it unclear where the items begin and end.
 
 125.
 
@@ -4375,7 +4569,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Novelist” is a title placed directly before the name, so no comma separates it from “Elena Brooks.” Then “author of The Orchard House” is a nonessential description of Brooks, so a comma sets it off.
+
+Choice A puts a comma between “novelist” and the name and leaves out the comma before “author.” Choice B puts a comma between “novelist” and the name, wrongly treating the name as nonessential even though it is needed to say which novelist the editors chose. Choice C leaves out the comma before “author.”
 
 126.
 
@@ -4390,7 +4586,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “On” is a preposition and “slippery surfaces” is its object, so no punctuation may come between them. The other choices all split the preposition from its object.
 
 127.
 
@@ -4405,7 +4601,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Reds, greens, and yellows” is a simple series, so commas separate the items. Choice A leaves out both commas, B uses an unneeded semicolon, and D leaves out the comma between “reds” and “greens.”
 
 128.
 
@@ -4420,7 +4616,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Novelist” is a title placed directly before the name, so no comma separates it from “Louise Erdrich.” Then “author of The Night Watchman” is a nonessential description of Erdrich, so a comma sets it off.
+
+Choice A puts a comma between “novelist” and the name, wrongly treating the name as nonessential even though it is needed to say which novelist the editors chose. Choice B leaves out the comma before “author.” Choice C makes both errors: it adds the comma after “novelist” and leaves out the one before “author.”
 
 129.
 
@@ -4585,7 +4783,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “For example” marks the Great Salt Desert as an example of an arid desert, so it belongs with the first clause, set off by a comma. The next clause, “it is one of the largest deserts in the world,” is independent, and a semicolon joins the two. Choices B and D join two independent clauses with only a comma (a comma splice), and C attaches “for example” to the second clause, illogically making the desert’s size an example of something.
 
 140.
 
@@ -4600,7 +4798,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Mexican Gothic” is the title that identifies which novel is meant, so it is essential and needs no punctuation before it. The other choices all separate “novel” from the title that identifies it.
 
 141.
 
@@ -4615,7 +4813,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The student discovered biographical sketches of two other Black Americans who served in Congress” is a complete clause, and a colon introduces the two names that follow. Choices A and B leave the names as a fragment, and D’s comma makes the names look like they rename “Congress.”
 
 142.
 
@@ -4630,7 +4828,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Two independent clauses joined by the conjunction “but” need a comma before “but” and none after it. Choice A adds an unneeded comma after “but,” B is a comma splice, and D leaves out the comma before “but.”
 
 143.
 
@@ -4645,7 +4843,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “There is a common misconception that all cats detest water” and “the fishing cat… proves this assumption is false” are independent clauses, and a semicolon can join them. Choice B is a comma splice and C runs the clauses together. Choice D’s dash would signal that what follows explains or names “water,” but the second clause contradicts the misconception instead.
 
 144.
 
@@ -4660,7 +4858,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Theories have been put forth about what most influences our cultural tastes” is a complete clause, and a colon introduces the list of three options that follows: “genes, family experience, or environment.” Choice B’s semicolon is followed by a list, not an independent clause, and C and D run the list into the clause unclearly.
 
 145.
 
@@ -4675,7 +4873,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “A nickname that alludes to what the area is well known for” is complete, since “for” belongs with “known.” A colon after it introduces what the area is known for: “Antonio de Correa, the 17th-century army captain who once defended the town.” This matches the pattern in the first sentence’s examples of nicknames tied to “famous residents.”
+
+Choice B splits “known” from “for,” placing the colon in the middle of the phrase. Choice C puts a comma inside “well known” and does not separate the clause from the name. Choice D’s semicolon is followed by a noun phrase, not an independent clause.
 
 146.
 
@@ -4690,7 +4890,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second sentence contains two independent clauses: “Brothers Andre and Edouard Michelin sought to increase profits… visiting the guide’s recommended hotels and restaurants” and “as it grew in scope and influence, the guide had its modest French eateries replaced….” A semicolon joins two independent clauses.
+
+Choice A runs the two clauses together. Choice C uses “and” with no comma before it, which also blurs the series “hotels and restaurants.” Choice D joins the two independent clauses with only a comma, a comma splice.
 
 147.
 
@@ -4705,7 +4907,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Dozens of… sites… have been added to an important list” is a complete clause, and a colon can introduce the name of that list: “the Hawaii Register of Historic Places.” Choice B leaves the name as a fragment, C’s semicolon is followed by a phrase, not an independent clause, and D runs the name into the clause.
 
 148.
 
@@ -4720,7 +4922,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “By” is a preposition and “a nickname” is its object, so no punctuation may come between them. The other choices all split the preposition from its object.
 
 149.
 
@@ -4735,7 +4937,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Cut, bent, and welded” is a simple series of three verbs, so commas separate them, with no punctuation after “and.” Choice A adds a comma after “and,” C uses an unneeded semicolon, and D leaves out the comma between “cut” and “bent.”
 
 150.
 
@@ -4750,7 +4952,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The student discovered biographical sketches of two other Black Americans who served in Congress” is a complete clause, and a colon introduces the two names that follow. Choices A and C leave the names as a fragment, and D runs them into the clause, as if they were part of “Congress.”
 
 151.
 
@@ -4765,7 +4967,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “However” contrasts this sentence with the previous one: Chambers is best known for his time at Sugar Hill Records, yet he did not play on its classic song. So “however” belongs at the end of the first clause, set off by a comma (placed inside the closing quotation mark). The second clause, “he joined the label after the song’s release,” is independent and explains why, so a semicolon joins the two clauses.
+
+Choice A joins the two independent clauses with only commas, a comma splice. Choice C attaches “However” to the second clause, illogically contrasting his late arrival with not playing on the song, when it actually explains it. Choice D runs the clauses together with no punctuation.
 
 152.
 
@@ -4780,7 +4984,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Respectively” matches the two galleries to the two countries (Contessa Gallery in the United States, Art Angel Gallery in Japan), so it belongs at the end of the first clause, set off by a comma. The second clause, “utilizing vivid pastel colors…, Švarbová’s photographs evoke a Socialist-era aesthetic,” is independent, so a semicolon joins the two.
+
+Choices A and D join the two independent clauses with only a comma, a comma splice. Choice C attaches “respectively” to the second clause, where it has nothing to match up.
 
 153.
 
@@ -4795,7 +5001,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “It was the kind of challenge that would set any art curator’s mind into motion” is a complete clause, and a colon can introduce the explanation of that challenge: “finding that elusive thread….” Choice A’s colon splits “finding” from its object, B leaves “Finding that elusive thread…” as a fragment, and C’s semicolon is followed by a phrase, not an independent clause.
 
 154.
 
@@ -4810,7 +5016,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first independent clause ends with the quotation “produced the most outstanding work in an idealistic direction.” The second, “in 1952, for instance, judges recognized François Mauriac…,” is also independent, and it gives an example of the prize being awarded. A semicolon joins two independent clauses, and it goes outside the closing quotation mark.
+
+Choice A joins the two independent clauses with “and” but no comma before it. Choice B runs the two clauses together with no punctuation. Choice C joins them with only a comma, a comma splice.
 
 155.
 
@@ -4825,7 +5033,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Doleschallia bisaltide” identifies which species is meant, so it is essential and needs no punctuation before it. Choices B, C and D all separate “species” from the name that identifies it.
 
 156.
 
@@ -4840,7 +5048,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “From” and “at” are prepositions, and “18.4°C” and “11:00 a.m.” are their objects, so no punctuation may come between them. Choices A, B and D all split a preposition from its object.
 
 157.
 
@@ -4855,7 +5063,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “the mechanism by which plants use sunlight to turn carbon dioxide and water into nutrients” is a nonessential appositive that opens with a comma after “Photosynthesis,” so a matching comma must close it before the verb “is fueled.” Choices A and B leave it unclosed, and D closes it with a dash, which does not match the opening comma.
 
 158.
 
@@ -4870,7 +5078,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Coalition is the term for a group of male lions” and “across the Greater Kruger National Park of South Africa, many coalitions vie for territory” are both independent clauses. When the conjunction “and” joins two independent clauses, a comma comes before it.
+
+Choice A runs the clauses together with no punctuation. Choice B joins them with only a comma, a comma splice. Choice C uses “and” but leaves out the comma that must come before it.
 
 159.
 
@@ -4885,7 +5095,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The comma after “that” opens an interruption, “through community involvement and scientific study,” so a matching comma must close it before the verb “aim.” Choice A leaves it unclosed, and C and D close it with a colon or dash, which do not match the opening comma.
 
 160.
 
@@ -4900,7 +5110,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The Longyearbyen observatory site monitors activity… of the northern hemisphere” and “in Australia, another observatory site, Buckland Park, monitors the sky…” are independent clauses, and a semicolon can join them. Choice A uses “and” without a comma before it, B runs the clauses together, and C is a comma splice.
 
 161.
 
@@ -4915,7 +5125,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The vessel took six days to dislodge, in part due to its sheer size” is an independent clause, with the comma setting off the phrase that gives a reason. The next clause, “it’s as heavy as two thousand blue whales when fully loaded,” explains how big the ship is, and a colon can introduce such an explanation after a complete clause.
+
+Choices A and C join the two independent clauses with only a comma, a comma splice. Choice D runs the two independent clauses together with no punctuation between “size” and “it’s,” and it also adds unneeded commas around “in part.”
 
 162.
 
@@ -4930,7 +5142,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The dash after “that” opens an interruption, “through community involvement and scientific study.” A matching dash must close it so that “that” connects to its verb “aim.”
+
+Choice B closes with a comma and C with a colon, and neither matches the opening dash. Choice D does not close the interruption at all, so it runs into the verb “aim.”
 
 163.
 
@@ -4945,7 +5159,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The impact of Simpson’s work is threefold” is a complete clause, and a colon introduces the list of the three impacts (expanding…, challenging…, and shedding light…). Choice A’s semicolon is followed by a list, not an independent clause, B runs the list into the clause, and C leaves the list as a fragment.
 
 164.
 
@@ -4960,7 +5174,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The strings inside the instrument” is the subject and “are plucked” is the verb, and no punctuation may separate a subject from its verb. Choices A, C and D all put punctuation between them.
 
 165.
 
@@ -4975,7 +5189,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Is” is the verb and “just 66.7 degrees Fahrenheit” is its complement, so no punctuation may come between them. The other choices all split the verb from its complement.
 
 166.
 
@@ -4990,7 +5204,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Respectively” matches the two masses to the two compounds, so it belongs with the main clause, set off by a comma after “g/mol.” The parenthetical “(in stoichiometry, molar mass helps convert…)” then follows directly, with no comma before the opening parenthesis. Choice A puts “respectively” inside the unrelated parenthetical, B adds an unneeded comma before the parenthesis, and C leaves “Respectively, in stoichiometry (…)” as a fragment.
 
 167.
 
@@ -5005,7 +5219,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “That… traces the development of specific musical genres” is an essential clause describing the resource, so no comma comes before “that.” Inside it, “through a rich combination of text, images, and music clips” is an interruption, and the comma after “clips” shows it must open with a matching comma after “that.” Choices A and B wrongly put a comma before “that,” and D leaves out the opening comma.
 
 168.
 
@@ -5020,7 +5234,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Lawyer and cycling advocate” is a title placed directly before the name, so no comma separates it from “Ernesto Hernandez-Lopez.” The whole phrase is the subject of “has identified,” and no punctuation may come between a subject and its verb. The other choices add commas that break up this subject or separate it from its verb.
 
 169.
 
@@ -5035,7 +5249,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Carolyn Servid” identifies which essayist the editors turned to, so it is essential information and takes no commas. Choices A, B and C wrongly use commas to separate the name from “essayist” or from the rest of the sentence.
 
 170.
 
@@ -5050,7 +5264,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says Svarbová has reached audiences beyond Slovakia, and the 2021 Canada exhibition is an example of that, so “for example” belongs to the first clause: “her work was featured at Galerie LeRoyer in Canada, for example.” The rest (“the exhibited photographs … captivated audiences”) is a second independent clause, so a semicolon is needed after “for example” to separate the two clauses.
+
+Choice A joins the two independent clauses with only a comma, a comma splice. Choice B joins them with no punctuation at all, a run-on. Choice C is punctuated correctly but attaches “for example” to the second clause, which illogically presents the audience’s reaction as an example of the Canada exhibition.
 
 171.
 
@@ -5065,7 +5281,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In “claims dendrochronologist Valerie Trouet,” the title “dendrochronologist” comes directly before the name and simply identifies her, so no punctuation goes between them. Choices A, B and C wrongly separate the title from the name with a comma, dash or colon.
 
 172.
 
@@ -5080,7 +5296,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “A fictionalized account of the lives of the Mirabal sisters” is a nonessential phrase describing the novel; it opens with a comma after the title, so it must close with a comma before the verb “can serve.” Choice A adds “and,” which leaves the sentence without a proper main clause, while Choices B and D leave out the closing comma.
 
 173.
 
@@ -5095,7 +5311,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The main clause is “The poem shouldn’t be regarded as being simply a product of Brooks’s surroundings.” The adverb “though” (meaning “however”) belongs to this clause because it contrasts with the first sentence’s praise of the poem’s portrayal of the neighborhood, so it is set off with commas. “Considering the breadth of the poet’s influences” is a phrase, not a clause, so it simply follows the main clause after the comma.
+
+Choice B places a semicolon before “though, considering …,” but a semicolon must be followed by an independent clause, and what follows is only a phrase. Choice C turns “Considering the breadth … Hughes” into a separate sentence, which is a fragment because it has no main verb. Choice D has the same problem as B: the semicolon is followed by a phrase, not an independent clause.
 
 174.
 
@@ -5110,7 +5328,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The clause “no birder has ever achieved the ultimate goal” is complete, and a colon can introduce the explanation of what that goal is: “catching an in-person glimpse.” Choice A leaves out needed punctuation, while Choices B and D turn “catching … birds” into a fragment because it is not an independent clause.
 
 175.
 
@@ -5125,7 +5343,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Geophysicists … rely in part on data about the fault’s physical dimensions and geological features” and “For the Imperial fault …, the US Geological Survey compiles such data” are two independent clauses, so a period correctly separates them. Choice A is a run-on, Choice B is a comma splice, and Choice D joins two independent clauses with “and” but no comma before it.
 
 176.
 
@@ -5140,7 +5358,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “what the area is well known for” needs the preposition “for” to be complete, so “for” must stay with “known.” A colon then introduces the specific thing the area is known for: “the pineapple, one of its most popular exports.”
+
+Choice A puts the colon between “known” and “for,” cutting off the preposition from the phrase it completes. Choice C uses a comma, which does not conventionally introduce this kind of explanation after a complete clause. Choice D uses a semicolon, which must be followed by an independent clause, but “the pineapple, one of its most popular exports” is only a noun phrase.
 
 177.
 
@@ -5155,7 +5375,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both parts are independent clauses, and the second explains how cells with identical DNA develop different functions, so a colon fits. Choice B joins two long independent clauses with “and” but no comma before it, Choice C is a run-on, and Choice D is a comma splice.
 
 178.
 
@@ -5170,7 +5390,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That the geographic center … was conceded by all involved” and “establishing its precise coordinates proved more divisive” are two independent clauses, and a semicolon can join them. Choice A is a comma splice and Choice D is a run-on. Choice C’s colon would signal that the second clause explains the first, but it contrasts with it instead.
 
 ## Reading and Writing
 
@@ -5187,7 +5407,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three places (libraries, train stations, public squares), so a comma is needed after “libraries” to separate the first item from the second. The other choices omit the comma or use a hyphen or colon, which do not separate list items.
 
 2.
 
@@ -5202,7 +5422,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The main clause is “They are hardly pristine, though,” where “though” (meaning “however”) contrasts this point with the previous sentence’s description of chondrites as undifferentiated. The second part, “many chondrites experience aqueous alteration …,” is an independent clause that explains why they are not pristine, so a semicolon separates the two clauses.
+
+Choice B makes “though many chondrites experience … objects” a dependent clause standing alone after a semicolon, a fragment. Choice C makes “though” a subordinating conjunction, which illogically presents the alteration as contrasting with chondrites not being pristine, when it is actually the reason they are not pristine. Choice D joins two independent clauses with only commas, a comma splice.
 
 3.
 
@@ -5217,7 +5439,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Some of these appear as lists” is a complete clause, and the colon introduces an example of such a list, “Things That Arouse a Fond Memory of the Past.” Choice B is a run-on, Choice C separates the preposition “in” from its object, and Choice D joins two independent clauses with only a comma.
 
 4.
 
@@ -5232,7 +5454,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Acclaimed Cahuilla artist and 2007 Eiteljorg Fellowship recipient” is a title that comes directly before the name “Gerald Clarke” and identifies him, so no punctuation is needed. Choices A and D wrongly add commas, and Choice C adds a period that breaks the sentence.
 
 5.
 
@@ -5247,7 +5469,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The impact of Simpson’s work is threefold” is a complete clause, and a colon introduces the three parts of that impact (expanding horizons, challenging notions, shedding light). Choice A puts a semicolon before a phrase rather than an independent clause, Choice B lacks needed punctuation, and Choice C creates a fragment.
 
 6.
 
@@ -5262,7 +5484,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Travelers flew out of major urban airports with increasing frequency” is the general claim, and the Dulles figures are an example of it, so a period ends the first sentence and “For example” begins the second. Choice A is a comma splice, and Choices B and C attach “for example” to the general claim instead of to the example.
 
 7.
 
@@ -5277,7 +5499,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The cellular organs that generate energy from light” is a nonessential phrase that ends with a dash, so it must also begin with a dash. Choices A, C and D use a comma, no punctuation or a semicolon, which do not match the closing dash.
 
 8.
 
@@ -5292,7 +5514,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That dot the island of Puerto Rico” is an essential clause telling which cities and towns are meant, so it is not set off by commas, and no comma may come between the subject and its verb “are known.” Choices A and D put a comma before “that,” and Choices A and C put a comma between the subject and the verb.
 
 9.
 
@@ -5307,7 +5529,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The Syowa East observatory site monitors activity … southern hemisphere” and “in Finland, another observatory site, Hankasalmi, monitors the sky …” are independent clauses, and a semicolon joins them. Choice A is a comma splice, Choice C uses “and” without a comma before it, and Choice D is a run-on.
 
 10.
 
@@ -5322,7 +5544,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The dash links the main clause, “The mycorrhizal association… is well documented,” to a second independent clause that explains it: sharing nutrients, the organisms form a kind of social system.
+
+Choice B would need a capital letter, because the next word, “sharing,” is lowercase in the text, so it cannot start a new sentence. Choices A and D join two independent clauses with no punctuation or with only a comma, creating a run-on and a comma splice.
 
 11.
 
@@ -5337,7 +5561,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The phrase “through community involvement and scientific study” interrupts the clause “that … aim to bring adjutants back,” and it ends with a comma, so it must also begin with a comma after “that.” Choices A, B and C use a dash, semicolon or colon, which do not match the closing comma.
 
 12.
 
@@ -5352,7 +5576,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text contains two independent clauses: “Gitlin’s use of the term referenced TV studios’ practice of repackaging successful narrative formulas as new content” and “even shows that varied only slightly from other shows still attracted sizeable audiences.” A semicolon joins them, and “in that era,” an introductory phrase for the second clause, is followed by a comma.
+
+Choice A joins the two independent clauses with only a comma (after “content” or after “era”), a comma splice. Choice B also joins them with only a comma, after “era.” Choice C is likewise a comma splice, and it leaves out the comma after the introductory phrase.
 
 13.
 
@@ -5367,7 +5593,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The student discovered biographical sketches of two other Black Americans who served in Congress” is a complete clause, and a colon introduces the names of those two people. Choice A lacks punctuation, Choice B’s comma makes the names seem to rename “Congress,” and Choice C’s semicolon is not followed by an independent clause.
 
 14.
 
@@ -5382,7 +5608,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “One might assume cases like this … to be rare” and “they are counted among a litany of examples of Stigler’s law” are two independent clauses, so a semicolon is needed between them. “On the contrary” belongs to the second clause because it introduces the reality that contradicts the assumption, and it is followed by a comma.
+
+Choice A joins the two clauses with no punctuation before “on the contrary,” a run-on. Choice B attaches “on the contrary” to the first clause, which illogically contradicts the assumption within the assumption itself. Choice C joins the two independent clauses with only commas, a comma splice.
 
 15.
 
@@ -5397,7 +5625,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Many are still well known” is a complete clause, and the colon introduces an example of such a writer, Koulsy Lamko. Choice A is a run-on, Choice C joins two independent clauses with “and” but no comma, and Choice D is a comma splice.
 
 16.
 
@@ -5412,7 +5640,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The sand at Les Sables Roses Beach is a strikingly different shade” is a complete clause, and a colon can introduce the explanation that follows. That explanation is one complete sentence: the dependent clause “though most sand gets its shade from deposits of gray- and tan-hued quartz and feldspar,” followed by the main clause “deposits of crushed coral … lend the sand … a colorful pink tint.”
+
+Choice A makes “Most sand gets its shade … feldspar, deposits of crushed coral … lend …” a new sentence that joins two independent clauses with only a comma, a comma splice. Choice B makes the “though” clause attach to the first sentence, so “deposits of crushed coral … lend …” is joined to it with just a comma, also a comma splice. Choice D turns “though” into an adverb and leaves three independent clauses joined only by commas.
 
 17.
 
@@ -5427,7 +5657,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Respectively” matches the two items to the two kinds of measurement, so it belongs with the first clause: the items “were used to measure area and length, respectively.” “Neither unit is commonly used today” is a second independent clause, so a semicolon is needed after “respectively.”
+
+Choice A attaches “respectively” to the second clause, where it has nothing to pair up. Choice B leaves out the comma before “respectively” and joins the two independent clauses with no punctuation, a run-on. Choice D joins the two independent clauses with only a comma, a comma splice.
 
 18.
 
@@ -5442,7 +5674,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Her portrait of novelist Zadie Smith” is the subject of the verb “is displayed,” and no punctuation may separate a subject from its verb. Choices A, B and D all place punctuation between them.
 
 19.
 
@@ -5457,7 +5689,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “In many languages, including English, these consonants are rare” and “in some dialects of Mandarin, however, four such consonants … are relatively common” are independent clauses, and a semicolon joins them. Choice A is a comma splice and Choice B is a run-on. Choice D’s “and” signals addition, which clashes with the contrast signaled by “however.”
 
 20.
 
@@ -5472,7 +5704,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Light intensity affects the chemical reaction rate of photosynthesis” is a complete clause, and the colon introduces the explanation of how it does so. Choice A is a run-on, Choice C uses “and” without a comma between two independent clauses, and Choice D is a comma splice.
 
 21.
 
@@ -5487,7 +5719,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “However” contrasts “The book wasn’t written solely by Legler” with the previous sentence, which mentions only Legler’s essay, so it belongs to the first clause; a semicolon then separates the two independent clauses. Choice A is a comma splice. Choices B and C attach “however” to the second clause, but “other authors … also contributed essays” does not contrast with the book not being written solely by Legler.
 
 22.
 
@@ -5502,7 +5734,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Fantasy writers from around the world” is the object of the preposition “of,” and no punctuation should separate a preposition from its object. Choices B, C and D all add unneeded punctuation.
 
 23.
 
@@ -5517,7 +5749,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Two independent clauses can be joined with a comma followed by a coordinating conjunction, here “yet.” Choice A is a comma splice, Choice B places the comma after “yet” instead of before it, and Choice D is a run-on.
 
 24.
 
@@ -5532,7 +5764,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “That often incorporate words or phrases …” is an essential clause describing the scribbles, so no punctuation should separate it from “scribbles.” Choices B, C and D cut off the clause, leaving it as a fragment.
 
 25.
 
@@ -5547,7 +5779,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Her work challenges conventional notions …” and “she is credited with expanding …” are two independent clauses, so they need a comma plus the coordinating conjunction “and.” Choice A is a comma splice, Choice B is a run-on, and Choice D lacks the comma before “and.”
 
 26.
 
@@ -5562,7 +5794,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Her work challenges conventional notions …” and “she is credited with expanding …” are two independent clauses, so they need a comma plus the coordinating conjunction “and.” Choice A lacks the comma before “and,” Choice B is a comma splice, and Choice D is a run-on.
 
 27.
 
@@ -5577,7 +5809,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Gilbertese and Tongan” are names that identify which languages are meant, so no punctuation goes between “the languages” and the names. Choices A, B and D wrongly separate the noun from the names; Choice D’s dash would also clash with the pair of dashes already enclosing the “including …” phrase.
 
 28.
 
@@ -5592,7 +5824,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first clause is “Such interpretations are ultimately speculative, though,” where “though” (meaning “however”) contrasts this claim with the previous sentence’s conclusion that 1999 OX3 is rocky. The next part, “the object’s red coloration may be an incidental effect …,” is an independent clause that explains why the interpretation is speculative, and a colon can introduce such an explanation.
+
+Choice A turns the second part into a dependent “though” clause standing alone after a semicolon, a fragment. Choice B joins two independent clauses with only a comma, a comma splice. Choice C makes “though” a subordinating conjunction, which illogically presents the explanation as contrasting with the interpretations being speculative.
 
 29.
 
@@ -5607,7 +5841,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “While the greater adjutant … can be found in … Cambodia” is an introductory dependent clause, so a comma separates it from the main clause beginning “more than 80 percent.” Choice A omits the comma, and Choices B and C leave the “while” clause as a fragment.
 
 30.
 
@@ -5622,7 +5856,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Norway” identifies which founding member is meant, so it is essential and takes no punctuation. Choices A, B and C wrongly separate “member” from “Norway.”
 
 31.
 
@@ -5637,7 +5871,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Not all plants benefit equally or from the same kind of mycorrhizae” is a complete clause, and the colon introduces the series of examples, which are separated from one another by semicolons. Choice A is a comma splice, Choice B’s semicolon would make the general claim look like one more item in the series, and Choice D is a run-on.
 
 32.
 
@@ -5652,7 +5886,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “including the god of knowledge and the arts, Apollo; … and the god of constellations, Crius” is a nonessential element that opens with a dash after “pantheon,” so it must close with a dash after “Crius” before the verb “may have been.” Inside it, the items are separated with semicolons because each contains a comma.
+
+Choice A uses a semicolon, which would make “may have been historical figures …” look like a separate item instead of the verb of the main clause. Choice C uses a comma, which does not match the opening dash. Choice D leaves out the closing punctuation entirely, so the interrupting element is never closed.
 
 33.
 
@@ -5667,7 +5903,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “A decision that … amplified the agency and power the workers possessed” is a noun phrase that sums up the director’s choice, so it is set off from the main clause with a comma after “protest.” Inside it, “by allowing the narrative to be shaped by one of their own” interrupts “that … amplified,” and since it ends with a comma, it must also begin with a comma after “that.”
+
+Choice A omits both the comma after “protest” and the comma after “that.” Choice B makes “A decision that … amplified …” a separate sentence, a fragment with no main verb. Choice C places a semicolon before this noun phrase, but a semicolon must be followed by an independent clause.
 
 34.
 
@@ -5682,7 +5920,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Ever since her 2020 novel Mexican Gothic saw widespread critical and commercial success” interrupts “she’s best known … as a novelist” and ends with a comma, so it must also begin with a comma. Choices B, C and D fail to match the closing comma.
 
 35.
 
@@ -5697,7 +5935,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “In favor of a direct trade system that requires …” is essential to the meaning of “Barter economies eschew currency,” so no punctuation should separate them. Choices A, B and D add unneeded punctuation.
 
 36.
 
@@ -5712,7 +5950,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence lists features (landscape, climate, famous residents, chief exports), so commas separate the items. Choices A and D leave out a needed comma, and Choice B uses semicolons inconsistently with the commas elsewhere in the list.
 
 37.
 
@@ -5727,7 +5965,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Created by Jean Ichbiah for developing large-scale software” is a nonessential phrase that ends with a dash, so it must begin with a dash. Choices A, B and C do not match the closing dash.
 
 38.
 
@@ -5742,7 +5980,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “including radical works by Marcel Duchamp, Henri Matisse, and Pablo Picasso” opens with a dash, so it must close with a dash before “forever altering.” Choices A, C and D do not match the opening dash.
 
 39.
 
@@ -5757,7 +5995,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “No birder has ever achieved the ultimate goal” is a complete clause, and a colon introduces the explanation of that goal: “catching an in-person glimpse.” Choices A and C turn “catching … birds” into a fragment, and Choice D lacks needed punctuation.
 
 40.
 
@@ -5772,7 +6010,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “I Need Love” identifies which hit song is meant, so it is essential and takes no punctuation. Choices B, C and D wrongly separate “song” from the title.
 
 41.
 
@@ -5787,7 +6025,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Along with her French collaborator Emmanuelle Charpentier” is a nonessential phrase that opens with a comma, so it must close with a comma before the verb “adapted.” Choice B omits the closing comma, and Choices C and D use punctuation that does not match the opening comma.
 
 42.
 
@@ -5802,7 +6040,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Metallic hydrogen remains one of the most elusive condensed-matter phases sought” is a complete clause, and the colon introduces the explanation of why it is sought. Choice A is a comma splice, Choice B puts a dependent “because” clause after a semicolon (a fragment), and Choice D is a run-on.
 
 43.
 
@@ -5817,7 +6055,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After the colon, the sentence lists three habitats, and each item contains its own comma (“the salt marshes of the lower estuary, which buffer …”). When list items contain commas, semicolons separate the items, and the text already uses a semicolon after “carbon.” So a semicolon is needed after “surges” too.
+
+Choice B uses a comma, which would be confused with the commas inside the items and is inconsistent with the semicolon after “carbon.” Choice C leaves out punctuation between the first and second items. Choice D uses a dash, which does not separate list items.
 
 44.
 
@@ -5832,7 +6072,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “In an interview for the book Latina Authors and Their Muses” is an introductory phrase, so a comma separates it from the main clause, “the memoir author Sarah Cortez revealed ….” Choice B creates a fragment, Choice C adds “and” with no clause before it, and Choice D uses a colon after a phrase rather than a complete clause.
 
 45.
 
@@ -5847,7 +6087,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After the colon, the text lists three years, and each item contains a comma (“1916, when engineer …”). Items like these are separated by semicolons, as the text already does after “Conference.” So a semicolon is needed after “released,” with “and” before the final item.
+
+Choice B omits the punctuation that separates the second and third items. Choice C uses a period, which makes “And 1943, when …” a fragment. Choice D uses a comma, which is inconsistent with the semicolon after “Conference” and confusing with the commas inside each item.
 
 46.
 
@@ -5862,7 +6104,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Planes flown by African American military pilots” is the object of the verb “find,” and no punctuation should separate a verb from its object. Choices A, C and D all add unneeded punctuation.
 
 47.
 
@@ -5877,7 +6119,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the “whereas” clause, the subject is “disyllabic words in which the unstressed syllable follows the stressed one (such as “flourish”),” and its verb is “are classified.” The closing parenthesis completes the example, and no punctuation may separate a subject from its verb.
+
+Choice A places a semicolon between the subject and its verb. Choice C places a dash there, and Choice D places a comma there; both wrongly separate the subject from “are classified.”
 
 48.
 
@@ -5892,7 +6136,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The poem … contains three signature elements of Gwendolyn Brooks’s poetic style” is a complete clause, and a colon introduces the list of the three elements that follows. Within the list, the items are separated by semicolons because they contain commas.
+
+Choice A uses a period, making the list (“Terse, compressed lines …”) a fragment. Choice C uses a comma, which does not introduce the list and is confusing with the commas and semicolons that follow. Choice D uses a semicolon, which must be followed by an independent clause, not a list of noun phrases.
 
 49.
 
@@ -5907,7 +6153,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Showcasing the stylistic diversity …” is a participial phrase describing the result of the collaboration, so a comma attaches it to the main clause. Choices B and C create fragments, and Choice D is a comma splice.
 
 50.
 
@@ -5922,7 +6168,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Which chord is a given chord’s opposite” is a noun clause that serves as the subject of “can be determined,” so it starts a new sentence after “improvising.” Choice A is a run-on, Choice B’s “and” illogically links the noun clause to “improvising,” and Choice D makes “which” look like it starts a relative clause, creating a comma splice.
 
 51.
 
@@ -5937,7 +6183,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Margaret B. Freeman” is the subject of the verb “noted,” and no punctuation may separate a subject from its verb. Choices A and B leave the sentence without a main verb, and Choice C places a comma between the subject and the verb.
 
 52.
 
@@ -5952,7 +6198,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That the expansionist appetites … was evident to Siam’s King Chulalongkorn” is one independent clause (its subject is the noun clause “That … country”). “Deterring those ambitions … was perhaps his foremost achievement” is a second independent clause, so a semicolon is needed between them.
+
+Choice A adds “that,” which makes the text ungrammatical. Choice C joins the two independent clauses with no punctuation, a run-on. Choice D joins them with only a comma, a comma splice.
 
 53.
 
@@ -5967,7 +6215,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both the rosemary and the lentil are examples of the drought avoidance mechanisms mentioned in the first sentence. “The rosemary plant decreases its stalk length to limit water consumption, for instance” is the main clause, with “for instance” set off by commas. “While in the lentil plant, drought triggers a decrease …” is a dependent clause that compares the second example to the first.
+
+Choice B makes the “while” clause a sentence of its own, a fragment. Choice C is grammatical, but “for instance” would then illogically present the lentil plant as an example of the rosemary plant’s behavior. Choice D joins two independent clauses with only commas, a comma splice.
 
 54.
 
@@ -5982,7 +6232,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “This change was more than an aesthetic choice, however” and “Her redesigned footwear enabled …” are independent clauses, so a period separates them, with “however” ending the first sentence. Choice B is a comma splice, Choice C is a run-on, and Choice D joins the clauses with “and” but no comma before it.
 
 55.
 
@@ -5997,7 +6247,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second sentence’s subject is “Impedance matching” and its verb is “recruits.” Between them, “the process by which … inner ear” is a nonessential appositive that ends with a comma, so it must begin with a comma after “Impedance matching.” The first sentence ends with a period after “does.”
+
+Choice A opens the appositive with a dash but closes it with a comma, which do not match. Choice C joins two independent clauses with only a comma, a comma splice. Choice D adds “is,” which gives the second sentence two main verbs (“is” and “recruits”) with nothing to connect them.
 
 56.
 
@@ -6012,7 +6264,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Inside the “that” clause, “regions with large human populations” is the subject of “were,” and no punctuation may separate a subject from its verb. Choice A adds a comma between them, and Choices C and D turn “were unlikely …” into a relative clause, leaving “regions” without a verb.
 
 57.
 
@@ -6027,7 +6279,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “That sit almost directly on the equator” is an essential clause telling which places are meant, so no punctuation separates it from “places.” Choice A adds an ungrammatical “in,” and Choices B and C cut off the clause as a fragment.
 
 58.
 
@@ -6042,7 +6294,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends after “butterflies,” and the second begins with the participial phrase “Belonging to the Papilionidae family,” which describes the Paris peacock. Choice A is a comma splice, Choice C’s “and” makes the text ungrammatical, and Choice D runs the two sentences together.
 
 59.
 
@@ -6057,7 +6309,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Cenococcum geophilum” identifies which fungus is meant, so it is essential and takes no punctuation. Choices A, B and D wrongly separate “fungus” from its name.
 
 60.
 
@@ -6072,7 +6324,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends after “poets,” and the second begins with the participial phrase “Challenging the exclusivity of the traditional Romantic canon,” which describes Lia Guerra and the other critics. Choice A is a run-on, Choice C is a comma splice, and Choice D’s hyphen wrongly joins two unrelated words.
 
 61.
 
@@ -6087,7 +6339,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence’s subject is “The terms included in … Home Ground: A Guide to the American Landscape,” and its verb is “illustrate.” Between them is a nonessential element, “such as “sassat,” which refers to a place where animals have become entrapped by ice,” which ends with a dash. So it must also begin with a dash after “Landscape.”
+
+Choice B uses a comma, which does not match the closing dash. Choice C uses a colon, which cannot introduce a phrase beginning with “such as” here, since what comes before it is not a complete clause. Choice D omits the opening punctuation, leaving the closing dash unmatched.
 
 62.
 
@@ -6102,7 +6356,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “By being passed down …” tells how the manuscripts survived, and no punctuation should separate the preposition “by” from the words before or after it. Choices A and D create fragments, and Choice B puts a comma between “by” and its object.
 
 63.
 
@@ -6117,7 +6371,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “It was not universally embraced” is a complete clause, and the colon introduces the explanation of how opinions differed. Choice A is a run-on, Choice C is a comma splice, and Choice D joins two independent clauses with “and” but no comma.
 
 64.
 
@@ -6132,7 +6386,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The poplar tree uses a chemical defense” is a complete clause, and the colon introduces the explanation of what that defense is. Choice B is a comma splice, Choice C is a run-on, and Choice D joins two independent clauses with “and” but no comma.
 
 65.
 
@@ -6147,7 +6401,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Julia Saltz is a biologist at Rice University” and “She conducts research on animal behaviors” are two independent clauses, so a period separates them. Choice B is a run-on, Choice C is a comma splice, and Choice D creates a fragment beginning with “Where.”
 
 66.
 
@@ -6162,7 +6416,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Dr. Rubén G. Mendoza” is the subject of the verb “studies,” and no punctuation may separate a subject from its verb. Choices A, C and D all place punctuation between them.
 
 67.
 
@@ -6177,7 +6431,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Though” (meaning “however”) contrasts “This conceptualization … did not originate with Collier” with the previous sentence about Collier, so it belongs to the first clause; a semicolon then separates it from the second independent clause. Choice A makes “though” introduce a contrast with Levy’s book, which actually explains the first clause. Choice C is a comma splice, and Choice D attaches “though” to the second clause, which is not a contrast.
 
 68.
 
@@ -6192,7 +6446,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The closing parenthesis after “floor” must be matched by an opening parenthesis before “underwater,” enclosing the definition of seamounts. Choices A, B and D leave the closing parenthesis unmatched.
 
 69.
 
@@ -6207,7 +6461,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Poet Maria Gabriela Madrid revealed her favorite book about the craft of writing” is a complete clause, and the colon introduces the title. Choice A adds “which was,” creating an awkward dependent clause, Choice C is a comma splice, and Choice D’s semicolon is not followed by an independent clause.
 
 70.
 
@@ -6222,7 +6476,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The kilns … heated clay mixtures to temperatures well above 900 degrees Celsius” and “such intense heat produced chemical changes …” are independent clauses, so a semicolon joins them. Choice A is a comma splice, Choice B uses “and” without a comma, and Choice D is a run-on.
 
 71.
 
@@ -6237,7 +6491,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Curator Elena Martinez organizes an exhibition … with a twofold purpose” is a complete clause, and the colon introduces the two parts of that purpose: “celebrating the achievements of Wells” and “highlighting the museum’s extensive fabric collection.” Choice A lacks needed punctuation, Choice B separates “celebrating” from its object, and Choice D’s semicolon is not followed by an independent clause.
 
 72.
 
@@ -6252,7 +6506,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Namely, to embody the sense of excitement that infuses new relationships” is a nonessential element that explains the painting’s intent, and it ends with a dash before “a viewer must.” So it must also begin with a dash after the painting’s title, and “namely” is followed by a comma.
+
+Choice A uses a comma to open the element, which does not match the closing dash. Choice C has the same mismatch and also leaves out the comma after “namely.” Choice D opens with a comma and places a dash after “namely,” so the element still is not set off by a matching pair.
 
 73.
 
@@ -6267,7 +6523,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The impala … has a species population of about 2,000,000 members” and “this amount is less than that of the water buffalo” are independent clauses, so a semicolon joins them. Choices A and D place a period between “is” and “less,” and Choice B puts a colon between the verb and its complement.
 
 74.
 
@@ -6282,7 +6538,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends after “Blast,” and the second begins with the long participial phrase “Edited by Wyndham Lewis and featuring …,” which describes “this magazine.” Choice A is a comma splice, Choice C is a run-on, and Choice D puts a “which” clause after a semicolon, creating a fragment.
 
 75.
 
@@ -6297,7 +6553,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That Palma Rodriguez uses in his art” is an essential clause telling which materials are meant, so it takes no commas, and no comma may separate the subject from its verb “highlight.” Choices A and D put a comma before “that,” and Choices C and D put a comma before the verb.
 
 76.
 
@@ -6312,7 +6568,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “According to legal researchers James Melton and Tom Ginsburg” interrupts the subject “Nepal’s interim constitution” and its verb “contains.” It opens with a comma, so it must close with a comma after “Ginsburg.” Inside it, “legal researchers” is a title that comes directly before the names, so no comma goes between them.
+
+Choice A leaves out the closing comma. Choice C wrongly places a comma between “researchers” and the names and also omits the closing comma. Choice D includes the closing comma but still wrongly separates the title from the names.
 
 77.
 
@@ -6327,7 +6585,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “They exhibit striking differences in behavior” is a complete clause, and a colon can introduce the explanation that follows. That explanation is one sentence: the dependent clause “while the object 60558 Echeclus is considered an active centaur, showing …,” followed by the main clause “2014 YX49 … is considered dormant.”
+
+Choice A starts a new sentence with “The object 60558 Echeclus is considered …,” which then joins two independent clauses with only a comma, a comma splice. Choice C makes the “while” clause part of the first sentence, so “2014 YX49 … is considered dormant” is attached with only a comma, also a comma splice. Choice D has the same problem as A after the semicolon.
 
 78.
 
@@ -6342,7 +6602,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “He did not play drums on the label’s classic song “Rapper’s Delight,” however” and “He joined the label after the song’s release” are independent clauses, so a period separates them. Choice B joins the clauses with “and” but no comma, Choice C is a comma splice, and Choice D is a run-on.
 
 79.
 
@@ -6357,7 +6617,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says resource consumption “might be expected to decrease” with more efficient technology. The next clause, “Economists have observed that improvements in efficiency often correlate negatively with resource conservation, though,” contrasts with that expectation, so “though” (meaning “however”) belongs at its end. The rest, “efficiency gains … may increase demand …,” is an independent clause explaining the observation, so a semicolon separates the two clauses.
+
+Choice A makes the second part a dependent “though” clause after a semicolon, a fragment. Choice B joins two independent clauses with only commas, a comma splice. Choice C makes “though” a subordinating conjunction, which illogically presents the explanation as contrasting with the observation it supports.
 
 80.
 
@@ -6372,7 +6634,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Though” contrasts “This has not always been the case” with the first sentence’s point that the current polarity has lasted 780,000 years, so it belongs to the first clause; a semicolon then separates the two independent clauses. Choice A is a comma splice. Choices C and D attach “though” to the second clause, which explains the first rather than contrasting with it.
 
 81.
 
@@ -6387,7 +6649,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Though” (meaning “however”) contrasts this clause with the previous sentence about axial tilt, so it is set off by commas, and “as the eccentricity … causes …” is a dependent clause giving the reason. Choices B and D leave the “as” clause standing alone after a semicolon, a fragment. Choice C leaves “though” without its comma, so it reads as a conjunction attached to the “as” clause, which garbles the sentence.
 
 82.
 
@@ -6402,7 +6664,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence uses the paired construction “not only by cyclones but also by vapor streams.” The two halves of “not only … but also” are joined as a single phrase, so no punctuation should break the sentence between “caused” and “not only” or between “cyclones” and “but also.”
+
+Choice A adds a dash after “cyclones,” separating the two halves of the construction. Choice B sets “not only by cyclones” off with dashes, as if it were optional, though “but also” depends on it. Choice C does the same with commas.
 
 83.
 
@@ -6417,7 +6681,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence lists three common elements of Celtic art, and the first item contains a comma (“intricate patterns of interlocking spiral lines, which often held symbolic significance”). When list items contain commas, semicolons separate the items, as the text already does after “animals.” So a semicolon is needed after “significance.”
+
+Choice A uses a period, turning the rest of the list into a fragment. Choice B uses a colon, which would wrongly suggest that the depictions explain the “symbolic significance.” Choice D uses a comma, which is inconsistent with the semicolon after “animals” and confusing with the commas inside the items.
 
 84.
 
@@ -6432,7 +6698,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dash introduces “Gangnam District in Seoul, South Korea,” which identifies the place that inspired the song’s name. Choices A and D separate the name from the rest of the sentence, creating a fragment, and Choice C runs “name” directly into the place name without punctuation.
 
 85.
 
@@ -6447,7 +6713,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Continues to absorb heat energy” and “begins to break down” are two verbs sharing the subject “the oil,” so “and” joins them with no comma. Choice A is a comma splice, Choice C creates a fragment with no subject, and Choice D is a run-on.
 
 86.
 
@@ -6462,7 +6728,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Edwige Moyroud is a biologist at the University of Cambridge” and “She conducts research on plants” are two independent clauses, so a period separates them. Choice A is a comma splice, Choice B is a run-on, and Choice D creates a fragment beginning with “Where.”
 
 87.
 
@@ -6477,7 +6743,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Claims dendrochronologist Valerie Trouet” interrupts the subject “a single tree like this” and its verb “can tell,” and it ends with a comma, so it must also begin with a comma. Choices A, B and D do not match the closing comma.
 
 88.
 
@@ -6492,7 +6758,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Respectively” matches the two galleries to the two countries in order, so it belongs at the end of the first clause, right after “the United States and Japan.” “Utilizing vivid pastel colors …, Svarbova’s photographs evoke …” is a second independent clause, so a semicolon separates the two clauses.
+
+Choice A joins the two independent clauses with only a comma, a comma splice. Choice C moves “respectively” into the second clause, where it has nothing to pair up. Choice D omits the punctuation between the two clauses after “respectively,” another comma splice.
 
 89.
 
@@ -6507,7 +6775,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says Svarbova has reached audiences beyond Slovakia, and the 2016 Italy festival is an example of that, so “for example” belongs to the first clause: “her work was featured at an international photography festival in Italy, for example.” The rest (“the exhibited photographs … captivated audiences”) is a second independent clause, so a semicolon is needed after “for example.”
+
+Choice B joins the two independent clauses with only a comma, a comma splice. Choice C is punctuated correctly but attaches “for example” to the second clause, illogically presenting the audience’s reaction as an example of the Italy exhibition. Choice D joins the two clauses with no punctuation after “example,” a run-on.
 
 90.
 
@@ -6522,7 +6792,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Okinaka doesn’t make such decisions single-handedly, however” and “All historical designations must be approved …” are independent clauses, so a period separates them. Choice B is a run-on, Choice C is a comma splice, and Choice D joins the clauses with “and” but no comma.
 
 91.
 
@@ -6537,7 +6807,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “However” contrasts “Okinaka doesn’t make such decisions single-handedly” with the previous sentence about his role on the board, so it belongs to the first clause; a semicolon then separates the two independent clauses. Choice B attaches “however” to the second clause, which explains the first rather than contrasting with it. Choice C is a comma splice, and Choice D is a run-on.
 
 92.
 
@@ -6552,7 +6822,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Brothers André and Édouard Michelin sought to increase profits … visiting the guide’s recommended hotels and restaurants” is one independent clause. “As it grew in scope and influence, the guide had its modest French eateries replaced …” is another (with an introductory dependent clause). A semicolon joins two independent clauses.
+
+Choice A joins them with only a comma, a comma splice. Choice B joins them with “and” but no comma, and “hotels and restaurants and as it grew …” blurs where the first clause ends. Choice C joins them with no punctuation, a run-on.
 
 93.
 
@@ -6567,7 +6839,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The guide soon grew in scope and influence” and “its modest French eateries were replaced …” are two independent clauses, so they need a comma plus the coordinating conjunction “and.” Choice A lacks the comma, Choice B is a comma splice, and Choice D is a run-on.
 
 94.
 
@@ -6582,7 +6854,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first independent clause ends with “Jade Dragon in Macau.” The second, “when brothers Andre and Edouard Michelin created the guide in 1900, it was little more than a marketing gimmick …,” contrasts the guide’s humble origins with its current prestige. A semicolon separates the two clauses, and “however,” followed by a comma, introduces the contrast at the start of the second clause.
+
+Choice A joins the two independent clauses with only a comma, a comma splice. Choice C uses commas on both sides of “however,” which is also a comma splice. Choice D joins the clauses with no punctuation, a run-on.
 
 95.
 
@@ -6597,7 +6871,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Though it was designated as mission STS-96” is an introductory dependent clause, so a comma separates it from the main clause “the mission was actually the ninety-fourth flight.” Choice A adds “and,” which cannot follow a dependent clause this way, Choice B leaves the “though” clause as a fragment, and Choice C omits the comma.
 
 96.
 
@@ -6612,7 +6886,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That few authors would turn down” is an essential clause describing the award, so no punctuation should separate it from “award.” Choices A, C and D add unneeded punctuation.
 
 97.
 
@@ -6627,7 +6901,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Thomas Hart Benton and Jackson Pollock” identifies which artists are meant, so no punctuation separates the names from “artists,” and no comma may come between the full subject and its verb “were featured.” Choices A and B add commas between the subject and the verb, and Choice D separates “artists” from the names.
 
 98.
 
@@ -6642,7 +6916,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The blank joins two independent clauses: one about the poem’s age and one beginning “its heroic narrative.” Two independent clauses can be joined by a comma plus a coordinating conjunction, so “BCE, yet” is correct, and “yet” also fits the contrast between an ancient poem and modern readers. Choice A is a comma splice, Choice B puts the comma after “yet” instead of before it, and Choice D would start a new sentence with a lowercase “its.”
 
 99.
 
@@ -6657,7 +6931,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Charles L. Reason of New York” is the subject and “played” is its verb, and no punctuation may separate a subject from its verb. Choices A, B and C all put punctuation between them; Choice A also leaves “Played a central role…” as a fragment.
 
 100.
 
@@ -6672,7 +6946,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first independent clause ends with “other features,” and a second independent clause begins with “For the Athabasca Glacier… a research team gathers such data,” so the two must be separated, here with a period. Choice A joins the clauses with “and” but no comma, Choice C runs them together with no punctuation, and Choice D is a comma splice.
 
 101.
 
@@ -6702,7 +6976,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Respectively” belongs to the main clause (it matches 142.28 to decane and 114.23 to octane), so it follows “g/mol” after a comma. The parenthetical that follows begins directly with “(in stoichiometry,” and no comma is placed before an opening parenthesis. Choice A puts “respectively” inside the parenthetical, Choice B places a comma before the parenthesis, and Choice D strands “Respectively” at the start of a new sentence and garbles the parentheses.
 
 103.
 
@@ -6717,7 +6991,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The clause “It was the sort of puzzle… into motion” is complete, and what follows, “finding that hidden thread…,” explains what the puzzle was. A colon after a complete clause can introduce such an explanation. Choice A puts the colon between “finding” and its object, Choice B leaves “Finding that hidden thread…” as a fragment with no main verb, and Choice C uses a semicolon, which must be followed by an independent clause.
 
 104.
 
@@ -6732,7 +7006,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is the singular noun “perception” (not “examples”), and the text describes a general fact in the present, so the singular present verb “is” is needed. Choice A is not a finite verb, and Choices C and D are plural.
 
 105.
 
@@ -6747,7 +7021,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is the singular “One example” (not “art” or “public”), so it takes the singular verb “is.” Choices A and C are plural, and Choice B is not a finite verb, leaving the sentence without one.
 
 106.
 
@@ -6762,7 +7036,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first independent clause ends with “material wastes,” and a second independent clause follows: “her thought-provoking works… were no different.” A semicolon can join two independent clauses. Choice C is a comma splice and Choice D runs the clauses together. Choice B’s “and to” turns “her… works” into part of the earlier phrase, leaving “were no different” without a subject.
 
 107.
 
@@ -6777,7 +7051,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After “Interestingly,” the sentence makes a statement, answering the question before it, so it needs statement word order (“it was invented”) and a period. Choice B puts a question mark on a statement, and Choices C and D use question word order but end with a period.
 
 108.
 
@@ -6792,7 +7066,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “especially since her 2020 novel Mexican Gothic reached the New York Times Best Sellers list” interrupts the main clause “she’s best known… as a novelist.” The interruption already ends with a dash before “as a novelist,” so it must open with a matching dash after “known.”
+
+Choice A leaves the closing dash with no opening dash to match. Choice B’s colon would cut “known” off from “as a novelist” and does not pair with the closing dash. Choice D’s semicolon must be followed by an independent clause, and “especially since…” is not one.
 
 109.
 
@@ -6807,7 +7083,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Hands” and “antennas” are simple plurals: nothing belongs to the hands or the antennas, so no apostrophes are used. Choice A uses singular possessive forms (“hand’s,” “antenna’s”), and Choices C and D use plural possessive forms where no possession is shown.
 
 110.
 
@@ -6822,7 +7098,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence ends with “agricultural fertilizers.” A new sentence then begins with the phrase “Containing macronutrients like nitrogen, phosphorus, and potassium,” which describes its subject, “such fertilizers.” Choices A, B and C all keep going in the first sentence, so the independent clause “such fertilizers boost the productivity of crops” ends up attached by just a comma: a comma splice.
 
 111.
 
@@ -6837,7 +7113,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “American abstract painter Alma Thomas” is the subject of the verb “was known.” The title “American abstract painter” directly identifies Alma Thomas, so it is not separated from her name, and no punctuation may come between a subject and its verb. Choices B and D put a comma between the title and the name, and Choices C and D put a comma between the subject and “was.”
 
 112.
 
@@ -6852,7 +7128,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “However” belongs with the first clause: Maultsby “was not alone,” in contrast to the previous sentence’s focus on her research. Since a second independent clause follows (“Maureen Mahon and Fernando Orejuela… also contributed”), a semicolon is needed after “however.” Choice A is a comma splice and Choice C is a run-on. Choice D attaches “however” to the second clause, but that clause supports “not alone” rather than contrasting with it.
 
 113.
 
@@ -6867,7 +7143,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “used to record area and volume, respectively” adds supplementary information about the heseb and heqat, so a comma separates it from the main clause that ends with “measurement.” Choice A leaves “Used to record area and volume…” as a fragment before the semicolon, Choice B’s “and” makes “used” an illogical second verb (the units did not do the recording), and Choice D fails to mark the boundary between the main clause and the supplementary phrase.
 
 114.
 
@@ -6882,7 +7158,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “However” goes with the first clause: the designation is “hypothetical,” which contrasts with Proto-Uralic being “said to be the common ancestor.” What follows (“Proto-Uralic is only postulated…”) explains why the designation is hypothetical, and a colon can introduce that explanation. Choices B and C attach “however” to the explanation, which agrees with the first clause rather than contrasting with it, and Choice D is a comma splice.
 
 115.
 
@@ -6897,7 +7173,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Respectively” belongs to the main clause (it matches 226.41 to hexadecane and 153.80 to tetrachloromethane), so it follows “g/mol” after a comma. The parenthetical then begins directly with “(in stoichiometry,” since no comma comes before an opening parenthesis. Choice A puts “respectively” inside the parenthetical, Choice B places a comma before the parenthesis, and Choice D strands “Respectively” at the start of a new sentence and garbles the parentheses.
 
 116.
 
@@ -6912,7 +7188,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “That… traces the development of specific musical genres” is an essential clause describing the resource, so no comma comes before “that.” Inside it, the phrase “through a rich combination of text, images, and music clips” is an interruption that already ends with a comma, so a matching comma is needed after “that.” Choices A and C wrongly put a comma before “that,” and Choices B and C omit the comma that opens the interruption.
 
 117.
 
@@ -6927,7 +7203,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence ends with “units of measurement.” A new sentence then opens with the phrase “Used to record volume and area, respectively,” which describes its subject, “the khar and heseb.” With Choices A, B and D, that phrase stays in the first sentence, so the independent clause “the khar and heseb have since fallen out of use” is joined to it by just a comma: a comma splice.
 
 118.
 
@@ -6942,7 +7218,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “However” goes with the first clause: the designation is “hypothetical,” which contrasts with Proto-Omotic being “said to be the common ancestor.” What follows (“Proto-Omotic is only postulated…”) explains why the designation is hypothetical, and a colon can introduce that explanation. Choices A and C attach “however” to the explanation, which agrees with the first clause rather than contrasting with it, and Choice B is a comma splice.
 
 119.
 
@@ -6957,7 +7233,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “And memory” completes the list “race, gender, history, and memory,” and then a second independent clause begins (“she is credited with…”). Two independent clauses are joined with a comma plus a coordinating conjunction, so “memory, and” is needed. Choice A is a comma splice, Choice B omits the comma before “and,” and Choice C runs the clauses together.
 
 120.
 
@@ -6972,7 +7248,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “They exhibit striking differences in behavior” is a complete clause, and the rest of the sentence explains those differences: one object is active while the other is dormant. A colon after a complete clause can introduce such an explanation. After the colon, “while the object P/2019 LD2 (ATLAS) is considered an active centaur…” is a dependent clause attached to the independent clause “121725 Aphidas… is considered dormant.”
+
+Choice A runs two sentences together with no punctuation, and it leaves “The object… is considered an active centaur” joined to the clause about 121725 Aphidas by only a comma. Choice B makes the whole sentence a comma splice, since “they exhibit…” and “121725 Aphidas… is considered dormant” are both independent clauses linked only by commas. Choice C’s semicolon is fine at the blank, but without “while” the two clauses after it are joined by just a comma: a comma splice.
 
 121.
 
@@ -6987,7 +7265,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The world’s many geothermal power plants leverage an array of technologies” is a complete clause, and what follows is a list of examples, separated by semicolons. A colon after a complete clause can introduce such a list. Each example then begins with its location (“in New Zealand,” “in Mexico,” “in the US”), so “in New Zealand” belongs after the colon, followed by a comma.
+
+Choice A joins the opening clause to the first example with just a comma, a comma splice. Choices B and C attach “in New Zealand” to the opening clause, which illogically says the world’s plants use technologies in New Zealand and breaks the pattern of the other examples; Choice C’s semicolon also fails to introduce the list.
 
 122.
 
@@ -7002,7 +7282,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “In favor of a direct trade system” is essential to what “eschew currency” means here, and “that requires…” is an essential clause describing the trade system, so no punctuation is needed. Choices A, C and D add a comma or dash that wrongly separates these essential parts.
 
 123.
 
@@ -7017,7 +7297,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The main clause ends with “their respective species.” What follows, “the former in a repository at… and the latter in a repository at…,” has no verb: it is a phrase that adds details about where each specimen is kept. A supplementary phrase like this is joined to the main clause with a comma.
+
+Choice A’s semicolon must be followed by an independent clause, and the phrase has no verb. Choice B leaves the phrase as a fragment. Choice D’s “and” would need a second clause or a matching element to join, but it links a full clause to a verbless phrase.
 
 124.
 
@@ -7032,7 +7314,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “A senior data scientist… trustworthy machine learning” and “Trustworthy machine learning involves teaching…” are two independent clauses, so a period separates them. Choice A runs them together, Choice C is a comma splice, and Choice D’s “which” cannot introduce a clause that already has its own subject and object.
 
 125.
 
@@ -7047,7 +7329,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Okinaka doesn’t make such decisions single-handedly” and “all historical designations must be approved…” are two independent clauses, so a semicolon can join them. Choice A is a comma splice, Choice C uses “and” without the comma it needs between independent clauses, and Choice D runs the clauses together.
 
 126.
 
@@ -7062,7 +7344,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence ends “they found something never before seen in the fossil record,” and the dash introduces “evidence of cloning,” which explains what that “something” was. A period then ends the sentence, and a new one begins with “In clonal fragmentation,” whose subject and verb are “an animal splits.”
+
+Choice A makes “Evidence of cloning in clonal fragmentation” the start of a new sentence, but that noun phrase has no verb and is followed by the separate clause “an animal splits itself in two,” so the sentence is ungrammatical. Choice B’s semicolon must be followed by an independent clause, but “evidence of cloning” is just a noun phrase. Choice D keeps everything in one sentence, so the independent clause “an animal splits itself in two” is joined to “they found something…” by only commas: a comma splice.
 
 127.
 
@@ -7077,7 +7361,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The world’s many geothermal power plants leverage an array of technologies” is a complete clause, and a colon can introduce the list of examples that follows. The first example begins with its location, “in Iceland,” followed by a comma, just as the last example begins “in Turkey,” followed by a comma.
+
+Choice A joins the opening clause to the first example with only a comma, a comma splice. Choice B attaches “in Iceland” to the opening clause, illogically saying the world’s plants use technologies in Iceland. Choice D has the same misplacement and also creates a comma splice.
 
 128.
 
@@ -7092,7 +7378,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “In favor of a direct trade system” is essential to what “eschew currency” means here, and “that requires…” is an essential clause describing the trade system, so no punctuation is needed. Choices B and C wrongly separate these parts with a dash or comma, and Choice D’s period leaves “that requires…” as a fragment.
 
 129.
 
@@ -7107,7 +7393,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The main clause ends with “their respective species.” What follows, “the former in a repository at… and the latter in a repository at…,” has no verb: it is a phrase that adds details about where each specimen is kept. A supplementary phrase like this is joined to the main clause with a comma.
+
+Choice A’s semicolon must be followed by an independent clause, and the phrase has no verb. Choice C leaves the phrase as a fragment. Choice D’s “and” links a full clause to a verbless phrase, which is ungrammatical.
 
 130.
 
@@ -7122,7 +7410,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence lists three units, and each item contains its own comma: “the sa, a unit of area,” “the shesep, a unit of length,” and “the khar, a unit of volume.” When list items contain internal commas, semicolons separate the items so the reader can tell where each one ends. So a semicolon goes after “area,” and another after “length.”
+
+Choice B uses a colon, which would wrongly present the rest of the list as an explanation of “area.” Choice C separates the first two items with only a comma, so it is unclear whether “the shesep” is a new item or another description of the sa. Choice D splits “the shesep” from its own description, “a unit of length.”
 
 131.
 
@@ -7137,7 +7427,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence lists three things the data show: “length (30 km),” “slip rate (less than 0.2 mm/yr),” and “most recent deformation (less than 130 thousand years ago).” Each parenthetical directly follows the noun it describes, with no comma before it, and simple list items without internal commas are separated by commas.
+
+Choice B puts commas before the parentheses and uses semicolons, which are only needed when list items contain their own commas. Choice C wrongly places commas between each noun and its parenthetical. Choice D leaves out the comma between the first two items in the list.
 
 132.
 
@@ -7152,7 +7444,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “With almost two millennia of climate data in its tree rings” is an introductory phrase, and a comma separates it from the main clause “a single tree like this… can tell the history of the world.” Choice A’s “and” pulls “a single tree” into the introductory phrase, leaving “can tell” without a subject. Choices C and D leave the introductory phrase as a fragment.
 
 133.
 
@@ -7167,7 +7459,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “This short documentary” and its main verb is “was directed.” The clause “which is about the environmental issues affecting wild and domestic horses” is extra information, already closed by a comma after “horses,” so it must open with a comma and “which.” Choice A creates two verbs (“is” and “was directed”) for one subject, Choice B omits the opening comma, and Choice C leaves “is about…” without a relative pronoun, so the sentence is ungrammatical.
 
 134.
 
@@ -7182,7 +7474,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “By being passed down through private libraries…” tells how the manuscripts survived, so it is an essential part of the clause and needs no punctuation. Choices A and D leave “By being passed down…” as a fragment, and Choice C puts a comma between the preposition “by” and its object.
 
 135.
 
@@ -7197,7 +7489,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The definition “the explosion of a massive star, which blasts large amounts of radiation, heavy elements, and debris into space” interrupts the sentence between “supernova” and “that was first detected.” It already ends with a dash after “space,” so it must begin with a matching dash after “supernova.”
+
+Choice A’s colon and Choice B’s comma do not pair with the closing dash. Choice C ends the sentence after “supernova,” leaving “The explosion of a massive star… that was first detected…” as a fragment with no main verb.
 
 136.
 
@@ -7212,7 +7506,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Though it was designated as mission STS-103” is a dependent clause that comes before the main clause “the mission was actually the ninety-sixth flight…,” so a comma separates them. Choice A’s “and” cannot join a dependent clause to a main clause, Choice B leaves the dependent clause as a fragment, and Choice C omits the needed comma.
 
 137.
 
@@ -7227,7 +7521,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The grammar of the Gujarati language includes several noun cases…” and “the locative case, for instance, indicates…” are two independent clauses, so a semicolon can join them. Choice B is a comma splice. Choices A and D add “such as,” which turns “the locative case” into part of a phrase and leaves “indicates” without a subject.
 
 138.
 
@@ -7242,7 +7536,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “By being passed down through private libraries…” tells how the manuscripts survived, so it is an essential part of the clause and needs no punctuation. Choices A and C leave “By being passed down…” as a fragment, and Choice D puts a comma between the preposition “by” and its object.
 
 139.
 
@@ -7257,7 +7551,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Contrast Honduras with Luxembourg, which ceased to be part of the empire in 1714” is a complete clause, and the next clause explains the contrast: Luxembourg’s connection to the empire is so weak that Spanish is “seldom spoken there.” A colon can introduce that explanation. Choice B runs the two independent clauses together, Choice C uses “and” without the comma it needs between independent clauses, and Choice D is a comma splice.
 
 140.
 
@@ -7272,7 +7566,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “With up to eighty millennia of climate data in its tree rings” is an introductory phrase, and a comma separates it from the main clause “a single tree like this… can tell the history of the world.” Choices A and B leave the introductory phrase as a fragment. Choice C’s “and” pulls “a single tree” into the introductory phrase, leaving “can tell” without a subject.
 
 141.
 
@@ -7287,7 +7581,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “This short fantasy” and its main verb is “was directed.” The clause “which is about a woman attempting to solicit help from an ancient creature” is extra information, already closed by a comma after “creature,” so it must open with a comma and “which.” Choice B creates two verbs (“is” and “was directed”) for one subject, Choice A leaves “is about…” without a relative pronoun, and Choice C omits the opening comma.
 
 142.
 
@@ -7302,7 +7596,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “A theoretical relationship… according to some economists” and “The 2017 data suggested…” are two independent clauses, so a period separates them. Choice A is a comma splice and Choice B runs the clauses together. Choice C’s “as” turns the second part into a dependent clause, but a semicolon must be followed by an independent clause.
 
 143.
 
@@ -7317,7 +7611,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The main clause ends with “their respective species.” What follows, “the former in a repository at… and the latter in a repository at…,” has no verb: it is a phrase that adds details about where each specimen is kept. A supplementary phrase like this is joined to the main clause with a comma.
+
+Choice A leaves the phrase as a fragment. Choice C’s semicolon must be followed by an independent clause, and the phrase has no verb. Choice D’s “and” links a full clause to a verbless phrase, which is ungrammatical.
 
 144.
 
@@ -7328,11 +7624,13 @@ A. centuries: the Hanseatic League,
 B. centuries—the Hanseatic League;
 C. centuries; the Hanseatic League,
 D. centuries, the Hanseatic League,
-Answer: A
+Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dash introduces the name of the alliance just described: “a powerful mercantile alliance… between the 13th and 17th centuries—the Hanseatic League.” The semicolon then joins that independent clause to a second one, “a loose confederation of cities from eleven modern-day countries, it has been described as a precursor to today’s European Union,” in which the opening phrase describes “it.”
+
+The other choices create a comma splice: after “the Hanseatic League,” the text continues “a loose confederation…, it has been described…,” so the independent clause beginning “it has been described” would be attached with only a comma.
 
 145.
 
@@ -7347,7 +7645,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Though it was designated as mission STS-56” is a dependent clause that comes before the main clause “the mission was actually the fifty-fourth flight…,” so a comma separates them. Choice A omits the needed comma, Choice B leaves the dependent clause as a fragment, and Choice C’s “and” cannot join a dependent clause to a main clause.
 
 146.
 
@@ -7362,7 +7660,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The radial velocity method… has detected previously unknown exoplanets at vast distances from Earth” is a complete clause, and a colon can introduce the list of examples that follows. The items are separated by semicolons, and each begins with its distance: “at 12 light-years away,” “at 296 light-years away,” and “as of 2023.” So the colon goes after “Earth,” and “at 12 light-years away” begins the first item, followed by a comma.
+
+Choice A uses a comma instead of a colon, so nothing introduces the list. Choices B and D attach “at 12 light-years away” to “Earth,” which illogically says Earth is 12 light-years away and leaves the first planet without its distance; Choice D also lacks a colon to introduce the list.
 
 147.
 
@@ -7377,7 +7677,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “A theoretical relationship… according to some economists” and “The 2017 data suggested…” are two independent clauses, so a period separates them. Choice B runs the clauses together and Choice C is a comma splice. Choice D’s “as” turns the second part into a dependent clause, but a semicolon must be followed by an independent clause.
 
 148.
 
@@ -7388,11 +7688,13 @@ A. centuries—the Hanseatic League;
 B. centuries: the Hanseatic League,
 C. centuries, the Hanseatic League,
 D. centuries; the Hanseatic League,
-Answer: B
+Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The dash introduces the name of the alliance just described: “a powerful mercantile alliance… between the 13th and 17th centuries—the Hanseatic League.” The semicolon then joins that independent clause to a second one, “a loose confederation of cities from eleven modern-day countries, it has been described as a precursor to today’s European Union,” in which the opening phrase describes “it.”
+
+The other choices create a comma splice: after “the Hanseatic League,” the text continues “a loose confederation…, it has been described…,” so the independent clause beginning “it has been described” would be attached with only a comma.
 
 149.
 
@@ -7407,7 +7709,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Though it was designated as mission STS-99” is a dependent clause that comes before the main clause “the mission was actually the ninety-seventh flight…,” so a comma separates them. Choice A leaves the dependent clause as a fragment, Choice B’s “and” cannot join a dependent clause to a main clause, and Choice D omits the needed comma.
 
 150.
 
@@ -7422,7 +7724,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The radial velocity method… has detected previously unknown exoplanets at vast distances from Earth” is a complete clause, and a colon can introduce the list of examples that follows. The items are separated by semicolons, and each begins with its distance: “at 45 light-years away,” “at 69 light-years away,” and “as of 2023.” So the colon goes after “Earth,” and “at 45 light-years away” begins the first item, followed by a comma.
+
+Choice C uses a comma instead of a colon, so nothing introduces the list. Choices B and D attach “at 45 light-years away” to “Earth,” which illogically says Earth is 45 light-years away and leaves the first planet without its distance; Choice B also lacks a colon to introduce the list.
 
 151.
 
@@ -7437,7 +7741,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “A theoretical relationship… according to some economists” and “The 2017 data suggested…” are two independent clauses, so a period separates them. Choice C runs the clauses together and Choice D is a comma splice. Choice A’s “as” turns the second part into a dependent clause, but a semicolon must be followed by an independent clause.
 
 152.
 
@@ -7448,11 +7752,13 @@ A. centuries: the Hanseatic League,
 B. centuries—the Hanseatic League;
 C. centuries, the Hanseatic League,
 D. centuries; the Hanseatic League,
-Answer: A
+Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dash introduces the name of the alliance just described: “a powerful mercantile alliance… between the 13th and 17th centuries—the Hanseatic League.” The semicolon then joins that independent clause to a second one, “a loose confederation of cities from eleven modern-day countries, it has been described as a precursor to today’s European Union,” in which the opening phrase describes “it.”
+
+The other choices create a comma splice: after “the Hanseatic League,” the text continues “a loose confederation…, it has been described…,” so the independent clause beginning “it has been described” would be attached with only a comma.
 
 153.
 
@@ -7467,7 +7773,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Though it was designated as mission STS-69” is a dependent clause that comes before the main clause “the mission was actually the seventy-first flight…,” so a comma separates them. Choice B’s “and” cannot join a dependent clause to a main clause, Choice C omits the needed comma, and Choice D leaves the dependent clause as a fragment.
 
 ## Reading and Writing
 
@@ -7484,7 +7790,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The radial velocity method… has detected previously unknown exoplanets at vast distances from Earth” is a complete clause, and a colon can introduce the list of examples that follows. The items are separated by semicolons, and each begins with its distance: “at 313 light-years away,” “at 522 light-years away,” and “as of 2023.” So the colon goes after “Earth,” and “at 313 light-years away” begins the first item, followed by a comma.
+
+Choice A uses a comma instead of a colon, so nothing introduces the list. Choices C and D attach “at 313 light-years away” to “Earth,” which illogically says Earth is 313 light-years away and leaves the first planet without its distance; Choice C also lacks a colon to introduce the list.
 
 2.
 
@@ -7499,7 +7807,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The definition “the explosion of a massive star, which blasts… debris into space” interrupts the sentence between “supernova” and “that was first detected.” It already ends with a dash after “space,” so it must begin with a matching dash. Choices A and C use a comma or colon that does not pair with the closing dash, and Choice B leaves “The explosion… that was first detected…” as a fragment.
 
 3.
 
@@ -7514,7 +7822,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “In a JSON file storing data about fire belly newts” is an introductory phrase, and “for instance” is an interrupting phrase, already followed by a comma, so a comma after “newts” sets it off before the main clause “you could encounter….” Choice A leaves the introductory phrase as a fragment, and Choices C and D use a colon or semicolon, which must follow a complete clause, not an introductory phrase.
 
 4.
 
@@ -7529,7 +7837,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “A theoretical relationship… according to some economists” and “The 2017 data suggested…” are two independent clauses, so a period separates them. Choice A runs the clauses together and Choice D is a comma splice. Choice C’s “as” turns the second part into a dependent clause, but a semicolon must be followed by an independent clause.
 
 5.
 
@@ -7544,7 +7852,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Though” goes with the first clause, meaning “however”: OHD can be used to estimate dates, but it requires careful calibration. The next clause explains why calibration is needed (temperature, water vapor pressure and glass chemistry affect rind growth), and a colon can introduce that explanation. Choice B turns the explanation into a dependent clause after a semicolon, which needs an independent clause. Choices C and D make “though” introduce the explanation as a concession, which is illogical because those factors support the need for calibration rather than contrasting with it.
 
 6.
 
@@ -7559,7 +7867,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The Puerto Rican municipality of Gurabo is well known for…” and “this distinction has earned it a fitting nickname” are two independent clauses, so they are joined with a comma plus “and.” Choice A is a comma splice, Choice C omits the comma before “and,” and Choice D runs the clauses together.
 
 7.
 
@@ -7574,7 +7882,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The Puerto Rican municipality of Arroyo is well known for…” and “this distinction has earned it a fitting nickname” are two independent clauses, so they are joined with a comma plus “and.” Choice A runs the clauses together, Choice C is a comma splice, and Choice D omits the comma before “and.”
 
 8.
 
@@ -7589,7 +7897,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The Puerto Rican municipality of Guaynabo is well known for…” and “this distinction has earned it a fitting nickname” are two independent clauses, so they are joined with a comma plus “and.” Choice B runs the clauses together, Choice C is a comma splice, and Choice D omits the comma before “and.”
 
 9.
 
@@ -7604,7 +7912,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Though the words are synonymous in everyday usage” is a dependent clause that comes before the main clause (“‘modern’ and ‘contemporary’ have different meanings…”), so a comma separates them. Choice A omits that comma, and Choices C and D use “and,” which cannot join a dependent clause to a main clause.
 
 10.
 
@@ -7619,7 +7927,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Researcher Alyssa B. Stewart and her colleagues… knew exactly what species it belonged to” is a complete clause, and “Ochus subvittatus” names that species. A colon after a complete clause can introduce such an identification.
+
+Choice A’s “and” illogically adds “Ochus subvittatus” as if it were a second thing they knew or saw. Choice C’s semicolon must be followed by an independent clause, but “Ochus subvittatus” is only a name. Choice D runs the name onto “belonged to,” so “to” seems to take “Ochus subvittatus” as its object and the clause “what species it belonged to” no longer makes sense.
 
 11.
 
@@ -7634,7 +7944,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence ends with “a 2013 study in the United States.” A new sentence then begins with the phrase “Led by the researcher Laura A. Burkle,” which describes its subject, “the study.”
+
+Choice A keeps the phrase in the first sentence, so the independent clause “the study examined…” is joined to that sentence by only a comma: a comma splice. Choice B’s “and” has the same problem and also creates an ungrammatical construction. Choice C runs the sentences together and illogically suggests the United States was “led by the researcher Laura A. Burkle.”
 
 12.
 
@@ -7649,7 +7961,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Is” is the verb, and “around 450 degrees Fahrenheit” completes it, so no punctuation belongs between them. Choices A, B and D all separate the verb from its complement.
 
 13.
 
@@ -7664,7 +7976,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Researcher Bandana Subedi and her colleagues… knew exactly what species it belonged to” is a complete clause, and “Doleschallia bisaltide” names that species. A colon after a complete clause can introduce such an identification.
+
+Choice B’s semicolon must be followed by an independent clause, but “Doleschallia bisaltide” is only a name. Choice C runs the name onto “belonged to,” so “to” seems to take “Doleschallia bisaltide” as its object and the clause “what species it belonged to” no longer makes sense. Choice D’s “and” illogically adds the name as if it were a second thing they knew or saw.
 
 14.
 
@@ -7679,7 +7993,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Is” is the verb, and “around 520 degrees Fahrenheit” completes it, so no punctuation belongs between them. Choices A, C and D all separate the verb from its complement.
 
 15.
 
@@ -7694,7 +8008,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence is a statement (the next sentence explains what the towns have in common), so it needs statement word order, “do have,” and a period. Choices A and C use question word order (“do they have”), and Choice B ends a statement with a question mark.
 
 16.
 
@@ -7709,7 +8023,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Regions with large human populations” is the subject of the verb “were,” and no punctuation may separate a subject from its verb. Choices A and C add “which,” leaving “regions” with no main verb, and Choice D puts a comma between the subject and its verb.
 
 17.
 
@@ -7724,7 +8038,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Cenococcum geophilum” is the name that identifies “the fungus,” so the two are not separated by punctuation; the following phrase “commonly referred to as pig truffle” is set off by its own pair of commas. Choice A’s period creates a fragment, Choice B wrongly separates “the fungus” from its identifying name, and Choice D’s colon interrupts the subject of the sentence.
 
 18.
 
@@ -7739,7 +8053,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The example “clothing” needs both an opening and a closing quotation mark, and the parenthetical “(such as ‘clothing’)” must close with a parenthesis. After that, the subject “disyllabic words in which the unstressed syllable follows the stressed one” goes directly to its verb, “are classified,” with no punctuation between them.
+
+Choice A puts a comma between the subject and its verb. Choice B leaves out the opening quotation mark and adds a dash between the subject and its verb. Choice D puts a semicolon between the subject and its verb.
 
 19.
 
@@ -7754,7 +8070,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Many works… are lost” and “his Dyskolos… is an extant work” are two independent clauses, so a period separates them, and “Conversely” then opens the new sentence followed by a comma. Choice C is a comma splice, since “conversely” is an adverb, not a conjunction. Choice A uses “and” without a comma before it, and Choice D omits the comma after “conversely.”
 
 20.
 
@@ -7769,7 +8085,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Before her breakout year in 2020” is an introductory phrase, so a comma separates it from the main clause “Moreno-Garcia had published….” Choice A leaves the phrase as a fragment, and Choices B and D add “when,” which makes the rest a dependent clause and leaves the sentence without a main clause.
 
 21.
 
@@ -7784,7 +8100,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That she published before Mexican Gothic” is an essential clause identifying which stories, so no comma comes before “that,” and the subject “The list… Mexican Gothic” goes straight to the verb “includes.” Choices A, C and D add a comma or dash that is never closed, separating the subject from its verb.
 
 22.
 
@@ -7799,7 +8115,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The main clause ends with “aviation-related art,” and “adding a bit more visual interest…” is a participial phrase describing what the exhibit did; a comma joins such a supplementary phrase to the main clause. Choice B is a comma splice, Choice C leaves “Thus adding…” as a fragment, and Choice A’s colon is not the conventional way to attach this kind of descriptive phrase.
 
 23.
 
@@ -7814,7 +8130,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Many works… are lost” and “his Commentary… is an extant work” are two independent clauses, so a period separates them, and “Conversely” then opens the new sentence followed by a comma. Choice D is a comma splice, since “conversely” is an adverb, not a conjunction. Choice A uses “and” without a comma before it, and Choice B omits the comma after “conversely.”
 
 24.
 
@@ -7829,7 +8145,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “After” is a preposition and “her” is its object, so no punctuation belongs between them. Choices A, B and D all separate the preposition from its object.
 
 25.
 
@@ -7844,7 +8160,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “After” is a preposition and “her” is its object, so no punctuation belongs between them. Choices A, B and C all separate the preposition from its object.
 
 26.
 
@@ -7859,7 +8175,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The opening phrase “A groundbreaking visual artist of her day” describes a person, so the subject right after it must be that person, Hilma af Klint. The closing phrase “including artists Vasily Kandinsky and Piet Mondrian” must sit right after the noun it describes, “contemporaries.” Choice B does both: “Hilma af Klint explored… well before many of her contemporaries, including artists….”
+
+Choice A puts “including artists…” right after “abstract modes of painting,” illogically suggesting those modes of painting included Kandinsky and Mondrian. Choice C has the same problem at the end of the sentence. Choice D makes “the explorations of Hilma af Klint” the subject, so the opening phrase illogically calls the explorations “a groundbreaking visual artist.”
 
 27.
 
@@ -7874,7 +8192,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends with “one bluetail jester butterfly.” A new sentence then opens with the phrase “Belonging to the Nymphalidae family,” which describes its subject, “the bluetail jester.” Choices C and D keep the phrase in the first sentence, so the independent clause “the bluetail jester… is known to be very rare” is joined by only a comma (a comma splice), and Choice A’s “and” creates the same problem.
 
 28.
 
@@ -7889,7 +8207,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The crowning of Hugh Capet… was a pivotal moment in the history of France” and “Capet’s coronation marked both the end… and the start…” are two independent clauses, so a semicolon can join them. Choices B and C are comma splices (“also” is an adverb, not a conjunction), and Choice D uses “and” without the comma it needs between independent clauses.
 
 29.
 
@@ -7904,7 +8222,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends with “units of measurement.” A new sentence then opens with the phrase “Used to record volume and length, respectively,” which describes its subject, “the heqat and djeser,” and the main clause follows: “the heqat and djeser have since fallen out of use.”
+
+With Choices C and D, the phrase stays in the first sentence, so the independent clause “the heqat and djeser have since fallen out of use” is joined to the first sentence by only a comma: a comma splice. Choice A’s “and” keeps the phrase in the first sentence too, creating the same comma splice.
 
 30.
 
@@ -7919,7 +8239,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The main clause is “Power plants like Steamboat Springs supply only a small fraction of the US’s electricity,” and “though” here is an adverb meaning “however” (contrasting with the plant being “a dependable source”), set off by commas. What follows, “the scarcity of sites… limiting the widespread development of such systems,” has no main verb (“limiting” is a participle), so it is a supplementary phrase attached with a comma.
+
+Choices A and C use a semicolon, which must be followed by an independent clause, and the “scarcity… limiting…” phrase is not one. Choice D makes “though” a conjunction introducing that phrase as if it were a clause, but it has no verb, so the sentence is ungrammatical.
 
 31.
 
@@ -7934,7 +8256,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence ends with the parenthetical “(the explosion of a massive star).” A new sentence then opens with the phrase “Occurring in the constellation Pisces, 200 million light-years from Earth,” which describes its subject, “the transient yet powerful blast.”
+
+Choices B and C keep the phrase in the first sentence, so the independent clause “the transient yet powerful blast propelled particles…” is joined to “SN 2005gl was a supernova” by only a comma: a comma splice. Choice D’s “and” creates the same comma splice and makes “occurring” an awkward second element with nothing to pair with.
 
 32.
 
@@ -7949,7 +8273,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The city of Lüneburg was a member of the Hanseatic League…” and “a loose confederation of cities… the League has been described as a precursor…” are two independent clauses, so a semicolon can join them. Choice B is a comma splice and Choice C uses “and” without a comma. With Choice D, “and” invites reading “a loose confederation…” as a second description of the alliance in the first clause, which leaves “the League has been described…” attached by only a comma.
 
 33.
 
@@ -7964,7 +8288,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Scientists had previously thought…” and “the Lund team’s finding suggests otherwise” are two independent clauses, so they are joined with a comma plus “but,” which also signals the contrast. Choice A omits the comma before “but,” Choice C is a comma splice, and Choice D runs the clauses together.
 
 34.
 
@@ -7979,7 +8303,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence ends with “these adjustments.” A new independent clause begins with the introductory phrase “Prior to VisiCalc’s release,” followed by “changing a paper spreadsheet often required redoing the entire sheet by hand,” so a period separates the two sentences.
+
+Choice A runs the two independent clauses together. Choice B is a comma splice. Choice D joins the clauses with “and” but no comma, and it lets “prior to VisiCalc’s release” seem to belong to the first sentence.
 
 35.
 
@@ -7994,7 +8320,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The Puerto Rican municipality of Aibonito is well known for its lush greenery” and “this distinction has earned it…” are two independent clauses, so a semicolon can join them. Choice A runs the clauses together, Choice B is a comma splice, and Choice C uses “and” without the comma it needs.
 
 36.
 
@@ -8009,7 +8335,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The names “Roberto Scandone and Christopher Kilburn” identify which researchers are meant, so they are essential to the noun “researchers” and are not set off with commas. Together they form the subject of the verb “attest,” and no punctuation may separate a subject from its verb.
+
+Choice A sets off the names with commas, treating essential information as extra. Choice B adds a comma before the names but none after, separating “researchers” from its own names. Choice D puts a comma between the two names, splitting the compound subject joined by “and.”
 
 37.
 
@@ -8024,7 +8352,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The couple converted a vacant lot… into an apiary” and “in the years that followed they acquired nine additional lots…” are two independent clauses, so they are joined with a comma plus “and.” Choice A is a comma splice, Choice C omits the comma before “and,” and Choice D runs the clauses together.
 
 38.
 
@@ -8039,7 +8367,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The main clause ends with “in the year 1150 CE,” and “making it one of the largest cities…” is a participial phrase describing the result, so a comma joins it to the clause. Choice A fails to mark the boundary between the clause and the phrase, Choice B leaves “Making it…” as a fragment, and Choice D’s semicolon must be followed by an independent clause.
 
 39.
 
@@ -8054,7 +8382,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The measurement is based on how much and how quickly weight can be moved” and “one unit of mechanical horsepower is equivalent to…” are two independent clauses. A semicolon joins them, and “for example,” which introduces the second clause as an example of the first, follows the semicolon with a comma.
+
+Choice A joins the independent clauses with only commas around “for example,” a comma splice. Choice B is also a comma splice. Choice D runs the two clauses together with no punctuation.
 
 40.
 
@@ -8069,7 +8399,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Carbon-13” renames “a rare carbon isotope,” so it is an appositive set off by commas: the opening comma already follows “isotope,” so a closing comma is needed before “due to.” The abbreviation “(13C)” belongs to “carbon-13” and follows it directly, with no comma before the parenthesis.
+
+Choice A puts a comma between “carbon-13” and its abbreviation and omits the closing comma. Choice B omits the closing comma, leaving the opening one unmatched. Choice C places a comma before the parenthesis, separating the name from its abbreviation.
 
 41.
 
@@ -8084,7 +8416,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The parenthetical “(as many as 200,000, by some estimates)” must be closed with a parenthesis, and then “housed its residents… in a complex” continues with no punctuation, since the verb’s object and the phrase “in a complex” should not be separated. Choice B adds an unneeded comma, and Choices C and D leave the parenthesis unclosed.
 
 42.
 
@@ -8099,7 +8431,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The main clause ends with “at specific points in a movie,” and “such as the scent of roses…” is a supplementary phrase giving an example of the odors, so a comma separates it. Choice A fails to mark this boundary, making it seem the movie is “such as the scent of roses.” Choice B’s semicolon must be followed by an independent clause, and Choice C leaves “Such as…” as a fragment.
 
 43.
 
@@ -8114,7 +8446,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence ends with “this legendary lost work.” “That fantasy (partially) became reality in 2022…” is a separate independent clause, with “That” pointing back to the scholars’ dream, so a period separates the two sentences.
+
+Choice A is a comma splice. Choice B runs the two independent clauses together, which also makes “that” seem to begin a clause describing “work.” Choice D joins the clauses with “and” but no comma, and it suggests the scholars “dreamed about… that fantasy” becoming reality.
 
 44.
 
@@ -8129,7 +8463,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “This idea is known as the service recovery paradox” and “research suggests that it has important implications…” are two independent clauses, so they are joined with a comma plus “and.” Choice A is a comma splice, Choice B runs the clauses together, and Choice D puts the comma after “and” instead of before it.
 
 45.
 
@@ -8144,7 +8478,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “According to Swentzell” interrupts the subject “The arrangement of the figures” and its verb “represents.” It already opens with a comma after “figures,” so a matching comma must close it. Choice A omits the closing comma, and Choices C and D use a colon or dash that does not match the opening comma.
 
 46.
 
@@ -8159,7 +8493,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is the long phrase “the reason seeds from a dying dandelion appear to float in the air while falling,” and its verb is “is,” so no punctuation may separate them. Choices A, B and C all place punctuation between the subject and its verb.
 
 47.
 
@@ -8174,7 +8508,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “It does not appear that the golden orb-weaver spider uses camouflage to capture its prey” and “the brightly colored arachnid seems to wait conspicuously…” are two independent clauses, so a semicolon separates them. “Rather” goes with the second clause, since it introduces what the spider does instead of using camouflage, so it follows the semicolon with a comma.
+
+Choice A joins the two independent clauses with only commas, a comma splice. Choice B runs the clauses together and attaches “rather” to the first clause. Choice C also attaches “rather” to the first clause, where it makes no sense, because the contrast is introduced by the second clause.
 
 48.
 
@@ -8189,7 +8525,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The phrase “a combination of fiction and memoir, poetry and prose” interrupts the subject and its verb “serves.” It opens with a dash after the book’s title, so it must close with a matching dash. Choices A, B and C do not match the opening dash.
 
 49.
 
@@ -8204,7 +8540,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “An anthology of fantasy and science fiction…” is an appositive describing Reclaim the Stars, so a comma separates it from the main clause. Choice A leaves the appositive as a fragment, Choice B’s “while” makes it a clause with no verb, and Choice C fails to mark the boundary with a comma.
 
 50.
 
@@ -8219,7 +8555,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “through trade and centralized taxation” interrupts “that” and its verb “funded,” and it opens with a comma after “that,” so it must close with a matching comma. Choices A, C and D do not match the opening comma.
 
 51.
 
@@ -8234,7 +8570,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The next sentence, “Michel was determined to find out,” shows that the sentence is a question Michel wanted answered: whether the blueberries could thrive alongside the grasses. A direct question uses question word order (“could the blueberries thrive”) and ends with a question mark.
+
+Choice A uses question word order but ends with a period. Choice B is a statement claiming the blueberries could thrive, which conflicts with Michel needing to “find out.” Choice C keeps statement word order but adds a question mark.
 
 52.
 
@@ -8249,7 +8587,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The quoted clause ends at “materialism,” and the phrase that follows, “an apt assessment…,” comments on the whole statement, so a comma (placed inside the closing quotation mark) separates it from the clause. Choices A and B add “and,” which cannot join a clause to a noun phrase, and Choice A also uses a semicolon, which needs an independent clause on each side. Choice D runs the phrase into the quotation with no punctuation.
 
 53.
 
@@ -8264,7 +8602,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The Tantaquidgeon Museum… was founded…” and “today… it is the oldest…” are two independent clauses, so they are joined with a comma plus “and.” Choice B is a run-on, Choice C leaves out the comma before “and,” and Choice D is a comma splice.
 
 54.
 
@@ -8279,7 +8617,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Archaeologist Noel Hidalgo Tan was visiting… when he noticed markings… on the temple walls” and “with the help of digital imaging techniques, he discovered…” are two independent clauses, so a period separates them. Choice A joins them with only a comma (a comma splice), Choice B runs them together, and Choice C uses “so” without a comma and wrongly suggests that the discovery resulted from noticing the paint.
 
 55.
 
@@ -8294,7 +8632,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Law of Piety established a list of three things: “the sanctity of animal life,” “the just treatment of the elderly,” and “the abolition of the slave trade.” Items in a simple list are separated by commas. Choice A leaves out the needed comma, and Choices B and C use a semicolon and a colon, which do not separate simple list items.
 
 56.
 
@@ -8309,7 +8647,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “He was instrumental in organizing the Pueblo Revolt of 1680” and “as a result of his leadership, the Spanish colonizers were expelled…” are two independent clauses, so they are joined with a comma plus “and.” Choice A is a run-on, Choice B leaves out the comma before “and,” and Choice C is a comma splice.
 
 57.
 
@@ -8324,7 +8662,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Calida Garcia Rawles” is the subject of the verb “was,” and no punctuation may separate a subject from its verb. Choices A, B and C all place a punctuation mark between “Rawles” and “was.”
 
 58.
 
@@ -8339,7 +8677,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The phrase “among them Nigerian American essayist and novelist Teju Cole…” has no main verb, so it cannot stand as its own sentence; it adds an example to “leading contemporary writers” and is attached to the main clause with a comma. Choices A and C put this verbless phrase after a period or semicolon, creating a fragment, and Choice B leaves out the comma needed to separate it from the main clause.
 
 59.
 
@@ -8354,7 +8692,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “That is the oldest club for Black divers… and that has helped thousands…” is an essential relative clause describing “a scuba diving club,” so no punctuation goes between “club” and “that.” Choices B and C wrongly separate the clause from the noun it describes, and Choice D adds “and,” which leaves the sentence ungrammatical.
 
 60.
 
@@ -8369,7 +8707,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In “the chemical compound aluminum oxide,” the name “aluminum oxide” is an essential appositive: it identifies which compound Frankberg used, so it is not set off with commas. The phrase “to make a glassy solid” then follows directly, with no comma, because it tells what the compound was used for.
+
+Choice A places a single comma between “compound” and its identifying name. Choice B inserts an unneeded comma between “aluminum oxide” and “to make.” Choice C sets off “aluminum oxide” with a pair of commas, treating essential information as if it could be removed.
 
 61.
 
@@ -8384,7 +8724,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three things the gardens are dedicated to: “growing diverse plant species, both native and nonnative,” “fostering scientific research,” and “educating the public….” Because the first item already contains commas, the items must be separated by semicolons, as the semicolons after “research” already show. So a comma sets off “both native and nonnative” within the first item, and a semicolon ends that item.
+
+Choice A ends the first item with a comma, which is inconsistent with the semicolon later in the series. Choice C puts the semicolon in the middle of the first item, cutting “both native and nonnative” off from “species.” Choice D leaves out the comma before the descriptive phrase and ends the first item with a comma instead of a semicolon.
 
 62.
 
@@ -8399,7 +8741,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “In 2004, Watt sewed strips of blankets together to craft a 10-by-13-inch sampler” and “in 2014, she arranged folded blankets…” are two independent clauses, so a semicolon joins them. Choice A creates a run-on, and Choices C and D join the clauses with only commas (comma splices).
 
 63.
 
@@ -8414,7 +8756,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The preposition “because of” has two objects joined by “and”: “the country’s millions of miles of waterways” and “the fact that the volume and speed of water… can vary.” Two items joined by “and” need no comma, and no comma belongs between “that” and the clause it introduces. Choices A and B place a comma between “that” and its clause, and Choices B and C add unneeded commas around “and.”
 
 64.
 
@@ -8429,7 +8771,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The sound of a bent bell” is the direct object of the verb “preferred,” and no punctuation may separate a verb from its object. Choices A, C and D each insert a punctuation mark between “preferred” and its object, and Choices A and D also leave a fragment.
 
 65.
 
@@ -8444,7 +8786,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Charpagne and her colleagues believed they could improve on… NiCoCr… by replacing chromium with ruthenium (Ru)” and “the alloy that resulted, NiCoRu, turned out to be an unsuitable replacement” are two independent clauses, so they are joined with a comma plus “but.” Choice A is a run-on, Choice B leaves out the comma before “but,” and Choice C is a comma splice.
 
 66.
 
@@ -8459,7 +8801,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “From a collection of Norse tales…” is a prepositional phrase, and no punctuation may separate a preposition from its object. Choices A, B and D each insert a punctuation mark between “from” and “a collection.”
 
 67.
 
@@ -8474,7 +8816,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “While the rougheye rockfish… boasts a maximum life span…” is a dependent clause, so it is attached to the main clause with a comma. Choices B and C cut the dependent clause off with a period or semicolon, leaving it as a fragment, and Choice A’s colon should introduce an explanation, not a contrasting dependent clause.
 
 68.
 
@@ -8489,7 +8831,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “in this case, the porous rocks of the hills around Hot Springs” is an interruption that opens with a dash after “earth,” so it must close with a matching dash before the sentence continues with “to collect in a subterranean basin.” Choices A, B and D fail to close the interruption with a dash, so the phrase is not properly set off.
 
 69.
 
@@ -8504,7 +8846,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Of pottery” is a prepositional phrase that tells what the “pieces” are, so no punctuation separates it from that noun. Choices A, B and D each insert an unneeded punctuation mark between “pieces” and “of pottery.”
 
 70.
 
@@ -8519,7 +8861,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence contains two independent clauses: “The Mission 66 initiative… represented a major investment in the infrastructure of overburdened national parks” and “it prioritized physical improvements….” Two independent clauses without a conjunction must be joined with a semicolon (or separated by a period).
+
+Choice A joins the clauses with “and” but leaves out the comma that must come before it. Choice B runs the two clauses together with no punctuation (a run-on). Choice D joins them with only a comma, creating a comma splice.
 
 71.
 
@@ -8534,7 +8878,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In “linguist Diane Massam,” the job title comes directly before the name and works as a descriptive title, so no commas set off the name. Choices A and B use commas that separate the title from the name, and Choice D uses a colon, which cannot follow the incomplete phrase “of keen interest to linguist.”
 
 72.
 
@@ -8549,7 +8893,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “By linking the Hudson River to Lake Erie” is an introductory phrase that modifies the main clause “the canal reduced transport time…,” so a comma separates the two. Choice A’s semicolon and Choice D’s colon would need a complete clause before them, and Choice B opens a parenthesis that is never closed.
 
 73.
 
@@ -8564,7 +8908,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Whenever time based on the planet’s rotation lags… behind time kept by precise atomic clocks” is a dependent clause that tells when the leap second is added. This information is essential to the sentence’s meaning (the text says the extra second is added “specifically” under this condition), so no punctuation separates it from “added.”
+
+Choice A sets off the essential clause with a comma, as if it were extra information. Choice B uses a semicolon, which must join two independent clauses, but the “whenever” clause is dependent. Choice C makes the “whenever” clause a separate sentence, which is a fragment.
 
 74.
 
@@ -8579,7 +8925,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence is a statement that reports a question indirectly: Moskowitz was hired “to determine how much artificial sweetener most people prefer in a diet drink.” An indirect question uses statement word order (subject “most people” before the verb “prefer”) and ends with a period.
+
+Choices A and B use question word order (“do most people prefer”), which is used only for a direct question. Choices A and C end with a question mark, but the sentence as a whole is a statement, not a question.
 
 75.
 
@@ -8594,7 +8942,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Because regolith is both readily available and high in oxygen content” is an introductory dependent clause, so a comma separates it from the main clause “scientists have wondered….” Choices A and D add “and,” which leaves the sentence without a main clause, and Choice C leaves out the comma that marks where the dependent clause ends.
 
 76.
 
@@ -8609,7 +8957,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The blank completes the clause “which is why ganga has been used as a communication method.” This is part of a statement, not a direct question, so it uses statement word order (subject “ganga” before the verb “has been used”) and ends with a period.
+
+Choice A uses the correct statement word order but wrongly ends the statement with a question mark. Choices C and D use question word order (“has ganga been used”), which does not fit within a statement, and Choice D also ends with a question mark.
 
 77.
 
@@ -8624,7 +8974,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence uses the construction “so… that”: the strikes are “so bright, so localized, and so dependable that” the storm has become known as “Maracaibo’s Lighthouse.” No punctuation should separate “dependable” from the “that” clause it leads into. Choices A, B and D each insert a punctuation mark that breaks this construction.
 
 78.
 
@@ -8639,7 +8989,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Among their many roles” is a nonessential phrase inserted into the clause “that… provide pigment,” and it is already followed by a comma, so a matching comma must come before it, after “that.” Choices A, B and D use a dash, semicolon or colon, which do not match the comma after “roles.”
 
 79.
 
@@ -8654,7 +9004,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The Huntington Library in California” is the subject of the verb “received,” and no punctuation may separate a subject from its verb. Choices A, B and C each place a punctuation mark between the subject and “received.”
 
 80.
 
@@ -8669,7 +9019,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “By Native Hawaiians” is a prepositional phrase, and no punctuation may separate a preposition from its object. Choices A, B and C each insert a punctuation mark between “by” and “Native Hawaiians.”
 
 81.
 
@@ -8684,7 +9034,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Floating farms called ‘chinampas’” is the direct object of the verb “created,” and no punctuation may separate a verb from its object. Choices B, C and D each insert a punctuation mark between “created” and its object.
 
 82.
 
@@ -8699,7 +9049,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “After the United Kingdom began rolling out taxes…, plastic-bag consumption decreased by up to ninety percent” and “such taxes are subject to what economists call the ‘rebound effect’” are two independent clauses, so a period separates them. Choice A is a comma splice, Choice B leaves out the comma before “and,” and Choice D runs the two clauses together.
 
 83.
 
@@ -8714,7 +9064,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first independent clause ends at “replaced by new and better ones.” A second independent clause follows: “the reawakening of interest in the steam engine… reminds us….” The semicolon joins the two clauses, and “even so” is a transitional phrase that begins the second clause, so it is followed by a comma. “Even so” fits there because the second clause qualifies the general claim in the first.
+
+Choice A attaches “even so” to the end of the first clause, which places the transition before the semicolon instead of at the start of the clause it introduces. Choice B runs the first clause into the transition with no punctuation, creating a run-on. Choice D separates two independent clauses with only commas, creating a comma splice.
 
 84.
 
@@ -8729,7 +9081,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The 2021 exhibition… set out to provide a wide-ranging overview of photography by women in the 1920s through the 1950s” and “given the collection’s breadth…, its efforts were largely successful” are two independent clauses, so they are joined with a comma plus “and.” Choice B leaves out the comma before “and,” Choice C is a run-on, and Choice D is a comma splice.
 
 85.
 
@@ -8744,7 +9096,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence beginning “What are atmospheric rivers” is a direct question, and its second part must also be a direct question: “how do they affect our weather?” A direct question uses question word order (the helping verb “do” before the subject “they”) and ends with a question mark. The next sentences then answer both parts.
+
+Choice A uses question word order but ends with a period. Choices B and D use statement word order (“they do affect”), which does not fit a direct question, and Choice B also ends with a period.
 
 86.
 
@@ -8759,7 +9113,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Nora de Hoyos Comstock… sought to increase Latina representation in corporate settings” and “she founded Las Comadres para las Americas…” are two independent clauses, so a period separates them. Choice A is a run-on, Choice B is a comma splice, and Choice C leaves out the comma before “and.”
 
 87.
 
@@ -8774,7 +9128,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In “is called the chromophore,” the name “the chromophore” completes the verb “called,” so no punctuation separates them. Choices A, C and D each insert a punctuation mark between “called” and “the chromophore.”
 
 88.
 
@@ -8789,7 +9143,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Of childhood, womanhood, and Chinese American identity” is a prepositional phrase, and no punctuation may separate a preposition from its objects. Choices A, C and D each insert a punctuation mark between “of” and its objects.
 
 89.
 
@@ -8804,7 +9158,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Powered with energy collected by solar panels during the day” is an introductory participial phrase describing “the blinking LEDs,” so a comma must separate it from the main clause. Within the phrase, “collected by solar panels during the day” is essential: it tells which energy powers the lights, so it is not set off with commas.
+
+Choice A inserts commas that break up the essential phrase “collected by solar panels” and leaves no comma before the main clause. Choice B leaves out the comma that marks where the introductory phrase ends. Choice D sets off “collected by solar panels during the day” with commas, treating essential information as if it could be removed.
 
 90.
 
@@ -8819,7 +9175,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Positing that all life’s virtues derived from this absence” is a participial phrase that adds information to the main clause, so it is attached with a comma (placed inside the closing quotation mark). Choice C’s semicolon needs an independent clause after it, Choice D makes the phrase a fragment, and Choice B’s colon is not used to attach a participial phrase like this.
 
 91.
 
@@ -8834,7 +9190,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Typically, underlines… lower a book’s value” and “when the former owner is a famous poet…, such markings… can be a gold mine…” are two independent clauses, so they are joined with a comma plus “but.” Choice B is a run-on, Choice C is a comma splice, and Choice D leaves out the comma before “but.”
 
 92.
 
@@ -8849,7 +9205,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In “American geologist Marie Tharp,” the description “American geologist” comes directly before the name and works as a title, so no punctuation separates them. Choice A places a comma between the title and the name, and Choices C and D use a semicolon and a colon, which cannot follow the incomplete clause “The field… owes much to American geologist.”
 
 93.
 
@@ -8864,7 +9220,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence ends with the independent clause “What increases is the rate at which the water turns to vapor.” A new independent clause follows: “With a pressure cooker pot, though, an airtight seal traps the vapor….” Two independent clauses without a conjunction must be separated by a period (or a semicolon).
+
+Choice B runs the clauses together, so “with a pressure cooker pot” seems to describe the water turning to vapor. Choice C joins the two clauses with only a comma, creating a comma splice. Choice D uses “and” without the comma needed before a conjunction that joins two independent clauses.
 
 94.
 
@@ -8879,7 +9237,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Producing more than 350 paintings… and submitting her research…” is a participial phrase describing what Potter did, so it is attached to the main clause with a comma. Choice A’s semicolon needs an independent clause after it, Choice B makes the phrase a fragment, and Choice C leaves out the comma, so “producing” seems to describe “fungi.”
 
 95.
 
@@ -8894,7 +9252,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Which gave engravers control over the distribution and sale of all prints…” is a nonessential relative clause describing the Engravers’ Copyright Act, so a comma separates it from the noun. Choice B’s semicolon needs an independent clause after it, Choice C makes the “which” clause a fragment, and Choice D leaves “gave” with no proper connection to the sentence.
 
 96.
 
@@ -8909,7 +9267,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “While filming a boxing match for the movie Body and Soul (1947)” is an introductory phrase that modifies the main clause “Howe had a handheld camera operator wear roller skates,” so a comma separates them. Choices A and C add “and,” which cannot join an introductory phrase to a main clause, and Choice D leaves out the comma that marks where the introductory phrase ends.
 
 97.
 
@@ -8924,7 +9282,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Entomologist Heather Grab” is the subject of the verb “found.” The title comes directly before the name, so no comma separates them, and no punctuation may come between a subject and its verb. Choices A and D place a colon or comma between the subject and “found,” and Choice B adds commas around the name.
 
 98.
 
@@ -8939,7 +9297,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Human-made (synthetic) fibers… are more durable than most natural plant fibers” and “the manufacture of synthetic fibers requires toxic chemical solvents…” are two independent clauses, so they are joined with a comma plus “but.” Choice A is a comma splice, Choice B leaves out the comma before “but,” and Choice C is a run-on.
 
 99.
 
@@ -8954,7 +9312,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject of the clause after “that” is “cephalopods,” and its verb is “have.” Between them comes an appositive, “ocean dwellers that include the squid, the octopus, and the cuttlefish,” which explains what cephalopods are. Because the appositive already contains commas, it is clearest to set it off with a matching pair of dashes, one before it and one after it.
+
+Choice A opens the appositive with a comma but never closes it, so there is no punctuation before “have.” Choice B sets off only “ocean dwellers” with dashes and then puts a comma between the subject and the verb “have.” Choice C places a colon between the verb “include” and its objects and also never properly closes the appositive.
 
 100.
 
@@ -8969,7 +9329,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “A subseasonal weather forecast attempts to predict weather conditions three to four weeks in advance” and “its predictions are therefore more short-term…” are two independent clauses, so a semicolon joins them. Choice A is a comma splice, Choice B is a run-on, and Choice D leaves out the comma before “and.”
 
 101.
 
@@ -8984,7 +9344,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The use of Jamaican Creole… in literature” is the direct object of the verb “popularized,” and no punctuation may separate a verb from its object. Choices A, B and D each insert a punctuation mark between “popularized” and its object.
 
 102.
 
@@ -8999,7 +9359,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “This bat-and-ball game was derived from cricket” and “kilikiti differs from cricket in a few key ways” are two independent clauses, so they are joined with a comma plus “but.” Choices A and B leave out the comma before “but” and add a colon or comma after it, and Choice D adds an unneeded comma after “but.”
 
 103.
 
@@ -9014,7 +9374,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text gives two separate facts, each an independent clause: “Before the park’s construction, the surface temperature… was 0.1°C cooler than that of a control area” and “After construction, the temperature… was 1.7°C cooler than that of the control area.” A period separates them, and “After construction” correctly begins the second sentence as an introductory phrase parallel to “Before the park’s construction.”
+
+Choice A runs the two clauses together, which makes “after construction” seem to describe the control area. Choice B adds a comma that separates “after” from its object, “construction,” and still runs the clauses together. Choice D joins the two independent clauses with only a comma, creating a comma splice.
 
 104.
 
@@ -9029,7 +9391,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That specializes in the creation and promotion of stories…” is an essential relative clause describing “a book packaging company,” so no punctuation separates it from the noun. Choices A and C leave the verb “specializes” without a subject, and Choice D places an unneeded comma before the essential “that” clause.
 
 105.
 
@@ -9044,7 +9406,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject “Lucassie Koperqualuk’s guitar riffs” has the verb “blend,” and “with Charlie Adams’s… vocal melodies” completes the verb, so no punctuation separates “blend” from “with.” Choice A inserts an unneeded comma, and Choices B and C cut off the prepositional phrase, leaving a fragment.
 
 106.
 
@@ -9059,7 +9421,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Which is known as Brownian motion” is a nonessential clause inserted between the subject “This type of random, continuous movement” and its verb “can be observed.” It is already closed by a comma after “motion,” so a matching comma must open it after “movement.” Choice C leaves out the opening comma, Choice A uses a colon that does not match, and Choice D cuts the sentence into fragments.
 
 107.
 
@@ -9074,7 +9436,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The chemical… (TMAO) counters this effect, ensuring that proteins retain their original configurations” and “TMAO is found in high concentrations…” are two independent clauses, so a period separates them. Choice B is a run-on, Choice C is a comma splice, and Choice D leaves out the comma before “and.”
 
 108.
 
@@ -9089,7 +9451,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “While one requires oxygen and one does not” is an introductory dependent clause, so a comma separates it from the main clause “aerobic and anaerobic respiration are both forms of cellular respiration.” Choice A leaves out the comma, and Choices B and D cut the dependent clause off with a period or semicolon, leaving it as a fragment.
 
 109.
 
@@ -9104,7 +9466,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Generations of mystery and horror writers” is the subject of the verb “have been influenced,” and no punctuation may separate a subject from its verb. Choices B, C and D each place a punctuation mark between “writers” and the verb.
 
 110.
 
@@ -9119,7 +9481,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “She ran—fast” ends one independent clause, and “During the 1960 Summer Olympics in Rome, she won…” is a second independent clause, so a period separates them. In Choices A, B and C, the phrase “during the 1960 Summer Olympics in Rome” attaches to the first clause, which is then joined to “she won…” with only a comma (a comma splice).
 
 111.
 
@@ -9134,7 +9496,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The verb “determine” has two objects joined by “and”: “how current-driven mixing varies across regions” and “what impact it has on the distribution of heat and nutrients.” Two items joined by “and” need no punctuation between them. Choices A, B and C each insert an unneeded punctuation mark before “and.”
 
 112.
 
@@ -9149,7 +9511,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Hoping to help her students and their families outside the classroom” is an introductory participial phrase describing Huerta, so a comma separates it from the main clause “Huerta left teaching….” Choices A and B cut the phrase off with a period or semicolon, leaving a fragment, and Choice D leaves out the needed comma.
 
 113.
 
@@ -9164,7 +9526,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “To the largest island of them all” is a prepositional phrase, and no punctuation may separate a preposition from its object. Choices A, B and D each insert a punctuation mark between “to” and its object.
 
 114.
 
@@ -9179,7 +9541,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Of healing, self-discovery, and memory” is a prepositional phrase, and no punctuation may separate a preposition from its objects. Choices B, C and D each insert a punctuation mark between “of” and its objects.
 
 115.
 
@@ -9194,7 +9556,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “A conceptual artist and designer embraced by both the art world and the fashion world” is an introductory phrase that describes Mary Ping, so a comma separates it from the main clause. Choice A leaves out the needed comma, and Choices B and C use a colon and a semicolon, which need a complete clause before them.
 
 116.
 
@@ -9209,7 +9571,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The colon after “a central question” introduces the question itself, so what follows is a direct question. A direct question uses question word order, with the helping verb “will” before the subject “Umuofia’s traditions,” and ends with a question mark: “How will Umuofia’s traditions be affected?”
+
+Choices A and C use statement word order (“Umuofia’s traditions will be affected”), which does not form a direct question. Choice B uses the correct question word order but ends with a period instead of a question mark.
 
 117.
 
@@ -9224,7 +9588,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “or FESTAC ’77, as the event was more commonly known” is an interruption that already closes with a dash before “became,” so a matching dash must open it after “Culture.” Choices A, C and D use a colon, a comma or no punctuation, none of which pairs with the closing dash.
 
 118.
 
@@ -9239,7 +9603,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence is a statement that reports what the researchers studied: they “investigated how people perceive acts of kindness.” This is an indirect question, so it uses statement word order (the subject “people” before the verb “perceive”) and ends with a period.
+
+Choices A and B use question word order (“do people perceive”), which is used only for a direct question. Choice B also ends with a question mark, as does Choice C, but the sentence as a whole is a statement, not a question.
 
 119.
 
@@ -9254,7 +9620,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence beginning with “How” asks a direct question, which the next sentence answers (microbubbles reduce friction). A direct question uses question word order, with the verb “are” before the subject “they,” and ends with a question mark: “How are they able to move so fast?”
+
+Choice A uses statement word order and an exclamation point, which turns the sentence into an exclamation rather than the question the next sentence answers. Choice B uses question word order but ends with a period. Choice C uses statement word order and a period, so it is not a question at all.
 
 120.
 
@@ -9269,7 +9637,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The colon introduces a list of three things mosses can do: “clone themselves,” “enter a dormant state in times of drought,” and “grow in areas that don’t have soil.” Items in a simple list are separated by commas. Choice A uses a semicolon, Choice C breaks the list into a fragment, and Choice D leaves out the needed comma.
 
 121.
 
@@ -9284,7 +9652,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “In 1919 Larrazolo was elected governor of New Mexico” and “in 1928 he became the nation’s first Hispanic U.S. Senator” are two independent clauses, so they are joined with a comma plus “and.” Choice A leaves out the comma before “and,” Choice B is a comma splice, and Choice D is a run-on.
 
 122.
 
@@ -9299,7 +9667,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence is a direct question, which the next sentences answer, so it uses question word order (“did the word ‘chortle’ come from”) and ends with a question mark. Choice A ends the question with a period, and Choices B and D do not use question word order.
 
 123.
 
@@ -9314,7 +9682,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Knives, horseshoes, wool tunics, and thousands of other artifacts” are the direct objects of the verb “have unearthed,” and no punctuation may separate a verb from its objects. Choices A, B and C each insert a punctuation mark between “unearthed” and its objects.
 
 124.
 
@@ -9329,7 +9697,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Which link you should choose” is an indirect question within a statement, so it uses statement word order (subject “you” before the verb “should choose”) and ends with a period. Choices A and C use question word order, and Choices B and C end the statement with a question mark.
 
 125.
 
@@ -9344,7 +9712,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In “her 2019 novel Gingerbread,” the title is essential (it tells which novel), so no commas set it off, and the subject is followed directly by the verb “offers.” Choices A, B and D each place a punctuation mark between the subject and its verb.
 
 126.
 
@@ -9359,7 +9727,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The conference’s goals were threefold” is a complete independent clause, and what follows is a list of the three goals: “to ensure…,” “to secure…,” and “to advocate….” A colon can introduce a list or explanation after a complete clause, so it fits here.
+
+Choice B makes the list of goals a separate sentence with no main verb, which is a fragment. Choice C leaves out any punctuation, so the list runs into the clause and “threefold to ensure” reads as one phrase instead of introducing the three goals. Choice D uses a semicolon, which must be followed by an independent clause, but the list of infinitive phrases is not one.
 
 127.
 
@@ -9374,7 +9744,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Many, including poet Alexander Pope, were skeptical” and “historians have determined that Shakespeare’s company did perform a play called Cardenio” are two independent clauses, so they are joined with a comma plus “but.” Choice A leaves out the comma before “but,” Choice C is a comma splice, and Choice D is a run-on.
 
 128.
 
@@ -9389,7 +9759,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Called ELISA (enzyme-linked immunosorbent assay)” is a nonessential phrase inserted between the subject “Their method” and the verb “is used.” It is already closed by a comma after the parenthesis, so a matching comma must open it after “method.” Choices A and B open the phrase with a parenthesis or dash that does not match the closing comma, and Choice D leaves a single comma between the subject and its verb.
 
 129.
 
@@ -9404,7 +9774,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first independent clause ends with “a fifteen-year-old Montgomery girl named Claudette Colvin was arrested for the same offense.” A second independent clause follows: “According to some historians, Colvin’s arrest led to Parks’s action….” Two independent clauses without a conjunction must be separated by a period (or a semicolon).
+
+Choice B joins the clauses with only a comma, creating a comma splice. Choice C runs the clauses together with no punctuation. Choice D uses “and” without the comma needed before a conjunction that joins two independent clauses.
 
 130.
 
@@ -9419,7 +9791,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “While many video game creators strive to make their graphics ever more lifelike” is an introductory dependent clause, so a comma separates it from the main clause “others look to the past.” Choices A and D add “but,” which cannot join a dependent clause to a main clause, and Choice B leaves out the needed comma.
 
 131.
 
@@ -9434,7 +9806,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The city of Amsterdam partnered with consultants to develop Public Eye—an ethical AI-powered crowd-monitoring system” is one independent clause, and “Analyzing video streamed from cameras…, the AI algorithm determines crowd sizes…” is another, so a period separates them. With Choices A, B and D, the two independent clauses end up joined by only the comma after “areas” (a comma splice).
 
 132.
 
@@ -9449,7 +9821,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Plant cell biologist Yuree Lee” is the subject of the verb “showed.” The title comes directly before the name, so no comma separates them, and no punctuation may come between a subject and its verb. Choices A and D place a comma between the title and the name, and Choices B and D place a comma between the subject and “showed.”
 
 133.
 
@@ -9464,7 +9836,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The innovative works of Congolese sculptor and architect Bodys Isek Kingelez” is the subject of the verb “were featured,” and no punctuation may separate a subject from its verb. Choices A, B and D each place a punctuation mark between the subject and the verb.
 
 134.
 
@@ -9479,7 +9851,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The blank is inside the relative clause “a film that critic Stina Chyn claims ‘expanded the range of possibilities….’” Here “critic Stina Chyn” is the subject of “claims,” and the title comes directly before the name, so no commas separate them. The quoted words complete what Chyn claims, so no comma separates “claims” from the quotation either.
+
+Choice A puts commas around “Stina Chyn,” separating the title from the name. Choice B does the same and adds an unneeded comma between “claims” and the quotation. Choice D places a comma between the subject “critic Stina Chyn” and its verb “claims,” and another after “claims.”
 
 135.
 
@@ -9494,7 +9868,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “When it comes to their diets, goats are notoriously indiscriminate” is a complete clause, and the next clause, “they will devour all kinds of shrubs and weeds…,” explains what “indiscriminate” means. A colon can introduce an explanation after a complete clause. Choice A leaves out the comma before “and,” Choice B is a comma splice, and Choice C is a run-on.
 
 136.
 
@@ -9509,7 +9883,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Although most meteorites are fragments of asteroids” is an introductory dependent clause, so a comma separates it from the main clause “several hundred have been identified….” Choices A, C and D cut the dependent clause off with a period, semicolon or colon, leaving it as a fragment.
 
 137.
 
@@ -9524,7 +9898,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The phrase “a country in Western Asia” describes Bahrain and already closes with a dash before “is much longer,” so a matching dash must open it after “Bahrain.” Choices B, C and D use a comma, no punctuation or a colon, none of which pairs with the closing dash.
 
 138.
 
@@ -9539,7 +9913,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject of the sentence is “These temporary supports,” and its verb is “were removed.” Between them comes the nonessential appositive “a construction system known as falsework,” which is opened by a comma after “supports.” It must be closed with a matching comma after “falsework.”
+
+Choice A uses a semicolon, which would need an independent clause on each side and does not match the opening comma. Choice B leaves the appositive unclosed, so the opening comma ends up separating the subject from its verb. Choice D uses a colon, which does not match the opening comma and cannot separate a subject from its verb.
 
 139.
 
@@ -9554,7 +9930,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “In modern plays, actors typically won’t acknowledge the audience” and “to do so breaks the fourth wall…” are two independent clauses (the subject of the second is “to do so”), so a period separates them. Choice D is a comma splice, Choice B runs the clauses together, and Choice A adds “as,” which makes the second sentence ungrammatical.
 
 140.
 
@@ -9569,7 +9945,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence contains two independent clauses: “The Alvarez theory… maintained that the secondary effects of an asteroid impact caused many dinosaurs and other animals to die out” and “it left unexplored the question of whether unrelated volcanic activity might have also contributed….” When a coordinating conjunction such as “but” joins two independent clauses, a comma comes before it.
+
+Choice A uses “but” without the needed comma. Choice C runs the two clauses together with no punctuation or conjunction. Choice D joins them with only a comma, creating a comma splice.
 
 141.
 
@@ -9584,7 +9962,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Of all the elements on the periodic table” is a prepositional phrase, and no punctuation may separate a preposition from its object. Choices B, C and D each insert a punctuation mark between “of” and its object.
 
 142.
 
@@ -9599,7 +9977,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Advanced floats can do three things: “measure a wider range of variables,” “travel to greater depths,” and “monitor seasonal ice zones.” Items in a simple list are separated by commas. Choice A uses a colon, Choice C leaves out the comma after “variables,” and Choice D uses a semicolon before the last item.
 
 143.
 
@@ -9614,7 +9992,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “In 2017, artists Isabel and Ruben Toledo redesigned the costumes and sets for… The Nutcracker” and “according to reviewers, the Toledos’ designs helped infuse the production…” are two independent clauses, so a period separates them. Choice B is a comma splice, Choice C is a run-on, and Choice A misplaces the comma, separating “according” from “to reviewers.”
 
 144.
 
@@ -9629,7 +10007,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The multiple references to classic sci-fi stories” is the direct object of the verb “appreciate,” and no punctuation may separate a verb from its object. Choices B, C and D each insert a punctuation mark between “appreciate” and its object.
 
 145.
 
@@ -9644,7 +10022,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Doris Salcedo” is the subject of the verb “created,” and no punctuation may separate a subject from its verb. Choices A, B and D each place a punctuation mark between “Salcedo” and “created.”
 
 146.
 
@@ -9659,7 +10037,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The blank is inside the relative clause “a style that art journalist Maximiliáno Durón calls ‘a complex dance….’” Here “art journalist Maximiliáno Durón” is the subject of “calls,” and the title comes directly before the name, so no commas separate them. The quoted phrase is what Durón “calls” the style, so no comma separates “calls” from the quotation.
+
+Choice A places a comma between the subject and its verb “calls” and another between “calls” and the quotation. Choice C puts commas around the name, separating the title from the name. Choice D does the same and also adds a comma after “calls.”
 
 147.
 
@@ -9674,7 +10054,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says swing dance “once comprised hundreds of styles.” The next clause contrasts with that: “Not all of the styles survived beyond that time period, however.” So “however” belongs with this clause and is set off by a comma, and a semicolon then joins it to the next independent clause, which names the dances that did survive. Choice A attaches “however” to the last clause, but naming the surviving dances does not contrast with the fact that not all styles survived. Choices C and D join the two independent clauses with only a comma or no punctuation.
 
 148.
 
@@ -9689,7 +10069,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In “the common insecticide sulfoxaflor,” the name “sulfoxaflor” is an essential appositive: it identifies which insecticide Parkinson used, so it is not set off with commas. The phrase “to a sucralose solution” then completes the verb “added,” so no comma comes before it either.
+
+Choice B sets off “sulfoxaflor” with a pair of commas, treating essential information as if it could be removed. Choice C adds an unneeded comma between “sulfoxaflor” and “to a sucralose solution.” Choice D places a single comma between “insecticide” and its identifying name.
 
 149.
 
@@ -9704,7 +10086,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Behavioral neuroscientist Damien Fair” is the subject of the verb “found.” The title comes directly before the name, so no comma separates them, and no punctuation may come between a subject and its verb. Choices A and D place a comma between the title and the name, and Choices A and C place a comma between the subject and “found.”
 
 150.
 
@@ -9719,7 +10101,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Wichman’s work to preserve the culture of Kaua’i wasn’t finished, though” is a complete clause, with “though” set off by a comma to signal contrast with her garden work. The colon then introduces an explanation: as museum director, she oversaw exhibits. Choice A is a run-on, Choice C is a comma splice, and Choice B starts a new sentence with “Though,” which turns it into a dependent clause with no main clause.
 
 151.
 
@@ -9734,7 +10116,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “While others, such as Comet Shoemaker-Levy 9, are visible only once” is a dependent clause, so it is attached to the main clause with a comma. Choices C and D cut the dependent clause off with a period or semicolon, leaving it as a fragment, and Choice B’s colon cannot introduce a contrasting dependent clause like this.
 
 152.
 
@@ -9749,7 +10131,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the clause after “determined that,” the subject is “neutrinos” and its verb is “exist.” Between them comes an appositive explaining what neutrinos are, “subatomic particles that have no electric charge, very small mass, and a spin of one-half.” Because the appositive already contains commas, it is set off with a matching pair of dashes, one before it and one after it.
+
+Choice B places a colon between the verb “have” and its objects and leaves a comma between the subject and “exist.” Choice C sets off only “subatomic particles” with dashes and then puts a comma between the subject and “exist.” Choice D opens the appositive with a comma but never closes it, so nothing marks where it ends before “exist.”
 
 153.
 
@@ -9764,7 +10148,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the clause after “while,” the subject is “his 2004 installation The Glassy Surface of a Lake,” and its verb is “uses.” The title is an essential appositive: it tells which installation is meant, so it is not set off with punctuation. And no punctuation may separate a subject from its verb.
+
+Choices A, C and D each place a punctuation mark (a colon, a comma or a dash) between the end of the title and the verb “uses,” separating the subject from its verb.
 
 154.
 
@@ -9779,7 +10165,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence contains two independent clauses: “Unlike all other waterfowl, the black-headed duck does not build a nest” and “it deposits its eggs into other birds’ nests.” The semicolon joins them, and “instead” is a transitional word that begins the second clause, so it is followed by a comma. “Instead” fits there because laying eggs in other birds’ nests is what the duck does in place of building a nest.
+
+Choice B attaches “instead” to the first clause, which makes it say the duck does not build a nest “instead,” an illogical meaning. Choice C runs the clauses together without proper punctuation, creating the same illogical reading. Choice D separates two independent clauses with only commas, creating a comma splice.
 
 155.
 
@@ -9794,7 +10182,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence lists three purposes of the launch: “to take close-up pictures of Uranus and Neptune, the previously unexplored outer planets,” “find the furthest extent of the Solar System,” and “collect data about the interstellar space….” The semicolon before “and collect” shows that the items in this series are separated by semicolons, which is needed because the first item contains a comma. Within the first item, a comma sets off the appositive “the previously unexplored outer planets.”
+
+Choice B leaves out the comma before the appositive and ends the first item with a comma, which is inconsistent with the later semicolon. Choice C sets off the appositive correctly but also ends the first item with a comma instead of a semicolon. Choice D puts a semicolon between “Neptune” and the appositive that describes it.
 
 156.
 
@@ -9809,7 +10199,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “With found materials… and casting materials…” is a prepositional phrase, and no punctuation may separate a preposition from its objects. Choices A, C and D each insert a punctuation mark between “with” and its objects.
 
 157.
 
@@ -9824,7 +10214,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The National Day of Listening… is a day encouraging Americans to record the stories of their loved ones” and “people interested in participating can access resources…” are two independent clauses, so a semicolon joins them. Choice A is a comma splice, Choice C is a run-on, and Choice D leaves out the comma before “and.”
 
 158.
 
@@ -9839,7 +10229,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The relative clause “that provides services and programs for deaf children and youth” is essential: it identifies what kind of organization Action Deaf Youth is. An essential relative clause beginning with “that” is not set off by punctuation, so none goes between “organization” and “that.”
+
+Choice A places an unneeded comma before the essential “that” clause. Choices B and D leave out “that,” so the verb “provides” has no proper subject: the sentence would mean the group formed “an organization” and then, with no connection, “provides services,” which is ungrammatical. Choice D also adds a comma before the verb.
 
 159.
 
@@ -9854,7 +10246,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “National flags are designed to best represent and symbolize the individual country” and “when countries share a history or culture, their flags are designed to look similar…” are two independent clauses, so they are joined with a comma plus “but.” Choice A leaves out the comma before “but,” Choice B is a comma splice, and Choice C is a run-on.
 
 160.
 
@@ -9869,7 +10261,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first independent clause ends with “Herpetologist Teresa Camacho Badani led an expedition… to collect specimens of an endangered species of amphibian.” A second independent clause follows, beginning with an introductory phrase: “Previously known only from a single individual… nicknamed Romeo, the Sehuencas water frog… is now being bred in captivity.” The period separates the two clauses, and “Previously known…” correctly describes the frog, the subject of the second clause.
+
+Choice A runs the clauses together, so the two independent clauses end up joined by only the comma after “Romeo” (a comma splice). Choice B uses “but” without a comma before it, and “but” signals a contrast that the text does not set up. Choice D joins the two independent clauses with only commas, creating a comma splice.
 
 161.
 
@@ -9884,7 +10278,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “In 1839, English artist Frederick Catherwood joined an expedition to Central America, where he saw over forty sites full of ruins” and “by creating detailed drawings and paintings of the ruins, Catherwood helped…” are two independent clauses, so a period separates them. Choice A is a run-on, Choice B is a comma splice, and Choice D leaves out the comma needed before “and.”
 
 162.
 
@@ -9899,7 +10293,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “American artist Simone Leigh creates art in various mediums, including sculptures, video, and performance” and “discussing the themes and images in her artwork, Leigh has emphasized…” are two independent clauses, so a period separates them. Choice B runs the clauses together, Choice C leaves out the comma needed before “and,” and Choice D joins the clauses with only a comma (a comma splice).
 
 163.
 
@@ -9914,7 +10308,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The next sentence says “The scientists resolved to find out,” so the sentence with the blank must pose a direct question for them to answer. A direct question uses question word order, with the helping verb “could” before the subject “the crop yield,” and ends with a question mark: “could the crop yield increase?”
+
+Choice B uses statement word order but ends with a question mark, mixing a statement with question punctuation. Choice C is a statement, so there would be no question for the scientists to “find out.” Choice D uses question word order but ends with a period.
 
 164.
 
@@ -9929,7 +10325,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence is complete at “flight”: a helicopter landed “after completing a pioneering 24-mile flight.” The period lets “Powered by a rechargeable battery and carrying a 50-pound weight (…)” begin the next sentence as an introductory phrase describing “the fully electric helicopter,” the subject of “was copiloted.”
+
+Choices A, B and C all leave the second independent clause (“the fully electric helicopter was copiloted…”) attached to the first by only a comma, creating a comma splice. In Choice B, “and” cannot fix this, because it links “powered” to “flight” rather than joining the two clauses.
 
 165.
 
@@ -9944,7 +10342,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first part is a complete clause that mentions a “50-year mystery,” and the second part is a complete clause that explains the solution: the protein’s subunits take 11 shapes, letting the appendages “supercoil.” A colon can introduce an explanation after a complete clause. Choice A fuses the two clauses with no punctuation, and Choice C joins them with only a comma (a comma splice). Choice B’s “while” makes the solution part of the description of the mystery, so the sentence no longer presents it as the explanation.
 
 166.
 
@@ -9959,7 +10357,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Though” (meaning “however”) belongs to the first clause, contrasting the “opposite effect” with jetties’ purpose of protecting coastlines, so it is set off with a comma. A semicolon then joins this independent clause to the next one (“obstructing … can lead to increased erosion”). Choice A is a comma splice. In Choice B, “though” begins the second clause and turns the explanation into an illogical concession. In Choice D, “though” makes what follows the semicolon a dependent clause, not the independent clause a semicolon requires.
 
 167.
 
@@ -9974,7 +10372,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The main clause is complete at “history.” What follows (“the former establishing … and the latter legally affirming …”) has no main verb; it is an absolute phrase (a noun plus a participle) that adds detail about the two events. A comma correctly attaches this phrase to the main clause.
+
+Choice A gives no punctuation between the main clause and the phrase. Choice B makes the phrase a separate sentence, which is a fragment because “establishing” and “affirming” are not main verbs. Choice D uses “and” as if joining two independent clauses, but what follows “and” is not an independent clause.
 
 168.
 
@@ -9989,7 +10389,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “No birder has ever achieved the ultimate goal” is a complete clause, and the colon introduces the phrase that names that goal: “catching an in-person glimpse” of every bird species. Choice A makes that phrase a fragment, Choice C runs it into the clause with no punctuation, and Choice D uses a semicolon, which must be followed by an independent clause.
 
 169.
 
@@ -10004,7 +10404,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “However” ends the first sentence, contrasting the claim that an Elvis taxon is “not the real thing” with the previous sentence’s idea of a living species once presumed extinct. “It is a misidentified look-alike” is a separate independent clause, so a period separates them. Choice A piles “but” onto “however” with no punctuation, Choice B runs the two independent clauses together, and Choice C joins them with only a comma (a comma splice).
 
 170.
 
@@ -10019,7 +10419,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Jamaican British artist Willard Wigan is known for his remarkable microsculptures” is a complete sentence. The period lets “Creations so small that they are best viewed through a microscope” begin the next sentence as an introductory phrase describing “Wigan’s sculptures.” Choices A, B and D all leave the second independent clause (“Wigan’s sculptures are made…”) attached to the first by only a comma, creating a comma splice.
 
 171.
 
@@ -10034,7 +10434,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three painters, each followed by a description that contains commas. When list items contain internal commas, semicolons separate the items, as the semicolon after “Antwerp School” shows. So a semicolon must end the first item after “Venetian School,” and a comma sets off Adriaen Brouwer’s description. Choice A uses a comma between items, inconsistent with the later semicolon; Choice C puts the semicolon between Brouwer and his own description; Choice D has no punctuation between items.
 
 172.
 
@@ -10049,7 +10449,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence is complete at “exclamation,” and the period lets “Translated as ‘hark!’ or ‘listen!’ in some versions” begin the next sentence, describing “the word.” Choices A, B and C leave the second independent clause (“the word was playfully rendered…”) attached by only a comma.
 
 173.
 
@@ -10064,7 +10464,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The element “which assume that people are consistently rational decision-makers” interrupts the sentence to describe the models. It is closed by a dash before “cannot explain,” so it must be opened with a matching dash. Choice B opens with a comma, which does not match the closing dash; Choice C has no opening punctuation; Choice D puts the dash after “which,” splitting the element itself.
 
 174.
 
@@ -10075,11 +10475,13 @@ A. leaves, man-made trash:
 B. leaves; man-made trash,
 C. leaves, man-made trash,
 D. leaves; man-made trash;
-Answer: D
+Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three items that each contain an internal comma: “dried leaves”; “man-made trash, such as plastic bags”; and “more traditional art supplies, such as tree glue.” When list items contain commas, semicolons separate the items, so a semicolon follows “leaves,” and a comma introduces the example “such as plastic bags.”
+
+Choice D puts a semicolon between “man-made trash” and its own example, splitting one item in two. Choices A and C use a comma after “leaves,” which makes the item boundaries unclear in a list that already uses semicolons, and choice A’s colon has no list or explanation to introduce.
 
 175.
 
@@ -10094,7 +10496,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence is complete: researchers found evidence “that it was occupied earlier.” The next part, “In 1420 CE, according to Burger, humans were likely inhabiting the area,” is a second independent clause, so a period correctly separates the two.
+
+Choice B joins the two independent clauses with only a comma, a comma splice. Choice C adds “which,” but “which” has no role in the clause that follows, since “humans were likely inhabiting the area” is already complete. Choice D runs the clauses together, so “in 1420 CE” seems to belong to the first sentence and the second clause is attached by only a comma.
 
 176.
 
@@ -10109,7 +10513,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. What follows “Scott-Heron himself resisted the godfather nickname” is a phrase (“feeling that…”), not an independent clause, so the sentence is a single clause. “However” is an interrupting word within it and must be set off by commas on both sides. Choice A omits the comma after “however.” Choices B and D use a semicolon, but “feeling that it didn’t encapsulate…” is not an independent clause.
 
 177.
 
@@ -10124,7 +10528,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Divergent strategies for preserving milk emerged” is a complete clause, and what follows is another independent clause (“whereas … in Europe and Southwest Asia, acid-heat coagulation methods became common …”) that explains what those divergent strategies were. A colon can introduce such an explanation after a complete clause.
+
+Choice A runs the two independent clauses together with no punctuation. Choice B joins them with “and” but without the comma needed when a conjunction joins two independent clauses. Choice D joins them with only a comma, a comma splice.
 
 178.
 
@@ -10139,7 +10545,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “A group of ecologists … examined the defensive responses of two varieties of the sweet potato plant” is a complete clause, and the colon introduces the two varieties it mentions: TN57 and TN66. Choice A makes the list a fragment, Choice B uses a semicolon, which must be followed by an independent clause, and Choice C runs the list into the clause with no punctuation.
 
 179.
 
@@ -10154,7 +10560,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The clause says the method has detected exoplanets “at vast distances from Earth,” and a colon then introduces the list of examples. The items follow the same pattern, a distance followed by a planet (“at 60 light-years away, the Neptune-like planet Pi Mensae d”), and are separated by semicolons because they contain commas. Choice B gives the first item that same form: “at 41 light-years away, the gas giant 55 Cancri d.”
+
+Choices A and D attach “at 41 light-years away” to “Earth,” which makes no sense and breaks the pattern of the list; Choice D also has nothing to introduce the list. Choice C uses commas instead of a colon, so the list is not introduced, and the distance again seems to describe Earth.
 
 180.
 
@@ -10169,7 +10577,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “However” belongs to the first clause, contrasting the only five dances in competitions with the “dozens, if not hundreds” of dance forms, so it is set off by a comma; then a colon after the complete clause introduces the list of five dances. Choice B’s comma does not introduce the list, and Choices C and D use a semicolon, which must be followed by an independent clause, not a list.
 
 181.
 
@@ -10184,7 +10592,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Though” belongs to the first clause: Hopper was recruited to solve equations, but her career would involve “more than just equations, though.” A colon then introduces the explanation in the next complete clause: she would help usher in the digital age as a pioneering programmer. Choice B joins two independent clauses with only a comma, and Choice D runs them together. Choice C moves “Though” to the second sentence, illogically setting up a contrast between going beyond equations and helping usher in the digital age, two ideas that agree.
 
 182.
 
@@ -10199,7 +10607,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The clause “there was one personality trait that they scored particularly high on” is complete; “on” ends the relative clause “that they scored particularly high on.” A colon after the complete clause then introduces the trait itself: “openness to experience.”
+
+Choice A cuts “on” off from its clause, leaving the relative clause unfinished and “On openness to experience” as a fragment. Choice B uses a semicolon, which must be followed by an independent clause, and “openness to experience” is not one. Choice C, with no punctuation, makes “openness to experience” the object of “on,” so the relative clause beginning with “that” no longer works grammatically.
 
 ## Reading and Writing
 
@@ -10216,7 +10626,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The element “or SuperDARN, as space physicists like Pavlo Ponomarenko call it” interrupts the subject and is closed by a dash before “number.” It must be opened with a matching dash. Choices A and C open with a comma or a colon, which does not match the closing dash, and Choice D has no opening punctuation.
 
 2.
 
@@ -10231,7 +10641,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Nakalembe doesn’t just compile the information, though” is an independent clause, with “though” (meaning “however”) set off by a comma. A semicolon then joins it to the next independent clause, “she also shares her findings….” Choices B and D join the two clauses with only a comma (a comma splice). Choice C puts “though” at the start of the second clause, making it a dependent clause, which cannot follow a semicolon.
 
 3.
 
@@ -10246,7 +10656,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text contains two independent clauses: the first ends with Nobel’s words “in an idealistic direction,” and the second begins “in 1947, for instance, judges recognized….” A semicolon can join two independent clauses, and it goes outside the closing quotation mark because it is not part of Nobel’s words.
+
+Choice A joins the clauses with only a comma, a comma splice. Choice B joins them with “and” but without the comma needed before a conjunction that joins two independent clauses. Choice D runs the clauses together with no punctuation.
 
 4.
 
@@ -10261,7 +10673,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The main clause ends at “species.” What follows, “the former in a repository at … and the latter in a repository at …,” has no main verb; it is an absolute phrase that tells where each specimen is kept. A comma correctly attaches this phrase to the main clause.
+
+Choice B adds “and,” which would join two independent clauses, but what follows is not an independent clause. Choice C makes the phrase a separate sentence, which is a fragment. Choice D uses a semicolon, which must be followed by an independent clause.
 
 5.
 
@@ -10276,7 +10690,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “A study … offers a new explanation for the origin of Earth’s continents” is a complete clause. What follows, “geological structures called arcs, towering ridges that form when…,” is a noun phrase with no main verb that tells what the new explanation points to. A colon can introduce such an elaboration after a complete clause.
+
+Choice A gives no punctuation between the clause and the noun phrase. Choice C uses a semicolon, which must be followed by an independent clause, not a noun phrase. Choice D makes the noun phrase a separate sentence, which is a fragment.
 
 6.
 
@@ -10291,7 +10707,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence is complete once the parenthetical definition closes: Macías-Rubalcava led a review of the literature on endophytic fungi “(i.e., fungi that live inside a host plant).” The second part, “By researching 120 … compounds, she found that…,” is a separate independent clause, so a period after the closing parenthesis correctly separates them.
+
+Choice B joins the two independent clauses with only a comma, a comma splice. Choice C joins them with “and” but without the comma needed before a conjunction that joins two independent clauses. Choice D runs them together, leaving the second clause attached by only a comma.
 
 7.
 
@@ -10306,7 +10724,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first clause says researchers have determined why some Southern Hemisphere worms move opposite to Earth’s magnetic field. The second clause gives that reason: the field points down in the north but up, “away from worms’ food sources,” in the south. A colon can introduce an explanation after a complete clause.
+
+Choice B joins the two independent clauses with only a comma, a comma splice. Choice C’s “while” turns the Northern Hemisphere fact into a dependent clause attached to the first sentence, and the later “but” then creates a confused structure that no longer presents the second part as the explanation. Choice D runs the two clauses together with no punctuation.
 
 8.
 
@@ -10321,7 +10741,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence is complete at “Bay.” The period lets “Having left New York Harbor … a mere 89 days and 8 hours earlier” begin the next sentence, describing “the celebrated ship,” the subject of “set.” Choices A, C and D all leave the second independent clause (“the celebrated ship set a record…”) attached to the first by only a comma.
 
 9.
 
@@ -10336,7 +10756,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Novel audio technologies allowed the addition of another instrument to jazz and swing music” is a complete clause, and a colon can introduce the item it refers to: “the flute.” A period then ends that sentence, so the next one can begin with the descriptive phrase “A relatively quiet instrument,” followed by its main clause, “its full range of sound was finally audible….”
+
+Choice A uses only commas, so the independent clause “its full range of sound was finally audible” is joined to the first clause by a comma, a comma splice. Choice B starts a new sentence with “The flute,” but that noun never gets a verb, since “its full range of sound” is the subject of “was.” Choice C has the same problem as B: after the semicolon, “the flute” is left with no verb.
 
 10.
 
@@ -10351,7 +10773,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Hayden’s responsibilities form a list of three items: “overseeing the Library of Congress’s collections, which boast…”; “managing the US Copyright Office, which registers…”; and “appointing the US poet laureate.” Because the items contain internal commas, they are separated with semicolons, as the semicolon after “copyright law” shows. So a semicolon belongs after “items,” before “managing.”
+
+Choice A gives no punctuation between list items. Choice B uses a comma, which is inconsistent with the later semicolon and confusing because the items already contain commas. Choice D makes the rest of the list a fragment.
 
 11.
 
@@ -10366,7 +10790,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After “namely,” the sentence lists three factors: “the size and composition of the meteoroids”; “their velocity upon entering Earth’s mesosphere, with higher-velocity meteoroids releasing more energy”; and “atmospheric fluctuations, such as changes in sky conditions.” Because the items contain internal commas, semicolons separate them, as the semicolon after “energy” shows. So a semicolon belongs after “meteoroids.”
+
+Choice B breaks the list with a period, making the rest a fragment. Choice C uses a comma, inconsistent with the semicolon later in the list. Choice D uses a dash, which also does not match the semicolon that separates the other items.
 
 12.
 
@@ -10381,7 +10807,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “In this case, Jean-Robert Argand” is a supplementary element that interrupts the phrase “a mathematician … who was not the first to describe the diagram.” An interrupting element must be set off by a matching pair of punctuation marks, and Choice C uses a pair of dashes; the comma after “in this case” is inside the element.
+
+Choice A opens the element with a colon and closes it with a comma, which do not form a matching pair. Choice B opens with a dash but closes with a comma. Choice D has no opening punctuation, so “mathematician in this case” runs together.
 
 13.
 
@@ -10396,7 +10824,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “A team led by Laura Weyrich … tried something new” is a complete clause, and the colon introduces the phrase that says what the new thing was: “sequencing the DNA found in Neanderthals’ fossilized dental plaque.” A colon can introduce an explanation after a complete clause.
+
+Choice B uses a semicolon, but “sequencing the DNA…” is not an independent clause. Choice C puts a colon between “sequencing” and its object, “the DNA,” which separates a verb form from its object. Choice D makes the phrase a separate sentence, which is a fragment.
 
 14.
 
@@ -10411,7 +10841,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The list of territories opens with a dash (“territories—New Granada…”), so it must be closed by a matching dash before “from colonial rule.” The closing parenthesis comes first to end “(present-day Ecuador),” then the dash. Choices A and B have no closing dash (and A puts a comma inside the parentheses), and Choice C closes with a comma, which does not match the opening dash.
 
 15.
 
@@ -10426,7 +10856,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The colon introduces a list of three laureates, each followed by a description with internal commas, so the items are separated by semicolons, as after “in 1998.” A semicolon after “Stanford” ends Bertozzi’s item before “and Morten Meldal.” Choice A has no punctuation, Choice B uses a comma, inconsistent with the earlier semicolon, and Choice C uses a colon, which cannot separate list items.
 
 16.
 
@@ -10441,7 +10871,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Researchers … have lent their expertise … to an important new initiative” is a complete clause, and the colon introduces the noun phrase that names the initiative: “the Timeline of African American Music.” Choice A has no punctuation, Choice B uses a semicolon even though what follows has no main verb, and Choice D makes the noun phrase a fragment.
 
 17.
 
@@ -10456,7 +10886,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The element “namely, to embody the existential anxiety…” is closed by a dash before “a viewer must,” so it must open with a matching dash, and “namely” is followed by a comma. Choices A, B and D open the element with a comma, which does not match the closing dash.
 
 18.
 
@@ -10471,7 +10901,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Enacted in 1997” describes Poland’s constitution, so it belongs at the start of the second clause: “enacted in 1997, Poland’s constitution contains three such features.” The first independent clause ends at “constitutions,” and a semicolon joins the two independent clauses.
+
+Choice A attaches “enacted in 1997” to “constitutions,” illogically saying that since 1985 the feature became more prevalent among constitutions from a single later year. Choice B also attaches the phrase to “constitutions” instead of to Poland’s constitution. Choice C joins the two independent clauses with only a comma, a comma splice.
 
 19.
 
@@ -10486,7 +10918,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The activists’ stops form a list of three items, each with a comma before a “where” clause: “to Wellington, where…”; “to Walgett, where…”; and “to Moree, where….” Since the items contain internal commas, semicolons separate them, as after “interviewed locals.” So a semicolon must end the Walgett item after “cinema,” and a comma must separate “Moree” from its “where” clause, as in the other items.
+
+Choice A puts the semicolon after “Moree,” separating the town from its own description, and leaves no punctuation between items. Choice C uses a comma between items, inconsistent with the earlier semicolon, and omits the comma after “Moree.” Choice D uses a colon, which cannot separate list items.
 
 20.
 
@@ -10501,7 +10935,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Exemplars of Stigler’s law abound” is a complete clause, and the colon introduces the examples. The examples follow a parallel pattern, a field followed by an example (“in mathematics, Euler’s formula”; “in fluid mechanics, the Reynolds number”), so the first one needs the same form: “in philosophy, there is Cartesian duality.”
+
+Choice A attaches “in philosophy” to “abound” and uses a semicolon instead of a colon to introduce the examples, breaking the pattern. Choice C links “Exemplars … abound” and “there is Cartesian duality” with only commas, a comma splice. Choice D also attaches “in philosophy” to “abound,” illogically saying the examples abound in philosophy even though the list includes mathematics and fluid mechanics.
 
 21.
 
@@ -10516,7 +10952,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence uses the construction “so drastically … that”: processing power “has increased so drastically … that the once-revolutionary dual-core technology … can be found in everyday items.” The words “cores now number in the dozens, hundreds, or even thousands” interrupt this construction and are closed by a dash before “that,” so they must be opened with a matching dash right after “so drastically.”
+
+Choice A puts the dash between “increased” and “so drastically,” splitting the construction, and its comma does not match the closing dash. Choices B and D open the interruption with a comma, which does not match the closing dash; D also adds an unneeded comma between “increased” and “so drastically.”
 
 22.
 
@@ -10531,7 +10969,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text contains two independent clauses: the first ends with Nobel’s words “in an idealistic direction,” and the second begins “in 2004, for instance, judges recognized….” A semicolon can join two independent clauses, and it goes outside the closing quotation mark because it is not part of Nobel’s words.
+
+Choice A runs the clauses together with no punctuation. Choice B joins them with “and” but without the comma needed before a conjunction that joins two independent clauses. Choice C joins them with only a comma, a comma splice.
 
 23.
 
@@ -10546,7 +10986,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three deserts, each followed by a comma and its rank, so semicolons separate the items: “the Sonoran Desert, ranked fifteenth in size; the Great Salt Desert, ranked thirty-first; and the Ferlo Desert, ranked thirty-second.” Choice A uses a comma between items and a semicolon between the Great Salt Desert and its rank, Choice C has no punctuation between items, and Choice D puts a semicolon between the Great Salt Desert and its rank.
 
 24.
 
@@ -10561,7 +11001,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence lists three economists, each followed by a comma and a description, so semicolons separate the items, as after “Georgetown University.” A semicolon ends Hisano’s item after “Kyoto University,” and a comma separates George Akerlof from his description. Choice A uses a comma between items, Choice B has no punctuation between items, and Choice D puts a semicolon between Akerlof and his description.
 
 25.
 
@@ -10576,7 +11016,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence is a single independent clause: “The poem shouldn’t be regarded as being simply a product of Brooks’s surroundings.” “Though” (meaning “however”) contrasts this with the previous sentence’s praise for the poem’s portrayal of Brooks’s neighborhood; as an interrupting word, it is set off by commas. “Considering the breadth of the poet’s influences…” is a phrase that completes the sentence, so no stronger punctuation is needed.
+
+Choice B makes the “considering” phrase a separate sentence, which is a fragment with no main verb. Choices C and D use a semicolon, but in both, what follows the semicolon is the “considering” phrase, not an independent clause.
 
 26.
 
@@ -10591,7 +11033,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence lists three deserts, each followed by a comma and its rank, so semicolons separate the items: “the Chihuahuan Desert, ranked eleventh in size; the Karakum Desert, ranked twelfth; and the Taklamakan Desert, ranked seventeenth.” Choice A puts a semicolon between the Karakum Desert and its rank, Choice B has no punctuation between items, and Choice C uses a comma between items and a semicolon inside an item.
 
 27.
 
@@ -10606,7 +11048,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence is complete at “silk”: Zhi developed a process for increasing the tensile strength of silkworm silk. The second part, “By dissolving and reweaving the silk…, Zhi increased the amount of force…,” is a separate independent clause, so a period separates them.
+
+Choice A joins the two clauses with only a comma, a comma splice. Choice B attaches “by dissolving…” to the first clause with no punctuation, leaving “Zhi increased…” attached by only a comma. Choice C joins the clauses with “and” but without the comma needed before a conjunction that joins two independent clauses.
 
 28.
 
@@ -10621,7 +11065,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence is complete at “tenets.” The period lets “Developed by Japanese violinist Shinichi Suzuki, who sought…” begin the next sentence as an introductory phrase describing “the method,” the subject of “emphasizes.” Choices B and D leave the second independent clause (“the method emphasizes…”) attached to the first by only a comma, and in Choice C the relative clause beginning with “that” is never grammatically completed.
 
 29.
 
@@ -10636,7 +11080,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “With a blend of traditional design elements … and modern ones, such as floor-to-ceiling windows” is an introductory phrase, and a comma separates it from the main clause, “transitional design splits the difference….” Choices A and B use a semicolon or a dash, which cannot separate an introductory phrase from its main clause, and Choice C makes the phrase a fragment.
 
 30.
 
@@ -10651,7 +11095,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three works, each followed by a comma and a description: “The Joys of Motherhood, a novel…”; “A Kind of Marriage, a television play…”; and “Head Above Water, her autobiography.” Because the items contain commas, semicolons separate them, as after “in Nigeria.” So a semicolon must end the first item after “Lagos,” and a comma must separate “A Kind of Marriage” from its description.
+
+Choice A uses a comma between the first two items, inconsistent with the later semicolon. Choice C also uses a comma between items and puts a colon between the title and its description. Choice D omits the comma between “A Kind of Marriage” and its description, unlike the other items.
 
 31.
 
@@ -10666,7 +11112,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The number of jams available for tasting varied” is a complete clause, and the colon introduces the explanation of how it varied: “some shoppers had twenty-four different options, others only six.” Choice B is a comma splice. Choices C and D add “while,” which leaves “others only six” with no proper grammatical connection to the rest of the sentence.
 
 32.
 
@@ -10681,7 +11127,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After the colon, the first pivotal event is named: the founding of the League of United Latin American Citizens “in 1929, for one.” “For one” marks it as the first example, so it belongs with this item, and a period ends the sentence. The next sentence, “The Katzenbach v. Morgan court decision … is another such event,” is complete on its own. Choices B and C join the two independent clauses with only a comma, and Choice A moves “for one” to the Katzenbach sentence, which conflicts with “another such event.”
 
 33.
 
@@ -10696,7 +11142,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “However” belongs to the first clause: neoclassical writers imitated ancient Greece and Rome, but “they were not the first” to do so. It is set off by a comma, and a semicolon joins this independent clause to the next one, which supports it (Renaissance figures were “also influenced”). Choices A and B join the two clauses with only a comma. Choice D is grammatical but puts “however” at the start of the second clause, illogically presenting the Renaissance writers’ influence as a contrast to the claim it actually supports.
 
 34.
 
@@ -10711,7 +11157,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence is complete at “tombs.” The period lets “Built into the rocky outcrops of a vast desert” begin the next sentence as an introductory phrase describing “these burial chambers.” Choices B, C and D all leave the second independent clause (“these burial chambers seem…”) attached to the first by only a comma.
 
 35.
 
@@ -10726,7 +11172,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Philosopher Peter Kivy was a leading figure in musical aesthetics” is a complete sentence. The period lets “As evidenced by his belief that…” begin the next sentence as an introductory phrase, followed by its main clause, “Kivy’s approach to the study of music was decidedly formalist.”
+
+Choice A runs the sentences together, so the “as evidenced” phrase seems to belong to the first clause and the second clause is attached by only a comma. Choice B joins the clauses with “and” but without the comma needed before a conjunction that joins two independent clauses. Choice C joins them with only a comma, a comma splice.
 
 36.
 
@@ -10741,7 +11189,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Attempts to observe the particles “will invariably alter the particles and … dismantle any information they transmit,” a compound predicate. The phrase “in the process” interrupts it, so it is set off by a matching pair of commas, one before and one after.
+
+Choice A has only the closing comma, and Choice D has only the opening comma; an interrupting element needs both. Choice C closes the phrase with a dash that has no matching opening dash.
 
 37.
 
@@ -10756,7 +11206,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Hinson helped produce three things, each with its name and year: “Chickasaw Basic, in 2009”; “an online television network, Chickasaw TV, in 2010”; and “a Rosetta Stone language course in Chickasaw, in 2015.” Because the items contain commas, semicolons separate them, so a semicolon goes after “in 2009,” and a comma after “network” sets off the name “Chickasaw TV.”
+
+Choices A and B put the semicolon before “in 2009,” attaching that year to the television network, which already has its own year (2010); A also puts a semicolon between the network and its name. Choice D uses a comma between items, inconsistent with the semicolon after “in 2010.”
 
 38.
 
@@ -10771,7 +11223,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “the fibularis longus and the brachialis,” and the relative clause “which are skeletal muscles” describes these two muscles, so it must come directly after them. The plural subject then takes the plural verbs “are” and “help”: the muscles “are cylindrical in shape and help move” the bones.
+
+Choice A places “which are skeletal muscles” after “in shape,” so it no longer clearly describes the muscles. Choice B places it between “help” and “move,” splitting the verb phrase. Choice D places it inside the phrase “cylindrical in shape,” splitting that phrase.
 
 39.
 
@@ -10786,7 +11240,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first part, “Not all plants benefit equally or from the same kind of mycorrhizae,” is a complete sentence, and what follows gives examples that explain it. A colon is used after a complete clause to introduce such an explanation.
+
+Choice D cannot work because the next word, “okra,” is lowercase, so it cannot begin a new sentence. Choice A leaves no punctuation between two independent clauses, and choice C’s semicolon would make the opening claim look like one more item in the semicolon-separated series that follows, instead of the statement that the series illustrates.
 
 40.
 
@@ -10801,7 +11257,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence is a single independent clause: the introductory phrase “To manifest the warm and welcoming atmospheres that are a signature of her work” is followed by the main clause “she occasionally relies on more traditional art techniques.” “Though” (meaning “however”) contrasts this with the previous sentence, which says she “primarily” uses software; as an interrupting word, it is set off by commas on both sides.
+
+In Choice B, without the second comma, “though” begins a dependent clause (“though she occasionally relies…”), leaving the sentence with no main clause. Choices C and D use a semicolon, which must separate two independent clauses, but the introductory phrase is not an independent clause.
 
 41.
 
@@ -10816,7 +11274,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence is complete once the parenthetical definition closes: “SN 2011fe was a supernova (the explosion of a massive star).” The period lets “Occurring in the constellation Ursa Major, 21 million light-years from Earth” begin the next sentence as an introductory phrase describing “the transient yet powerful blast,” the subject of “propelled.”
+
+Choices B and C leave the second independent clause attached to the first by only a comma. Choice D joins the clauses with “and” but without the comma needed before a conjunction that joins two independent clauses.
 
 42.
 
@@ -10831,7 +11291,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The orbital stability of objects positioned at a Lagrange point is not perfect, though” is an independent clause; “though” (meaning “however”) contrasts it with the previous sentence, which says THEMIS “maintains a constant orbital position.” A semicolon then joins this clause to the next independent clause, which explains the imperfection: spacecraft “still need to make occasional adjustments.”
+
+Choice A joins the two independent clauses with only a comma, a comma splice. In Choice B, “though” begins the second clause and turns it into a concession, which is illogical: the need for adjustments supports, rather than contrasts with, the claim that stability is not perfect. In Choice D, “though” makes what follows the semicolon a dependent clause, not the independent clause a semicolon requires.
 
 43.
 
@@ -10846,7 +11308,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The clause ends with “what the area is well known for,” with “for” completing the phrase “known for.” A colon after this complete clause then introduces what the area is known for: “its lush greenery.”
+
+Choice A uses a semicolon, which must be followed by an independent clause, not the noun phrase “its lush greenery.” Choice B puts the colon between “known” and “for,” separating the preposition from the words it belongs with. Choice D, with no punctuation, runs “its lush greenery” into the clause, making “what the area is well known for its lush greenery” ungrammatical.
 
 44.
 
@@ -10861,7 +11325,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “A finding that, if true, would overturn current theories…” is a noun phrase that sums up the preceding idea, and a comma correctly attaches it to the main clause. Choices A and B use a semicolon or a period, but the noun phrase has no main verb of its own (“would overturn” belongs to the “that” clause), so it cannot stand alone. Choice C omits the needed comma.
 
 45.
 
@@ -10876,7 +11340,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Pioneering playwright Wakako Yamauchi” is the subject of “compares.” The descriptive title “pioneering playwright” comes directly before the name, and the name is needed to identify the playwright, so it is not set off with commas; and no punctuation may separate a subject from its verb. Choices A and B put a comma between “playwright” and the name, and Choices A and C put a comma between the subject and “compares.”
 
 46.
 
@@ -10891,7 +11355,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence is complete at “essays.” The period lets “Praising her lyrical yet unflinching depictions…” begin the next sentence as an introductory phrase describing “writer Robert Antoni,” the subject of “has compared.” Choices A, B and C all leave the second independent clause attached to the first by only a comma.
 
 47.
 
@@ -10906,7 +11370,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence is complete at “transparent,” and the period lets “Allowing only some light to pass through” begin the next sentence, describing “mixite.” Choices B, C and D leave the second independent clause (“mixite is instead classified as translucent”) attached by only a comma.
 
 48.
 
@@ -10921,7 +11385,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Belpré did three things, listed as verb phrases: she “offered storytelling in both English and Spanish, an uncommon practice at the time”; “celebrated el Día de los Tres Reyes Magos, an important community holiday”; and “put on puppet shows….” Because the items contain internal commas, semicolons separate them, as after “community holiday.” So a semicolon must end the first item after “at the time,” and no comma belongs inside the phrase “an uncommon practice at the time.”
+
+Choice A puts an unneeded comma inside that phrase and has no punctuation to end the item. Choices C and D end the first item with a comma, inconsistent with the semicolon after the second item; C also adds an unneeded comma before “at the time.”
 
 49.
 
@@ -10936,7 +11402,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The main clause ends at “quilts.” What follows, “the stitching barely visible among the thousands of pieces…,” has no main verb; it is an absolute phrase (a noun plus a modifier) that adds detail about the quilts, and a comma correctly attaches it.
+
+Choice A adds “and,” which would join two independent clauses, but what follows is not an independent clause. Choice C uses a semicolon, which must be followed by an independent clause. Choice D makes the phrase a separate sentence, which is a fragment.
 
 50.
 
@@ -10951,7 +11419,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Or northern elephant seals, as they’re more commonly known” is a supplementary element that renames Mirounga angustirostris. It opens with a dash after “angustirostris,” so it must close with a matching dash; the comma before “as they’re more commonly known” is inside the element. After the closing dash, the main clause begins: “a 2021 study … found….”
+
+Choice A closes the element with a comma, which does not match the opening dash. Choice C closes it with a period, leaving the opening phrase as a fragment. Choice D puts the second dash after “seals,” leaving “as they’re more commonly known” outside the dashes, cut off from the name it refers to.
 
 51.
 
@@ -10966,7 +11436,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Both host detection and transportation are electrically mediated” is a complete clause, and what follows is an independent clause explaining how: when mites move their legs toward the bird, “they are pulled by electrostatic force” to its beak. A colon can introduce an explanation after a complete clause.
+
+Choice A joins the two independent clauses with only a comma, a comma splice. Choice B runs them together with no punctuation. Choice D joins them with “and” but without the comma needed before a conjunction that joins two independent clauses.
 
 52.
 
@@ -10981,6 +11453,8 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. No punctuation is needed. “Eschew currency” is a verb and its object; “in favor of a direct trade system” tells what barter economies use instead; and “that requires…” is an essential clause identifying which system, so it must not be separated from “system.”
+
+Choice B sets “in favor of a direct trade system” off with commas as if it were nonessential, and its second comma separates “system” from its essential “that” clause. Choice C uses a semicolon, but what follows is not an independent clause. Choice D puts a comma inside the phrase “in favor of,” splitting it.
 
 `});

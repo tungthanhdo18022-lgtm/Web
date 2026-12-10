@@ -32,7 +32,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table lists the Pueblo of Tesuque’s total area as 26.9 square miles. The other numbers belong to Santa Clara Pueblo (77.1), the Pueblo of Acoma (595.7), and the Pueblo de San Ildefonso (47.3).
 
 2.
 
@@ -57,7 +57,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that some lakes had fewer days of ice from the early 1980s to the mid-2000s. Näckten went from 177 days in 1980–81 to 134 days in 2005–06 (about 175 to about 135), a clear decline. Choice B is false (Spirit Lake and Lake Kegonsa both had fewer days in 1980–81) and would not show a decline anyway, Choice C describes an increase, and Choice D gives only one year, so it shows no change over time.
 
 3.
 
@@ -80,7 +80,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The journalist claims that recognition such as an Oscar nomination can lift a film’s total earnings even after a modest opening weekend. Pan’s Labyrinth, Oscar-nominated, opened with only \$568,641 compared with Huevos’s \$3,424,702, yet earned \$37,634,615 in its lifetime compared with Huevos’s \$9,080,818. Choice A shows a non-nominated film outearning a nominated one, which weakens the claim; Choices B and D do not show a nominated film overcoming a weaker opening.
 
 4.
 
@@ -95,7 +95,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that respondents fear more cars would harm the street’s “distinctive character.” Choice B calls the street “one of the most unusual” and fears it becoming “just like any other street,” which matches that concern. The other quotations focus on noise and pollution, business losses, or a lack of consultation.
 
 5.
 
@@ -110,7 +110,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student claims that “ego-based” conceptions of time are universal. Egocentric axes are defined as “relative to the orientation of the speaker,” such as front and back. If Yupno speakers point downhill for the past “regardless of which way they are facing,” their gestures are tied to the landscape, not to their own body. That would be a culture that does not use an ego-based system, which directly weakens the claim that it is universal.
+
+Choice A is about grammar, not about whether time is conceived relative to the speaker. Choice C is consistent with an ego-based system (for example, front for the future and back for the past), so it does not weaken the claim. Choice D concerns how many gestures speakers use, not what the gestures are oriented to.
 
 6.
 
@@ -125,7 +127,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion is that anatomical differences may affect dogs’ ability to distinguish speech from nonspeech. In the study, speech is the Spanish or Hungarian recording, and nonspeech is the scrambled recording. Choice C compares dogs by head shape (an anatomical feature) and shows that shorter-headed dogs reacted less differently to speech versus the scrambled recording than longer-headed dogs did. That links anatomy to the speech/nonspeech distinction.
+
+Choice A compares two different groups hearing two different recordings, so any difference could come from either the head shape or the recording. Choice B compares only long-headed dogs by language familiarity, so it says nothing about anatomy. Choice D is about telling a familiar language from an unfamiliar one, not speech from nonspeech.
 
 7.
 
@@ -140,7 +144,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers concluded that landscape variations affect net CO₂ in ways that coarse models cannot capture. If the finer 1 km² grid showed different (lower) respiration rates than the 10 km² grid, then the level of detail changes the result, which supports that conclusion. Choices A and B report the same results at both resolutions, and Choice D says the two models gave identical net CO₂, which would suggest finer detail does not matter.
 
 8.
 
@@ -163,7 +167,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student claims that high opening weekend earnings predict an Oscar nomination. The Girl Who Played with Fire opened with \$904,998 and was not nominated, while Crouching Tiger, Hidden Dragon opened with only \$663,205 and was nominated, the opposite of what the claim predicts. Choices A and B compare lifetime earnings, not opening weekends, and Choice D is about the directors’ fame, which the table does not show.
 
 9.
 
@@ -185,7 +189,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The conclusion is that only one country has more damaging insect species than fungus species. Poland reported 105 insect species and 25 fungus species, while Austria (50 insects, 51 fungi) and Lithuania (7 insects, 12 fungi) had more fungi than insects. Choices A and C do not compare insects with fungi within each country, and Choice D misstates Poland’s numbers (it reported 25 fungus species and 105 insect species; 10 is its number of trees).
 
 10.
 
@@ -200,7 +204,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Gayah claims that eliminating left turns at busy intersections would improve traffic flow and reduce travel times. After a city did this, delivery drivers reached more addresses daily, which suggests shorter travel times. Choice A is about adding left-turn signals, Choice C shows longer times, which weakens the claim, and Choice D only compares intersections with and without signals.
 
 11.
 
@@ -222,7 +226,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researcher claims some lakes saw an increase in ice duration. Spirit Lake had 102 days of ice in 1980–81 and 126 days in 2005–06, an increase. Choice A describes a decrease, Choice C is false (Näckten had more days of ice than Lake Kegonsa), and Choice D compares lakes instead of showing a change over time.
 
 12.
 
@@ -246,7 +250,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Apart from the countries that increased, the sentence says some countries had fewer women judges in 2013 than in 2009 and others had the same number. The example must show both cases. Honduras went from 8 in 2009 to 3 in 2013 (lower), and Belgium had 6 in both 2009 and 2013 (the same).
+
+Choice A gives only a “same” example (Belgium) and adds a comparison between countries in 2013 that the sentence does not call for. Choices C and D both use Armenia, which rose from 3 to 4, an example of the countries the sentence sets aside; C then gives only the “lower” case and D only the “same” case.
 
 13.
 
@@ -261,7 +267,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researchers compared a female sample (F07) with a male sample (M28) and used their oxygen-18 levels to infer depth. This works only if sex does not change how much oxygen-18 ends up in the septa. Choice B states exactly that, supporting the conclusion. Choice C would weaken it, since a sex difference could explain the gap, and Choices A and D do not address whether the two samples can be compared by depth.
 
 14.
 
@@ -276,7 +282,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Traceability is the rating for “clearer descriptions of procedures,” so it measures how well a study’s methodology is explained. If Lee and Hsi’s study had a lower traceability rating than Peeters’s, that would challenge the conclusion that its methodology was better explained. Choice A uses the consistency rating, which measures alignment of categories, not explanation; Choice C would support the conclusion; and Choice D gives no comparison with the Peeters study.
 
 15.
 
@@ -291,7 +297,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Net CO₂ rises when CO₂ output grows relative to CO₂ absorbed by plants. If early snow melt reduces soil moisture for plant growth (less absorption) and raises heterotrophic respiration (more output), net CO₂ would increase, as the researchers concluded. Choice A has the two effects pulling in opposite directions, Choice B gives no direction, and Choice D would lower net CO₂.
 
 16.
 
@@ -314,7 +320,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table lists Konami as the developer of Frogger. The other developers are listed for Super Mario Brothers 2 (Nintendo EAD), Donkey Kong (Nintendo R&D1), and The Last Ninja (System 3).
 
 17.
 
@@ -329,7 +335,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that Helena tries to ease tensions between Vanya and the professor. In Choice C, she urges Vanya that “It is your duty to make peace” with the professor, a direct attempt to calm the conflict. Choices A and D express her own unhappiness, and Choice B criticizes how others view her, so none of them shows her trying to make peace.
 
 18.
 
