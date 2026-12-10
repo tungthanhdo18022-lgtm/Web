@@ -252,107 +252,107 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-math-areas-volumes.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
     "file": "bank-math-circles.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
     "file": "bank-math-exponential-functions.js",
-    "v": "10",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-exponents-radicals.js",
-    "v": "6",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-expressions.js",
-    "v": "7",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-functions-function-notation.js",
-    "v": "9",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-linear-equations.js",
-    "v": "7",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-linear-functions.js",
-    "v": "8",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-linear-inequalities.js",
-    "v": "7",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-linear-system-of-equations.js",
-    "v": "9",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-lines-angles.js",
-    "v": "6",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-mean-median-mode-range.js",
-    "v": "9",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-percent-ratio-proportion.js",
-    "v": "8",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-polynomials.js",
-    "v": "7",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-probability.js",
-    "v": "5",
-    "added": "2026-10-29"
-  },
-  {
-    "file": "bank-math-quadratics.js",
     "v": "11",
     "added": "2026-10-29"
   },
   {
+    "file": "bank-math-exponents-radicals.js",
+    "v": "7",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-expressions.js",
+    "v": "8",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-functions-function-notation.js",
+    "v": "10",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-linear-equations.js",
+    "v": "8",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-linear-functions.js",
+    "v": "9",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-linear-inequalities.js",
+    "v": "8",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-linear-system-of-equations.js",
+    "v": "10",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-lines-angles.js",
+    "v": "7",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-mean-median-mode-range.js",
+    "v": "10",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-percent-ratio-proportion.js",
+    "v": "9",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-polynomials.js",
+    "v": "8",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-probability.js",
+    "v": "6",
+    "added": "2026-10-29"
+  },
+  {
+    "file": "bank-math-quadratics.js",
+    "v": "12",
+    "added": "2026-10-29"
+  },
+  {
     "file": "bank-math-research-organizing.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-10-29"
   },
   {
     "file": "bank-math-scatterplots.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-10-29"
   },
   {
     "file": "bank-math-triangles.js",
-    "v": "8",
+    "v": "9",
     "added": "2026-10-29"
   },
   {
     "file": "bank-math-trigonometry.js",
-    "v": "8",
+    "v": "9",
     "added": "2026-10-29"
   },
   {
     "file": "bank-math-unit-conversion.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-10-29"
   },
   {
