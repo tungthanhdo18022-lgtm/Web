@@ -21,7 +21,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The volume of a cylinder is $V = \pi r^2 h = \pi (18)^2(4) = \pi (324)(4) = 1{,}296\pi$ cubic meters.
 
 
 2.
@@ -35,7 +35,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The square base has area 144, so each base edge is $\sqrt{144} = 12$ cm. The height is $\frac{2{,}448}{144} = 17$ cm. Each lateral face is a 12 by 17 rectangle, so its area is $12 \cdot 17 = 204$ square centimeters.
 
 
 3.
@@ -49,7 +49,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiply the side length by the scale factor: $13 \cdot 3 = 39$ inches.
 
 
 4.
@@ -63,7 +63,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The length is $x$ and it is 1 inch more than the width, so the width is $x - 1$. Volume $=$ length $\cdot$ width $\cdot$ height, so $V(x) = x(x - 1)(11) = 11x(x - 1)$. Choice B uses $x + 1$ for the width, which would make the width longer than the length.
 
 
 5.
@@ -73,7 +73,7 @@ Answer: 26
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 26. Since $V = Bh$, $234 = 9B$, so $B = \frac{234}{9} = 26$ square centimeters.
 
 
 6.
@@ -87,7 +87,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A hemisphere's volume is half of $\frac{4}{3}\pi r^3$, which is $\frac{2}{3}\pi r^3$. With $r = 56$: $\frac{2}{3}\pi (56)^3 = \frac{2}{3}\pi (175{,}616) \approx 367{,}809$, which is closest to 367,800. Choice A comes from squaring the radius instead of cubing it: $\frac{2}{3}\pi(56)^2 \approx 6{,}568$.
 
 
 7.
@@ -102,7 +102,19 @@ Answer: 990
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 990.
+
+Find the scale factor. Volumes of similar solids scale by the cube of the length ratio: $\frac{4{,}608\pi}{72\pi} = 64 = 4^3$, so every length of B is 4 times the matching length of A.
+
+Find the height of A from its volume: $\pi (3)^2 h = 72\pi$, so $9h = 72$ and $h = 8$.
+
+Surface area of A: $2\pi (3)^2 + 2\pi (3)(8) = 18\pi + 48\pi = 66\pi$, so $k = 66$.
+
+Surface areas scale by the square of the length ratio, $4^2 = 16$: $n = 16 \cdot 66 = 1{,}056$.
+
+So $n - k = 1{,}056 - 66 = 990$.
+
+A common trap is multiplying the surface area by 64 (the volume ratio) instead of 16.
 
 
 8.
@@ -120,7 +132,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the base $AC$ is 10 cm. Area $= \frac{1}{2}bh$, so $60 = \frac{1}{2}(10)h = 5h$, which gives $h = 12$ cm.
 
 
 9.
@@ -130,7 +142,7 @@ Answer: 23
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 23. Since $V = Bh$, $115 = 5B$, so $B = \frac{115}{5} = 23$ square centimeters.
 
 
 10.
@@ -144,7 +156,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Simplify the diagonal: $\frac{124\sqrt{2}}{2} = 62\sqrt{2}$. A square with side $s$ has diagonal $s\sqrt{2}$, so $s = 62$. The area is $62^2 = 3{,}844$ square units.
 
 
 11.
@@ -158,7 +170,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. When lengths are multiplied by $\frac{1}{15}$, area is multiplied by $\left(\frac{1}{15}\right)^2 = \frac{1}{225}$. So the model's area is $\frac{1{,}575}{225} = 7$ square meters. Choice C multiplies the area by $\frac{1}{15}$ instead of $\frac{1}{225}$.
 
 
 12.
@@ -172,7 +184,7 @@ Answer: 4563
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4563. Each base edge is $\frac{13}{3} \cdot 9 = 39$ cm, so the base area is $39^2 = 1{,}521$ square cm. The volume of a pyramid is $\frac{1}{3}Bh = \frac{1}{3}(1{,}521)(9) = 1{,}521 \cdot 3 = 4{,}563$ cubic cm.
 
 
 13.
@@ -182,7 +194,7 @@ Answer: 100
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 100. The four lateral faces have total area $75{,}264 - 36{,}864 = 38{,}400$, so each triangular face has area $\frac{38{,}400}{4} = 9{,}600$. The base edge is $\sqrt{36{,}864} = 192$. Each face is a triangle with base 192 and height equal to the slant height $\ell$: $\frac{1}{2}(192)\ell = 9{,}600$, so $96\ell = 9{,}600$ and $\ell = 100$ inches.
 
 
 14.
@@ -192,7 +204,15 @@ Answer: 5376
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5376.
+
+Surface areas of similar solids scale by the square of the length ratio: $\frac{3{,}328}{52} = 64 = 8^2$, so every length of Y is 8 times the matching length of X.
+
+Volumes scale by the cube of the length ratio: $8^3 = 512$.
+
+Volume of Y $= 10.5 \cdot 512 = 5{,}376$ cubic centimeters.
+
+A common trap is multiplying the volume by 64, the surface-area ratio, instead of 512.
 
 
 15.
@@ -206,7 +226,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Square P has perimeter $4x$, so square Q has perimeter $4x + 32$. Each side of Q is $\frac{4x + 32}{4} = x + 8$, so its area is $f(x) = (x + 8)^2$. Choice B adds 32 to the side instead of to the perimeter.
 
 
 16.
@@ -220,7 +240,19 @@ Answer: −1534
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -1534.
+
+Since $P$ is the midpoint of $\overline{NQ}$, $NP = PQ = 52$, so $NQ = 104$.
+
+The figure is rectangle $NQRS$ plus a semicircle on diameter $\overline{NP}$. The rectangle is 104 feet by 18 feet: area $= 104 \cdot 18 = 1{,}872$.
+
+The semicircle has diameter 52, so radius 26: area $= \frac{1}{2}\pi (26)^2 = \frac{1}{2}\pi(676) = 338\pi$.
+
+Total area $= 338\pi + 1{,}872$, so $a = 338$ and $b = 1{,}872$.
+
+$a - b = 338 - 1{,}872 = -1{,}534$.
+
+A common trap is using 52 as the radius or using $NP = 52$ alone as the length of the rectangle.
 
 
 17.
@@ -230,7 +262,7 @@ Answer: 36864
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36864. When side lengths are multiplied by 192, the area is multiplied by $192^2 = 36{,}864$, so $k = 36{,}864$.
 
 
 18.
@@ -244,7 +276,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The radius is half the diameter, $\frac{6}{2} = 3$ inches. $V = \pi r^2 h = \pi (3)^2(24) = 216\pi$ cubic inches. Choice D uses the diameter as the radius.
 
 
 19.
@@ -254,7 +286,7 @@ Answer: 11094
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11094. The edge length is $\sqrt[3]{79{,}507} = 43$ (since $43^3 = 79{,}507$). A cube has 6 square faces, so the surface area is $6 \cdot 43^2 = 6 \cdot 1{,}849 = 11{,}094$ square units.
 
 
 20.
@@ -268,7 +300,17 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct.
+
+The circumference is $114\pi$, so the diameter is 114. A rectangle inscribed in a circle has its diagonal as a diameter of the circle, so the diagonal is 114.
+
+The diagonal is twice the shortest side, so the shortest side is $\frac{114}{2} = 57$.
+
+Use the Pythagorean theorem for the other side: $\sqrt{114^2 - 57^2} = \sqrt{12{,}996 - 3{,}249} = \sqrt{9{,}747} = 57\sqrt{3}$.
+
+Area $= 57 \cdot 57\sqrt{3} = 3{,}249\sqrt{3}$ square units.
+
+Choice B is the length of the longer side, not the area; choice C uses $\sqrt{2}$ as if the rectangle were a square.
 
 
 21.
@@ -278,7 +320,7 @@ Answer: 15
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. When lengths are multiplied by $\frac{1}{25}$, area is multiplied by $\left(\frac{1}{25}\right)^2 = \frac{1}{625}$. So the model's area is $\frac{9{,}375}{625} = 15$ square feet.
 
 
 22.
@@ -292,7 +334,15 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct.
+
+The base area is the total minus the lateral area: $36{,}864 - 20{,}480 = 16{,}384$. So each base edge is $\sqrt{16{,}384} = 128$ inches.
+
+Each of the 4 lateral faces has area $\frac{20{,}480}{4} = 5{,}120$. With base 128 and slant height $\ell$: $\frac{1}{2}(128)\ell = 5{,}120$, so $64\ell = 5{,}120$ and $\ell = 80$.
+
+The height, half the base edge, and the slant height form a right triangle. Half the base edge is $\frac{128}{2} = 64$, so the height is $\sqrt{80^2 - 64^2} = \sqrt{6{,}400 - 4{,}096} = \sqrt{2{,}304} = 48$ inches.
+
+Choice C is the slant height, not the height; choice D is the base edge.
 
 
 23.
@@ -306,7 +356,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. When side lengths are multiplied by 10, area is multiplied by $10^2 = 100$. So the area of $EFGH$ is $100 \cdot 100 = 10{,}000$ square centimeters. Choice C multiplies the area by 10 instead of 100.
 
 
 24.
@@ -316,7 +366,7 @@ Answer: 2008
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2008. Surface area $= 2(\ell w + \ell h + wh) = 2(26 \cdot 16 + 26 \cdot 14 + 16 \cdot 14) = 2(416 + 364 + 224) = 2(1{,}004) = 2{,}008$ square centimeters.
 
 
 25.
@@ -326,7 +376,7 @@ Answer: 17
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 17. $V = \pi r^2 h$, so $2{,}448\pi = \pi (12)^2 h = 144\pi h$. Then $h = \frac{2{,}448}{144} = 17$ centimeters.
 
 
 26.
@@ -342,7 +392,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The volume $\pi R^2 H$ is multiplied by (radius factor)$^2 \cdot$ (height factor). For choice C: $8^2 \cdot 9 = 64 \cdot 9 = 576$. The others give $9^2 \cdot 8 = 648$ (A), $9^2 \cdot 64 = 5{,}184$ (B) and $64^2 \cdot 9 = 36{,}864$ (D).
 
 
 27.
@@ -352,7 +402,7 @@ Answer: 3.120
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3.120. Without a lid the box has 5 square faces, so the surface area is $5 \cdot 79^2 = 5 \cdot 6{,}241 = 31{,}205$ square centimeters. Since $1 \text{ m}^2 = 100^2 = 10{,}000 \text{ cm}^2$, this is $\frac{31{,}205}{10{,}000} = 3.1205$ square meters, which is entered in the answer box as 3.120. A common error is dividing by 100 instead of 10,000.
 
 
 28.
@@ -366,7 +416,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. When side lengths are multiplied by 2, area is multiplied by $2^2 = 4$. So the area of $PQRS$ is $5 \cdot 4 = 20$ square centimeters. Choice B multiplies the area by 2 instead of 4.
 
 
 29.
@@ -376,7 +426,7 @@ Answer: 6.75
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6.75. The cube's volume is $3^3 = 27$ cubic centimeters. Mass $=$ density $\cdot$ volume $= 0.25 \cdot 27 = 6.75$ grams.
 
 
 30.
@@ -400,7 +450,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Surface area is multiplied by the square of the length ratio: $n = \left(\frac{3}{64}\right)^2 = \frac{9}{4{,}096}$. Choice C is the length ratio itself, not squared.
 
 
 32.
@@ -418,7 +468,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Since $K$ is the midpoint of $\overline{JL}$, $JL = 2 \cdot 13 = 26$, so the radius is 26 and $LM = 26$. The rectangle has length $KM = 13 + 26 = 39$ and width $MN = 14$, so its area is $39 \cdot 14 = 546$. The semicircle's area is $\frac{1}{2}\pi(26)^2 = 338\pi$. Total: $546 + 338\pi$.
 
 
 33.
@@ -436,7 +486,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The rectangle's area is $20 \times 5$. The semicircle has diameter 20, so radius 10, and its area is $\frac{1}{2}\pi(10)^2 = 50\pi$. Total: $20 \times 5 + 50\pi$. Choice D uses the full circle's area.
 
 
 34.
@@ -450,7 +500,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Let the base edge be $s$ and the height $h$. Each lateral face is $s$ by $h$, so $sh = 77$. The volume is $s^2 h = s(sh) = 77s = 539$, so $s = 7$. Then $h = \frac{77}{7} = 11$ centimeters. Choice D is the base edge.
 
 
 35.
@@ -464,7 +514,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. When side lengths are multiplied by 9, area is multiplied by $9^2 = 81$. So the area of M is $25 \cdot 81 = 2{,}025$ square centimeters. Choice D is $25 \cdot 9$, which multiplies by 9 instead of 81.
 
 
 36.
@@ -478,7 +528,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The height is $r + 6$, so $2\pi r^2 + 2\pi r(r + 6) = 1{,}080\pi$. Divide by $2\pi$: $r^2 + r^2 + 6r = 540$, so $2r^2 + 6r - 540 = 0$, or $r^2 + 3r - 270 = 0$. Factor: $(r + 18)(r - 15) = 0$, so $r = 15$ (a radius must be positive). Check: $2\pi(225) + 2\pi(15)(21) = 450\pi + 630\pi = 1{,}080\pi$.
 
 
 37.
@@ -492,7 +542,15 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct.
+
+The base is a rectangle with area $28p$ and length 12, so its width is $\frac{28p}{12} = \frac{7p}{3}$ cm.
+
+Add the areas of the 6 faces. Top and bottom: $2 \cdot 28p = 56p$. Two faces 12 by 4: $2 \cdot 12 \cdot 4 = 96$. Two faces $\frac{7p}{3}$ by 4: $2 \cdot \frac{7p}{3} \cdot 4 = \frac{56p}{3}$.
+
+Total: $56p + \frac{56p}{3} + 96 = \frac{168p}{3} + \frac{56p}{3} + 96 = \frac{224p}{3} + 96$.
+
+Choice C treats all four side faces as 12 by 4: $56p + 4(12)(4) = 56p + 192$.
 
 
 38.
@@ -506,7 +564,19 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct.
+
+The base area is 100, so each base edge is 10 and half an edge is 5. The bases are equal, so the difference in surface area is the difference in lateral area.
+
+The slant height $\ell$ comes from the right triangle formed by the height and half the base edge: $\ell = \sqrt{h^2 + 5^2}$.
+
+First pyramid: $\ell = \sqrt{11^2 + 5^2} = \sqrt{146} \approx 12.083$. Second pyramid: $\ell = \sqrt{22^2 + 5^2} = \sqrt{509} \approx 22.561$.
+
+The lateral area is 4 triangles with base 10: $4 \cdot \frac{1}{2}(10)\ell = 20\ell$.
+
+Difference: $20(\sqrt{509} - \sqrt{146}) \approx 20(22.561 - 12.083) \approx 209.6$, which is closest to 209.
+
+Choice B, $20(22 - 11) = 220$, wrongly uses the heights as the slant heights.
 
 
 39.
@@ -516,7 +586,7 @@ Answer: 3332
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3332. When side lengths are multiplied by 7, area is multiplied by $7^2 = 49$. So the area of $EFGH$ is $68 \cdot 49 = 3{,}332$ square units.
 
 
 40.
@@ -530,7 +600,15 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct.
+
+The base is a rectangle with area $16t$ and length $\frac{8}{3}$, so its width is $16t \div \frac{8}{3} = 16t \cdot \frac{3}{8} = 6t$ cm.
+
+Add the areas of the 6 faces. Top and bottom: $2 \cdot 16t = 32t$. Two faces $\frac{8}{3}$ by 9: $2 \cdot \frac{8}{3} \cdot 9 = 48$. Two faces $6t$ by 9: $2 \cdot 6t \cdot 9 = 108t$.
+
+Total: $32t + 108t + 48 = 140t + 48$.
+
+Choice A treats all four side faces as $\frac{8}{3}$ by 9: $32t + 4\left(\frac{8}{3}\right)(9) = 32t + 96$.
 
 
 41.
@@ -544,7 +622,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $V = \frac{1}{3}\pi r^2 h = \frac{1}{3}\pi(4)^2(15) = \frac{1}{3}\pi(240) = 80\pi$ cubic centimeters. Choice A forgets the $\frac{1}{3}$.
 
 
 42.
@@ -554,7 +632,7 @@ Answer: 928
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 928. Surface area $= 2(\ell w + \ell h + wh) = 2(16 \cdot 8 + 16 \cdot 14 + 8 \cdot 14) = 2(128 + 224 + 112) = 2(464) = 928$ square centimeters.
 
 
 43.
@@ -568,7 +646,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $V = \frac{4}{3}\pi r^3 = \frac{4}{3}\pi\left(\frac{26}{5}\right)^3 = \frac{4}{3}\pi \cdot \frac{17{,}576}{125} = \frac{70{,}304\pi}{375}$ cubic feet.
 
 
 44.
@@ -582,7 +660,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. One tile has area $(53x)(53x)$, so 7 tiles have area $A = (7)(53x)(53x)$.
 
 
 45.
@@ -592,7 +670,15 @@ Answer: 5
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5.
+
+The region is made of 40 lots of area $R$, so its total area is $40R$.
+
+Let the width be $w$. The length is $1.6w$, so the area is $w \cdot 1.6w = 1.6w^2$.
+
+Set them equal: $1.6w^2 = 40R$, so $w^2 = \frac{40R}{1.6} = 25R$.
+
+Then $w = \sqrt{25R} = 5\sqrt{R}$, so $x = 5$.
 
 
 46.
@@ -606,7 +692,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The circumference is $2\pi r = 6\pi$, so $r = 3$. $V = \pi r^2 h = \pi(3)^2(19) = 171\pi$ cubic meters. Choice D uses 6 as the radius.
 
 
 47.
@@ -620,7 +706,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The length is $8 + 50 = 58$ cm, so the area is $8 \cdot 58 = 464$ square centimeters.
 
 
 48.
@@ -630,7 +716,15 @@ Answer: 1560
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1560.
+
+Surface areas of similar solids scale by the square of the length ratio: $\frac{896}{56} = 16 = 4^2$, so every length of Y is 4 times the matching length of X.
+
+Volumes scale by $4^3 = 64$, so the volume of X is $\frac{1{,}536}{64} = 24$ cubic centimeters.
+
+Sum: $24 + 1{,}536 = 1{,}560$.
+
+A common trap is dividing 1,536 by 16, the surface-area ratio, instead of 64.
 
 
 49.
@@ -642,7 +736,7 @@ Answer: 4096
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4096. In the figure, $A$ is the vertex and $B$ is on the edge of the base, so $AB = 32$ is the slant height. The height, radius and slant height form a right triangle: $r^2 = 32^2 - 16^2 = 1{,}024 - 256 = 768$. The volume is $\frac{1}{3}\pi r^2 h = \frac{1}{3}\pi(768)(16) = 4{,}096\pi$, so $k = 4{,}096$.
 
 
 50.
@@ -652,7 +746,15 @@ Answer: 1512
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1512.
+
+Surface areas of similar solids scale by the square of the length ratio: $\frac{1{,}475}{59} = 25 = 5^2$, so every length of Y is 5 times the matching length of X.
+
+Volumes scale by $5^3 = 125$, so the volume of X is $\frac{1{,}500}{125} = 12$ cubic centimeters.
+
+Sum: $12 + 1{,}500 = 1{,}512$.
+
+A common trap is dividing 1,500 by 25, the surface-area ratio, instead of 125.
 
 
 51.
@@ -662,7 +764,15 @@ Answer: 1736
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1736.
+
+Surface areas of similar solids scale by the square of the length ratio: $\frac{1{,}512}{42} = 36 = 6^2$, so every length of Y is 6 times the matching length of X.
+
+Volumes scale by $6^3 = 216$, so the volume of X is $\frac{1{,}728}{216} = 8$ cubic centimeters.
+
+Sum: $8 + 1{,}728 = 1{,}736$.
+
+A common trap is dividing 1,728 by 36, the surface-area ratio, instead of 216.
 
 
 52.
@@ -680,7 +790,19 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct.
+
+The path adds $x$ feet on each side, so the outer rectangle is $(21 + 2x)$ by $(13 + 2x)$.
+
+Path area $=$ outer area $-$ pool area: $(21 + 2x)(13 + 2x) - 21 \cdot 13 = 240$.
+
+Expand: $273 + 68x + 4x^2 - 273 = 240$, so $4x^2 + 68x - 240 = 0$, or $x^2 + 17x - 60 = 0$.
+
+Factor: $(x + 20)(x - 3) = 0$, so $x = 3$ (a width must be positive).
+
+Check: $27 \cdot 19 - 273 = 513 - 273 = 240$.
+
+Choice C comes from the rejected root $x = -20$; a common error is adding only $x$ (not $2x$) to each dimension.
 
 
 53.
@@ -690,7 +812,7 @@ Answer: 392
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 392. The radius is $\frac{28}{2} = 14$. $V = \frac{1}{3}\pi r^2 h = \frac{1}{3}\pi(14)^2(6) = \frac{1}{3}\pi(196)(6) = 392\pi$, so $k = 392$.
 
 
 54.
@@ -704,7 +826,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Increasing each dimension by 20% multiplies each by 1.2, so the area is multiplied by $1.2^2 = 1.44$. The copy's area is $2{,}300 \cdot 1.44 = 3{,}312$ square inches. Choice C increases the area by only 20%.
 
 
 55.
@@ -718,7 +840,19 @@ Answer: 527.69
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 527.69.
+
+The surface area is the rectangular base plus 4 triangular faces. Base: $18 \cdot 9 = 162$.
+
+Each face's height (slant height) is the hypotenuse of a right triangle with legs $h = 12$ and half of the other base dimension.
+
+The two faces on the 18-unit edges: slant height $= \sqrt{12^2 + \left(\frac{9}{2}\right)^2} = \sqrt{144 + 20.25} = \sqrt{164.25} \approx 12.816$. Their total area is $2 \cdot \frac{1}{2}(18)(12.816) \approx 230.688$.
+
+The two faces on the 9-unit edges: slant height $= \sqrt{12^2 + 9^2} = \sqrt{225} = 15$. Their total area is $2 \cdot \frac{1}{2}(9)(15) = 135$.
+
+Total: $162 + 230.688 + 135 \approx 527.69$ square units.
+
+A common error is using $h = 12$ as the height of the triangular faces; the two pairs of faces also have different slant heights.
 
 
 56.
@@ -728,7 +862,7 @@ Answer: 28
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 28. $V = \frac{1}{3}s^2 h$, so $196 = \frac{1}{3}s^2(12) = 4s^2$. Then $s^2 = 49$ and $s = 7$ inches. The base is a square, so its perimeter is $4 \cdot 7 = 28$ inches.
 
 
 57.
@@ -738,7 +872,7 @@ Answer: 742.5
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 742.5. Increasing each dimension by 50% multiplies each by 1.5, so the area is multiplied by $1.5^2 = 2.25$. The copy's area is $330 \cdot 2.25 = 742.5$ square inches.
 
 
 58.
@@ -752,7 +886,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Subtract the removed area: $67 - 30 = 37$ square inches.
 
 
 59.
@@ -762,7 +896,7 @@ Answer: 76
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 76. A square's perimeter is $4s$, and $4s = 4(76)$ means $s = 76$ units.
 
 
 60.
@@ -776,7 +910,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. When side lengths are multiplied by 10, area is multiplied by $10^2 = 100$. So the area of EFGH is $140 \cdot 100 = 14{,}000$ square units. Choice C multiplies the area by 10 instead of 100.
 
 
 61.
@@ -790,7 +924,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The base area is $6^2 = 36$, so the height is $\frac{2{,}880}{36} = 80$ units.
 
 
 62.
@@ -804,7 +938,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The radius is $\frac{22}{2} = 11$ cm. $V = \pi r^2 h = \pi(11)^2(6) = \pi(121)(6) = 726\pi$ cubic centimeters. Choice D uses the diameter as the radius.
 
 
 63.
@@ -818,7 +952,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The volume of a cube is $s^3 = 13^3 = 2{,}197$ cubic inches. Choice C is $13^2$, the area of one face.
 
 
 64.
@@ -849,7 +983,17 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct.
+
+The wall is the outer cylinder minus the hollow inner cylinder.
+
+The outside radius is $\frac{48}{2} = 24$ inches. The inside radius is $24 - \frac{3}{8} = 23.625$ inches.
+
+Volume of the wall $= \pi(24^2 - 23.625^2)(138)$.
+
+$24^2 - 23.625^2 = 576 - 558.140625 = 17.859375$.
+
+$\pi(17.859375)(138) = \pi(2{,}464.59375) \approx 7{,}743$ cubic inches.
 
 
 66.
@@ -863,7 +1007,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Area $=$ length $\cdot$ width $= 10 \cdot 8{,}000 = 80{,}000$ square centimeters.
 
 
 67.
@@ -878,7 +1022,19 @@ Answer: 320
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 320.
+
+Find the scale factor. Volumes of similar solids scale by the cube of the length ratio: $\frac{864\pi}{32\pi} = 27 = 3^3$, so every length of B is 3 times the matching length of A.
+
+Find the height of A from its volume: $\pi(2)^2 h = 32\pi$, so $4h = 32$ and $h = 8$.
+
+Surface area of A: $2\pi(2)^2 + 2\pi(2)(8) = 8\pi + 32\pi = 40\pi$, so $k = 40$.
+
+Surface areas scale by $3^2 = 9$: $n = 9 \cdot 40 = 360$.
+
+So $n - k = 360 - 40 = 320$.
+
+A common trap is multiplying the surface area by 27 (the volume ratio) instead of 9.
 
 
 68.
@@ -893,7 +1049,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The area of a triangle is $\frac{1}{2}(\text{base})(\text{height})$. Matching this with $h(x) = \frac{1}{2}(x)(89)$, the base is $x$ and the height is 89 inches.
 
 
 69.
@@ -913,7 +1069,17 @@ Answer: 22
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 22.
+
+The region is made of 88 lots of area $A$, so its total area is $88A$.
+
+Let the width be $w$. The length is $5.5w$, so the area is $w \cdot 5.5w = 5.5w^2$.
+
+Set them equal: $5.5w^2 = 88A$, so $w^2 = \frac{88A}{5.5} = 16A$ and $w = 4\sqrt{A}$.
+
+The length is $5.5 \cdot 4\sqrt{A} = 22\sqrt{A}$, so $x = 22$.
+
+Watch out: the question asks for the length, not the width (4).
 
 
 71.
@@ -927,7 +1093,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The volume is $2.0 \cdot 19.0 \cdot 25.0 = 950$ cubic centimeters. Convert: $950 \cdot 0.034 = 32.3$ fluid ounces, which is closest to 32.
 
 
 72.
@@ -941,7 +1107,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Width $= \frac{\text{area}}{\text{length}} = \frac{48}{12} = 4$ meters.
 
 
 73.
@@ -955,7 +1121,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Rectangle X has area $24 \cdot 12.5 = 300$, so triangle Y has area $\frac{300}{3} = 100$. Then $\frac{1}{2}(50)h = 100$, so $25h = 100$ and $h = 4$ mm.
 
 
 74.
@@ -969,7 +1135,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $V = \frac{1}{3}s^2 h$, so $128 = \frac{1}{3}s^2(6) = 2s^2$. Then $s^2 = 64$ and $s = 8$ units. Choice C, $\frac{64}{3}$, is the value of $s^2$ found by leaving out the $\frac{1}{3}$.
 
 
 75.
@@ -993,7 +1159,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Cube B has edge $\sqrt[3]{125} = 5$ and cube A has edge $\sqrt[3]{3{,}375} = 15$. So $k = \frac{15}{5} = 3$. Choice A is the ratio of the volumes, $\frac{3{,}375}{125} = 27$.
 
 
 77.
@@ -1007,7 +1173,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The perimeter is the sum of all four sides, so the fourth side is $36 - 21 = 15$ inches.
 
 
 78.
@@ -1017,7 +1183,7 @@ Answer: 2401
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2401. The ratio of areas of similar figures is the square of the side ratio: $\frac{25^2}{49^2} = \frac{625}{2{,}401}$. So $r = 2{,}401$.
 
 
 79.
@@ -1031,7 +1197,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Shortest side $= \frac{\text{area}}{\text{longest side}} = \frac{70}{14} = 5$ inches.
 
 
 80.
@@ -1049,7 +1215,19 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct.
+
+The path adds $x$ feet on each side, so the outer rectangle is $(21 + 2x)$ by $(11 + 2x)$.
+
+Path area $=$ outer area $-$ pool area: $(21 + 2x)(11 + 2x) - 21 \cdot 11 = 144$.
+
+Expand: $231 + 64x + 4x^2 - 231 = 144$, so $4x^2 + 64x - 144 = 0$, or $x^2 + 16x - 36 = 0$.
+
+Factor: $(x + 18)(x - 2) = 0$, so $x = 2$ (a width must be positive).
+
+Check: $25 \cdot 15 - 231 = 375 - 231 = 144$.
+
+Choice C comes from the rejected root $x = -18$; a common error is adding only $x$ (not $2x$) to each dimension.
 
 
 81.
@@ -1059,7 +1237,15 @@ Answer: 1800
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1800.
+
+Surface areas of similar solids scale by the square of the length ratio: $\frac{1{,}250}{50} = 25 = 5^2$, so every length of Y is 5 times the matching length of X.
+
+Volumes scale by $5^3 = 125$.
+
+Volume of Y $= 14.4 \cdot 125 = 1{,}800$ cubic centimeters.
+
+A common trap is multiplying the volume by 25, the surface-area ratio, instead of 125.
 
 
 82.
@@ -1077,7 +1263,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the rectangle has two sides of length $\ell$ and two sides of length $w$. The perimeter is the sum of all four: $\ell + \ell + w + w = 2\ell + 2w$, so $106 = 2\ell + 2w$. Choice C adds only one length and one width.
 
 
 83.
@@ -1091,7 +1277,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Area $= \frac{1}{2}bh = \frac{1}{2}(48)(96) = 2{,}304$ square centimeters. Choice C forgets the $\frac{1}{2}$.
 
 
 84.
@@ -1101,7 +1287,7 @@ Answer: 14
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14. $V = \pi r^2 h$, so $3{,}136\pi = \pi r^2(16)$. Then $r^2 = \frac{3{,}136}{16} = 196$ and $r = 14$ inches.
 
 
 85.
@@ -1115,7 +1301,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Square X has area $9^2 = 81$. The total is $81 + 32 = 113$ square centimeters. Choice D is the square alone.
 
 
 86.
@@ -1135,7 +1321,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The ratio of the areas is $\frac{2{,}520}{630} = 4$. For similar figures the area ratio is the square of the length ratio, so the length ratio is $\sqrt{4} = 2$. Perimeter is a length, so $n = 2 \cdot 210 = 420$.
 
 
 87.
@@ -1153,7 +1339,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the base $AC$ is 10 cm and $h$ is the height to that base. So $\frac{1}{2}(10)h = 150$, which gives $5h = 150$ and $h = 30$.
 
 
 88.
@@ -1167,7 +1353,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Use $V = \pi r^2 h$ with $h = 3r$: $\pi r^2(3r) = 3\pi r^3 = 31{,}944\pi$. Divide by $3\pi$: $r^3 = 10{,}648$, so $r = \sqrt[3]{10{,}648} = 22$ (check: $22^3 = 10{,}648$).
 
 
 89.
@@ -1181,7 +1367,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Area $=$ length $\cdot$ width, so width $= \frac{320}{10} = 32$ centimeters.
 
 
 90.
@@ -1199,7 +1385,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the rectangle's sides are 9 cm and 60 cm, so its area is $9 \cdot 60 = 540$ square centimeters.
 
 
 91.
@@ -1217,7 +1403,15 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The base is a right triangle with legs 14 and 14, so $S = \frac{1}{2}(14)(14) = 98$ square inches.
+
+Volume: $\frac{1}{3}Sh = \frac{1}{3}(98)(15) = 490$ cubic inches.
+
+Convert to quarts: $\frac{490}{57.75} \approx 8.485$ quarts.
+
+Each pint is 0.5 quart, so pints $= \frac{8.485}{0.5} \approx 16.97$.
+
+Choice C is the volume in cubic inches, not pints; choice A comes from doing both unit conversions backward ($490 \cdot 57.75 \div 2$).
 
 
 92.
@@ -1231,7 +1425,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Area $=$ length $\cdot$ width $= 9 \cdot 6 = 54$ square inches.
 
 
 93.
@@ -1245,7 +1439,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The length is $x$, and it is 10 more than the width, so the width is $x - 10$. Volume $=$ length $\cdot$ width $\cdot$ height $= x(x - 10)(24)$, so $V(x) = 24x(x - 10)$.
 
 
 94.
@@ -1274,7 +1468,7 @@ Answer: 275
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 275. The ratio of the areas is $\frac{11{,}000}{440} = 25$. For similar figures the length ratio is the square root of the area ratio: $\sqrt{25} = 5$. So $EF = 5 \cdot 55 = 275$ inches.
 
 
 96.
@@ -1288,7 +1482,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Circumference $2\pi r = 310$, so $r = \frac{155}{\pi}$. The lateral area is circumference $\cdot$ height $= 31(310)$. Each of the two circular bases has area $\pi r^2 = \pi\left(\frac{155}{\pi}\right)^2$. Total surface area $= 31(310) + 2\pi\left(\frac{155}{\pi}\right)^2$. Choice C counts only one base; choice B is the volume.
 
 
 97.
@@ -1302,7 +1496,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Area $=$ length $\cdot$ width $= 100 \cdot 400 = 40{,}000$ square centimeters.
 
 
 98.
@@ -1316,7 +1510,7 @@ Answer: 18
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. In the figure, the legs of the right triangle are 9 cm and 4 cm, so the area is $\frac{1}{2}(9)(4) = 18$.
 
 
 99.
@@ -1330,7 +1524,7 @@ Answer: 12
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. In the figure, the legs of the right triangle are 4 cm and 6 cm, so the area is $\frac{1}{2}(4)(6) = 12$.
 
 
 100.
@@ -1344,7 +1538,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Volume $= s^2 \cdot 9 = 1{,}521$, so $s^2 = \frac{1{,}521}{9} = 169$ and $s = 13$. Choice D is the base area, not the edge length.
 
 
 101.
@@ -1358,7 +1552,17 @@ Answer: 22
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 22.
+
+Base area: $\pi r^2 = 81\pi$, so $r = 9$.
+
+Lateral area: $rL\pi = 214\pi$, so $9L = 214$ and $L = \frac{214}{9}$. This is the slant height $VP$.
+
+The height $VO$, the radius $OP$ and the slant height $VP$ form a right triangle, so $h^2 = L^2 - r^2 = \left(\frac{214}{9}\right)^2 - 81 = \frac{45{,}796}{81} - \frac{6{,}561}{81} = \frac{39{,}235}{81} \approx 484.38$.
+
+So $h \approx \sqrt{484.38} \approx 22.01$, which is 22 to the nearest meter.
+
+Common trap: $L \approx 23.78$ is the slant height, not the height.
 
 
 102.
@@ -1368,7 +1572,7 @@ Answer: 255
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 255. The length is $8(5) + 11 = 51$ cm, so the area is $51 \cdot 5 = 255$ square centimeters.
 
 
 103.
@@ -1382,7 +1586,15 @@ Answer: 9.96
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9.96.
+
+For similar solids, the volume ratio is the cube of the length ratio $k$: $k^3 = \frac{1.52}{5.13} = \frac{8}{27}$ (since $5.13 \cdot 8 = 41.04 = 1.52 \cdot 27$).
+
+So $k = \sqrt[3]{\frac{8}{27}} = \frac{2}{3}$.
+
+The surface area ratio is $k^2 = \frac{4}{9}$, so the surface area of B is $22.41 \cdot \frac{4}{9} = 2.49 \cdot 4 = 9.96$.
+
+Common trap: multiplying 22.41 by the volume ratio $\frac{8}{27}$ gives about 6.64, which is wrong.
 
 
 104.
@@ -1398,7 +1610,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the graph, the points are $(3, 5)$, $(7, 7)$ and $(12, -5)$. Enclose them in a box from $x = 3$ to $x = 12$ and $y = -5$ to $y = 7$: area $9 \cdot 12 = 108$.
+
+Subtract the three right triangles outside the triangle: $\frac{1}{2}(4)(2) = 4$, $\frac{1}{2}(5)(12) = 30$ and $\frac{1}{2}(9)(10) = 45$. Area $= 108 - (4 + 30 + 45) = 29$. Choice B forgets the $\frac{1}{2}$; choice C is the whole box.
 
 
 105.
@@ -1412,7 +1626,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The area of a square is side $\cdot$ side $= 68 \cdot 68$ square inches.
 
 
 106.
@@ -1422,7 +1636,7 @@ Answer: 4
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Volume $= s^2 \cdot 10 = 160$, so $s^2 = 16$ and $s = 4$.
 
 
 107.
@@ -1436,7 +1650,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Volume $= \frac{1}{3}(\text{base area})(\text{height}) = \frac{1}{3}(3^2)(12) = \frac{1}{3}(9)(12) = 36$. Choice D forgets the $\frac{1}{3}$.
 
 
 108.
@@ -1454,7 +1668,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sphere touches both bases, so the cylinder's height equals the sphere's diameter: $h = 2(22) = 44$. Surface area $= 2\pi r^2 + 2\pi rh = 2\pi(484) + 2\pi(22)(44) = 968\pi + 1{,}936\pi = 2{,}904\pi$. Choice A is only the lateral area.
 
 
 109.
@@ -1464,7 +1678,7 @@ Answer: 11
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. When lengths are multiplied by $\frac{1}{20}$, area is multiplied by $\left(\frac{1}{20}\right)^2 = \frac{1}{400}$. So the model's area is $\frac{4{,}400}{400} = 11$ square feet.
 
 
 110.
@@ -1478,7 +1692,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The area of a square is side $\cdot$ side, and the side is $8.89w$, so $A = (8.89w)(8.89w)$. Choice B is the perimeter.
 
 
 111.
@@ -1492,7 +1706,15 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Let $d$ be the diameter of A. Its height is also $d$ and its radius is $\frac{d}{2}$.
+
+Surface area of A: $2\pi\left(\frac{d}{2}\right)^2 + \pi d \cdot d = \frac{\pi d^2}{2} + \pi d^2 = \frac{3\pi d^2}{2} = 600\pi$, so $d^2 = 400$ and $d = 20$.
+
+The ratio of A to B is 2 to 3, so B has diameter $20 \cdot \frac{3}{2} = 30$, radius 15, and (by similarity) height 30.
+
+Volume of B: $\pi(15)^2(30) = \pi(225)(30) = 6{,}750\pi$.
+
+Choice C is the volume of cylinder A, not B.
 
 
 112.
@@ -1502,7 +1724,7 @@ Answer: 4700
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4700. Volume $=$ base area $\cdot$ height $= 10^2 \cdot 47 = 100 \cdot 47 = 4{,}700$ cubic inches.
 
 
 113.
@@ -1516,7 +1738,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Area $= \frac{1}{2}(4)(17) = 34$ square inches. Choice D forgets the $\frac{1}{2}$.
 
 
 114.
@@ -1527,7 +1749,7 @@ Answer: 71/3
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 71/3. The volume is $\frac{1}{3}(71)(\text{height})$. If the height increases by 1, the volume increases by $\frac{1}{3}(71)(1) = \frac{71}{3}$ cubic units.
 
 
 ## Math
@@ -1542,7 +1764,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Area $=$ length $\cdot$ width $= 82 \cdot 41 = 3{,}362$ square inches.
 
 
 2.
@@ -1552,7 +1774,7 @@ Answer: 47/3
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 47/3. The volume is $\frac{1}{3}(47)(\text{height})$, where the height is $2x$. If the height increases by 1, the volume increases by $\frac{1}{3}(47)(1) = \frac{47}{3}$ cubic units.
 
 
 3.
@@ -1566,7 +1788,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The square's area is $4^2 = 16$, so the total area is $30 + 16 = 46$ square centimeters.
 
 
 4.
@@ -1576,7 +1798,7 @@ Answer: 20
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. Perimeter $= 2(7 + 3) = 2 \cdot 10 = 20$ centimeters.
 
 
 5.
@@ -1590,7 +1812,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Surface area scales with the square of the edge length. If the edge is 178 times as long, the surface area is $178^2 = 31{,}684$ times as large. Choice A uses the length ratio; choice D multiplies 31,684 by 6.
 
 
 6.
@@ -1604,7 +1826,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A rectangular prism with base 19 by 6 and height $x$ has surface area $2(19)x + 2(6)x + 2(19)(6)$. The terms $2(19)x$ and $2(6)x$ are the four side faces, and $2(19)(6)$ is the top and bottom. So $(19)(6)$ is the area of the base.
 
 
 `});

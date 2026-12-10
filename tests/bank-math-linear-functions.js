@@ -17,7 +17,7 @@ Answer: 1/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/3. Slope $= \frac{3 - 2}{3 - 0} = \frac{1}{3}$.
 
 
 2.
@@ -31,7 +31,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 0$: $2y = 96$, so $y = 48$. The $y$-intercept is $(0, 48)$.
 
 
 3.
@@ -47,7 +47,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, line $n$ passes through $(-1, 0)$ and $(0, 5)$, so its slope is $\frac{5 - 0}{0 - (-1)} = 5$. A perpendicular line has the negative reciprocal slope, $-\frac{1}{5}$. Choice C is the slope of line $n$ itself.
 
 
 4.
@@ -61,7 +61,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For $h$ hours, the charge is \$408 for the first hour plus \$204 for each of the other $h - 1$ hours: $C(h) = 408 + 204(h - 1) = 204h + 204$.
 
 
 5.
@@ -77,7 +77,7 @@ Answer: 19/4
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 19/4. When $x$ increases by 4, $y$ increases by 19, so the slope is $\frac{19}{4}$.
 
 
 6.
@@ -93,7 +93,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the line crosses the $y$-axis at $y = -6$, so the $y$-intercept is $(0, -6)$.
 
 
 7.
@@ -107,7 +107,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 35$: $y = 0.67\cdot 35 + 2.6 = 23.45 + 2.6 = 26.05$, which is closest to 26.
 
 
 8.
@@ -117,7 +117,7 @@ Answer: 45/8
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 45/8. Slope $= \frac{0 - 5}{9 - 1} = -\frac{5}{8}$. Going from $x = 1$ to $x = 0$ (left 1 unit) raises $y$ by $\frac{5}{8}$: $b = 5 + \frac{5}{8} = \frac{45}{8}$.
 
 
 9.
@@ -131,7 +131,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At $x = 0$ (when the height was first measured), $f(0) = 3$, so the estimated height was 3 feet. The 7 is the yearly growth, not the 3.
 
 
 10.
@@ -145,7 +145,15 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. First find $c$ using $p$.
+
+Since $p$ has slope 6 and $p(5) = 34$: $p(c) = 34 + 6(c - 5)$. Set this equal to $-2$: $6(c - 5) = -36$, so $c - 5 = -6$ and $c = -1$.
+
+So $t$ passes through $(-1, -4)$ and $(6, 52)$.
+
+Slope of $t = \frac{52 - (-4)}{6 - (-1)} = \frac{56}{7} = 8$.
+
+Choice C is the slope of $p$, not $t$.
 
 
 11.
@@ -159,7 +167,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Expand: $y = \frac{27}{4}x + 3 + 7x$. The slope is $\frac{27}{4} + 7 = \frac{27}{4} + \frac{28}{4} = \frac{55}{4}$. Choice A forgets the $7x$ term.
 
 
 12.
@@ -169,7 +177,7 @@ Answer: −10
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -10. Line $k$ is $y = 6x + 60$. Set $y = 0$: $6x = -60$, so $x = -10$.
 
 
 13.
@@ -183,7 +191,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For $d$ days, the cost is \$44 for the first day plus \$22 for each of the other $d - 1$ days: $C(d) = 44 + 22(d - 1) = 22d + 22$.
 
 
 14.
@@ -197,7 +205,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope $-6$ and $y$-intercept 12 give $y = -6x + 12$.
 
 
 15.
@@ -211,7 +219,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. For $x$ days, the cost is \$330 for the first day plus \$165 for each of the other $x - 1$ days: $y = 330 + 165(x - 1) = 165x + 165$.
 
 
 16.
@@ -221,7 +229,7 @@ Answer: 28
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 28. The $y$-intercept is $f(0) = -12\cdot 0 + 28 = 28$.
 
 
 17.
@@ -235,7 +243,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Write $h(x) = -2x + b$. Since $h(7) = 3$: $-14 + b = 3$, so $b = 17$ and $h(x) = -2x + 17$.
 
 
 18.
@@ -245,7 +253,9 @@ Answer: 248
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 248. From 1994 to 2014 (20 years) the population rises $217 - 60 = 157$ thousand, so the rate is $\frac{157}{20} = 7.85$ thousand per year.
+
+From 2014 to 2018 is 4 years: $x = 217 + 4\cdot 7.85 = 217 + 31.4 = 248.4$, which rounds to 248.
 
 
 19.
@@ -259,7 +269,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope $\frac{1}{7}$ and $y$-intercept 60 give $y = \frac{1}{7}x + 60$.
 
 
 20.
@@ -273,7 +283,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Driving $d$ miles uses $\frac{d}{22}$ gallons, so the gas left is $8 - \frac{d}{22}$. Choice A subtracts in the wrong order; choices B and D ignore the 22 miles per gallon.
 
 
 21.
@@ -287,7 +297,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The $x$-intercept is where $y = 0$ (no running): $0 = 360 - x - 170$, so $x = 190$. Kenny bikes for 190 minutes in a week when he doesn't run.
 
 
 22.
@@ -301,7 +311,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Solve for $y$: $-9y = -4x + 5$, so $y = \frac{4}{9}x - \frac{5}{9}$. Line $r$ has slope $\frac{4}{9}$, and a parallel line has the same slope.
 
 
 23.
@@ -316,7 +326,9 @@ Answer: 76/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 76/3. Slope $= \frac{48 - (-28)}{6 - (-13)} = \frac{76}{19} = 4$.
+
+Using $(6, 48)$: $a = 48 + 4\left(\frac{1}{3} - 6\right) = 48 + \frac{4}{3} - 24 = 24 + \frac{4}{3} = \frac{76}{3}$.
 
 
 24.
@@ -336,7 +348,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope $= \frac{216 - 111}{6 - 3} = \frac{105}{3} = 35$. Then $p = 35c + k$ with $111 = 105 + k$, so $k = 6$ and $p = 35c + 6$ (check: $35\cdot 10 + 6 = 356$).
+
+Rearrange: $35c - p = -6$. Choice B has the wrong sign on 6; choices C and D swap $c$ and $p$.
 
 
 25.
@@ -350,7 +364,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The cat eats 31 calories for each of its $x$ pounds, which is $31x$, plus 14 more: $c = 31x + 14$. Choice A swaps the two numbers.
 
 
 26.
@@ -362,7 +376,7 @@ Answer: 14
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14. In the figure, the line crosses the $y$-axis at $(0, 3)$. Substitute: $6\cdot 0 + B\cdot 3 = 42$, so $B = 14$. (Check with $(7, 0)$: $6\cdot 7 = 42$.)
 
 
 27.
@@ -372,7 +386,7 @@ Answer: 24
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24. Line $\ell$ is parallel to $y = 6x + 3$, so its slope is 6, and it passes through the origin: $y = 6x$. Then $d = 6\cdot 4 = 24$.
 
 
 28.
@@ -386,7 +400,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each rental lowers $f(m) = 32 - 4m$ by 4, so \$4 is withdrawn per rental. Choice C is the starting amount; choices A and D depend on $m$.
 
 
 29.
@@ -402,7 +416,9 @@ Answer: 4/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4/3. Slope $= \frac{0 - (-5)}{-8 - (-38)} = \frac{5}{30} = \frac{1}{6}$.
+
+Going from $x = -8$ to $x = 0$ (right 8 units) raises $g$ by $8\cdot\frac{1}{6} = \frac{4}{3}$, so $g(0) = 0 + \frac{4}{3} = \frac{4}{3}$.
 
 
 30.
@@ -416,7 +432,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Write $f(x) = \frac{2}{3}x + b$. Substitute $(15, 14)$: $\frac{2}{3}\cdot 15 + b = 14$, so $10 + b = 14$ and $b = 4$.
 
 
 31.
@@ -430,7 +446,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $f(7) = 5\cdot 7 + b = 35 + b = 35$, so $b = 0$.
 
 
 32.
@@ -442,7 +458,9 @@ Answer: 830
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 830. In the figure, the line crosses the $x$-axis at $(160, 0)$: 160 M-type stars and no K-type stars.
+
+Then the 160 M-type stars make up the whole mass, so each has mass $\frac{132{,}778}{160} \approx 829.9$, which is closest to 830 quettagrams.
 
 
 33.
@@ -456,7 +474,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. When $d = 0$ (the diver has not yet descended any additional meters), $P_{2} = 10\cdot 0 + 311 = 311$. So 311 is the pressure at the depth where the diver began to descend the $d$ additional meters. Choice B describes 10, not 311.
 
 
 34.
@@ -472,7 +490,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the line passes through $(0, 12)$ and $(10, 2)$. Slope $= \frac{2 - 12}{10 - 0} = -1$, so $y = -x + 12$.
 
 
 35.
@@ -486,7 +504,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The 2 extra hours (from 2 to 4) cost $240 - 160 = 80$ dollars, so the hourly fee is $\frac{80}{2} = 40$ dollars.
+
+For $x$ hours: $f(x) = 160 + 40(x - 2) = 40x + 80$. Choice B forgets that the first 2 hours are already in the \$160.
 
 
 36.
@@ -500,7 +520,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $T(5) = 21$ means that when $x = 5$ (5 hours after 10 a.m.), the estimated temperature is 21°F.
 
 
 37.
@@ -510,7 +530,7 @@ Answer: −15
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -15. Write $y = \frac{5}{3}x + b$. Substitute $(9, 0)$: $0 = \frac{5}{3}\cdot 9 + b = 15 + b$, so $b = -15$.
 
 
 38.
@@ -522,7 +542,7 @@ Answer: 10
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. The initial deposit is the balance at $x = 0$. In the figure, the line starts at $(0, 10)$, so the initial deposit is \$10.
 
 
 39.
@@ -538,7 +558,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, line $j$ passes through $(0, -7)$ and $(2, -4)$, so its slope is $\frac{-4 - (-7)}{2 - 0} = \frac{3}{2}$.
+
+Line $k$ has the same slope and $y$-intercept 5: $y = \frac{3}{2}x + 5$. Choice A uses the reciprocal of the slope.
 
 
 40.
@@ -552,7 +574,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope 0 means a horizontal line, so $f(x)$ is constant. It passes through $(0, 25)$, so $f(x) = 25$.
 
 
 41.
@@ -573,7 +595,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Slope $= \frac{70 - 94}{-6 - (-12)} = \frac{-24}{6} = -4$. Then $y = -4x + b$, and $(6, 22)$ gives $22 = -24 + b$, so $b = 46$.
+
+So $y = -4x + 46$, or $4x + y = 46$. Multiply by 6: $24x + 6y = 276$. (Check $(12, -2)$: $288 - 12 = 276$.)
 
 
 42.
@@ -583,7 +607,7 @@ Answer: −5/9
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -5/9. The point $(a, 0)$ is on the line, so $0 = a + \frac{5}{9}$ and $a = -\frac{5}{9}$.
 
 
 43.
@@ -598,7 +622,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. At $x = 0$ (the moment the train crosses the city border), $f(0) = 8$, so the train is 8 km from the station. It traveled 8 km between the station and the border. Choices B and C confuse 8 with a speed; 50 is the speed.
 
 
 44.
@@ -608,7 +632,7 @@ Answer: 24
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24. Set $g(x) = 0$: $\frac{3}{4}x = 18$, so $x = 18\cdot\frac{4}{3} = 24$.
 
 
 45.
@@ -624,7 +648,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the point $(33, 0)$, $x = 33$ is Player 1's points and $y = 0$ is Player 2's points.
 
 
 46.
@@ -634,7 +658,9 @@ Answer: 1/2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. Line $j$: $5y = -4x + 55$, so its slope is $-\frac{4}{5}$. Line $k$ has slope $-\frac{24}{r}$, so $-\frac{24}{r} = -\frac{4}{5}$ and $r = 30$.
+
+Line $k$ is $24x + 30y = 15$. Set $x = 0$: $30y = 15$, so $b = \frac{1}{2}$.
 
 
 47.
@@ -648,7 +674,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope $-54$ and $y$-intercept 0 give $f(x) = -54x$.
 
 
 48.
@@ -658,7 +684,7 @@ Answer: 7
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. Line $k$ is $y = 5x - 35$. Set $y = 0$: $5x = 35$, so $x = 7$.
 
 
 49.
@@ -672,7 +698,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first 25 people cost $28\cdot 25 = 700$ dollars, and the other $n - 25$ people cost \$17 each.
+
+$f(n) = 700 + 17(n - 25) = 17n + 700 - 425 = 17n + 275$. Choice C forgets to subtract the 25 people already counted.
 
 
 50.
@@ -686,7 +714,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $w = 10$: $d = 29\cdot 10 + 100 = 390$.
 
 
 51.
@@ -700,7 +728,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $y$ is the number of visits and each visit earns 6 points, so $6y$ is the total points from visits. Choice B describes $y$, not $6y$.
 
 
 52.
@@ -720,7 +748,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From $x = -2$ to $x = 0$, $y$ goes from $n + 71$ to $n$. Slope $= \frac{n - (n + 71)}{0 - (-2)} = \frac{-71}{2} = -\frac{71}{2}$.
 
 
 53.
@@ -732,7 +760,9 @@ Answer: 44/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 44/3. In the figure, line $r$ passes through $(0, -4)$ and $(-4, -7)$, so its slope is $\frac{-4 - (-7)}{0 - (-4)} = \frac{3}{4}$.
+
+Line $t$ is perpendicular, so its slope is $-\frac{4}{3}$. Write $y = -\frac{4}{3}x + b$ and substitute $(5, 8)$: $8 = -\frac{20}{3} + b$, so $b = 8 + \frac{20}{3} = \frac{44}{3}$.
 
 
 54.
@@ -746,7 +776,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The $y$-intercept is $f(0) = 60$: before making any candles, Sarah had about 60 ounces of wax. Choice A describes the slope.
 
 
 55.
@@ -777,7 +807,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute each $x$ into $7x - 5y = -70$. For $x = 0$: $-5y = -70$, $y = 14$. For $x = 5$: $35 - 5y = -70$, $y = 21$. For $x = 10$: $70 - 5y = -70$, $y = 28$. Only table A has these pairs.
 
 
 56.
@@ -791,7 +821,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $f(x) = 3x + 17$. The $x$-intercept is where $f(x) = 0$: $3x = -17$, so $x = -\frac{17}{3}$. Choice B describes the $y$-intercept and choice C the slope.
 
 
 57.
@@ -805,7 +835,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. For $x$ days, the cost is \$230 for the first day plus \$115 for each of the other $x - 1$ days: $y = 230 + 115(x - 1) = 115x + 115$.
 
 
 58.
@@ -816,7 +846,7 @@ Answer: 60
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 60. The term $2x$ is the time spent watering $x$ plants, so the constant 60 is the time to mow the grass (the time when $x = 0$).
 
 
 59.
@@ -830,7 +860,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. For $n$ people, the charge is \$9 for the first person plus \$6 for each of the other $n - 1$ people: $g(n) = 9 + 6(n - 1) = 6n + 3$.
 
 
 60.
@@ -844,7 +874,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Slope $= \frac{-3 - 2}{1 - 0} = -5$, and the $y$-intercept is 2, so $y = -5x + 2$.
 
 
 61.
@@ -858,7 +888,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The height changes by $-0.16$ cm for each day, so 0.16 is the estimated change (decrease) in height per day. Choice A describes 36.
 
 
 62.
@@ -869,7 +899,7 @@ Answer: 150
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 150. $f(12) = 12\cdot 12 + 6 = 144 + 6 = 150$.
 
 
 63.
@@ -884,7 +914,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $p(8) = 106$ means that when $x = 8$ days, $p(x) = 106$ sheets remain. (Check: $146 - 5\cdot 8 = 106$.)
 
 
 64.
@@ -898,7 +928,15 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. First find $c$ using $p$.
+
+Since $p$ has slope 8 and $p(3) = 26$: $p(c) = 26 + 8(c - 3)$. Set this equal to $-6$: $8(c - 3) = -32$, so $c - 3 = -4$ and $c = -1$.
+
+So $t$ passes through $(-1, -7)$ and $(4, 38)$.
+
+Slope of $t = \frac{38 - (-7)}{4 - (-1)} = \frac{45}{5} = 9$.
+
+Choice C is the slope of $p$, not $t$.
 
 
 65.
@@ -908,7 +946,7 @@ Answer: 1896
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1896. Use $f(1{,}896) = 228$: $\frac{1}{7}(1{,}896 - a) + 228 = 228$, so $1{,}896 - a = 0$ and $a = 1{,}896$. (Check: slope $= \frac{600 - 228}{4{,}500 - 1{,}896} = \frac{372}{2{,}604} = \frac{1}{7}$.)
 
 
 66.
@@ -922,7 +960,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Write $y = 4x + b$ and substitute $(\frac{4}{3}, 0)$: $0 = \frac{16}{3} + b$, so $b = -\frac{16}{3}$. The $y$-intercept is $(0, -\frac{16}{3})$; choice B puts it on the wrong axis.
 
 
 67.
@@ -938,7 +976,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the line crosses the $y$-axis at $(0, 2)$. Substitute: $4\cdot 0 + B\cdot 2 = 36$, so $B = 18$. (Check with $(9, 0)$: $4\cdot 9 = 36$.)
 
 
 68.
@@ -952,7 +990,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each cut removes 36 cm$^2$, so $x$ cuts remove $36x$: $f(x) = 1{,}296 - 36x$.
 
 
 69.
@@ -963,7 +1001,7 @@ Answer: 21
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 21. $h(0) = 0 + b = b$, so $b = 21$.
 
 
 70.
@@ -977,7 +1015,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At $x = 0$ (start of the experiment), $y = 500$, so 500 is the rover's distance from its target at the start. Choice B describes 145.
 
 
 71.
@@ -993,7 +1031,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the line passes through $(0, -4)$ and $(5, -6)$. Slope $= \frac{-6 - (-4)}{5 - 0} = -\frac{2}{5}$, so $f(x) = -\frac{2}{5}x - 4$.
 
 
 72.
@@ -1009,7 +1047,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the line crosses the $y$-axis at $(0, 2)$. Substitute: $4\cdot 0 + B\cdot 2 = 12$, so $B = 6$. (Check with $(3, 0)$: $4\cdot 3 = 12$.)
 
 
 73.
@@ -1023,7 +1061,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each cut removes 4 cm$^2$, so $x$ cuts remove $4x$: $f(x) = 36 - 4x$.
 
 
 74.
@@ -1039,7 +1077,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the line passes through $(0, -1)$ and $(8, -6)$. Slope $= \frac{-6 - (-1)}{8 - 0} = -\frac{5}{8}$, so $f(x) = -\frac{5}{8}x - 1$.
 
 
 75.
@@ -1051,7 +1089,7 @@ Answer: 6/5
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6/5. In the figure, line $k$ passes through $(-6, 0)$ and $(0, -5)$, so its slope is $\frac{-5 - 0}{0 - (-6)} = -\frac{5}{6}$. A perpendicular line has the negative reciprocal slope, $\frac{6}{5}$.
 
 
 76.
@@ -1065,7 +1103,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope $-8$ and $y$-intercept 60 give $y = -8x + 60$.
 
 
 77.
@@ -1079,7 +1117,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Line $j$ has the same slope as line $k$, 3, and $y$-intercept 1: $y = 3x + 1$.
 
 
 78.
@@ -1094,7 +1132,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The volume drops by 3 mL for each second, so 3 mL drains per second. Choice D is the starting volume.
 
 
 79.
@@ -1106,7 +1144,7 @@ Answer: 4/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4/3. In the figure, line $k$ passes through $(-4, 0)$ and $(0, -3)$, so its slope is $\frac{-3 - 0}{0 - (-4)} = -\frac{3}{4}$. A perpendicular line has the negative reciprocal slope, $\frac{4}{3}$.
 
 
 80.
@@ -1117,7 +1155,7 @@ Answer: −49
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -49. $f\left(\frac{2}{5}\right) = -10\cdot\frac{2}{5} + b = -4 + b = -53$, so $b = -49$.
 
 
 81.
@@ -1133,7 +1171,7 @@ Answer: 15
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. The $y$-intercept is the $y$-value when $x = 0$, which the table gives as 15.
 
 
 82.
@@ -1149,7 +1187,15 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Read the graph of $y = f(x) + 13$ first.
+
+In the figure, the line passes through $(0, 3)$ and $(3, 0)$, so its slope is $\frac{0 - 3}{3 - 0} = -1$: $f(x) + 13 = -x + 3$.
+
+Subtract 13: $f(x) = -x - 10$.
+
+So $f$ has a negative slope and a negative $y$-intercept. With $c$ and $d$ positive, $f(x) = -d - cx$ has slope $-c < 0$ and $y$-intercept $-d < 0$ (for example, $c = 1$, $d = 10$).
+
+Choice B has a positive $y$-intercept, which is true of the graph shown but not of $f$; forgetting to subtract 13 leads there.
 
 
 83.
@@ -1163,7 +1209,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A wall of $3x$ feet with nails every $\frac{3}{8}$ foot has $3x \div \frac{3}{8} = 3x\cdot\frac{8}{3} = 8x$ gaps. There is one more nail than gaps (a nail at both ends), so $y = 8x + 1$. Choice C forgets the first nail.
 
 
 84.
@@ -1177,7 +1223,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope 7 and $y$-intercept $-5$ give $y = 7x - 5$.
 
 
 85.
@@ -1193,7 +1239,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the line crosses the $x$-axis at about $(156, 0)$: 156 M-type stars and no K-type stars.
+
+Then the M-type stars make up the whole mass, so each has mass about $\frac{129{,}492}{156} \approx 830$ quettagrams.
 
 
 86.
@@ -1207,7 +1255,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. For $x$ hours, the labor costs \$112 for the first hour plus \$40 for each of the other $x - 1$ hours, and parts cost $z$ dollars.
+
+$y = 112 + 40(x - 1) + z = 40x + z + 72$.
 
 
 87.
@@ -1217,7 +1267,7 @@ Answer: −9
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -9. Substitute $x = 0$: $2y = -18$, so $y = -9$.
 
 
 88.
@@ -1231,7 +1281,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Slope $-2$ and $y$-intercept $-19$ give $f(x) = -2x - 19$.
 
 
 89.
@@ -1249,7 +1299,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the graph of $y = f(x) - 11$ passes through $(0, -2)$ and $(1, -6)$, so its slope is $-4$: $f(x) - 11 = -4x - 2$.
+
+Add 11: $f(x) = -4x + 9$. Choice D uses the wrong $y$-intercept.
 
 
 90.
@@ -1263,7 +1315,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In $h(x) = -16x + \frac{7}{6}$, the coefficient of $x$ is the slope, $-16$. Choice C is the $y$-intercept.
 
 
 91.
@@ -1277,7 +1329,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The slope is $\frac{580 - 230}{10 - 5} = \frac{350}{5} = 70$, so $f(x) = 70x + b$. Substitute $(5, 230)$: $70 \cdot 5 + b = 230$, so $b = 230 - 350 = -120$. Thus $f(x) = 70x - 120$. (Check: $70 \cdot 10 - 120 = 580$.)
 
 
 92.
@@ -1291,7 +1343,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A linear function is $f(x) = mx + b$, where $m$ is the slope and $b = f(0)$. Here $m = 69$ and $b = 3$, so $f(x) = 69x + 3$.
 
 
 93.
@@ -1303,7 +1355,7 @@ Answer: 35
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 35. The initial deposit is the balance at $x = 0$, which is the $y$-intercept. In the graph, the line meets the $y$-axis at $y = 35$, so the initial deposit is 35 dollars.
 
 
 94.
@@ -1317,7 +1369,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $y = mx + b$, $m$ is the slope and $b$ is the $y$-intercept. The point $(0, 19)$ is the $y$-intercept, so $b = 19$ and $m = -\frac{1}{4}$: $y = -\frac{1}{4}x + 19$.
 
 
 95.
@@ -1333,7 +1385,11 @@ Answer: 65/2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 65/2. The slope is $\frac{-\frac{171}{10} - \left(-\frac{183}{10}\right)}{4 - 2} = \frac{\frac{12}{10}}{2} = \frac{3}{5}$.
+
+Substitute $(2, -\frac{183}{10})$ into $y = \frac{3}{5}x + b$: $-\frac{183}{10} = \frac{6}{5} + b$, so $b = -\frac{195}{10} = -\frac{39}{2}$. (Check at $x = 7$: $\frac{21}{5} - \frac{39}{2} = -\frac{153}{10}$.)
+
+At the $x$-intercept, $y = 0$: $\frac{3}{5}x = \frac{39}{2}$, so $x = \frac{39}{2} \cdot \frac{5}{3} = \frac{65}{2}$.
 
 
 96.
@@ -1347,7 +1403,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Set $x = 0$: $22y = 132$, so $y = 6$ and the original $y$-intercept is $(0, 6)$. Shifting the graph down 4 units moves it to $(0, 6 - 4) = (0, 2)$.
 
 
 97.
@@ -1361,7 +1417,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In $t(x) = -3x + 74$, $-3$ is the slope: each increase of 1 hour in $x$ changes the temperature by $-3$ degrees, so the temperature decreases 3 degrees Fahrenheit each hour. (74 is the temperature at 6 p.m.)
 
 
 98.
@@ -1375,7 +1431,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Adding $x$ segments of length $8 - r$ adds $x(8 - r)$ cm to the original 33 cm: $f(x) = 33 + x(8 - r) = 8x - rx + 33$. Choice C multiplies only the 8 by $x$, not the $r$.
 
 
 99.
@@ -1389,7 +1445,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Use point-slope form: $y - 1 = -\frac{1}{2}(x - 4)$, so $y = -\frac{x}{2} + 2 + 1 = -\frac{x}{2} + 3$. (Check: $-\frac{4}{2} + 3 = 1$.)
 
 
 100.
@@ -1405,7 +1461,11 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the graph, the line crosses the $x$-axis at $(80, 0)$ and the $y$-axis at $(0, 45)$.
+
+For $9x + 16y = 720$: when $y = 0$, $x = \frac{720}{9} = 80$; when $x = 0$, $y = \frac{720}{16} = 45$. Both intercepts match.
+
+Choice D swaps the intercepts ($x = 45$, $y = 80$). Choices A and C have positive slopes, but the line goes down from left to right.
 
 
 101.
@@ -1419,7 +1479,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The point $(0, 27)$ is the $y$-intercept, so $b = 27$, and the slope is $m = 5$: $f(x) = 5x + 27$.
 
 
 102.
@@ -1429,7 +1489,7 @@ Answer: 35
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 35. In $f(x) = ax$, the constant $a$ is the slope of the line, which is given as 35. (The line passes through $(0, 0)$, so there is no constant term.)
 
 
 103.
@@ -1444,7 +1504,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $d = 20t$, $d$ increases by 20 inches for each 1-second increase in $t$, so the rate of change is the coefficient 20 inches per second.
 
 
 104.
@@ -1458,7 +1518,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Profit = revenue $-$ fixed costs, and the equation is $11{,}000 = 2.00x - 2{,}500$. So 11,000 is the profit, 2,500 is the fixed costs, and $2.00x$ is the monthly sales revenue from selling $x$ staplers (2 dollars each). Choice B describes 2.00, not $2.00x$.
 
 
 105.
@@ -1474,7 +1534,15 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The graph shown is $y = f(x) + 11$, not $y = f(x)$.
+
+In the graph, the line passes through $(0, 1)$ and $(-2, 9)$, so its slope is $\frac{9 - 1}{-2 - 0} = -4$ and its equation is $y = -4x + 1$.
+
+So $f(x) + 11 = -4x + 1$, which gives $f(x) = -4x - 10$.
+
+$f$ has a negative constant term ($-10$) and a negative coefficient of $x$ ($-4$). With $c$ and $d$ positive, this matches $f(x) = -d - cx$ (with $d = 10$, $c = 4$).
+
+Choice D ($d - cx$) comes from reading the $y$-intercept 1 of the graph shown as the $y$-intercept of $f$; you must subtract 11 first.
 
 
 106.
@@ -1490,7 +1558,7 @@ Answer: −6
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -6. The slope is $\frac{31 - 19}{0 - (-2)} = 6$ and the $y$-intercept is 31, so $y = 6x + 31$. Rewrite it as $-6x + y = 31$: $A = -6$, $B = 1$, so $\frac{A}{B} = -6$. (Any multiple of this equation gives the same ratio.)
 
 
 107.
@@ -1522,7 +1590,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the graph, the line passes through $(-1, -9)$, $(0, -6)$ and $(1, -3)$, which is the table in choice B. Choices A and C use $(0, 0)$, which is not on the line.
 
 
 108.
@@ -1536,7 +1604,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Line $t$ has slope $-\frac{1}{4}$. A perpendicular slope is the negative reciprocal: $-\frac{1}{-\frac{1}{4}} = 4$.
 
 
 109.
@@ -1552,7 +1620,11 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, the line passes through $(-2, -3)$ and $(0, 9)$. Its slope is $\frac{9 - (-3)}{0 - (-2)} = 6$, so $y = 6x + 9$.
+
+Multiply by 2: $2y = 12x + 18$, so $12x - 2y = -18$. This is choice D with $R = 2$.
+
+Choices A and C give a negative slope for positive $R$; choice B would need $y$-intercept $\frac{18}{12} = 1.5$, not 9.
 
 
 ## Math
@@ -1568,7 +1640,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $t = 5$: $s = 10 + 4 \cdot 5 = 30$.
 
 
 2.
@@ -1582,7 +1654,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The slope is $\frac{7 - 7}{2 - 0} = 0$, so $f$ is constant, and $f(0) = 7$ gives $f(x) = 7$.
 
 
 3.
@@ -1596,7 +1668,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each extra lesson costs $\frac{480 - 150}{17 - 6} = \frac{330}{11} = 30$ dollars, so $f(x) = 30x + b$. Substitute $(6, 150)$: $180 + b = 150$, so $b = -30$. Thus $f(x) = 30x - 30$. (Check: $30 \cdot 17 - 30 = 480$.)
 
 
 4.
@@ -1610,7 +1682,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $0.3t + 3 = 5$, 3 is the starting length and $0.3t$ is the growth in $t$ months, so 0.3 is the number of inches the hair grows each month.
 
 
 5.
@@ -1624,7 +1696,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The $y$-intercept is at $x = 0$: $f(0) = 6 \cdot 0 - \frac{1}{8} = -\frac{1}{8}$, so the point is $(0, -\frac{1}{8})$.
 
 
 6.
@@ -1636,7 +1708,7 @@ Answer: 550
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 550. In the graph, at $x = 0$ the total distance is 50 meters and at $x = 10$ it is 600 meters. The distance walked in those 10 minutes is $600 - 50 = 550$ meters.
 
 
 7.
@@ -1650,7 +1722,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Line $k$ has slope $m$, so the perpendicular line $l$ has slope $-\frac{1}{m}$ and passes through $(7, 5)$.
+
+Moving 1 unit right from $x = 7$ to $x = 8$ changes $y$ by $-\frac{1}{m}$, so $(8, 5 - \frac{1}{m})$ is on line $l$. Choice D is a point on line $k$, not $l$.
 
 
 8.
@@ -1664,7 +1738,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Line $s$ is parallel to $y = 18x + 2$, so it has slope 18, and it passes through the origin: $y = 18x$. At $x = 4$: $d = 18 \cdot 4 = 72$.
 
 
 9.
@@ -1678,7 +1752,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first hour costs 145 dollars. The remaining $x - 1$ hours cost 75 dollars each, or $75(x - 1)$. Adding the gas cost $w$: $y = 145 + 75(x - 1) + w$. Choice C charges 75 dollars for the first hour too.
 
 
 10.
@@ -1698,7 +1772,13 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Find the slope from the first two rows: $\frac{21 - 24}{-s - (-2s)} = \frac{-3}{s}$. (Check with the last two rows: $\frac{15 - 21}{s - (-s)} = \frac{-6}{2s} = -\frac{3}{s}$.)
+
+So $y = -\frac{3}{s}x + b$. Substitute $(s, 15)$: $15 = -\frac{3}{s} \cdot s + b = -3 + b$, so $b = 18$.
+
+The line is $y = -\frac{3}{s}x + 18$. Multiply both sides by $s$: $sy = -3x + 18s$, so $3x + sy = 18s$.
+
+Choice C forgets to multiply 18 by $s$; choices A and D swap the coefficients of $x$ and $y$.
 
 
 11.
@@ -1712,7 +1792,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first day costs 52 dollars and the other $d - 1$ days cost 26 dollars each: $C(d) = 52 + 26(d - 1) = 26d + 26$.
 
 
 12.
@@ -1728,7 +1808,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, line $k$ passes through $(-10, -7)$ and $(10, 1)$, so its slope is $\frac{1 - (-7)}{10 - (-10)} = \frac{8}{20} = \frac{2}{5}$.
+
+Line $n$ is perpendicular, so its slope is $-\frac{5}{2}$. Substitute $(2, 7)$ into $y = -\frac{5}{2}x + b$: $7 = -5 + b$, so $b = 12$. Thus $y = -\frac{5}{2}x + 12$.
 
 
 13.
@@ -1759,7 +1841,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $f(x) = 29$ is a constant function: $f(x) = 29$ for every $x$, so $f(0) = f(1) = f(2) = 29$.
 
 
 14.
@@ -1773,7 +1855,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In $16h + 13c = 700$, $16h$ is the money earned for $h$ hours at the regular job, so 16 is the dollars earned per hour at her regular job.
 
 
 15.
@@ -1787,7 +1869,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Line $t$ has slope $-\frac{1}{2}$. A perpendicular slope is the negative reciprocal: $-\frac{1}{-\frac{1}{2}} = 2$.
 
 
 16.
@@ -1801,7 +1883,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The calf starts at 226 pounds and gains 3 pounds each day, so after $x$ days its weight is $y = 226 + 3x$.
 
 
 17.
@@ -1815,7 +1897,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $0.6t + 7 = 11$, 7 is the starting length and $0.6t$ is the growth in $t$ months, so 0.6 is the number of inches the hair grows each month.
 
 
 18.
@@ -1831,7 +1913,11 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the graph, the line crosses the $x$-axis at $(70, 0)$ and the $y$-axis at $(0, 25)$.
+
+For $5x + 14y = 350$: when $y = 0$, $x = \frac{350}{5} = 70$; when $x = 0$, $y = \frac{350}{14} = 25$. Both intercepts match.
+
+Choice D swaps the intercepts; choices A and C have positive slopes, but the line goes down.
 
 
 19.
@@ -1847,7 +1933,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, every line passes through the origin, so the line through $(2, 8)$ has slope $\frac{8}{2} = 4$. In graph C, the line rises 4 units for each 1 unit to the right (it reaches $y = 8$ at $x = 2$). The lines in A, B and D are too flat to pass through $(2, 8)$.
 
 
 20.
@@ -1861,7 +1947,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The slope is $\frac{\left(-\frac{4}{k} + \frac{4}{19}\right) - \frac{4}{19}}{\frac{38}{k} - 0} = \frac{-\frac{4}{k}}{\frac{38}{k}} = -\frac{4}{38} = -\frac{2}{19}$.
+
+The $y$-intercept is $\frac{4}{19}$, so $y = -\frac{2}{19}x + \frac{4}{19}$. Set $y = 0$: $\frac{2}{19}x = \frac{4}{19}$, so $x = 2$.
 
 
 21.
@@ -1875,7 +1963,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first class is free and the second costs half of 26.40 dollars, which is 13.20 dollars. The remaining $x - 2$ classes cost 26.40 dollars each: $f(x) = 26.40(x - 2) + 13.20$. Choice A charges full price for $x - 1$ classes, counting the half-price class twice.
 
 
 22.
@@ -1891,7 +1979,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the line passes through $(-12, 0)$ and $(0, -11)$. Its slope is $\frac{-11 - 0}{0 - (-12)} = -\frac{11}{12}$, so $y = -\frac{11}{12}x - 11$.
+
+Substitute $y = -5$: $-5 = -\frac{11}{12}v - 11$, so $\frac{11}{12}v = -6$ and $v = -6 \cdot \frac{12}{11} = -\frac{72}{11}$.
 
 
 23.
@@ -1922,7 +2012,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute each $x$: $f(0) = 0$, $f(1) = 22$, $f(2) = 22 \cdot 2 = 44$.
 
 
 24.
@@ -1936,7 +2026,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first class is free and the second costs half of 22.80 dollars, which is 11.40 dollars. The remaining $x - 2$ classes cost 22.80 dollars each: $f(x) = 22.80(x - 2) + 11.40$. Choice A charges full price for $x - 1$ classes, counting the half-price class twice.
 
 
 25.
@@ -1946,7 +2036,7 @@ Answer: 14
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14. The $y$-intercept is at $x = 0$: $f(0) = 6 \cdot 0 + 14 = 14$.
 
 
 26.
@@ -1961,7 +2051,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $T(x) = 67 - 8x$, the coefficient of $x$ is $-8$, so the temperature drops 8°F for each hour.
 
 
 27.
@@ -1980,7 +2070,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The slope is $\frac{63 - (-37)}{8 - (-12)} = \frac{100}{20} = 5$, so $y = 5x + b$. Substitute $(8, 63)$: $40 + b = 63$, so $b = 23$.
+
+Then $a = 5 \cdot \frac{1}{6} + 23 = \frac{5}{6} + \frac{138}{6} = \frac{143}{6}$.
 
 
 28.
@@ -1996,7 +2088,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, line $k$ passes through $(0, -3)$ and $(6, 1)$, so its slope is $\frac{1 - (-3)}{6 - 0} = \frac{4}{6} = \frac{2}{3}$.
+
+Line $n$ is perpendicular, so its slope is $-\frac{3}{2}$. Substitute $(2, 9)$ into $y = -\frac{3}{2}x + b$: $9 = -3 + b$, so $b = 12$. Thus $y = -\frac{3}{2}x + 12$.
 
 
 29.
@@ -2006,7 +2100,7 @@ Answer: 5,540
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5540. Weight $= 5{,}510 + 10 \cdot 3 = 5{,}510 + 30 = 5{,}540$ pounds.
 
 
 30.
@@ -2023,7 +2117,7 @@ Answer: 36
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36. Each increase of 1 in $x$ lowers $g(x)$ by 3, so $m = -3$. Then $b = g(0) = 33 + 3 = 36$. (Check: $-3 \cdot 1 + 36 = 33$.)
 
 
 31.
@@ -2033,7 +2127,7 @@ Answer: −8
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -8. Substitute $x = 7$: $2 \cdot 7 + b = 6$, so $14 + b = 6$ and $b = -8$.
 
 
 32.
@@ -2049,7 +2143,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, the total rainfall stays at 2 centimeters from $x = 2$ to $x = 4$ (a horizontal segment), so no rain fell then: the rate was 0 centimeters per hour.
+
+Choice A is the rate between $x = 0$ and $x = 2$ (1 centimeter per hour), not between 2 and 4; the segment from $x = 4$ to $x = 10$ is the flattest rising part, so B is false; the segment from 0 to 2 is straight, so the rate was constant there, and C is false.
 
 
 33.
@@ -2063,7 +2159,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The extra 4 hours (from 2 to 6) cost $360 - 160 = 200$ dollars, so the hourly fee is $\frac{200}{4} = 50$ dollars. Then $f(x) = 160 + 50(x - 2) = 50x + 60$. (Check: $50 \cdot 6 + 60 = 360$.)
 
 
 34.
@@ -2079,7 +2175,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the graph, the line passes through $(0, -5)$ and $(7, -8)$. The slope is $\frac{-8 - (-5)}{7 - 0} = -\frac{3}{7}$ and the $y$-intercept is $-5$, so $f(x) = -\frac{3}{7}x - 5$.
 
 
 35.
@@ -2095,7 +2191,11 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, $t(0)$ is about 64.6 and $t(100)$ is about 106.5, so the slope is about $\frac{106.5 - 64.6}{100} \approx 0.42 \approx \frac{2}{5}$ (A is true) and the temperature at 0% is between 60°C and 65°C (B is true).
+
+At $x = 95$ the graph is at about 104°C, between 100°C and 105°C (C is true).
+
+At $x = 98$ the graph is at about 105°C, far above the range 80°C to 90°C, so D is NOT true.
 
 
 36.
@@ -2109,7 +2209,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Rewrite line $s$: $y = 7x - 16$, so its slope is 7. Parallel lines have equal slopes, so line $t$ also has slope 7. Choice D uses the constant term instead of the slope.
 
 
 37.
@@ -2123,7 +2223,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = 39$: $y = 0.67 \cdot 39 + 2.6 = 26.13 + 2.6 = 28.73$, which is closest to 29.
 
 
 38.
@@ -2133,7 +2233,7 @@ Answer: 672
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 672. Going from 9 dollars to 12 dollars is 3 increases of 1 dollar, so the club sells $80 - 3 \cdot 8 = 56$ bags. Revenue $= 12 \cdot 56 = 672$ dollars.
 
 
 39.
@@ -2147,7 +2247,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At $t = 0$ (when Shruti purchased the plant), $f(0) = 14 \cdot 0 + 9 = 9$, so 9 inches is the estimated length at purchase. Choice B describes 14, the growth per month.
 
 
 40.
@@ -2161,7 +2261,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $x = 300$: $f(300) = 24 \cdot 300 + 1{,}000 = 7{,}200 + 1{,}000 = 8{,}200$, or \$8,200.
 
 
 41.
@@ -2171,7 +2271,15 @@ Answer: 11
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. Solve line $s$ for $y$: $2y = -6x$, so $y = -3x$ and its slope is $-3$.
+
+Line $t$ is perpendicular, so its slope is the negative reciprocal: $\frac{1}{3}$.
+
+Use the slope between $(7, 0)$ and $(k, \frac{4}{3})$: $\frac{\frac{4}{3} - 0}{k - 7} = \frac{1}{3}$.
+
+Cross-multiply: $k - 7 = 3 \cdot \frac{4}{3} = 4$, so $k = 11$.
+
+A common trap is using slope $-3$ (line $s$'s own slope) or $3$ instead of $\frac{1}{3}$.
 
 
 42.
@@ -2185,7 +2293,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first 3 hours cost 216 dollars and the other $x - 3$ hours cost 60 dollars each: $y = 216 + 60(x - 3) = 60x + 36$. Choice A charges 60 dollars for the first 3 hours too.
 
 
 43.
@@ -2204,7 +2312,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The slope is $\frac{23 - 17}{6 - 4} = 3$, so $h(x) = 3x + b$. Substitute $(4, 17)$: $12 + b = 17$, so $b = 5$. Thus $h(x) = 3x + 5$.
 
 
 44.
@@ -2214,7 +2322,7 @@ Answer: 980
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 980. Going from 11 dollars to 14 dollars is 3 increases of 1 dollar, so the club sells $100 - 3 \cdot 10 = 70$ bags. Revenue $= 14 \cdot 70 = 980$ dollars.
 
 
 45.
@@ -2230,7 +2338,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the graph, the distance rises in a straight line from 0 to 50 miles during the first hour (constant speed away from home), stays at 50 miles from hour 1 to hour 5 (4 hours at the location), and then falls in a straight line back to 0 from hour 5 to hour 6 (constant speed back home).
+
+Choice A is wrong because the distance decreases at the end; choices C and D are wrong because straight segments mean constant, not changing, speed.
 
 
 46.
@@ -2244,7 +2354,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In $f(x) = mx + b$, the slope is $m$, the coefficient of $x$, which is 13.
 
 
 47.
@@ -2258,7 +2368,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Line $k$ has slope $-4$. A perpendicular slope is the negative reciprocal: $-\frac{1}{-4} = \frac{1}{4}$.
 
 
 48.
@@ -2274,7 +2384,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the graph, the line passes through $(0, -3)$ and $(8, -8)$. The slope is $\frac{-8 - (-3)}{8 - 0} = -\frac{5}{8}$ and the $y$-intercept is $-3$, so $f(x) = -\frac{5}{8}x - 3$.
 
 
 49.
@@ -2290,7 +2400,11 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, $t(0)$ is about 64.4 and $t(100)$ is about 105.3, so the slope is about $\frac{105.3 - 64.4}{100} \approx 0.41 \approx \frac{2}{5}$ (A is true) and the temperature at 0% is between 60°C and 65°C (B is true).
+
+At $x = 85$ the graph is at about 99°C, between 95°C and 100°C (C is true).
+
+At $x = 87$ the graph is at about 100°C, far above the range 50°C to 60°C, so D is NOT true. (In fact, no point on the graph is below about 64°C.)
 
 
 50.
@@ -2304,7 +2418,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $w = 10$: $d = 37 \cdot 10 + 100 = 370 + 100 = 470$.
 
 
 51.
@@ -2320,7 +2434,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, line $k$ passes through $(-2, 1)$ and $(2, -4)$, so its slope is $\frac{-4 - 1}{2 - (-2)} = -\frac{5}{4}$.
+
+Line $j$ is perpendicular, so its slope is $\frac{4}{5}$. Substitute $(7, 15)$ into $y = \frac{4}{5}x + b$: $15 = \frac{28}{5} + b$, so $b = \frac{75}{5} - \frac{28}{5} = \frac{47}{5}$.
 
 
 52.
@@ -2336,7 +2452,9 @@ Answer: 6.6
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6.6. The slope is $a = \frac{0 - (-6)}{-21 - (-41)} = \frac{6}{20} = 0.3$.
+
+Substitute $(-21, 0)$: $0 = 0.3 \cdot (-21) + b$, so $b = 6.3$. Then $a + b = 0.3 + 6.3 = 6.6$. (Check: $0.3 \cdot (-1) + 6.3 = 6$.)
 
 
 53.
@@ -2350,7 +2468,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Write $g(x) = 3x + b$. Substitute $(2, 28)$: $6 + b = 28$, so $b = 22$. Thus $g(x) = 3x + 22$.
 
 
 54.
@@ -2381,7 +2499,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Solve for $y$: $\frac{2}{3}y = 5 - \frac{2}{5}x$, so $y = \frac{3}{2}\left(5 - \frac{2}{5}x\right) = \frac{15}{2} - \frac{3}{5}x$.
+
+Then $x = 1$ gives $y = \frac{75}{10} - \frac{6}{10} = \frac{69}{10}$; $x = 2$ gives $\frac{75}{10} - \frac{12}{10} = \frac{63}{10}$; $x = 4$ gives $\frac{75}{10} - \frac{24}{10} = \frac{51}{10}$. These match choice D.
 
 
 55.
@@ -2409,7 +2529,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The point $(0, 6)$ is the $y$-intercept, so $b = 6$, and the slope is $m = 4$: $y = 4x + 6$.
 
 
 57.
@@ -2421,7 +2541,7 @@ Answer: 20
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. The initial deposit is the balance at $x = 0$, which is the $y$-intercept. In the graph, the line meets the $y$-axis at $y = 20$, so the initial deposit is 20 dollars.
 
 
 58.
@@ -2431,7 +2551,7 @@ Answer: 44/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 44/3. Combine the $x$-terms: $\frac{29x}{3} + 5x = \frac{29x}{3} + \frac{15x}{3} = \frac{44x}{3}$. So $y = \frac{44}{3}x + 10$ and the slope is $\frac{44}{3}$.
 
 
 59.
@@ -2441,7 +2561,7 @@ Answer: 189/5
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 189/5. At the $y$-intercept, $x = 0$: $0 = -\frac{5y}{9} + 21$, so $\frac{5y}{9} = 21$ and $y = 21 \cdot \frac{9}{5} = \frac{189}{5}$.
 
 
 60.
@@ -2458,7 +2578,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the graph, the line passes through $(0, -1)$ and $(1, -6)$, so its slope is $-5$ and its equation is $y = -5x - 1$.
+
+So $f(x) - 9 = -5x - 1$, which gives $f(x) = -5x + 8$. Choice B subtracts 9 instead of adding it.
 
 
 61.
@@ -2478,7 +2600,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The slope is $a = \frac{0 - (-7)}{-9 - (-17)} = \frac{7}{8}$.
+
+Substitute $(-9, 0)$: $0 = \frac{7}{8}(-9) + b$, so $b = \frac{63}{8}$. Then $a + b = \frac{7}{8} + \frac{63}{8} = \frac{70}{8} = \frac{35}{4}$.
 
 
 62.
@@ -2492,7 +2616,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The owner saves 940 dollars each year, which is $940x$ after $x$ years, but the system cost 4,200 dollars up front. Total savings: $f(x) = 940x - 4{,}200$.
 
 
 63.
@@ -2509,7 +2633,9 @@ Answer: −54
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -54. The slope is $\frac{-16 - (-14)}{-3 - (-6)} = -\frac{2}{3}$. Substitute $(-3, -16)$ into $y = -\frac{2}{3}x + b$: $-16 = 2 + b$, so $b = -18$.
+
+Multiply $y = -\frac{2}{3}x - 18$ by 3: $3y = -2x - 54$, so $2x + 3y = -54$. Thus $C = -54$. (Check with $(6, -22)$: $12 - 66 = -54$.)
 
 
 64.
@@ -2523,7 +2649,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Line $k$ has slope 4. A perpendicular slope is the negative reciprocal: $-\frac{1}{4}$.
 
 
 65.
@@ -2555,7 +2681,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the graph, the line passes through $(-1, 1)$, $(0, 3)$ and $(1, 5)$, which is the table in choice B.
 
 
 66.
@@ -2571,7 +2697,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the graph, the line crosses the $x$-axis at $(3, 0)$ and the $y$-axis at $(0, -5)$. For $5x - 3y = 15$: $y = 0$ gives $x = 3$ and $x = 0$ gives $y = -5$. Both match. Choice B gives intercepts $(-3, 0)$ and $(0, 5)$.
 
 
 67.
@@ -2585,7 +2711,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(x) = 98x$ has the form $mx + b$ with $m = 98$ and $b = 0$, so the slope is 98.
 
 
 68.
@@ -2599,7 +2725,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 2$: $f(2) = -30 \cdot 2 + 310 = -60 + 310 = 250$.
 
 
 69.
@@ -2611,7 +2737,7 @@ Answer: 15
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. The initial deposit is the balance at $x = 0$, which is the $y$-intercept. In the graph, the line meets the $y$-axis at $y = 15$, so the initial deposit is 15 dollars.
 
 
 70.
@@ -2625,7 +2751,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first book costs 16 dollars and each of the other $x - 1$ books costs 11 dollars: $y = 11(x - 1) + 16$. Choice B charges 11 dollars for the first book too.
 
 
 71.
@@ -2639,7 +2765,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The distance increases 6 feet each minute, so over 20 minutes it increases $6 \cdot 20 = 120$ feet. Choice A is the distance at $t = 20$, not the increase.
 
 
 72.
@@ -2655,7 +2781,7 @@ Answer: 24/5
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24/5. When $x$ increases by 5 (from 0 to 5), $y$ increases by $(n + 24) - n = 24$. The slope is $\frac{24}{5}$.
 
 
 73.
@@ -2675,7 +2801,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The slope is $\frac{220 - 120}{3 - 1} = \frac{100}{2} = 50$, so $f(h) = 50h + b$. Substitute $(1, 120)$: $50 + b = 120$, so $b = 70$. Thus $f(h) = 50h + 70$.
 
 
 74.
@@ -2705,7 +2831,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the point $(2, 6)$, the $x$-coordinate is the length and the $y$-coordinate is the width, so the length is 2 m and the width is 6 m. (Check: $2(2 + 6) = 16$.)
 
 
 76.
@@ -2715,7 +2841,7 @@ Answer: 15
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. The slope is $a = \frac{25 - 21}{5 - 3} = 2$. Substitute $x = 3$: $2 \cdot 3 + b = 21$, so $b = 15$.
 
 
 77.
@@ -2729,7 +2855,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. By the end of the 6th week, Javier has made 6 deposits of 55 dollars: $900 + 6 \cdot 55 = 900 + 330 = 1{,}230$ dollars.
 
 
 78.
@@ -2749,7 +2875,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Here $x$ is salt and $y$ is water. Each 31 grams of salt goes with 1 liter of water: $\frac{217}{31} = 7$, $\frac{248}{31} = 8$, $\frac{279}{31} = 9$. So $y = \frac{1}{31}x$. Choice C uses $x$ and $y$ the wrong way around.
 
 
 79.
@@ -2773,7 +2899,15 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Line $j$ passes through $(0, 0)$ and $(4, 23)$, so its slope is $\frac{23}{4}$.
+
+Line $k$ is perpendicular to $j$, so its slope is $-\frac{4}{23}$, and it passes through $(4, 23)$.
+
+Use the slope between $(4, 23)$ and $(p, 0)$: $\frac{0 - 23}{p - 4} = -\frac{4}{23}$.
+
+Cross-multiply: $-23 \cdot 23 = -4(p - 4)$, so $p - 4 = \frac{529}{4} = 132.25$ and $p = 136.25$.
+
+Choice A comes from subtracting 132.25 from 4 instead of adding it.
 
 
 81.
@@ -2789,7 +2923,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the line passes through $(0, -5)$ and $(4, -4)$, so the slope is $\frac{-4 - (-5)}{4 - 0} = \frac{1}{4}$.
 
 
 82.
@@ -2803,7 +2937,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The volume goes up by the same amount (2.6 mL) every minute, which is a constant rate of change, so the volume is an increasing linear function of time.
 
 
 83.
@@ -2819,7 +2953,13 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Read the graph first: the line passes through $(0, 6)$ and $(3, 0)$, so its slope is $\frac{0 - 6}{3 - 0} = -2$ and the graphed line is $y = -2x + 6$.
+
+This line is $y = f(x) + 17$, so $f(x) + 17 = -2x + 6$, which gives $f(x) = -2x - 11$.
+
+So $f$ has a negative slope ($-2$) and a negative $y$-intercept ($-11$). With $c$ and $d$ positive, $f(x) = -d - cx$ fits, with $c = 2$ and $d = 11$.
+
+Choice C ($d - cx$) describes the graphed line itself, $y = 6 - 2x$, not $f$; it forgets to subtract 17.
 
 
 84.
@@ -2834,7 +2974,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Watering $x$ plants takes $4x$ minutes, so the constant term is the time that does not depend on $x$: mowing takes 60 minutes ($W(0) = 60$).
 
 
 85.
@@ -2848,7 +2988,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 298$: $f(298) = 55.20 - 0.16 \cdot 298 = 55.20 - 47.68 = 7.52$.
 
 
 86.
@@ -2858,7 +2998,7 @@ Answer: 48
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 48. Line $l$ is parallel to $y = 6x + 3$, so its slope is 6, and it passes through the origin, so $l$ is $y = 6x$. Then $d = 6 \cdot 8 = 48$.
 
 
 87.
@@ -2868,7 +3008,7 @@ Answer: 5/9
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5/9. Slope $= \frac{9 - 4}{9 - 0} = \frac{5}{9}$.
 
 
 88.
@@ -2887,7 +3027,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The rate is $\frac{32 - 12.8}{100 - 40} = \frac{19.2}{60} = 0.32$ cm per gram. From 40 g to 70 g adds 30 g: $12.8 + 30 \cdot 0.32 = 12.8 + 9.6 = 22.4$ cm.
 
 
 89.
@@ -2902,7 +3042,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 230$: $g = 14 - \frac{230}{23} = 14 - 10 = 4$ gallons.
 
 
 90.
@@ -2930,7 +3070,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The equation is in the form $y = mx$, where $m$ is the slope, so the slope is $\frac{5}{16}$.
 
 
 92.
@@ -2944,7 +3084,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope $= \frac{320 - 0}{10 - 0} = 32$, and the line passes through $(0, 0)$, so its $y$-intercept is 0: $y = 32x$.
 
 
 93.
@@ -2958,7 +3098,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Solve for $y$: $13y = -3x + 4$, so line $k$ has slope $-\frac{3}{13}$. A perpendicular slope is the negative reciprocal: $\frac{13}{3}$.
 
 
 94.
@@ -2968,7 +3108,9 @@ Answer: −13600
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -13600. For the $x$-intercept set $y = 0$: $-10a = -680$, so $a = 68$. For the $y$-intercept set $x = 0$: $3.4b = -680$, so $b = -200$.
+
+Then $ab = 68 \cdot (-200) = -13{,}600$.
 
 
 95.
@@ -2978,7 +3120,17 @@ Answer: 36
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36.
+
+Slope of line $r$: $\frac{17 - 16}{6 - 2} = \frac{1}{4}$.
+
+Line $s$ is perpendicular to $r$, so its slope is the negative reciprocal, $-4$.
+
+The line $ax + 6y = c$ has slope $-\frac{a}{6}$. Set $-\frac{a}{6} = -4$, so $a = 24$.
+
+Line $s$ passes through $(1, 2)$: $c = 24 \cdot 1 + 6 \cdot 2 = 24 + 12 = 36$.
+
+A common trap is using the slope $\frac{1}{4}$ of line $r$ instead of the perpendicular slope $-4$.
 
 
 96.
@@ -2997,7 +3149,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each extra hour costs $\frac{160 - 60}{6 - 2} = \frac{100}{4} = \$25$, so $f(x) = 25x + b$. Use $(2, 60)$: $50 + b = 60$, so $b = 10$ and $f(x) = 25x + 10$. (Check: $25 \cdot 6 + 10 = 160$.)
 
 
 97.
@@ -3017,7 +3169,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each time $x$ increases by 4, $y$ increases by 13, so the slope is $\frac{13}{4}$.
 
 
 98.
@@ -3031,7 +3183,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The tickets cost $24c$ dollars, and the \$4.50 fee is added once: $g(c) = 24c + 4.50$.
 
 
 99.
@@ -3050,7 +3202,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each extra hour costs $\frac{185 - 65}{6 - 2} = \frac{120}{4} = \$30$, so $f(x) = 30x + b$. Use $(2, 65)$: $60 + b = 65$, so $b = 5$ and $f(x) = 30x + 5$. (Check: $30 \cdot 6 + 5 = 185$.)
 
 
 100.
@@ -3064,7 +3216,11 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the first 4.0 minutes, the temperature is $23 + 6.5 \cdot 4.0 = 23 + 26 = 49$°C.
+
+After that it rises $2.2$°C per minute for the remaining $x - 4.0$ minutes, so the temperature at time $x$ is $2.2(x - 4.0) + 49$. Setting this equal to 61 gives $61 = 2.2(x - 4.0) + 49$.
+
+Choice C uses only the increase of 26°C and leaves out the starting 23°C.
 
 
 101.
@@ -3078,7 +3234,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope $= \frac{10 - 0}{1 - 0} = 10$ and the $y$-intercept is 0, so $h(x) = 10x$.
 
 
 102.
@@ -3090,7 +3246,7 @@ Answer: 30
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 30. The initial deposit is the balance at $x = 0$, which is the $y$-intercept. In the graph, the line meets the $y$-axis at 30, so the initial deposit is \$30.
 
 
 103.
@@ -3104,7 +3260,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The point $(0, -8)$ is on the line, so substitute $x = 0$ and $y = -8$ into $Ax + By = 9$: $A \cdot 0 + B(-8) = 9$, so $B = -\frac{9}{8}$.
+
+(Using $(-2, 0)$ the same way gives $A = -\frac{9}{2}$, which is choice C, the value of $A$, not $B$.)
 
 
 104.
@@ -3119,7 +3277,17 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. First write $y = f(x) + 6$ in expanded form:
+
+$f(x) + 6 = 3d(26x + 27) + 18 + 6 = 78dx + 81d + 24$.
+
+At the $x$-intercept, $y = 0$: $78dx + 81d + 24 = 0$.
+
+Solve for $x$: $78dx = -81d - 24$, so $x = \frac{-81d - 24}{78d}$.
+
+The $x$-intercept is $\left(\frac{-81d - 24}{78d}, 0\right)$.
+
+Choice A, $81d + 24$, is the constant term of $f(x) + 6$ (its $y$-intercept value), not the $x$-intercept.
 
 
 105.
@@ -3133,7 +3301,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. At the $x$-intercept $y = 0$: $4x = 24$, so $x = 6$, giving $(6, 0)$.
 
 
 106.
@@ -3149,7 +3317,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, line $k$ passes through $(0, -5)$ and $(5, -1)$, so its slope is $\frac{-1 - (-5)}{5 - 0} = \frac{4}{5}$.
+
+Line $n$ is perpendicular, so its slope is $-\frac{5}{4}$. Through $(4, 7)$: $7 = -\frac{5}{4} \cdot 4 + b = -5 + b$, so $b = 12$ and $y = -\frac{5}{4}x + 12$.
 
 
 107.
@@ -3165,7 +3335,11 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the line passes through $(-5, -1)$ and $(2, 4)$, so its slope is $\frac{4 - (-1)}{2 - (-5)} = \frac{5}{7}$.
+
+Point-slope form: $y - 4 = \frac{5}{7}(x - 2)$. Multiply by 7: $7y - 28 = 5x - 10$, so $5x - 7y = -18$.
+
+Multiply by 7 to match the right side: $35x - 49y = -126$. (Check $(2, 4)$: $70 - 196 = -126$.)
 
 
 108.
@@ -3175,7 +3349,7 @@ Answer: 4.41
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4.41. After 10 years the population is $4 + 0.041 \cdot 10 = 4 + 0.41 = 4.41$ million.
 
 
 109.
@@ -3189,7 +3363,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line passes through the origin, so $f(x) = mx$, and $f(42) = 6$ gives $m = \frac{6}{42} = \frac{1}{7}$. So $f(x) = \frac{x}{7}$. (Check: $\frac{42}{7} = 6$; choices B, C and D give 7, 49 and 48.)
 
 
 110.
@@ -3203,7 +3377,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phone loses \$135 for each of the $t$ years, a total of $135t$, from its \$750 price: $p = 750 - 135t$.
 
 
 111.
@@ -3223,7 +3397,11 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Slope of $t$: $\frac{17 - 11}{33 - 21} = \frac{6}{12} = \frac{1}{2}$. (Check: $11 + \frac{1}{2} \cdot 7 = \frac{29}{2}$.)
+
+So $t(x) = 11 + \frac{1}{2}(x - 21) = \frac{1}{2}x + \frac{1}{2}$, and $v(x) = \frac{1}{2}x + \frac{1}{2} - 4 = \frac{1}{2}x - \frac{7}{2}$.
+
+Set $v(x) = 0$: $\frac{1}{2}x = \frac{7}{2}$, so $x = 7$. The $x$-intercept is $(7, 0)$.
 
 
 112.
@@ -3237,7 +3415,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope $= \frac{648 - 654}{2 - 1} = -6$. Then $f(1) = -6 + b = 654$, so $b = 660$ and $f(x) = -6x + 660$.
 
 
 113.
@@ -3253,7 +3431,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the line passes through $(0, -7)$ and $(6, -6)$, so the slope is $\frac{-6 - (-7)}{6 - 0} = \frac{1}{6}$.
 
 
 114.
@@ -3267,7 +3445,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Slope $= \frac{14 - 0}{13 - 0} = \frac{14}{13}$.
 
 
 ## Math
@@ -3282,7 +3460,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Parallel lines have the same slope, 5, and the $y$-intercept of line $j$ is 2: $y = 5x + 2$.
 
 
 2.
@@ -3294,7 +3472,7 @@ Answer: 3/2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/2. In the figure, the line passes through $(0, -15)$ and $(10, 0)$, so the slope is $\frac{0 - (-15)}{10 - 0} = \frac{15}{10} = \frac{3}{2}$.
 
 
 3.
@@ -3308,7 +3486,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In $f(t) = 400 + 30t$, the coefficient 30 is the amount added for each increase of 1 in $t$, so each monthly deposit increases the balance by \$30.
 
 
 4.
@@ -3328,7 +3506,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $y$ increases by 10 each time $x$ increases by 1, so the slope is 10, and $y = 70$ when $x = 0$: $y = 10x + 70$.
 
 
 5.
@@ -3342,7 +3520,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Slope $= \frac{-1 - (-7)}{1 - 0} = 6$, and the $y$-intercept is $-7$: $y = 6x - 7$.
 
 
 6.
@@ -3356,7 +3534,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The length starts at 160 cm and increases 4.7 cm for each month $x$: $y = 4.7x + 160$.
 
 
 7.
@@ -3372,7 +3550,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, line $k$ passes through $(0, -3)$ and $(3, -1)$, so its slope is $\frac{-1 - (-3)}{3 - 0} = \frac{2}{3}$.
+
+Line $n$ is perpendicular, so its slope is $-\frac{3}{2}$. Through $(2, 7)$: $7 = -\frac{3}{2} \cdot 2 + b = -3 + b$, so $b = 10$ and $y = -\frac{3}{2}x + 10$.
 
 
 8.
@@ -3392,7 +3572,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In every row, $\frac{t}{d} = \frac{9}{0.18} = \frac{13}{0.26} = \frac{19}{0.38} = 50$, so $t = 50d$.
 
 
 9.
@@ -3408,7 +3588,11 @@ Answer: 432
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 432. Slope: $r = \frac{-144 - 72}{9 - (-9)} = \frac{-216}{18} = -12$.
+
+Use $(9, -144)$: $-12 \cdot 9 + s = -144$, so $-108 + s = -144$ and $s = -36$. (Check: $-12 \cdot 27 - 36 = -360$.)
+
+Then $rs = (-12)(-36) = 432$.
 
 
 10.
@@ -3424,7 +3608,11 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the line passes through $(-6, -5)$ and $(5, 1)$, so its slope is $\frac{1 - (-5)}{5 - (-6)} = \frac{6}{11}$.
+
+Point-slope form: $y - 1 = \frac{6}{11}(x - 5)$. Multiply by 11: $11y - 11 = 6x - 30$, so $6x - 11y = 19$.
+
+Multiply by 8 to match the right side: $48x - 88y = 152$. (Check $(5, 1)$: $240 - 88 = 152$.)
 
 
 11.
@@ -3438,7 +3626,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Solve for $y$: $\frac{1}{9}y = -\frac{1}{2}x + 54$, so $y = -\frac{9}{2}x + 486$ and line $h$ has slope $-\frac{9}{2}$. The perpendicular slope is the negative reciprocal, $\frac{2}{9}$.
 
 
 12.
@@ -3458,7 +3646,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each ticket costs $\frac{51.50 - 44.00}{15 - 10} = \frac{7.50}{5} = 1.50 = \frac{3}{2}$ dollars, so $y = \frac{3}{2}x + b$.
+
+Use $(10, 44)$: $15 + b = 44$, so $b = 29$ and $y = \frac{3}{2}x + 29$. (Check: $\frac{3}{2} \cdot 25 + 29 = 66.50$.)
 
 
 13.
@@ -3468,7 +3658,7 @@ Answer: −2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -2. Solve for $y$: $y = -2x + 11$, so the slope is $-2$.
 
 
 14.
@@ -3482,7 +3672,13 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the first two weeks the colony gains $120 \cdot 2 = 240$ bees, so at the end of week 2 the population is $1{,}800 + 240 = 2{,}040$.
+
+After that it gains 180 bees per week for $w - 2$ weeks, so at the end of week $w$ the population is $2{,}040 + 180(w - 2) = 1{,}680 + 180w$.
+
+Bees still needed $= 3{,}300 - (1{,}680 + 180w) = 1{,}620 - 180w$.
+
+(Check with $w = 3$: the population is $2{,}220$, and $3{,}300 - 2{,}220 = 1{,}080 = 1{,}620 - 540$.) Choice A ignores the starting 1,800 bees and the first two weeks; choice B gives a number that grows, but the bees still needed must decrease.
 
 
 15.
@@ -3492,7 +3688,9 @@ Answer: 72/7
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 72/7. Slope from $(0, 8)$ and $(9, 1)$: $\frac{1 - 8}{9 - 0} = -\frac{7}{9}$, so the line is $y = -\frac{7}{9}x + 8$.
+
+At $(c, 0)$: $0 = -\frac{7}{9}c + 8$, so $c = 8 \cdot \frac{9}{7} = \frac{72}{7}$.
 
 
 16.
@@ -3502,7 +3700,7 @@ Answer: 3/2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/2. Slope $= \frac{28 - 7}{18 - 4} = \frac{21}{14} = \frac{3}{2}$.
 
 
 17.
@@ -3522,7 +3720,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $f(x)$ increases by 5 each time $x$ increases by 1, so the slope is 5, and $f(0) = 9$: $f(x) = 5x + 9$.
 
 
 18.
@@ -3536,7 +3734,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At the $x$-intercept, $y = 0$: $3{,}600 - 4x = 0$, so $x = 900$. The water amount is 0 after 900 minutes, so the reservoir is completely drained 900 minutes after it begins to drain.
 
 
 19.
@@ -3546,7 +3744,7 @@ Answer: 16
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. At the $x$-intercept, $f(a) = 0$: $a - 16 = 0$, so $a = 16$.
 
 
 20.
@@ -3556,7 +3754,7 @@ Answer: 1/2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. Substitute $(2, 0)$ into $ax + by = 1$: $2a + 0 = 1$, so $a = \frac{1}{2}$. (From $(0, 4)$, $b = \frac{1}{4}$, which is not asked.)
 
 
 21.
@@ -3570,7 +3768,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each month costs 82 dollars, so $m$ months cost $c = 82m$.
 
 
 22.
@@ -3585,7 +3783,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The constant 2 is $f(0)$, the estimated height when $x = 0$, so the tree was about 2 feet tall when it was first measured.
 
 
 23.
@@ -3615,7 +3813,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $t = 2$: $d = 70 \cdot 2 = 140$ feet.
 
 
 25.
@@ -3629,7 +3827,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The constant 32 is $f(0)$, the estimated height of the water when $x = 0$ days, that is, at the start of the experiment.
 
 
 26.
@@ -3641,7 +3839,7 @@ Answer: 16
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. In the graph, the point above $x = 44$ is at $y = 16$, so a cricket makes about 16 chirps per minute at 44°F.
 
 
 27.
@@ -3653,7 +3851,7 @@ Answer: 3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. In the graph, the line crosses the $x$-axis at the point $(3, 0)$.
 
 
 28.
@@ -3665,7 +3863,7 @@ Answer: 2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. In the figure, line $j$ passes through $(0, -5)$ and $(1, -3)$, so its slope is $\frac{-3 - (-5)}{1 - 0} = 2$. Parallel lines have equal slopes, so line $k$ also has slope 2.
 
 
 29.
@@ -3675,7 +3873,7 @@ Answer: 2/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2/3. Solve for $y$: $-6y = -4x + 24$, so $y = \frac{2}{3}x - 4$. Line $k$ is parallel, so its slope is also $\frac{2}{3}$.
 
 
 30.
@@ -3689,7 +3887,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $x$-intercept: $9a + 54 = 0$, so $a = -6$. $y$-intercept: $b = h(0) = 54$. So $a + b = -6 + 54 = 48$.
 
 
 31.
@@ -3703,7 +3901,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Write $f(x) = 8x + b$. Then $f(-2) = -16 + b = -9$, so $b = 7$ and $f(x) = 8x + 7$.
 
 
 32.
@@ -3713,7 +3911,7 @@ Answer: 2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. Line $j$ has slope 2, and parallel lines have equal slopes, so line $k$ has slope 2.
 
 
 33.
@@ -3727,7 +3925,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $f(15) = 0$ means that after 15 days, 0 free books remain, so it takes 15 days to give away all the free books.
 
 
 34.
@@ -3747,7 +3945,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each time $x$ increases by 18, $y$ increases by 23, so the slope is $\frac{23}{18}$. When $x = 0$, $y = t + 46$, so the $y$-intercept is $t + 46$: $y = \frac{23}{18}x + t + 46$.
 
 
 35.
@@ -3768,7 +3966,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope $= \frac{39 - 48}{-3 - (-6)} = \frac{-9}{3} = -3$. Use $(3, 21)$: $21 = -9 + b$, so $b = 30$ and $y = -3x + 30$.
+
+Rearrange: $3x + y = 30$. Multiply by 3: $9x + 3y = 90$. (Check $(6, 12)$: $54 + 36 = 90$.)
 
 
 36.
@@ -3782,7 +3982,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $13{,}000 = 2{,}600 + 260t$, the term $260t$ is the total of $t$ equal monthly payments, so 260 is the amount, in dollars, of each monthly payment. (2,600 is the down payment.)
 
 
 37.
@@ -3796,7 +3996,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Rewrite $-3x + y = 20$ as $y = 3x + 20$: slope 3. Line $h$ is perpendicular, so its slope is $-\frac{1}{3}$, and it passes through the origin: $y = -\frac{1}{3}x$. Then $t = -\frac{1}{3} \cdot 18 = -6$.
 
 
 38.
@@ -3812,7 +4012,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 2.419 is the coefficient of $L$, so it is the change in estimated height $H$ for each increase of 1 inch in femur length $L$.
 
 
 39.
@@ -3826,7 +4026,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $210 + 8 \cdot 10 = 210 + 80 = 290$ centimeters.
 
 
 40.
@@ -3840,7 +4040,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The blanket starts at 110 $\text{in}^2$, and each of the $x$ pieces adds 64 $\text{in}^2$: $y = 110 + 64x$.
 
 
 41.
@@ -3852,7 +4052,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. In the figure, line $j$ passes through $(0, -5)$ and $(1, -1)$, so its slope is $\frac{-1 - (-5)}{1 - 0} = 4$. Parallel lines have equal slopes, so line $k$ also has slope 4.
 
 
 42.
@@ -3866,7 +4066,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $f(x) = \frac{2x}{15} = \frac{2}{15}x$, which is in the form $y = mx$, so the slope is $\frac{2}{15}$.
 
 
 43.
@@ -3880,7 +4080,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line is $y = -\frac{4}{7}x + 12$. Set $y = 0$: $\frac{4}{7}x = 12$, so $x = 12 \cdot \frac{7}{4} = 21$, giving $(21, 0)$.
 
 
 44.
@@ -3890,7 +4090,7 @@ Answer: 208
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 208. In $f(x) = a + bx$, $a = f(0)$, the weight at birth, which is 208 pounds ($b = 3$ is the daily gain).
 
 
 45.
@@ -3910,7 +4110,15 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line passes through $(-12, 46)$ and the $y$-intercept $(0, -14)$.
+
+Slope: $\frac{-14 - 46}{0 - (-12)} = \frac{-60}{12} = -5$, so the line is $y = -5x - 14$.
+
+Find $a$ from $(a, 16)$: $-5a - 14 = 16$, so $-5a = 30$ and $a = -6$.
+
+Find $b$ from $(2, b)$: $b = -5 \cdot 2 - 14 = -24$.
+
+So $a + b = -6 + (-24) = -30$.
 
 
 46.
@@ -3920,7 +4128,17 @@ Answer: −21
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -21.
+
+Slope of line $s$: $\frac{\frac{7}{8} - \left(-\frac{17}{8}\right)}{6 - (-3)} = \frac{\frac{24}{8}}{9} = \frac{3}{9} = \frac{1}{3}$.
+
+Line $t$ is perpendicular, so its slope is the negative reciprocal, $-3$.
+
+Use the points on line $t$: $\frac{78 - 39}{k - (-8)} = -3$, so $\frac{39}{k + 8} = -3$.
+
+Then $k + 8 = \frac{39}{-3} = -13$, so $k = -21$.
+
+A common trap is using slope $\frac{1}{3}$ for line $t$, which gives $k + 8 = 117$ and $k = 109$.
 
 
 47.
@@ -3936,7 +4154,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the graph, the line starts at 13 ounces and drops to 10 ounces at $x = 12$ (it falls 1 ounce every 4 hours: $13 - \frac{12}{4} = 10$).
 
 
 48.
@@ -3946,7 +4164,11 @@ Answer: 0.529
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.529. Slope from $(-3, -60)$ and $(5, 76)$: $\frac{76 - (-60)}{5 - (-3)} = \frac{136}{8} = 17$.
+
+Using $(-3, -60)$ and $(v, 0)$: $\frac{0 - (-60)}{v - (-3)} = 17$, so $v + 3 = \frac{60}{17}$.
+
+Then $v = \frac{60}{17} - 3 = \frac{9}{17} \approx 0.529$.
 
 
 49.
@@ -3960,7 +4182,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. On day $x$, $x - 1$ days have passed since day 1, so $m = 253 - 4(x - 1) = 253 - 4x + 4 = -4x + 257$. (Check: $x = 1$ gives $-4 + 257 = 253$.)
+
+Choice C would give 253 grams on day 0, not day 1.
 
 
 50.
@@ -3980,7 +4204,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $y$ increases by 1 each time $x$ increases by 1, so the slope is 1, and $y = 8$ when $x = 0$: $y = x + 8$.
 
 
 51.
@@ -3994,7 +4218,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The one-time fee is the charge when $x = 0$ months: $y = 50 \cdot 0 + 120 = 120$ dollars. (50 is the monthly fee.)
 
 
 52.
@@ -4004,7 +4228,7 @@ Answer: 36/13
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36/13. Use the slope between $(-6, 0)$ and $(0, p)$: $\frac{p - 0}{0 - (-6)} = \frac{p}{6} = \frac{6}{13}$, so $p = \frac{36}{13}$.
 
 
 53.
@@ -4020,7 +4244,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, line $k$ passes through $(-2, 2)$ and $(2, -3)$, so its slope is $\frac{-3 - 2}{2 - (-2)} = -\frac{5}{4}$.
+
+Line $j$ is perpendicular, so its slope is $\frac{4}{5}$. Through $(16, 22)$: $22 = \frac{4}{5} \cdot 16 + b = \frac{64}{5} + b$, so $b = \frac{110}{5} - \frac{64}{5} = \frac{46}{5}$.
 
 
 54.
@@ -4036,7 +4262,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the graph, the line crosses the $y$-axis at 4 and the $x$-axis at 2, so the slope is $\frac{0 - 4}{2 - 0} = -2$ and $f(x) = -2x + 4$.
 
 
 55.
@@ -4050,7 +4276,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope $= \frac{1 - 17}{8 - 4} = \frac{-16}{4} = -4$. Then $f(4) = -16 + b = 17$, so $b = 33$ and $f(x) = -4x + 33$.
 
 
 56.
@@ -4066,7 +4292,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. December 2014 is 12 months after December 2013, so find $s(12)$. In the graph, the line falls from 120 at $x = 0$ to 50 at $x = 30$, a drop of $\frac{70}{30} = \frac{7}{3}$ per month, so $s(12) \approx 120 - \frac{7}{3} \cdot 12 = 92$. The closest choice is 91.
 
 
 57.
@@ -4082,7 +4308,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. April 2016 is 12 months after April 2015, so find $s(12)$. In the graph, the line falls from 81 at $x = 0$ to 11 at $x = 30$, a drop of $\frac{70}{30} = \frac{7}{3}$ per month, so $s(12) \approx 81 - \frac{7}{3} \cdot 12 = 81 - 28 = 53$.
 
 
 58.
@@ -4096,7 +4322,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Write $y = \frac{x}{9} + b$ and substitute $(45, -8)$: $-8 = 5 + b$, so $b = -13$ and $y = \frac{x}{9} - 13$.
 
 
 59.
@@ -4112,7 +4338,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the line has $x$-intercept 2 and $y$-intercept $-4$.
+
+At the $x$-intercept, $y = 0$: $a \cdot 2 = 32$, so $a = 16 > 0$. At the $y$-intercept, $x = 0$: $b \cdot (-4) = 32$, so $b = -8 < 0$.
 
 
 60.
@@ -4128,7 +4356,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the graph, the resistivity is about 10 at 200 kelvins and about 40 at 700 kelvins, a rise of 30 over 500 kelvins, which is $\frac{30}{5} = 6$ nanoohm $\cdot$ meters per 100 kelvins.
+
+Choice C is wrong because at 300 kelvins the graph is only about 16, and choice D is wrong because the graph is increasing.
 
 
 61.
@@ -4142,7 +4372,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Apparent length $= 3.5 \times$ actual length, a positive constant times the input, so it is an increasing linear function.
 
 
 62.
@@ -4156,7 +4386,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the first 3 hours there are $10 - 3 = 7$ additional hours: $1{,}050 + 7 \cdot 250 = 1{,}050 + 1{,}750 = 2{,}800$ dollars.
 
 
 63.
@@ -4170,7 +4400,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since $g(x + 1) - g(x) = 2$, the slope is 2, so $g(x) = 2x + b$. Substitute $g(9) = 11$: $18 + b = 11$, so $b = -7$ and $g(x) = 2x - 7$.
 
 
 64.
@@ -4184,7 +4414,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The plane drops 1,800 feet every minute, so its distance below the cruising altitude grows by the same 1,800 feet each minute. A constant increase is linear growth.
 
 
 65.
@@ -4198,7 +4428,15 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Line $p$ has slope $\frac{7}{5}$, so the perpendicular line $r$ has slope $-\frac{5}{7}$.
+
+Rewrite $ax + by = 1$ as $y = -\frac{a}{b}x + \frac{1}{b}$. Its slope is $-\frac{a}{b}$, so $-\frac{a}{b} = -\frac{5}{7}$, which gives $a = \frac{5}{7}b$.
+
+Line $r$ passes through $(12, 7)$: $12a + 7b = 1$. Substitute $a = \frac{5}{7}b$: $\frac{60}{7}b + \frac{49}{7}b = 1$, so $\frac{109}{7}b = 1$ and $b = \frac{7}{109}$.
+
+(Check: $a = \frac{5}{109}$, and $12 \cdot \frac{5}{109} + 7 \cdot \frac{7}{109} = \frac{60 + 49}{109} = 1$.)
+
+Choice C is the value of $a$, not $b$.
 
 
 66.
@@ -4218,7 +4456,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From $x = -5$ to $x = 0$, $y$ changes from $n + 64$ to $n$: slope $= \frac{n - (n + 64)}{0 - (-5)} = -\frac{64}{5}$. The constant $n$ cancels.
 
 
 67.
@@ -4232,7 +4470,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Parallel lines have equal slopes, and line $c$ has slope 2, so line $d$ has slope 2.
 
 
 68.
@@ -4246,7 +4484,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The slope is $-\frac{7}{2}$, so $y = -\frac{7}{2}x + b$. Substitute $(-2, 5)$: $5 = 7 + b$, so $b = -2$ and $y = -\frac{7}{2}x - 2$.
 
 
 69.
@@ -4262,7 +4500,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the graph, the line meets the $x$-axis at $(20, 0)$: the company can buy 20 boxes of cups and 0 boxes of mugs for \$880. So one box of cups costs $\frac{880}{20} = 44$ dollars.
+
+Choice D is the price per box of mugs, since the line meets the $y$-axis at 10 and $\frac{880}{10} = 88$.
 
 
 70.
@@ -4282,7 +4522,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each increase of 2 in $x$ decreases $y$ by 18, so the slope is $\frac{-18}{2} = -9$.
 
 
 71.
@@ -4296,7 +4536,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The slope of line $q$ is $-\frac{1}{7}$. A perpendicular slope is the negative reciprocal: $7$.
 
 
 72.
@@ -4310,7 +4550,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The slope is $\frac{23 - 10}{1 - 0} = 13$ and the $y$-intercept is 10, so $y = 13x + 10$. Subtract $y$ from both sides: $13x - y + 10 = 0$.
 
 
 73.
@@ -4326,7 +4566,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Solve for $y$: $10y = -9x + 24$, so $y = -\frac{9}{10}x + \frac{12}{5}$. The $y$-intercept is $(0, \frac{12}{5})$.
+
+Shifting up 5 units adds 5 to the $y$-coordinate: $\frac{12}{5} + 5 = \frac{12}{5} + \frac{25}{5} = \frac{37}{5}$. Choice B is the intercept before the shift.
 
 
 74.
@@ -4340,7 +4582,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A slope of 0 means the line is horizontal, so every point has the same $y$-value as $(8, 4)$: $y = 4$.
 
 
 75.
@@ -4356,7 +4598,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, line $k$ passes through $(0, 5)$ and $(4, 0)$, so its slope is $\frac{0 - 5}{4 - 0} = -\frac{5}{4}$. Line $j$ is perpendicular, so its slope is $\frac{4}{5}$.
+
+Substitute $(-15, -22)$ into $y = \frac{4}{5}x + b$: $-22 = -12 + b$, so $b = -10$ and $y = \frac{4}{5}x - 10$.
 
 
 76.
@@ -4370,7 +4614,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line starts at 201 people and loses 12 people each minute, so $p(t) = 201 - 12t = -12t + 201$.
 
 
 77.
@@ -4384,7 +4628,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Parallel lines have equal slopes, and $y = \frac{5}{2}x + 8$ has slope $\frac{5}{2}$.
 
 
 78.
@@ -4404,7 +4648,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. From $x = -13$ to $x = 13$, $y$ changes by $(28 - \frac{13}{28}) - (28 + \frac{13}{28}) = -\frac{26}{28}$, so the slope is $\frac{-26/28}{26} = -\frac{1}{28}$.
+
+The table shows $y = 28 - \frac{x}{28}$ (for example, $x = -1$ gives $28 + \frac{1}{28}$). Set $y = 0$: $\frac{x}{28} = 28$, so $x = 28 \cdot 28 = 784$. The $x$-intercept is $(784, 0)$.
 
 
 79.
@@ -4414,7 +4660,17 @@ Answer: 45
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 45.
+
+Find the slope of line $s$: $x - 3y = 21$ gives $y = \frac{1}{3}x - 7$, so its slope is $\frac{1}{3}$.
+
+Line $t$ is perpendicular, so its slope is the negative reciprocal, $-3$.
+
+Use the two points on line $t$: $\frac{-k - 0}{60 - k} = -3$.
+
+Multiply both sides by $60 - k$: $-k = -180 + 3k$, so $4k = 180$ and $k = 45$.
+
+(Check: the points are $(45, 0)$ and $(60, -45)$, and $\frac{-45}{15} = -3$.)
 
 
 80.
@@ -4428,7 +4684,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $(2, 9)$ into $y = x + b$: $9 = 2 + b$, so $b = 7$.
 
 
 81.
@@ -4442,7 +4698,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 2$: $y = 66 \cdot 2 = 132$ kilometers.
 
 
 82.
@@ -4458,7 +4714,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the line passes through $(0, 11)$ and $(12, 0)$.
+
+Substitute $(12, 0)$ into $11x + By = C$: $11 \cdot 12 + B \cdot 0 = C$, so $C = 132$. (Then $(0, 11)$ gives $11B = 132$, so $B = 12$.)
 
 
 83.
@@ -4474,7 +4732,17 @@ Answer: 52
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 52.
+
+Since $g(x) = \frac{f(x)}{x + 6}$, $f(x) = (x + 6)\,g(x)$. Use the table to find values of $f$:
+
+$f(-20) = (-14)(2) = -28$, $f(-10) = (-4)(-3) = 12$, $f(1) = (7)(8) = 56$.
+
+Slope of $f$: $\frac{12 - (-28)}{-10 - (-20)} = \frac{40}{10} = 4$. (Check: $\frac{56 - 12}{1 - (-10)} = \frac{44}{11} = 4$.)
+
+The $y$-intercept is $f(0)$. Going from $x = 1$ back to $x = 0$ subtracts one slope: $f(0) = 56 - 4 = 52$.
+
+A common trap is to use the $g(x)$ values directly as if they were $f(x)$; $g$ is not linear.
 
 
 84.
@@ -4484,7 +4752,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Parallel lines have equal slopes, and $y = 4x - 5$ has slope 4.
 
 
 85.
@@ -4494,7 +4762,7 @@ Answer: −31
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -31. The slope is $m = \frac{11 - 5}{7 - 6} = 6$. Substitute $(6, 5)$: $5 = 6 \cdot 6 + b$, so $b = 5 - 36 = -31$.
 
 
 86.
@@ -4508,7 +4776,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first day costs \$24 and each of the other $t - 1$ days costs \$12: $C = 24 + 12(t - 1) = 12t + 12$.
 
 
 87.
@@ -4524,7 +4792,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, the line passes through $(0, 100)$ and $(5, 220)$, so the slope is $\frac{220 - 100}{5} = 24$ dollars per game. The slope is the cost of each additional game, \$24.
+
+Choice B describes the $y$-intercept (the system alone costs \$100), not the slope.
 
 
 88.
@@ -4538,7 +4808,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At $t = 0$ (before any lowering), $d(0) = 19$. So 19 is the flag's distance from the ground, in feet, before it is lowered.
 
 
 89.
@@ -4552,7 +4822,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $f(x) = \frac{7}{15}x$ has the form $y = mx$, so the slope is $\frac{7}{15}$.
 
 
 90.
@@ -4562,7 +4832,13 @@ Answer: 36/13
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36/13.
+
+Line $j$ has slope $\frac{6 - 0}{0 - 9} = -\frac{2}{3}$ and $y$-intercept 6, so $j$: $y = -\frac{2}{3}x + 6$.
+
+Line $k$ is perpendicular, so its slope is $\frac{3}{2}$. It passes through the origin, so $k$: $y = \frac{3}{2}x$.
+
+Set the equations equal: $\frac{3}{2}x = -\frac{2}{3}x + 6$. Multiply by 6: $9x = -4x + 36$, so $13x = 36$ and $x = \frac{36}{13}$.
 
 
 91.
@@ -4576,7 +4852,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $s = 100$: $t = 18 \cdot 100 + 15 = 1{,}815$ minutes.
 
 
 92.
@@ -4590,7 +4866,11 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Metal Y increases by 16 grams for every 8 grams of metal X, so the slope is $\frac{16}{8} = 2$.
+
+The line passes through the initial amounts $(300, 20)$: $y - 20 = 2(x - 300)$, so $y = 2x - 600 + 20 = 2x - 580$.
+
+Choice A wrongly uses 20 as the $y$-intercept, but $y = 20$ when $x = 300$, not when $x = 0$.
 
 
 93.
@@ -4604,7 +4884,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first day costs \$18 and each of the other $t - 1$ days costs \$9: $C = 18 + 9(t - 1) = 9t + 9$.
 
 
 94.
@@ -4624,7 +4904,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each time divided by its distance is the same: $\frac{6}{0.15} = \frac{10}{0.25} = \frac{14}{0.35} = 40$. So $t = 40d$.
 
 
 95.
@@ -4634,7 +4914,7 @@ Answer: 1/2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. The slope of line $p$ is $\frac{-6 - 4}{2 - (-3)} = \frac{-10}{5} = -2$. Line $s$ is perpendicular, so its slope is the negative reciprocal, $\frac{1}{2}$ (or 0.5).
 
 
 96.
@@ -4648,7 +4928,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speed starts at 23 mph (the $y$-intercept) and decreases by 4.1 mph each second (slope $-4.1$): $f(x) = -4.1x + 23$.
 
 
 97.
@@ -4664,7 +4944,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the graph, the line passes through $(0, 100)$ and $(10, 270)$, so the slope is $\frac{270 - 100}{10} = 17$ dollars per game. The slope is the cost of each game, \$17.
+
+Choice D describes the $y$-intercept (the system alone costs \$100), not the slope.
 
 
 98.
@@ -4678,7 +4960,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $f(x) = mx + b$, the slope is the coefficient of $x$: $-\frac{4}{13}$.
 
 
 99.
@@ -4692,7 +4974,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Line $k$ has slope 3. A perpendicular slope is the negative reciprocal: $-\frac{1}{3}$.
 
 
 100.
@@ -4706,7 +4988,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The slope is $\frac{25 - 17}{5 - 3} = 4$. Substitute $(3, 17)$ into $h(x) = 4x + b$: $17 = 12 + b$, so $b = 5$ and $h(x) = 4x + 5$.
 
 
 101.
@@ -4720,7 +5002,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first hour costs \$175, and each of the remaining $x - 1$ hours costs \$65, which is $65(x - 1)$. Add the gas cost $w$: $y = 175 + 65(x - 1) + w$.
+
+Choice C charges \$65 for every hour, including the first, so it counts the first hour twice.
 
 
 102.
@@ -4741,7 +5025,11 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The slope is $\frac{114 - 162}{-6 - (-12)} = \frac{-48}{6} = -8$. Substitute $(6, 18)$ into $y = -8x + b$: $18 = -48 + b$, so $b = 66$.
+
+So $y = -8x + 66$, or $8x + y = 66$. Multiply by 6: $48x + 6y = 396$. (Check $(12, -30)$: $576 - 180 = 396$.)
+
+Choice A multiplies only the left side by 6.
 
 
 103.
@@ -4751,7 +5039,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Each rental increases $m$ by 1 and lowers $f(m)$ by 4, so \$4 is withdrawn per movie.
 
 
 104.
@@ -4765,7 +5053,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The $y$-intercept is $f(0) = 90$: before making any candles, Eli had about 90 ounces of wax. (The 9 is the wax used per candle, the slope.)
 
 
 105.
@@ -4779,7 +5067,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The slope is $\frac{44.15 - 43.31}{15 - 11} = \frac{0.84}{4} = 0.21$. Substitute $(11, 43.31)$: $43.31 = 0.21 \cdot 11 + b = 2.31 + b$, so $b = 41$ and $f(x) = 0.21x + 41$.
 
 
 106.
@@ -4793,7 +5081,15 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Expand: $f(x) = -2x - 12 + k$.
+
+Substitute $(-2, t)$: $t = 4 - 12 + k = k - 8$.
+
+Substitute $(5, -t)$: $-t = -10 - 12 + k = k - 22$.
+
+Add the two equations to eliminate $t$: $0 = 2k - 30$, so $k = 15$.
+
+(Check: $t = 15 - 8 = 7$ and $-t = 15 - 22 = -7$.)
 
 
 107.
@@ -4807,7 +5103,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Check both points in $5x + 7y = 35$: $(7, 0)$ gives $35 = 35$ and $(0, 5)$ gives $35 = 35$. Choice B swaps the coefficients, so it gives $(5, 0)$ and $(0, 7)$.
 
 
 108.
@@ -4827,7 +5123,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Water divided by area is the same in every row: $\frac{4{,}896}{2{,}720} = \frac{7{,}344}{4{,}080} = \frac{9{,}792}{5{,}440} = 1.8$. So $f(x) = 1.8x$.
 
 
 ## Math
@@ -4838,7 +5134,7 @@ Answer: 8
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. Line $q$ has slope $-\frac{1}{8}$, and a perpendicular slope is the negative reciprocal: 8.
 
 
 2.
@@ -4852,7 +5148,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Since $h(0) = 0$, the $y$-intercept is 0. The slope is $\frac{6 - 0}{7 - 0} = \frac{6}{7}$, so $h(x) = \frac{6}{7}x$.
 
 
 3.
@@ -4868,7 +5164,9 @@ Answer: 9.9
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9.9. Each increase of 20 in $x$ raises $r(x)$ by 9, so the slope is $\frac{9}{20} = 0.45$.
+
+From $x = -1$ to $x = 1$, $x$ increases by 2: $r(1) = 9 + 2 \cdot 0.45 = 9.9$.
 
 
 4.
@@ -4882,7 +5180,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first day costs $64n$ dollars and each of the other $x - 1$ days costs $32n$: $C(x) = 64n + 32n(x - 1) = 32nx + 32n$.
+
+Choice B charges $32n$ for every day and adds $64n$ on top, which counts the first day twice.
 
 
 5.
@@ -4892,7 +5192,7 @@ Answer: 3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. $a$ is the slope: $a = \frac{12 - (-9)}{3 - (-4)} = \frac{21}{7} = 3$.
 
 
 6.
@@ -4906,7 +5206,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Solve for $y$: $2y = -12x + 9$, so $y = -6x + \frac{9}{2}$ and line $p$ has slope $-6$. A perpendicular slope is the negative reciprocal: $\frac{1}{6}$.
 
 
 7.
@@ -4916,7 +5216,7 @@ Answer: 3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. Parallel lines have equal slopes, and $y = 3x - 9$ has slope 3.
 
 
 8.
@@ -4936,7 +5236,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The slope is $\frac{-18 - (-10)}{5 - 1} = \frac{-8}{4} = -2$. Substitute $(1, -10)$ into $f(x) = -2x + b$: $-10 = -2 + b$, so $b = -8$.
+
+So $f(x) = -2x - 8 = -2(x + 4)$. (Check $x = 10$: $-2(14) = -28$.)
 
 
 9.
@@ -4950,7 +5252,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The slope is $\frac{-\frac{13}{4} - \frac{15}{4}}{20 - (-8)} = \frac{-7}{28} = -\frac{1}{4}$, which rules out A and B.
+
+Substitute $(-8, \frac{15}{4})$ into $f(x) = -\frac{1}{4}x + b$: $\frac{15}{4} = 2 + b$, so $b = \frac{7}{4}$. (Check: $f(20) = -5 + \frac{7}{4} = -\frac{13}{4}$.)
 
 
 10.
@@ -4964,7 +5268,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At the $x$-intercept $y = 0$: $px = 1$, so $x = \frac{1}{p}$. The intercept is $(\frac{1}{p}, 0)$.
 
 
 11.
@@ -4978,7 +5282,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Solve for $y$: $-3y = -6x - 16$, so $y = 2x + \frac{16}{3}$. The slope is 2.
 
 
 12.
@@ -4992,7 +5296,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first hour costs \$115 and each of the other $x - 1$ hours costs \$60: $y = 115 + 60(x - 1) + z = 60x + 55 + z$.
+
+Choice A forgets that the first hour costs \$55 more than the other hours.
 
 
 13.
@@ -5023,7 +5329,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The slope $-0.05$ means the gas left drops by 0.05 gallon for each mile driven. So about 0.05 gallon is used per mile.
 
 
 15.
@@ -5039,7 +5345,11 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, the line passes through $(0, 2)$ and $(1, 7)$, so the graph is $y = 5x + 2$. That means $h(x - 26) = 5x + 2$.
+
+Let $u = x - 26$, so $x = u + 26$: $h(u) = 5(u + 26) + 2 = 5u + 132$. So $h(x) = 5x + 132$.
+
+Choice C adds 26 to the intercept instead of $5 \cdot 26 = 130$.
 
 
 16.
@@ -5053,7 +5363,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In $y = mx + b$, the slope is the coefficient of $x$: $\frac{1}{11}$.
 
 
 17.
@@ -5063,7 +5373,7 @@ Answer: 0.75
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.75. Solve for $y$: $4y = 3x + 11$, so $y = \frac{3}{4}x + \frac{11}{4}$. Parallel lines have equal slopes: $\frac{3}{4} = 0.75$.
 
 
 18.
@@ -5077,7 +5387,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both points have $x = 8$, so the line is vertical: $x = 8$.
 
 
 19.
@@ -5091,7 +5401,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The $y$-intercept is where $x = 0$ (0 triangles): $4y = 192$, so $y = 48$ squares.
+
+Choice D describes the $x$-intercept ($3x = 192$, so $x = 64$), not the $y$-intercept.
 
 
 20.
@@ -5107,7 +5419,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the graph, the line passes through $(0, 0)$ and $(4, 240)$, so the slope is $\frac{240}{4} = 60$ dumplings per minute.
 
 
 `});

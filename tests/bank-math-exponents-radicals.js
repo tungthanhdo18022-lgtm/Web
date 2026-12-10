@@ -21,7 +21,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Subtract $5c$: $b^2 = 9d - 5c$. Take the square root of both sides, keeping both signs: $b = \pm\sqrt{9d - 5c}$. (The condition $d > \frac{5}{9}c$ makes $9d - 5c$ positive.)
 
 
 2.
@@ -35,7 +35,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Combine the fractions: $\frac{x^{20}(x - 4) + 4x^{20}}{5x^2} = \frac{x^{21} - 4x^{20} + 4x^{20}}{5x^2} = \frac{x^{21}}{5x^2} = \frac{1}{5}x^{19}$. So $c = 19$.
 
 
 3.
@@ -49,7 +49,15 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The expression under the root is a perfect square: $x^2 - 20x + 100 = (x - 10)^2$, so $\sqrt{(x - 10)^2} = |x - 10|$.
+
+The equation becomes $|x - 10| = 11x$. An absolute value is never negative, so $x \ge 0$.
+
+Case $x - 10 = 11x$: $x = -1$, rejected because $x \ge 0$.
+
+Case $10 - x = 11x$: $12x = 10$, so $x = \frac{5}{6}$. Check: $\left|\frac{5}{6} - 10\right| = \frac{55}{6}$ and $11 \cdot \frac{5}{6} = \frac{55}{6}$.
+
+Choices A and D include $-1$, which makes the left side 11 but the right side $-11$.
 
 
 4.
@@ -59,7 +67,11 @@ Answer: 17/32
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 17/32. Write both roots as powers: $n^{\frac{5}{2}} = k^{\frac{4}{5}}$.
+
+Raise both sides to the power $\frac{5}{4}$: $k = n^{\frac{5}{2} \cdot \frac{5}{4}} = n^{\frac{25}{8}}$.
+
+Set the exponents equal: $4a + 1 = \frac{25}{8}$, so $4a = \frac{17}{8}$ and $a = \frac{17}{32}$.
 
 
 5.
@@ -69,7 +81,17 @@ Answer: 111
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 111. A square root is never negative, so any solution needs $28 - x \ge 0$.
+
+Let $u = 28 - x$, so $x = 28 - u$ and $u \ge 0$. The equation becomes $\sqrt{k - 28 + u} = u$. Squaring: $u^2 - u + (28 - k) = 0$.
+
+The original equation has exactly one solution when this quadratic has exactly one root with $u \ge 0$.
+
+If the discriminant is 0: $1 - 4(28 - k) = 0$, so $4k = 111$. The double root is $u = \frac{1}{2} \ge 0$, so there is exactly one solution.
+
+If the discriminant is positive, the two roots add to 1, so the larger root is positive. Exactly one solution then needs the smaller root to be negative, so the product $28 - k < 0$, meaning $k > 28$ and $4k > 112$.
+
+If the discriminant is negative ($4k < 111$), there is no solution. So the minimum value of $4k$ is 111.
 
 
 6.
@@ -79,7 +101,7 @@ Answer: 18
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. Multiply the coefficients and add the exponents: $(6x^2)(3x^7) = 18x^{2 + 7} = 18x^9$. So $b = 18$.
 
 
 7.
@@ -93,7 +115,15 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Multiply every term by $20xyz$ to clear the fractions:
+
+$4z + 20x^2y^2z^2 = 5x$.
+
+Isolate $y^2$: $20x^2z^2y^2 = 5x - 4z$, so $y^2 = \frac{5x - 4z}{20x^2z^2}$.
+
+Since $y > 0$, take the positive square root: $y = \sqrt{\frac{5x - 4z}{20x^2z^2}}$.
+
+Choice A is $y^2$, not $y$.
 
 
 8.
@@ -104,7 +134,13 @@ Answer: 23/30
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 23/30. Write the root as a power: $p^{\frac{2}{5}} = t^{\frac{3}{4}}$.
+
+Substitute $t = p^{2n - 1}$: $p^{\frac{2}{5}} = p^{\frac{3}{4}(2n - 1)}$.
+
+Since $p > 1$, the exponents are equal: $\frac{3}{4}(2n - 1) = \frac{2}{5}$, so $2n - 1 = \frac{8}{15}$.
+
+Then $2n = \frac{23}{15}$ and $n = \frac{23}{30}$.
 
 
 9.
@@ -119,7 +155,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Subtract 34: $\sqrt{w} = 6$. Square both sides: $w = 36$.
 
 
 10.
@@ -133,7 +169,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Divide the coefficients and subtract the exponents: $\frac{6}{18}v^{12 - 3} = \frac{1}{3}v^9 = \frac{v^9}{3}$.
 
 
 11.
@@ -147,7 +183,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\sqrt[12]{x^5y^5} = \sqrt[12]{(xy)^5} = (xy)^{\frac{5}{12}}$: the power goes on top and the root index goes on the bottom.
 
 
 12.
@@ -162,7 +198,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Square both sides: $2x + 19 = 25$, so $2x = 6$ and $x = 3$.
 
 
 13.
@@ -176,7 +212,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A square root is the power $\frac{1}{2}$: $\sqrt{x^{197}} = x^{\frac{197}{2}}$.
 
 
 14.
@@ -190,7 +226,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A power of $\frac{1}{17}$ is a 17th root: $x^{\frac{1}{17}} = \sqrt[17]{x}$.
 
 
 15.
@@ -205,7 +241,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Square both sides: $r^2 = 9w - 5$. Add 5: $9w = r^2 + 5$. Divide by 9: $w = \frac{r^2}{9} + \frac{5}{9}$. Choice D forgets to divide the 5 by 9.
 
 
 16.
@@ -219,7 +255,15 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $R = 41$: $\frac{CV^2}{P} = \sqrt{41P}$.
+
+Square both sides: $\frac{C^2V^4}{P^2} = 41P$.
+
+Multiply by $P^2$: $C^2V^4 = 41P^3$, so $P^3 = \frac{C^2V^4}{41}$.
+
+Take the cube root: $P = \sqrt[3]{\frac{C^2V^4}{41}}$.
+
+Choice B still has $P$ on the right side, so it does not express $P$ in terms of $C$ and $V$; choice C flips the fraction.
 
 
 17.
@@ -236,7 +280,15 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Simplify the given expression. Numerator: $\sqrt[3]{x^{17}y^5} = x^{\frac{17}{3}}y^{\frac{5}{3}}$. Denominator: since $y > 0$, $\sqrt[8]{y^8} = y$, so it is $5x^2y$.
+
+Divide: $\frac{1}{5}x^{\frac{17}{3} - 2}y^{\frac{5}{3} - 1} = \frac{1}{5}x^{\frac{11}{3}}y^{\frac{2}{3}}$.
+
+Expression I: $\frac{x^{\frac{14}{3}}y^{\frac{5}{3}}}{5xy} = \frac{1}{5}x^{\frac{14}{3} - 1}y^{\frac{5}{3} - 1} = \frac{1}{5}x^{\frac{11}{3}}y^{\frac{2}{3}}$. It matches.
+
+Expression II: $\frac{\sqrt[3]{x^{11}y^2}}{5} = \frac{1}{5}x^{\frac{11}{3}}y^{\frac{2}{3}}$. It matches.
+
+So both I and II are equivalent to the given expression.
 
 
 18.
@@ -250,7 +302,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Set $4\sqrt{x} = 28$: $\sqrt{x} = 7$, so $x = 49$. Choice B is $\sqrt{x}$, not $x$.
 
 
 19.
@@ -265,7 +317,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\sqrt{(x + 15)^2} = |x + 15|$, and $|x + 15| = x + 15$ exactly when $x + 15 \ge 0$, that is, $x \ge -15$. So the least solution is $-15$. (For $x = -16$, the left side is 1 but the right side is $-1$.)
 
 
 20.
@@ -276,7 +328,7 @@ Answer: 3/4
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/4. Write both as powers: $x^{\frac{m}{3}} = x^{\frac{1}{4}}$. Since $x > 1$, the exponents are equal: $\frac{m}{3} = \frac{1}{4}$, so $m = \frac{3}{4}$.
 
 
 21.
@@ -291,7 +343,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Multiply both sides by $v^2$: $47v^2 = 2K$. Divide by 47: $v^2 = \frac{2K}{47}$. Since $v > 0$, $v = \sqrt{\frac{2K}{47}}$.
 
 
 22.
@@ -301,7 +353,13 @@ Answer: 55
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 55. Substitute $s = 53p$: $\sqrt{53p + 110} = p$. A square root is never negative, so $p \ge 0$.
+
+Square both sides: $53p + 110 = p^2$, so $p^2 - 53p - 110 = 0$.
+
+Factor: $(p - 55)(p + 2) = 0$, so $p = 55$ or $p = -2$.
+
+Reject $p = -2$ because $p \ge 0$. Check $p = 55$: $\sqrt{53 \cdot 55 + 110} = \sqrt{3{,}025} = 55$.
 
 
 23.
@@ -311,7 +369,11 @@ Answer: 7/16
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7/16. Write both roots as powers: $n^{\frac{5}{4}} = k^{\frac{2}{3}}$.
+
+Raise both sides to the power $\frac{3}{2}$: $k = n^{\frac{5}{4} \cdot \frac{3}{2}} = n^{\frac{15}{8}}$.
+
+Set the exponents equal: $2a + 1 = \frac{15}{8}$, so $2a = \frac{7}{8}$ and $a = \frac{7}{16}$.
 
 
 24.
@@ -325,7 +387,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A power of $\frac{1}{2}$ is a square root of the whole base: $(158y)^{\frac{1}{2}} = \sqrt{158y}$.
 
 
 25.
@@ -340,7 +402,15 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Set $f(a) = -9a$: $\sqrt{6a + 7} = -9a$. A square root is never negative, so $-9a \ge 0$, meaning $a \le 0$.
+
+Square both sides: $6a + 7 = 81a^2$, so $81a^2 - 6a - 7 = 0$.
+
+Quadratic formula: $a = \frac{6 \pm \sqrt{36 + 2{,}268}}{162} = \frac{6 \pm 48}{162}$, so $a = \frac{1}{3}$ or $a = -\frac{7}{27}$.
+
+Reject $\frac{1}{3}$ because $a \le 0$. Check $a = -\frac{7}{27}$: $6a + 7 = \frac{49}{9}$, whose square root is $\frac{7}{3}$, and $-9 \cdot \left(-\frac{7}{27}\right) = \frac{7}{3}$.
+
+Choice D is the extraneous root created by squaring.
 
 
 26.
@@ -355,7 +425,13 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The expression under the root is a perfect square: $x^2 - 16x + 64 = (x - 8)^2$, so the equation is $|x - 8| = 2x$. An absolute value is never negative, so $x \ge 0$.
+
+Case $x - 8 = 2x$: $x = -8$, rejected because $x \ge 0$.
+
+Case $8 - x = 2x$: $x = \frac{8}{3}$. Check: $\left|\frac{8}{3} - 8\right| = \frac{16}{3}$ and $2 \cdot \frac{8}{3} = \frac{16}{3}$.
+
+Choices A and D include $-8$, which makes the left side 16 but the right side $-16$.
 
 
 27.
@@ -369,7 +445,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Subtract exponents: $h^{15 - 5} = h^{10}$ and $q^{7 - 21} = q^{-14}$, so the expression is $\frac{h^{10}}{q^{14}}$. Choice B divides the exponents instead of subtracting.
 
 
 28.
@@ -384,7 +460,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Multiply both sides by $7g$: $7fg = (10x)^2 = 100x^2$. Then $x^2 = \frac{7fg}{100}$, and since $x > 0$, $x = \frac{\sqrt{7fg}}{10}$.
 
 
 29.
@@ -394,7 +470,13 @@ Answer: 167
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 167. Use $(0, -\sqrt{334})$: $h(0) = -\sqrt{c} = -\sqrt{334}$, so $c = 334$.
+
+Use $(2, 0)$: $h(2) = 0$ means $2^2 + 2b + 334 = 0$, so $2b = -338$ and $b = -169$.
+
+Now $h(m) = 0$ means $m^2 - 169m + 334 = 0$. Factor: $(m - 2)(m - 167) = 0$, so $m = 2$ or $m = 167$.
+
+The greatest possible value is 167.
 
 
 30.
@@ -408,7 +490,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Divide by 4: $\sqrt{2x} = 4$. Square: $2x = 16$, so $x = 8$ and $6x = 48$.
 
 
 31.
@@ -422,7 +504,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Write the 7th root as a power: $\left(3^{\frac{1}{7}}t\right)^{\frac{7}{8}} = 3^{\frac{1}{7} \cdot \frac{7}{8}}t^{\frac{7}{8}} = 3^{\frac{1}{8}}t^{\frac{7}{8}} = \sqrt[8]{3t^7}$.
 
 
 32.
@@ -437,7 +519,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Add 25: $\sqrt{12c} = p + 25$. Square: $12c = (p + 25)^2$. Divide by 12: $c = \frac{(p + 25)^2}{12}$.
 
 
 33.
@@ -447,7 +529,7 @@ Answer: 49
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 49. $\sqrt[a]{r^{42}} = r^{\frac{42}{a}}$, so $\frac{42}{a} = \frac{6}{7}$. Then $6a = 294$ and $a = 49$.
 
 
 34.
@@ -472,7 +554,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\sqrt{x^2} = |x|$, which is never negative. If $x \ge 0$: $x = 24 - 5x$, so $6x = 24$ and $x = 4$. If $x < 0$: $-x = 24 - 5x$ gives $x = 6$, which is not negative, so it is rejected. Check: $\sqrt{16} = 4$ and $24 - 20 = 4$.
 
 
 36.
@@ -486,7 +568,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A negative exponent means a reciprocal: $\frac{1}{5y^8} = \frac{1}{5} \cdot y^{-8} = \frac{y^{-8}}{5}$. Choice B would also put 5 to the power $-8$.
 
 
 37.
@@ -500,7 +582,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Square both sides: $x - 6 = 7^2 = 49$. Choice A is $\sqrt{x - 6}$, not $x - 6$.
 
 
 38.
@@ -515,7 +597,17 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Square both sides: $x^2 - 95x + 300 = 11x^2$.
+
+Move everything to one side: $10x^2 + 95x - 300 = 0$. Divide by 5: $2x^2 + 19x - 60 = 0$.
+
+Factor: $(2x - 5)(x + 12) = 0$, so $x = \frac{5}{2}$ or $x = -12$.
+
+Check for extraneous solutions. The left side is a square root, so it is never negative; the right side $x\sqrt{11}$ must also be at least 0, so $x \ge 0$. That rules out $x = -12$ (it gives $-12\sqrt{11} < 0$).
+
+Check $x = \frac{5}{2}$: $\frac{25}{4} - \frac{475}{2} + 300 = \frac{275}{4}$ and $\left(\frac{5}{2}\sqrt{11}\right)^2 = \frac{275}{4}$. It works.
+
+Choice D keeps the extraneous solution $-12$; choices B and C come from sign errors when factoring.
 
 
 39.
@@ -529,7 +621,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Distribute and add exponents of like bases. First term: $x^{-9}y^6z^5 \cdot x^4z^5 = x^{-5}y^6z^{10}$. Second term: $x^{-9}y^6z^5 \cdot y^8z^{-7} = x^{-9}y^{14}z^{-2}$. The sum is $x^{-5}y^6z^{10} + x^{-9}y^{14}z^{-2}$.
 
 
 40.
@@ -554,7 +646,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. When multiplying powers of the same base, add the exponents: $x^6 \cdot x^3 = x^{6 + 3} = x^9$. Choice D multiplies the exponents instead.
 
 
 42.
@@ -569,7 +661,15 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Square both sides: $x - k + 6 = (x - 8)^2 = x^2 - 16x + 64$.
+
+Rearrange: $x^2 - 17x + (58 + k) = 0$.
+
+This quadratic has a real solution only if its discriminant is at least 0: $(-17)^2 - 4(58 + k) \ge 0$, so $289 - 232 - 4k \ge 0$, which gives $57 \ge 4k$, or $k \le \frac{57}{4}$.
+
+Check that $k = \frac{57}{4}$ really works in the original equation. The discriminant is 0, so $x = \frac{17}{2}$. Then $x - 8 = \frac{1}{2} \ge 0$, and $\frac{17}{2} - \frac{57}{4} + 6 = \frac{1}{4}$, with $\sqrt{\frac{1}{4}} = \frac{1}{2}$. It works, so the greatest value is $\frac{57}{4}$.
+
+Choice A is the value of $4k$, not $k$.
 
 
 43.
@@ -583,7 +683,17 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Rewrite everything as powers of $x$.
+
+$\sqrt{x^{9k}} = x^{\frac{9k}{2}}$ and $\sqrt[5]{x^{13}} = x^{\frac{13}{5}}$, so the left side is $x^{\frac{9k}{2} + \frac{13}{5}}$.
+
+The right side is $\frac{x^{\frac{1}{5}}}{x^5} = x^{\frac{1}{5} - 5} = x^{-\frac{24}{5}}$.
+
+Set the exponents equal: $\frac{9k}{2} + \frac{13}{5} = -\frac{24}{5}$, so $\frac{9k}{2} = -\frac{37}{5}$.
+
+Then $k = -\frac{37}{5} \cdot \frac{2}{9} = -\frac{74}{45}$.
+
+Choice B is the magnitude of the right side's exponent, not $k$.
 
 
 44.
@@ -597,7 +707,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $\frac{6}{18} = \frac{1}{3}$, and dividing powers of $x$ subtracts exponents: $\frac{x^{24}}{x^7} = x^{24 - 7} = x^{17}$. So $b = 17$.
 
 
 45.
@@ -611,7 +721,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $\frac{6}{18} = \frac{1}{3}$, and dividing powers of $x$ subtracts exponents: $\frac{x^{22}}{x^5} = x^{22 - 5} = x^{17}$. So $b = 17$.
 
 
 46.
@@ -626,7 +736,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Square both sides: $z^2 = y + 47x$. Subtract $y$: $47x = z^2 - y$. Divide by 47: $x = \frac{z^2 - y}{47}$.
 
 
 47.
@@ -636,7 +746,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. Multiply the coefficients and add the exponents: $(4x^6)(3x) = 12x^{6 + 1} = 12x^7$, so $b = 12$.
 
 
 48.
@@ -650,7 +760,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\sqrt[4]{p^{17}} = p^{\frac{17}{4}}$, and raising to the power $-1$ takes the reciprocal: $\left(p^{\frac{17}{4}}\right)^{-1} = \frac{1}{p^{\frac{17}{4}}}$. Choice A confuses a negative exponent with a negative number; choice C flips the fraction in the exponent.
 
 
 49.
@@ -664,7 +774,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Square both sides: $25(x - 19) = 7$, so $x - 19 = \frac{7}{25}$. Then $x = \frac{475}{25} + \frac{7}{25} = \frac{482}{25}$.
 
 
 50.
@@ -675,7 +785,17 @@ Answer: −45
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -45.
+
+Add 12 to both sides: $x + 45 = \sqrt{x + 45}$.
+
+Let $u = \sqrt{x + 45}$, so $u \ge 0$. The equation becomes $u^2 = u$, so $u(u - 1) = 0$, giving $u = 0$ or $u = 1$.
+
+If $u = 0$, then $x + 45 = 0$, so $x = -45$. If $u = 1$, then $x + 45 = 1$, so $x = -44$.
+
+Both check in the original equation: $-45 + 33 = -12 = \sqrt{0} - 12$ and $-44 + 33 = -11 = \sqrt{1} - 12$.
+
+The smaller solution is $s = -45$.
 
 
 51.
@@ -689,7 +809,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. When multiplying powers of the same base, add the exponents: $x^{20} \cdot x^4 = x^{24}$. Choice D multiplies the exponents instead.
 
 
 52.
@@ -704,7 +824,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Add $47a$ to both sides: $49a = \frac{4b^2}{a}$. Multiply by $a$: $49a^2 = 4b^2$, so $a^2 = \frac{4b^2}{49}$. Since $a$ and $b$ are positive, take the positive square root: $a = \frac{2b}{7}$. Choice D is $a^2$, not $a$.
 
 
 53.
@@ -721,7 +841,15 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Simplify the given expression first. Since $y > 0$, $\sqrt[8]{y^8} = y$.
+
+So the expression is $\frac{x^{11}y^5}{5x^2y} = \frac{x^{11 - 2}y^{5 - 1}}{5} = \frac{x^9y^4}{5}$.
+
+Expression I: $\frac{x^{\frac{8}{3}}y^{\frac{5}{3}}}{5xy} = \frac{x^{\frac{5}{3}}y^{\frac{2}{3}}}{5}$. The exponents are not 9 and 4, so I is not equivalent.
+
+Expression II: $\frac{x^5y^2}{5}$. The exponents are not 9 and 4, so II is not equivalent.
+
+Neither is equivalent. A common trap is dividing exponents (such as $\frac{11}{2}$) instead of subtracting them, or forgetting that $\sqrt[8]{y^8} = y$.
 
 
 54.
@@ -736,7 +864,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Square both sides: $28 = \frac{1}{x}$, so $x = \frac{1}{28}$. Choice D squares 28 by mistake.
 
 
 `});

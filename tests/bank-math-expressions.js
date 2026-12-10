@@ -21,7 +21,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Distribute 14: $14 \cdot x^2 - 14 \cdot 6 = 14x^2 - 84$.
 
 
 2.
@@ -31,7 +31,9 @@ Answer: 45
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 45. Multiply both sides by $x$ (since $x \ne 0$): $\frac{x + 1}{5x} = k$.
+
+Substitute $x = \frac{1}{224}$: $k = \frac{\frac{1}{224} + 1}{5 \cdot \frac{1}{224}} = \frac{\frac{225}{224}}{\frac{5}{224}} = \frac{225}{5} = 45$.
 
 
 3.
@@ -45,7 +47,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Combine like terms: $70y + 40y = (70 + 40)y = 110y$. Adding like terms does not change the exponent.
 
 
 4.
@@ -59,7 +61,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The only like terms are $2nr$ and $4nr$, which add to $6nr$. The terms $7nr^2$ and $5n^2r$ have different exponents, so they stay separate: $7nr^2 + 5n^2r + 6nr$.
 
 
 5.
@@ -73,7 +75,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Multiply both sides by $123x$: $123vx = -w$. Multiply both sides by $-1$: $w = -123vx$.
 
 
 6.
@@ -87,7 +89,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Combine the $x^2$ terms: $9x^2 - 2x^2 = 7x^2$. The constant 9 is unchanged, so the result is $7x^2 + 9$.
 
 
 7.
@@ -101,7 +103,11 @@ Answer: C
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Simplify the second fraction first: $x^2y - 10xy = xy(x - 10)$, so $\frac{y(x - 10)}{xy(x - 10)} = \frac{1}{x}$.
+
+Use the common denominator $x(x - 10)$: $\frac{y + 13}{x - 10} + \frac{1}{x} = \frac{x(y + 13) + (x - 10)}{x(x - 10)} = \frac{xy + 14x - 10}{x^2 - 10x}$.
+
+None of the choices has this form, so multiply top and bottom by $y$: $\frac{xy^2 + 14xy - 10y}{x^2y - 10xy}$, which is choice C.
 
 
 8.
@@ -115,7 +121,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Divide both sides by $4(b + 3)$: $a = \frac{x}{4(b + 3)}$.
 
 
 9.
@@ -129,7 +135,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Subtract every term of $b$: $a - b = 4k + 7r - 9k + 11r - 5 = -5k + 18r - 5$. Choice A forgets to change the sign of the 5.
 
 
 10.
@@ -139,7 +145,7 @@ Answer: 9
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. Since $k > -6$, $k + 6 \ne 0$, so the factor $(k + 6)$ cancels: $\frac{27}{3} = 9$.
 
 
 11.
@@ -154,7 +160,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Add the four fractions on the right using the common denominator $13pqs$: $\frac{1}{p} + \frac{1}{q} + \frac{1}{s} + \frac{1}{13} = \frac{13qs + 13ps + 13pq + pqs}{13pqs}$.
+
+This equals $\frac{1}{R}$, so take the reciprocal of both sides: $R = \frac{13pqs}{13qs + 13ps + 13pq + pqs}$. Choice C is $\frac{1}{R}$, not $R$.
 
 
 12.
@@ -168,7 +176,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Distribute 15: $15 \cdot x + 15 \cdot 10 = 15x + 150$.
 
 
 13.
@@ -183,7 +191,11 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Divide every term by 20: $\frac{1}{p} = \frac{1}{q} - \frac{1}{r} - \frac{1}{s}$.
+
+Isolate $\frac{1}{q}$: $\frac{1}{q} = \frac{1}{p} + \frac{1}{r} + \frac{1}{s} = \frac{rs + ps + pr}{prs}$.
+
+Take the reciprocal: $q = \frac{prs}{pr + ps + rs}$.
 
 
 14.
@@ -194,7 +206,7 @@ Answer: 4
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Subtract the $y$-terms: $9y - 5y = 4y$ (and $9 - 7 = 2$), so the expression is $4y + 2$ and $b = 4$.
 
 
 15.
@@ -208,7 +220,11 @@ Answer: B
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Factor the first denominator: $\pi^2 - x^2 = (\pi - x)(\pi + x)$.
+
+Rewrite the second fraction over this denominator: $\frac{20\pi}{x + \pi} = \frac{20\pi(\pi - x)}{\pi^2 - x^2} = \frac{20\pi^2 - 20\pi x}{\pi^2 - x^2}$.
+
+Subtract: $\frac{20\pi^2 - (20\pi^2 - 20\pi x)}{\pi^2 - x^2} = \frac{20\pi x}{\pi^2 - x^2}$.
 
 
 16.
@@ -222,7 +238,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Distribute 4: $4 \cdot x^2 + 4 \cdot 6 = 4x^2 + 24$.
 
 
 17.
@@ -236,7 +252,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Distribute 19: $19 \cdot x^2 - 19 \cdot 8 = 19x^2 - 152$.
 
 
 18.
@@ -246,7 +262,7 @@ Answer: 6
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. Factor out the greatest common factor $6y^4$: $54y^5 - 36y^4 = 6y^4(9y - 6)$. So $r = 6$.
 
 
 19.
@@ -260,7 +276,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Match the coefficients of $v^2$: $\frac{1}{2}m = 34$, so $m = 68$. Choice A halves 34 instead of doubling it.
 
 
 20.
@@ -274,7 +290,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Distribute the negative sign: $3c + 9 - 4c^3 + 5 = -4c^3 + 3c + 14$. Choice D forgets to change the sign of $-5$.
 
 
 21.
@@ -288,7 +304,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $(7x)(9x) = 63x^2$. Choice C gives $63x^4$, and choice D gives $63x^3$.
 
 
 22.
@@ -302,7 +318,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Distribute $6x$: $6x \cdot x + 6x \cdot 3 = 6x^2 + 18x$.
 
 
 23.
@@ -316,7 +332,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Factor out 10: $10x^2 + 130 = 10(x^2 + 13)$, since $10 \cdot 13 = 130$.
 
 
 24.
@@ -330,7 +346,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The greatest common factor is $2t^2$: $134t^3 = 2t^2 \cdot 67t$ and $24t^2u = 2t^2 \cdot 12u$, so the expression is $2t^2(67t - 12u)$.
 
 
 25.
@@ -344,7 +360,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Multiply the 2 into the first factor: $(2x - 9)(x + 6) = 2x^2 + 12x - 9x - 54 = 2x^2 + 3x - 54$.
 
 
 26.
@@ -354,7 +370,7 @@ Answer: 8
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. All three terms are like terms: $7 + 9 - 8 = 8$, so the expression is $8x^6$.
 
 
 27.
@@ -368,7 +384,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Factor out $7x^2$: $7x^6 = 7x^2 \cdot x^4$ and $14x^2 = 7x^2 \cdot 2$, so $7x^6 - 14x^2 = 7x^2(x^4 - 2)$.
 
 
 28.
@@ -382,7 +398,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Combine the like terms $4yz^3 + 3yz^3 = 7yz^3$. The term $5yz$ has a different power of $z$, so it stays separate: $7yz^3 + 5yz$.
 
 
 29.
@@ -396,7 +412,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Combine the $x^2$ terms: $20x^2 + 5x^2 = 25x^2$. The result is $25x^2 + 3$; adding like terms does not change the exponent.
 
 
 30.
@@ -410,7 +426,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every term has a factor of $x^3$: $7x^5 - 6x^4 + 9x^3 = x^3(7x^2 - 6x + 9)$.
 
 
 31.
@@ -424,7 +440,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Distribute $3xy$: $3xy \cdot 2x^2 = 6x^3y$ and $3xy \cdot 7y = 21xy^2$, giving $6x^3y + 21xy^2$.
 
 
 32.
@@ -438,7 +454,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Every coefficient is a multiple of 6: $30x^2 + 6x + 6 = 6(5x^2 + x + 1)$.
 
 
 33.
@@ -453,7 +469,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiply both sides by $A$: $AR = 0.43\ell$. Divide by 0.43: $\ell = \frac{AR}{0.43}$.
 
 
 34.
@@ -467,7 +483,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The area of a rectangle is width times length. The width is $w$, so in $w(w + 85)$ the other factor, $w + 85$, is the length.
 
 
 35.
@@ -482,7 +498,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiply both sides by $x + 7$: $(x + 7)y = 4z$. Divide by 4: $z = \frac{(x + 7)y}{4}$.
 
 
 36.
@@ -496,7 +512,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $10x^2y$ means $10 \cdot x \cdot x \cdot y$, and $10 = 2 \cdot 5$, so it equals $(2)(5)(x)(x)(y)$.
 
 
 37.
@@ -510,7 +526,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Multiply the coefficients and combine powers: $8 \cdot 3 = 24$, $y \cdot y = y^2$, and $z \cdot z = z^2$, giving $24y^2z^2$.
 
 
 38.
@@ -524,7 +540,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Subtract every term of $b$: $a - b = 3k + 7r - 9k + 11r + 6 = -6k + 18r + 6$. Choice A forgets to change the sign of $-6$.
 
 
 39.
@@ -538,7 +554,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Factor out 2: $2x^5 + 14w = 2(x^5 + 7w)$, since $2 \cdot 7w = 14w$.
 
 
 40.
@@ -552,7 +568,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Combine like terms: $10x + 4x = 14x$ and $10y + 7y = 17y$, giving $14x + 17y + 3$.
 
 
 41.
@@ -566,7 +582,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Expand: $(x + n)(x + 11) = x^2 + (n + 11)x + 11n$. Match the constants: $11n = 55$, so $n = 5$. Then $k = n + 11 = 16$. Choice D is $n$, not $k$.
 
 
 42.
@@ -581,7 +597,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Multiply both sides by $(b + c)$: $a = 64(b + c)$.
 
 
 43.
@@ -595,7 +611,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Factor $2xy$ out of every term: $2xy = 2xy \cdot 1$, $14x^2y = 2xy \cdot 7x$, and $16xy^2 = 2xy \cdot 8y$. So the expression is $2xy(1 + 7x + 8y)$. Choice A forgets the 1 from the first term.
 
 
 44.
@@ -609,7 +625,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Factor out 10: $60x^2 - 70 = 10(6x^2 - 7)$.
 
 
 45.
@@ -623,7 +639,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Factor out $6x$: $6x^2 + 18x = 6x(x + 3)$.
 
 
 46.
@@ -637,7 +653,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Multiply coefficients and powers of $x$: $4 \cdot 5 = 20$ and $x \cdot x = x^2$, giving $20x^2y$.
 
 
 47.
@@ -651,7 +667,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Combine like terms: $2x^3 + 2x^3 = 4x^3$ and $4x + 7x = 11x$. Then factor out $x$: $4x^3 + 11x = x(4x^2 + 11)$.
 
 
 48.
@@ -665,7 +681,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Factor out 5: $25x + 45 = 5(5x + 9)$.
 
 
 49.
@@ -679,7 +695,9 @@ Answer: B
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Factor $(x - 9)$ out of the numerator: $2x(x - 9) - 8(x - 9) = (2x - 8)(x - 9)$. The denominator is $3x - 27 = 3(x - 9)$.
+
+Since $x > 9$, cancel $(x - 9)$: $\frac{2x - 8}{3}$.
 
 
 50.
@@ -694,7 +712,15 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Clear the fractions by multiplying every term by $12xyz$:
+
+$\frac{12xyz}{4xy} + 12xyz \cdot xyz = \frac{12xyz}{3yz}$, which gives $3z + 12x^2y^2z^2 = 4x$.
+
+Isolate $y^2$: $12x^2y^2z^2 = 4x - 3z$, so $y^2 = \frac{4x - 3z}{12x^2z^2}$.
+
+Since $y$ is positive, take the positive square root: $y = \sqrt{\frac{4x - 3z}{12x^2z^2}}$.
+
+Choice A is $y^2$, not $y$; choices C and D come from mishandling the fractions when clearing denominators.
 
 
 51.
@@ -709,7 +735,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Add 12 to both sides: $\frac{v}{r} = 2s + 12$. Multiply by $r$: $v = r(2s + 12)$.
 
 
 52.
@@ -723,7 +749,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Every coefficient is a multiple of 9: $18x^2 + 9x + 9 = 9(2x^2 + x + 1)$.
 
 
 53.
@@ -737,7 +763,11 @@ Answer: C
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Factor the denominator: $2x^2 - 11x + 15 = (x - 3)(2x - 5)$.
+
+Combine the right side over this denominator: $\frac{p(2x - 5) - (x - 3)}{(x - 3)(2x - 5)} = \frac{(2p - 1)x - 5p + 3}{(x - 3)(2x - 5)}$.
+
+Match the constant terms of the numerators: $-5p + 3 = -17$, so $-5p = -20$ and $p = 4$. (Then $k = 2p - 1 = 7$, which is choice D, the trap.)
 
 
 54.
@@ -747,7 +777,19 @@ Answer: −189
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -189.
+
+Simplify the first fraction. Factor: $x^2 + 2x - 35 = (x + 7)(x - 5)$, so $\frac{x + 7}{(x + 7)(x - 5)} = \frac{1}{x - 5}$.
+
+Simplify the second fraction. Factor: $16 - x^2 = (4 - x)(4 + x)$, so $\frac{16 - x^2}{x + 4} = 4 - x$.
+
+The expression becomes $\frac{1}{x - 5} - (4 - x) = \frac{1}{x - 5} + (x - 4)$.
+
+Combine over $x - 5$: $\frac{1 + (x - 4)(x - 5)}{x - 5} = \frac{1 + x^2 - 9x + 20}{x - 5} = \frac{x^2 - 9x + 21}{x - 5}$.
+
+So $b = -9$ and $c = 21$, and $bc = -9 \cdot 21 = -189$.
+
+A common trap is the sign: subtracting $4 - x$ gives $+x - 4$, not $-x + 4$.
 
 
 55.
@@ -761,7 +803,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Factor out 10: $40x^2 - 50 = 10(4x^2 - 5)$.
 
 
 56.
@@ -775,7 +817,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Group like terms: $7x^3 - 9x^2 + (4x + 6x) + (-5 + 3) = 7x^3 - 9x^2 + 10x - 2$. Choices C and D wrongly combine $7x^3$ and $-9x^2$.
 
 
 57.
@@ -789,7 +831,9 @@ Answer: B
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Factor the numerator: $x^2 - 19x + 70 = (x - 5)(x - 14)$, since $(-5)(-14) = 70$ and $-5 - 14 = -19$. Factor the denominator: $x^2 - 25 = (x - 5)(x + 5)$.
+
+Since $x > 5$, cancel $(x - 5)$: $\frac{x - 14}{x + 5}$.
 
 
 58.
@@ -803,7 +847,7 @@ Answer: B
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Use the common denominator $(x - 8)^2$: $\frac{5(x - 8)}{(x - 8)^2} + \frac{5}{(x - 8)^2} = \frac{5x - 40 + 5}{(x - 8)^2} = \frac{5x - 35}{(x - 8)^2}$.
 
 
 59.
@@ -817,7 +861,7 @@ Answer: C
 Domain: Algebra
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Factor the numerator: $x^2 - 10x + 21 = (x - 3)(x - 7)$. Since $x > 7$, cancel $(x - 7)$: $\frac{(x - 3)(x - 7)}{(x - 7)(x + 7)} = \frac{x - 3}{x + 7}$.
 
 
 60.
@@ -832,7 +876,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Expand: $a = x^2 + 66x$, $b = x^2 + 33x$, $c = x^2 - 33x$. Then $a - b + c = x^2 + 66x - x^2 - 33x + x^2 - 33x = x^2$.
 
 
 `});

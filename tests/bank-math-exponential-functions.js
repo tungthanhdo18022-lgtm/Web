@@ -21,7 +21,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A 3% yearly increase multiplies the population by $1 + 0.03 = 1.03$ each year, starting from 1,340, so $N = 1{,}340(1.03)^t$.
 
 
 2.
@@ -35,7 +35,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. At $x = 60$, $y = 22(0.997)^0 + 47 = 22 + 47 = 69$. So 47 is 22 less than the estimated sound pressure level at 60 hertz. Choice C is wrong because the level at 60 hertz is 69, not 47; choices B and D use $x = 0$, which is outside $x \ge 60$.
 
 
 3.
@@ -49,7 +49,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(7)$ is the predicted value 7 years after purchase, and it equals about 72 dollars.
 
 
 4.
@@ -63,7 +63,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Eight months is $\frac{8}{12} = \frac{2}{3}$ of a year. Increasing $t$ by $\frac{2}{3}$ increases the exponent by $\frac{3}{2} \cdot \frac{2}{3} = 1$, which multiplies $P$ by $1.03$. That is a 3% increase, so $n = 3$.
 
 
 5.
@@ -77,7 +77,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(x) = -39^x = -(39^x)$ is decreasing and curves downward (concave down). For a decreasing function, the larger $y$-value comes at the smaller $x$, so $j > m$ means $h < k$. The line $g$ passes through two points of this downward-curving graph, so between them the curve lies above the line, and outside them it lies below. So $g(x) < f(x)$ exactly when $h < x < k$.
 
 
 6.
@@ -92,7 +92,13 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The $y$-intercept is at $x = 0$.
+
+For I: $f(0) = a(4.2)^{0 + b} = a(4.2)^b$. Since $b < 0$, $b \ne 0$, so this value is not $a$, $4.2$, or $b$; it is not displayed.
+
+For II: $g(0) = a(4.2)^0 + b = a + b$. This is a sum of two constants, not a single constant shown in the equation.
+
+So neither equation displays the $y$-coordinate of the $y$-intercept. Choice B is the trap: $b$ in II is the horizontal asymptote, not the $y$-intercept.
 
 
 7.
@@ -106,7 +112,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. At $x = 0$ (the year 2008), $f(0) = 7{,}000(0.90)^0 = 7{,}000$. So 7,000 is the estimated initial population in 2008.
 
 
 8.
@@ -120,7 +126,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 0$: $f(0) = -13(5)^0 + \frac{1}{k} = -13 + \frac{1}{k} = \frac{-13k + 1}{k} = \frac{1 - 13k}{k}$. Choice A forgets the $\frac{1}{k}$ term.
 
 
 9.
@@ -130,7 +136,7 @@ Answer: −121
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -121. The $y$-intercept gives $f(0) = a^0 + b = 1 + b = -120$, so $b = -121$. (The $x$-intercept is not needed for $b$.)
 
 
 10.
@@ -144,7 +150,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At the surface, $x = 0$: $f(0) = 1{,}300(0.5)^0 = 1{,}300$ photons.
 
 
 11.
@@ -160,7 +166,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the graph, the $y$-intercept is $(0, -7)$. Substitute: $-7 = 2^0 + k = 1 + k$, so $k = -8$. (The graph also levels off at $y = -8$.) Choice B is the $y$-intercept, not $k$.
 
 
 12.
@@ -174,7 +180,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A 3.5% yearly decrease multiplies by $1 - 0.035 = 0.965$ each year. From 2005 to 2015 is 10 years, so the 2015 value is $6.29(0.965)^{10}$.
 
 
 13.
@@ -188,7 +194,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pressure starts at 18 and is multiplied by 2 once every 29 minutes; after $x$ minutes there have been $\frac{x}{29}$ doublings. So $y = 18(2)^{\frac{x}{29}}$.
 
 
 14.
@@ -202,7 +208,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = 0$: $y = -(8)^0 - 38 = -1 - 38 = -39$. The $y$-intercept is $(0, -39)$. Choice C forgets that $8^0 = 1$.
 
 
 15.
@@ -218,7 +224,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $x = 1$ is 1 year after 2004, which is 2005, and $y = 3.21$ thousand is 3,210 people.
 
 
 16.
@@ -232,7 +238,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each step multiplies by 0.21, so $f(n)$ is 21% of $f(n - 1)$. That is $100\% - 21\% = 79\%$ less, so $p = 79$. Choice D is the percent remaining, not the decrease.
 
 
 17.
@@ -246,7 +252,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $f(5)$ is the predicted annual revenue 5 years after the company started selling online, and it is about 648,650 dollars.
 
 
 18.
@@ -260,7 +266,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The channel starts with 67 subscribers and the number is multiplied by 2 each day, so after $d$ days $n = 67(2)^d$.
 
 
 19.
@@ -290,7 +296,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $q(-1) = 21 \cdot 3^{-1} = \frac{21}{3} = 7$, $q(0) = 21 \cdot 1 = 21$, and $q(1) = 21 \cdot 3 = 63$. Only table A matches.
 
 
 20.
@@ -304,7 +310,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From $(0, 8)$: $a^0 + b = 1 + b = 8$, so $b = 7$. From $(2, 32)$: $a^2 + 7 = 32$, so $a^2 = 25$ and $a = 5$ (positive). Then $ab = 5 \cdot 7 = 35$.
 
 
 21.
@@ -318,7 +324,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In $f$, increasing $x$ by 1 multiplies the value by 1.84 (that is the $p\%$ increase). Choice A is $g(x) = k(1.84)^{\frac{x}{4}}$; increasing $x$ by 4 increases the exponent by $\frac{4}{4} = 1$, so $g$ is also multiplied by 1.84.
+
+Choice B gives $k(1.84)^{4x}$, which multiplies by 1.84 when $x$ increases by $\frac{1}{4}$.
 
 
 22.
@@ -338,7 +346,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At $x = 0$, $h = 1.25$, so the initial value is 1.25. Test the growth factor 1.20: $1.25(1.20)^2 = 1.8$ and $1.25(1.20)^4 \approx 2.59$, matching the table. Choices A and C have factors less than 1, which would make $h$ decrease.
 
 
 23.
@@ -352,7 +360,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The input $3 \cdot 29$ is three 29-year periods, and the output 27 is the mass in grams. So after three 29-year periods, about 27 grams remain.
 
 
 24.
@@ -366,7 +374,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Increasing by the same percent (11%) of the previous year's amount each year means multiplying by $1.11$ each year, which is increasing exponential growth.
 
 
 25.
@@ -380,7 +388,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = 0$: $p(0) = 9(2)^0 + 9 = 9 + 9 = 18$. The $y$-intercept is $(0, 18)$.
 
 
 26.
@@ -394,7 +402,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The principal part starts at \$220.93 for the 1st payment and is multiplied by $1.005$ for each later payment, so the $x$th payment's principal part is $220.93(1.005)^{x - 1}$ (at $x = 1$ the exponent is 0). The rest of the \$298.00 payment goes to interest: $f(x) = 298.00 - 220.93(1.005)^{x - 1}$. Choice B would give a 1st-payment principal of $220.93(1.005)$, not \$220.93.
 
 
 27.
@@ -414,7 +422,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The initial amount is 867.00. The growth factor is $\frac{870.47}{867.00} \approx 1.004$ (and $\frac{873.95}{870.47} \approx 1.004$), so $n = 867(1 + 0.004)^t$.
 
 
 28.
@@ -428,7 +436,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The population doubles when the exponent $\frac{t}{790}$ increases by 1, that is, every 790 minutes.
 
 
 29.
@@ -442,7 +450,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In $f(x) = 98(1.4)^{x - 1}$, substituting $x = 1$ gives $98(1.4)^0 = 98$, so $k = 98$ appears as the coefficient. (Check with choice B: $70(1.4)^1 = 98$.) In the other forms the coefficient is $f(-1)$, $f(0)$, or $f(2)$, not $f(1)$.
 
 
 30.
@@ -456,7 +464,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In $f(x) = 144.5(1.7)^{x - 1}$, substituting $x = 1$ gives $144.5(1.7)^0 = 144.5$, so $k = 144.5$ appears as the coefficient. (Check with choice B: $85(1.7)^1 = 144.5$.) In choices B and D the coefficient is $f(0) = 85$ and $f(2) = 245.65$, and the base 1.7 is not $f(1)$ either.
 
 
 31.
@@ -482,7 +490,7 @@ Answer: 3
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. $c^6 = 9c^4$. Divide both sides by $c^4$: $c^2 = 9$, so $c = 3$ (since $c > 1$).
 
 
 33.
@@ -497,7 +505,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Increasing $x$ by 8 increases the exponent $\frac{x}{4}$ by $\frac{8}{4} = 2$, so $f$ is multiplied by $1.30^2 = 1.69$. That is a 69% increase, so $p = 69$. Choice C adds 30% twice instead of compounding it.
 
 
 34.
@@ -511,7 +519,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $10{,}000 = 10^4$, so $3x - 7 = 4$. Then $3x = 11$ and $x = \frac{11}{3}$.
 
 
 35.
@@ -525,7 +533,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A 5% increase each month multiplies by $1 + 0.05 = 1.05$, starting from 1,600, so $c = 1{,}600(1.05)^m$. Choice C uses 50%, not 5%.
 
 
 36.
@@ -541,7 +549,13 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The $y$-intercept of $f$ is $f(0) = a(3.1^0 + 3.1^b) = a(1 + 3.1^b)$.
+
+For I: $g$ equals $f$ only if $k = 3.1^b$. Then $g(0) = a(1 + k)$, a product and sum of constants, not a single displayed constant.
+
+For II: expanding $f$ gives $a(3.1)^x + a(3.1)^b$, so $m = a(3.1)^b$. Then $h(0) = a + m$, again a sum, not a single displayed constant.
+
+So neither equation displays $f(0)$. The trap is reading $k$ or $m$ as the intercept; each is only the part added to $3.1^x$ or $a(3.1)^x$, not the value at $x = 0$.
 
 
 37.
@@ -557,7 +571,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the graph, the population is 5 thousand at $x = 0$ and 7.5 thousand at $x = 1$. Since $\frac{7.5}{5} = 1.5$, the population at $x = 1$ is 1.5 times the population at $x = 0$.
 
 
 38.
@@ -577,7 +591,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 3$: $a = 4(2)^3 + 5 = 4 \cdot 8 + 5 = 37$.
 
 
 39.
@@ -591,7 +605,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The count starts at 72,000 and is multiplied by 2 each day, so $y = 72{,}000(2)^t$. Choice C would halve the count each day.
 
 
 40.
@@ -601,7 +615,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. Set $9^{\frac{x}{8}} + 11 = 38$, so $9^{\frac{x}{8}} = 27$. Write both sides as powers of 3: $3^{\frac{2x}{8}} = 3^3$, so $\frac{x}{4} = 3$ and $x = 12$.
 
 
 41.
@@ -615,7 +629,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Exponential growth means multiplying by the same factor each hour, such as increasing by the same percent (16%) each hour. Choice B describes linear growth; choice D describes exponential decay.
 
 
 42.
@@ -630,7 +644,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $f$, increasing $x$ by 1 multiplies the value by 1.83 (the $p\%$ increase). Choice B is $g(x) = k(1.83)^{4x}$; increasing $x$ by $\frac{1}{4}$ increases the exponent by $4 \cdot \frac{1}{4} = 1$, so $g$ is also multiplied by 1.83. Choice A does this for an increase of 4, not $\frac{1}{4}$.
 
 
 43.
@@ -640,7 +654,7 @@ Answer: 0.18
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.18. Rearrange: $f(n) = f(n - 1) - 0.82f(n - 1) = 0.18f(n - 1)$. Each increase of 1 in $x$ multiplies $f$ by $b$, so $b = 0.18$.
 
 
 44.
@@ -660,7 +674,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Check $h(x) = 2^x + 29$: $h(0) = 1 + 29 = 30$, $h(1) = 2 + 29 = 31$, $h(2) = 4 + 29 = 33$. All three match.
 
 
 45.
@@ -675,7 +689,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $g(x) = f(x - 3) = 240(2)^{x - 3} = 240 \cdot \frac{2^x}{2^3} = \frac{240}{8}(2)^x = 30(2)^x$.
 
 
 46.
@@ -691,7 +705,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the graph, $y = f(x) + 1$ passes through $(0, 2)$ and $(1, 7)$, so $f(0) = 1$ and $f(1) = 6$. $f(x) = 6^x$ gives $6^0 = 1$ and $6^1 = 6$. Choice C would put the graph's $y$-intercept at $(0, 4)$, not $(0, 2)$.
 
 
 47.
@@ -701,7 +715,7 @@ Answer: 1
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1. At $x = 0$, $y = 81.65^0 = 1$.
 
 
 48.
@@ -715,7 +729,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each increase of 100 cm in $x$ raises the exponent $\frac{x}{100}$ by 1, multiplying $y$ by $b$. A 15.5% increase means multiplying by $1 + 0.155 = 1.155$, so $b = 1.155$.
 
 
 49.
@@ -731,7 +745,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. For I, the base $1.24 > 1$, so $f$ increases without bound and has no maximum. For II, the base $0.72 < 1$, so $g$ decreases, and its maximum for $x \ge 0$ is $g(0) = 8(0.72)^0 = 8$, the coefficient shown. Only II displays its maximum.
 
 
 50.
@@ -747,7 +761,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $x = 1$ is 1 year after 2003, which is 2004, and $y = 4.24$ thousand is 4,240 people.
 
 
 51.
@@ -763,7 +777,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. For I, the base $1.25 > 1$, so $f$ increases without bound and has no maximum. For II, the base $0.75 < 1$, so $g$ decreases, and its maximum for $x \ge 0$ is $g(0) = 6(0.75)^0 = 6$, the coefficient shown. Only II displays its maximum.
 
 
 52.
@@ -777,7 +791,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The count starts at 44,000 and is multiplied by 2 each hour, so $y = 44{,}000(2)^t$. Choice C would halve the count each hour.
 
 
 53.
@@ -793,7 +807,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both functions have base $1.4 > 1$, so they increase, and their minimum for $x \ge 0$ is at $x = 0$.
+
+$f(0) = 18(1.4)^5 \approx 96.8$ and $g(0) = 18(1.16)(1.4)^3 \approx 57.3$. Neither value appears as a constant or coefficient in its equation, so neither displays its minimum. Choice A is the trap of reading 18 as the minimum; it would be only if the exponent were $x$.
 
 
 54.
@@ -809,7 +825,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, the curve levels off near $y = -7$ on the left and decreases as $x$ increases, so it stays below the $x$-axis everywhere. It never crosses $y = 0$, so $f(x) = 0$ has zero solutions.
 
 
 55.
@@ -823,7 +839,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In $f(x) = 48(4{,}096)^{\frac{x}{2}}$, increasing $x$ by 2 increases the exponent by 1, so $f$ is multiplied by $4{,}096$; that is $c$, shown as the base. (All forms equal $48(64)^x$, and $64^2 = 4{,}096$.) Choice C's base 64 is the factor for an increase of 1, not 2.
 
 
 56.
@@ -837,7 +853,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A 4% yearly increase multiplies by $1 + 0.04 = 1.04$ each year, starting from 5,000, so $p = 5{,}000(1.04)^x$.
 
 
 57.
@@ -853,7 +869,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both functions have base $1.3 > 1$, so they increase, and their minimum for $x \ge 0$ is at $x = 0$.
+
+$f(0) = 16(1.3)^5 \approx 59.4$ and $g(0) = 16(1.09)(1.3)^3 \approx 38.3$. Neither value appears as a constant or coefficient in its equation, so neither displays its minimum. Choice A is the trap of reading 16 as the minimum; it would be only if the exponent were $x$.
 
 
 58.
@@ -869,7 +887,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The $y$-intercept is where the graph crosses the $y$-axis ($x = 0$). In the graph, that point is $(0, 9)$. Choice C uses the horizontal asymptote, $y = 6$; choices A and B are points on the $x$-axis.
 
 
 59.
@@ -885,7 +903,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the graph, $y = f(x) + 2$ passes through $(0, 4)$, $(1, 3)$, and $(2, 1)$. Then $f$ passes through $(0, 2)$, $(1, 1)$, and $(2, -1)$. Check $f(x) = -2^x + 3$: $-1 + 3 = 2$, $-2 + 3 = 1$, $-4 + 3 = -1$. Choice D is the equation of the graph shown, not of $f$.
 
 
 60.
@@ -901,7 +919,13 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The $y$-intercept is at $x = 0$.
+
+For I: $f(0) = a(3.3)^{0 + b} = a(3.3)^b$. Since $b < 0$, $b \ne 0$, so this value is not $a$, $3.3$, or $b$; it is not displayed.
+
+For II: $g(0) = a(3.3)^0 + b = a + b$. This is a sum of two constants, not a single constant shown in the equation.
+
+So neither equation displays the $y$-coordinate of the $y$-intercept. Choice B is the common trap: $b$ is the horizontal asymptote of $g$, not its intercept.
 
 
 61.
@@ -917,7 +941,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the graph, the $y$-intercept is $(0, -7)$. Substitute: $-7 = 5^0 + k = 1 + k$, so $k = -8$. (The graph also levels off at $y = -8$.) Choice B is the $y$-intercept, not $k$.
 
 
 62.
@@ -931,7 +955,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Divide the terms: $\frac{f(15)}{f(10)} = (20.41)^{\frac{15 - 10}{5}} = 20.41^1 = 20.41$. So the term in position 15 is 20.41 times the term in position 10, which is $(20.41 - 1) \cdot 100\% = 1{,}941\%$ more. Choice D is the term as a percent of the earlier term, not the percent increase.
 
 
 63.
@@ -945,7 +969,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Increasing by the same percent (0.67%) of the previous year's value each year means multiplying by $1.0067$ each year, which is increasing exponential growth.
 
 
 64.
@@ -956,7 +980,7 @@ Answer: 15
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. Set $240\left(\frac{53}{52}\right)^{t - 15} + 7 = 247$, so $\left(\frac{53}{52}\right)^{t - 15} = \frac{240}{240} = 1$. A power of a number other than 1 equals 1 only when the exponent is 0, so $t - 15 = 0$ and $t = 15$.
 
 
 65.
@@ -970,7 +994,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A 2.4% yearly increase multiplies the value by $1 + 0.024 = 1.024$ each year, so $f(x) = 174{,}000(1.024)^x$. Choice D uses 24%, not 2.4%.
 
 
 66.
@@ -984,7 +1008,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The count starts at 66,000 and is multiplied by 2 each hour, so $y = 66{,}000(2)^t$. Choice C would halve the count each hour.
 
 
 67.
@@ -994,7 +1018,7 @@ Answer: 29
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 29. From $(0, -20)$: $a^0 + b = 1 + b = -20$, so $b = -21$. From $(2, 43)$: $a^2 - 21 = 43$, so $a^2 = 64$ and $a = 8$ (since $a > 0$). Then $a - b = 8 - (-21) = 29$.
 
 
 68.
@@ -1017,7 +1041,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each time $x$ increases by 1, $f(x)$ is multiplied by 69: $\frac{1}{69} \cdot 69 = 1$, $1 \cdot 69 = 69$, $69 \cdot 69 = 4{,}761$. A constant factor greater than 1 means increasing exponential. The differences are not constant, so $f$ is not linear.
 
 
 69.
@@ -1031,7 +1055,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Decreasing by 20% leaves 80%, so each 5-second interval multiplies the points by $0.80$. After $x$ seconds there have been $\frac{x}{5}$ intervals, so $f(x) = 490(0.80)^{\frac{x}{5}}$. Choices C and D use the 20% that is lost instead of the 80% that remains; choices B and D use $5x$ intervals instead of $\frac{x}{5}$.
 
 
 70.
@@ -1045,7 +1069,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $x = 0$: $y = 12(5)^{0+2} = 12 \cdot 25 = 300$, so the $y$-intercept is $(0, 300)$.
 
 
 71.
@@ -1055,7 +1079,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. Substitute $x = 2$: $f(2) = 4^{2-2} + 8 = 4^0 + 8 = 1 + 8 = 9$.
 
 
 72.
@@ -1072,7 +1096,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the graph rises from left to right, so $f$ is increasing. It is curved, flattening toward the $x$-axis on the left and rising more and more steeply on the right, which is the shape of an exponential function, not a line.
 
 
 73.
@@ -1086,7 +1110,11 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After 4 months the balance is $700(1.006) = 704.20$ dollars. After that, every 2 months the balance is multiplied by $1.001$ (an increase of 0.1%).
+
+From month 4 to month $x$ there are $\frac{x-4}{2}$ two-month periods, so $B(x) = 704.20(1.001)^{\frac{x-4}{2}}$. (Check: $B(4) = 704.20$ and $B(6) = 704.20(1.001)$.)
+
+Choices B and D start from \$700.00, the balance before the first 4 months; choices C and D count $2(x-4)$ periods instead of $\frac{x-4}{2}$.
 
 
 74.
@@ -1101,7 +1129,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At the $y$-intercept, $x = 0$, which is the end of January 1998 (the start of the time period), and $y = 400(2)^0 = 400$. So the estimate was 400 subscribers at the end of January 1998.
 
 
 75.
@@ -1115,7 +1143,13 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The time $m$ is in minutes, and 140 seconds $= \frac{140}{60} = \frac{7}{3}$ minutes.
+
+When $m$ increases by $\frac{7}{3}$, the exponent $\frac{m}{7}$ increases by $\frac{7/3}{7} = \frac{1}{3}$, so $N$ is multiplied by $Q^{\frac{1}{3}}$.
+
+A growth factor of $Q^{\frac{1}{3}}$ is an increase of $(Q^{\frac{1}{3}} - 1) \cdot 100\%$, so $p = 100(Q^{\frac{1}{3}} - 1)$.
+
+Choice A treats 140 as minutes ($\frac{140}{7} = 20$); choices C and D add 1 instead of subtracting it.
 
 
 76.
@@ -1129,7 +1163,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = 0$: $f(0) = (-3)(4)^0 + 20 = -3 + 20 = 17$, so the $y$-intercept is $(0, 17)$.
 
 
 77.
@@ -1144,7 +1178,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At the $y$-intercept, $x = 0$, which is the end of January 1991 (the start of the time period), and $y = 500(3)^0 = 500$. So the estimate was 500 subscribers at the end of January 1991.
 
 
 78.
@@ -1159,7 +1193,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Rewrite: $z(w) = (0.819)^{2w} = \left(0.819^2\right)^w \approx (0.671)^w$, since $0.819^2 = 0.670761$. Each increase of 1 in $w$ multiplies $z$ by about $0.671$, a decrease of $1 - 0.671 = 0.329$, or 32.9%. Choice C is the decrease for an increase of only $\frac{1}{2}$ in $w$.
 
 
 79.
@@ -1174,7 +1208,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each increase of 1 in $x$ multiplies $f(x)$ by $b$. A growth factor of $b$ means an increase of $(b - 1) \cdot 100$ percent, so $c = 100(b - 1)$.
 
 
 80.
@@ -1188,7 +1222,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = 0$: $y = 16^{0+3} = 16^3 = 4{,}096$, so the $y$-intercept is $(0, 4{,}096)$.
 
 
 81.
@@ -1202,7 +1236,11 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 158% greater means the mass is multiplied by $1 + 1.58 = 2.58$ every 5 weeks, so $M = a(2.58)^{\frac{t}{5}}$.
+
+At $t = 15$: $627.7 = a(2.58)^3 = a(17.173512)$, so $a = \frac{627.7}{17.173512} \approx 36.55$. The model is $M = 36.55(2.58)^{\frac{t}{5}}$.
+
+Choices A and C use $1.58$, which would mean 58% greater.
 
 
 82.
@@ -1216,7 +1254,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From 1660 to 1760 is 100 years, or $\frac{100}{25} = 4$ doublings, so the population was multiplied by $2^4 = 16$. The 1660 population was $\frac{208{,}000}{16} = 13{,}000$.
 
 
 83.
@@ -1230,7 +1268,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Since $f(s+1) = ab^{s+1} = b \cdot ab^s = b \cdot f(s)$, we have $bt = t - 0.80t = 0.20t$. So $b = 0.20$.
 
 
 84.
@@ -1265,7 +1303,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Compute: $f(-3) = -10(2)^{-1} = -5$, $f(0) = -10(2)^0 = -10$, $f(3) = -10(2)^1 = -20$, $f(6) = -10(2)^2 = -40$. Only table B has all four values.
 
 
 85.
@@ -1281,7 +1319,11 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the graph of $y = f(x) + 2$ has $y$-intercept $(0, 4)$, so $f(0) + 2 = 4$ and $f(0) = 2$.
+
+Each choice gives $f(0) = -6^0 + k = -1 + k$, so $-1 + k = 2$ and $k = 3$: $f(x) = -6^x + 3$.
+
+Check: then $y = f(x) + 2 = -6^x + 5$, which levels off near $y = 5$ on the left, as the graph does. Choice D, $-6^x + 5$, is the equation of the graph itself, not of $f$.
 
 
 86.
@@ -1291,7 +1333,15 @@ Answer: 1701
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1701.
+
+Divide the two given values: $\frac{f(8)}{f(5)} = \frac{ab^{8/n}}{ab^{5/n}} = b^{3/n} = \frac{189}{7} = 27$.
+
+Since $27 = 3^3$, $b^{1/n} = 3$. Every increase of 1 in $x$ multiplies $f(x)$ by 3.
+
+Going from $x = 8$ to $x = 10$ multiplies by $3^2 = 9$: $f(10) = 189 \cdot 9 = 1701$.
+
+(The values of $a$, $b$ and $n$ are not needed.)
 
 
 87.
@@ -1305,7 +1355,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $s(t)$ is the mass, in grams, remaining after $t$ years. So $s(58) = 46$ means that about 46 grams remain 58 years after the sample starts to decay. (58 years is two half-lives: $184 \cdot \frac{1}{2} \cdot \frac{1}{2} = 46$.) Choice B confuses the remaining mass with the amount lost.
 
 
 88.
@@ -1319,7 +1369,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each year the amount is multiplied by the same factor, $1.011$, which is greater than 1. Growth by a constant percent is increasing exponential, not linear.
 
 
 89.
@@ -1340,7 +1390,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since $g(0) = 1$, the coefficient is 1, and each increase of 1 in $x$ multiplies $g(x)$ by $\frac{1}{25}$ (for example, $1 \cdot \frac{1}{25} = \frac{1}{25}$). So $g(x) = \left(\frac{1}{25}\right)^x$. Check: $g(-1) = 25$ and $g(2) = \frac{1}{625}$. Choice C gives $g(1) = 25$, and choices A and B give negative values.
 
 
 90.
@@ -1375,7 +1425,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Compute: $f(-6) = 24(2)^{-1} = 12$, $f(0) = 24(2)^0 = 24$, $f(6) = 24(2)^1 = 48$, $f(12) = 24(2)^2 = 96$. Only table B has all four values.
 
 
 91.
@@ -1391,7 +1441,11 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the graph of $y = f(x) + 2$ has $y$-intercept $(0, 4)$, so $f(0) + 2 = 4$ and $f(0) = 2$.
+
+Each choice gives $f(0) = -5^0 + k = -1 + k$, so $-1 + k = 2$ and $k = 3$: $f(x) = -5^x + 3$.
+
+Check: then $y = f(x) + 2 = -5^x + 5$, which passes through $(1, 0)$, as the graph does. Choice D, $-5^x + 5$, is the equation of the graph itself, not of $f$.
 
 
 92.
@@ -1401,7 +1455,15 @@ Answer: 1458
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1458.
+
+Divide the two given values: $\frac{f(5)}{f(2)} = \frac{ab^{5/n}}{ab^{2/n}} = b^{3/n} = \frac{162}{6} = 27$.
+
+Since $27 = 3^3$, $b^{1/n} = 3$. Every increase of 1 in $x$ multiplies $f(x)$ by 3.
+
+Going from $x = 5$ to $x = 7$ multiplies by $3^2 = 9$: $f(7) = 162 \cdot 9 = 1458$.
+
+(The values of $a$, $b$ and $n$ are not needed.)
 
 
 93.
@@ -1415,7 +1477,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Decreasing by 22% leaves 78%, so the mass is multiplied by $0.78$ every 11.11 minutes. After $t$ minutes there have been $\frac{t}{11.11}$ such periods, so $M = 100(0.78)^{t/11.11}$. Choices A and B use the 22% lost instead of the 78% left; choices A and C add 11.11 to $t$ instead of dividing.
 
 
 94.
@@ -1429,7 +1491,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each year the amount is multiplied by the same factor, $1.027$, which is greater than 1. Growth by a constant percent is increasing exponential, not linear.
 
 
 95.
@@ -1445,7 +1507,11 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the graph of $y = f(x) + 4$ has $y$-intercept $(0, 8)$, so $f(0) + 4 = 8$ and $f(0) = 4$.
+
+Each choice gives $f(0) = -6^0 + k = -1 + k$, so $-1 + k = 4$ and $k = 5$: $f(x) = -6^x + 5$.
+
+Check: then $y = f(x) + 4 = -6^x + 9$, which levels off near $y = 9$ on the left, as the graph does. Choice D is the equation of the graph itself, forgetting to subtract the 4.
 
 
 96.
@@ -1461,7 +1527,11 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the graph of $y = f(x) + 2$ has $y$-intercept $(0, 4)$, so $f(0) + 2 = 4$ and $f(0) = 2$.
+
+Each choice gives $f(0) = -3^0 + k = -1 + k$, so $-1 + k = 2$ and $k = 3$: $f(x) = -3^x + 3$.
+
+Check: then $y = f(x) + 2 = -3^x + 5$, which passes through $(1, 2)$, as the graph does. Choice D is the equation of the graph itself, forgetting to subtract the 2.
 
 
 97.
@@ -1475,7 +1545,11 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After 4 months the balance is $700(1.005) = 703.50$ dollars. After that, every 2 months the balance is multiplied by $1.002$ (an increase of 0.2%).
+
+From month 4 to month $x$ there are $\frac{x-4}{2} = \frac{x}{2} - \frac{4}{2}$ two-month periods, so $B(x) = 703.50(1.002)^{\frac{x}{2} - \frac{4}{2}}$. (Check: $B(4) = 703.50$.)
+
+Choice B gives $B(4) = 703.50(1.002)^{-2}$, not 703.50; choices C and D make the exponent grow by 2 each month instead of by $\frac{1}{2}$.
 
 
 98.
@@ -1489,7 +1563,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 6% greater each month means the number is multiplied by $1.06$ each month, starting from 1,600. So $c = 1{,}600(1.06)^m$. Choice A uses only the 6% increase, which would shrink the total.
 
 
 99.
@@ -1503,7 +1577,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each year the amount is multiplied by the same factor, $1.016$, which is greater than 1. Growth by a constant percent is increasing exponential, not linear.
 
 
 100.
@@ -1515,7 +1589,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. In the figure, the graph passes through $(0, -3)$ and $(1, 1)$. At $x = 0$: $a^0 + b = 1 + b = -3$, so $b = -4$. At $x = 1$: $a - 4 = 1$, so $a = 5$. Then $a - b = 5 - (-4) = 9$.
 
 
 101.
@@ -1529,7 +1603,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 170% more means the number is multiplied by $1 + 1.70 = 2.7$ each year, so $n = a(2.7)^t$. The end of 2016 is $t = 1$: $a(2.7) = 216$, so $a = \frac{216}{2.7} = 80$. The model is $n = 80(2.7)^t$. Choices A and C use $1.7$, which would be 70% more; choices C and D use 216, the 2016 value, as the starting value.
 
 
 102.
@@ -1545,7 +1619,11 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 15% of the initial 16 volts is $0.15 \cdot 16 = 2.4$ volts.
+
+In the figure, the curve is at about 3 volts at 1.5 seconds and below 2 volts at 2 seconds, so it reaches 2.4 volts between 1.5 and 2 seconds. Of the choices, only 1.71 is in that interval.
+
+At 0.85 seconds the graph is still near 6 volts, and at 0.43 seconds near 10 volts.
 
 
 103.
@@ -1559,7 +1637,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $s(t)$ is the mass, in grams, remaining after $t$ years. So $s(58) = 32$ means that about 32 grams remain 58 years after the sample starts to decay. (58 years is two half-lives: $128 \cdot \frac{1}{2} \cdot \frac{1}{2} = 32$.) Choice B confuses the remaining mass with the amount lost.
 
 
 104.
@@ -1573,7 +1651,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The initial balance is $A(0)$, so the coefficient must be $35{,}600.00$, which rules out choices C and D. A balance that grows needs a base greater than 1, which rules out B. Check: $35{,}600(1.09)^{15} \approx 129{,}672.38$.
 
 
 105.
@@ -1587,7 +1665,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $x = 0$: $y = 14^0 = 1$, so the $y$-intercept is $(0, 1)$.
 
 
 106.
@@ -1601,7 +1679,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Increasing by 1% each year multiplies the value by $1.01$ each year, starting from \$240. So $V(t) = 240(1.01)^t$. Choice D uses $1.1$, a 10% increase; choices A and B are linear, not exponential.
 
 
 107.
@@ -1615,7 +1693,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 0$: $y = \left(\frac{8}{13}\right)^{0+1} = \frac{8}{13}$, so the $y$-intercept is $\left(0, \frac{8}{13}\right)$.
 
 
 108.
@@ -1629,7 +1707,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. At the initial measurement, $t = 0$, and $f(0) = 21{,}000(2)^0 = 21{,}000$. So 21,000 is the number of bacteria at the initial measurement.
 
 
 109.
@@ -1643,7 +1721,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The starting value is \$1,000, and a 2% decrease each month multiplies the value by $1 - 0.02 = 0.98$ each month. So $v = 1{,}000(0.98)^m$. Choices A and B use the year 2018 as the starting value; choices B and D use 2 as the base, which would double the value each month.
 
 
 110.
@@ -1657,7 +1735,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The starting value is 2,000, and a 3% increase each year multiplies the number by $1.03$ each year. So $p(x) = 2{,}000(1.03)^x$. Choice D would be a 3% decrease; choice A would triple the population each year.
 
 
 111.
@@ -1671,7 +1749,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The tournament starts with 32 teams, and each round multiplies the number of teams by $\frac{1}{2}$. After $x$ rounds, $r = 32\left(\frac{1}{2}\right)^x$. (Check: after 5 rounds, $32 \cdot \frac{1}{32} = 1$ team remains.)
 
 
 112.
@@ -1685,7 +1763,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Increasing by 150% means multiplying by $1 + 1.50 = 2.50$. This happens every 30 minutes, which is $\frac{1}{2}$ hour, so in $t$ hours there are $2t$ such periods. The model is $V = 80(2.50)^{2t}$. Choices C and D use $1.50$, which would be only a 50% increase; choices B and D treat $t$ as minutes.
 
 
 113.
@@ -1700,7 +1778,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Combine like terms: $20(2)^x + 6(2)^x = 26(2)^x$. The $y$-intercept is $f(0) = 26(2)^0 = 26$, and in $f(x) = 26(2)^x$ the 26 appears as the coefficient. None of the numbers shown in choices A, B or C is 26.
 
 
 114.
@@ -1714,7 +1792,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Decreasing by $\frac{1}{2}$ each week leaves $\frac{1}{2}$ of the toys, so the number is multiplied by $\frac{1}{2}$ each week, starting from 2,800. So $c = 2{,}800\left(\frac{1}{2}\right)^w$. Choice C starts with 1,400, which is the number after 1 week, not at the start.
 
 
 115.
@@ -1726,7 +1804,7 @@ Answer: 11
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. In the figure, the graph passes through $(0, -1)$ and $(1, 7)$. At $x = 0$: $a^0 + b = 1 + b = -1$, so $b = -2$. At $x = 1$: $a - 2 = 7$, so $a = 9$. Then $a - b = 9 - (-2) = 11$.
 
 
 116.
@@ -1741,7 +1819,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $t = 0$ is when the study began, and $P(0) = 1{,}200$ is the estimated number of sea lions at that time. So there were an estimated 1,200 sea lions when the study began. The number does not increase by a fixed amount each year, which rules out A and B.
 
 
 117.
@@ -1772,7 +1850,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute each $x$: $y(0) = 7^{-1} - 8 = \frac{1}{7} - \frac{56}{7} = -\frac{55}{7}$, $y(1) = 7^0 - 8 = -7$, $y(2) = 7^1 - 8 = -1$. Only table D has all three values.
 
 
 118.
@@ -1786,7 +1864,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Decreasing by $\frac{1}{2}$ each week leaves $\frac{1}{2}$ of the coins, so the number is multiplied by $\frac{1}{2}$ each week, starting from 2,600. So $c = 2{,}600\left(\frac{1}{2}\right)^w$. Choice C starts with 1,300, which is the number after 1 week, not at the start.
 
 
 119.
@@ -1801,7 +1879,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Combine like terms: $26(2)^x + 4(2)^x = 30(2)^x$. The $y$-intercept is $f(0) = 30(2)^0 = 30$, and in $f(x) = 30(2)^x$ the 30 appears as the coefficient. None of the numbers shown in choices A, B or C is 30.
 
 
 120.
@@ -1815,7 +1893,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Increasing by 150% means multiplying by $1 + 1.50 = 2.50$. This happens every 2 hours, so in $t$ hours there are $\frac{t}{2}$ periods. So $P(t) = 7{,}000(2.50)^{\frac{t}{2}}$. Choices A and B use $1.50$, which would be only a 50% increase; choices B and D use $2t$ periods instead of $\frac{t}{2}$.
 
 
 121.
@@ -1829,7 +1907,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 14$: $f(14) = 8(3)^{\frac{-14}{7}} = 8(3)^{-2} = 8 \cdot \frac{1}{9} = \frac{8}{9}$.
 
 
 122.
@@ -1843,7 +1921,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each month the remaining mass is 70% of the previous month's mass, so the mass is multiplied by $0.7$ each month, starting from 36 grams: $f(x) = 36(0.7)^x$. Choice A uses the 30% lost instead of the 70% left.
 
 
 123.
@@ -1858,7 +1936,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. When $x$ increases by 8, the exponent $\frac{x}{4}$ increases by $\frac{8}{4} = 2$, so $f$ is multiplied by $1.20^2 = 1.44$. A factor of $1.44$ is a 44% increase, so $p = 44$. Choice A is the increase for an increase of 4 in $x$; choice C doubles 20% instead of multiplying the factors.
 
 
 124.
@@ -1882,7 +1960,11 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After 4 months the balance is $900(1.006) = 905.40$ dollars. After that, every 2 months the balance is multiplied by $1.001$ (an increase of 0.1%).
+
+From month 4 to month $x$ there are $\frac{x-4}{2} = \frac{x}{2} - \frac{4}{2}$ two-month periods, so $B(x) = 905.40(1.001)^{\frac{x}{2} - \frac{4}{2}}$. (Check: $B(4) = 905.40$.)
+
+Choice C gives $B(4) = 905.40(1.001)^{-2}$, not 905.40; choices A and D make the exponent grow by 2 each month instead of by $\frac{1}{2}$.
 
 
 126.
@@ -1896,7 +1978,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $f(t)$ is the amount in the account $t$ years after the deposit, so $f(4) \approx 7{,}580$ means that 4 years after the initial deposit the account has about \$7,580. Choice C confuses the total amount with the increase, which is only about \$580.
 
 
 ## Math
@@ -1912,7 +1994,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since $x$ is in months, an increase of 12 in $x$ (one year) increases the exponent $\frac{x}{12}$ by 1, so each year the value is multiplied by $0.28$. The value keeps 28% and loses $100\% - 28\% = 72\%$, so $p = 72$. Choice C is the percent kept, not the percent lost.
 
 
 2.
@@ -1928,7 +2010,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the graph rises from left to right, so the exponent is $x$, not $-x$ ($4^{-x}$ decreases); this rules out A and C. The graph crosses the $y$-axis at $(0, 3)$. For $y = 4^x + 2$, $y(0) = 1 + 2 = 3$, which matches, while $y = 4^x + 3$ gives $y(0) = 4$. The graph also levels off near $y = 2$ on the left.
 
 
 3.
@@ -1944,7 +2026,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, at $x = 3$ the graph is a little above \$13,000, between \$10,000 and \$15,000. Only \$13,233 is in that range. Choice A is about the value at 5 years, choice C the value at 1 year, and choice D the value at purchase.
 
 
 4.
@@ -1954,7 +2036,7 @@ Answer: 4
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Since $f(8) = c^8 = c^2 \cdot c^6 = c^2 f(6)$, we get $c^2 = 16$. Because $c > 1$, $c = 4$.
 
 
 5.
@@ -1968,7 +2050,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $f(t)$ is the amount in the account $t$ years after the deposit, so $f(8) \approx 4{,}118.36$ means that 8 years after the initial deposit the account has about \$4,118.36. Choice D confuses the total amount with the increase.
 
 
 6.
@@ -1983,7 +2065,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Since $x$ is in months, an increase of 12 in $x$ (one year) increases the exponent $\frac{x}{12}$ by 1, so each year the value is multiplied by $0.28$. The value keeps 28% and loses $100\% - 28\% = 72\%$, so $p = 72$. Choice B is the percent kept, not the percent lost.
 
 
 7.
@@ -1993,7 +2075,7 @@ Answer: 5
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. Since $f(6) = c^6 = c^2 \cdot c^4 = c^2 f(4)$, we get $c^2 = 25$. Because $c > 1$, $c = 5$.
 
 
 8.
@@ -2003,7 +2085,7 @@ Answer: −16
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -16. At the $y$-intercept: $a^0 + b = 1 + b = -22$, so $b = -23$. Through $(2, 26)$: $a^2 - 23 = 26$, so $a^2 = 49$, and since $a > 0$, $a = 7$. Then $a + b = 7 + (-23) = -16$.
 
 
 9.
@@ -2017,7 +2099,11 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After 6 months the balance is $600(1.004) = 602.40$ dollars. After that, every 2 months the balance is multiplied by $1.003$ (an increase of 0.3%).
+
+From month 6 to month $x$ there are $\frac{x-6}{2} = \frac{x}{2} - \frac{6}{2}$ two-month periods, so $B(x) = 602.40(1.003)^{\frac{x}{2} - \frac{6}{2}}$. (Check: $B(6) = 602.40$.)
+
+Choice A gives $B(6) = 602.40(1.003)^{-3}$, not 602.40; choices C and D make the exponent grow by 2 each month instead of by $\frac{1}{2}$.
 
 
 10.
@@ -2027,7 +2113,7 @@ Answer: 15000
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15000. From 1657 to 1957 is 300 years, or $\frac{300}{75} = 4$ doublings, so the population was multiplied by $2^4 = 16$. The 1657 population was $\frac{240{,}000}{16} = 15{,}000$.
 
 
 11.
@@ -2041,7 +2127,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 0$: $y = 6^0 + 12 = 1 + 12 = 13$, so the $y$-intercept is $(0, 13)$. Choice C uses $6^0 = 6$ instead of 1.
 
 
 12.
@@ -2056,7 +2142,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Write $g(x) = \frac{6}{11}(2)^x + \frac{7}{11}$. Since $(2)^x > 0$ for every $x$, $g(x) > \frac{7}{11}$ always. As $x$ becomes very negative, $(2)^x$ gets close to 0, so $g(x)$ gets as close to $\frac{7}{11}$ as we like. So any $k$ larger than $\frac{7}{11}$ fails, and the greatest $k$ is $\frac{7}{11}$. Choice B is $g(0)$, which is not the lower bound.
 
 
 13.
@@ -2085,7 +2171,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The $y$-intercept is $f(0) = 4^{-5} = \frac{1}{1024}$. Rewrite: $4^{-5(x+1)} = 4^{-5} \cdot 4^{-5x} = \frac{1}{1024}\left(\frac{1}{4}\right)^{5x}$, which shows $\frac{1}{1024}$ as the coefficient. Choices B, C and D are equivalent but do not display $\frac{1}{1024}$ as a coefficient or base.
 
 
 15.
@@ -2099,7 +2185,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $f(x)$ is the value of the CD, in dollars, $x$ years after the investment. So $f(2) \approx 9{,}474.08$ means that 2 years after the investment was made, the CD was worth about 9,474.08 dollars. Choice D confuses the total value with the increase in value.
 
 
 16.
@@ -2115,7 +2201,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the graph rises from left to right, so it uses $2^x$, not $2^{-x}$ (which decreases); this rules out A and C. The graph crosses the $y$-axis at $(0, 4)$. For $y = 2^x + 3$, $y(0) = 1 + 3 = 4$, which matches, while $y = 2^x + 4$ gives $y(0) = 5$. The graph also levels off near $y = 3$ on the left.
 
 
 17.
@@ -2129,7 +2215,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $x = 5$ is 5 years after the end of 1957, which is the end of 1962. So $f(5) \approx 252$ means the account's value is estimated to be about 252 dollars at the end of 1962.
 
 
 18.
@@ -2143,7 +2229,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $t = 7$ is the time in seconds and $A(7) = 2{,}048$ is the area in pixels. So 7 seconds after the area begins increasing, the area is 2,048 pixels. (Check: $16 \cdot 2^7 = 16 \cdot 128 = 2{,}048$.)
 
 
 19.
@@ -2157,7 +2243,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Decreasing by 50% means multiplying by $0.5$, once for every 7 millimeters. At $x$ millimeters there have been $\frac{x}{7}$ such 7-millimeter layers, so $I = 800(0.5)^{\frac{x}{7}}$. Choice B halves the photons every 1 millimeter; choice C doubles them.
 
 
 20.
@@ -2167,7 +2253,7 @@ Answer: 6
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. Substitute $x = 0$: $y = 6(1.85)^0 = 6 \cdot 1 = 6$.
 
 
 21.
@@ -2181,7 +2267,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The graph passes through $(0, 13)$, which means $f(0) = 13$.
 
 
 22.
@@ -2195,7 +2281,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The starting value is 200, and a 40% increase multiplies $y$ by $1.40$ for each increase of 1 in $x$. So $y = 200(1.40)^x$.
 
 
 23.
@@ -2211,7 +2297,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the graph crosses the $y$-axis ($x = 0$ months) at a value of \$275. So the estimated value of the bike was \$275 when it was purchased.
 
 
 24.
@@ -2225,7 +2311,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The starting value is 40, and increasing by 50% multiplies $y$ by $1.50$ for each increase of 1 in $x$. So $y = 40(1.50)^x$. Choice B is a 5% increase.
 
 
 25.
@@ -2239,7 +2325,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Through $(0, 10)$: $a^0 + b = 1 + b = 10$, so $b = 9$. Through $(2, 13)$: $a^2 + 9 = 13$, so $a^2 = 4$, and since $a > 0$, $a = 2$. Then $ab = 2 \cdot 9 = 18$.
 
 
 26.
@@ -2253,7 +2339,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 120% more means multiplying by $1 + 1.20 = 2.20$, once every 4 years. In $t$ years there are $\frac{t}{4}$ such periods, so $N = 200(2.20)^{\frac{t}{4}}$. Choices B and C use $1.20$, which would be only 20% more; choices A and B use $4t$ periods instead of $\frac{t}{4}$.
 
 
 27.
@@ -2267,7 +2353,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Increasing by 60% multiplies the views by $1.60$, once every 2 days. In $x$ days there are $\frac{x}{2}$ such periods, so $f(x) = 238(1.60)^{\frac{x}{2}}$. Choices A and B use $0.60$, which would be a 40% decrease; choices B and D use $2x$ periods instead of $\frac{x}{2}$.
 
 
 28.
@@ -2282,7 +2368,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The number grows by 50% (is multiplied by $\frac{3}{2}$) each time the exponent $\frac{6t}{5}$ increases by 1. That happens when $t$ increases by $\frac{5}{6}$ hour. In minutes, $\frac{5}{6} \cdot 60 = 50$, so $k = 50$. Choice C uses $\frac{6}{5}$ hour instead of $\frac{5}{6}$.
 
 
 29.
@@ -2296,7 +2382,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $f(-1) = k(4)^{-1} = \frac{k}{4} = 7$, so $k = 28$. Check with the other point: $f(2) = 28(4)^2 = 28 \cdot 16 = 448$. Choice C is $f(-1)$, not $f(0) = k$.
 
 
 30.
@@ -2310,7 +2396,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The number doubles each time the exponent $\frac{t}{600}$ increases by 1, which happens when $t$ increases by 600. So the population doubles every 600 minutes.
 
 
 31.
@@ -2324,7 +2410,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $x = 28$ is 28 years after 1967, which is 1995. So $P(28) \approx 19{,}968$ means the estimated number of gray seal pups in 1995 is about 19,968.
 
 
 32.
@@ -2338,7 +2424,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $f(x)$ is the predicted population $x$ years after 1989, so $f(6) \approx 59{,}470$ means that 6 years after 1989 the predicted population is about 59,470 people. Choices B and C describe a decrease, but the base $1.04$ means the population grows.
 
 
 33.
@@ -2348,7 +2434,15 @@ Answer: 58.46
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 58.46.
+
+The value is multiplied by the same factor $r$ each year, so $V = 30r^t$, where $t$ is years after 2000.
+
+In 2002, $t = 2$: $30r^2 = 36.30$, so $r^2 = \frac{36.30}{30} = 1.21$ and $r = 1.1$ (a 10% increase per year).
+
+In 2007, $t = 7$: $V = 30(1.1)^7 = 30(1.9487171) \approx 58.46$ dollars.
+
+Trap: $36.30 - 30 = 6.30$ is the growth over 2 years, not 1, and it is not a constant amount each year, so the value does not grow linearly.
 
 
 34.
@@ -2362,7 +2456,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Increasing by 60% multiplies the views by $1.60$, once every 3 days. In $x$ days there are $\frac{x}{3}$ such periods, so $f(x) = 234(1.60)^{\frac{x}{3}}$. Choices A and B use $0.60$, which would be a 40% decrease; choices B and D use $3x$ periods instead of $\frac{x}{3}$.
 
 
 35.
@@ -2393,7 +2487,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each increase of 1 in $x$ multiplies $f(x)$ by $0.6$: $4{,}000 \cdot 0.6 = 2{,}400$, $2{,}400 \cdot 0.6 = 1{,}440$, $1{,}440 \cdot 0.6 = 864$. A constant factor less than 1 means decreasing exponential. The differences (1,600, then 960, then 576) are not constant, so it is not linear.
 
 
 37.
@@ -2407,7 +2501,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The number doubles each time the exponent $\frac{t}{410}$ increases by 1, which happens when $t$ increases by 410. So the population doubles every 410 minutes.
 
 
 38.
@@ -2436,7 +2530,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 0$: $y = 4^{0+2} = 4^2 = 16$, so the $y$-intercept is $(0, 16)$.
 
 
 40.
@@ -2452,7 +2546,11 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the graph of $y = f(x) + 2$ has $y$-intercept $(0, -3)$, so $f(0) + 2 = -3$ and $f(0) = -5$.
+
+Every choice has the form $f(x) = -5(3)^x + c$, so $f(0) = -5 + c = -5$, and $c = 0$: $f(x) = -5(3)^x$.
+
+Check: then $y = f(x) + 2 = -5(3)^x + 2$, which levels off near $y = 2$ on the left, as the graph does.
 
 
 41.
@@ -2466,7 +2564,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The number of cells starts at 980 and is multiplied by 2 every 25 minutes. In $x$ minutes there are $\frac{x}{25}$ doubling periods, so $f(x) = 980(2)^{\frac{x}{25}}$. Choice A halves the cells instead of doubling them.
 
 
 42.
@@ -2476,7 +2574,7 @@ Answer: 26
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 26. Going from $x = 5$ to $x = 7$ is an increase of 2, so the value doubles: $g(7) = 2 \cdot 13 = 26$.
 
 
 43.
@@ -2490,7 +2588,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In 35 days the mass halves $\frac{35}{5} = 7$ times, so the mass is $530{,}000 \cdot (0.5)^7 = \frac{530{,}000}{128} \approx 4{,}141$ milligrams.
 
 
 44.
@@ -2505,7 +2603,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Increasing $x$ by 8 adds $\frac{8}{4} = 2$ to the exponent, so $f(x)$ is multiplied by $(1.20)^2 = 1.44$. Multiplying by 1.44 is a 44% increase, so $p = 44$.
 
 
 45.
@@ -2519,7 +2617,11 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Being 21% less for each 1-inch increase means each step multiplies by $1 - 0.21 = 0.79$, so $b = 0.79$. That rules out choices A and C.
+
+Use the point $(13, 3{,}100)$: $a(0.79)^{13} = 3{,}100$, so $a = \frac{3{,}100}{(0.79)^{13}} \approx 66{,}406$, which is about 66,000.
+
+Choice B would give 3,100 trees at $x = 0$, not at $x = 13$.
 
 
 46.
@@ -2533,7 +2635,15 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute the two points:
+
+$a^c - b = 11$ and $a^{2c} - b = 221$.
+
+Let $u = a^c$. Then $u = 11 + b$ and $u^2 = 221 + b$, so $(11 + b)^2 = 221 + b$.
+
+Expand: $b^2 + 22b + 121 = 221 + b$, so $b^2 + 21b - 100 = 0$, which factors as $(b + 25)(b - 4) = 0$.
+
+So $b = 4$ or $b = -25$. Only 4 is a choice. (Check: $u = 15$, and $15^2 - 4 = 221$.)
 
 
 47.
@@ -2544,7 +2654,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. Set $C(t) = 228$: $220\left(\frac{52}{51}\right)^{t - 12} + 8 = 228$, so $\left(\frac{52}{51}\right)^{t - 12} = 1$. A power equals 1 only when the exponent is 0, so $t - 12 = 0$ and $t = 12$.
 
 
 48.
@@ -2560,7 +2670,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the graph of $y = f(x) + 2$ has $y$-intercept $(0, -4)$ and a horizontal asymptote at $y = 2$. If $f(x) = -6 \cdot 2^x$, then $f(x) + 2 = -6 \cdot 2^x + 2$, whose $y$-intercept is $-6 + 2 = -4$ and whose asymptote is $y = 2$, matching the graph. Choices B, C and D would make the graph's $y$-intercept $-6$, $-8$ and $-10$.
 
 
 49.
@@ -2576,7 +2686,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the graph increases, approaches $y = 10$ on the left, and crosses the $y$-axis at $(0, 11)$. For $y = 3^x + 10$, the asymptote is $y = 10$ and $y(0) = 1 + 10 = 11$. Choice C has the same values but decreases; choices A and B have asymptote $y = 11$.
 
 
 50.
@@ -2590,7 +2700,11 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After 4 months the balance is $700(1.006) = 704.20$ dollars.
+
+From then on, the balance is multiplied by 1.002 every 2 months. At $x$ months, $\frac{x - 4}{2} = \frac{x}{2} - \frac{4}{2}$ two-month periods have passed since month 4.
+
+So $B(x) = 704.20(1.002)^{\frac{x}{2} - \frac{4}{2}}$. (Check: $B(4) = 704.20$ and $B(6) = 704.20(1.002)$.)
 
 
 51.
@@ -2604,7 +2718,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. When the business opened, $t = 0$, and $E(0) = 5(1.2)^0 = 5$. So 5 is the estimated number of employees when the business opened.
 
 
 52.
@@ -2620,7 +2734,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the graph decreases, approaches $y = 4$ on the right, and crosses the $y$-axis at $(0, 5)$. For $f(x) = \left(\frac{1}{2}\right)^x + 4$, the base $\frac{1}{2}$ makes it decrease, the asymptote is $y = 4$, and $f(0) = 1 + 4 = 5$. (Check: $f(-2) = 4 + 4 = 8$, as on the graph.)
 
 
 53.
@@ -2634,7 +2748,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. An increase of 110% means multiplying by $1 + 1.10 = 2.1$. This happens every time $x$ increases by $\frac{1}{3}$, which is 3 times per unit of $x$, so the exponent is $3x$: $f(x) = (2.1)^{3x}$. Choices C and D use 1.1, a 10% increase.
 
 
 54.
@@ -2650,7 +2764,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Increasing $m$ by 1 multiplies $r(m)$ by $(1.037)^4 \approx 1.15642$, which is an increase of about 15.642%. Choice B is the growth for an increase of only $\frac{1}{4}$ in $m$.
 
 
 55.
@@ -2662,7 +2776,7 @@ Answer: 15
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. Substitute $(0, 44)$: $29b^0 + c = 44$, so $29 + c = 44$ and $c = 15$. Since $29b^x > 0$ for every $x$, $f(x) = 29b^x + 15 > 15$, and $f(x)$ gets arbitrarily close to 15 as $x$ decreases. So the greatest possible $k$ is 15.
 
 
 56.
@@ -2676,7 +2790,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Increasing $x$ by 1 multiplies $g$ by $b$, so $g(c + 1) = bm$. Being 82% more than $m$ means $g(c + 1) = 1.82m$, so $b = 1.82$.
 
 
 57.
@@ -2690,7 +2804,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. An increase of 160% means multiplying by $1 + 1.60 = 2.60$, and this happens once every 24 days, so the exponent is $\frac{x}{24}$: $y = 8(2.60)^{\frac{x}{24}}$. Choices A and C use 1.60, which is only a 60% increase.
 
 
 58.
@@ -2705,7 +2819,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Distribute: $f(x) = 9\left(\frac{1}{8}\right)^x + 63$. Since $9\left(\frac{1}{8}\right)^x > 0$ and can get as close to 0 as you like, $f(x) > 63$ for all $x$ and gets arbitrarily close to 63. So the greatest possible $k$ is 63.
 
 
 59.
@@ -2720,7 +2834,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Increasing $x$ by 4 adds $\frac{4}{2} = 2$ to the exponent, so $f(x)$ is multiplied by $(2.10)^2 = 4.41$, a 341% increase. For $g(x) = n(4.41)^x$, each increase of 1 in $x$ also multiplies by 4.41. Choice B gives the growth of $f$ for an increase of 2, not 4.
 
 
 60.
@@ -2730,7 +2844,7 @@ Answer: 1458
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1458. From $g(3) = 18a^3 = 486$, $a^3 = 27$, so $a = 3$. Then $g(4) = 18 \cdot 3^4 = 18 \cdot 81 = 1458$.
 
 
 61.
@@ -2744,7 +2858,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In $f(12) = 450$, the input $x = 12$ is the depth in millimeters and the output 450 is the intensity in photons. So a beam 12 millimeters below the surface has a predicted intensity of 450 photons.
 
 
 62.
@@ -2760,7 +2874,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the graph crosses the $y$-axis at $(0, -4)$. At $x = 0$, $y = 4^0 + k = 1 + k$, so $1 + k = -4$ and $k = -5$. (The graph also levels off at $y = -5$.)
 
 
 63.
@@ -2774,7 +2888,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Increasing by 120% of the earlier number means multiplying by $1 + 1.20 = 2.20$. This happens every 30 minutes, which is 2 times per hour, so the exponent is $2t$ when $t$ is in hours: $V = 85(2.20)^{2t}$. Choices B and D treat $t$ as minutes; choices C and D use 1.20, a 20% increase.
 
 
 64.
@@ -2792,7 +2906,13 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Since $1 < a < b$, both $a$ and $b$ are positive.
+
+Equation I: $f(x) = a(0.54)^{-bx} = a\left(\frac{1}{0.54}\right)^{bx}$. The base $\frac{1}{0.54}$ is greater than 1 and $b > 0$, so $f$ increases. On $x \ge 0$ its minimum is $f(0) = a \cdot 1 = a$, which appears as the coefficient. So I displays the minimum.
+
+Equation II: $a > 0$ and $1.46 > 1$, so $g$ also increases, and its minimum is $g(0) = a(1.46)^2 + b$. Since $a \ge 2$ and $b \ge 3$, this value is greater than every displayed constant ($a$, $b$, 1.46 and 2), so II does not display it.
+
+The trap in II is thinking $b$ is the minimum; $b$ is the horizontal asymptote, which the graph never reaches.
 
 
 65.
@@ -2808,7 +2928,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the graph crosses the $y$-axis at $(0, -5)$. At $x = 0$, $y = 2^0 + k = 1 + k$, so $1 + k = -5$ and $k = -6$.
 
 
 66.
@@ -2824,7 +2944,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the graph crosses the $y$-axis at $(0, -3)$. At $x = 0$, $y = 3^0 + k = 1 + k$, so $1 + k = -3$ and $k = -4$.
 
 
 67.
@@ -2838,7 +2958,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The point $(1, 495.95)$ means $f(1) = 495.95$: 1 day after placement ($x = 1$), the estimated remaining mass is 495.95 grams. (Check: $545(0.91) = 495.95$.)
 
 
 68.
@@ -2854,7 +2974,13 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The $y$-intercept of $f$ is $f(0) = a(2.7)^0 + (2.7)^b = a + (2.7)^b$.
+
+Equation I: for $g$ to equal $f$ for all $x$, $k = (2.7)^b$. Its displayed constants are $a$, 2.7 and $k$. Since $a > 0$ and $k > 0$, $a + k$ is neither $a$ nor $k$, and it is not 2.7 because $a \ge 1$ and $(2.7)^b \ge (2.7)^2 = 7.29$.
+
+Equation II: for $h$ to equal $f$, $m = a$. Its displayed constants are $m$, 2.7, $b$ and $(2.7)^b$. The $y$-intercept $m + (2.7)^b$ is larger than each of them (for example, $(2.7)^b > b$), so it is not displayed either.
+
+So neither equation displays the $y$-intercept. The trap is reading the added constant ($k$ or $(2.7)^b$) as the $y$-intercept; it is the horizontal asymptote.
 
 
 69.
@@ -2868,7 +2994,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Starting value 190 at $x = 0$, and a 20% increase per step means multiplying by $1 + 0.20 = 1.20$: $y = 190(1.20)^x$.
 
 
 70.
@@ -2882,7 +3008,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At $t = 0$, $P = C = 6{,}000$. At $t = 4$: $6{,}000 \cdot 2^{4r} = 12{,}000$, so $2^{4r} = 2$. Then $4r = 1$ and $r = \frac{1}{4}$.
 
 
 71.
@@ -2896,7 +3022,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. An increase of 3.4% each year multiplies the count by 1.034, and 2005 is $2005 - 1990 = 15$ years after 1990. So the count is $3.22(1.034)^{15}$. Choice B uses 0.966, which would be a 3.4% decrease.
 
 
 72.
@@ -2910,7 +3036,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The input $t = 0.40$ is time in minutes and the output 3.7 is the predicted foam height in cm. So 0.40 minutes after agitation, the predicted foam height is about 3.7 cm.
 
 
 73.
@@ -2924,7 +3050,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At $t = 0$, $P = C = 9{,}000$. At $t = 8$: $9{,}000 \cdot 2^{8r} = 18{,}000$, so $2^{8r} = 2$. Then $8r = 1$ and $r = \frac{1}{8}$.
 
 
 74.
@@ -2940,7 +3066,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The $x$-intercept is where the graph crosses the $x$-axis. In the figure, this point is labeled $(-5, 0)$.
 
 
 75.
@@ -2954,7 +3080,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In $f(15) = 600$, the input $x = 15$ is the depth in millimeters and the output 600 is the intensity in photons. So a beam 15 millimeters below the surface has a predicted intensity of 600 photons.
 
 
 76.
@@ -2968,7 +3094,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The input $t = 3 \cdot 29$ years is three 29-year periods, and the output 33 is the mass in grams. So about 33 grams remain after three 29-year periods. (Check: $264(0.5)^3 = 33$.)
 
 
 77.
@@ -2982,7 +3108,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $\frac{f(14)}{f(10)} = (20.59)^{\frac{14 - 10}{4}} = (20.59)^1 = 20.59$. So the 14th term is 20.59 times the 10th term, which is $20.59 - 1 = 19.59 = 1{,}959\%$ more. So $p = 1{,}959$. Choice D is the term as a percent of the earlier term, not the percent more.
 
 
 78.
@@ -2996,7 +3122,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{f(15)}{f(10)} = (20.53)^{\frac{15 - 10}{5}} = (20.53)^1 = 20.53$. So the 15th term is 20.53 times the 10th term, which is $20.53 - 1 = 19.53 = 1{,}953\%$ more. So $p = 1{,}953$. Choice A is the term as a percent of the earlier term, not the percent more.
 
 
 79.
@@ -3007,7 +3133,7 @@ Answer: 2,100
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2100. The initial measurement is at $x = 0$: $y = 2{,}100(a)^0 = 2{,}100$.
 
 
 80.
@@ -3021,7 +3147,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The starting value is \$54, and a 14% increase each year multiplies the value by $1 + \frac{14}{100}$. So $y = 54\left(1 + \frac{14}{100}\right)^x$.
 
 
 81.
@@ -3035,7 +3161,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A 4.7% increase each year multiplies the value by $1 + 0.047 = 1.047$, so $f(x) = 181{,}000(1.047)^x$.
 
 
 82.
@@ -3049,7 +3175,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In $f(4) \approx 2{,}165.71$, the input 4 is years after the deposit and the output is the amount in the account in dollars. So 4 years after the deposit, the account holds about \$2,165.71. Choice D is wrong because 2,165.71 is the total, not the increase.
 
 
 83.
@@ -3065,7 +3191,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The $y$-intercept is the point where $x = 0$ months, the moment of purchase. In the figure, the graph meets the $y$-axis at 225, so the tablet's estimated value was \$225 when it was purchased.
 
 
 84.
@@ -3100,7 +3226,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Compute each value: $f(-6) = -14(2)^{-1} = -7$, $f(0) = -14(2)^0 = -14$, $f(6) = -14(2)^1 = -28$, and $f(12) = -14(2)^2 = -56$. Only table B matches all four.
 
 
 85.
@@ -3114,7 +3240,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The $y$-intercept is where $x = 0$: $y = (715)^{0 + 1} = 715$. So the $y$-intercept is $(0, 715)$.
 
 
 86.
@@ -3130,7 +3256,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The $y$-intercept is the point where $x = 0$ months, the moment of purchase. In the figure, the graph meets the $y$-axis at 250, so the bike's estimated value was \$250 when it was purchased.
 
 
 87.
@@ -3141,7 +3267,7 @@ Answer: 72
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 72. The number doubles each time the exponent $\frac{5}{6}t$ increases by 1, so $t$ increases by $\frac{6}{5} = 1.2$ hours. In minutes, $1.2 \cdot 60 = 72$, so $n = 72$.
 
 
 88.
@@ -3157,7 +3283,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the graph increases, levels off at $y = 3$ on the left, and crosses the $y$-axis at $(0, 4)$. For $y = 2^x + 3$, the asymptote is $y = 3$ and $y(0) = 1 + 3 = 4$. (Check: at $x = 2$, $y = 7$, as on the graph.) Choice A has $y$-intercept 8, choice B has 3, and choice C has asymptote $y = -3$.
 
 
 89.
@@ -3171,7 +3297,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Growth of 22% each year multiplies production by $1 + 0.22 = 1.22$, starting from 7,134 in 2013: $C(n) = 7{,}134(1.22)^n$.
 
 
 90.
@@ -3185,7 +3311,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The point $(1, 477.75)$ means $f(1) = 477.75$: 1 day after placement ($x = 1$), the estimated remaining mass is 477.75 grams. (Check: $525(0.91) = 477.75$.)
 
 
 91.
@@ -3199,7 +3325,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A 16% yearly decrease multiplies the value by $1 - 0.16 = 0.84$, so the estimated value is $29{,}000(0.84)^x$. The buyback price adds a flat \$300 to that value: $v(x) = 29{,}000(0.84)^x + 300$. Choice B wrongly lets the \$300 shrink each year too.
 
 
 92.
@@ -3234,7 +3360,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Compute each value: $f(-4) = 22(2)^{-1} = 11$, $f(0) = 22(2)^0 = 22$, $f(4) = 22(2)^1 = 44$, and $f(8) = 22(2)^2 = 88$. Only table B matches all four.
 
 
 `});

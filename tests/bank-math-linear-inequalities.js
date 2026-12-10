@@ -21,7 +21,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If $x < 0$ and $y < 0$, then $7x < 0$ and $4y < 0$, so $7x + 4y < 0$, which can never be greater than 12.
+
+Each other region contains a solution, e.g. $(2, 1)$, $(-1, 10)$ and $(10, -1)$.
 
 
 2.
@@ -35,7 +37,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Every recorded temperature was at least the lowest (40°F) and at most the highest (90°F): $40 \le t \le 90$.
 
 
 3.
@@ -49,7 +51,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. "At least 25" means $x \ge 25$ and "no more than 50" means $x \le 50$. Together: $25 \le x \le 50$.
 
 
 4.
@@ -63,7 +65,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every recorded temperature was at least the lowest (26°F) and at most the highest (63°F): $26 \le t \le 63$.
 
 
 5.
@@ -94,7 +96,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Compute $7x - 4$ for each $x$: 17 for $x = 3$, 31 for $x = 5$, 52 for $x = 8$. In D, every $y$ is larger: $21 > 17$, $35 > 31$, $56 > 52$.
+
+A fails at $(3, 13)$; B fails at $(3, 17)$ because $17$ is not greater than 17; C fails at $(5, 27)$.
 
 
 6.
@@ -110,7 +114,11 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the shaded region lies above the dashed line $y = -5$, so the solutions are $y > -5$.
+
+Divide $-19y < c$ by $-19$ and flip the sign: $y > -\frac{c}{19}$. So $-\frac{c}{19} = -5$ and $c = 95$.
+
+Choice C is the boundary value, not $c$.
 
 
 7.
@@ -124,7 +132,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. "4 less than 8 times $n$" is $8n - 4$. Since this is the minimum value of $x$, $x \ge 8n - 4$.
 
 
 8.
@@ -138,7 +146,11 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Consecutive odd integers differ by 2: $x$, $x + 2$, $x + 4$, $x + 6$. The fourth is $x + 6$ and the sum of the first and third is $x + (x + 4)$.
+
+"At most 23 less than" that sum means $\le x + (x + 4) - 23$. So $14(x + 6) \le x + (x + 4) - 23$.
+
+Choices A and B use $x + 3$ and $x + 4$, which are not the right odd integers.
 
 
 9.
@@ -154,7 +166,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Test $(6, 0)$: $0 \le 6 + 2 = 8$ is true, and $0 \ge -30 - 3 = -33$ is true.
+
+A fails the second inequality ($-6 \ge -3$ is false); B fails the first ($6 \le 2$ is false); C fails the first ($0 \le -4$ is false).
 
 
 10.
@@ -168,7 +182,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. With $p$ packages: $600 + 130p \le 5{,}600$, so $130p \le 5{,}000$ and $p \le \frac{5{,}000}{130} \approx 38.5$. The greatest whole number is 38.
+
+Choice B rounds up, but 39 packages would weigh $600 + 5{,}070 = 5{,}670$ pounds, over the limit.
 
 
 11.
@@ -182,7 +198,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. "At least twice $y$" means $x \ge 2y = 2 \cdot 65 = 130$.
 
 
 12.
@@ -196,7 +212,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If $x < 0$ and $y > 0$, then $3x < 0$ and $-7y < 0$, so $3x - 7y < 0$, which can never be greater than 21.
+
+Each other choice contains a solution: $(-1, -10)$ gives $67 > 21$; $(20, 1)$ gives $53 > 21$; $(8, 0)$ on the $x$-axis gives $24 > 21$.
 
 
 13.
@@ -210,7 +228,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speed was never below 125 and never above 135 miles per hour: $125 \le s \le 135$.
 
 
 14.
@@ -226,7 +244,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the boundary line passes through $(3, 8)$ and $(8, -2)$, so it is $y = -2x + 14$, and the shaded region lies above and to the right of it.
+
+$(8, 0)$ is in that region: $0 > -2(8) + 14 = -2$. Each other point is below the line, e.g. $(0, 8)$: $8 < 14$.
 
 
 15.
@@ -240,7 +260,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. First-round points are $2f$ and second-round points are $5s$. "At least 100" total means $2f + 5s \ge 100$.
 
 
 16.
@@ -271,7 +291,13 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each $y$ must be greater than $-3x - 12$ and less than $-5x - 19$.
+
+At $x = -5$: $3 < y < 6$. At $x = -6$: $6 < y < 11$. At $x = -8$: $12 < y < 21$.
+
+Table B fits all three: $3 < 4 < 6$, $6 < 10 < 11$, $12 < 19 < 21$.
+
+A fails at $(-8, -4)$, C fails at $(-5, 2)$, and D fails at $(-6, 16)$.
 
 
 17.
@@ -285,7 +311,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In 14 days the whale travels at least $72 \cdot 14$ miles and at most $77 \cdot 14$ miles: $(72)(14) \le x \le (77)(14)$.
+
+Choice C is wrong because $14x$ would be 14 times the total distance, not the daily distance.
 
 
 18.
@@ -299,7 +327,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Magazines bring in $5m$ dollars and newspapers $2n$ dollars. "At least \$150" means $\ge$: $5m + 2n \ge 150$.
 
 
 19.
@@ -313,7 +341,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. "At least 91 hummingbirds" gives $x + y \ge 91$. The positive difference between $x$ and $y$ is $|x - y|$, and "will not exceed 8" means $|x - y| \le 8$.
+
+Choice B uses $x - y$, which does not limit the case where there are many more females than males.
 
 
 20.
@@ -329,7 +359,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, the boundary is the horizontal line $y = 18$ and the shaded region is above it, so $y \ge 18$.
 
 
 21.
@@ -345,7 +375,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, the boundary is the horizontal line $y = 33$ and the shaded region is above it, so $y \ge 33$.
 
 
 22.
@@ -359,7 +389,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Weight = 160 pounds per cubic foot times the volume. Multiply each part of $12.7 < V < 15.7$ by 160: $160(12.7) < x < 160(15.7)$.
 
 
 23.
@@ -369,7 +399,11 @@ Answer: −4
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -4. Add 18: $ax \le 32$.
+
+The solutions are $x \ge -8$, which has the inequality sign flipped. Dividing by $a$ flips the sign only when $a$ is negative, so $a < 0$ and $x \ge \frac{32}{a}$.
+
+So $\frac{32}{a} = -8$, which gives $a = -4$. This is the only value that works, so it is the greatest.
 
 
 24.
@@ -379,7 +413,9 @@ Answer: 14
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14. After $n$ days the weight is $5{,}600 + 250n$, so $8{,}850 < 5{,}600 + 250n < 9{,}850$.
+
+Subtract 5,600: $3{,}250 < 250n < 4{,}250$. Divide by 250: $13 < n < 17$. The least integer is 14.
 
 
 25.
@@ -389,7 +425,11 @@ Answer: −7
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -7. The odd integers are $x$, $x + 2$, $x + 4$, $x + 6$, so the third is $x + 4$ and the first plus the fourth is $x + (x + 6)$.
+
+$28(x + 4) \le x + (x + 6) - 50$, so $28x + 112 \le 2x - 44$, so $26x \le -156$ and $x \le -6$.
+
+$x$ must be odd, so the greatest possible value is $-7$, not $-6$.
 
 
 26.
@@ -403,7 +443,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Food costs $1.87c$ and treats cost $2.37t$. The total cannot be more than \$20: $1.87c + 2.37t \le 20$. Choice C swaps the prices.
 
 
 27.
@@ -419,7 +459,11 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the boundary line passes through $(-7, -10)$ and $(0, -11)$, so its slope is $\frac{-11 - (-10)}{0 - (-7)} = -\frac{1}{7}$ and its equation is $y = -\frac{1}{7}x - 11$.
+
+Multiply by 7: $7y = -x - 77$, so $x + 7y = -77$. The shaded region is above the line, so the inequality is $x + 7y \ge -77$ (check: $(0, 0)$ gives $0 \ge -77$, and $(0, 0)$ is shaded).
+
+So $r = 1$, $t = 7$, and $r + t = 8$.
 
 
 28.
@@ -433,7 +477,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A tall species must be more than 100 centimeters, so every possible height must exceed 100. Only $107 < h < 158$ is entirely above 100; each other choice includes heights of 100 or less.
 
 
 29.
@@ -443,7 +487,19 @@ Answer: 216
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 216.
+
+Let $p$ be paperbacks and $h$ be hardcovers. The conditions are $p + h \ge 250$ and $4.90p + 11.70h \le 2{,}700$.
+
+Hardcovers cost more, so to buy as many as possible, buy the fewest paperbacks allowed: $p = 250 - h$.
+
+Substitute: $4.90(250 - h) + 11.70h \le 2{,}700$, so $1{,}225 + 6.80h \le 2{,}700$.
+
+Then $6.80h \le 1{,}475$ and $h \le \frac{1{,}475}{6.80} \approx 216.9$. The greatest whole number is 216.
+
+(Check: 216 hardcovers and 34 paperbacks cost $11.70 \cdot 216 + 4.90 \cdot 34 = 2{,}693.80$ dollars; 217 and 33 cost $2{,}700.60$ dollars, over budget.)
+
+A common trap is ignoring the 250-book minimum: buying $\frac{2{,}700}{11.70} \approx 230$ hardcovers alone leaves too little money to reach 250 books.
 
 
 30.
@@ -457,7 +513,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cristina must attend at least 21 meetings, so $x \ge 21$, and there are only 27 meetings, so $x \le 27$. Together: $21 \le x \le 27$.
 
 
 31.
@@ -471,7 +527,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Antwan charges $10 + 8.5x$ and Taylor charges $7 + 9.5x$. Solve $7 + 9.5x > 10 + 8.5x$: subtract $8.5x$ and 7 from both sides to get $x > 3$.
 
 
 32.
@@ -487,7 +543,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the boundary is the solid horizontal line $y = 29$, and the shading is above it, so the region is $y \ge 29$.
 
 
 33.
@@ -503,7 +559,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Test each point in both inequalities. For $(7, 0)$: $0 \le 7 + 15 = 22$ is true, and $0 \ge -4(7) - 15 = -43$ is true.
+
+The others fail: $(-7, 0)$ gives $0 \ge 13$, $(0, 16)$ gives $16 \le 15$, and $(0, -16)$ gives $-16 \ge -15$, all false.
 
 
 34.
@@ -517,7 +575,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first 40 hours earn $40 \cdot 30 = \$1{,}200$, so the overtime must earn at least $1{,}610 - 1{,}200 = \$410$. Overtime hours $h$ must satisfy $45h \ge 410$, so $h \ge 9.11$, and the least whole number is 10. Total hours: $40 + 10 = 50$. Choice C is only the overtime hours.
 
 
 35.
@@ -527,7 +585,7 @@ Answer: 21
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 21. The cost for $a$ attendees is $30 + 10.25a \le 250$, so $10.25a \le 220$ and $a \le \frac{220}{10.25} \approx 21.46$. The greatest whole number of attendees is 21.
 
 
 36.
@@ -558,7 +616,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Compute $-\frac{7}{2}x + 17$ for each $x$: at $x = -2$ it is 24, at $x = 2$ it is 10, at $x = 4$ it is 3. Each $y$ must be greater than these values.
+
+Table A works: $26 > 24$, $12 > 10$, $5 > 3$. Table B fails at $8 > 10$, table C at $22 > 24$, and table D at $24 > 24$ (not strictly greater).
 
 
 37.
@@ -572,7 +632,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The other 4 resistors have a total resistance of $120 - 80 = 40$ ohms. Each one is positive, and one of them cannot be the whole 40 because the other three are also positive, so $0 < x < 40$.
 
 
 38.
@@ -587,7 +647,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. From $\frac{y}{6} > 9$, $y > 54$. Combine with $y < 24 - 6x$: $54 < 24 - 6x$, so $30 < -6x$. Divide by $-6$ and flip the sign: $x < -5$.
 
 
 39.
@@ -601,7 +661,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Her total savings, $120 + x$, must be at least 240: $120 + x \ge 240$.
 
 
 40.
@@ -615,7 +675,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Selling $n$ books earns $12n$ dollars, and this must be at least \$1,320: $12n \ge 1{,}320$.
 
 
 41.
@@ -631,7 +691,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the boundary is the dashed line $y = -7$ with shading above it, so the solutions are $y > -7$. For $ry < 133$ to become $y > -7$, dividing by $r$ must flip the sign, so $r$ is negative and $\frac{133}{r} = -7$, giving $r = -19$. Check: $-19y < 133$ gives $y > -7$.
 
 
 42.
@@ -646,7 +706,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $y = 54$ into $4x + y < 21$: $4x + 54 < 21$, so $4x < -33$ and $x < -8.25$. Only $-9$ works ($y = 54 > 17$ holds already).
 
 
 43.
@@ -660,7 +720,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The mass is positive, so $m > 0$, and it must be less than 650, so $m < 650$: $0 < m < 650$.
 
 
 44.
@@ -674,7 +734,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Water $w$ must satisfy $21 + 18 + w \ge 100$, so $w \ge 100 - 39 = 61$.
 
 
 45.
@@ -684,7 +744,7 @@ Answer: 293
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 293. With 7% tax, each tablet costs $170 \cdot 1.07 = \$181.90$. Solve $181.9n \le 53{,}400$: $n \le \frac{53{,}400}{181.9} \approx 293.57$. The greatest whole number is 293 (check: $293 \cdot 181.9 = 53{,}296.70 \le 53{,}400$, but $294 \cdot 181.9 = 53{,}478.60$ is too much).
 
 
 46.
@@ -700,7 +760,13 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the solid boundary line passes through $(-3, -11)$ and $(0, -12)$, so its slope is $\frac{-12 - (-11)}{0 - (-3)} = -\frac{1}{3}$ and its $y$-intercept is $-12$: $y = -\frac{1}{3}x - 12$.
+
+The shading is above the line, so the inequality is $y \ge -\frac{1}{3}x - 12$.
+
+Multiply by 3: $3y \ge -x - 36$, so $x + 3y \ge -36$.
+
+Then $r = 1$ and $t = 3$, so $r + t = 4$.
 
 
 47.
@@ -716,7 +782,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the shaded region lies to the right of the line, which crosses the $x$-axis at $x = 4$. Of the choices, only $(5, 0)$ is to the right of that line.
 
 
 48.
@@ -731,7 +797,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $(-2, 0)$: $0 < -2(-2) + 14 = 18$ is true. The others fail: $15 < 14$, $17 < 16$, and $-1 < -2$ are all false.
 
 
 49.
@@ -747,7 +813,13 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the solid boundary line passes through $(-5, -12)$ and $(0, -13)$, so its slope is $\frac{-13 - (-12)}{0 - (-5)} = -\frac{1}{5}$ and its $y$-intercept is $-13$: $y = -\frac{1}{5}x - 13$.
+
+The shading is above the line, so the inequality is $y \ge -\frac{1}{5}x - 13$.
+
+Multiply by 5: $5y \ge -x - 65$, so $x + 5y \ge -65$.
+
+Then $r = 1$ and $t = 5$, so $r + t = 6$.
 
 
 50.
@@ -763,7 +835,13 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the solid boundary line passes through $(-4, -10)$ and $(0, -11)$, so its slope is $\frac{-11 - (-10)}{0 - (-4)} = -\frac{1}{4}$ and its $y$-intercept is $-11$: $y = -\frac{1}{4}x - 11$.
+
+The shading is above the line, so the inequality is $y \ge -\frac{1}{4}x - 11$.
+
+Multiply by 4: $4y \ge -x - 44$, so $x + 4y \ge -44$.
+
+Then $r = 1$ and $t = 4$, so $r + t = 5$.
 
 
 51.
@@ -777,7 +855,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The total signatures, $30 + s$, must be at least 190: $s + 30 \ge 190$.
 
 
 52.
@@ -793,7 +871,13 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the solid boundary line passes through $(-7, -12)$ and $(0, -13)$, so its slope is $\frac{-13 - (-12)}{0 - (-7)} = -\frac{1}{7}$ and its $y$-intercept is $-13$: $y = -\frac{1}{7}x - 13$.
+
+The shading is above the line, so the inequality is $y \ge -\frac{1}{7}x - 13$.
+
+Multiply by 7: $7y \ge -x - 91$, so $x + 7y \ge -91$.
+
+Then $r = 1$ and $t = 7$, so $r + t = 8$.
 
 
 53.
@@ -803,7 +887,13 @@ Answer: 29
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 29. To be sure of meeting the goal, use the lowest expected yields: 9 pounds per variety A plant and 22 pounds per variety B plant.
+
+The 17 variety A plants give at least $17 \cdot 9 = 153$ pounds, so variety B must give at least $779 - 153 = 626$ pounds.
+
+Solve $22b \ge 626$: $b \ge \frac{626}{22} \approx 28.45$, so the minimum whole number is 29.
+
+Check: $153 + 22 \cdot 28 = 769 < 779$, but $153 + 22 \cdot 29 = 791 \ge 779$.
 
 
 54.
@@ -819,7 +909,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the shaded region lies to the right of the line, which crosses the $x$-axis a little past $x = 5$. Of the choices, only $(7, 0)$ is in the shaded region.
 
 
 55.
@@ -833,7 +923,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The total signatures, $65 + s$, must be at least 90: $s + 65 \ge 90$.
 
 
 56.
@@ -848,7 +938,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $(5, -21)$: $-21 \le 5(5) - 21 = 4$ is true. The others fail: $(-5, -21)$ gives $-21 \le -46$, $(0, 21)$ gives $21 \le -21$, and $(6, 21)$ gives $21 \le 9$.
 
 
 57.
@@ -862,7 +952,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The oranges cost $0.67x$, and the coupon subtracts \$2, so the total is $0.67x - 2$. It must be no more than \$12: $0.67x - 2 \le 12$.
 
 
 58.
@@ -878,7 +968,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the dashed line has $y$-intercept 7 and rises 3 for every 1 to the right, so it is $y = 3x + 7$. The shading is above the line, so the inequality is $y > 3x + 7$.
 
 
 59.
@@ -892,7 +982,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. "No more than 244 total shrubs" gives $h + w \le 244$. "Hydrangeas at most three times the winter hazels" gives $h \le 3w$.
 
 
 60.
@@ -908,7 +998,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Test $(-3, 10)$: $10 \ge -3 + 9 = 6$ is true, and $10 \le -8(-3) - 9 = 15$ is true.
+
+The others fail: $(-1, 5)$ gives $5 \ge 8$, $(-1, 10)$ gives $10 \le -1$, and $(-3, 5)$ gives $5 \ge 6$, all false.
 
 
 61.
@@ -926,7 +1018,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the corner point is $(s, t) = (-7, 12)$. The shading is to the left of the vertical line $x = -7$ and above the horizontal line $y = 12$, so the system is $x \le -7$, $y \ge 12$.
 
 
 62.
@@ -940,7 +1032,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The additional words $w$ must satisfy $3{,}031 + w \le 5{,}000$, so $w \le 1{,}969$.
 
 
 63.
@@ -954,7 +1046,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Eight batches of banana pancakes use $8 \cdot 1.25 = 10$ cups, leaving $15 - 10 = 5$ cups. Solve $0.75a \le 5$: $a \le 6.67$, so the greatest whole number of batches is 6.
 
 
 64.
@@ -985,7 +1077,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Compute $2x - y$ for each row of table D: $2(442) - 0 = 884$, $2(441) - (-2) = 884$, $2(440) - (-4) = 884$. All are greater than 883.
+
+Each other table has a row that fails: $(440, 0)$ in A and B gives 880, and $(440, -2)$ in C gives 882.
 
 
 65.
@@ -1016,7 +1110,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Compute $4x + 8$: at $x = 2$ it is 16, at $x = 4$ it is 24, at $x = 6$ it is 32. Table A works: $19 > 16$, $30 > 24$, $41 > 32$.
+
+Tables B, C and D all fail at $x = 2$, because $8$ and $13$ are not greater than 16.
 
 
 66.
@@ -1032,7 +1128,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the dashed line passes through $(0, 8)$ and $(-2, 2)$, so its slope is $\frac{8 - 2}{0 - (-2)} = 3$: $y = 3x + 8$. The shading is below (to the right of) the line, so the inequality is $y < 3x + 8$.
 
 
 67.
@@ -1046,7 +1142,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. For $(6, 7)$: $6 > 3$ and $7 > 5$, so the point satisfies $x > 3$, $y > 5$.
 
 
 68.
@@ -1062,7 +1158,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the boundary is the dashed line $y = -8$ with shading above it, so the solutions are $y > -8$. For $ry < 128$ to become $y > -8$, dividing by $r$ must flip the sign, so $r$ is negative and $\frac{128}{r} = -8$, giving $r = -16$.
 
 
 69.
@@ -1076,7 +1172,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The integers are $x$, $x + 1$ and $x + 2$. "The sum of 4 and the second integer" is $4 + (x + 1)$, and "the product of 17 and the third integer" is $17(x + 2)$. The first is less than the second: $4 + (x + 1) < 17(x + 2)$.
 
 
 70.
@@ -1104,7 +1200,7 @@ Answer: 19
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 19. The statement says $x < \frac{1}{2}y + 8$. Substitute $x = 17$: $17 < \frac{1}{2}y + 8$, so $9 < \frac{1}{2}y$ and $y > 18$. The least integer greater than 18 is 19.
 
 
 72.
@@ -1120,7 +1216,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the dashed line passes through $(0, 6)$ and $(2, -2)$, so its slope is $\frac{-2 - 6}{2 - 0} = -4$: $y = -4x + 6$. The shading is above the line, so the inequality is $y > -4x + 6$.
 
 
 73.
@@ -1134,7 +1230,11 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If $x < 0$, then $-5x > 0$. If $y < 0$, then $70y < 0$, so $70y - 75 < -75$.
+
+So in that region the left side is positive and the right side is less than $-75$; a positive number is never less than a negative one, so no point works.
+
+Each other region has solutions, e.g. $(-1, 2)$: $5 < 65$; $(1, 2)$: $-5 < 65$; $(100, -0.1)$: $-500 < -82$.
 
 
 74.
@@ -1148,7 +1248,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The perimeter of the rectangle is $2w + 2l$, so $2w + 2l > 45$.
 
 
 75.
@@ -1179,7 +1279,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Compute $6x + 4$: at $x = 0$ it is 4, at $x = 1$ it is 10, at $x = 2$ it is 16. Each $y$ must be less than these. Table D works: $3 < 4$, $9 < 10$, $15 < 16$.
+
+Table A fails at $5 < 4$; tables B and C fail at $4 < 4$ (not strictly less).
 
 
 76.
@@ -1194,7 +1296,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If $x > 0$ and $b > 0$, then $\frac{9}{2}x + b > 0$. A solution needs $y$ greater than this positive number, so $y$ must be positive. Thus no point with $x > 0$ and $y < 0$ is a solution.
 
 
 77.
@@ -1225,7 +1327,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Check table B. For $(6, 4)$: $4 < 6$ and $4 > -5(6) - 10 = -40$. For $(7, 5)$: $5 < 7$ and $5 > -45$. For $(8, 6)$: $6 < 8$ and $6 > -50$. All are true.
+
+Table A fails $y < x$ at $(6, 11)$; table D fails $y < x$ at $(-13, -6)$; table C fails the second inequality at $(-13, -15)$, since $-5(-13) - 10 = 55$ and $-15 > 55$ is false.
 
 
 78.
@@ -1239,7 +1343,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Multiply the per-acre bounds by 6 acres: $40 \cdot 6 = 240$ and $70 \cdot 6 = 420$, so $240 \le x \le 420$.
 
 
 79.
@@ -1253,7 +1357,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Every recorded force is between the lowest and highest recorded values, inclusive: $87.1 \le c \le 121.3$.
 
 
 80.
@@ -1267,7 +1371,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The boxes weigh $23x + 60y$ pounds. With the 190-pound person, the total must be at most 5,450: $23x + 60y + 190 \le 5{,}450$, so $23x + 60y \le 5{,}260$.
 
 
 81.
@@ -1298,7 +1402,13 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Find the bounds for each $x$: $y$ must be greater than $2x - 72$ and less than $-\frac{1}{6}x - 9$.
+
+At $x = 12$: $-48 < y < -11$. At $x = 18$: $-36 < y < -12$. At $x = 24$: $-24 < y < -13$.
+
+Table B's values $-14$, $-15$, $-16$ fit all three.
+
+Table A fails at $y = -11$ (not less than $-11$), table C's $-57$ is below $-48$, and table D's $-8$ is above $-11$.
 
 
 82.
@@ -1312,7 +1422,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The boxes weigh $21x + 62y$ pounds. With the 170-pound person, the total must be at most 4,840: $21x + 62y + 170 \le 4{,}840$, so $21x + 62y \le 4{,}670$.
 
 
 83.
@@ -1328,7 +1438,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the dashed line has $y$-intercept 3 and rises 4 for every 1 to the right, so it is $y = 4x + 3$. The shading is above the line, so the inequality is $y > 4x + 3$.
 
 
 84.
@@ -1343,7 +1453,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $y = 44$ into $3x + y < 26$: $3x + 44 < 26$, so $3x < -18$ and $x < -6$. Combined with $x > -19$, only $-7$ works.
 
 
 85.
@@ -1357,7 +1467,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Selling $n$ books earns $9n$ dollars, and this must be at least \$1,170: $9n \ge 1{,}170$.
 
 
 86.
@@ -1371,7 +1481,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lower bound: $\frac{1}{950} \cdot 95{,}950 = 101$ grams. Upper bound: $\frac{1}{850} \cdot 95{,}950 \approx 112.88$ grams.
+
+So the mass is between about 101 and 113 grams, which matches choice B. Choices A, C and D are off by factors of 10.
 
 
 87.
@@ -1385,7 +1497,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The total number of animals is $c + d$, and "at most 43" means $c + d \le 43$.
 
 
 88.
@@ -1399,7 +1511,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Carmen needs $51 + s \ge 100$, so $s \ge 49$. The minimum is 49.
 
 
 89.
@@ -1413,7 +1525,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. "At least 38" means 38 or more: $r \ge 38$.
 
 
 90.
@@ -1427,7 +1539,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Her total miles, $4 + x$, must be at least 16: $4 + x \ge 16$.
 
 
 91.
@@ -1458,7 +1570,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In table A the sums $r + g$ are $55$, $55$, $55$, all less than 56. Tables B, C and D each have a row summing to more than 56: $2 + 55 = 57$ in B and C, $4 + 55 = 59$ in D.
 
 
 92.
@@ -1472,7 +1584,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Every recorded height is between the minimum and maximum, inclusive: $41 \le t \le 57$.
 
 
 93.
@@ -1488,7 +1600,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the dashed line has $y$-intercept 4 and rises 3 for every 1 to the right, so it is $y = 3x + 4$. The shading is above the line, so the inequality is $y > 3x + 4$.
 
 
 94.
@@ -1502,7 +1614,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The perimeter is $2(45) + 2x = 2x + 90$, and "at most 150" gives $2x + 90 \le 150$.
 
 
 95.
@@ -1533,7 +1645,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every $y$ in table B is 19, and $19 \ge 18$. The other tables have $y$ values of 0, $-18$ or 17, all less than 18.
 
 
 96.
@@ -1564,7 +1676,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Compute $14x + 16$: at $x = 2$ it is 44, at $x = 4$ it is 72, at $x = 6$ it is 100. Table B works: $27 < 44$, $55 < 72$, $83 < 100$.
+
+Table A fails at $89 < 72$, table C at $44 < 44$, and table D at $61 < 44$.
 
 
 97.
@@ -1578,7 +1692,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Every recorded wind speed is between the lowest and highest, inclusive: $6 \le w \le 17$.
 
 
 98.
@@ -1609,7 +1723,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every $y$ in table B is 34, and $34 \ge 33$. The other tables have $y$ values of 32, $-33$ or 0, all less than 33.
 
 
 99.
@@ -1623,7 +1737,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Over 10 months she deposits between $10 \cdot 30 = 300$ and $10 \cdot 60 = 600$ dollars. Adding the starting \$170: $170 + 300 = 470$ and $170 + 600 = 770$, so $470 \le x \le 770$.
 
 
 100.
@@ -1654,7 +1768,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In table A each $y$ is 1 less than its $x$, so $y < x$, and every $x$ (28, 29, 30) is less than 31.
+
+Tables B and D have $y > x$, and table C has $x$ values of 32 or more.
 
 
 101.
@@ -1670,7 +1786,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the dashed line passes through $(-4, 0)$ and $(0, 12)$, so its slope is $\frac{12 - 0}{0 - (-4)} = 3$: $y = 3x + 12$. The shading is below (to the right of) the line, so the inequality is $y < 3x + 12$.
 
 
 102.
@@ -1686,7 +1802,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The boundary $y = -\frac{1}{4}x + 7$ has a negative slope, so it falls from left to right. The symbol $\le$ means a solid line with shading below it. In the figure, only graph C has a solid falling line with the region below shaded.
 
 
 103.
@@ -1700,7 +1816,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student needs $42 + c \ge 120$, so $c \ge 78$. The minimum is 78.
 
 
 104.
@@ -1716,7 +1832,11 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Solve for $y$: $5y < -4x + 9$, so $y < -\frac{4}{5}x + \frac{9}{5}$.
+
+The boundary has a negative slope, the symbol $<$ means the line is dashed, and the shading is below the line.
+
+In the figure, only graph C has a dashed falling line with the region below shaded. (Graph B has a solid line, which would mean $\le$.)
 
 
 105.
@@ -1732,7 +1852,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the dashed line has $y$-intercept 1 and rises 4 for every 1 to the right, so it is $y = 4x + 1$. The shading is below (to the right of) the line, so the inequality is $y < 4x + 1$.
 
 
 106.
@@ -1748,7 +1868,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the dashed line has $y$-intercept 5 and rises 3 for every 1 to the right, so it is $y = 3x + 5$. The shading is below (to the right of) the line, so the inequality is $y < 3x + 5$.
 
 
 107.
@@ -1758,7 +1878,7 @@ Answer: −3
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -3. The statement says $x \le 3y - 27$. Substitute $y = 8$: $x \le 24 - 27 = -3$, so the greatest possible value is $-3$.
 
 
 108.
@@ -1774,7 +1894,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the dashed line passes through $(0, 4)$ and $(2, 0)$, so its slope is $\frac{0 - 4}{2 - 0} = -2$: $y = -2x + 4$. The shading is above the line, so the inequality is $y > -2x + 4$.
 
 
 109.
@@ -1789,7 +1909,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Dividing both sides by $t$ (positive) gives $\frac{r}{t} > 0.54$. Total rainfall divided by hours is the average rainfall per hour, so the average is more than 0.54 inches per hour.
 
 
 110.
@@ -1803,7 +1923,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. There are $x$ river samples of 40 mL, giving $40x$, and $2x$ lake samples of 15 mL, giving $15(2x)$. The total must be at least 770: $40x + 15(2x) \ge 770$.
 
 
 111.
@@ -1818,7 +1938,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A solution needs $2x + k < y < 9 - x$, which is possible only when $2x + k < 9 - x$. Then $3x < 9 - k$, so $x < \frac{9 - k}{3}$.
 
 
 112.
@@ -1834,7 +1954,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the dashed line has $y$-intercept $-15$ and crosses the $x$-axis at $1.5$, so its slope is $\frac{15}{1.5} = 10$: $y = 10x - 15$. The shading is above (to the left of) the line, so the inequality is $y > 10x - 15$.
 
 
 113.
@@ -1849,7 +1969,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Dividing both sides by $t$ (positive) gives $\frac{r}{t} > 0.07$. Total rainfall divided by hours is the average rainfall per hour, so the average is more than 0.07 inches per hour.
 
 
 114.
@@ -1865,7 +1985,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the dashed line passes through $(0, 9)$ and $(2, 7)$, so its slope is $\frac{7 - 9}{2 - 0} = -1$: $y = -x + 9$. The shading is above the line, so the inequality is $y > -x + 9$.
 
 
 115.
@@ -1879,7 +1999,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Jamal charges $18 + 8.75x$ and Sofia charges $10 + 10.75x$. Solve $10 + 10.75x > 18 + 8.75x$: $2x > 8$, so $x > 4$.
 
 
 116.
@@ -1910,7 +2030,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The $x$ values in table B are 56, 57 and 58, all greater than 55. Every other table has $x$ values of 52 or less.
 
 
 117.
@@ -1924,7 +2044,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Let $u = 8 - 3x$. The inequality becomes $4u + 5 \ge 3u + 19$, so $u \ge 14$. Of the choices, only 14 satisfies $8 - 3x \ge 14$.
 
 
 118.
@@ -1956,7 +2076,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. With $x = -12$, the first inequality gives $y < -4(-12) = 48$. With $y \ge 45$, the integer values are $n = 45$, 46 and 47.
+
+Choices A, B and D each include 48, which fails $y < 48$.
 
 
 119.
@@ -1966,7 +2088,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Five batches of banana pancakes use $5 \cdot 1.5 = 7.5$ cups, leaving $11 - 7.5 = 3.5$ cups. Solve $0.75a \le 3.5$: $a \le 4.67$, so the greatest whole number of batches is 4.
 
 
 120.
@@ -1982,7 +2104,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the dashed line has $y$-intercept 6 and passes through $(-5, 4)$, so its slope is $\frac{6 - 4}{0 - (-5)} = \frac{2}{5}$: $y = \frac{2}{5}x + 6$. The shading is below the line, so the inequality is $y < \frac{2}{5}x + 6$.
 
 
 121.
@@ -1996,7 +2118,11 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the first 10 seconds the particle travels between $4 \cdot 10 = 40$ and $8 \cdot 10 = 80$ meters.
+
+From 10 to 70 seconds (60 seconds) it travels $12 \cdot 60 = 720$ meters.
+
+So the distance in the first 70 seconds is between $40 + 720 = 760$ and $80 + 720 = 800$ meters. Only 766 is in this range.
 
 
 122.
@@ -2014,7 +2140,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The solutions must be below (or on) the falling line $y = 10 - x$ and above (or on) the rising line $y = \frac{3}{2}x$ through the origin.
+
+In the figure, only graph D shades the region that is both under the falling line and over the rising line: the wedge to the left of where the lines cross.
 
 
 123.
@@ -2032,7 +2160,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The solutions must be below (or on) the falling line $y = 9 - x$ and above (or on) the rising line $y = \frac{1}{8}x$ through the origin.
+
+In the figure, only graph D shades the region that is both under the falling line and over the rising line: the wedge to the left of where the lines cross.
 
 
 124.
@@ -2046,7 +2176,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The other 5 resistors have a total resistance of $110 - 90 = 20$ ohms. Each one is positive, and one of them cannot be the whole 20 because the other four are also positive, so $0 < x < 20$.
 
 
 125.
@@ -2060,7 +2190,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The perimeter is $2(x + 33) + 2x = 4x + 66$, and "at least 540" gives $4x + 66 \ge 540$.
 
 
 126.
@@ -2074,7 +2204,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The integers are $x$, $x + 2$ and $x + 4$, so $3x + 6 < 135$, giving $3x < 129$ and $x < 43$. Since $x$ must be even, the greatest value is 42. Choice C (43) is odd and also fails the strict inequality.
 
 
 127.
@@ -2088,7 +2218,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each ticket brings in $50 - 15 = \$35$ after food, and the rental costs \$600, so the profit is $35n - 600 \ge 1{,}700$.
+
+Then $35n \ge 2{,}300$, so $n \ge 65.71$. The minimum whole number of tickets is 66 (check: $65 \cdot 35 = 2{,}275 < 2{,}300$).
 
 
 128.
@@ -2102,7 +2234,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each ticket brings in $50 - 18 = \$32$ after food, and the rental costs \$600, so the profit is $32n - 600 \ge 2{,}300$.
+
+Then $32n \ge 2{,}900$, so $n \ge 90.625$. The minimum whole number of tickets is 91 (check: $90 \cdot 32 = 2{,}880 < 2{,}900$).
 
 
 129.
@@ -2116,7 +2250,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In 2 days the glacier moves between $21 \cdot 2$ and $29 \cdot 2$ centimeters, so $(21)(2) \le x \le (29)(2)$.
 
 
 ## Math
@@ -2133,7 +2267,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Test $(-6, 11)$: $11 \ge -6 + 15 = 9$ is true, and $11 \le -5(-6) - 15 = 15$ is true.
+
+The others fail: $(-4, 8)$ gives $8 \ge 11$, $(-4, 11)$ gives $11 \le 5$, and $(-6, 8)$ gives $8 \ge 9$, all false.
 
 
 2.
@@ -2149,7 +2285,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the dashed boundary line crosses the $y$-axis at $-35$ and passes through $(3, 10)$, so its slope is $\frac{10 - (-35)}{3 - 0} = 15$ and its equation is $y = 15x - 35$. The shaded region is above (to the left of) this dashed line, so the inequality is $y > 15x - 35$. Check with $(0, 0)$, which is shaded: $0 > -35$ is true. Choices A and B use the wrong slope; choice D shades the wrong side.
 
 
 3.
@@ -2163,7 +2299,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $S$ is the number of small tables, so $4S$ is the number of people seated at small tables. That means each small table seats 4 people.
 
 
 4.
@@ -2179,7 +2315,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the shaded region is above the dashed line $y = -4$, so it shows $y > -4$. Dividing $-15y < c$ by $-15$ flips the sign: $y > -\frac{c}{15}$. So $-\frac{c}{15} = -4$, which gives $c = 60$. Choice C forgets that dividing by a negative number changes the sign of the boundary value.
 
 
 5.
@@ -2193,7 +2329,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If $n$ tickets are sold, the profit is $50n - 600 - 18n = 32n - 600$. Set $32n - 600 \ge 1{,}400$: $32n \ge 2{,}000$, so $n \ge 62.5$. The number of tickets must be a whole number, so the minimum is 63.
 
 
 6.
@@ -2207,7 +2343,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If $n$ tickets are sold, the profit is $50n - 600 - 17n = 33n - 600$. Set $33n - 600 \ge 2{,}600$: $33n \ge 3{,}200$, so $n \ge 96.97$ (about). Since $n$ must be a whole number, the minimum is 97.
 
 
 `});

@@ -21,7 +21,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Set $6(2x + 4) = 48$. Divide by 6: $2x + 4 = 8$, so $2x = 4$ and $x = 2$.
 
 
 2.
@@ -35,7 +35,13 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Since $f(k) = |71 - 2k|$ is never negative, $3k \ge 0$, so $k \ge 0$.
+
+Case 1: $71 - 2k = 3k$, so $71 = 5k$ and $k = \frac{71}{5}$.
+
+Case 2: $71 - 2k = -3k$, so $k = -71$, which is negative and is rejected.
+
+Check: $\left|71 - \frac{142}{5}\right| = \frac{213}{5} = 3 \cdot \frac{71}{5}$. Choice C is $f(k)$, not $k$.
 
 
 3.
@@ -49,7 +55,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The $y$-intercept is where $x = 0$: $g(0) = 2(0 - 17) = -34$, so $y = -34 - 3 = -37$. Choice B forgets to subtract 3.
 
 
 4.
@@ -59,7 +65,7 @@ Answer: 17
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 17. A point with $x$-coordinate 0 gives $b = f(0) = 0^3 + 8 \cdot 0 + 17 = 17$.
 
 
 5.
@@ -73,7 +79,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Set $\frac{a + 16}{5} = -19$. Multiply by 5: $a + 16 = -95$, so $a = -111$.
 
 
 6.
@@ -87,7 +93,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $y = g(x) + 6 = -\frac{x}{3} + 17$. At the $x$-intercept, $y = 0$: $\frac{x}{3} = 17$, so $x = 51$. The $x$-intercept is $(51, 0)$. Choice C ignores the $+6$.
 
 
 7.
@@ -97,7 +103,7 @@ Answer: 88
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 88. Substitute $x = 8$: $f(8) = 2(8)^2 - 5(8) = 128 - 40 = 88$.
 
 
 8.
@@ -107,7 +113,7 @@ Answer: 20
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. Substitute $x = 5$: $f(5) = 2(5)^2 - 6(5) = 50 - 30 = 20$.
 
 
 9.
@@ -121,7 +127,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $150\%$ of $x$ is $f(x) = 1.5x$, a linear function with positive slope 1.5, so it is increasing linear.
 
 
 10.
@@ -135,7 +141,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $x = 2$: $f(2) = 15(2) + 30 = 30 + 30 = 60$.
 
 
 11.
@@ -149,7 +155,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = -2$: $g(-2) = -7(-2) + 80 = 14 + 80 = 94$.
 
 
 12.
@@ -163,7 +169,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $g(x) = f(x + 2) = 8(7)^{x + 2} = 8 \cdot 7^2 \cdot 7^x = 8 \cdot 49 \cdot 7^x = 392(7)^x$.
 
 
 13.
@@ -179,7 +185,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(0)$ is the $y$-value where the graph crosses the $y$-axis. In the figure, the graph crosses the $y$-axis at $(0, 4)$, so $f(0) = 4$.
 
 
 14.
@@ -195,7 +201,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the line crosses the $y$-axis at $(0, 1)$, so $f(0) = 1$. Adding 11 shifts the graph up 11 units: the new $y$-intercept is $(0, 1 + 11) = (0, 12)$.
 
 
 15.
@@ -209,7 +215,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Simplify: $f(x) = |x - 6x| = |-5x| = 5|x|$.
+
+So $f(2) = 10$, and $10 - f(a) = -30$ gives $f(a) = 40$. Then $5|a| = 40$, so $|a| = 8$ and $a = 8$ or $a = -8$. Only 8 is a choice.
 
 
 16.
@@ -219,7 +227,7 @@ Answer: 77
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 77. Substitute $x = 20$: $f(20) = \frac{7}{10}(20) + 63 = 14 + 63 = 77$.
 
 
 17.
@@ -233,7 +241,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 100$: $f(100) = 2 + \sqrt{100} = 2 + 10 = 12$.
 
 
 18.
@@ -247,7 +255,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $x = 10$: $g(10) = \sqrt{8 \cdot 10 + 1} = \sqrt{81} = 9$. Choice D forgets to take the square root.
 
 
 19.
@@ -261,7 +269,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 8$: $f(8) = \frac{1}{2}(8 + 10) = \frac{1}{2}(18) = 9$. Choice C forgets to multiply by $\frac{1}{2}$.
 
 
 20.
@@ -271,7 +279,7 @@ Answer: 3
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. Set $8x = 24$ and divide both sides by 8: $x = 3$.
 
 
 21.
@@ -285,7 +293,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Simplify: $g(x) = (7x - 5) - (5x - 2) = 2x - 3$.
+
+The $x$-intercept is where $g(x) = 0$: $2x - 3 = 0$, so $x = \frac{3}{2}$.
 
 
 22.
@@ -295,7 +305,7 @@ Answer: 520
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 520. Substitute $x = 4$: $f(4) = 135 \cdot 4 - 20 = 540 - 20 = 520$.
 
 
 23.
@@ -309,7 +319,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = -1$: $f(-1) = -5(-1)^2 - 7 = -5(1) - 7 = -12$. Square $-1$ first, then multiply by $-5$.
 
 
 24.
@@ -321,7 +331,9 @@ Answer: 1.5
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.5. In the graph, the momentum is 2 at $x = 2$ and 8 at $x = 6$.
+
+Average rate of change $= \frac{8 - 2}{6 - 2} = \frac{6}{4} = 1.5$ newton-seconds per second.
 
 
 25.
@@ -335,7 +347,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $x = 18$: $g(18) = \frac{5}{9}(18) - \frac{7}{9} = 10 - \frac{7}{9} = \frac{90}{9} - \frac{7}{9} = \frac{83}{9}$.
 
 
 26.
@@ -345,7 +357,7 @@ Answer: 67
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 67. Substitute $x = 2$: $f(2) = 2^2 + 2 + 61 = 4 + 2 + 61 = 67$.
 
 
 27.
@@ -365,7 +377,15 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since $g(x) = \frac{f(x)}{x + 3}$, we have $f(x) = (x + 3)g(x)$. Use the table to find points on $f$.
+
+$f(-21) = (-21 + 3)(2) = (-18)(2) = -36$, $f(-9) = (-9 + 3)(0) = 0$, and $f(15) = (15 + 3)(4) = 72$.
+
+Slope of $f$: $\frac{72 - 0}{15 - (-9)} = \frac{72}{24} = 3$. Using the point $(-9, 0)$: $f(x) = 3(x + 9) = 3x + 27$. (Check: $f(-21) = 3(-12) = -36$.)
+
+So $f(0) = 27$, and the $y$-intercept is $(0, 27)$.
+
+Choice A uses $-9$, the $x$-intercept of $f$, and choice B uses the slope 3; neither is $f(0)$.
 
 
 28.
@@ -379,7 +399,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The input $v$ is the speed and the output $K(v)$ is the kinetic energy, so $K(0) = 0$ means the kinetic energy is 0 joules when the speed is 0 meters per second. The mass is fixed at 75 kilograms, so choices A and B are wrong.
 
 
 29.
@@ -389,7 +409,7 @@ Answer: 50
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 50. Substitute $x = 2$: $f(2) = 2^2 + 2 + 44 = 4 + 2 + 44 = 50$.
 
 
 30.
@@ -403,7 +423,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 11$: $f(11) = 4(11)^2 = 4 \cdot 121 = 484$. Choice A computes $4 \cdot 11$ without squaring.
 
 
 31.
@@ -417,7 +437,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 2$: $f(2) = 2^2 + 15 = 4 + 15 = 19$.
 
 
 32.
@@ -431,7 +451,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Translating a graph 6 units down subtracts 6 from the output: $y = 3^x - 6$. Choices B and D shift the graph left or right, not down.
 
 
 33.
@@ -445,7 +465,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(4) = 4 + 3 = 7$ and $g(4) = 3 \cdot 4 = 12$, so $7f(4) - g(4) = 7 \cdot 7 - 12 = 49 - 12 = 37$.
 
 
 34.
@@ -455,7 +475,9 @@ Answer: −3
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -3. A fraction equals 0 when its numerator is 0 (and its denominator is not). Set $2x - 4 = 0$: $x = 2$, and the denominator at $x = 2$ is $(13)(-4) \ne 0$.
+
+So $a + 5 = 2$, which gives $a = -3$.
 
 
 35.
@@ -469,7 +491,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 2$: $k(2) = 2^3 + 700 = 8 + 700 = 708$. Choice C uses $2 \cdot 3 = 6$ instead of $2^3 = 8$.
 
 
 36.
@@ -484,7 +506,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In $f(2) = 170$, the input 2 is the number of minutes after the dive and the output 170 is the depth in meters below sea level. So 2 minutes after the dive, the seal's estimated depth is 170 meters below sea level. Choice D swaps the input and output.
 
 
 37.
@@ -494,7 +516,7 @@ Answer: 2160
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2160. Substitute $x = 14$: $f(14) = 180(14 - 2) = 180 \cdot 12 = 2{,}160$.
 
 
 38.
@@ -504,7 +526,13 @@ Answer: 923
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 923. The input appears only inside $(x + 6)^2$, so two inputs with the same value of $(x + 6)^2$ give the same output.
+
+For $x = -12$: $(-12 + 6)^2 = 36$, the same as for $x = 0$: $(0 + 6)^2 = 36$. So $p(-12) = p(0) = 899$.
+
+For $x = -5$: $(-5 + 6)^2 = 1$, the same as for $x = -7$: $(-7 + 6)^2 = 1$. So $p(-5) = p(-7) = 24$.
+
+Therefore $p(-12) + p(-5) = 899 + 24 = 923$.
 
 
 39.
@@ -518,7 +546,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The point $(3, 5)$ on the graph of $y = f(x)$ means that when $x = 3$, $y = 5$. So $f(3) = 5$.
 
 
 40.
@@ -528,7 +556,7 @@ Answer: 112
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 112. Set $2x - 148 = 76$. Add 148: $2x = 224$. Divide by 2: $x = 112$.
 
 
 41.
@@ -544,7 +572,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $f(x) = 0$ where the graph meets the $x$-axis. In the graph, the curve crosses the $x$-axis only once, between $x = 9$ and $x = 10$; the flat part near $y = -4$ stays below the axis.
 
 
 42.
@@ -554,7 +582,7 @@ Answer: 43
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 43. Substitute $x = 2$: $f(2) = 5(2)^3 + 3 = 5 \cdot 8 + 3 = 43$.
 
 
 43.
@@ -564,7 +592,11 @@ Answer: −314
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -314. Translating up 6 units adds 6 to every output: $g(x) = f(x) + 6$.
+
+$f(0) = (0 - 10)(0 - 8)(0 - 4) = (-10)(-8)(-4) = -320$.
+
+So $g(0) = -320 + 6 = -314$.
 
 
 44.
@@ -574,7 +606,15 @@ Answer: 630
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 630. The input appears only inside $|x - 9|$, so inputs with the same value of $|x - 9|$ give the same output.
+
+For $x = 639$: $|639 - 9| = 630$. For $x = -621$: $|-621 - 9| = |-630| = 630$.
+
+The values are equal, so $q(639) = q(-621)$, which means $h = k$ and $h - k = k - h = 0$.
+
+Any nonzero number to the power 0 is 1: $9(-639)^0 + 621(9)^0 = 9 \cdot 1 + 621 \cdot 1 = 630$.
+
+The values of $a$ and $b$ are not needed; trying to find them is the trap.
 
 
 45.
@@ -588,7 +628,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = 0$: every term with $x$ becomes 0, so $f(0) = -150$.
 
 
 46.
@@ -604,7 +644,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The $y$-intercept is where $x = 0$, the moment the car started moving. In the graph, it is at $(0, 8)$, so the car's height was 8 inches when it started moving. Choices C and D describe the minimum, which is near $y = 2$, not the $y$-intercept.
 
 
 47.
@@ -618,7 +658,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = 2$: $k(2) = 2^3 + 1{,}000 = 8 + 1{,}000 = 1{,}008$. Choice B uses $2 \cdot 3 = 6$ instead of $2^3 = 8$.
 
 
 48.
@@ -632,7 +672,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Shifting a graph up 9 units adds 9 to every output: $g(x) = f(x) + 9 = 3x^5 + 9$. Choice B shifts it down instead.
 
 
 49.
@@ -650,7 +690,11 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. First find $t$: $g(8) = \sqrt{(8 - 11)^2 + 45} = \sqrt{9 + 45} = \sqrt{54}$, so $t = \sqrt{54}$.
+
+Then $t^2 = 54$ and $\sqrt[3]{64} = 4$: $h(t) = 4 + \frac{54}{2} = 4 + 27 = 31$.
+
+Choice A is $t = \sqrt{54} = 3\sqrt{6}$, not $h(t)$.
 
 
 50.
@@ -664,7 +708,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Add the functions: $h(x) = \left(\frac{1}{5} + \frac{4}{5}\right)x + (-9 + 27) = x + 18$. Set $h(x) = 0$: $x = -18$, so the $x$-intercept is $(-18, 0)$.
 
 
 51.
@@ -678,7 +722,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = -3$: $h(-3) = 5(-3) - 9 = -15 - 9 = -24$.
 
 
 52.
@@ -692,7 +736,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In $F(4) = 28$, the input 4 is the mass in kilograms and the output 28 is the force in newtons. So an object with a mass of 4 kilograms has an estimated force of 28 newtons acting on it. Choice B swaps the input and output.
 
 
 53.
@@ -706,7 +750,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The point $(9, 7)$ on the graph of $y = f(x)$ means that when $x = 9$, $y = 7$. So $f(9) = 7$.
 
 
 54.
@@ -720,7 +764,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 10$: $h(10) = 2(9 \cdot 10 - 10) = 2(80) = 160$.
 
 
 55.
@@ -734,7 +778,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 48$: $j(48) = \frac{48}{8} = 6$.
 
 
 56.
@@ -749,7 +793,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In $k(4) = 44$, the input 4 is the number of years after the organization was established and the output 44 is the estimated number of students. So there were about 44 students 4 years after it was established. Choice B would be $k(0)$, and $k(0) = 20$.
 
 
 57.
@@ -765,7 +809,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The end of November 2013 is $x = 0$, so the answer is the $y$-intercept. In the graph, the curve starts at $(0, 5)$, so the model predicts 5 active projects. Choice D is about the maximum value of the graph, not the starting value.
 
 
 58.
@@ -779,7 +823,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Set $\frac{a + 16}{5} = 14$. Multiply by 5: $a + 16 = 70$. Subtract 16: $a = 54$.
 
 
 59.
@@ -793,7 +837,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Any nonzero number to the power 0 is 1, so $d(0) = 400 - 6^0 = 400 - 1 = 399$. Choice D treats $6^0$ as 0.
 
 
 60.
@@ -809,7 +853,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The end of November 2011 is $x = 0$, so the answer is the $y$-intercept. In the graph, the curve starts at $(0, 8)$, so the model predicts 8 active projects. Choice D is about the maximum value of the graph, not the starting value.
 
 
 61.
@@ -823,7 +867,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 3$: $h(3) = 14(2)^{-3} + 7 = 14 \cdot \frac{1}{8} + 7 = \frac{7}{4} + \frac{28}{4} = \frac{35}{4}$.
 
 
 62.
@@ -837,7 +881,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Set $-18 - 9x = -216$. Add 18: $-9x = -198$. Divide by $-9$: $x = 22$.
 
 
 63.
@@ -851,7 +895,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 2$: $g(2) = 29 - 2 = 27$.
 
 
 64.
@@ -861,7 +905,7 @@ Answer: 36
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36. $m(3) = 5 \cdot 3 + 3 = 18$ and $p(3) = 3 - 3 = 0$, so $2m(3) - p(3) = 2 \cdot 18 - 0 = 36$.
 
 
 65.
@@ -875,7 +919,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In $f(2) = 360$, the input 2 is the number of spheres and the output 360 is the total mass in grams. So with 2 spheres in the container, the total mass is 360 grams. Choice D swaps the input and output.
 
 
 66.
@@ -889,7 +933,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $f(-4) = -4 + 3 = -1$ and $g(-4) = 3(-4) = -12$, so $6f(-4) - g(-4) = 6(-1) - (-12) = -6 + 12 = 6$.
 
 
 67.
@@ -899,7 +943,9 @@ Answer: 67
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 67. Translating up 7 units adds 7 to every output: $g(x) = f(x) + 7$.
+
+$f(0) = (0 - 10)(0 - 3)(0 + 2) = (-10)(-3)(2) = 60$, so $g(0) = 60 + 7 = 67$.
 
 
 68.
@@ -915,7 +961,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the point $(141.32, 172.26)$, the $x$-value is the molecular weight and the $y$-value is the boiling point. So an alkane with molecular weight 141.32 grams per mole has an estimated boiling point of 172.26 degrees Celsius. In the graph, this point is on the rising part of the curve, so it is neither a minimum nor a maximum (choices C and D).
 
 
 69.
@@ -930,7 +976,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $x = -6$: $f(-6) = \frac{-6 + 9}{3} = \frac{3}{3} = 1$.
 
 
 70.
@@ -946,7 +992,13 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the graph, the distance rises in a straight line from 0 to 60 miles between 0 and 1 hour, so she drove away from home at a constant speed for 1 hour.
+
+From 1 to 5 hours the distance stays at 60 miles, so she stayed at the location for 4 hours.
+
+From 5 to 6 hours the distance falls in a straight line back to 0, so she drove back home at a constant speed for 1 hour.
+
+Choice A is wrong because the distance decreases at the end; choices C and D are wrong because straight segments mean constant speed.
 
 
 71.
@@ -957,7 +1009,13 @@ Answer: 0.059
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.059. Subtract the two predictions; the constant $-15{,}103$ cancels:
+
+$f(1991) - f(1992) = -0.00384(1991^2 - 1992^2) + 15.236(1991 - 1992)$.
+
+$1991^2 - 1992^2 = (1991 - 1992)(1991 + 1992) = -3{,}983$, so this is $0.00384 \cdot 3{,}983 - 15.236 = 15.29472 - 15.236 = 0.05872$.
+
+Rounded to the nearest thousandth, the positive difference is 0.059. (Directly: $f(1991) \approx 9.80496$ and $f(1992) \approx 9.74624$.)
 
 
 72.
@@ -969,7 +1027,7 @@ Answer: 6
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. $f(0)$ is the $y$-value where the graph crosses the $y$-axis. In the graph, the right branch crosses the $y$-axis at $y = 6$.
 
 
 73.
@@ -979,7 +1037,7 @@ Answer: 1/5
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/5. Substitute $x = 7$: numerator $7 - 4 = 3$; denominator $7^2 - 8 \cdot 7 + 22 = 49 - 56 + 22 = 15$. So $f(7) = \frac{3}{15} = \frac{1}{5}$.
 
 
 74.
@@ -1015,7 +1073,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Shifting the graph up 5 units adds 5 to each output and keeps the $x$-values: $h(1) = 2 + 5 = 7$, $h(2) = 4 + 5 = 9$, $h(3) = 8 + 5 = 13$. Choice A multiplies by 5 instead of adding 5; choices C and D change the $x$-values.
 
 
 75.
@@ -1031,7 +1089,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the point $(1, 600)$, $x = 1$ means one six-month period after the end of January 1995, and $y = 600$ is the number of subscribers. So there were about 600 subscribers at the end of the first six-month period. Choice C would be $x = 0$, and choice D would be $x = 2$.
 
 
 76.
@@ -1046,7 +1104,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $m(140) \approx 212$, the input 140 is the number of days after birth and the output 212 is the body mass in kilograms. So the predicted mass is about 212 kg at 140 days old. The $\frac{t}{7}$ is part of the formula, not the input, so choice C is wrong; choice A swaps input and output.
 
 
 77.
@@ -1060,7 +1118,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 4$: $g(4) = |4 + 18| = |22| = 22$.
 
 
 78.
@@ -1074,7 +1132,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Set $8x = 72$ and divide by 8: $x = 9$.
 
 
 79.
@@ -1086,7 +1144,7 @@ Answer: 3
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. In the graph, the marked point where the curve crosses the $y$-axis is $(0, 3)$, so the $y$-coordinate is 3.
 
 
 80.
@@ -1102,7 +1160,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The end of November 2012 is $x = 0$, so the answer is the $y$-intercept. In the graph, the curve starts at $(0, 5)$, so the model predicts 5 active projects. Choice D is about the maximum value of the graph, not the starting value.
 
 
 81.
@@ -1112,7 +1170,7 @@ Answer: 7/13
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7/13. A negative exponent means a reciprocal: $13^{-1} = \frac{1}{13}$, so $g(13) = 7 \cdot \frac{1}{13} = \frac{7}{13}$.
 
 
 82.
@@ -1127,7 +1185,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In $m(370) \approx 389$, the input 370 is the number of days after birth and the output 389 is the body mass in kilograms. So the predicted mass is about 389 kg at 370 days old. The $\frac{t}{7}$ is part of the formula, not the input, so choice C is wrong; choice A swaps input and output.
 
 
 83.
@@ -1137,7 +1195,9 @@ Answer: 7
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. Where $x \ne 17$, $g(x) = 0$ exactly when $f(x) = 0$, so the other 7 $x$-intercepts of $f$ are also $x$-intercepts of $g$.
+
+At $x = 17$, the denominator $x - 17$ is 0, so $g(17)$ is undefined and $(17, 0)$ is not on the graph of $g$. That leaves $8 - 1 = 7$ $x$-intercepts.
 
 
 84.
@@ -1153,7 +1213,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $f(0)$ is the $y$-value where the graph crosses the $y$-axis. In the graph, that point is $(0, 6)$, so $f(0) = 6$.
 
 
 85.
@@ -1164,7 +1224,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. The point $(0, b)$ means $b = f(0)$: $f(0) = 0^4 + 7 \cdot 0 + 12 = 12$.
 
 
 86.
@@ -1194,7 +1254,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 3$: $f(3) = 6(4)^3 = 6 \cdot 64 = 384$. Choice A forgets to multiply by 6.
 
 
 88.
@@ -1204,7 +1264,7 @@ Answer: 79
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 79. Substitute $x = 2$: $f(2) = 9(2)^3 + 7 = 9 \cdot 8 + 7 = 72 + 7 = 79$.
 
 
 89.
@@ -1220,7 +1280,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(0)$ is the $y$-value where the graph crosses the $y$-axis. In the graph, that point is $(0, 7)$, so $f(0) = 7$.
 
 
 90.
@@ -1234,7 +1294,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 0$: $g(0) = 19 - 3 \cdot 0 = 19$.
 
 
 91.
@@ -1248,7 +1308,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The point $(k, 2k)$ on the graph means $f(k) = 2k$: $7k - 165 = 2k$. Subtract $2k$: $5k = 165$, so $k = 33$.
 
 
 92.
@@ -1262,7 +1322,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $x = -4$: $f(-4) = 5|-4 - 4| - 25 = 5|-8| - 25 = 5 \cdot 8 - 25 = 15$. Choice A uses $-8$ instead of the absolute value 8.
 
 
 93.
@@ -1274,7 +1334,7 @@ Answer: 10
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. In the graph, the marked point where the curve crosses the $y$-axis is $(0, 10)$, so $y = 10$.
 
 
 94.
@@ -1288,7 +1348,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 10$: $f(10) = 10^2 + 86 = 100 + 86 = 186$.
 
 
 95.
@@ -1312,7 +1372,7 @@ Answer: 11
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. The graph passes through $(0, 11)$, which means that when $x = 0$, $y = 11$. So $p(0) = 11$.
 
 
 97.
@@ -1328,7 +1388,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, the curve crosses the $x$-axis at $x = 5$, so the point $(5, 0)$ is on the graph and $f(5) = 0$.
 
 
 98.
@@ -1344,7 +1404,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the graph, the curve crosses the $x$-axis at $x = 2$, so the point $(2, 0)$ is on the graph and $f(2) = 0$.
 
 
 99.
@@ -1360,7 +1420,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the graph, the curve crosses the $x$-axis at $x = 7$, so the point $(7, 0)$ is on the graph and $f(7) = 0$.
 
 
 100.
@@ -1376,7 +1436,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(0)$ is the $y$-value where the graph crosses the $y$-axis. In the graph, the marked point is $(0, -9)$, so $f(0) = -9$.
 
 
 101.
@@ -1390,7 +1450,11 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $j(x)$ into $k(x)$; the $p$ cancels:
+
+$k(x) = \frac{\frac{4x + 2}{9p} \cdot p}{x + 1} = \frac{4x + 2}{9(x + 1)}$.
+
+So $k(3) = \frac{4 \cdot 3 + 2}{9(3 + 1)} = \frac{14}{36} = \frac{7}{18}$.
 
 
 102.
@@ -1404,7 +1468,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In $A(18) = 2{,}268$, the input 18 is the base length in cm and the output 2,268 is the area in $\text{cm}^2$. (Check: $7 \cdot 18^2 = 7 \cdot 324 = 2{,}268$.) Choice B treats the output as a height, and choice D swaps input and output.
 
 
 103.
@@ -1420,7 +1484,7 @@ Answer: 18
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. In the table, find the row for an air temperature of $29^\circ\text{F}$ and read the column for wind speed 15 mph: $18^\circ\text{F}$.
 
 
 104.
@@ -1434,7 +1498,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = 1$: $f(1) = 2(1)^3 + \frac{1}{3}(1)^2 - 1 = 2 + \frac{1}{3} - 1 = \frac{4}{3}$.
 
 
 105.
@@ -1446,7 +1510,7 @@ Answer: 5
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. In the graph, the marked point where the curve crosses the $y$-axis is $(0, 5)$, so $y = 5$.
 
 
 106.
@@ -1460,7 +1524,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Set $\frac{x}{5} + 9 = 13$. Subtract 9: $\frac{x}{5} = 4$. Multiply by 5: $x = 20$.
 
 
 ## Math
@@ -1471,7 +1535,7 @@ Answer: 25
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 25. The point $(0, 25)$ on the graph of $y = f(x)$ means that when $x = 0$, $y = 25$. So $f(0) = 25$.
 
 
 2.
@@ -1486,7 +1550,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = 100$: $f(100) = 5 \cdot 100 + 800 = 500 + 800 = 1{,}300$, so the total cost is \$1,300. Choice A is only the cost of the 100 units, without the fixed \$800.
 
 
 3.
@@ -1500,7 +1564,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $x = -5$: $h(-5) = 8|-5| = 8 \cdot 5 = 40$. Choice A ignores the absolute value.
 
 
 4.
@@ -1516,7 +1580,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $f(x) = 0$ where the graph meets the $x$-axis. In the graph, the curve crosses the $x$-axis three times: near $x = -4$, at $x = 0$, and near $x = 2$.
 
 
 5.
@@ -1526,7 +1590,7 @@ Answer: 0.0138
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.0138. Substitute $x = 9$: $f(9) = \frac{1}{8 \cdot 9} = \frac{1}{72} = 0.013888\ldots$. Truncated to four decimal places, this is 0.0138.
 
 
 6.
@@ -1536,7 +1600,7 @@ Answer: 13/4
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13/4. Substitute $x = \frac{1}{4}$: $\frac{1}{4} - \frac{1}{4} = 0$, so $f\left(\frac{1}{4}\right) = 3(0)^2 + \frac{13}{4} = \frac{13}{4}$.
 
 
 7.
@@ -1552,7 +1616,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(x) = 0$ where the graph meets the $x$-axis. In the graph, the curve crosses the $x$-axis at $x = 4$. Choice B is where the graph crosses the $y$-axis, not the $x$-axis.
 
 
 8.
@@ -1564,7 +1628,7 @@ Answer: 8
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. $f(0)$ is the $y$-value where the graph crosses the $y$-axis. In the graph, the marked point is $(0, 8)$, so $f(0) = 8$.
 
 
 9.
@@ -1578,7 +1642,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $x = -8$: $f(-8) = -2(-8) + 40 = 16 + 40 = 56$.
 
 
 10.
@@ -1588,7 +1652,7 @@ Answer: 2
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. Substitute $x = 4$: $f(4) = \sqrt{4^2 - 12} = \sqrt{16 - 12} = \sqrt{4} = 2$.
 
 
 11.
@@ -1598,7 +1662,7 @@ Answer: 33
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 33. Substitute $x = 12$: $g(12) = \frac{1}{3}(12 + 15) + 24 = \frac{27}{3} + 24 = 9 + 24 = 33$.
 
 
 12.
@@ -1612,7 +1676,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since $f(a) = 7a - 5$, the equation becomes $7a - 5 + 1 = 6a$, so $7a - 4 = 6a$ and $a = 4$.
 
 
 13.
@@ -1624,7 +1688,7 @@ Answer: 5
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. $f(0)$ is the $y$-value where the graph crosses the $y$-axis. In the figure, the graph crosses the $y$-axis at the marked point $(0, 5)$, so $f(0) = 5$.
 
 
 14.
@@ -1636,7 +1700,7 @@ Answer: 1,450
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1450. Substitute $x = 700$: $C(700) = 950 + 5(700 - 600) = 950 + 5 \cdot 100 = 1{,}450$.
 
 
 15.
@@ -1652,7 +1716,7 @@ Answer: 7
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. Use the row where $f(x) = 0$: $f(-9) = \frac{-9k + 63}{-9 + 5} = 0$, so the numerator is 0: $-9k + 63 = 0$ and $k = 7$. (Check: $f(23) = \frac{7 \cdot 23 + 63}{28} = \frac{224}{28} = 8$.)
 
 
 16.
@@ -1666,7 +1730,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $h(6) = 100 \cdot 6 - 80 = 600 - 80 = 520$.
 
 
 17.
@@ -1676,7 +1740,7 @@ Answer: 2
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. $f(4) = \frac{18}{13 - 4} = \frac{18}{9} = 2$.
 
 
 18.
@@ -1690,7 +1754,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the point $(1, 400)$, $x = 1$ is the time in seconds and $y = 400$ is the speed in meters per second. So 1 second after it started, the particle's speed was 400 meters per second. (Check: $f(1) = -1(1 - 401) = 400$.)
 
 
 19.
@@ -1700,7 +1764,7 @@ Answer: 2
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. $g(2) = \sqrt{(8 - 8)(8 + 8) + 4} = \sqrt{0 \cdot 16 + 4} = \sqrt{4} = 2$.
 
 
 20.
@@ -1720,7 +1784,11 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The graph must have $y$ negative at $x = -3$ and $x = 0$ (with $f(0) = -\frac{1}{2}$) and $y$ positive at $x = 8$.
+
+In Graph A, the left branch is slightly below the $x$-axis at $x = -3$ and $x = 0$, and the right branch is slightly above it at $x = 8$. (For example, $f(x) = \frac{1}{x - 2}$ gives exactly $-\frac{1}{5}$, $-\frac{1}{2}$ and $\frac{1}{6}$.)
+
+Graph B has a vertical asymptote at $x = 0$, so $f(0)$ would not exist; Graph C is above the $x$-axis everywhere; Graph D is positive at $x = 0$.
 
 
 21.
@@ -1734,7 +1802,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The input $w = 13$ is the width in feet, and the output $1{,}014$ is the area in square feet. So a width of 13 ft gives an area of 1,014 ft$^2$.
 
 
 22.
@@ -1748,7 +1816,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Translating up 6 units gives $h(x) = f(x) + 6$. The $y$-intercept is at $x = 0$: $f(0) = (-2)(-8)(3) = 48$, so $h(0) = 48 + 6 = 54$. Choice B is the $y$-intercept of $f$, before the shift.
 
 
 23.
@@ -1758,7 +1826,7 @@ Answer: 3800
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3800. $f(10) = 380 \cdot 10 = 3{,}800$.
 
 
 24.
@@ -1772,7 +1840,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. An $x$-intercept has $y = 0$, which happens when the numerator is 0: $45 - x = 0$, so $x = 45$. At $x = 45$ the denominator is $45a + b$, which is positive because $a$ and $b$ are positive, so $y$ is defined. The $x$-intercept is $(45, 0)$.
 
 
 25.
@@ -1786,7 +1854,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(10) = 10^2 + 79 = 100 + 79 = 179$.
 
 
 26.
@@ -1797,7 +1865,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. The $y$-intercept is at $x = 0$: $p(0) = 0 + 0 + 0 + 12 = 12$.
 
 
 27.
@@ -1811,7 +1879,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $h(48) = \frac{48}{6} = 8$.
 
 
 28.
@@ -1825,7 +1893,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A point $(x, y)$ on the graph of $y = f(x)$ means $f(x) = y$. So the point $(9, 8)$ means $f(9) = 8$.
 
 
 29.
@@ -1835,7 +1903,7 @@ Answer: 13/5
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13/5. Set $3b - 7 = \frac{4}{5}$. Add 7: $3b = \frac{4}{5} + \frac{35}{5} = \frac{39}{5}$. Divide by 3: $b = \frac{13}{5}$.
 
 
 30.
@@ -1849,7 +1917,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Replace $z$ with $z - 5$: $f(z - 5) = 4(z - 5) = 4z - 20$.
 
 
 31.
@@ -1865,7 +1933,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the point $(169.39, 219.86)$, $x = 169.39$ is the molecular weight in grams per mole and $y = 219.86$ is the estimated boiling point in degrees Celsius. Choice A swaps the two values; the point is neither the lowest nor the highest point of the graph, so C and D are wrong.
 
 
 32.
@@ -1879,7 +1947,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Shifting a graph up 4 units adds 4 to the whole right side: $y = \left(\frac{1}{6}\right)^x + 1 + 4 = \left(\frac{1}{6}\right)^x + 5$. Choices A and B shift the graph left or right instead.
 
 
 33.
@@ -1893,7 +1961,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Simplify: $f(x) = x - 1$. Then $f(a) = a - 1 = 7$, so $a = 8$ and $a + 3 = 11$.
 
 
 34.
@@ -1907,7 +1975,13 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Use the point $(0, \frac{77}{85})$: $v(0) = \frac{c}{(5)(-17)} = \frac{c}{-85} = \frac{77}{85}$, so $c = -77$.
+
+Use the point $(11, 0)$: the numerator is 0 at $x = 11$, so $121 + 11b - 77 = 0$. Then $11b = -44$ and $b = -4$.
+
+The numerator is $x^2 - 4x - 77 = (x - 11)(x + 7)$, which is 0 at $x = 11$ and $x = -7$. Neither value makes the denominator 0, so $v(-7) = 0$ and $q$ could be $-7$.
+
+Choice B, $-5$, makes the denominator 0, so $v(-5)$ is undefined.
 
 
 35.
@@ -1917,7 +1991,15 @@ Answer: 26
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 26.
+
+The graph never meets the line $x = 4$, so $f(4)$ is undefined: the denominator is 0 at $x = 4$. So $2(4) + c = 0$ and $c = -8$.
+
+Since $f(6) = f(8) = 0$, the numerator is 0 at $x = 6$ and $x = 8$: $x^2 + ax + b = (x - 6)(x - 8) = x^2 - 14x + 48$. So $a = -14$ and $b = 48$.
+
+(Check: the denominator $2x - 8$ is not 0 at $x = 6$ or $x = 8$, and the numerator at $x = 4$ is $16 - 56 + 48 = 8$, not 0, so $x = 4$ really is excluded.)
+
+$a + b + c = -14 + 48 + (-8) = 26$.
 
 
 36.
@@ -1928,7 +2010,9 @@ Answer: 960
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 960. First, $c = f(3) = (9 + 36 + 36)(3 + 1) = 81 \cdot 4 = 324$. Then $\frac{c}{54} = \frac{324}{54} = 6$.
+
+So $g(6) = 6(6 + 4)(6 - 2)^2 = 6 \cdot 10 \cdot 16 = 960$.
 
 
 37.
@@ -1942,7 +2026,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $f(9) = 3 \cdot 9 - 8 = 27 - 8 = 19$.
 
 
 38.
@@ -1956,7 +2040,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The input 3 is the scale factor and the output 315 is the resulting area in square centimeters. (Check: $S(3) = 21 \cdot 15 = 315$.)
 
 
 39.
@@ -1970,7 +2054,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Shifting a graph up 24 units adds 24 to the output: $y = \frac{1}{x} + 24$. Choices A and C shift the graph left or right; choice B shifts it down.
 
 
 40.
@@ -1980,7 +2064,7 @@ Answer: 8/11
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8/11. $h(4) = \frac{8}{2 \cdot 4 + 3} = \frac{8}{11}$.
 
 
 41.
@@ -1996,7 +2080,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the graph crosses the $x$-axis at $x = 6$, so the point $(6, 0)$ is on the graph and $f(6) = 0$.
 
 
 42.
@@ -2012,7 +2096,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $f(x) = 0$ where the graph crosses the $x$-axis. In the figure, of the choices only $x = 6$ is such a point: the graph passes through $(6, 0)$.
 
 
 43.
@@ -2028,7 +2112,15 @@ Answer: 40
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 40.
+
+Since $g(x) = \frac{f(x)}{x + 2}$, we have $f(x) = (x + 2)g(x)$.
+
+The $y$-intercept of $y = f(x)$ is $f(0)$. Use the row $x = 0$: $f(0) = (0 + 2) \cdot 20 = 40$.
+
+(Check that $f$ is linear: $f(-1) = 1 \cdot 36 = 36$ and $f(2) = 4 \cdot 12 = 48$. The slope from $x = -1$ to $0$ is $40 - 36 = 4$, and from $0$ to $2$ is $\frac{48 - 40}{2} = 4$, so $f(x) = 4x + 40$.)
+
+The trap is answering 20, which is the $y$-intercept of $g$, not of $f$.
 
 
 44.
@@ -2042,7 +2134,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Set $\frac{4}{5}x - \frac{7}{5} = 5$. Multiply by 5: $4x - 7 = 25$, so $4x = 32$ and $x = 8$.
 
 
 45.
@@ -2056,7 +2148,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The input 50 is the height in inches and the output 2,600 is the area in square inches. (Check: $A(50) = 50 \cdot 52 = 2{,}600$.) Choice D uses the base, 52, as the height.
 
 
 46.
@@ -2066,7 +2158,11 @@ Answer: 770
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 770. Because $a < 0$, $|18a| = -18a$ and $|5a| = -5a$.
+
+So $f(18a) = \frac{-18a}{a} - 17 = -18 - 17 = -35$ and $f(5a) = \frac{-5a}{a} - 17 = -5 - 17 = -22$.
+
+Product: $(-35)(-22) = 770$.
 
 
 47.
@@ -2080,7 +2176,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Shifting right $a$ units replaces $x$ with $x - a$: $\frac{9}{(x - a)^2} - 8$. Shifting down $b$ units subtracts $b$: $\frac{9}{(x - a)^2} - 8 - b = \frac{9}{(x - a)^2} - (8 + b)$. Choices A and B replace only $x^2$ instead of $x$; choices A and C shift up instead of down.
 
 
 48.
@@ -2096,7 +2192,13 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the graph passes through $(-9, -3)$ and $(-7, -9)$.
+
+Substitute into $f(x) = \frac{a}{x + b}$: $\frac{a}{-9 + b} = -3$ and $\frac{a}{-7 + b} = -9$, so $a = 27 - 3b$ and $a = 63 - 9b$. Then $27 - 3b = 63 - 9b$, so $6b = 36$, $b = 6$ and $a = 9$. (Check: $f(-10) = \frac{9}{-4} = -2.25$, which matches the graph.)
+
+So $f(x) = \frac{9}{x + 6}$ and $g(x) = f(x + 6) = \frac{9}{(x + 6) + 6} = \frac{9}{x + 12}$.
+
+Choice B is $f$ itself, not $g$.
 
 
 49.
@@ -2106,7 +2208,7 @@ Answer: −1
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -1. $h(-3) = |-3 - 9| - |6 - (-3)| + a = 12 - 9 + a = 3 + a$. Set $3 + a = 2$, so $a = -1$.
 
 
 50.
@@ -2121,7 +2223,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. First, $g(-10) = |13(-10) - 7| = |-137| = 137$. Then $f(-10) = 6 \cdot 137 - 2 = 822 - 2 = 820$. Choice B is $g(-10)$ only.
 
 
 51.
@@ -2136,7 +2238,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The point has $x = 0$, so it is $(0, p(0))$. $p(0) = \frac{1}{18}(36)(0 - 7) = 2 \cdot (-7) = -14$, so the point is $(0, -14)$.
 
 
 `});
