@@ -12,12 +12,12 @@ description: Question bank — Real Tests: 146 Triangles questions from Drive In
 
 1.
 
-In triangle $RST$, the measure of angle $R$ is 10 degrees and the measure of angle $T$ is 50 degrees. Point $L$ lies on $\overline{RS}$, point $K$ lies on $\overline{ST}$, and $\overline{LK}$ is parallel to $\overline{RT}$. What is the measure, in degree, of angle $SKL$? (Disregard the degree symbol when entering your answer.)
+In triangle $RST$, the measure of angle $R$ is 10 degrees and the measure of angle $T$ is 50 degrees. Point $L$ lies on $\overline{RS}$, point $K$ lies on $\overline{ST}$, and $\overline{LK}$ is parallel to $\overline{RT}$. What is the measure, in degrees, of angle $SKL$? (Disregard the degree symbol when entering your answer.)
 Answer: 50
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 50. Because $\overline{LK}$ is parallel to $\overline{RT}$, angle $SKL$ and angle $STR$ are corresponding angles, so they are equal. Angle $T$ is 50°, so angle $SKL$ is 50°.
 
 
 2.
@@ -31,7 +31,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In right triangle $ABC$, $C = 180° - 90° - 62° = 28°$. Because $C$ corresponds to $F$ in the congruent triangles, angle $F$ is also 28°.
 
 
 3.
@@ -45,7 +45,13 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. We already know $AB = DE$ and $\angle A = \angle D$.
+
+Statement II: if $AC = DF$, then two sides and the included angle ($AB$, $AC$ and $\angle A$) match $DE$, $DF$ and $\angle D$. Side-angle-side proves the triangles congruent, so II is sufficient.
+
+Statement III: $BC$ and $EF$ are not next to angles $A$ and $D$. Two sides and a non-included angle (SSA) do not guarantee congruence, because two different triangles can have $AB = 10$, $\angle A = 40^{\circ}$ and the same length $BC$. So III is not sufficient.
+
+Statement I: $\angle B = \angle C$ only describes triangle $ABC$ (it makes $ABC$ isosceles with angles 40°, 70°, 70°). It tells nothing about triangle $DEF$, so I is not sufficient.
 
 
 4.
@@ -63,7 +69,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The angles of a triangle add to 180°, so $\angle R = 180^{\circ} - 47^{\circ} - 83^{\circ} = 50^{\circ}$.
 
 
 5.
@@ -81,7 +87,17 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because $\overline{LM} \parallel \overline{PQ}$, the alternate interior angles $\angle LMR$ and $\angle QPR$ are equal. The vertical angles at $R$ are also equal.
+
+So $\triangle LMR \sim \triangle QPR$, with $M$ matching $P$, so side $MR$ matches side $PR$.
+
+The scale factor from $\triangle LMR$ to $\triangle QPR$ is $\frac{PR}{MR} = \frac{17}{9}$.
+
+Areas of similar triangles scale by the square of the scale factor: $\left(\frac{17}{9}\right)^2 = \frac{289}{81}$.
+
+Area of $\triangle PQR = 45 \cdot \frac{289}{81} = \frac{13{,}005}{81} = \frac{1{,}445}{9}$.
+
+Choice B multiplies by $\frac{9}{17}$ instead of squaring $\frac{17}{9}$. Choice A uses $\left(\frac{9}{17}\right)^2$, the ratio flipped. Choice C uses $\frac{17}{9}$ without squaring.
 
 
 6.
@@ -99,7 +115,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The angles of a triangle add to 180°, so $\angle R = 180^{\circ} - 77^{\circ} - 53^{\circ} = 50^{\circ}$.
 
 
 7.
@@ -109,7 +125,7 @@ Answer: 76
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 76. In an equilateral triangle, height $= \frac{\sqrt{3}}{2}s$, so $s = \frac{2 \cdot 38}{\sqrt{3}} = \frac{76}{\sqrt{3}}$. The perimeter is $3s = \frac{228}{\sqrt{3}} = 76\sqrt{3}$, so $a = 76$.
 
 
 8.
@@ -123,7 +139,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Two angles of triangle $DEF$ ($46^\circ$ and $104^\circ$) equal two angles of triangle $RST$, so the triangles are similar by Angle-Angle. The third angles must both be $180^\circ - 46^\circ - 104^\circ = 30^\circ$, so nothing more is needed.
 
 
 9.
@@ -133,7 +149,7 @@ Answer: 73
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 73. Corresponding angles of congruent triangles are equal, so angle $D = 17^\circ$ and angle $E = 90^\circ$. Then angle $F = 180^\circ - 90^\circ - 17^\circ = 73^\circ$.
 
 
 10.
@@ -143,7 +159,7 @@ Answer: 170/9
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 170/9. When side lengths are multiplied by 3, area is multiplied by $3^2 = 9$. So the area of triangle $DEF$ is $\frac{170}{9}$ square inches.
 
 
 11.
@@ -157,7 +173,11 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Let each leg be $s$; then the hypotenuse is $s\sqrt{2}$ and the perimeter is $2s + s\sqrt{2} = s\sqrt{2}(\sqrt{2} + 1)$.
+
+Set this equal to $26 + 26\sqrt{2} = 26(1 + \sqrt{2})$: $s\sqrt{2}(\sqrt{2} + 1) = 26(\sqrt{2} + 1)$, so $s\sqrt{2} = 26$.
+
+The hypotenuse $s\sqrt{2}$ is 26. Choice A is half the hypotenuse; choice B is the length of each leg ($s = 13\sqrt{2}$).
 
 
 12.
@@ -171,7 +191,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Angle $C = 180^\circ - 31^\circ - 90^\circ = 59^\circ$, so $\frac{k}{2} = 59$ and $k = 118$. Choice B is the angle measure, not $k$.
 
 
 13.
@@ -185,7 +205,15 @@ Answer: 158
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 158.
+
+In the figure, $T$ lies on $\overline{SU}$ and $V$ lies on $\overline{UR}$, so angle $VSU$ is $23^\circ$. Angle $RVS$ is an exterior angle of triangle $SUV$, so it equals the sum of the two remote interior angles: $34 = 23 + \angle U$, giving $\angle U = 11^\circ$.
+
+Since $RT = TU$, triangle $RTU$ is isosceles, so angle $R$ = angle $U = 11^\circ$.
+
+The angle $x^\circ$ is angle $UTR$: $x = 180 - 11 - 11 = 158$.
+
+A common trap is using $180 - 34 = 146$ (angle $SVU$) as the answer or forgetting that both base angles are $11^\circ$.
 
 
 14.
@@ -203,7 +231,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The acute angles of a right triangle add to $90^\circ$, so $a = 90 - 36 = 54$.
 
 
 15.
@@ -221,7 +249,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. An isosceles triangle has two sides of equal length. If $BC = 66$, then $BC = AB$, so triangle $ABC$ is isosceles. Choices B and C do not force two equal sides or two equal angles, and choice D is true for every triangle.
 
 
 16.
@@ -231,7 +259,15 @@ Answer: 39
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 39.
+
+The exterior angle $PRS$ equals the sum of the two remote interior angles $P$ and $Q$: $x + y = (3x + 5) + (2x + 9) = 5x + 14$, so $y = 4x + 14$.
+
+The angles of the triangle add to 180: $(3x + 5) + (2x + 9) + (4y + 5) = 180$, so $5x + 4y = 161$.
+
+Substitute $y = 4x + 14$: $5x + 16x + 56 = 161$, so $21x = 105$ and $x = 5$. Then $y = 4 \cdot 5 + 14 = 34$.
+
+So $x + y = 39$. (Check: the angles are $20^\circ$, $19^\circ$, $141^\circ$, and $180 - 141 = 39$.)
 
 
 17.
@@ -245,7 +281,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The third side must be greater than $13 - 8 = 5$ and less than $13 + 8 = 21$, so $5 < x < 21$.
 
 
 18.
@@ -264,7 +300,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The ratio of perimeters is $\frac{150}{50} = 3$, so every side of $XYZ$ is 3 times the corresponding side of $TUV$: $XY = 3 \cdot 6 = 18$.
 
 
 19.
@@ -278,7 +314,15 @@ Answer: 65
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 65.
+
+Since $AC = CD$, triangle $ACD$ is isosceles with base angles at $A$ and $D$: each is $\frac{180 - 108}{2} = 36^\circ$.
+
+In the figure, $C$ lies on $\overline{DB}$, so in triangle $DEB$ the angle at $D$ is $36^\circ$ and the angle at $B$ is angle $EBC = 29^\circ$. The angle at $E$ is $180 - 36 - 29 = 115^\circ$.
+
+Angle $x^\circ$ (angle $BEA$) and angle $DEB$ form a straight line, so $x = 180 - 115 = 65$.
+
+The common trap is stopping at 115, which is angle $DEB$, not the marked angle.
 
 
 20.
@@ -292,7 +336,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since $GH = LM = 34$ and $\frac{GH}{GF} = \frac{LM}{LK}$, it follows that $GF = LK$. Angle $G$ = angle $L$ is the angle between these pairs of sides, so the triangles are congruent by Side-Angle-Side with no more information.
 
 
 21.
@@ -306,7 +350,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. By the Pythagorean theorem, $AC^2 = (10\sqrt{69})^2 + (24\sqrt{69})^2 = 69(100 + 576) = 69 \cdot 676$, so $AC = 26\sqrt{69}$. Choice C adds the legs instead.
 
 
 22.
@@ -324,7 +368,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Exterior angle $PRS$ equals the sum of the remote interior angles: $158 = 114 + \angle QPR$, so $\angle QPR = 44^\circ$.
 
 
 23.
@@ -340,7 +384,15 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct.
+
+In triangle $PQR$, side $QR$ is opposite the $30^\circ$ angle $P$; in triangle $STU$, side $TU$ is opposite angle $S$. So $\frac{QR}{TU} = \frac{16}{12} = \frac{4}{3}$.
+
+Statement I adds $PQ = \frac{4}{3}ST$. That gives two pairs of proportional sides, but the equal angle ($P$ and $S$) is not between them: it is the Side-Side-Angle pattern, which does not prove similarity. A $30^\circ$ angle with a given adjacent side and a given opposite side can form two different triangles (one acute, one obtuse), so the triangles need not be similar.
+
+Statement II ($PR = \frac{4}{3}SU$) has the same problem: the $30^\circ$ angle is again not between $PR$ and $QR$.
+
+So neither statement is sufficient; the Side-Angle-Side test would need $PQ$ and $PR$ both in the ratio $\frac{4}{3}$.
 
 
 24.
@@ -358,7 +410,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Side $x$ is opposite the $30^\circ$ angle and 66 is adjacent to it, so $\tan 30^\circ = \frac{x}{66}$ and $x = \frac{66}{\sqrt{3}} = 22\sqrt{3}$.
 
 
 25.
@@ -368,7 +420,7 @@ Answer: 45
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 45. $P$ corresponds to $J$, and corresponding angles of congruent triangles are equal, so angle $P = 45^\circ$.
 
 
 26.
@@ -382,7 +434,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since $GH = LM = 34$ and $\frac{GH}{GF} = \frac{LM}{LK}$, it follows that $GF = LK$. Angle $G$ = angle $L$ is the angle between these pairs of sides, so the triangles are congruent by Side-Angle-Side with no more information.
 
 
 27.
@@ -392,7 +444,7 @@ Answer: 40
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 40. $FG$ is $\frac{1}{4}$ of $QR$, so $a = \frac{20}{4} = 5$. Corresponding angles of similar triangles are equal, so angle $Q$ = angle $F = 35^\circ$ and $b = 35$. Then $a + b = 5 + 35 = 40$.
 
 
 28.
@@ -406,7 +458,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In an equilateral triangle, height $= \frac{\sqrt{3}}{2}s$, so $s = \frac{2 \cdot 46}{\sqrt{3}} = \frac{92}{\sqrt{3}}$. The perimeter is $3s = \frac{276}{\sqrt{3}} = 92\sqrt{3}$, so $a = 92$.
 
 
 29.
@@ -422,7 +474,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Corresponding angles of similar triangles are equal, so angle $D = 26^\circ$ (I is true). Similar triangles can have different sizes, so $DE$ need not equal 4 (II need not be true).
 
 
 30.
@@ -436,7 +488,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Angle $C = 180^\circ - 47^\circ - 90^\circ = 43^\circ$, so $\frac{k}{2} = 43$ and $k = 86$. Choice A is the angle measure, not $k$.
 
 
 31.
@@ -450,7 +502,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Two angles of triangle $DEF$ ($40^\circ$ and $95^\circ$) equal two angles of triangle $RST$, so the triangles are similar by Angle-Angle. No more information is needed.
 
 
 32.
@@ -464,7 +516,17 @@ Answer: 240
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 240.
+
+Triangle $ABC$ is a right triangle: $BC = \sqrt{AB^2 - AC^2} = \sqrt{61 - 36} = 5$.
+
+$AE = AC + CE = 6 + 18 = 24$.
+
+Triangles $ABC$ and $ADE$ share angle $A$ and both have a right angle, so they are similar. $\frac{DE}{BC} = \frac{AE}{AC} = \frac{24}{6} = 4$, so $DE = 4 \cdot 5 = 20$.
+
+Area of $ADE = \frac{1}{2} \cdot 24 \cdot 20 = 240$.
+
+A common trap is using $CE = 18$ instead of $AE = 24$ as the base.
 
 
 33.
@@ -478,7 +540,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Angle $C = 180^\circ - 53^\circ - 90^\circ = 37^\circ$, so $\frac{k}{2} = 37$ and $k = 74$. Choice A is the angle measure, not $k$.
 
 
 34.
@@ -492,7 +554,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Angles $J$ and $K$ share the remaining $180^\circ - 136^\circ = 44^\circ$, so each is $\frac{44}{2} = 22^\circ$.
 
 
 35.
@@ -510,7 +572,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, angles $W$ and $Y$ both measure $a^\circ$, and angles $WQX$ and $YQZ$ are vertical angles, so triangle $WQX$ is similar to triangle $YQZ$ with $W$, $Q$, $X$ matching $Y$, $Q$, $Z$.
+
+So $\frac{YZ}{WX} = \frac{YQ}{WQ}$: $YZ = 70 \cdot \frac{36}{90} = 28$.
 
 
 36.
@@ -524,7 +588,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Angles $J$ and $K$ share the remaining $180^\circ - 134^\circ = 46^\circ$, so each is $\frac{46}{2} = 23^\circ$.
 
 
 37.
@@ -538,7 +602,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\angle H = 180^\circ - 39^\circ - 39^\circ = 102^\circ$.
 
 
 38.
@@ -554,7 +618,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. By the Pythagorean theorem, $x^2 = 37^2 + 37^2 = 2 \cdot 37^2$, so $x = 37\sqrt{2}$.
 
 
 39.
@@ -568,7 +632,15 @@ Answer: 32/21
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 32/21.
+
+In the figure, angle $B$ is a right angle and the hypotenuse is $AC = 32$, so $AB = 32 - 11 = 21$.
+
+Compute the area of triangle $ABC$ two ways. Using the legs: $\frac{1}{2} \cdot AB \cdot BC$. Using base $AC$ and height $BD$: $\frac{1}{2} \cdot AC \cdot BD$. So $AB \cdot BC = AC \cdot BD$.
+
+Then $\frac{BC}{BD} = \frac{AC}{AB} = \frac{32}{21}$.
+
+(You never need $BC = \sqrt{32^2 - 21^2} = \sqrt{583}$.)
 
 
 40.
@@ -582,7 +654,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Height $= \frac{\sqrt{3}}{2}s$, so $\frac{\sqrt{3}}{2}s = 47\sqrt{3}$, giving $s = 94$.
 
 
 41.
@@ -596,7 +668,17 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct.
+
+Because $AB = AC$, the base angles are equal: angle $B$ = angle $C$.
+
+Triangles $BED$ and $CFD$ have angle $B$ = angle $C$ and angle $BED$ = angle $CFD$, so they are similar by Angle-Angle, with $B$, $E$, $D$ matching $C$, $F$, $D$.
+
+$BD = \frac{4}{7}BC$, so $DC = \frac{3}{7}BC$ and $\frac{BD}{DC} = \frac{4}{3}$.
+
+Corresponding sides: $\frac{BE}{CF} = \frac{BD}{CD} = \frac{4}{3}$, so $CF = 8 \cdot \frac{3}{4} = 6$.
+
+Choice B uses the ratio upside down ($8 \cdot \frac{7}{4}$); choice C is $8 \cdot 4$.
 
 
 42.
@@ -614,7 +696,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since $\overline{LM} \parallel \overline{PQ}$, triangles $LMR$ and $QPR$ are similar (alternate interior angles and vertical angles at $R$), with $MR$ matching $PR$ and $LR$ matching $QR$.
+
+So $\frac{RQ}{LR} = \frac{RP}{MR}$: $RQ = 10 \cdot \frac{19}{9} = \frac{190}{9}$. Then $LQ = LR + RQ = 10 + \frac{190}{9} = \frac{280}{9}$. Choice B is only $RQ$.
 
 
 43.
@@ -628,7 +712,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Angle $A$ is between sides $AB$ and $AC$, and angle $D$ is between $DE$ and $DF$. If $AC = DF$, the triangles are congruent by Side-Angle-Side. Choice A gives Side-Side-Angle, which does not prove congruence.
 
 
 44.
@@ -642,7 +726,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The scale factor is $\frac{ST}{PQ} = \frac{8}{6} = \frac{4}{3}$, so $TU = 24 \cdot \frac{4}{3} = 32$.
 
 
 45.
@@ -656,7 +740,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If angle $S$ is $29^\circ$, then angles $R$ and $S$ are equal, so the sides opposite them are equal and the triangle is isosceles. Choice A is impossible ($29 + 151 = 180$ leaves no room for angle $T$), and choices B and C give three different angles.
 
 
 46.
@@ -670,7 +754,9 @@ Answer: 11,200
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11200. Angle $PTQ$ = angle $RSQ$, and angles $PQT$ and $RQS$ are vertical angles, so triangle $PTQ$ is similar to triangle $RSQ$, with $T$ matching $S$ and $PT$ matching $RS$.
+
+The scale factor is $\frac{TQ}{SQ} = \frac{9{,}800}{1{,}400} = 7$, so $x = PT = 7 \cdot 1{,}600 = 11{,}200$.
 
 
 47.
@@ -684,7 +770,9 @@ Answer: 9,800
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9800. Angle $PTQ$ = angle $RSQ$, and angles $PQT$ and $RQS$ are vertical angles, so triangle $PTQ$ is similar to triangle $RSQ$, with $T$ matching $S$ and $PT$ matching $RS$.
+
+The scale factor is $\frac{TQ}{SQ} = \frac{9{,}800}{1{,}400} = 7$, so $x = PT = 7 \cdot 1{,}400 = 9{,}800$.
 
 
 48.
@@ -702,7 +790,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The acute angles of a right triangle add to $90^\circ$, so $a = 90 - 24 = 66$.
 
 
 49.
@@ -711,7 +799,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 Note: Figures not drawn to scale.
 
-For the triangles shown, triangle $ABC$ is dilated by a scale factor of 5 to obtain triangle $XYZ$, where $d = 19$, what is the measure, in degrees, of angle $X$?
+For the triangles shown, triangle $ABC$ is dilated by a scale factor of 5 to obtain triangle $XYZ$. If $d = 19$, what is the measure, in degrees, of angle $X$?
 A. 12
 B. 55
 C. 60
@@ -720,7 +808,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A dilation does not change angle measures, so angle $X$ equals the corresponding angle $A$, which is $60^\circ$ in the figure. The scale factor and $d$ affect only lengths.
 
 
 50.
@@ -734,7 +822,15 @@ Answer: 28/17
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 28/17.
+
+In the figure, angle $B$ is a right angle and the hypotenuse is $AC = 28$, so $AB = 28 - 11 = 17$.
+
+Compute the area of triangle $ABC$ two ways: $\frac{1}{2} \cdot AB \cdot BC = \frac{1}{2} \cdot AC \cdot BD$, so $AB \cdot BC = AC \cdot BD$.
+
+Then $\frac{BC}{BD} = \frac{AC}{AB} = \frac{28}{17}$.
+
+(You never need $BC = \sqrt{28^2 - 17^2} = \sqrt{495}$.)
 
 
 51.
@@ -748,7 +844,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Two angles of triangle $DEF$ ($25^\circ$ and $105^\circ$) equal two angles of triangle $RST$, so the triangles are similar by Angle-Angle. No more information is needed.
 
 
 52.
@@ -762,7 +858,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The third side is $27 - 8 - 6 = 13$ meters. (Check: $13^2 = 169 > 8^2 + 6^2 = 100$, so the triangle is obtuse.)
 
 
 53.
@@ -772,7 +868,9 @@ Answer: 117
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 117. The angles add to 180: $39 + x + (5x - 3) = 180$, so $6x = 144$ and $x = 24$. Angle $T = 5 \cdot 24 - 3 = 117^\circ$.
+
+Since $\overline{LK} \parallel \overline{RT}$, angle $SKL$ corresponds to angle $STR$, so it is also $117^\circ$.
 
 
 54.
@@ -786,7 +884,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. With angle $B = 34^\circ$, triangle $ABC$ has angles $58^\circ$, $34^\circ$, and $180 - 58 - 34 = 88^\circ$ (angle $C$). With angle $R = 88^\circ$, triangle $PQR$ has angles $58^\circ$, $88^\circ$, and $34^\circ$ (angle $Q$). All angles match, so the triangles are similar.
+
+Choice A gives side ratios $\frac{35}{35} \ne \frac{30}{120}$; choice B's sides $AB$ and $QR$ do not correspond; choice D gives angles $58^\circ, 58^\circ, 64^\circ$ versus $58^\circ, 34^\circ, 88^\circ$.
 
 
 55.
@@ -800,7 +900,15 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+$AC = 24 + 13 = 37$, and $AC$ is the hypotenuse because angle $B$ is the right angle.
+
+Compute the area of triangle $ABC$ two ways: $\frac{1}{2} \cdot AB \cdot BC = \frac{1}{2} \cdot AC \cdot BD$, so $AB \cdot BC = AC \cdot BD$.
+
+Then $\frac{BC}{BD} = \frac{AC}{AB} = \frac{37}{24}$.
+
+Choice B is the reciprocal; choices A and D use 13 instead of $AC = 37$.
 
 
 56.
@@ -818,7 +926,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, 8 and $b$ are the legs and 20 is the hypotenuse, so the Pythagorean theorem gives $8^2 + b^2 = 20^2$.
 
 
 57.
@@ -836,7 +944,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In similar triangles $CAE$ and $CBD$, angle $CAE$ corresponds to angle $CBD$, so it is also $56^\circ$. The factor 24 relates side lengths, not angles.
 
 
 58.
@@ -854,7 +962,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In similar triangles $CAE$ and $CBD$, angle $CAE$ corresponds to angle $CBD$, so it is also $59^\circ$. The factor 28 relates side lengths, not angles.
 
 
 59.
@@ -872,7 +980,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, 10 and $b$ are the legs and 18 is the hypotenuse, so the Pythagorean theorem gives $10^2 + b^2 = 18^2$.
 
 
 60.
@@ -886,7 +994,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The third side is $48 - 13 - 13 = 22$ feet.
 
 
 61.
@@ -896,7 +1004,7 @@ Answer: 92
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 92. $\angle J = 180 - 44 - 44 = 92$.
 
 
 62.
@@ -910,7 +1018,15 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct.
+
+$AC = 16 + 13 = 29$, and $AC$ is the hypotenuse because angle $B$ is the right angle.
+
+Compute the area of triangle $ABC$ two ways: $\frac{1}{2} \cdot AB \cdot BC = \frac{1}{2} \cdot AC \cdot BD$, so $AB \cdot BC = AC \cdot BD$.
+
+Then $\frac{BC}{BD} = \frac{AC}{AB} = \frac{29}{16}$.
+
+Choice A is the reciprocal; choices B and C use 13 instead of $AC = 29$.
 
 
 63.
@@ -924,7 +1040,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. With angle $B = 34^\circ$, triangle $ABC$ has angles $52^\circ$, $34^\circ$, and $180 - 52 - 34 = 94^\circ$ (angle $C$). With angle $R = 94^\circ$, triangle $PQR$ has angles $52^\circ$, $94^\circ$, and $34^\circ$ (angle $Q$). All angles match, so the triangles are similar.
+
+Choice A gives side ratios $\frac{30}{30} \ne \frac{35}{105}$; choice B's sides $AB$ and $QR$ do not correspond; choice D gives angles $52^\circ, 52^\circ, 76^\circ$ versus $52^\circ, 34^\circ, 94^\circ$.
 
 
 64.
@@ -938,7 +1056,15 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct.
+
+$AC = 15 + 19 = 34$, and $AC$ is the hypotenuse because angle $B$ is the right angle.
+
+Compute the area of triangle $ABC$ two ways: $\frac{1}{2} \cdot AB \cdot BC = \frac{1}{2} \cdot AC \cdot BD$, so $AB \cdot BC = AC \cdot BD$.
+
+Then $\frac{BC}{BD} = \frac{AC}{AB} = \frac{34}{15}$.
+
+Choice A is the reciprocal; choices B and C use 19 instead of $AC = 34$.
 
 
 65.
@@ -956,7 +1082,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In similar triangles $CAE$ and $CBD$, angle $CAE$ corresponds to angle $CBD$, so it is also $57^\circ$. The factor 21 relates side lengths, not angles.
 
 
 66.
@@ -974,7 +1100,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. By the Pythagorean theorem, $x^2 = 18^2 + 40^2 = 324 + 1{,}600 = 1{,}924$, so $x = \sqrt{1924}$.
 
 
 67.
@@ -988,7 +1114,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $\overline{DE}$ joins the midpoints of two sides, so it is half the third side: $AC = 2 \cdot 14 = 28$. ($BD = 8$ is not needed.)
 
 
 68.
@@ -1002,7 +1128,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Angles $E$ and $F$ together must be $180^\circ - 114^\circ = 66^\circ$, so angle $E$ must be less than $66^\circ$. Only 65 works.
 
 
 69.
@@ -1016,7 +1142,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Angle $C = 180^\circ - 34^\circ - 90^\circ = 56^\circ$.
 
 
 70.
@@ -1030,21 +1156,21 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Angle $C = 180^\circ - 46^\circ - 90^\circ = 44^\circ$.
 
 
 71.
 
 In triangle FGH, the measure of angle F is $63^\circ$. Which additional piece of information is sufficient to prove that triangle FGH is a right triangle?
-A. The length of FH is 63
+A. The length of FH is 63.
 B. The length of GH is 126.
-C. The measure of angle H is $27^\circ$
-D. The sum of the measures of angles F, G, and H is 180
+C. The measure of angle H is $27^\circ$.
+D. The sum of the measures of angles F, G, and H is $180^\circ$.
 Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If angle $H = 27^\circ$, then angle $G = 180^\circ - 63^\circ - 27^\circ = 90^\circ$, so the triangle is a right triangle. Side lengths alone (A, B) do not fix an angle, and choice D is true for every triangle.
 
 
 72.
@@ -1058,7 +1184,9 @@ Answer: 54
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 54. In the figure, angles $W$ and $Y$ both measure $a^\circ$, and angles $WQX$ and $YQZ$ are vertical angles, so triangle $WQX$ is similar to triangle $YQZ$ with $W$, $Q$, $X$ matching $Y$, $Q$, $Z$.
+
+So $\frac{YZ}{WX} = \frac{YQ}{WQ}$: $YZ = 60 \cdot \frac{63}{70} = 54$.
 
 
 73.
@@ -1072,7 +1200,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Angles $S$ and $T$ together must be $180^\circ - 63^\circ = 117^\circ$, so angle $S$ must be less than $117^\circ$. Only 116 works.
 
 
 74.
@@ -1090,7 +1218,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, 9 and 12 are the legs and $r$ is the hypotenuse, so $9^2 + 12^2 = r^2$.
 
 
 75.
@@ -1104,7 +1232,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $PQ$ corresponds to $TU$, so the scale factor from $TUVW$ to $PQRS$ is 28. Side $QR$ corresponds to side $UV$, so $QR = 28UV$. Choice C compares $QR$ with the wrong side.
 
 
 76.
@@ -1122,7 +1250,11 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, $\overline{BF}$ and $\overline{DG}$ cross at $C$. Angle $BCG$ and angle $GCF$ form a straight line, so angle $GCF = 180 - 56 = 124^\circ$.
+
+Since triangle $ABF$ is congruent to triangle $EDG$ with $A$, $B$, $F$ matching $E$, $D$, $G$, angle $AFB$ = angle $EGD$. These are the base angles of triangle $GCF$, so each is $\frac{180 - 124}{2} = 28^\circ$.
+
+In right triangle $EDG$: angle $EDG = 90 - 28 = 62^\circ$. Choice A is the base angle, not angle $EDG$.
 
 
 77.
@@ -1140,7 +1272,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $BD = AD$ means $D$ is the midpoint of $\overline{AB}$. A line through a midpoint parallel to a side bisects the other side, so $E$ is the midpoint of $\overline{BC}$: $BC = 2 \cdot 5 = 10$.
 
 
 78.
@@ -1158,7 +1290,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In triangles $QPR$ and $STR$, $Q$ matches $S$, $P$ matches $T$, and $R$ matches $R$. So $\frac{SR}{QR} = \frac{ST}{QP}$, giving $SR = 34 \cdot \frac{10}{16} = \frac{340}{16}$.
 
 
 79.
@@ -1176,7 +1308,11 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, $\overline{AE}$ and $\overline{CF}$ cross at $B$. Angle $ABF$ and angle $FBE$ form a straight line, so angle $FBE = 180 - 46 = 134^\circ$.
+
+Since triangle $AEG$ is congruent to triangle $CFD$ with $A$, $E$, $G$ matching $C$, $F$, $D$, angle $AEG$ = angle $CFD$. These are the base angles of triangle $FBE$, so each is $\frac{180 - 134}{2} = 23^\circ$.
+
+In right triangle $CFD$: angle $DCF = 90 - 23 = 67^\circ$. Choice A is the base angle, not angle $DCF$.
 
 
 80.
@@ -1194,7 +1330,11 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, $\overline{BF}$ and $\overline{DG}$ cross at $C$. Angle $DCF$ and angle $GCF$ form a straight line, so angle $GCF = 180 - 58 = 122^\circ$.
+
+Since triangle $ABF$ is congruent to triangle $EDG$ with $A$, $B$, $F$ matching $E$, $D$, $G$, angle $AFB$ = angle $EGD$. These are the base angles of triangle $GCF$, so each is $\frac{180 - 122}{2} = 29^\circ$.
+
+In right triangle $ABF$: angle $ABF = 90 - 29 = 61^\circ$. Choice A is the base angle, not angle $ABF$.
 
 
 81.
@@ -1212,7 +1352,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If $BC = 48$, then $BC = AB$, so triangle $ABC$ has two equal sides and is isosceles. Choices A and C do not force two equal sides or angles, and choice D is true for every triangle.
 
 
 82.
@@ -1226,7 +1366,15 @@ Answer: 736
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 736.
+
+$L$ is equally far from $K$ and $M$ ($KL = LM = 3$), and so is $N$ ($KN = MN = 27$). So line $LN$ is the perpendicular bisector of $\overline{KM}$: the diagonals are perpendicular at $G$, and $GK = GM = 1$ fits this.
+
+In right triangle $LGK$: $LG = \sqrt{3^2 - 1^2} = \sqrt{8}$.
+
+In right triangle $NGK$: $GN = \sqrt{27^2 - 1^2} = \sqrt{729 - 1} = \sqrt{728}$.
+
+$G$ lies between $L$ and $N$, so $LN = \sqrt{8} + \sqrt{728}$, and $p + w = 8 + 728 = 736$.
 
 
 83.
@@ -1244,7 +1392,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. All three angles are equal exactly when the triangle is equilateral. With $XY = YZ = 128$, the triangle is equilateral only if $XZ = 128$ too. Choice D is impossible since $384 > 128 + 128$.
 
 
 84.
@@ -1262,7 +1410,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The two legs are both 21, so the triangle is an isosceles right triangle and its acute angles are equal: $x = \frac{90}{2} = 45$. Choice A uses the side length as an angle.
 
 
 85.
@@ -1272,7 +1420,7 @@ Answer: 81
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 81. Perimeter $= 3 \cdot 27 = 81$.
 
 
 86.
@@ -1290,7 +1438,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Since $m \parallel n$, alternate interior angles are equal (angle $BAC$ = angle $BED$ and angle $BCA$ = angle $BDE$), and angles $ABC$ and $EBD$ are vertical angles. So the triangles are similar, with $A$ matching $E$ and $C$ matching $D$.
+
+To prove congruence, one pair of corresponding sides must be equal. $AB$ corresponds to $EB$, so $AB = EB = 12$ is enough (Angle-Side-Angle). In choice A, $AB$ and $DB$ do not correspond.
 
 
 87.
@@ -1304,7 +1454,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Corresponding angles of similar figures are equal, and angle $P$ corresponds to angle $T$, so angle $T = 50^\circ$. $OP$ corresponds to $ST$, so $OP = 2 \cdot 8 = 16$, which rules out A and D; nothing gives angle $R$.
 
 
 88.
@@ -1314,7 +1464,15 @@ Answer: 40/3
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 40/3.
+
+Angle $T$ is a right angle, so $\overline{RT}$ and $\overline{ST}$ are the legs: $\frac{1}{2} \cdot 63 \cdot ST = 630$, so $ST = \frac{1{,}260}{63} = 20$.
+
+Since $\overline{LK} \parallel \overline{RT}$, triangle $SKL$ is similar to triangle $STR$, with $LK$ matching $RT$ and $SK$ matching $ST$. The scale factor is $\frac{21}{63} = \frac{1}{3}$, so $SK = \frac{20}{3}$.
+
+$KT = ST - SK = 20 - \frac{20}{3} = \frac{40}{3}$.
+
+A common trap is stopping at $SK = \frac{20}{3}$.
 
 
 89.
@@ -1324,7 +1482,7 @@ Answer: 69
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 69. Corresponding angles of congruent triangles are equal, so angle $D = 21^\circ$ and angle $E = 90^\circ$. Then angle $F = 180^\circ - 90^\circ - 21^\circ = 69^\circ$.
 
 
 90.
@@ -1338,7 +1496,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Angle $G = 180^\circ - 14^\circ = 166^\circ$.
 
 
 91.
@@ -1356,7 +1514,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A dilation by scale factor 4 multiplies every length by 4: $A'B' = 4 \cdot 48 = 192$.
 
 
 92.
@@ -1374,7 +1532,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, 11 and $b$ are the legs and 18 is the hypotenuse, so the Pythagorean theorem gives $11^2 + b^2 = 18^2$.
 
 
 93.
@@ -1388,7 +1546,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The diagonal splits the rectangle into right triangles, so the other side is $\sqrt{145 - 8^2} = \sqrt{81} = 9$. Perimeter $= 2(8 + 9) = 34$.
 
 
 94.
@@ -1402,7 +1560,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The angles of a triangle add to $180^\circ$, so $G = 180^\circ - 36^\circ = 144^\circ$.
 
 
 95.
@@ -1416,7 +1574,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In triangle $ABC$, $C = 180^\circ - 52^\circ - 40^\circ = 88^\circ$. In triangle $PQR$, $Q = 180^\circ - 52^\circ - 88^\circ = 40^\circ$. So $A = P$, $B = Q$ and $C = R$, and the triangles are similar by angle-angle. Choice A gives sides in different ratios ($\frac{45}{45} = 1$ but $\frac{40}{120} = \frac{1}{3}$); choice B uses $QR$, which is not next to angle $P$; choice D gives angles $52^\circ, 52^\circ, 76^\circ$ versus $52^\circ, 40^\circ, 88^\circ$.
 
 
 96.
@@ -1440,7 +1598,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\angle R = 180^\circ - 56^\circ - 74^\circ = 50^\circ$.
 
 
 98.
@@ -1454,7 +1612,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The three angles add to 180 degrees, so $C = 180 - 118 = 62$.
 
 
 99.
@@ -1472,7 +1630,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $B$ and $\angle A = 56^\circ$. The two acute angles of a right triangle add to $90^\circ$, so $\angle C = 90^\circ - 56^\circ = 34^\circ$.
 
 
 100.
@@ -1482,7 +1640,7 @@ Answer: 76
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 76. The two acute angles of a right triangle add to $90^\circ$: $90 - 14 = 76$.
 
 
 101.
@@ -1500,7 +1658,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the right angle is between the legs $a$ and 12, so 14 is the hypotenuse. By the Pythagorean theorem, $a^2 + 12^2 = 14^2$.
 
 
 102.
@@ -1510,11 +1668,11 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 Note: Figure not drawn to scale.
 
 In triangle $XYZ$, the measure of angle $Y$ is $90$ degrees. Triangle $RST$ (not shown) is similar to triangle $XYZ$ such that $R$, $S$, and $T$ correspond to $X$, $Y$, and $Z$, respectively. Each side of triangle $RST$ is $19$ times the length of the corresponding side of triangle $XYZ$. What is the measure, in degrees, of one of the angles in triangle $RST$?
-Answer: 90
+Answer: 90; 35; 55
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 90 (or 35 or 55). Similar triangles have equal corresponding angles, so $\angle S = \angle Y = 90^\circ$. (Scaling the sides by 19 does not change any angle; from the figure, the other angles of $RST$ are $35^\circ$ and $55^\circ$.)
 
 
 103.
@@ -1532,7 +1690,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A dilation by scale factor 6 multiplies every length by 6: $A'B' = 6 \cdot 18 = 108$.
 
 
 104.
@@ -1550,7 +1708,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, 800 is the hypotenuse and 500 and $b$ are the legs. So $b^2 + 500^2 = 800^2$, which gives $b = \sqrt{800^2 - 500^2}$.
 
 
 105.
@@ -1568,7 +1726,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The two acute angles of a right triangle add to $90^\circ$: $a = 90 - 42 = 48$.
 
 
 106.
@@ -1586,7 +1744,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A dilation keeps every angle the same. In the figure, $\angle V = 22^\circ$, so $\angle V' = 22^\circ$. (72 is a side length, not an angle.)
 
 
 107.
@@ -1604,7 +1762,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, 34 is the hypotenuse and $s$ and $t$ are the legs. By the Pythagorean theorem, $s^2 + t^2 = 34^2$.
 
 
 108.
@@ -1622,7 +1780,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A dilation keeps every angle the same. In the figure, $\angle V = 25^\circ$, so $\angle V' = 25^\circ$. (72 is a side length, not an angle.)
 
 
 109.
@@ -1636,7 +1794,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Corresponding angles of similar figures are equal, so $\angle W = \angle A = 45^\circ$. The side ratio $WX = 3AB$ does not change angles.
 
 
 110.
@@ -1652,7 +1810,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Statement I gives two pairs of equal angles ($A = X$, $C = Z$) and the equal sides $AB = XY$, so the triangles are congruent by angle-angle-side. Statement II with $AB = XY$ gives $AC = XZ$; together with $\angle A = \angle X$ between these sides, the triangles are congruent by side-angle-side.
 
 
 111.
@@ -1670,7 +1828,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, 17 is the hypotenuse and $s$ and $t$ are the legs. By the Pythagorean theorem, $s^2 + t^2 = 17^2$.
 
 
 112.
@@ -1684,7 +1842,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Let each leg be $x$; the hypotenuse is $x\sqrt{2}$. The perimeter is $2x + x\sqrt{2} = 98 + 98\sqrt{2}$. Try $x = 49\sqrt{2}$: $2x = 98\sqrt{2}$ and $x\sqrt{2} = 49 \cdot 2 = 98$, so the perimeter is $98 + 98\sqrt{2}$. Choice C is the hypotenuse, not a leg.
 
 
 113.
@@ -1698,7 +1856,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Corresponding sides are proportional: $\frac{XY}{YZ} = \frac{AB}{BC} = \frac{130}{650} = \frac{1}{5}$. So $XY = \frac{70}{5} = 14$.
 
 
 114.
@@ -1726,7 +1884,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. This is a 30-60-90 triangle with the right angle at $B$. Side $BC$ is opposite the $30^\circ$ angle, so it is the short leg, 38. Side $AB$ is opposite the $60^\circ$ angle, so $AB = 38\sqrt{3}$.
 
 
 116.
@@ -1744,7 +1902,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A dilation keeps every angle the same. In the figure, $\angle V = 24^\circ$, so $\angle V' = 24^\circ$. (68 is a side length, not an angle.)
 
 
 117.
@@ -1758,7 +1916,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In congruent triangles $XYZ$ and $RST$, side $RS$ corresponds to side $XY$, so $RS = 654$. (This matches $RS = ST$, since $XY = YZ$.)
 
 
 118.
@@ -1772,7 +1930,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $\angle C = 180^\circ - 159.5^\circ = 20.5^\circ$.
 
 
 119.
@@ -1781,12 +1939,16 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 Note: Figure not drawn to scale.
 
-In the figure shown, $d$, $e$, and $f$ are constants and the value of $k$ is 3. If the measure of angles $D$, $E$, and $F$ are $30°$, $x°$, and $2x + 6°$, respectively, what is the measure, in degrees, of angle $S$?
+In the figure shown, $d$, $e$, and $f$ are constants and the value of $k$ is 3. If the measure of angles $D$, $E$, and $F$ are $30°$, $x°$, and $(2x + 6)°$, respectively, what is the measure, in degrees, of angle $S$?
 Answer: 102
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 102. In the figure, the sides of $QRS$ are $k$ times the matching sides of $DEF$ ($QR = kf$ matches $DE = f$, $RS = kd$ matches $EF = d$, $QS = ke$ matches $DF = e$). So the triangles are similar with $D$, $E$, $F$ matching $Q$, $R$, $S$, and $\angle S = \angle F$.
+
+The angles of $DEF$ add to 180: $30 + x + (2x + 6) = 180$, so $3x = 144$ and $x = 48$.
+
+Then $\angle F = 2(48) + 6 = 102$, so $\angle S = 102^\circ$.
 
 
 120.
@@ -1800,7 +1962,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Similar triangles have equal corresponding angles, so $\angle Y = \angle B = 17^\circ$. Doubling the sides does not change the angles.
 
 
 121.
@@ -1814,17 +1976,21 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A dilation by $\frac{1}{3}$ multiplies each length by $\frac{1}{3}$: $S'T' = \frac{1}{3} \cdot 9 = 3$.
 
 
 122.
 
 Each angle of $\triangle ABC$ is congruent to one of the angles of $\triangle QRS$. If $AB = 56$, $BC = 84$, $AC = 112$, and $RS = 336$, what is one possible value for the perimeter of $\triangle QRS$?
-Answer: 756
+Answer: 756; 1008; 1512
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 756 (or 1008 or 1512). Since all angles match, the triangles are similar. The perimeter of $\triangle ABC$ is $56 + 84 + 112 = 252$.
+
+If $RS = 336$ matches $AC = 112$, the scale factor is $\frac{336}{112} = 3$, so the perimeter of $\triangle QRS$ is $3 \cdot 252 = 756$.
+
+(If $RS$ matched $BC$ or $AB$ instead, the scale factor would be 4 or 6, giving 1,008 or 1,512.)
 
 
 123.
@@ -1842,7 +2008,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, $\overline{VW}$ is parallel to $\overline{XZ}$, so triangle $YVW$ is similar to triangle $YXZ$ with ratio $\frac{VW}{XZ} = \frac{35}{65} = \frac{7}{13}$. So $YV = 7n$ and $YX = 13n$ for some $n$, which gives $a = 7n$ and $c = 13n - 7n = 6n$. Then $k = \frac{a}{c} = \frac{7}{6}$ (and the same for $\frac{b}{d}$). Choice C is $\frac{a}{a + c}$, not $\frac{a}{c}$.
 
 
 124.
@@ -1856,7 +2022,13 @@ Answer: 46
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 46. Let $RS = w$, so $PS = w + 8$. Triangle $PQS$ is a right triangle with legs $PQ = RS = w$ and $PS = w + 8$, and hypotenuse $QS$:
+
+$w^2 + (w + 8)^2 = 3560$, so $2w^2 + 16w - 3496 = 0$, or $w^2 + 8w - 1748 = 0$.
+
+Factor: $(w - 38)(w + 46) = 0$, so $w = 38$.
+
+Opposite sides of a rectangle are equal, so $QR = PS = 38 + 8 = 46$.
 
 
 125.
@@ -1870,7 +2042,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. By the triangle inequality, $p$ must be greater than $52 - 28 = 24$ and less than $52 + 28 = 80$. Choices A and C each give only one of these two conditions.
 
 
 126.
@@ -1884,7 +2056,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\angle Z = 180^\circ - 55^\circ - 81^\circ = 44^\circ$.
 
 
 127.
@@ -1894,7 +2066,7 @@ Answer: 20
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. $FG$ corresponds to $QR$, so $a = \frac{1}{4} \cdot 40 = 10$. Angle $Q$ corresponds to angle $F$, so $b = 10$. Then $a + b = 10 + 10 = 20$.
 
 
 128.
@@ -1908,7 +2080,11 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The angles add to 180, so $x + y = 180 - 17 = 163$. A choice is sufficient if, together with $x + y = 163$, it pins down $x$ and $y$.
+
+Choice D: $17 - 3x - 3y = 17 - 3(x + y) = 17 - 3(163) = -472$ for every possible $x$ and $y$. Knowing it adds nothing, so it is NOT sufficient.
+
+The others do work. Choice A: $17 - x - 3y = 17 - 163 - 2y$, which gives $y$. Choice B: $17 + 3x + y = 17 + 163 + 2x$, which gives $x$. Choice C: $17 - 3x + 3y = 17 + 3(y - x)$, which gives $y - x$, and with $x + y = 163$ that gives both values.
 
 
 129.
@@ -1926,7 +2102,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the base is $AC = 10$ cm. Area $= \frac{1}{2} \cdot 10 \cdot h = 20$, so $5h = 20$ and $h = 4$.
 
 
 130.
@@ -1940,7 +2116,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Let each leg be $a$. The area is $\frac{1}{2}a^2 = 48$, so $a^2 = 96$. The hypotenuse squared is $a^2 + a^2 = 192$, so the hypotenuse is $\sqrt{192}$.
 
 
 131.
@@ -1954,7 +2130,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $x = 180 - 34 - 58 = 88$.
 
 
 132.
@@ -1968,7 +2144,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sides get longer only if $k > 1$. Of the choices, only $\frac{32}{31}$ is greater than 1. ($k = 1$ keeps the same size, and $\frac{31}{32}$ shrinks the triangle.)
 
 
 133.
@@ -1978,7 +2154,7 @@ Answer: 17/3
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 17/3. Since $\overline{DE}$ is parallel to $\overline{BC}$, triangle $ADE$ is similar to triangle $ABC$. Because $CE = 2AE$, $AC = AE + 2AE = 3AE$, so the scale factor is $\frac{AE}{AC} = \frac{1}{3}$. Then $DE = \frac{1}{3} \cdot 17 = \frac{17}{3}$.
 
 
 134.
@@ -1996,7 +2172,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The angles add to 180: $x + y + 32 = 180$, so $y = 148 - x$.
 
 
 135.
@@ -2006,7 +2182,7 @@ Answer: 29
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 29. In triangle $FGH$, $FG = 2GH$; in triangle $JKL$, $JK = 2KL$. This matches $F$, $G$, $H$ with $J$, $K$, $L$, so $JL$ corresponds to $FH$ and $JL = 29$.
 
 
 136.
@@ -2016,7 +2192,7 @@ Answer: 312
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 312. The height of an equilateral triangle with side $s$ is $\frac{s\sqrt{3}}{2}$. So $\frac{s\sqrt{3}}{2} = 52\sqrt{3}$, giving $s = 104$. The perimeter is $3 \cdot 104 = 312$.
 
 
 137.
@@ -2030,7 +2206,15 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Since $AB = AC$, the base angles are equal: $\angle B = \angle C$.
+
+Triangles $BED$ and $CFD$ also have $\angle BED = \angle CFD$, so they are similar by angle-angle, with $B$, $E$, $D$ matching $C$, $F$, $D$.
+
+$BD = \frac{3}{4}BC$, so $CD = \frac{1}{4}BC$ and $\frac{BD}{CD} = 3$.
+
+Corresponding sides are in the same ratio: $\frac{BE}{CF} = \frac{BD}{CD} = 3$, so $CF = \frac{12}{3} = 4$.
+
+Choice B multiplies by $\frac{4}{3}$ instead of using the ratio $BD : CD = 3 : 1$; choice D multiplies 12 by 8.
 
 
 138.
@@ -2044,7 +2228,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $\angle A = 180^\circ - 42^\circ - 24^\circ = 114^\circ$.
 
 
 139.
@@ -2062,7 +2246,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 900 is the hypotenuse and 400 and $b$ are the legs. So $b^2 + 400^2 = 900^2$, which gives $b = \sqrt{900^2 - 400^2}$.
 
 
 140.
@@ -2080,7 +2264,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, $x = BD$ and $y = DA$, so $BD : DA = 3 : 2$. Because $\overline{DE}$ is parallel to $\overline{AC}$, triangle $DBE$ is similar to triangle $ABC$ with ratio $\frac{BD}{BA} = \frac{3}{3 + 2} = \frac{3}{5}$. So $\frac{57}{AC} = \frac{3}{5}$ and $AC = \frac{57 \cdot 5}{3} = 95$. Choice D is $57 \cdot \frac{2}{3}$; choice A doubles 57.
 
 
 141.
@@ -2090,7 +2274,7 @@ Answer: 33
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 33. Corresponding angles of similar triangles are equal, so $\angle E = \angle B = 33^\circ$. The side ratio does not change the angles.
 
 
 142.
@@ -2104,7 +2288,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Corresponding sides are proportional: $\frac{XY}{YZ} = \frac{AB}{BC} = \frac{150}{750} = \frac{1}{5}$. So $XY = \frac{60}{5} = 12$.
 
 
 143.
@@ -2118,7 +2302,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $\angle A = 180^\circ - 24^\circ - 16^\circ = 140^\circ$.
 
 
 ## Math
@@ -2137,7 +2321,15 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the right angle is at $C$ and the hypotenuse is $AB = 87$.
+
+$AD : DB = 59 : 28$ and $59 + 28 = 87$, so $AD = 59$ and $DB = 28$.
+
+The altitude $CD$ to the hypotenuse splits triangle $ABC$ into two triangles similar to it, $ADC$ and $CDB$. So $\frac{AD}{CD} = \frac{CD}{DB}$, which gives $CD^2 = AD \cdot DB = 59 \cdot 28 = 1{,}652$.
+
+So $CD = \sqrt{1{,}652}$.
+
+Choice C is $\sqrt{AD + DB}$, and choice D is $DB\sqrt{AD}$; neither follows from the similar triangles.
 
 
 2.
@@ -2155,7 +2347,15 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the right angle is at $T$, so $RT$ and $TS$ are the legs. Area: $\frac{1}{2} \cdot 63 \cdot TS = 252$, so $TS = \frac{504}{63} = 8$.
+
+$\overline{LK}$ is perpendicular to $\overline{TS}$, so it is parallel to $\overline{RT}$, and triangle $LKS$ is similar to triangle $RTS$.
+
+The ratio is $\frac{LK}{RT} = \frac{21}{63} = \frac{1}{3}$, so $KS = \frac{1}{3} \cdot 8 = \frac{8}{3}$.
+
+Then $KT = TS - KS = 8 - \frac{8}{3} = \frac{16}{3}$.
+
+Choice A is $KS$, not $KT$; choice C is the whole side $TS$.
 
 
 3.
@@ -2169,7 +2369,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The two acute angles of a right triangle add to $90^\circ$: $90 - 56 = 34$.
 
 
 `});

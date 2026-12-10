@@ -28,7 +28,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the table, the row for UV index 1 shows 9 days.
 
 
 2.
@@ -46,7 +46,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sum is $10 + 14 + 22 + 6 + 24 + 26 + 14 + 8 + 8 + 8 = 140$, so the mean is $\frac{140}{10} = 14$.
 
 
 3.
@@ -62,7 +62,11 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. From the dot plot, the 13 values in order are 720, 720, 723, 723, 723, 724, 724, 726, 727, 728, 730, 730, 732. The median is the 7th value, 724.
+
+Adding 251 puts a new value at the bottom. With 14 values, the median is the mean of the 7th and 8th values: 251, 720, 720, 723, 723, 723, 724, 724, ..., so the median is $\frac{724 + 724}{2} = 724$, unchanged.
+
+Since 251 is far below every original value, it pulls the mean down, so the new mean is less than the original mean.
 
 
 4.
@@ -84,7 +88,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The total time is $7 + 3 + 16 + 12 + 12 = 50$ minutes, so the mean is $\frac{50}{5} = 10$ minutes.
 
 
 5.
@@ -122,7 +126,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. All four data sets are centered at 6. In data set A, 40 of the 60 values equal 6 and the other 20 are only 1 away, with no 4s or 8s. The others have more values far from 6, so A is least spread out and has the smallest standard deviation.
 
 
 6.
@@ -133,7 +137,7 @@ Answer: 18
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. The 5 values are already in order, so the median is the middle (3rd) value, 18.
 
 
 7.
@@ -149,7 +153,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The tallest bar is Plot 3, which reaches 80 trees.
 
 
 8.
@@ -163,7 +167,7 @@ Answer: 3610
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3610. The sum is $3{,}910 + 3{,}910 + 3{,}130 + 3{,}950 + 3{,}150 = 18{,}050$, so the mean is $\frac{18{,}050}{5} = 3{,}610$ grams.
 
 
 9.
@@ -183,14 +187,14 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first five values of B are each 1 more than those of A. If $h = 28$ (that is, $27 + 1$), B is A shifted up by 1, so the standard deviations are equal. If $h = 29$, the last value is farther from the rest, so B's standard deviation is greater. If $h = 23$, the last value is closer to the rest, so B is less spread out and its standard deviation is less than A's. Only 23 works.
 
 
 10.
 
 Data set A: $24, 34, 44, 54, 64$
 
-Data set A, which consists of the $5$ values shown, has a mean of $44$ and a standard deviation of approximately $14.10$. Data set B consists of the $5$ values from data set A and one additional value, $k$. For which of the following values of $k$ will the standard deviation of data set B be less than the standard deviation of data set A?
+Data set A, which consists of the $5$ values shown, has a mean of $44$ and a standard deviation of approximately $14.14$. Data set B consists of the $5$ values from data set A and one additional value, $k$. For which of the following values of $k$ will the standard deviation of data set B be less than the standard deviation of data set A?
 A. 14
 B. 49
 C. 74
@@ -199,7 +203,15 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Standard deviation measures the typical distance of the values from the mean.
+
+In data set A, the values are 20, 10, 0, 10 and 20 away from the mean 44, so the typical distance is about 14.
+
+Adding $k = 49$, which is only 5 away from 44, adds a value much closer to the center than the typical distance. This makes the data less spread out, so the standard deviation decreases (to about 13).
+
+Adding $k = 14$ or $k = 74$ adds a value 30 away from the mean, more than twice the typical distance. This makes the data more spread out, so the standard deviation increases.
+
+Choice D is wrong: any $k$ close enough to 44 lowers the standard deviation.
 
 
 11.
@@ -215,7 +227,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The dot plot is symmetric about 8 (7, 6, 4, 6 and 7 dots at 2, 5, 8, 11 and 14), so set A's mean is 8 µF, and its range is $14 - 2 = 12$ µF. Adding 17 to every value adds 17 to the mean, $8 + 17 = 25$ µF, but does not change the range, which stays 12 µF.
 
 
 12.
@@ -225,7 +237,7 @@ Answer: 121
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 121. The total of all boiling points is $175 \cdot 183 = 32{,}025$. The semivolatile total is $50 \cdot 338 = 16{,}900$. So the volatile total is $32{,}025 - 16{,}900 = 15{,}125$, and their mean is $\frac{15{,}125}{125} = 121$.
 
 
 13.
@@ -242,7 +254,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Data set A has 6 values, so its median is $\frac{11 + 11}{2} = 11$. Data set B has 7 values, so its median is the 4th value, 11. The medians are equal.
 
 
 14.
@@ -258,7 +270,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The dot plot is symmetric about 10 (5, 6, 3, 6 and 5 dots at 4, 7, 10, 13 and 16), so set A's mean is 10 μF, and its range is $16 - 4 = 12$ μF. Adding 14 to every value adds 14 to the mean, $10 + 14 = 24$ μF, but does not change the range, which stays 12 μF.
 
 
 15.
@@ -280,7 +292,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Data set A has more of the high values (7 at 49 and 8 at 52) and data set B has more of the low values (8 at 40 and 7 at 43). Computing: mean of A $= \frac{1{,}241}{26} \approx 47.7$ and mean of B $= \frac{1{,}151}{26} \approx 44.3$, so A's mean is greater.
 
 
 16.
@@ -301,7 +313,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each data set has 14 values. Sums: A: $2(43) + 4(46) + 8(49) = 662$; B: $3(43) + 3(46) + 8(49) = 659$; C: $8(40) + 3(43) + 3(46) = 587$; D: $8(40) + 4(43) + 2(46) = 584$. With equal counts, the greatest sum gives the greatest mean, so data set A has the greatest mean.
 
 
 17.
@@ -317,7 +329,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Team A's scores are all between 25 and 40, bunched near the center. Team B's scores spread from 15 to 50, with most of them far from the center. Team A's scores are less spread out, so its standard deviation is less.
 
 
 18.
@@ -335,7 +347,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every original weight is less than 35 pounds, so 85 is greater than the original mean; adding it must raise the mean.
+
+The 14 original values have median equal to the average of the 7th and 8th values, both in the 15 to 20 bar. With 15 values, the new median is the 8th value. If the 7th and 8th values are equal, the median does not change, so the median is not necessarily greater.
 
 
 19.
@@ -354,7 +368,7 @@ Answer: 18
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. There are $3 + 3 + 4 + 1 + 3 + 9 = 23$ days, so the median is the 12th value. Counting up: 14 covers values 1–3, 15 covers 4–6, 16 covers 7–10, 17 covers 11, and 18 covers 12–14. The 12th value is 18.
 
 
 20.
@@ -378,7 +392,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. With 25 objects, the median is the 13th height. The first 8 heights are 0 to 100 cm and the next 6 (9th to 14th) are 101 to 200 cm, so the median is between 101 and 200. Only 155 fits.
 
 
 21.
@@ -394,7 +408,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Adding 10, which is less than every value in F, must lower the mean.
+
+The median of F is its 28th value. G has 56 values, so its median is the average of G's 28th and 29th values, which are F's 27th and 28th values. If F's 27th and 28th values are equal, the median stays the same, so the median does not have to be less.
 
 
 22.
@@ -408,7 +424,7 @@ Answer: 6
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. The bar for data value 2 reaches a frequency of 6.
 
 
 23.
@@ -425,7 +441,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each set has 11 ordered values, so the median is the 6th value. In data set A the 6th value is 8, and in data set B the 6th value is 8. The medians are equal.
 
 
 24.
@@ -446,7 +462,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each value in data set Y is 11 less than the matching value in data set X ($13 - 11 = 2$, $14 - 11 = 3$, and so on). Subtracting the same number from every value shifts the data but does not change its spread, so $q = s$.
 
 
 25.
@@ -480,7 +496,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Data sets B, C and D are each symmetric about 75 (equal frequencies at 60 and 90, and at 70 and 80), so each has mean 75. Data set A has more values at the high end: mean $= \frac{2(60) + 3(70) + 4(80) + 5(90)}{14} = \frac{1{,}100}{14} \approx 78.6$, which is the greatest.
 
 
 26.
@@ -501,7 +517,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The smallest value listed in the table (with frequency 6) is 20, so the minimum is 20. Choices A and B are frequencies, not data values.
 
 
 27.
@@ -515,7 +531,7 @@ Answer: 15
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. Range $=$ maximum $-$ minimum $= 22 - 7 = 15$.
 
 
 28.
@@ -530,7 +546,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sum is $1 + 4 + 7 + 10 + 33 = 55$, so the mean is $\frac{55}{5} = 11$. Choice A is the median.
 
 
 29.
@@ -544,7 +560,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. All four lists have mean 75. List D has three values equal to 75 and the other two only 1 away, so its values are closest to the mean and its standard deviation is smallest.
 
 
 30.
@@ -562,7 +578,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every original weight is at least 70 pounds, so 32 is less than the original mean; adding it must lower the mean.
+
+With 14 values, the original median is the average of the 7th and 8th values (both in the 85 to 90 bar). Adding 32 at the bottom makes the new median the 8th of 15 values, which is the original 7th value. If the original 7th and 8th values are equal, the median does not change, so it does not have to be less.
 
 
 31.
@@ -579,7 +597,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The bar for 0 kWh reaches 6, so the battery received 0 kWh on 6 days.
 
 
 32.
@@ -597,7 +615,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Every original duration is less than 500 minutes, so 762 is greater than the original mean; adding it must raise the mean.
+
+With 44 values, the original median is the average of the 22nd and 23rd values; both are in the 400 to 425 bar (the first three bars hold $1 + 3 + 17 = 21$ values). The new median is the 23rd of 45 values. If the 22nd and 23rd values are equal, the median does not change, so it does not have to be greater.
 
 
 33.
@@ -613,7 +633,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The last bar (200 to 250 feet) has a frequency of 5, so the greatest length is at least 200 feet but less than 250 feet. Of the choices, only 219 is in that interval.
 
 
 34.
@@ -627,7 +647,7 @@ Answer: 3710
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3710. The sum is $3{,}810 + 3{,}810 + 3{,}530 + 3{,}850 + 3{,}550 = 18{,}550$, so the mean is $\frac{18{,}550}{5} = 3{,}710$ grams.
 
 
 35.
@@ -645,7 +665,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Every original duration is less than 500 minutes, so 768 is greater than the original mean; adding it must raise the mean.
+
+With 44 values, the original median is the average of the 22nd and 23rd values; both are in the 400 to 425 bar (the first three bars hold $1 + 3 + 17 = 21$ values). The new median is the 23rd of 45 values. If the 22nd and 23rd values are equal, the median does not change, so it does not have to be greater.
 
 
 36.
@@ -657,7 +679,7 @@ Answer: 3510
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3510. The sum is $3{,}810 + 3{,}810 + 3{,}030 + 3{,}850 + 3{,}050 = 17{,}550$, so the mean is $\frac{17{,}550}{5} = 3{,}510$ grams.
 
 
 37.
@@ -675,7 +697,11 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dot plot has 7 eruptions with 1 burst, 9 with 2, 5 with 3, 1 with 4 and 1 with 5. The original median is the 12th value, which is 2 (values 8 through 16 are 2).
+
+With 24 values, the new median is the average of the 12th and 13th values, both 2, so the median stays 2.
+
+Since 11 is greater than every original value, it raises the mean. Only the mean increases.
 
 
 38.
@@ -690,7 +716,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sum is $28 + 28 + 29 + 30 + 32 + 33 + 37 = 217$, so the mean is $\frac{217}{7} = 31$.
 
 
 39.
@@ -707,7 +733,7 @@ Answer: 24
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24. Total mass $= 10(12) + 20(6) + 30(8) + 40(9) = 120 + 120 + 240 + 360 = 840$ grams. Mean $= \frac{840}{35} = 24$ grams.
 
 
 40.
@@ -738,7 +764,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the list, 1 appears 4 times, 5 appears 3 times and 9 appears 2 times, which matches table A. Choice B multiplies each number by its count, and choices C and D swap the columns.
 
 
 41.
@@ -793,7 +819,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the histogram, 78.2°F is the only value in the 75 to 80 bar, the largest value. Removing a value greater than the mean must lower the mean.
+
+The original median is the 6th of 11 values, in the 50 to 55 bar (the first two bars hold 3 values). The new median is the average of the 5th and 6th values, both in the 50 to 55 bar. If they are equal, the median does not change, so it does not have to be less.
 
 
 45.
@@ -817,7 +845,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Data set A in order is 0, 0, 4, 4, 5, 5, 6, 6, 7, 8, 17, so its median is the 6th value, 5. Data set B has 10 values; its median is the average of the 5th and 6th values, $\frac{5 + 5}{2} = 5$. The medians are equal.
 
 
 46.
@@ -836,7 +864,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each data set has 21 values and is symmetric about 7, so both medians are 7, and statement I is true.
+
+Data set B has more values at the ends (2 each at 4 and 10) and fewer at the center (3 at 7, versus 5 in A), so B is more spread out and its standard deviation is greater. Statement II is false.
 
 
 47.
@@ -855,7 +885,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Group G has 5 values, so its median is the 3rd value, 18. Group H has 4 values, so its median is $\frac{18 + 18}{2} = 18$. The medians are equal.
 
 
 48.
@@ -870,7 +900,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The given list has 7 values in order, so its median is the 4th value, 33. In choice C the 4th value is also 33. The medians of A, B and D are 38, 38 and 28.
 
 
 49.
@@ -890,7 +920,13 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each data set has $12 + 21 + 30 = 63$ values.
+
+Sum for A: $12c + 21(2c) + 30(3c) = 12c + 42c + 90c = 144c$, so $r = \frac{144c}{63}$.
+
+Sum for B: $30c + 21(2c) + 12(3c) = 30c + 42c + 36c = 108c$, so $q = \frac{108c}{63}$.
+
+Then $\frac{r}{q} = \frac{144c}{108c} = \frac{4}{3}$ (since $c \ne 0$). Choice A is a sign trap: $c$ cancels, so its sign does not matter.
 
 
 50.
@@ -933,7 +969,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Data set A has 41 values, so its median is the 21st value. The counts add up as $1 + 7 + 8 = 16$ through 2 ducks and $16 + 9 = 25$ through 3, so the 21st value is 3.
+
+Data set B has 40 values; its median is the average of the 20th and 21st values. Removing 13 (the largest value) does not change the positions of the lower values, so both are 3 and the median is 3. The medians are equal.
 
 
 52.
@@ -949,7 +987,7 @@ Answer: 13
 Domain: Problem-Solving and Data Analysis
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13. In the row for 27°F, the column for 20 mph gives 13°F.
 
 
 53.
@@ -973,7 +1011,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Data set A has 21 values, so its median is the 11th value. The counts add up as $1 + 3 + 4 = 8$ through 2 eagles and $8 + 5 = 13$ through 3, so the 11th value is 3.
+
+Data set B has 20 values; its median is the average of the 10th and 11th values. Removing 19 (the largest value) does not move the lower values, so both are 3 and the median is 3. The medians are equal.
 
 
 54.
@@ -991,7 +1031,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every original score is at least 30 points, so 18 is less than the original mean; adding it must lower the mean.
+
+With 50 values, the original median is the average of the 25th and 26th values; both are in the 50 to 60 bar (the bars below it hold $2 + 7 = 9$ values). The new median is the 26th of 51 values, which is the original 25th value. If the original 25th and 26th values are equal, the median does not change, so it does not have to be less.
 
 
 55.
@@ -1008,7 +1050,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The bar for 78 raspberries reaches a frequency of 7, so 7 cartons contain exactly 78 raspberries.
 
 
 56.
@@ -1033,7 +1075,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. "21 or more" covers the rows 21 to 24 and 25 to 28: $10 + 4 = 14$ employees.
 
 
 57.
@@ -1061,7 +1103,7 @@ Answer: 136
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 136. The sum is $121 + 123 + 123 + 125 + 151 + 154 + 155 = 952$, so the mean is $\frac{952}{7} = 136$ miles per hour.
 
 
 59.
@@ -1081,7 +1123,7 @@ Answer: 28
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 28. The smallest data value in the table is 28 (it appears 13 times), so the minimum is 28.
 
 
 60.
@@ -1112,7 +1154,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the box plot, the left whisker ends at the minimum, 34 cm, and the right whisker ends at the maximum, 49 cm. Range $= 49 - 34 = 15$ cm.
 
 
 62.
@@ -1165,7 +1207,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mean $= \frac{10 + 9 + 11}{3} = \frac{30}{3} = 10$ rattlesnakes per litter.
 
 
 65.
@@ -1181,7 +1223,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Range $=$ maximum $-$ minimum $= 38 - 5 = 33$.
 
 
 66.
@@ -1219,7 +1261,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. All four tables are symmetric about 14, so each has mean 14. In table D, 30 of the 40 nests have exactly 14 eggs and the other 10 are only 1 away, with none at 12 or 16. D's values are the most tightly clustered around the mean, so its standard deviation is smallest.
 
 
 67.
@@ -1258,7 +1300,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mean $= \frac{6 + 18 + 30}{3} = \frac{54}{3} = 18$ dogs per week. Choice D is the total, not the mean.
 
 
 69.
@@ -1280,7 +1322,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. With 13 stores, the median is the 7th value. The first three rows hold $2 + 3 + 1 = 6$ stores, so the 7th value is in the 19 to 24 row. Only 21 is in that interval.
 
 
 70.
@@ -1297,7 +1339,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both data sets have 9 ordered values, and their 5th (middle) values are both 24, so the medians are equal. Replacing 38 with the smaller 33 lowers the sum from 207 to 202, so the mean of X is greater than the mean of Y.
 
 
 71.
@@ -1319,7 +1361,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The row "at least 30 mph but less than 35 mph" shows 12 pitchers.
 
 
 72.
@@ -1341,13 +1383,20 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Data set A has the same frequency for every value, so its mean is the middle value, 38.
+
+Data set B has 1 fewer value at each of 36 and 37 and 1 more at each of 39 and 40 than data set A, with the same total of $5n$ values. Moving values from below 38 to above 38 raises the mean, so B's mean is greater than 38.
+
+So the mean of A is less than the mean of B, for every positive integer $n$.
 
 
 73.
 
-| 0 | 1 |
+The frequency table summarizes data set $A$, which consists of 41 data values.
+
+| Data value | Frequency |
 | --- | --- |
+| 0 | 1 |
 | 1 | 7 |
 | 2 | 8 |
 | 3 | 9 |
@@ -1364,7 +1413,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the frequency table, data set A has $1 + 7 + 8 + 9 + 8 + 7 + 1 = 41$ values. Its median is the 21st value. The counts add up as $1 + 7 + 8 = 16$ through value 2 and $16 + 9 = 25$ through value 3, so the median is 3.
+
+Data set B has 40 values; its median is the average of the 20th and 21st values. Removing 16 (the largest value) does not move the lower values, so both are 3 and the median is still 3.
 
 
 74.
@@ -1382,7 +1433,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every original score is at least 30 points, so 17 is less than the original mean; adding it must lower the mean.
+
+With 50 values, the original median is the average of the 25th and 26th values; both are in the 50 to 60 bar (the bars below it hold $2 + 7 = 9$ values). The new median is the 26th of 51 values, which is the original 25th value. If the original 25th and 26th values are equal, the median does not change, so it does not have to be less.
 
 
 75.
@@ -1400,7 +1453,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The bar for 78 raspberries reaches a frequency of 10, so 10 cartons contain exactly 78 raspberries.
 
 
 76.
@@ -1411,7 +1464,7 @@ Answer: 16
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. In order, the temperatures are 6, 8, 12, 15, 16, 17, 18, 18, 26. With 9 values, the median is the 5th value, 16.
 
 
 77.
@@ -1433,7 +1486,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the table, the frequency 27 is in the row for the data value 24.
 
 
 78.
@@ -1449,7 +1502,11 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In each histogram the frequencies are 2, 3, 4 and 5 (total 14), but every interval in data set A is 10 higher than the matching interval in data set B.
+
+To make the difference as small as possible, make A as small as possible and B as large as possible. Smallest sum for A: $2\cdot 20 + 3\cdot 30 + 4\cdot 40 + 5\cdot 50 = 540$. Largest sum for B: $2\cdot 19 + 3\cdot 29 + 4\cdot 39 + 5\cdot 49 = 526$.
+
+Smallest difference of the means: $\frac{540 - 526}{14} = \frac{14}{14} = 1$. Choice C is the difference between matching intervals, not the smallest possible difference.
 
 
 79.
@@ -1465,7 +1522,11 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both histograms have frequencies 3, 4, 7 and 9 (total 23), but each interval in data set A is 10 higher than the matching interval in data set B.
+
+Make A as small as possible and B as large as possible. Smallest sum for A: $3\cdot 20 + 4\cdot 30 + 7\cdot 40 + 9\cdot 50 = 910$. Largest sum for B: $3\cdot 19 + 4\cdot 29 + 7\cdot 39 + 9\cdot 49 = 887$.
+
+Smallest difference of the means: $\frac{910 - 887}{23} = \frac{23}{23} = 1$. Choice C is the difference between matching intervals, not the smallest possible difference.
 
 
 80.
@@ -1481,7 +1542,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dot plot shows 3 cards of age 5, 4 of age 6, 8 of age 7 and 5 of age 8. In order, the 8th through 15th values are 7, so the original median (average of the 10th and 11th values) is 7. After adding 12, there are 21 values and the median is the 11th value, still 7.
 
 
 81.
@@ -1497,7 +1558,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In order, the speeds are 182, 182, 184, 207, 210. The middle (3rd) value is 184.
 
 
 82.
@@ -1510,7 +1571,7 @@ Answer: 8
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. In the histogram, the bar for 51 to 53 in has a frequency of 3 and the bar for 53 to 55 in has a frequency of 5, so $3 + 5 = 8$.
 
 
 83.
@@ -1526,7 +1587,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the histograms, every value in data set A is between 0 and 3, while every value in data set B is between 3 and 6 (most of A is between 0 and 1). So the mean of A must be less than 3 and the mean of B at least 3: the mean of A is less than the mean of B.
 
 
 84.
@@ -1540,7 +1601,7 @@ Answer: 8
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. Sum: $6 + 10 + 11 + 2 + 13 + 16 + 10 + 4 + 4 + 4 = 80$. Mean $= \frac{80}{10} = 8$.
 
 
 85.
@@ -1555,7 +1616,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sum: $26 + 26 + 27 + 28 + 31 + 34 + 38 = 210$. Mean $= \frac{210}{7} = 30$.
 
 
 86.
@@ -1568,7 +1629,7 @@ Answer: 10
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. In the histogram, the bar for 51 to 55 in has a frequency of 4 and the bar for 55 to 59 in has a frequency of 6, so $4 + 6 = 10$.
 
 
 87.
@@ -1580,7 +1641,7 @@ Answer: 6
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. In the histogram, the bar for 51 to 53 in has a frequency of 2 and the bar for 53 to 55 in has a frequency of 4, so $2 + 4 = 6$.
 
 
 `});

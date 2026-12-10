@@ -21,7 +21,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiply by 1.6 kilometers per mile: $49 \cdot 1.6 = 78.4$ kilometers per hour.
 
 
 2.
@@ -31,7 +31,7 @@ Answer: 4700
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4700. $47 \cdot 100 = 4{,}700$ centimeters.
 
 
 3.
@@ -41,7 +41,7 @@ Answer: 192.1
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 192.1. Since 1 nautical mile $= 1.852$ km, 1 square nautical mile $= 1.852^2 = 3.429904$ square km. So $k = 56 \cdot 3.429904 \approx 192.07$, which rounds to 192.1. Multiplying by 1.852 only once (giving 103.7) is the common mistake.
 
 
 4.
@@ -55,7 +55,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. One second squared becomes one minute squared by multiplying by $60^2 = 3{,}600$: $5.2 \cdot 3{,}600 = 18{,}720$ meters per minute squared. Divide by 1,609 meters per mile: $\frac{18{,}720}{1{,}609} \approx 11.6$ miles per minute squared. Choice A multiplies by 60 only once.
 
 
 5.
@@ -65,7 +65,7 @@ Answer: 10.8
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10.8. Divide by 1,760 yards per mile: $\frac{19{,}008}{1{,}760} = 10.8$ miles per hour.
 
 
 6.
@@ -79,7 +79,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 1 square mile $= 1{,}760^2 = 3{,}097{,}600$ square yards, so $3.51 \cdot 3{,}097{,}600 = 10{,}872{,}576$ square yards. Choice B multiplies by 1,760 only once.
 
 
 7.
@@ -89,7 +89,7 @@ Answer: 0.56
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.56. The cube's volume is $2.00^3 = 8$ cubic centimeters. Density is mass divided by volume: $\frac{4.48}{8} = 0.56$ grams per cubic centimeter.
 
 
 8.
@@ -103,7 +103,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Seconds squared appear in the denominator, so multiply by $60^2 = 3{,}600$ to get meters per minute squared: $10.7 \cdot 3{,}600 = 38{,}520$. Then divide by 1,609 to change meters to miles: $\frac{38{,}520}{1{,}609} \approx 23.94$, which rounds to 23.9. Choice A multiplies by 60 only once.
 
 
 9.
@@ -113,7 +113,7 @@ Answer: 186
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 186. Each fathom is 6 feet, so $31 \cdot 6 = 186$ feet.
 
 
 10.
@@ -123,7 +123,7 @@ Answer: 8427
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8427. One cubic inch is $2.54^3 = 16.387064$ cubic centimeters, because each of the three dimensions is converted. So the volume is $514.23 \cdot 16.387064 \approx 8{,}426.72$, which rounds to 8,427 cubic centimeters.
 
 
 11.
@@ -137,7 +137,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Average acceleration is change in speed divided by time: $\frac{22}{8} = 2.75$ meters per second squared.
 
 
 12.
@@ -151,7 +151,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Density is mass divided by volume: $\frac{308}{28} = 11$ grams per cubic centimeter.
 
 
 13.
@@ -166,17 +166,17 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $F$ is linear with slope $\frac{9}{5}$, so each increase of 1 kelvin raises the temperature by $\frac{9}{5}$ degrees Fahrenheit. An increase of 9.40 kelvins gives $\frac{9}{5} \cdot 9.40 = 16.92$ degrees Fahrenheit. Choice B adds 32, which matters only for converting a temperature, not a change in temperature.
 
 
 14.
 
 The area of a rectangular region is increasing at a rate of 180 square centimeters per hour. What is this rate, in square meters per minute? (1 meter = 100 centimeters)
-Answer: 0.0003
+Answer: .0003
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is .0003. One square meter is $100^2 = 10{,}000$ square centimeters, and one hour is 60 minutes. So the rate is $\frac{180}{10{,}000 \cdot 60} = \frac{180}{600{,}000} = 0.0003$ square meters per minute.
 
 
 15.
@@ -186,7 +186,17 @@ Answer: 39
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 39.
+
+Convert the height to feet: 24 inches $= \frac{24}{12} = 2$ feet.
+
+The volume of topsoil is $3 \cdot 27 \cdot 2 = 162$ cubic feet.
+
+One cubic yard is $3^3 = 27$ cubic feet, so $162$ cubic feet $= \frac{162}{27} = 6$ cubic yards.
+
+The unit cost is $\frac{234}{6} = 39$ dollars per cubic yard.
+
+A common trap is dividing by 3 instead of 27 when converting cubic feet to cubic yards.
 
 
 16.
@@ -200,7 +210,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The growth rate is $\frac{39}{m}$ centimeters per month. In $k$ years there are $12k$ months, so the tree grows $\frac{39}{m} \cdot 12k = \frac{468k}{m}$ centimeters.
 
 
 17.
@@ -210,7 +220,7 @@ Answer: 1/17
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/17. Divide by 3 to change feet to yards: $\frac{3}{17} \div 3 = \frac{1}{17}$ yard per second.
 
 
 18.
@@ -224,7 +234,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. One square meter is $3.28^2 = 10.7584$ square feet, and one hour is 60 minutes. So the rate is $\frac{270}{10.7584 \cdot 60} \approx 0.418$, which is closest to 0.42 square meters per minute. Choice B divides by 3.28 only once.
 
 
 19.
@@ -238,7 +248,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Divide by 3 to change feet to yards: $\frac{3}{46} \div 3 = \frac{1}{46}$ yard per second.
 
 
 20.
@@ -252,7 +262,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. One cubic meter is $100^3 = 1{,}000{,}000$ cubic centimeters, so $0.29$ cubic meters $= 0.29 \cdot 1{,}000{,}000 = 290{,}000$ cubic centimeters. Then $\frac{290{,}000}{946.35} \approx 306.44$ quarts.
 
 
 21.
@@ -266,7 +276,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Seconds squared appear in the denominator, so multiply by $60^2 = 3{,}600$ to get meters per minute squared: $7.3 \cdot 3{,}600 = 26{,}280$. Then divide by 1,609 to change meters to miles: $\frac{26{,}280}{1{,}609} \approx 16.33$, which rounds to 16.3. Choice A multiplies by 60 only once.
 
 
 22.
@@ -276,7 +286,7 @@ Answer: 188.6
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 188.6. One cubic yard is $0.914^3 = 0.763551944$ cubic meters, because each of the three dimensions is converted. So the volume is $247 \cdot 0.763551944 \approx 188.6$ cubic meters.
 
 
 23.
@@ -290,7 +300,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each yard is 3 feet, so $68 \cdot 3 = 204$ feet per second.
 
 
 24.
@@ -304,7 +314,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each mile is 1.6 kilometers, so $1{,}950 \cdot 1.6 = 3{,}120$ kilometers.
 
 
 25.
@@ -318,7 +328,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. One square centimeter is $10^2 = 100$ square millimeters, so the same mass is spread over 100 times as much area: $\frac{0.812}{100} = 0.00812$ grams per square millimeter. Choice C divides by 10 instead of 100.
 
 
 26.
@@ -332,7 +342,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Change meters to feet: $1{,}490 \cdot 3.28 = 4{,}887.2$ feet per hour per second. Change hours to seconds by dividing by 3,600: $\frac{4{,}887.2}{3{,}600} \approx 1.36$ feet per second squared.
 
 
 27.
@@ -346,7 +356,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Divide by 100 to change centimeters to meters: $\frac{2{,}300}{100} = 23$ meters.
 
 
 28.
@@ -356,7 +366,7 @@ Answer: 5900
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5900. Each meter is 10 decimeters, so $590 \cdot 10 = 5{,}900$ decimeters.
 
 
 29.
@@ -366,7 +376,7 @@ Answer: 11250
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11250. Each leuga is 7,500 pedes, so $1.5 \cdot 7{,}500 = 11{,}250$ pedes.
 
 
 30.
@@ -376,7 +386,7 @@ Answer: 24000
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24000. Each kilogram is 1,000 grams, so $24 \cdot 1{,}000 = 24{,}000$ grams.
 
 
 31.
@@ -390,12 +400,12 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. One square mile is $1{,}760^2 = 3{,}097{,}600$ square yards. So the area is $\frac{12{,}669{,}184}{3{,}097{,}600} = 4.09$ square miles. Choice B divides by 1,760 only once.
 
 
 32.
 
-The area of a rectangular region is increasing at a rate of 40 square feet per hour. Which of the following is closest to this rate in square meters per minute?
+The area of a rectangular region is increasing at a rate of 40 square feet per hour. Which of the following is closest to this rate in square meters per minute? (Use 1 meter = 3.28 feet.)
 A. 0.06
 B. 0.20
 C. 2.19
@@ -404,7 +414,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Since 1 meter $= 3.28$ feet, one square meter is $3.28^2 = 10.7584$ square feet, and one hour is 60 minutes. The rate is $\frac{40}{10.7584 \cdot 60} \approx 0.062$, which is closest to 0.06 square meters per minute. Choice B divides by 3.28 only once.
 
 
 33.
@@ -414,7 +424,7 @@ Answer: 31152
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 31152. Each mile is 1,760 yards, so $17.7 \cdot 1{,}760 = 31{,}152$ yards per hour.
 
 
 34.
@@ -428,7 +438,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each mile is 1,760 yards, so $19.3 \cdot 1{,}760 = 33{,}968$ yards per hour.
 
 
 35.
@@ -442,7 +452,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. One square foot is $12^2 = 144$ square inches, so the area is $\frac{4{,}608}{144} = 32$ square feet. Choice C divides by 12 instead of 144.
 
 
 36.
@@ -452,7 +462,7 @@ Answer: 95000
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 95000. Each centimeter is 10 millimeters, so $9{,}500 \cdot 10 = 95{,}000$ millimeters.
 
 
 37.
@@ -462,7 +472,7 @@ Answer: 16000
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16000. Momentum is mass times speed. The speeds are $\frac{1{,}550}{60}$ m/s and $\frac{1{,}150}{60}$ m/s, so they differ by $\frac{1{,}550 - 1{,}150}{60} = \frac{400}{60} = \frac{20}{3}$ m/s. The mass is the same, so the momenta differ by $2{,}400 \cdot \frac{20}{3} = 16{,}000$ kg·m/s.
 
 
 38.
@@ -476,7 +486,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Divide by 1,760 to change yards to miles: $\frac{6{,}336}{1{,}760} = 3.6$ miles.
 
 
 39.
@@ -486,7 +496,7 @@ Answer: 12.08
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12.08. Divide by 12 to change inches to feet: $\frac{145.0}{12} \approx 12.08$ feet per second.
 
 
 40.
@@ -500,7 +510,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A minute has 60 seconds, so $41 \cdot 60 = 2{,}460$ feet per minute.
 
 
 41.
@@ -510,7 +520,7 @@ Answer: 17.7
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 17.7. Divide by 1,760 to change yards to miles: $\frac{31{,}152}{1{,}760} = 17.7$ miles per hour.
 
 
 42.
@@ -520,7 +530,7 @@ Answer: 18750
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18750. Each leuga is 7,500 pedes, so $2.5 \cdot 7{,}500 = 18{,}750$ pedes.
 
 
 43.
@@ -530,7 +540,7 @@ Answer: 18.9
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18.9. Divide by 1,760 to change yards to miles: $\frac{33{,}264}{1{,}760} = 18.9$ miles per hour.
 
 
 44.
@@ -544,7 +554,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. One cubic centimeter is $10^3 = 1{,}000$ cubic millimeters, so $\frac{2.23}{1{,}000} = 0.00223$ cubic centimeters. Choice C multiplies by 10 instead of dividing by 1,000.
 
 
 45.
@@ -558,7 +568,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. One square mile is $5{,}280^2 = 27{,}878{,}400$ square feet. So the area is $\frac{379{,}146{,}240}{27{,}878{,}400} = 13.6$ square miles. Choice D divides by 5,280 only once.
 
 
 46.
@@ -572,7 +582,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Distance is speed times time: $(2.998 \times 10^8)(0.1152) = 34{,}536{,}960$ meters. Divide by 1,000 to get kilometers: $34{,}536.96 \approx 34{,}537$ kilometers.
 
 
 `});

@@ -17,7 +17,7 @@ Answer: 40
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 40. Green : blue $= 5 : 2$, and $16 = 2\cdot 8$, so green $= 5\cdot 8 = 40$.
 
 
 2.
@@ -31,7 +31,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $\frac{189}{900} = 0.21 = 21\%$.
 
 
 3.
@@ -41,7 +41,7 @@ Answer: 1/8
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/8. From $\frac{2a}{b} = 6.5$, $\frac{a}{b} = 3.25$. Then $\frac{a}{bn} = \frac{a}{b}\cdot\frac{1}{n} = \frac{3.25}{n} = 26$, so $n = \frac{3.25}{26} = \frac{1}{8}$.
 
 
 4.
@@ -55,7 +55,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Covering the deck twice means covering $2d$ square feet, which takes $\frac{2d}{300} = \frac{d}{150}$ gallons. At \$29 per gallon, $c = 29\left(\frac{d}{150}\right)$. Choice D covers the deck only once.
 
 
 5.
@@ -73,17 +73,17 @@ Answer: 184
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 184. $p = \frac{690}{375}\cdot 100 = 1.84\cdot 100 = 184$.
 
 
 6.
 
 According to a set of standards, pure biodiesel fuel can contain a maximum of $0.001\%$ phosphorus by mass. If a sample of pure biodiesel fuel has a mass of 240 grams, what is the maximum mass, in grams, of phosphorus the sample can contain to meet these standards?
-Answer: 0.0024
+Answer: .0024
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is .0024. $0.001\% = \frac{0.001}{100} = 0.00001$, so the maximum mass is $0.00001\cdot 240 = 0.0024$ grams.
 
 
 7.
@@ -97,7 +97,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $10\%$ of 490 is $0.10\cdot 490 = 49$.
 
 
 8.
@@ -107,7 +107,7 @@ Answer: 729
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 729. Second webinar: $0.54\cdot 3{,}750 = 2{,}025$. All three: $0.36\cdot 2{,}025 = 729$.
 
 
 9.
@@ -121,7 +121,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After removing $60\%$, $40\%$ remains: $0.40x = 300$, so $x = 750$ objects originally. Removed: $750 - 300 = 450$. Choice D is the original number, not the number removed.
 
 
 10.
@@ -135,7 +135,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $x = \frac{24}{100}y$. Multiply both sides by $\frac{100}{24}$: $y = \frac{100}{24}x$.
 
 
 11.
@@ -149,7 +149,15 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Convert each percent to a multiplier.
+
+A is $6{,}600\%$ of C: $a = 66c$.
+
+C is $0.004\%$ of B: $c = 0.00004b$, so $b = \frac{c}{0.00004} = 25{,}000c$.
+
+Then $a + b = 66c + 25{,}000c = 25{,}066c$.
+
+The trap is converting the percents: $6{,}600\%$ is 66, not 6,600, and $0.004\%$ is $0.00004$, not $0.004$.
 
 
 12.
@@ -163,7 +171,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Length $= \frac{10}{4}\cdot$ width $= 2.5\cdot$ width. If the width increases by 7, the length must increase by $2.5\cdot 7 = 17.5$ units.
 
 
 13.
@@ -177,7 +185,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. For both rectangles, length $= 2\cdot$ width. If X's width is 16.5 times Y's width, then X's length $= 2(16.5w) = 16.5(2w)$, which is 16.5 times Y's length.
 
 
 14.
@@ -191,7 +199,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $3.10n = 62$, so $n = \frac{62}{3.1} = 20$.
 
 
 15.
@@ -201,7 +209,7 @@ Answer: 15
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. From $0.94h = 0.47j$, $h = 0.5j$. Since $j = 0.30k$, $h = 0.5(0.30k) = 0.15k$, which is $15\%$ of $k$.
 
 
 16.
@@ -211,7 +219,7 @@ Answer: 24
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24. $a = 28c$ and $c = 0.25b$, so $b = 4c$. Then $a - b = 28c - 4c = 24c$, so $w = 24$.
 
 
 17.
@@ -225,7 +233,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A $676\%$ increase adds $6.76k$ to the original $k$: $k + 6.76k = 7.76k$. Choice B is only the increase, not the new mass.
 
 
 18.
@@ -239,7 +247,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sides get longer only if the scale factor is greater than 1. Of the choices, only $\frac{44}{43}$ is greater than 1.
 
 
 19.
@@ -249,7 +257,7 @@ Answer: 650
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 650. $A = 4.81B$ and $A = 0.00074C$. So $0.00074C = 4.81B$, giving $C = \frac{4.81}{0.00074}B = 6{,}500B$. That is $650{,}000\%$ of $B$, so $p = 650{,}000$ and $\frac{p}{1{,}000} = 650$.
 
 
 20.
@@ -259,7 +267,7 @@ Answer: 60000
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 60000. $A = 4.98B$ and $A = 0.0083C$. So $0.0083C = 4.98B$, giving $C = \frac{4.98}{0.0083}B = 600B$. That is $60{,}000\%$ of $B$, so $p = 60{,}000$.
 
 
 21.
@@ -273,7 +281,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{p}{t} = \frac{2{,}340}{3{,}120} = 0.75$, so $p = 0.75\cdot 2{,}496 = 1{,}872$.
 
 
 22.
@@ -283,7 +291,13 @@ Answer: 217
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 217.
+
+The people asked about attended the first webinar but not the second. That is $100\% - 65\% = 35\%$ of 2,000: $0.35\cdot 2{,}000 = 700$ people.
+
+Of those 700, $31\%$ attended the third: $0.31\cdot 700 = 217$.
+
+The $44\%$ applies only to people who attended the second webinar, so it is not needed here.
 
 
 23.
@@ -297,7 +311,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A $31.25\%$ increase means June 15 count $= 1.3125x$, where $x$ is the May 1 count. So $1.3125x = 168$ and $x = \frac{168}{1.3125} = 128$.
 
 
 24.
@@ -307,7 +321,7 @@ Answer: 25
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 25. From $\frac{5a}{b} = 3.5$, $\frac{a}{b} = 0.7$. Then $\frac{a}{bn} = 0.7\cdot\frac{1}{n} = 17.5$, so $\frac{1}{n} = \frac{17.5}{0.7} = 25$.
 
 
 25.
@@ -321,7 +335,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Increasing $x$ by $600\%$ gives $x + 6x = 7x$. So $7x = 126$ and $x = 18$. Choice B comes from $6x = 126$, which ignores the original $x$.
 
 
 26.
@@ -335,7 +349,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $3.80n = 38$, so $n = \frac{38}{3.8} = 10$.
 
 
 27.
@@ -349,7 +363,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The large map covers $35\cdot 17 = 595$ miles across. The smaller side is $55\%$ shorter: $0.45\cdot 35 = 15.75$ inches. The same 595 miles now fit in 15.75 inches, so 1 inch represents $\frac{595}{15.75} \approx 37.78$ miles. Choice A is $0.45\cdot 17$, which shrinks the miles instead of the inches.
 
 
 28.
@@ -363,7 +377,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $146r$ objects is 146 times as many as $r$ objects, so their mass is 146 times $t$: $146t$.
 
 
 29.
@@ -377,7 +391,15 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Write each statement with multipliers: $a = 23.52(b + c)$ and $b = 0.84c$.
+
+Express $c$ in terms of $b$: $c = \frac{b}{0.84}$, so $b + c = b + \frac{b}{0.84} = \frac{1.84}{0.84}b$.
+
+Then $a = 23.52\cdot\frac{1.84}{0.84}b = 28\cdot 1.84b = 51.52b$, since $\frac{23.52}{0.84} = 28$.
+
+So $a$ is $51.52\cdot 100\% = 5{,}152\%$ of $b$.
+
+Choice C forgets to convert the multiplier 51.52 into a percent; choice B just adds the two percents, $2{,}352 + 84$.
 
 
 30.
@@ -391,7 +413,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In 2020 there are $1.53a$ advanced and $1.44b$ intermediate skaters. The total, $a + b = 35$, grew by $49\%$ to $35(1.49)$. So $1.53a + 1.44b = 35(1.49)$. Choice D swaps the two growth rates.
 
 
 31.
@@ -405,7 +427,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $0.33x = x - 0.67x$, so $x$ has been decreased by $0.67 = 67\%$. Choice D is the percent that remains, not the decrease.
 
 
 32.
@@ -415,7 +437,7 @@ Answer: 32
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 32. $\frac{k}{p} = \frac{4}{3}$, so when $p = 24$, $k = \frac{4}{3}\cdot 24 = 32$.
 
 
 33.
@@ -425,7 +447,7 @@ Answer: 63
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 63. From $0.35h = 0.49j$, $h = \frac{0.49}{0.35}j = 1.4j$. Since $j = 0.45k$, $h = 1.4(0.45k) = 0.63k$, which is $63\%$ of $k$.
 
 
 34.
@@ -439,7 +461,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $111\cdot 2 = 222$ trees.
 
 
 35.
@@ -449,7 +471,7 @@ Answer: 14100
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14100. Graduate $= 0.35U = 4{,}865$, so $U = \frac{4{,}865}{0.35} = 13{,}900$ undergraduates. Also $U = 69.5P$, so $P = \frac{13{,}900}{69.5} = 200$ postdoctoral students. Sum: $13{,}900 + 200 = 14{,}100$.
 
 
 36.
@@ -459,7 +481,7 @@ Answer: 32
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 32. $a = 37c$ and $c = 0.20b$, so $b = 5c$. Then $a - b = 37c - 5c = 32c$, so $w = 32$.
 
 
 37.
@@ -469,7 +491,7 @@ Answer: 34.1
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 34.1. Total composition: $\frac{139.2}{0.677} \approx 205.61$ kg. The rest is $100\% - 67.7\% = 32.3\%$: $0.323\cdot 205.61 \approx 66.41$ kg. Bone is $51.4\%$ of that: $0.514\cdot 66.41 \approx 34.1$ kg.
 
 
 38.
@@ -483,7 +505,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $0.20\cdot 550 = 110$.
 
 
 39.
@@ -497,17 +519,17 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The height is 8 times the base: $8\cdot 152 = 1{,}216$ cm.
 
 
 40.
 
 The expression $kx$ represents the result of decreasing a positive force, $x$, acting on an object by 0.42%. What is the value of $k$?
-Answer: 0.9958
+Answer: .9958
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is .9958. Decreasing by $0.42\%$ leaves $100\% - 0.42\% = 99.58\%$ of $x$, so $k = 0.9958$.
 
 
 41.
@@ -521,7 +543,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. An increase of $149\%$ adds $1.49x$ to the original $x$: $x + 1.49x = 2.49x$. Choice C is only the increase.
 
 
 42.
@@ -535,7 +557,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The original map covers $55\cdot 13 = 715$ miles across. The larger side is $90\%$ longer: $1.90\cdot 55 = 104.5$ inches. So 1 inch represents $\frac{715}{104.5} \approx 6.84$ miles. Choice C is $1.9\cdot 13$, which enlarges the miles instead of the inches.
 
 
 43.
@@ -549,7 +571,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $\frac{5}{x} = \frac{y}{8}$. Cross-multiply: $xy = 40$, so $x = \frac{40}{y}$.
 
 
 44.
@@ -563,7 +585,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $0.10n = 18$, so $n = \frac{18}{0.10} = 180$.
 
 
 45.
@@ -577,7 +599,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $650\%$ of 26 is $6.5\cdot 26 = 169$.
 
 
 46.
@@ -591,7 +613,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Distance $=$ speed $\cdot$ time $= 16\cdot 4 = 64$ meters.
 
 
 47.
@@ -605,7 +627,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $0.60\cdot 800 = 480$ feet.
 
 
 48.
@@ -619,7 +641,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A $178\%$ increase multiplies the value by $2.78$; a $21\%$ decrease multiplies it by $0.79$. Overall: $2.78\cdot 0.79 = 2.1962$, which is an increase of $2.1962 - 1 = 1.1962 = 119.62\%$. Choice C just subtracts the percents, $178 - 21 = 157$.
 
 
 49.
@@ -633,7 +655,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Weight on Jupiter: $2.528\cdot 130 = 328.64$ pounds. Then $x = \frac{138.58}{328.64}\cdot 100 \approx 42.17$.
 
 
 50.
@@ -643,7 +665,7 @@ Answer: 400
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 400. Let each species start with $n$. Prey increased by $2{,}300\%$: $n + 23n = 24n$. Predators increased by $380\%$: $n + 3.8n = 4.8n$. Since $\frac{24n}{4.8n} = 5$, the prey number is $500\%$ of the predator number, which is $400\%$ greater, so $p = 400$.
 
 
 51.
@@ -653,7 +675,7 @@ Answer: 62
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 62. $0.20\cdot 310 = 62$.
 
 
 52.
@@ -663,7 +685,7 @@ Answer: 3
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. $\frac{cx}{3y} = \frac{c}{3}\cdot\frac{x}{y} = \frac{c}{3}\cdot 87 = 87$, so $\frac{c}{3} = 1$ and $c = 3$.
 
 
 53.
@@ -677,7 +699,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Percent increase $= \frac{24 - 6}{6}\cdot 100\% = \frac{18}{6}\cdot 100\% = 300\%$.
 
 
 54.
@@ -691,7 +713,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each inch in the model stands for $\frac{17}{4}$ feet, so $x$ feet corresponds to $x \div \frac{17}{4} = \frac{4x}{17}$ inches. Choice D multiplies by the scale instead of dividing.
 
 
 55.
@@ -701,7 +723,7 @@ Answer: 110
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 110. $0.80n = 88$, so $n = \frac{88}{0.80} = 110$.
 
 
 56.
@@ -715,7 +737,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A $1\%$ increase gives $100\% + 1\% = 101\%$ of the 2015 population, so $k = 1.01$.
 
 
 57.
@@ -725,7 +747,7 @@ Answer: 76
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 76. Let each species start with $n$. Prey: $n + 14n = 15n$. Predators: $n + 2.6n = 3.6n$. The predators are less by $\frac{15n - 3.6n}{15n} = \frac{11.4}{15} = 0.76 = 76\%$, so $p = 76$.
 
 
 58.
@@ -739,7 +761,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $0.20\cdot 130 = 26$ dollars.
 
 
 59.
@@ -753,7 +775,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Green items are $25\%$ of the total: $0.25T = 40$, so $T = 160$. Blue items: $0.35\cdot 160 = 56$.
 
 
 60.
@@ -767,7 +789,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. "$120\%$ greater" means $f = g + 1.2g = 2.2g$. "$90\%$ less" means $h = f - 0.9f = 0.1f$. So $h = 0.1(2.2g) = 0.22g$.
 
 
 61.
@@ -777,7 +799,7 @@ Answer: 14500
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14500. Graduate $= 0.45U = 6{,}435$, so $U = \frac{6{,}435}{0.45} = 14{,}300$ undergraduates. Also $U = 71.5P$, so $P = \frac{14{,}300}{71.5} = 200$ postdoctoral students. Sum: $14{,}300 + 200 = 14{,}500$.
 
 
 62.
@@ -791,7 +813,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $3.50n = 35$, so $n = \frac{35}{3.5} = 10$.
 
 
 63.
@@ -801,7 +823,7 @@ Answer: 6
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. $\frac{6}{2} = \frac{36}{2k}$, so $3 = \frac{18}{k}$ and $k = 6$.
 
 
 64.
@@ -815,7 +837,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $100\%$ of 36 is all 36 residents.
 
 
 65.
@@ -825,7 +847,7 @@ Answer: 774
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 774. Each week Brian saves $\frac{2}{5}\cdot 215 = 86$ dollars. In 9 weeks: $86\cdot 9 = 774$ dollars.
 
 
 66.
@@ -839,7 +861,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $0.20\cdot 440 = 88$.
 
 
 67.
@@ -853,7 +875,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $p = \frac{141}{125}\cdot 100 = 1.128\cdot 100 = 112.8$. Choice D is the percent increase, not the percent of the 1980 value.
 
 
 68.
@@ -877,7 +899,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Weight on Jupiter: $2.528\cdot 170 = 429.76$ pounds. Then $x = \frac{186.32}{429.76}\cdot 100 \approx 43.35$.
 
 
 70.
@@ -891,7 +913,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $2\cdot 270 = 540$ millimeters.
 
 
 71.
@@ -901,7 +923,7 @@ Answer: 34
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 34. $0.04\cdot 850 = 34$.
 
 
 72.
@@ -915,17 +937,17 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $\frac{a}{184} = \frac{48}{23}$. Since $184 = 23\cdot 8$, $a = 48\cdot 8 = 384$.
 
 
 73.
 
 An ice cube is floating in water. The portion of the ice cube below the water’s surface has a volume of $12.28$ cubic centimeters and makes up $91.67\%$ of the total volume of the ice cube. What is the volume, in cubic centimeters, of the portion of the ice cube above the water’s surface?
-Answer: 1.116
+Answer: 1.116; 1.115
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.116 (or 1.115). Total volume: $\frac{12.28}{0.9167} \approx 13.396$ cubic centimeters. Above the surface: $13.396 - 12.28 \approx 1.1159$ cubic centimeters, entered as 1.116 (rounded) or 1.115 (cut off).
 
 
 74.
@@ -939,7 +961,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $12x$ inches is 12 times the distance, so at the same rate it takes 12 times the time: $12y$ seconds.
 
 
 75.
@@ -949,7 +971,7 @@ Answer: 4
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Pounds $= \frac{12}{3} = 4$.
 
 
 76.
@@ -965,7 +987,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the bar graph, category E has a frequency of 150, and $\frac{1}{3}\cdot 150 = 50$. Category D is the bar with frequency 50.
 
 
 77.
@@ -979,7 +1001,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Distance $= 16\cdot 3 = 48$ meters.
 
 
 78.
@@ -993,7 +1015,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Density $= \frac{2{,}320}{145} = 16$ deer per square mile.
 
 
 79.
@@ -1003,7 +1025,7 @@ Answer: 158
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 158. $0.20\cdot 790 = 158$.
 
 
 80.
@@ -1017,7 +1039,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Density $= \frac{2{,}128}{133} = 16$ muskrat per acre.
 
 
 81.
@@ -1031,7 +1053,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Density $= \frac{2{,}070}{115} = 18$ muskrat per acre.
 
 
 82.
@@ -1045,7 +1067,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each kilogram has 700 mg, so $x$ kilograms have $700x$ mg. This equals the total: $700x = 3{,}500$.
 
 
 83.
@@ -1059,7 +1081,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Distance $= 16\cdot 6 = 96$ meters.
 
 
 84.
@@ -1073,7 +1095,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $0.80\cdot 500 = 400$ feet.
 
 
 85.
@@ -1087,7 +1109,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $0.50\cdot 340 = 170$ seats.
 
 
 86.
@@ -1101,7 +1123,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $0.20\cdot 430 = 86$.
 
 
 87.
@@ -1111,7 +1133,7 @@ Answer: 588
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 588. $0.0009b = 0.1323$, so $b = \frac{0.1323}{0.0009} = 147$. Then $0.25c = 147$, so $c = \frac{147}{0.25} = 588$.
 
 
 88.
@@ -1125,7 +1147,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $\frac{72}{m} = \frac{2}{18}$. Cross-multiply: $2m = 72\cdot 18 = 1{,}296$, so $m = 648$.
 
 
 89.
@@ -1135,7 +1157,7 @@ Answer: 6
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. $\frac{65}{12} \approx 5.42$, so 5 packages give only $5 \cdot 12 = 60$ buns. You must round up to 6 packages ($6 \cdot 12 = 72 \ge 65$).
 
 
 90.
@@ -1149,7 +1171,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Speed = distance ÷ time $= \frac{16}{8} = 2$ centimeters per second.
 
 
 91.
@@ -1163,7 +1185,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $1\% = \frac{1}{100} = 0.01$, so 1% of $31x$ is $0.01(31x)$.
 
 
 92.
@@ -1187,7 +1209,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The total number of neutrinos is $9 + 13 + 8 + 2 + 3 + 5 = 40$. Those with energy of 90 TeV or less are in the first three rows: $9 + 13 + 8 = 30$. So the percentage is $\frac{30}{40} = 0.75 = 75\%$.
 
 
 93.
@@ -1197,7 +1219,7 @@ Answer: 12
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. Sedans are 30% of all vehicles, so the total is $\frac{18}{0.30} = 60$. Minivans are the rest: $100\% - 30\% - 50\% = 20\%$, and $0.20 \cdot 60 = 12$.
 
 
 94.
@@ -1207,7 +1229,7 @@ Answer: 58
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 58. $\frac{174{,}000}{300{,}000} = 0.58 = 58\%$.
 
 
 ## Math
@@ -1218,7 +1240,7 @@ Answer: 3
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. Rewrite $\frac{3x}{ny} = \frac{3}{n} \cdot \frac{x}{y} = \frac{3}{n} \cdot 6$. Setting this equal to 6 gives $\frac{3}{n} = 1$, so $n = 3$.
 
 
 2.
@@ -1232,7 +1254,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Propellant burned: $478{,}000 - 392{,}949 = 85{,}051$ kg in 17 seconds. Per second: $\frac{85{,}051}{17} = 5{,}003$ kg. Choice D is the total burned, not the amount per second.
 
 
 3.
@@ -1242,7 +1264,15 @@ Answer: 485
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 485.
+
+First find $q$. Since $q = 0.3(q + r)$, $q = 0.3q + 0.3r$, so $0.7q = 0.3r = 0.3 \cdot 1{,}358 = 407.4$. Then $q = \frac{407.4}{0.7} = 582$.
+
+Now find $m$. Since $m = 0.2(m + q + r)$, $0.8m = 0.2(q + r) = 0.2(582 + 1{,}358) = 0.2 \cdot 1{,}940 = 388$.
+
+So $m = \frac{388}{0.8} = 485$.
+
+Common trap: $m$ is 20% of a sum that includes $m$ itself, so $m \ne 0.2(q + r)$; you must move the $0.2m$ to the left side first.
 
 
 4.
@@ -1252,7 +1282,7 @@ Answer: 1.2
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.2. 24 seconds is $\frac{24}{4.0} = 6$ intervals of 4.0 seconds, so the distance is $6 \cdot 0.20 = 1.2$ meters.
 
 
 5.
@@ -1266,7 +1296,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A 179% increase multiplies the value by $1 + 1.79 = 2.79$. A 23% decrease multiplies it by $1 - 0.23 = 0.77$. Overall: $2.79 \cdot 0.77 = 2.1483$, which is a net increase of $2.1483 - 1 = 1.1483 = 114.83\%$. Choice C ($179 - 23 = 156$) wrongly subtracts the percentages.
 
 
 6.
@@ -1280,7 +1310,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The discounted cost is less than the regular cost by 25% of \$288: $0.25 \cdot 288 = 72$, so \$72. Choice C is the discounted cost itself.
 
 
 7.
@@ -1294,7 +1324,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $\frac{x}{y} = \frac{4}{7}$, so $y = \frac{7x}{4} = \frac{7 \cdot 11t}{4} = \frac{77}{4}t$.
 
 
 8.
@@ -1304,7 +1334,7 @@ Answer: 10/3
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10/3. Percent increase $= \frac{93 - 90}{90} \cdot 100 = \frac{3}{90} \cdot 100 = \frac{10}{3}$.
 
 
 9.
@@ -1318,7 +1348,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $0.05 \cdot 580 = 29$.
 
 
 10.
@@ -1328,7 +1358,7 @@ Answer: 27
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 27. 180% of 20 is $1.8 \cdot 20 = 36$ beetles. 75% of these were moved: $0.75 \cdot 36 = 27$.
 
 
 11.
@@ -1338,7 +1368,7 @@ Answer: 66
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 66. Distance = speed × time $= 22 \cdot 3 = 66$ meters.
 
 
 12.
@@ -1352,7 +1382,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $0.08 \cdot 450 = 36$.
 
 
 13.
@@ -1366,7 +1396,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The amount of salt in each solution is its percent (as a decimal) times its volume: $0.06x$ and $0.09y$. The mixture has volume $x + y$ and is 7% salt, so it contains $0.07(x + y)$. Setting salt in = salt out: $0.06x + 0.09y = 0.07(x + y)$. Choices A, C and D convert the percents to decimals incorrectly.
 
 
 14.
@@ -1380,7 +1410,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Painting the walls twice covers $2w$ square feet. Each gallon covers 280 square feet, so $P = \frac{2w}{280} = \frac{w}{140}$. Choice D paints the walls only once.
 
 
 15.
@@ -1390,7 +1420,7 @@ Answer: 72
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 72. Bottled water: $0.48 \cdot 36 = 17.28$ mg/L. This is 24% of the mineral water's concentration $M$: $0.24M = 17.28$, so $M = \frac{17.28}{0.24} = 72$.
 
 
 16.
@@ -1404,7 +1434,17 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+With an $n\%$ bulk discount, each sweater costs $41\left(1 - \frac{n}{100}\right) = 41 - 0.41n$ dollars. The coupon takes off \$4 more, so each sweater costs $37 - 0.41n$ dollars.
+
+For $n$ sweaters the total is $n(37 - 0.41n) = 741$.
+
+Test the choices. For $n = 30$: $37 - 0.41 \cdot 30 = 37 - 12.3 = 24.7$, and $30 \cdot 24.7 = 741$.
+
+The others do not work: $n = 18$ gives 533.16, $n = 20$ gives 576, and $n = 44$ gives 834.24.
+
+Common trap: the \$4 coupon is taken off after the percent discount, so do not apply the $n\%$ to \$37.
 
 
 17.
@@ -1414,7 +1454,7 @@ Answer: 62951
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 62951. Among the non-queen bees, drones are $100\% - 85\% = 15\%$. So the number of non-queen bees is $\frac{11{,}109}{0.15} = 74{,}060$, and the workers are $0.85 \cdot 74{,}060 = 62{,}951$.
 
 
 18.
@@ -1424,7 +1464,7 @@ Answer: 130
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 130. $\frac{26}{s} = \frac{4}{20}$, so $4s = 26 \cdot 20 = 520$ and $s = 130$ inches.
 
 
 19.
@@ -1438,7 +1478,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $a = 2.2b$ and $a = 0.7c$, so $0.7c = 2.2b$ and $c = \frac{2.2}{0.7}b \approx 3.14b$. Since $3.14b$ is about $314\%$ of $b$, $p \approx 314$. Choice A ($2.2 \cdot 0.7 = 1.54$) multiplies instead of dividing.
 
 
 20.
@@ -1448,7 +1488,7 @@ Answer: 174
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 174. Each week he saves $\frac{2}{5} \cdot 145 = 58$ dollars, so in 3 weeks he saves $3 \cdot 58 = 174$ dollars.
 
 
 21.
@@ -1462,7 +1502,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{76}{1{,}000} = 0.076 = 7.6\%$.
 
 
 22.
@@ -1476,7 +1516,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Since $p$ and $t$ are proportional, $\frac{t}{p}$ is constant: $\frac{t}{5{,}376} = \frac{8{,}960}{6{,}720}$. So $t = \frac{8{,}960 \cdot 5{,}376}{6{,}720} = 7{,}168$.
 
 
 23.
@@ -1490,7 +1530,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If Elijah earned $E$ in 2006, he earned $1.17E$ in 2007 and $1.03 \cdot 1.17E = 1.2051E$ in 2008. So $E = y \cdot 1.2051E$, giving $y = \frac{1}{1.2051} \approx 0.8298$. Choice D is the 2008-to-2006 ratio, the reciprocal of $y$.
 
 
 24.
@@ -1500,7 +1540,7 @@ Answer: 182
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 182. The length is twice the width: $2 \cdot 91 = 182$ centimeters.
 
 
 25.
@@ -1514,7 +1554,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Increasing $x$ by 600% gives $x + 6x = 7x$. So $7x = 168$ and $x = 24$. Choice B uses $6x = 168$, which forgets to keep the original $x$.
 
 
 26.
@@ -1524,7 +1564,7 @@ Answer: 301
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 301. $0.86 \cdot 350 = 301$ watts.
 
 
 27.
@@ -1538,7 +1578,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{72}{180} = 0.4 = 40\%$.
 
 
 28.
@@ -1552,7 +1592,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Let each chemical start with mass $m$. A 2,400% increase makes chemical A $m + 24m = 25m$. A 280% increase makes chemical B $m + 2.8m = 3.8m$. The ratio is $\frac{25m}{3.8m} \approx 6.58$. Choice D ($\frac{24}{2.8}$) forgets to add the original mass.
 
 
 29.
@@ -1562,7 +1602,7 @@ Answer: 192
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 192. $16 \cdot 12 = 192$ meters.
 
 
 30.
@@ -1576,7 +1616,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If Chloe earned $E$ in 2012, she earned $1.11E$ in 2013 and $1.06 \cdot 1.11E = 1.1766E$ in 2014. So $y = \frac{1}{1.1766} \approx 0.8499$. Choice D is the reciprocal of $y$.
 
 
 31.
@@ -1590,7 +1630,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $0.006a = 0.0036$, so $a = 0.6$. $4.5b = 108$, so $b = 24$. Then $\frac{b}{a} = \frac{24}{0.6} = 40 = 4{,}000\%$. Choice A forgets to convert 40 to a percent.
 
 
 32.
@@ -1600,7 +1640,7 @@ Answer: 150
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 150. $15 \cdot 10 = 150$ meters.
 
 
 33.
@@ -1614,7 +1654,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $0.007a = 0.0028$, so $a = 0.4$. $5.5b = 154$, so $b = 28$. Then $\frac{b}{a} = \frac{28}{0.4} = 70 = 7{,}000\%$. Choice A forgets to convert 70 to a percent.
 
 
 34.
@@ -1624,7 +1664,7 @@ Answer: 36
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36. $p = \frac{45}{125} \cdot 100 = 36$.
 
 
 35.
@@ -1638,7 +1678,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Area = population ÷ density. Town A: $\frac{20{,}640}{120} = 172$ square miles. Town B: $\frac{3{,}870}{90} = 43$ square miles. So $k = \frac{172}{43} = 4$.
 
 
 36.
@@ -1652,7 +1692,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Markers are $100\% - 30\% = 70\%$ of the supplies, so the total is $\frac{280}{0.70} = 400$. Colored pencils: $400 - 280 = 120$. Choice A takes 30% of 280 instead of 30% of the total.
 
 
 37.
@@ -1662,7 +1702,7 @@ Answer: 340
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 340. Object B has mass $1.2k$, so the difference is $1.2k - k = 0.2k = 68$. Then $k = \frac{68}{0.2} = 340$.
 
 
 38.
@@ -1676,7 +1716,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the loser got $v$ votes, the winner got $2v$, so $3v = 4{,}500$ and $v = 1{,}500$. The winner received $2 \cdot 1{,}500 = 3{,}000$ votes. Choice D is the loser's total.
 
 
 39.
@@ -1690,7 +1730,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $119y$ minutes is 119 times as long as $y$ minutes, so at the same rate the bicyclist rides 119 times as far: $119x$ feet.
 
 
 40.
@@ -1714,7 +1754,17 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct.
+
+To get the greatest possible number of days above 35.0°F, assume every day that could be above 35.0 was above it.
+
+In the 30.0 to 39.9 row, all 12 days could have been between 35.1 and 39.9. All 7 days in the 40.0 to 49.9 row and all 2 days in the 50.0 to 59.9 row are above 35.0.
+
+The greatest possible number is $12 + 7 + 2 = 21$ days.
+
+As a percent of the 31 days: $\frac{21}{31} \approx 0.677$, so $p \approx 68$.
+
+Choice B is the number of days (21), not the percent; choice C ($\frac{9}{31}$) counts only the days at 40.0 or above.
 
 
 41.
@@ -1728,7 +1778,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There are 20 adults for every child, so $x$ children means $20x$ adults.
 
 
 42.
@@ -1738,7 +1788,7 @@ Answer: 42
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 42. Object X: $38 \cdot 180 = 6{,}840$ grams. Object Y: $0.25Y = 180$, so $Y = 720$ grams. The sum is $6{,}840 + 720 = 7{,}560 = w \cdot 180$, so $w = \frac{7{,}560}{180} = 42$.
 
 
 43.
@@ -1748,7 +1798,7 @@ Answer: 284
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 284. Percent increase $= \frac{3.84t - t}{t} \cdot 100 = 2.84 \cdot 100 = 284$.
 
 
 44.
@@ -1758,7 +1808,7 @@ Answer: 180
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 180. $0.60 \cdot 300 = 180$.
 
 
 45.
@@ -1772,7 +1822,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Object X's speed is $\frac{9b}{c}$ cm per second. Object Y is $a$ times as fast, so its speed is $\frac{9ab}{c}$. In $6c$ seconds, Y travels $\frac{9ab}{c} \cdot 6c = 54ab$ centimeters.
 
 
 `});

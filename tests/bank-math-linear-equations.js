@@ -1353,11 +1353,11 @@ Explanation: Choice D is correct. Divide both sides by $N$: $\frac{P}{N} = 34 - 
 100.
 
 What value of $w$ is the solution to the equation $0.7w − 0.57 = 7(w − 0.001)$?
-Answer: −563/6300
+Answer: -.0893; -.0894
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is -563/6300. Expand: $0.7w - 0.57 = 7w - 0.007$. Subtract $7w$ and add 0.57: $-6.3w = 0.563$. So $w = -\frac{0.563}{6.3} = -\frac{563}{6{,}300}$.
+Explanation: The correct answer is -.0893 (or -.0894). Expand: $0.7w - 0.57 = 7w - 0.007$. Subtract $7w$ and add 0.57: $-6.3w = 0.563$. So $w = -\frac{0.563}{6.3} = -\frac{563}{6{,}300} \approx -0.08937$. The fraction is too long for the answer box, so enter the decimal cut off or rounded: -.0893 or -.0894.
 
 
 101.

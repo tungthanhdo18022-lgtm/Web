@@ -1365,7 +1365,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Set the two expressions for $y$ equal: $-12x + 16 = -20x + 24$, so $8x = 8$ and $x = 1$. Then $y = -12(1) + 16 = 4$, so the solution is $(1, 4)$.
 
 
 89.
@@ -1381,7 +1381,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Add the two equations: the $3x$ and $-3x$ cancel, so $2y = 5{,}000 + 13{,}000 = 18{,}000$.
 
 
 90.
@@ -1393,7 +1393,9 @@ Answer: −31
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -31. From the second equation, $y = \frac{19 - 3x}{7}$. Substitute into the first: $-0.8 \cdot \frac{19 - 3x}{7} = 0.5x + 2.7$.
+
+Multiply both sides by 7: $-15.2 + 2.4x = 3.5x + 18.9$, so $-1.1x = 34.1$ and $x = -31$. (Check: $y = \frac{19 + 93}{7} = 16$, and $-0.8(16) = -12.8 = 0.5(-31) + 2.7$.)
 
 
 91.
@@ -1409,7 +1411,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, one line is the horizontal line $y = -3$, and the other passes through $(0, -3)$ and $(3, -2)$, so its slope is $\frac{-2 - (-3)}{3 - 0} = \frac{1}{3}$ and its equation is $y = \frac{1}{3}x - 3$.
+
+The new equation $x - 3y = -9$ becomes $y = \frac{1}{3}x + 3$. It has the same slope, $\frac{1}{3}$, as $y = \frac{1}{3}x - 3$ but a different $y$-intercept, so those two lines are parallel and never meet. No point lies on all three lines, so the system has zero solutions.
 
 
 92.
@@ -1425,7 +1429,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute $y = 14$ into the first equation: $14 = 5x - 6$, so $5x = 20$ and $x = 4$. The solution is $(4, 14)$.
 
 
 93.
@@ -1441,7 +1445,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Set the expressions equal: $(x - 6)(x + 5) = 11x - 66 = 11(x - 6)$. Move everything to one side: $(x - 6)(x + 5) - 11(x - 6) = (x - 6)(x - 6) = 0$, so $x = 6$.
+
+Then $y = 11(6) - 66 = 0$, so the solution is $(6, 0)$.
 
 
 94.
@@ -1457,7 +1463,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the line and the curve cross at exactly one point, $(5, 4)$, so that is the solution.
 
 
 95.
@@ -1473,7 +1479,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Multiply the first equation by $1.5$: $12x + 48y = 57$, which is exactly the second equation. Both equations describe the same line, so the graphs intersect at infinitely many points.
 
 
 96.
@@ -1485,7 +1491,9 @@ Answer: 7/3
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7/3. From the first equation, $x = 59 - 24y$. Substitute into the second: $5(59 - 24y) + 3y = 22$, so $295 - 117y = 22$.
+
+Then $117y = 273$ and $y = \frac{273}{117} = \frac{7}{3}$. (Check: $x = 59 - 56 = 3$, and $5(3) + 3 \cdot \frac{7}{3} = 22$.)
 
 
 97.
@@ -1519,7 +1527,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Add the equations: $12x = 24$, so $x = 2$ and $y = 21 - 6 = 15$. The lines have different slopes ($-3$ and $9$), so there is exactly one solution, $(2, 15)$.
 
 
 99.
@@ -1535,7 +1543,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the horizontal line $y = 3$ crosses the other line at $(4, 3)$, so that is the solution.
 
 
 100.
@@ -1551,7 +1559,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the horizontal line $y = 2$ crosses the other line at $(3, 2)$, so that is the solution.
 
 
 101.
@@ -1563,7 +1571,9 @@ Answer: −6
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -6. Multiply the second equation by 2: $y = 6x + 4$. Set it equal to the first: $\frac{1}{2}x - 7 = 6x + 4$, so $-\frac{11}{2}x = 11$ and $x = -2$.
+
+Then $y = 6(-2) + 4 = -8$, so $y - x = -8 - (-2) = -6$.
 
 
 102.
@@ -1579,7 +1589,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute $y = 4$ into the second equation: $2ax - 32 = 48$, so $2ax = 80$ and $ax = 40$.
+
+Substitute $y = 4$ and $ax = 40$ into the first equation: $40 - 4b = 52$, so $-4b = 12$ and $b = -3$.
 
 
 103.
@@ -1595,7 +1607,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the line and the curve meet at exactly one point, $(-2, 3)$, so that is the solution.
 
 
 104.
@@ -1611,7 +1623,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the horizontal line $y = 2$ crosses the other line at $(4, 2)$, so that is the solution.
 
 
 ## Math
@@ -1628,7 +1640,15 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The point $(-5, y)$ is on the circle, so substitute $x = -5$ into $x^2 + y^2 = 36$: $25 + y^2 = 36$, so $y^2 = 11$ and $y = \pm\sqrt{11}$.
+
+Since $y < 0$, the point is $(-5, -\sqrt{11})$.
+
+The point is also on the line, so substitute it into $y = mx + \frac{b}{4}$: $-\sqrt{11} = -5m + \frac{b}{4}$.
+
+Solve for $b$: $\frac{b}{4} = 5m - \sqrt{11}$, so $b = 20m - 4\sqrt{11}$.
+
+Choice C has both signs reversed; choices A and B do not correctly undo the division of $b$ by 4.
 
 
 2.
@@ -1642,7 +1662,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Let $x$ be the grams of 0.3% solution and $y$ the grams of 0.15% solution. Then $x + y = 80$ and $0.003x + 0.0015y = 0.21$.
+
+Substitute $y = 80 - x$: $0.003x + 0.12 - 0.0015x = 0.21$, so $0.0015x = 0.09$ and $x = 60$.
 
 
 3.
@@ -1663,7 +1685,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the table, line $j$ has $y$-intercept $-10$ and slope $\frac{-4 - (-10)}{1 - 0} = 6$, so $y = 6x - 10$.
+
+Set it equal to $y = 4x$: $6x - 10 = 4x$, so $x = 5$ and $y = 4(5) = 20$. The lines intersect at $(5, 20)$.
 
 
 4.
@@ -1675,7 +1699,7 @@ Answer: 19
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 19. A system of two linear equations has infinitely many solutions only when both equations describe the same line, so $y = mx + b$ must be $y = 9x + 19$, and $b = 19$.
 
 
 5.
@@ -1687,7 +1711,7 @@ Answer: 20
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. Subtract the first equation from the second: $(x + y + y) - (x + y) = 185 - 165$, so $y = 20$.
 
 
 6.
@@ -1701,7 +1725,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Let $n$ be the gallons of indoor paint; then the customer bought $n + 2$ gallons of outdoor paint. The total cost is $40n + 70(n + 2) = 580$.
+
+So $110n + 140 = 580$, $110n = 440$ and $n = 4$. (Check: $40 \cdot 4 + 70 \cdot 6 = 160 + 420 = 580$.)
 
 
 7.
@@ -1717,7 +1743,11 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Let $a = 5x$ and $b = 7y$. The system becomes $4a + 9b = 152$ and $4a - 9b = -352$.
+
+Add the equations: $8a = -200$, so $a = -25$. Subtract them: $18b = 504$, so $b = 28$.
+
+Then $5x + 7y = a + b = -25 + 28 = 3$.
 
 
 8.
@@ -1733,7 +1763,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Add the two equations: the $5x$ and $-5x$ cancel, leaving $9y = 180 + 180 = 360$.
 
 
 9.
@@ -1747,7 +1777,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The volumes add up to the mixture's volume, so $x + y = 12$. The acid in each part adds up to the acid in the mixture: $0.40x + 0.60y = 0.50(12)$.
+
+Choice D attaches the percents to the wrong variables; choices A and B use $0.50(12)$ as the total volume.
 
 
 10.
@@ -1763,7 +1795,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $y = 4x$ into the second equation: $8x - 36x = -56$, so $-28x = -56$ and $x = 2$. Then $y = 8$, and $x + y = 10$.
 
 
 11.
@@ -1777,7 +1809,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Add the equations: $2y = 42$, so $y = 21$. Then $10x + 21 = 21$, so $x = 0$. The graphs intersect at $(0, 21)$.
 
 
 12.
@@ -1789,7 +1821,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Substitute $x = 5y$ into the first equation: $5y + y = 24$, so $6y = 24$ and $y = 4$.
 
 
 13.
@@ -1805,7 +1837,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From $y - x = 0$, $x = y = 18$, so the solution is $(18, 18)$.
 
 
 14.
@@ -1821,7 +1853,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the graphs meet at $(1, 5)$. Check: $\frac{5}{1} = 5$ and $5(1) = 5$, so $(1, 5)$ satisfies both equations.
 
 
 15.
@@ -1837,7 +1869,11 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Divide the first equation by 4: $x - 2 = 2(y - 6)$, so $x - 2y = -10$, or $x = 2y - 10$.
+
+Substitute into $3x - 7y = 0$: $3(2y - 10) - 7y = 0$, so $-y - 30 = 0$ and $y = -30$. Then $x = -60 - 10 = -70$.
+
+So $x - y = -70 - (-30) = -40$.
 
 
 16.
@@ -1853,7 +1889,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the absolute value graph has its vertex at $(-1, 2)$, so its left branch is $y = -x + 1$; the line passes through $(0, 6)$ with slope 1, so it is $y = x + 6$.
+
+Set them equal: $-x + 1 = x + 6$, so $x = -\frac{5}{2}$ and $y = -\frac{5}{2} + 6 = \frac{7}{2}$. The solution is $\left(-\frac{5}{2}, \frac{7}{2}\right)$.
 
 
 17.
@@ -1869,7 +1907,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Rewrite each equation as $x - 7y = \text{constant}$: the first is $x - 7y = -49$; dividing the second by 7 gives $x - 7y = 0$; dividing the third by 4 gives $x - 7y = 49$.
+
+The three lines are parallel and distinct, so no point lies on all of them: the system has zero solutions.
 
 
 18.
@@ -1889,7 +1929,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the table, line $j$ has $y$-intercept 6 and slope $\frac{10 - 6}{1 - 0} = 4$, so $y = 4x + 6$.
+
+Set it equal to $y = 6x$: $4x + 6 = 6x$, so $x = 3$ and $y = 6(3) = 18$. The lines intersect at $(3, 18)$.
 
 
 19.
@@ -1901,7 +1943,7 @@ Answer: 6
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. Both equations have the same left side, so $x^2 = 36$ and $x = \pm 6$. Since $x$ is positive, $x = 6$.
 
 
 20.
@@ -1917,7 +1959,13 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both left sides equal $c$, so set them equal: $50x + 49y = 49x - 50y$, which gives $x = -99y$, or $y = -\frac{x}{99}$.
+
+So the intersection point must satisfy $y = -\frac{x}{99}$. Also $c = 50x + 49y = 50x - \frac{49x}{99} = \frac{4{,}901x}{99}$, and $c > 0$ requires $x > 0$.
+
+Choice A: $x = 10 > 0$ and $y = -\frac{10}{99}$, so it fits, with $c = \frac{49{,}010}{99}$.
+
+Choice B has $y = 990 \ne -\frac{10}{99}$. Choice C has $y = \frac{c}{99}$, which has the wrong sign. Choice D has $y = 0$, which would force $x = 0$ and $c = 0$.
 
 
 21.
@@ -1949,7 +1997,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the absolute value graph has its vertex at $(-1, 5)$, so its left branch is $y = -x + 4$; the line passes through $(0, 7)$ with slope 1, so it is $y = x + 7$.
+
+Set them equal: $-x + 4 = x + 7$, so $x = -\frac{3}{2}$ and $y = -\frac{3}{2} + 7 = \frac{11}{2}$. The solution is $\left(-\frac{3}{2}, \frac{11}{2}\right)$.
 
 
 23.
@@ -1965,7 +2015,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Subtract the second equation from the first: $(2x + 12y) - (x + 8y) = 6 - 1$, so $x + 4y = 5$.
 
 
 24.
@@ -1981,7 +2031,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. For infinitely many solutions, the second equation must describe the same line. Subtracting $4x$ from both sides of $y = 4x + 36$ gives $y - 4x = 36$.
 
 
 25.
@@ -1991,7 +2041,7 @@ Answer: 7
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. Multiply the first equation by 9: $9x + 36y = 306$. Subtract the second equation: $56y = 306 - (-86) = 392$, so $y = 7$.
 
 
 26.
@@ -2005,7 +2055,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The total number of books is $h + p = 22$. Each hardcover costs \$4 and each paperback \$3, so the total cost is $4h + 3p = 74$. Choice A swaps the prices; choices C and D swap the totals.
 
 
 27.
@@ -2017,7 +2067,7 @@ Answer: 8
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. Substitute $y = 6$: $2x + 42 = 58$, so $2x = 16$ and $x = 8$.
 
 
 28.
@@ -2033,7 +2083,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the horizontal line $y = 2$ touches the parabola at only one point, its vertex $(-3, 2)$, so that is the solution.
 
 
 29.
@@ -2049,7 +2099,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the line crosses the parabola at $(6, 7)$, so that is a solution.
 
 
 30.
@@ -2065,7 +2115,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the horizontal line $y = 3$ touches the parabola at only one point, its vertex $(-5, 3)$, so that is the solution.
 
 
 31.
@@ -2081,7 +2131,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both lines have slope 5 but different $y$-intercepts (18 and $-18$), so they are parallel and never meet: the system has zero solutions.
 
 
 32.
@@ -2095,7 +2145,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Let $b$ be the bowls and $v$ the vases: $b + v = 14$ and $3b + 5v = 48$. Substitute $b = 14 - v$: $42 - 3v + 5v = 48$, so $2v = 6$ and $v = 3$.
 
 
 33.
@@ -2111,7 +2161,13 @@ Answer: A
 Domain: Algebra
 Skill: Quadratics
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Set the expressions for $y$ equal: $3x^2 + 28 = px + 25$, so $3x^2 - px + 3 = 0$.
+
+The graphs meet at exactly one point, so this quadratic has exactly one solution: its discriminant is 0. $(-p)^2 - 4(3)(3) = p^2 - 36 = 0$, so $p = 6$ (since $p > 0$).
+
+Then $3x^2 - 6x + 3 = 3(x - 1)^2 = 0$, so $x = 1$.
+
+Choice B is the value of $p$, not $x$; choice C is $y = 3(1)^2 + 28$.
 
 
 34.
@@ -2130,7 +2186,11 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A system of two linear equations has more than one solution only if both equations describe the same line.
+
+I: $\frac{12}{10} = \frac{42}{35} = 1.2$, but $\frac{11}{11} = 1$, so the lines are parallel and distinct: no solution.
+
+II: $35x + 10y = 11$ has slope $-\frac{35}{10}$, which differs from the given slope $-\frac{10}{35}$, so the lines meet at exactly one point. Neither works.
 
 
 35.
@@ -2144,19 +2204,25 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The miles add up: $c + h = 510$. Gallons used = miles ÷ miles per gallon, so $\frac{c}{29} + \frac{h}{35} = 17$.
+
+Choices A and B swap the totals; choices B and D multiply instead of dividing.
 
 
 36.
 
-$$\begin{gathered} 40(0.6r − 0.8s) = −4,320 \\[4pt] 70(0.8r + 0.6s) = 7,420 \end{gathered}$$
+$$\begin{gathered} 40(0.6r − 0.8s) = −4{,}320 \\[4pt] 70(0.8r + 0.6s) = 7{,}420 \end{gathered}$$
 
 The solution to the given system of equations is $(r, s)$. What is the value of $r + s$?
 Answer: 170
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 170. Divide the first equation by 40 and the second by 70: $0.6r - 0.8s = -108$ and $0.8r + 0.6s = 106$.
+
+Multiply the first by 3 and the second by 4: $1.8r - 2.4s = -324$ and $3.2r + 2.4s = 424$. Add: $5r = 100$, so $r = 20$.
+
+Then $0.8(20) + 0.6s = 106$, so $0.6s = 90$ and $s = 150$. So $r + s = 170$.
 
 
 37.
@@ -2172,7 +2238,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the horizontal line $y = 4$ crosses the other line at $(3, 4)$, so that is the solution.
 
 
 38.
@@ -2188,7 +2254,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Set the expressions equal: $7x + 3 = 7x^2 + 3$, so $7x^2 - 7x = 7x(x - 1) = 0$, giving $x = 0$ or $x = 1$. For $x = 0$, $y = 7(0) + 3 = 3$, so $(0, 3)$ is a solution.
 
 
 39.
@@ -2204,7 +2270,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $3y = 13$ into the first equation: $x + 13 = 24$, so $x = 11$.
 
 
 40.
@@ -2216,7 +2282,9 @@ Answer: 6
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. Rewrite the first equation: $8x - 6y = 9$. Rewrite the second: $8x - hy = -2$.
+
+The $x$-coefficients already match, so the lines are parallel when $h = 6$. Then $8x - 6y$ would equal both 9 and $-2$, which is impossible, so the system has no solution.
 
 
 41.
@@ -2232,7 +2300,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the second equation, $y = 4x$. Substitute: $x^2 + 16x^2 = 1{,}088$, so $17x^2 = 1{,}088$ and $x^2 = 64$.
+
+Since $x < 0$, $x = -8$, and $y = 4(-8) = -32$.
 
 
 42.
@@ -2246,7 +2316,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Let $b$ be the rooms with a balcony: then $76 - b$ rooms have none, and $100b + 80(76 - b) = 6{,}800$.
+
+So $20b + 6{,}080 = 6{,}800$, $20b = 720$ and $b = 36$.
 
 
 43.
@@ -2258,7 +2330,7 @@ Answer: 2
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. Subtract the second equation from the first: $3x - (-3x) = (8 + 9y) - (6 + 9y)$, so $6x = 2$.
 
 
 44.
@@ -2274,7 +2346,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $y = 4$: $a = 5x + 16$ and $b = 6x + 20$.
+
+Then $5b - 6a = (30x + 100) - (30x + 96) = 4$.
 
 
 45.
@@ -2286,7 +2360,9 @@ Answer: 4.8
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4.8. From the second equation, $y = 7 - 2x$. Substitute: $7x - 4(7 - 2x) = 5$, so $15x = 33$ and $x = \frac{11}{5}$.
+
+Then $y = 7 - \frac{22}{5} = \frac{13}{5}$, so $x + y = \frac{24}{5} = 4.8$.
 
 
 46.
@@ -2300,7 +2376,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $y = 9$: $9 = -2x + 7$, so $-2x = 2$ and $x = -1$. The point is $(-1, 9)$.
 
 
 47.
@@ -2316,7 +2392,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiply the first equation by 2: $6x + 10y = 68$. Subtract it from the second: $2x = 44 - 68 = -24$, so $x = -12$.
+
+Then $3(-12) + 5y = 34$, so $5y = 34 + 36 = 70$.
 
 
 48.
@@ -2332,7 +2410,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $w = 19$: the first fraction becomes 0, so $\frac{(p + 3)^2}{49} = 1$ and $(p + 3)^2 = 49$.
+
+So $p + 3 = \pm 7$, giving $p = 4$ or $p = -10$. Only 4 is a choice.
 
 
 49.
@@ -2348,7 +2428,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the line crosses the parabola at two points, one with $x$ between $-6$ and $-5$ (about $-5.6$) and one with $x$ between 1 and 2. Of the choices, only $-5.6$ is one of these $x$-values.
 
 
 50.
@@ -2360,7 +2440,7 @@ Answer: 22
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 22. Multiply the second equation by 3: $24x - 27y = -546$. Subtract it from the first: $34y = 202 - (-546) = 748$, so $y = 22$.
 
 
 51.
@@ -2374,7 +2454,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The original prices add up: $t + c = 40$. After a 45% discount, the towel costs $100\% - 45\% = 55\%$ of $t$; after a 25% discount, the chair costs 75% of $c$. So $0.55t + 0.75c = 28$.
+
+Choice A uses the discounts instead of the remaining percents.
 
 
 52.
@@ -2390,7 +2472,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Add the two equations: $(x + 3y) + (5x + y) = 18 + 3$, so $6x + 4y = 21$.
 
 
 53.
@@ -2408,7 +2490,11 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. I: $\frac{12}{8} = \frac{10.5}{7} = \frac{7.5}{5} = 1.5$, so equation I is the given equation multiplied by 1.5. It is the same line, giving infinitely many solutions.
+
+II: $12x - 10.5y = 7.5$ has slope $\frac{12}{10.5}$, which differs from the given slope $-\frac{8}{7}$, so the lines meet at exactly one point.
+
+Both systems have at least one solution.
 
 
 54.
@@ -2420,7 +2506,9 @@ Answer: 32
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 32. Multiply the second equation by 2: $4x - 2y = 48$. Add the first: $5x = 40$, so $x = 8$. Then $8 + 2y = -8$, so $y = -8$.
+
+So $x - 3y = 8 - 3(-8) = 32$.
 
 
 55.
@@ -2436,7 +2524,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Multiply the first equation by 10: $25x - 2y = 480$. Add the second equation: $26x = 468$, so $x = 18$.
+
+Then $18 + 2y = -12$, so $y = -15$, and $x + y = 18 + (-15) = 3$.
 
 
 56.
@@ -2452,7 +2542,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Set the expressions equal: $x + 6 = 7(x + 6)^2$. Then $(x + 6)\left(7(x + 6) - 1\right) = 0$.
+
+So $x + 6 = 0$, giving $x = -6$, or $x = -\frac{41}{7}$. Only $-6$ is a choice.
 
 
 57.
@@ -2468,7 +2560,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the first equation, $y = -x^2$. From the second, $y = 16x + 64$.
+
+Set them equal: $-x^2 = 16x + 64$, so $x^2 + 16x + 64 = (x + 8)^2 = 0$ and $x = -8$.
 
 
 58.
@@ -2478,7 +2572,11 @@ Answer: 9/100
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9/100. Let $x$ be the grams of 0.30% solution and $y$ the grams of 0.25% solution: $x + y = 90$ and $0.003x + 0.0025y = 0.24$.
+
+Substitute $y = 90 - x$: $0.003x + 0.225 - 0.0025x = 0.24$, so $0.0005x = 0.015$ and $x = 30$.
+
+The sodium chloride in that solution is $0.003 \cdot 30 = 0.09 = \frac{9}{100}$ grams.
 
 
 59.
@@ -2494,7 +2592,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Add the two equations: the $11y$ terms cancel, leaving $x - \frac{1}{2}x = 5 + 1$, so $\frac{1}{2}x = 6$.
 
 
 60.
@@ -2506,7 +2604,9 @@ Answer: 5
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. Rewrite the first equation: $16x - 10y = 8$. Rewrite the second and multiply by 2: $16x - 2ty = -1$.
+
+The $x$-coefficients match, so the lines are parallel when $2t = 10$, or $t = 5$. Then $16x - 10y$ would equal both 8 and $-1$, so there is no solution.
 
 
 61.
@@ -2520,7 +2620,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The number of units adds up: $r + c = 175$. The square footage adds up: $1{,}200r + 2{,}400c = 300{,}000$.
+
+Choices A and B swap the totals; choices B and D subtract instead of adding.
 
 
 62.
@@ -2532,7 +2634,9 @@ Answer: 15
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. Rewrite the first equation: $6x - 30y = 3$. Rewrite the second and multiply by 2: $6x - 2ty = -\frac{2}{7}$.
+
+The $x$-coefficients match, so the lines are parallel when $2t = 30$, or $t = 15$. Then $6x - 30y$ would equal both 3 and $-\frac{2}{7}$, so there is no solution.
 
 
 63.
@@ -2548,7 +2652,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Add the two equations: $14x - 20y = -11 + (-5) = -16$.
+
+Multiply by $-1$: $-14x + 20y = 16$.
 
 
 64.
@@ -2560,7 +2666,9 @@ Answer: 7
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. Rewrite the first equation: $10x - 14y = 6$. Rewrite the second and multiply by 2: $10x - 2ty = -28$.
+
+The $x$-coefficients match, so the lines are parallel when $2t = 14$, or $t = 7$. Then $10x - 14y$ would equal both 6 and $-28$, so there is no solution.
 
 
 65.
@@ -2572,7 +2680,9 @@ Answer: 2.8
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2.8. Rewrite the first equation: $(4 - 10t)x + 12y = 2$. Rewrite the second and multiply by 12: $-24x + 12y = 168$.
+
+The $y$-coefficients match, so the lines are parallel when $4 - 10t = -24$, so $10t = 28$ and $t = 2.8$. Then $-24x + 12y$ would equal both 2 and 168, so there is no solution.
 
 
 66.
@@ -2593,7 +2703,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the table, line $j$ has $y$-intercept $-4$ and slope $\frac{2 - (-4)}{1 - 0} = 6$, so $y = 6x - 4$.
+
+Set it equal to $y = 5x$: $6x - 4 = 5x$, so $x = 4$ and $y = 5(4) = 20$. The lines intersect at $(4, 20)$.
 
 
 67.
@@ -2605,7 +2717,7 @@ Answer: 27
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 27. Subtract the first equation from the second: $(6x - y) - (x + 6y) = 25 - (-2)$, so $5x - 7y = 27$.
 
 
 `});

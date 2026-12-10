@@ -13,11 +13,11 @@ description: Question bank — Real Tests: 28 Probability questions from Drive I
 1.
 
 A certain book has 250 pages, and 21 of these pages have an illustration. If one of the book’s pages is selected at random, what is the probability of selecting a page with an illustration? (Express your answer as a decimal or fraction, not as a percent.)
-Answer: 21/250
+Answer: .084; 21/250
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is .084 (or 21/250). Probability = pages with an illustration ÷ total pages $= \frac{21}{250} = 0.084$.
 
 
 2.
@@ -37,7 +37,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There are 10 igneous rocks out of 70 rocks, so the probability is $\frac{10}{70}$.
 
 
 3.
@@ -57,7 +57,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. There are 106 members who are at least 45 years old out of 135 members in total, so the probability is $\frac{106}{135}$.
 
 
 4.
@@ -80,7 +80,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 20 of the 80 students chose mathematics, so the probability is $\frac{20}{80} = \frac{1}{4}$.
 
 
 5.
@@ -94,7 +94,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Only 1 of the 12 equally likely faces shows a 2, so the probability is $\frac{1}{12}$.
 
 
 6.
@@ -108,7 +108,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The probabilities of the three rooms add to 1, so the probability of room C is $1 - 0.44 - 0.32 = 0.24$. The number of visitors in room C is $0.24 \cdot 250 = 60$.
 
 
 7.
@@ -124,7 +124,7 @@ Answer: 0.7
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.7. Given a red maple, look only at the 50 red maples. Of these, 35 are from site A, so the probability is $\frac{35}{50} = 0.7$.
 
 
 8.
@@ -145,7 +145,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At least 10 years old means the 10–19 and 20+ columns: $40 + 40 = 80$ participants.
+
+Of these, group A has $18 + 7 = 25$. The probability is $\frac{25}{80} = \frac{5}{16}$.
 
 
 9.
@@ -166,7 +168,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. There are $20 + 30 = 50$ vanilla orders, and 20 of them have sprinkles. The probability is $\frac{20}{50} = 0.40$.
 
 
 10.
@@ -183,7 +185,7 @@ Answer: 1/2
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. Given a Flames T-shirt, look only at the 48 Flames shirts. Of these, 24 are medium, so the probability is $\frac{24}{48} = \frac{1}{2}$.
 
 
 11.
@@ -203,7 +205,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There are 52 even integers in total, and 12 of them are in list A, so the fraction is $\frac{12}{52}$.
 
 
 12.
@@ -222,7 +224,11 @@ Answer: 64/67
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 64/67. Not a motor neuron means sensory or interneuron: $(13 + 7 + 3) + (10 + 34 + 0) = 23 + 44 = 67$ neurons.
+
+Of these, a diameter of at most 30 micrometers means the "less than 20" and "20 to 30" columns: $13 + 7 + 10 + 34 = 64$.
+
+The probability is $\frac{64}{67}$.
 
 
 13.
@@ -236,7 +242,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 53 of the 59 participants had more than 120 minutes of REM sleep, so the probability is $\frac{53}{59}$.
 
 
 14.
@@ -250,7 +256,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Perennials that do not grow best in direct sunlight: $160 - 120 = 40$. Selecting from all 280 species, the probability is $\frac{40}{280}$. Choice B is the probability given that the plant is a perennial.
 
 
 15.
@@ -271,7 +277,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. People at least 18 years old make up $23\% + 22\% + 21\% = 66\%$ of the city.
+
+Given that group, the probability of being over 65 is $\frac{21}{66} \approx 0.318$, which is closest to 0.32. Choice A ignores the condition.
 
 
 16.
@@ -281,7 +289,7 @@ Answer: 1/10
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/10. There are 5 blank tiles out of 50, so the probability is $\frac{5}{50} = \frac{1}{10}$ (or 0.1).
 
 
 17.
@@ -295,7 +303,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The probability of theater C is $1 - 0.48 - 0.24 = 0.28$, so the number of customers in theater C is $0.28 \cdot 350 = 98$.
 
 
 18.
@@ -313,7 +321,7 @@ Answer: 1/4
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/4. Given regular length, look only at the 60 regular pants. Of these, 15 are brown, so the probability is $\frac{15}{60} = \frac{1}{4}$ (or 0.25).
 
 
 19.
@@ -333,7 +341,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. There are 3 animals of species Y out of 185, so the probability is $\frac{3}{185}$.
 
 
 20.
@@ -352,7 +360,7 @@ Answer: 0.18
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.18. 9 of the 50 people chose vegetarian, so the probability is $\frac{9}{50} = 0.18$.
 
 
 21.
@@ -366,7 +374,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 4 of the 7 shirts are green, so the probability is $\frac{4}{7}$.
 
 
 22.
@@ -390,7 +398,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. There are 14 bracelets out of 70 prizes, so the probability is $\frac{14}{70} = 0.20$.
 
 
 23.
@@ -412,17 +420,17 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 7 of the 50 people chose vegetarian, so the probability is $\frac{7}{50}$.
 
 
 24.
 
 A bag contains only yellow marbles and red marbles. The probability of selecting a yellow marble from the bag at random is $\frac{5}{19}$. What is the probability of selecting a red marble from the bag at random?
-Answer: 0.737
+Answer: 14/19; .7368; .7369; 0.737
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14/19 (or .7368, .7369 or 0.737). Every marble is yellow or red, so the two probabilities add to 1: $1 - \frac{5}{19} = \frac{14}{19} \approx 0.737$.
 
 
 25.
@@ -440,7 +448,7 @@ Answer: 4/31
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4/31. There are 4 wood-finish blocks in set A out of 31 blocks in total, so the probability is $\frac{4}{31}$.
 
 
 26.
@@ -462,7 +470,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sandwiches that are not ham are the $a$ turkey and $c$ veggie sandwiches, so the probability is $\frac{a + c}{156}$.
 
 
 27.
@@ -472,7 +480,7 @@ Answer: 120
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 120. The probability of room C is $1 - 0.42 - 0.18 = 0.40$, so the number of visitors in room C is $0.40 \cdot 300 = 120$.
 
 
 28.
@@ -485,11 +493,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 For students at a school, the table summarizes the distribution of grade level and location during their lunch break on a certain day.
 A student from this school is selected at random. Based on the table, what is the probability of selecting a student that stayed on campus during their lunch break, given that the student is in grade 10 or 11? (Express your answer as a decimal or fraction, not as a percent.)
-Answer: 441/677
+Answer: .6514
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is .6514. Students in grade 10 or 11: $352 + 325 = 677$.
+
+Of these, the number on campus is $285 + 156 = 441$. The probability is $\frac{441}{677} \approx 0.65140$. The fraction is too long for the answer box, so enter .6514.
 
 
 `});

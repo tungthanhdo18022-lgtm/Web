@@ -21,7 +21,15 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. When two lines intersect, vertical angles are equal and adjacent angles add to $180^{\circ}$.
+
+So the four angles are two angles of $(9x - 110)^{\circ}$ and two angles of $180 - (9x - 110) = (290 - 9x)^{\circ}$.
+
+The possible sums of two angles are: $2(9x - 110) = (18x - 220)^{\circ}$, $2(290 - 9x) = (-18x + 580)^{\circ}$, and $(9x - 110) + (290 - 9x) = 180^{\circ}$.
+
+These are choices C, B and D. Choice A, $(-18x + 220)^{\circ}$, is none of them.
+
+Choice A is the negative of choice C, a sign error.
 
 
 2.
@@ -31,7 +39,7 @@ Answer: 93/95
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 93/95. The interior angles of a 95-sided polygon add up to $(95 - 2) \cdot 180 = 93 \cdot 180$ degrees. All 95 angles are equal, so each is $\frac{93 \cdot 180}{95} = 180 \cdot \frac{93}{95}$ degrees, and $p = \frac{93}{95}$.
 
 
 3.
@@ -49,7 +57,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the $135^{\circ}$ angle and $s^{\circ}$ are vertical angles at the intersection of lines $k$ and $n$, so $s = 135$.
+
+The other three angles are supplementary to $135^{\circ}$: $t$ forms a straight angle with the $135^{\circ}$ angle along line $n$, $q$ corresponds to the angle above $n$ and left of $k$ (also next to the $135^{\circ}$ angle), and $r$ is vertical to $q$. So $q = r = t = 180 - 135 = 45$.
 
 
 4.
@@ -63,7 +73,7 @@ Answer: 138
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 138. In the figure, the $138^{\circ}$ angle and $x^{\circ}$ are in the same position (above the line and to the left of line $n$) at the two parallel lines, so they are corresponding angles and $x = 138$.
 
 
 5.
@@ -73,7 +83,9 @@ Answer: 1520
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1520. Each obtuse angle is supplementary to each acute angle, so each obtuse angle measures $180 - (9x - 490) = (670 - 9x)^{\circ}$.
+
+The sum is $(9x - 490) + 3(670 - 9x) = 9x - 490 + 2{,}010 - 27x = -18x + 1{,}520$, so $w = 1{,}520$.
 
 
 6.
@@ -91,7 +103,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, $x^{\circ}$ and $165^{\circ}$ lie on the same side of line $q$ and together form a straight angle, so $x + 165 = 180$.
 
 
 7.
@@ -105,7 +117,21 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A transversal of two parallel lines makes only two angle sizes: angles equal to $(7x - 250)^{\circ}$, and angles supplementary to it, $180 - (7x - 250) = (430 - 7x)^{\circ}$. There are four of each.
+
+Let $a = 7x - 250$. A sum of four angles uses $n$ angles of size $a$ and $4 - n$ of size $180 - a$:
+
+$n = 0$: $4(180 - a) = 720 - 4a = -28x + 1{,}720$ (choice C).
+
+$n = 1$: $a + 3(180 - a) = 540 - 2a = -14x + 1{,}040$.
+
+$n = 2$: $2a + 2(180 - a) = 360$ (choice D).
+
+$n = 3$: $3a + (180 - a) = 180 + 2a = 14x - 320$ (choice B).
+
+$n = 4$: $4a = 28x - 1{,}000$.
+
+Choice A, $-14x + 1{,}540$, is not on this list ($n = 1$ gives $-14x + 1{,}040$), so it could not be $k$.
 
 
 8.
@@ -123,7 +149,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the $61^{\circ}$ angle at line $q$ is acute, and $y^{\circ}$ at line $r$ is the obtuse angle supplementary to it, so $y = 180 - 61 = 119$.
+
+Then $2x + 9 = 119$, so $2x = 110$ and $x = 55$.
 
 
 9.
@@ -137,7 +165,11 @@ Answer: 131
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 131. In the figure, $x$ is the acute angle at line $r$ and $y$ is the obtuse angle at line $s$. Because $r$ is parallel to $s$, the acute angles formed by $t$ are all equal and each obtuse angle is supplementary to them, so $x + y = 180$.
+
+Substitute: $(2w + 22) + (6w + 27) = 180$, so $8w + 49 = 180$ and $8w = 131$.
+
+So $a = 131$.
 
 
 10.
@@ -147,7 +179,7 @@ Answer: 85/87
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 85/87. The interior angles of an 87-sided polygon add up to $(87 - 2) \cdot 180 = 85 \cdot 180$ degrees. All 87 angles are equal, so each is $\frac{85 \cdot 180}{87} = 180 \cdot \frac{85}{87}$ degrees, and $p = \frac{85}{87}$.
 
 
 11.
@@ -165,7 +197,11 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, $x^{\circ}$ is above line $\ell$ to the right of $t$, and $y^{\circ}$ is above line $k$ to the left of $t$. The angle above $k$ to the right of $t$ corresponds to $x^{\circ}$, and it forms a straight angle with $y^{\circ}$, so $x + y = 180$.
+
+Then $y = 180 - x$. If $x > 154$, then $y < 180 - 154 = 26$.
+
+Choices C and D are wrong because $x + y$ always equals 180.
 
 
 12.
@@ -179,7 +215,7 @@ Answer: 61
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 61. In the figure, $r^{\circ}$ and $s^{\circ}$ are opposite each other where the lines cross, so they are vertical angles and $s = r = 61$.
 
 
 13.
@@ -197,7 +233,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, $w^{\circ}$ and $z^{\circ}$ are opposite each other where the lines cross, so they are vertical angles and $z = w = 142$.
 
 
 14.
@@ -211,7 +247,7 @@ Answer: 80
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 80. Because $TU$ is parallel to $VW$, angles $U$ and $V$ are same-side interior angles, so $p + 27 = 180$ and $p = 153$. Angle $STU$ and angle $W$ are corresponding angles, so $r = 73$. Then $p - r = 153 - 73 = 80$.
 
 
 15.
@@ -221,7 +257,7 @@ Answer: 103
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 103. The angles of triangle $RST$ add to 180: $50 + x + (4x - 5) = 180$, so $5x = 135$ and $x = 27$. Angle $T$ is $4(27) - 5 = 103^\circ$. Since $LK$ is parallel to $RT$, angle $SKL$ corresponds to angle $STR$, so it also measures $103^\circ$.
 
 
 16.
@@ -231,7 +267,7 @@ Answer: 153
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 153. In right triangle $XYZ$, angle $X = 180 - 90 - 63 = 27^\circ$. Since $PQ$ is parallel to $XY$, angle $ZPQ$ corresponds to angle $ZXY$, so angle $ZPQ = 27^\circ$. Angles $XPQ$ and $ZPQ$ form a straight line at $P$, so angle $XPQ = 180 - 27 = 153^\circ$.
 
 
 17.
@@ -245,7 +281,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Similar figures have equal corresponding angles; scaling the sides by 2 does not change the angles. So angle $P' = $ angle $P = 60^\circ$.
 
 
 18.
@@ -263,7 +299,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, $w$ (above line $k$, right of line $r$) and $y$ (above line $k$, right of line $s$) are corresponding angles. If $y = w = 160$, the corresponding angles are equal, which proves $r$ and $s$ are parallel. Choice A is always true because $w$ and $x$ form a straight line ($160 + 20 = 180$); choice D is always true for the same reason; choice C gives $y = 20 \ne w$, so the lines would not be parallel.
 
 
 19.
@@ -281,7 +317,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The angle $x^\circ$ (above $\ell$, right of the transversal) is vertical to the angle below $\ell$ on the left, which corresponds to the $111^\circ$ angle at line $m$. So $x = 111$.
 
 
 20.
@@ -299,7 +335,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, $w$ (above $j$, right of $\ell$) and the $54^\circ$ angle (above $k$, right of $\ell$) are corresponding angles. If $w = 54$, the corresponding angles are equal, so $j$ and $k$ are parallel. Choices C and D are always true no matter what ($y$ is vertical to the $54^\circ$ angle and $z$ forms a straight line with it), so they prove nothing. Choice B gives $x = w = 126$, which would make the corresponding angles unequal.
 
 
 21.
@@ -317,7 +353,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The $134^\circ$ angle (below $h$, right of $\ell$) and $x^\circ$ (below $g$, right of $\ell$) are corresponding angles, and $g$ is parallel to $h$, so $x = 134$.
 
 
 22.
@@ -331,7 +367,7 @@ Answer: 44
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 44. The angle $x^\circ$ (above $r$, right of $t$) and the $44^\circ$ angle (above $s$, right of $t$) are corresponding angles, so $x = 44$.
 
 
 23.
@@ -349,7 +385,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Vertical angles are equal, so angle 2 measures $72^\circ$.
 
 
 24.
@@ -363,7 +399,7 @@ Answer: 80
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 80. Because $TU$ is parallel to $VW$, angles $U$ and $V$ are same-side interior angles, so $p + 26 = 180$ and $p = 154$. Angle $STU$ and angle $W$ are corresponding angles, so $r = 74$. Then $p - r = 154 - 74 = 80$.
 
 
 25.
@@ -391,7 +427,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The angle $a^\circ$ (above $s$, right of $t$) corresponds to the $77^\circ$ angle above $r$, right of $t$, so $a = 77$. (It is also vertical to the $77^\circ$ angle below $s$.)
 
 
 27.
@@ -409,7 +445,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The angle $x^\circ$ (above $s$, left of $t$) corresponds to the $107^\circ$ angle above $r$, left of $t$, so $x = 107$.
 
 
 28.
@@ -427,7 +463,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, $x$ is above $t$ and left of $n$, and $y$ is above $t$ and right of $s$. The angle above $t$ and left of $s$ corresponds to $x$, and it forms a straight line with $y$, so $x + y = 180$.
+
+Substitute: $(6z - 87) + (3z + 15) = 180$, so $9z - 72 = 180$, $9z = 252$ and $z = 28$.
 
 
 29.
@@ -441,7 +479,9 @@ Answer: 121
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 121. The angle above $t$ and right of $s$ corresponds to $a$, and it forms a straight line with $b$, so $a + b = 180$: $(4k + 57) + (\frac{k}{4} + 55) = 180$, so $\frac{17k}{4} = 68$ and $k = 16$.
+
+Then $a = 4(16) + 57 = 121$ and $b = 59$. Angle $c$ forms a straight line with $b$, so $c = 180 - 59 = 121$.
 
 
 30.
@@ -459,7 +499,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The angle $x^\circ$ (above $p$, left of $t$) and the $72^\circ$ angle (below $p$, right of $t$) are vertical angles, so $x = 72$.
 
 
 31.
@@ -477,7 +517,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The angle $x^\circ$ (above $t$, right of $r$) corresponds to the $54^\circ$ angle above $t$, right of $s$, so $x = 54$.
 
 
 32.
@@ -491,7 +531,7 @@ Answer: 74
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 74. The angle $x^\circ$ and the $106^\circ$ angle form a straight line along $j$, so $x = 180 - 106 = 74$.
 
 
 33.
@@ -505,7 +545,7 @@ Answer: 52
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 52. Angles $r$ and $s$ are vertical angles, so they are equal: $s = 52$.
 
 
 34.
@@ -523,7 +563,13 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At $B$, the $y^\circ$ angle forms a straight line with angle $ABC$, so angle $ABC = 180 - 119 = 61^\circ$. At $D$, the $z^\circ$ angle forms a straight line with angle $ADC$, so angle $ADC = 180 - 113 = 67^\circ$.
+
+Since $AB$ is parallel to $CD$, alternate interior angles give angle $BCD = $ angle $ABC = 61^\circ$.
+
+In triangle $CED$, angle $CED = 180 - 61 - 67 = 52^\circ$. Angle $x$ forms a straight line with angle $CED$ (because $B$, $E$, $C$ are on one line), so $x = 180 - 52 = 128$.
+
+Choice A is angle $CED$, not $x$.
 
 
 35.
@@ -537,7 +583,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Corresponding angles of similar figures are equal; the scale factor 3 changes the side lengths only. So angle $J = $ angle $C = 42^\circ$.
 
 
 36.
@@ -547,7 +593,7 @@ Answer: 106
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 106. The angles of triangle $RST$ add to 180: $37 + x + (3x - 5) = 180$, so $4x = 148$ and $x = 37$. Angle $T$ is $3(37) - 5 = 106^\circ$. Since $LK$ is parallel to $RT$, angle $SKL$ corresponds to angle $STR$, so it measures $106^\circ$.
 
 
 37.
@@ -561,7 +607,9 @@ Answer: 126
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 126. The angle $r$ (above $a$, left of $c$) corresponds to the angle above $b$, left of $c$, which forms a straight line with $s$. So $r + s = 180$: $(8k - 10) + (7k - 65) = 180$, so $15k = 255$ and $k = 17$.
+
+Then $s = 7(17) - 65 = 54$, and $t$ forms a straight line with $s$, so $t = 180 - 54 = 126$. (Also $t = r = 8(17) - 10 = 126$.)
 
 
 38.
@@ -579,7 +627,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The angle $x$ (below $t$, left of $r$) is vertical to the angle above $t$, right of $r$, which corresponds to $y$ (above $t$, right of $s$). So $x = y$: $5k + 19 = 7k - 17$, so $2k = 36$ and $k = 18$. Choice C is the angle measure $x = y = 109$, and choice B is its supplement, 71, not $k$.
 
 
 39.
@@ -593,7 +641,7 @@ Answer: 131
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 131. The angle $x^\circ$ (above $m$, right of $t$) is vertical to the $131^\circ$ angle (below $m$, left of $t$), so $x = 131$.
 
 
 40.
@@ -611,7 +659,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The angles $y$ and $w$ are both above their lines and left of $t$, so they are corresponding angles and $y = w$.
+
+Substitute: $w = \frac{pw}{148} - w$, so $2w = \frac{pw}{148}$. Since $w \ne 0$, divide by $w$: $2 = \frac{p}{148}$, so $p = 296$.
 
 
 41.
@@ -632,7 +682,17 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. First, express $y$ and $z$ in terms of $x$.
+
+Angle $y$ (below $m$, left of $t$) is vertical to angle $x$ (above $m$, right of $t$), so $y = x$.
+
+Angle $z$ (below $n$, right of $t$) is vertical to the angle above $n$, left of $t$, which corresponds to the angle above $m$, left of $t$. That angle forms a straight line with $x$, so $z = 180 - x$.
+
+Then $x + y + z = x + x + (180 - x) = 180 + x$.
+
+So $180 < 180 + x < 242$, which gives $0 < x < 62$. The values 6 and 61 are possible, but 62 is not.
+
+Choice D is wrong because $x = 61$ gives a sum of 241, which is less than 242.
 
 
 42.
@@ -646,7 +706,17 @@ Answer: 355
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 355. Work through the two triangles.
+
+Angle 6 and angle 2 form a straight line, so angle $2 = 180 - 122 = 58^\circ$.
+
+In the upper triangle, the third angle (at the left vertex) is $180 - 69 - 58 = 53^\circ$. Angle 1 forms a straight line with it, so angle $1 = 180 - 53 = 127^\circ$.
+
+Angle 4 forms a straight line with angle 7, so angle $4 = 180 - 66 = 114^\circ$.
+
+In the lower triangle, the angle at the left vertex is vertical to angle 2, so it is $58^\circ$, and the angle at the right vertex is vertical to angle 7, so it is $66^\circ$. So angle $3 = 180 - 58 - 66 = 56^\circ$.
+
+Sum: $127 + 58 + 56 + 114 = 355$.
 
 
 43.
@@ -664,7 +734,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The angle $y$ (above $k$, left of $t$) corresponds to the angle above $\ell$, left of $t$, which forms a straight line with $x$. So $x + y = 180$, or $y = 180 - x$. If $x > 108$, then $y < 180 - 108 = 72$. Choices C and D are false because $x + y$ always equals 180.
 
 
 44.
@@ -678,7 +748,7 @@ Answer: 12.8
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12.8. The angle $b$ (above $m$, right of $t$) corresponds to the angle above $n$, right of $t$, which forms a straight line with $a$. So $a + b = 180$: $(5x + 68) + (\frac{1}{2}x + 41.6) = 180$, so $5.5x + 109.6 = 180$, $5.5x = 70.4$ and $x = 12.8$.
 
 
 `});

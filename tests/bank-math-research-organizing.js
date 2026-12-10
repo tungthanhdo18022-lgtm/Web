@@ -21,7 +21,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Plausible values are the estimate plus or minus the margin of error: $11.17 - 0.2 = 10.97$ and $11.17 + 0.2 = 11.37$. Choice B describes values outside this interval; choices C and D are not supported.
 
 
 2.
@@ -35,7 +35,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A larger random sample generally gives a smaller margin of error. Sample size does not make the estimate itself predictably higher or lower.
 
 
 3.
@@ -49,7 +49,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Plausible values are $0.2 \pm 0.08$, that is, from $0.2 - 0.08 = 0.12$ to $0.2 + 0.08 = 0.28$.
 
 
 4.
@@ -63,7 +63,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the sample, $\frac{4}{20} = 0.2$ of the lawns contain fertilizer, so estimate $0.2 \cdot 260 = 52$ lawns in the town.
 
 
 5.
@@ -77,7 +77,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The students were selected at random from all high school students in the district, so the results can be generalized to that population, but not to the whole state.
 
 
 6.
@@ -91,7 +91,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Plausible values are $12.5\% \pm 2.79\%$: from $12.5 - 2.79 = 9.71\%$ to $12.5 + 2.79 = 15.29\%$. Choice C treats the estimate as exact.
 
 
 7.
@@ -105,7 +105,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sample was selected at random from all high school students in the district, so the results can be generalized to all high school students in the district, but not to the state.
 
 
 8.
@@ -119,7 +119,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Plausible values are the estimate plus or minus the margin of error: $10.83 - 0.2 = 10.63$ and $10.83 + 0.2 = 11.03$.
 
 
 9.
@@ -133,7 +133,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A larger random sample generally gives a smaller margin of error. Sample size does not make the estimated average predictably higher or lower.
 
 
 10.
@@ -147,7 +147,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Plausible values are $66\% \pm 2.91\%$: from $66 - 2.91 = 63.09\%$ to $66 + 2.91 = 68.91\%$.
 
 
 11.
@@ -161,7 +161,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To establish cause and effect, subjects must be randomly assigned to the treatment and control groups. Random selection from the habitats (choice C) affects generalization, not causation.
 
 
 12.
@@ -175,7 +175,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. With margins of error calculated the same way, a larger sample gives a smaller margin of error, so the first sample (margin 1 minute) most likely had more ovens than the second (margin 2.4 minutes).
 
 
 13.
@@ -189,7 +189,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. With margins of error calculated the same way, a larger sample gives a smaller margin of error, so the first sample (margin 1 minute) most likely had more ovens than the second (margin 2.2 minutes).
 
 
 14.
@@ -203,7 +203,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Plausible values for the mean are $7.2 \pm 1.1$: from $7.2 - 1.1 = 6.1$ to $7.2 + 1.1 = 8.3$. Choice C is about individual employees, not the mean.
 
 
 15.
@@ -217,7 +217,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Random assignment to the supplement or the placebo is what allows a cause-and-effect conclusion. Random selection (choice B) only allows generalizing to the community center's adults.
 
 
 16.
@@ -231,7 +231,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Plausible values are the estimate plus or minus the margin of error: $23.1 - 0.19 = 22.91$ and $23.1 + 0.19 = 23.29$.
 
 
 17.
@@ -245,7 +245,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Plausible values are $40\% \pm 6\%$: from $34\%$ to $46\%$. Choice B treats one end of the interval as exact.
 
 
 18.
@@ -259,7 +259,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the sample, $\frac{16}{20} = 0.8$ of the employees are enrolled, so estimate $0.8 \cdot 400 = 320$ employees.
 
 
 19.
@@ -273,7 +273,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Plausible values are $84\% \pm 3.94\%$: from $84 - 3.94 = 80.06\%$ to $84 + 3.94 = 87.94\%$.
 
 
 20.
@@ -294,7 +294,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. When margins of error are calculated the same way, the largest sample gives the smallest margin of error. Group 3 has the smallest margin of error, 8%.
 
 
 21.
@@ -308,7 +308,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Plausible values are $1.02 \pm 0.03$: from $1.02 - 0.03 = 0.99$ to $1.02 + 0.03 = 1.05$, so $0.99 \le w \le 1.05$.
 
 
 22.
@@ -322,7 +322,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The participants were selected at random from the students at this one high school, so the results can be generalized to all students at that high school, but not to all high schools in Ohio.
 
 
 23.
@@ -338,7 +338,11 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct.
+
+The animals were selected at random, but only from one habitat for each species. So the results can be generalized only to the animals in those habitats, not to all guinea pigs and wild cavies. This rules out choice C.
+
+The animals were not randomly assigned to ages or habitats, so the study cannot show what caused the differences. This rules out choices A and B, which claim causes.
 
 
 24.
@@ -352,7 +356,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. With margins of error calculated the same way, a larger random sample gives a smaller margin of error, so doubling the sample size makes the margin of error less than 2.37%.
 
 
 25.
@@ -366,7 +370,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Plausible values are $62\% \pm 3.47\%$: from $62 - 3.47 = 58.53\%$ to $62 + 3.47 = 65.47\%$.
 
 
 26.
@@ -380,7 +384,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Plausible percents are $7\% \pm 2.8\%$, from 4.2% to 9.8%. Of 8,000 scales: $0.042 \cdot 8{,}000 = 336$ and $0.098 \cdot 8{,}000 = 784$. Choice C treats the estimate ($0.07 \cdot 8{,}000 = 560$) as exact.
 
 
 27.
@@ -394,7 +398,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. With margins of error calculated the same way, a larger random sample gives a smaller margin of error, so doubling the sample size makes it less than 3.7%.
 
 
 28.
@@ -408,7 +412,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. To establish cause and effect, subjects must be randomly assigned to the treatment and control groups. Random selection from the habitats (choice B) affects generalization, not causation.
 
 
 29.
@@ -427,12 +431,12 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sample has $22 + 27 = 49$ sparrows, and $27 - 22 = 5$ more tan-striped than white-striped. Scale to the population: $\frac{5}{49}\cdot 686 = 70$. Choice A is the difference in the sample only.
 
 
 30.
 
-|  |  |
+| Head stripe color | Number of sparrows |
 | --- | --- |
 | White-striped head | 22 |
 | Tan-striped head | 29 |
@@ -446,7 +450,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sample has $22 + 29 = 51$ sparrows, and $29 - 22 = 7$ more tan-striped than white-striped. Scale to the population: $\frac{7}{51}\cdot 765 = 105$. Choice A is the difference in the sample only.
 
 
 31.
@@ -460,7 +464,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Plausible percents are $70\% \pm 1.6\%$, from 68.4% to 71.6%. Of 30,000 people: $0.684 \cdot 30{,}000 = 20{,}520$ and $0.716 \cdot 30{,}000 = 21{,}480$. Only 20,760 is in this range.
 
 
 32.
@@ -479,7 +483,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Results can be generalized only to the population the sample was randomly selected from. These gamers came from only three countries, not from all gamers, so the results cannot be generalized to all gamers.
 
 
 33.
@@ -493,7 +497,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A larger random sample generally gives a smaller margin of error, so doubling the sample size makes it less than 1.2 hours.
 
 
 34.
@@ -507,7 +511,13 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct.
+
+The two groups already had different diets before the study. Any difference in hibernation could come from those earlier diets, not from diet A or B.
+
+Randomly assigning the bears to the two groups makes the groups similar before treatment, so a difference in hibernation can be attributed to the new diets.
+
+Choice B still leaves the groups different before the study, so the earlier diets remain a confounding factor.
 
 
 `});

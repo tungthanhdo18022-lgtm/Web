@@ -836,11 +836,11 @@ Explanation: Choice D is correct. Increasing each dimension by 20% multiplies ea
 Note: Figure not drawn to scale.
 
 The figure shown is a right rectangular pyramid, where $\ell = 18$ units, $w = 9$ units, and $h = 12$ units. What is the surface area, in square units, of the pyramid?
-Answer: 527.69
+Answer: 527.6; 527.7
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: The correct answer is 527.69.
+Explanation: The correct answer is 527.6 (or 527.7).
 
 The surface area is the rectangular base plus 4 triangular faces. Base: $18 \cdot 9 = 162$.
 
@@ -850,7 +850,7 @@ The two faces on the 18-unit edges: slant height $= \sqrt{12^2 + \left(\frac{9}{
 
 The two faces on the 9-unit edges: slant height $= \sqrt{12^2 + 9^2} = \sqrt{225} = 15$. Their total area is $2 \cdot \frac{1}{2}(9)(15) = 135$.
 
-Total: $162 + 230.688 + 135 \approx 527.69$ square units.
+Total: $162 + 230.688 + 135 \approx 527.688$ square units. This has too many digits for the answer box, so enter it cut off or rounded: 527.6 or 527.7.
 
 A common error is using $h = 12$ as the height of the triangular faces; the two pairs of faces also have different slant heights.
 

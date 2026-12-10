@@ -23,7 +23,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the scatterplot, $y$ decreases as $x$ increases, so the slope is negative; this rules out A and C. The data start near $y = 25$ to $28$ at $x = 0$, so the $y$-intercept is about 28, not $-6$: $y = 28 - 6x$. (At $x = 3$ it gives 10, close to the data.)
 
 2.
 
@@ -38,7 +38,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the scatterplot, $y$ decreases as $x$ increases, so the slope is negative; this rules out A and C. The data start near $y = 25$ at $x = 0$, so the $y$-intercept is about 27, not 6: $y = 27 - 6x$. (At $x = 3$ it gives 9, close to the data.)
 
 3.
 
@@ -53,7 +53,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the scatterplot, $y$ decreases as $x$ increases, so the slope is negative; this rules out A and C. The data start near $y = 26$ to $28$ at $x = 0$, so the $y$-intercept is about 29, not 6: $y = 29 - 6x$. (At $x = 4$ it gives 5, matching the last point.)
 
 4.
 
@@ -68,7 +68,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the scatterplot, $y$ increases as $x$ increases, and the points stay close to $y = x$ (for example, near $(1.3, 1.8)$ and $(12, 12)$). Choice D would give $y \approx 24$ at $x = 12$, far above the data.
 
 5.
 
@@ -83,7 +83,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the line crosses the $y$-axis at about 2.6 (positive) and rises from left to right (positive slope). It goes from about $(0, 2.6)$ to $(7, 16)$, a slope of about $\frac{16 - 2.6}{7} \approx 1.9$.
 
 6.
 
@@ -98,7 +98,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. All choices share the intercept, so compare slopes. In the figure, the line rises from about 175 at $x = 0$ to about 835 at $x = 10$, a slope of about $\frac{835 - 175}{10} = 66$. The closest is 65.62. (A slope of 55.62 would give only about 720 at $x = 10$.)
 
 7.
 
@@ -109,7 +109,7 @@ Answer: 4
 Domain: Problem-Solving and Data Analysis
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. In the scatterplot, the temperature is 6 at $x = 1$ and 14 at $x = 3$. Average rate of change $= \frac{14 - 6}{3 - 1} = \frac{8}{2} = 4$ degrees Celsius per hour.
 
 8.
 
@@ -124,7 +124,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A point's actual $y$-value is less than the predicted value when the point lies below the line. In the figure, the points near $x = 1.5$, $x = 3$, $x = 5.5$ and $x = 6.4$ are below the line; the other 5 are above it. So the count is 4.
 
 9.
 
@@ -139,7 +139,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The points fall from left to right, so the slope is negative, and at $x = 0$ the data start near $y = 9$ or $10$. The points drop about 8 units over 10 units of $x$, a slope of about $-0.8$. Only $y = 8.7 - 0.8x$ has a y-intercept near 9 and a slope near $-0.8$. Choice B has a y-intercept of 0.8 and a slope of $-8.7$, which is far too steep.
 
 10.
 
@@ -155,7 +155,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line falls from about $(-14, 19.9)$ to about $(-1, 6.7)$, so its slope is about $\frac{6.7 - 19.9}{-1 - (-14)} = \frac{-13.2}{13} \approx -1$. Extending it to $x = 0$ gives a y-intercept of about $6.7 - 1 = 5.7$, so $y = -x + 5.7$. Choice B uses 19.9, which is the line's $y$-value at $x = -14$, not at $x = 0$.
 
 11.
 
@@ -170,7 +170,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. From $x = 2$ to $x = 3$ the temperature rises from about 60°F to about 76°F, an increase of about 16°F. From $x = 6$ to $x = 7$ it rises only about 3°F, and in choices B and D the temperature decreases.
 
 12.
 
@@ -185,7 +185,15 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Shifting every point 649 units to the right moves the line of best fit 649 units to the right without changing its slope.
+
+Find the slope of P's line: it rises from about $(90, 14.0)$ to about $(135, 15.1)$, so the slope is about $\frac{1.1}{45} \approx 0.024$. Of the two slopes offered, $\frac{35}{1{,}301} \approx 0.027$ is close; $\frac{1}{131} \approx 0.008$ is far too small. That rules out choices B and C.
+
+Because P's line passes through about $(90, 14.0)$, Q's line passes through about $(90 + 649, 14.0) = (739, 14.0)$.
+
+Check choice D at $x = 739$: $-6 + \frac{35}{1{,}301}\cdot 739 \approx -6 + 19.9 = 13.9 \approx 14$. It fits.
+
+Check choice A at $x = 739$: $28 + 19.9 = 47.9$, far from 14. Choice A moves the intercept up instead of down, as if the line had moved 649 units to the left.
 
 13.
 
@@ -200,7 +208,15 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Adding 540 to every $x$-value moves the line of best fit 540 units to the right without changing its slope.
+
+Find the slope of P's line: it rises from about $(95, 14.1)$ to about $(135, 15.2)$, so the slope is about $\frac{1.1}{40} \approx 0.027$. This matches $\frac{35}{1{,}301} \approx 0.027$, not $\frac{1}{131} \approx 0.008$, which rules out choices B and C.
+
+Because P's line passes through about $(95, 14.1)$, Q's line passes through about $(95 + 540, 14.1) = (635, 14.1)$.
+
+Check choice A at $x = 635$: $-3 + \frac{35}{1{,}301}\cdot 635 \approx -3 + 17.1 = 14.1$. It fits.
+
+Choice D gives $26 + 17.1 = 43.1$ at $x = 635$. It moves the intercept up instead of down, as if the line had moved 540 units to the left.
 
 14.
 
@@ -215,7 +231,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line goes from about $(0, 14)$ down to about $(13, 0)$, so its slope is about $\frac{0 - 14}{13 - 0} \approx -1.1$. The line falls, so the slope is negative, which rules out choices C and D.
 
 15.
 
@@ -230,7 +246,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line goes from about $(0, 27)$ to about $(4, 4)$, so its slope is about $\frac{4 - 27}{4 - 0} = \frac{-23}{4} \approx -5.75$, closest to $-6$. Choice B, $-\frac{1}{6}$, would be an almost flat line.
 
 16.
 
@@ -246,7 +262,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line goes from about $(0, 11.7)$ down to about $(11.6, 0)$, so its slope is about $\frac{0 - 11.7}{11.6 - 0} \approx -1.0$. Of the choices, $-1.1$ is closest. The line falls, so the slope is negative.
 
 17.
 
@@ -262,7 +278,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise steadily in a straight-line pattern, from about $(1{,}300, 800)$ to about $(4{,}300, 4{,}100)$. That is a slope of about $\frac{3{,}300}{3{,}000} = 1.1$, so the model should be linear with a positive slope near 1.2: $y = -694 + 1.2x$. Choice B has a negative slope. Choices C and D are exponential: C gives only negative values, and D gives values far too large (for example, $694(1.2)^{1{,}000}$).
 
 18.
 
@@ -278,7 +294,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line goes from $(0, 7.5)$ to $(10, 0.5)$, so its slope is $\frac{0.5 - 7.5}{10 - 0} = \frac{-7}{10} = -0.7$.
 
 19.
 
@@ -293,7 +309,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line starts near $(0, 150)$ and reaches about 745 at $x = 10$, so its slope is about $\frac{745 - 150}{10} \approx 59.5$, closest to 58.61. Check: $148.13 + 58.61\cdot 10 \approx 734$, but choice C gives $148.13 + 48.61\cdot 10 \approx 634$, too low.
 
 20.
 
@@ -308,7 +324,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line goes from about $(0, 12)$ to about $(8, 5.5)$, so its slope is about $\frac{5.5 - 12}{8 - 0} = \frac{-6.5}{8} \approx -0.81$, closest to $-0.82$. The line falls, so the slope is negative.
 
 21.
 
@@ -324,7 +340,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line passes through the origin and rises to about $(5, 5.5)$, so its slope is about $\frac{5.5}{5} = 1.1$ and its equation is $y = 1.1x$.
 
 22.
 
@@ -340,7 +356,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line goes from about $(0, 12.1)$ to about $(8, 6.2)$, so its slope is about $\frac{6.2 - 12.1}{8 - 0} = \frac{-5.9}{8} \approx -0.74$, closest to $-0.73$. The line falls, so the slope is negative.
 
 23.
 
@@ -351,7 +367,7 @@ Answer: 110
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 110. At $x = 3$ (age 3 years), the line of best fit is at a body length of about 110 cm.
 
 24.
 
@@ -366,7 +382,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line rises, so the slope is positive, and it crosses the y-axis slightly above 0, at about 0.6. It goes from about $(0, 0.6)$ to about $(8, 12.6)$, so the slope is $\frac{12}{8} = 1.5$. So $y = 0.6 + 1.5x$.
 
 25.
 
@@ -382,7 +398,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line goes from about $(0, 1.4)$ to about $(7, 14.6)$, so its slope is about $\frac{14.6 - 1.4}{7} = \frac{13.2}{7} \approx 1.9$, closest to 2.
 
 26.
 
@@ -397,7 +413,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line falls about 1 unit for each unit to the right (for example, from about $(-14, 16.3)$ to $(0, 2.3)$), so the slope is about $-1$. It crosses the y-axis at about 2.3, so $y = -x + 2.3$. Choice B uses 16.3, the line's $y$-value at $x = -14$, not at $x = 0$.
 
 27.
 
@@ -410,7 +426,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Graph A starts at 55 on Monday, rises each day Tuesday through Thursday (65, 75, 85), falls on Friday and Saturday (75, 45), and is highest on Sunday (115). Graph B falls Tuesday through Thursday, graph C is flat Tuesday through Thursday, and in graph D Sunday is the lowest day.
 
 28.
 
@@ -425,7 +441,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line rises, so the slope is positive, and it crosses the y-axis slightly above 0, at about 0.8. It goes from about $(0, 0.8)$ to about $(8.5, 15.25)$, so the slope is about $\frac{14.45}{8.5} = 1.7$. So $y = 0.8 + 1.7x$.
 
 29.
 
@@ -441,7 +457,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line goes from about $(-14, 15.4)$ to about $(-1, 2.7)$, so its slope is about $\frac{2.7 - 15.4}{13} \approx -1$. Extending it to $x = 0$ gives a y-intercept of about $2.7 - 1 = 1.7$, so $y = -x + 1.7$. Choice B uses 15.4, the line's $y$-value at $x = -14$, not at $x = 0$.
 
 30.
 
@@ -456,7 +472,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Extend the line of best fit for data set A to $x = 0$. It falls about 0.86 for each unit of $x$ and is near 47 at $x = 9.5$, so its y-intercept is about $47 + 0.86\cdot 9.5 \approx 55$.
+
+Subtracting 9 from every $y$-value moves the line down 9 units, so the new y-intercept is about $55 - 9 = 46$. The closest choice is 45.57.
 
 31.
 
@@ -471,7 +489,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In $y = ab^x$, $b$ is the factor by which $y$ is multiplied when $x$ increases by 1. The curve starts at about $(0, 126)$ and is at about 105 when $x = 1$, so $b \approx \frac{105}{126} \approx 0.83$. Because $y$ decreases, $b$ must be less than 1, which rules out the other choices.
 
 32.
 
@@ -486,7 +504,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The points start near the origin and rise about 1 unit in $y$ for each unit in $x$ (for example, from $(0, 0)$ to about $(9.2, 9.6)$). So the y-intercept is near 0 and the slope is near 1, as in $y = -0.07 + 1.02x$. Choices A and B have negative slopes, and choice D's slope of 0.07 is far too small.
 
 33.
 
@@ -497,7 +515,7 @@ Answer: 100
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 100. At $x = 3$ (age 3 years), the line of best fit is at a body length of about 100 cm.
 
 34.
 
@@ -513,7 +531,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Count the points that lie above the line: the points at about $x = 3.6$, $6.0$, $6.6$, $8.5$ and $9.7$. That is 5 points. The other 4 points lie below the line.
 
 35.
 
@@ -545,7 +563,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At $x = 5$, the data point is at about $y = 2.4$, so about 2.4 billion internet users.
 
 37.
 
@@ -561,7 +579,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The points rise to the right, starting near $(0, 110)$ and reaching about $(710, 630)$. That is a slope of about $\frac{630 - 110}{710} \approx 0.73$, and the y-intercept is near 100. Only $y = 89.87 + 0.80x$ has a slope below 1 and a y-intercept near 90. Choice C uses 89.87 as the slope, which would give $y \approx 9{,}000$ at $x = 100$.
 
 38.
 
@@ -577,7 +595,11 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Every choice has slope 2.02, so test a point. The line passes through about $(230, 415)$: $-48.1 + 2.02\cdot 230 = -48.1 + 464.6 = 416.5$. That fits.
+
+The others are much too high at $t = 230$: for example, $406.8 + 464.6 = 871.4$.
+
+The horizontal axis is broken: the line starts at about $t = 225$, not $t = 0$. So the 406.8 where the line meets the vertical axis is not the $d$-intercept. That is the trap in choice D.
 
 39.
 
@@ -592,7 +614,11 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiplying every $y$-value by 20 multiplies the model by 20 and adds nothing: if data set G is modeled by $y = a(0.30)^x$, then data set H is modeled by $y = 20a(0.30)^x$.
+
+Data set G's points fall toward 0 and are about 24 at $x = 0$, so G is modeled by roughly $y = 26(0.30)^x$ (choice B). Then H is modeled by $y = 20\cdot 26.1(0.30)^x = 522(0.30)^x$.
+
+Choice B is the model for G, not H. Choices A and C wrongly add 20 instead of multiplying the whole expression by 20.
 
 40.
 
@@ -607,7 +633,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. As depth goes from about 16 m to about 71 m (55 m), temperature falls from about 22°C to about 13°C (9 degrees). The slope is about $\frac{-9}{55} \approx -0.16$. The other choices would mean a drop of at least 2°C per meter, which is far too steep.
 
 41.
 
@@ -622,7 +648,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hockey has 50 students and volleyball has 40, so hockey has $50 - 40 = 10$ more students.
 
 42.
 
@@ -635,7 +661,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Graph B starts at 70 on Monday, rises each day Tuesday through Thursday (80, 90, 100), falls on Friday and Saturday (90, 60), and is highest on Sunday (120). Graph A falls Tuesday through Thursday, graph D is flat Tuesday through Thursday, and in graph C Sunday is the lowest day.
 
 43.
 
@@ -651,7 +677,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. As depth goes from about 16 m to about 71 m (55 m), temperature falls from about 22.5°C to about 13°C (9.5 degrees). The slope is about $\frac{-9.5}{55} \approx -0.17$. The other choices would mean a drop of at least 2°C per meter, which is far too steep.
 
 44.
 
@@ -667,7 +693,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line goes from about $(0, 170)$ to about $(10, 580)$, so its slope is about $\frac{580 - 170}{10} = 41$. The line rises, so the predicted temperature increases by about 40°F per hour. Choices A and B use the y-intercept (about 170) as the rate.
 
 45.
 
@@ -682,7 +708,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise to the right with a y-intercept near 100 and a slope below 1 (from about $(10, 110)$ to $(710, 685)$ is a slope of about 0.82). Only $y = 59.34 + 0.91x$ has a positive slope near 1 and a positive y-intercept. Choices B and C have slope 59.34, far too steep, and choice D has a negative slope.
 
 46.
 
@@ -699,7 +725,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise to the right with a y-intercept near 100 and a slope below 1 (from about $(0, 105)$ to $(705, 680)$ is a slope of about 0.82). Only $y = 70.20 + 0.89x$ has a positive slope near 1 and a positive y-intercept. Choices B and C have slope 70.20, far too steep, and choice D has a negative slope.
 
 47.
 
@@ -714,7 +740,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. On the left the points level off at about $y = 19$, so the model needs a horizontal asymptote a little below that. For $y = a(1.55)^x + k$, that asymptote is $y = k$, so $k = 18$ fits. At $x = 0$ the data show $y \approx 24$, and $6(1.55)^0 + 18 = 24$.
+
+Check $x = 4$: $6(1.55)^4 + 18 \approx 52.6$, close to the data (about 49 to 57). Choice C also gives 24 at $x = 0$, but its asymptote, 23, is above the left-hand points, and it gives only about 28.8 at $x = 4$. Choice A levels off at 0, and choice B gives 42 at $x = 0$.
 
 48.
 
@@ -729,7 +757,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiplying every $y$-value by 40 multiplies the model by 40 and adds nothing: if data set A is modeled by $y = a(2.04)^x$, data set B is modeled by $y = 40a(2.04)^x$. Data set A is near 4 at $x = 0$, so it is modeled by roughly $y = 5(2.04)^x$ (choice A). Then B is modeled by $y = 40\cdot 4.975(2.04)^x = 199(2.04)^x$. Choices B and C wrongly add 40.
 
 49.
 
@@ -744,7 +772,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Day 1 has the lowest point on the graph, about 45 customers. Days 2, 3 and 4 have about 55, 94 and 112.
 
 50.
 
@@ -760,7 +788,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line goes from $(0, 0)$ to about $(550, 330)$, so its slope is about $\frac{330}{550} = 0.6$. That means about 0.6 more seeds germinate for each additional seed planted, or 60 more for every additional 100 planted. Choices A and B are wrong because the $x$-axis is seeds planted, not days. Choice D uses the wrong rate.
 
 51.
 
@@ -775,7 +803,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At 3 thousand square feet, sales are about 4 to 7 million dollars, and at 5 thousand square feet, about 7.7 to 10.7 million dollars. A store of 4 thousand square feet falls between these, at about 7.5 million dollars on the trend.
 
 52.
 
@@ -792,7 +820,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The data rise and then fall, with the highest points (about $y = 33$) near $x = 42$ to $50$. So the vertex should be near $(50, 32)$, and $y = -0.008(x - 50)^2 + 32$ has that vertex. Check: at $x = 10$, $-0.008(-40)^2 + 32 = 19.2$, close to the point $(10, 20)$. Choice B swaps the coordinates of the vertex, and choices C and D put the vertex at a negative $x$-value.
 
 53.
 
@@ -808,7 +836,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line goes from about $(0, 4.8)$ to about $(14, 22.3)$, so its slope is about $\frac{22.3 - 4.8}{14} = \frac{17.5}{14} = 1.25$. The line rises, so the slope is positive.
 
 54.
 
@@ -824,7 +852,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The point at a weight of 50 pounds is at 6 on the vertical axis, so that beaver produced 6 offspring.
 
 55.
 
@@ -841,7 +869,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line goes from $(0, 60)$ to about $(10, 93.3)$, so it rises about 3.33 per unit. To reach $y = 70$ it must rise 10, which takes $\frac{10}{3.33} \approx 3$ units, so $x = 3$. On the graph, the line passes through $(3, 70)$.
 
 56.
 
@@ -857,7 +885,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The population grows, so the base must be greater than 1 with a positive exponent, $(1.04)^x$. At $x = 0$ the data are at about 38, so $a = 38$: $y = 38(1.04)^x$. Check: at $x = 50$, $38(1.04)^{50} \approx 270$, close to the last point. Choices A and C decrease, and choice D starts at 286 instead of 38.
 
 57.
 
@@ -872,7 +900,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The population grows, so the model needs $(1.04)^x$ with a positive exponent. Near $x = 0$ the data are at about 48, so $a = 48$: $y = 48(1.04)^x$. Choices A and C decrease, and choice D starts at 290, which is where the data end, not where they start.
 
 58.
 
@@ -887,7 +915,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Extend the line of best fit for data set A to $x = 0$. It falls about $\frac{2}{3}$ for each unit of $x$ and is near 41.5 at $x = 9.5$, so its y-intercept is about $41.5 + \frac{2}{3}\cdot 9.5 \approx 48$.
+
+Subtracting 8 from every $y$-value moves the line down 8 units, so the new y-intercept is about $48 - 8 = 40$. The closest choice is 39.17. Choice B is about the y-intercept for data set A, before subtracting 8.
 
 59.
 
@@ -902,7 +932,11 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Every choice has slope 2.02, so test a point. The line passes through about $(230, 404)$: $-60.1 + 2.02\cdot 230 = -60.1 + 464.6 = 404.5$. That fits.
+
+The others are much too high at $t = 230$: for example, $394.8 + 464.6 = 859.4$.
+
+The horizontal axis is broken: the line starts at about $t = 225$, not $t = 0$. So the 394.8 where the line meets the vertical axis is not the $d$-intercept. That is the trap in choice D.
 
 60.
 
@@ -918,7 +952,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Go up from 4,000 feet on the horizontal axis to the line of best fit. The line goes from about $(0, 54)$ to about $(8{,}500, 5)$, falling about $\frac{49}{8{,}500}$ degrees per foot. At 4,000 feet it is at about $54 - \frac{49}{8{,}500}\cdot 4{,}000 \approx 54 - 23 = 31$°F, so the closest choice is 30.
 
 61.
 
@@ -934,7 +968,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line crosses the y-axis at 12.4 and falls to about 2.6 at $x = 14$, so its slope is $\frac{2.6 - 12.4}{14} = \frac{-9.8}{14} = -0.7$. So $y = 12.4 - 0.7x$.
 
 62.
 
@@ -950,7 +984,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line crosses the y-axis at 9.5 and falls to about 3.9 at $x = 14$, so its slope is $\frac{3.9 - 9.5}{14} = \frac{-5.6}{14} = -0.4$. So $y = 9.5 - 0.4x$.
 
 63.
 
@@ -967,7 +1001,13 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The point at $x = 0$ is at $y = 12$, far above the curve (the model gives 6.52 there). It pulls the middle of the curve upward.
+
+Statement II: once that point is removed, nothing pulls the curve up at $x = 0$. The other points near the middle are around 5, so the new curve is lower at $x = 0$. Since $y = c$ when $x = 0$, $c < 6.52$.
+
+Statement I: the outer points (about 8.3 at $x = -3.5$ and 7.5 at $x = 3.5$) stay where they are, while the middle of the curve drops. A parabola that is lower in the middle but just as high at the ends must curve more sharply, so $a > 0.04$.
+
+Both statements are true. Refitting the 8 remaining points gives about $a = 0.25$ and $c = 4.8$.
 
 64.
 
@@ -984,7 +1024,13 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The point at $x = 0$ is at $y = 12$, far above the curve (the model gives 6.51 there). It pulls the middle of the curve upward.
+
+Statement II: once that point is removed, nothing pulls the curve up at $x = 0$. The other points near the middle are around 5, so the new curve is lower at $x = 0$. Since $y = c$ when $x = 0$, $c < 6.51$.
+
+Statement I: the outer points (about 8.3 at $x = -3.5$ and 7.5 at $x = 3.5$) stay where they are, while the middle of the curve drops. A parabola that is lower in the middle but just as high at the ends must curve more sharply, so $a > 0.04$.
+
+Both statements are true. Refitting the 8 remaining points gives about $a = 0.25$ and $c = 4.8$.
 
 65.
 
@@ -999,7 +1045,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Multiplying every $y$-value by 30 multiplies the model by 30 and adds nothing: if data set $A$ is modeled by $y = a(2.03)^x$, data set $B$ is modeled by $y = 30a(2.03)^x$. Data set $A$ is only a few units above 0 near $x = 0$, so it is modeled by roughly $y = 5(2.03)^x$ (choice A). Then $B$ is modeled by about $30\cdot 5.03(2.03)^x \approx 151(2.03)^x$. Choices C and D wrongly add 30.
 
 66.
 
@@ -1016,7 +1062,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The points fall from left to right, starting at $(0, 10)$ and ending near $(9.8, 1)$. That is a slope of about $\frac{1 - 10}{9.8} \approx -0.9$ with a y-intercept near 9 or 10. Only $y = 9.1 - 0.9x$ matches. Choice B has a y-intercept of 0.9 and a slope of $-9.1$, which is far too steep.
 
 67.
 
@@ -1033,7 +1079,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line goes from about $(0, 0.2)$ to about $(5, 2.9)$, so its slope is about $\frac{2.9 - 0.2}{5} = \frac{2.7}{5} = 0.54$. The line rises, so the slope is positive.
 
 68.
 
@@ -1050,7 +1096,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The points fall from left to right, starting at $(0, 9)$ and ending near $(9.7, 1)$. That is a slope of about $\frac{1 - 9}{9.7} \approx -0.8$ with a y-intercept near 9. Only $y = 8.9 - 0.8x$ matches. Choice B has a y-intercept of 0.8 and a slope of $-8.9$, which is far too steep.
 
 69.
 
@@ -1067,7 +1113,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line goes from $(0, 0)$ to about $(520, 364)$, so its slope is about $\frac{364}{520} = 0.7$. That means about 0.7 more seeds germinate for each additional seed planted, or 70 more for every additional 100 planted. Choices A and B are wrong because the $x$-axis is seeds planted, not days. Choice D uses the wrong rate.
 
 70.
 
@@ -1085,7 +1131,13 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The point at $x = 0$ is at $y = 12$, far above the curve (the model gives 6.57 there). It pulls the middle of the curve upward.
+
+Statement II: once that point is removed, nothing pulls the curve up at $x = 0$. The other points near the middle are around 5, so the new curve is lower at $x = 0$. Since $y = c$ when $x = 0$, $c < 6.57$.
+
+Statement I: the outer points (about 8.2 at $x = -3.6$ and 7.5 at $x = 3.6$) stay where they are, while the middle of the curve drops. A parabola that is lower in the middle but just as high at the ends must curve more sharply, so $a > 0.04$.
+
+Both statements are true. Refitting the 8 remaining points gives about $a = 0.24$ and $c = 4.8$.
 
 71.
 
@@ -1100,7 +1152,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line goes from $(0, 60)$ to $(100, 85)$, so its slope is $\frac{85 - 60}{100} = \frac{25}{100} = \frac{1}{4}$.
 
 72.
 
@@ -1116,7 +1168,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At $x = 5$, the line of best fit is at about $y = 10$, while the data point is at $y = 6$. The prediction is $10 - 6 = 4$ units greater.
 
 73.
 
@@ -1132,7 +1184,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line goes from about $(-14, 17.4)$ to about $(-1, 4.9)$, so its slope is about $\frac{4.9 - 17.4}{13} \approx -1$. Extending it to $x = 0$ gives a y-intercept of about $4.9 - 1 = 3.9$, closest to 3.8, so $y = -x + 3.8$. Choice B uses 17.4, the line's $y$-value at $x = -14$, not at $x = 0$.
 
 74.
 
@@ -1147,7 +1199,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The points rise about 1 unit for each unit to the right (from about $(17, 2.2)$ to $(32, 16.3)$), so the slope is about 1. Test $x = 25$, where the data are about 9: $25 - 15.4 = 9.6$ fits, but $25 - 1.7 = 23.3$ (choice D) is far too high. Choices A and C have negative slopes.
 
 75.
 
@@ -1158,7 +1210,7 @@ Answer: 4.5
 Domain: Problem-Solving and Data Analysis
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4.5. January 13 is $x = 2$, where the length is 6 hours, and January 15 is $x = 4$, where the length is 15 hours. The average rate of change is $\frac{15 - 6}{4 - 2} = \frac{9}{2} = 4.5$ hours per day.
 
 76.
 
@@ -1173,7 +1225,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line crosses the y-axis at about 10.7 and the x-axis at about 6.9, so its slope is about $\frac{0 - 10.7}{6.9 - 0} \approx -1.55$. That gives $y = 10.71 - 1.56x$.
 
 77.
 
@@ -1188,7 +1240,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Test points: $0.7(20)^2 = 280$ (the data are about 290 there), and $0.7(30)^2 = 630$ (data about 620). Choice B gives 380 at $x = 20$, too high. Choices C and D give $7(20)^2 = 2{,}800$ or more, far too high.
 
 78.
 
@@ -1203,7 +1255,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Test the given points. At $x = 24.2$: $0.6(24.2)^2 \approx 351$ (actual 337). At $x = 38.2$: $0.6(38.2)^2 \approx 876$ (actual 857). Choice C adds 100, giving about 976 at $x = 38.2$, too high. Choices A and B give $6(38.2)^2 \approx 8{,}755$ or more, far too high.
 
 79.
 
@@ -1219,7 +1271,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line predicts a greater $y$-value than the actual value when the point lies below the line. Counting the points below the line gives 7. The other 6 points lie above it.
 
 80.
 
@@ -1235,7 +1287,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line goes from $(0, 10)$ to $(9, 0)$, so its slope is $\frac{0 - 10}{9 - 0} \approx -1.1$. The closest choice is $-1.2$. The line falls, so the slope is negative.
 
 81.
 
@@ -1250,7 +1302,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line passes through the origin and through about $(8.9, 16)$, so its slope is about $\frac{16}{8.9} \approx 1.8$.
 
 82.
 
@@ -1265,7 +1317,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The point $(9.0, 6.0)$ lies above the line, which is at about 5.1 when $x = 9$. The other three points lie below the line.
 
 83.
 
@@ -1280,7 +1332,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line crosses the y-axis at about $y = 3.2$, so the y-intercept is about $(0, 3.21)$.
 
 84.
 
@@ -1295,7 +1347,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. All the choices have vertex $(4.81, 0.20)$, so test a far point. The data reach about 3 at $x = 27$, which is $27 - 4.81 = 22.19$ units from the vertex. For choice A: $0.006(22.19)^2 + 0.20 \approx 3.15$, close to 3. Choice B gives about 29.7 there, and choices C and D are even larger.
 
 85.
 
@@ -1310,7 +1362,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise from about $(1, 3)$ to about $(10, 23.4)$, a slope of about $\frac{20.4}{9} \approx 2.3$, and a line through them crosses the y-axis near 0. Only $y = 0.2 + 2.36x$ has a slope near 2.3 and a y-intercept near 0. Choice C swaps the slope and the intercept, and choices B and D have negative slopes.
 
 86.
 
@@ -1325,7 +1377,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The data start near $y = 5$ at $x = 0$ and roughly double for each increase of 1 in $x$, reaching about 82 at $x = 4$. For $y = 5(2)^x$: at $x = 4$, $5\cdot 16 = 80$. Choice B decreases, and choices A and D grow much too fast (for example, $2(5)^4 = 1{,}250$).
 
 87.
 
@@ -1340,7 +1392,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise from $(1, 3)$ to $(10, 25)$, a slope of about $\frac{22}{9} \approx 2.4$, and a line through them crosses the y-axis near 0. Only $y = 0.2 + 2.53x$ has a slope near 2.5 and a y-intercept near 0. Choice C swaps the slope and the intercept, and choices B and D have negative slopes.
 
 88.
 
@@ -1355,7 +1407,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A point's actual $y$-value is greater than the predicted value when the point lies above the line. The points above the line are near $x = 0.25$, $1$, $2$, $4.4$, $6.2$ and $9.3$, which makes 6.
 
 89.
 
@@ -1370,7 +1422,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise from $(1, 3)$ to $(7, 16)$, a slope of about $\frac{13}{6} \approx 2.2$, and a line through them crosses the y-axis near 0. Only $y = 0.2 + 2.33x$ has a slope above 2 and a y-intercept near 0. Choice C swaps the slope and the intercept, and choices B and D have negative slopes.
 
 90.
 
@@ -1385,7 +1437,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise to the right, from about $(0, 100)$ to $(700, 650)$, a slope of about $\frac{550}{700} \approx 0.79$, with a y-intercept near 75 to 100. Only $y = 75.14 + 0.86x$ has a positive slope below 1 and a positive y-intercept. Choice B has a negative slope, choice C has a slope of 75.14, and choice D has a negative y-intercept.
 
 91.
 
@@ -1400,7 +1452,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise from $(1, 3)$ to $(10, 25)$, a slope of about $\frac{22}{9} \approx 2.4$, and a line through them crosses the y-axis near 0. Only $y = 0.2 + 2.53x$ has a slope near 2.5 and a y-intercept near 0. Choice C swaps the slope and the intercept, and choices B and D have negative slopes.
 
 92.
 
@@ -1416,7 +1468,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Add the volumes for the 8 seasons: $0 + 10 + 17 + 20 + 33 + 40 + 48 + 59 = 227$ quarts. Choice C is only the volume in season 6.
 
 93.
 
@@ -1431,7 +1483,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From $x = 3$ to $x = 5$ the temperature falls from 14°C to 9°C, so the average rate of change is $\frac{9 - 14}{5 - 3} = -2.5$°C per minute, which is negative. In the other periods the temperature at the end is higher than at the start (for example, 14 to 23 from $x = 3$ to $x = 7$).
 
 94.
 
@@ -1446,7 +1498,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise from $(1, 3)$ to $(10, 22)$, a slope of about $\frac{19}{9} \approx 2.1$, and a line through them crosses the y-axis near 0. Only $y = 0.2 + 2.25x$ has a slope near 2 and a y-intercept near 0. Choice C swaps the slope and the intercept, and choices B and D have negative slopes.
 
 95.
 
@@ -1461,7 +1513,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The point $(7.0, 9.0)$ lies above the line, which is at about 8.1 when $x = 7$. The other three points lie below the line.
 
 96.
 
@@ -1476,6 +1528,6 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. All the choices except D have vertex $(4.46, 0.24)$, which matches the low, flat part of the data near $x = 0$ to 5. Choice D's vertex is at $x = -4.46$. Test a far point: the data reach 3 at $x = 27$, which is $27 - 4.46 = 22.54$ units from the vertex. For choice A: $0.005(22.54)^2 + 0.24 \approx 2.78$, close to 3. Choice B gives about 25.6 there, and choice C is even larger.
 
 `});

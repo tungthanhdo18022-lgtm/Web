@@ -17,7 +17,7 @@ Answer: 21/29
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 21/29. Since $\tan A = \frac{21}{20}$, the legs of triangle $ABC$ are 21 (opposite $A$) and 20 (adjacent), so the hypotenuse is $\sqrt{21^2 + 20^2} = \sqrt{841} = 29$. Then $\sin A = \frac{21}{29}$. Angle $D$ corresponds to angle $A$, so they are equal, and $\sin D = \frac{21}{29}$. (The 2.4 scale factor does not change angles.)
 
 
 2.
@@ -31,7 +31,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For acute angles, $\cos Q = \sin R$ means $Q + R = 90$. So $(x + 61) + (4x + 4) = 90$, giving $5x = 25$ and $x = 5$.
 
 
 3.
@@ -45,7 +45,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $\frac{7\pi}{4}$ is in Quadrant IV with reference angle $\frac{\pi}{4}$. Cosine is positive there, so $\cos F = \frac{\sqrt{2}}{2}$.
 
 
 4.
@@ -59,7 +59,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $\frac{3\pi}{4}$ is in Quadrant II with reference angle $\frac{\pi}{4}$. Sine is positive there, so $\sin F = \frac{\sqrt{2}}{2}$.
 
 
 5.
@@ -73,7 +73,7 @@ Answer: 66/67
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 66/67. In the figure, the right angle is at $S$ and the hypotenuse is $RT = 67$. The side opposite $R$ is $TS = \sqrt{67^2 - 133} = \sqrt{4489 - 133} = \sqrt{4356} = 66$. So $\sin R = \frac{66}{67}$.
 
 
 6.
@@ -87,7 +87,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. With the right angle at $B$, $\cos A = \frac{AB}{AC} = \frac{3}{5}$, so the sides are in the ratio $AB : BC : AC = 3 : 4 : 5$. Since $BC = 260 = 4 \cdot 65$, $AB = 3 \cdot 65 = 195$. Choice A is the hypotenuse $AC$.
 
 
 7.
@@ -105,7 +105,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the right angle is at $C$, the side adjacent to $A$ is $AC = 42$, and the hypotenuse is $AB = 43$. So $\cos A = \frac{42}{43}$.
 
 
 8.
@@ -119,7 +119,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Since $R + S = 90^\circ$, the sine of one angle equals the cosine of the other: $\cos S = \sin R = \frac{3\sqrt{17}}{13}$.
 
 
 9.
@@ -137,7 +137,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the side opposite the angle $y^\circ$ is 5 and the hypotenuse is 37. So $\sin y^\circ = \frac{5}{37}$.
 
 
 10.
@@ -155,7 +155,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the right angle is at $Z$. $\sin X = \frac{ZY}{XY}$ (opposite over hypotenuse), and $\cos Y = \frac{ZY}{XY}$ too, since $ZY$ is adjacent to $Y$. So $\sin X = \cos Y$.
 
 
 11.
@@ -173,7 +173,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, the right angle is at $B$ and the hypotenuse is $AC = 14$. Side $AB$ is opposite the $58^\circ$ angle at $C$, so $\sin 58^\circ = \frac{AB}{14}$ and $AB = 14\sin 58^\circ$.
 
 
 12.
@@ -191,7 +191,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the side opposite the angle $x^\circ$ is 63 and the hypotenuse is 73. So $\sin x^\circ = \frac{63}{73}$.
 
 
 13.
@@ -205,7 +205,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Tangent repeats every $\pi$. Since $\frac{50\pi}{3} = 16\pi + \frac{2\pi}{3}$, $\tan\frac{50\pi}{3} = \tan\frac{2\pi}{3}$. The angle $\frac{2\pi}{3}$ is in Quadrant II with reference angle $\frac{\pi}{3}$, and tangent is negative there, so the value is $-\sqrt{3}$.
 
 
 14.
@@ -219,7 +219,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Angles $A$ and $B$ are acute, so the right angle is at $C$. Then $\tan B = \frac{AC}{BC}$ (opposite over adjacent), so $\frac{21.2}{BC} = \frac{1}{6}$ and $BC = 6 \cdot 21.2 = 127.2$. Choice A divides by 6 instead of multiplying.
 
 
 15.
@@ -233,7 +233,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $\frac{5\pi}{4}$ is in Quadrant III with reference angle $\frac{\pi}{4}$. Cosine is negative there, so $\cos C = -\frac{\sqrt{2}}{2}$.
 
 
 16.
@@ -247,7 +247,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. To convert radians to degrees, multiply by $\frac{180^\circ}{\pi}$: $-\frac{3}{4}\pi \cdot \frac{180^\circ}{\pi}$ (which equals $-135^\circ$). Choice B multiplies by the wrong conversion factor.
 
 
 17.
@@ -261,7 +261,7 @@ Answer: 77/78
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 77/78. In the figure, the right angle is at $S$ and the hypotenuse is $RT = 78$. The side opposite $R$ is $TS = \sqrt{78^2 - 155} = \sqrt{6084 - 155} = \sqrt{5929} = 77$. So $\sin R = \frac{77}{78}$.
 
 
 18.
@@ -275,7 +275,7 @@ Answer: 78/79
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 78/79. In the figure, the right angle is at $S$ and the hypotenuse is $RT = 79$. The side opposite $R$ is $TS = \sqrt{79^2 - 157} = \sqrt{6241 - 157} = \sqrt{6084} = 78$. So $\sin R = \frac{78}{79}$.
 
 
 19.
@@ -286,7 +286,11 @@ Answer: 1.485
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.485. Use the cofunction identities: $\cos(90 - a)^\circ = \sin a^\circ$ and $\sin(90 - b)^\circ = \cos b^\circ$.
+
+With $y = 0$, $\sin(a + y)^\circ = \sin a^\circ$, so the expression becomes $2\sin a^\circ \cos b^\circ + \sin a^\circ \cos b^\circ = 3\sin a^\circ \cos b^\circ$.
+
+Substitute: $3(0.50)(0.99) = 1.485$.
 
 
 20.
@@ -300,7 +304,7 @@ Answer: 52/53
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 52/53. In the figure, the right angle is at $S$ and the hypotenuse is $RT = 53$. The side opposite $R$ is $TS = \sqrt{53^2 - 105} = \sqrt{2809 - 105} = \sqrt{2704} = 52$. So $\sin R = \frac{52}{53}$.
 
 
 21.
@@ -314,7 +318,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. $T = \frac{5\pi}{6} + \frac{7\pi}{12} = \frac{10\pi}{12} + \frac{7\pi}{12} = \frac{17\pi}{12}$ radians. In degrees: $\frac{17\pi}{12} \cdot \frac{180}{\pi} = 17 \cdot 15 = 255$. Choice B is angle $R$ alone.
 
 
 22.
@@ -328,7 +332,7 @@ Answer: 340.8
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 340.8. In the figure, $\tan\theta = \frac{28.4}{x}$. The law requires $\frac{28.4}{x} \le \frac{1}{12}$, so $x \ge 12 \cdot 28.4 = 340.8$. The least possible $x$ is 340.8 inches.
 
 
 23.
@@ -342,7 +346,7 @@ Answer: 83/84
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 83/84. In the figure, the right angle is at $S$ and the hypotenuse is $RT = 84$. The side opposite $R$ is $TS = \sqrt{84^2 - 167} = \sqrt{7056 - 167} = \sqrt{6889} = 83$. So $\sin R = \frac{83}{84}$.
 
 
 24.
@@ -352,11 +356,11 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 Note: Figure not drawn to scale.
 
 Right triangle $ABC$ is shown. What is the value of $\sin A$?
-Answer: 0.8660
+Answer: .8660; 0.866
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is .8660 (or 0.866). In the figure, the right angle is at $C$, $AC = 19$ and the hypotenuse is $AB = 38$. Then $BC = \sqrt{38^2 - 19^2} = 19\sqrt{3}$, so $\sin A = \frac{19\sqrt{3}}{38} = \frac{\sqrt{3}}{2} \approx 0.8660$.
 
 
 25.
@@ -366,7 +370,7 @@ Answer: 4/5
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4/5. Since $J$ is the right angle, $K$ and $L$ add to $90^\circ$, so $\cos L = \sin K$. With $\cos K = \frac{36}{60}$, the hypotenuse is 60 and the side adjacent to $K$ is 36, so the opposite side is $\sqrt{60^2 - 36^2} = 48$. Then $\cos L = \sin K = \frac{48}{60} = \frac{4}{5}$.
 
 
 26.
@@ -380,7 +384,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $18\pi$ is 9 full turns, so it ends at the same point as angle 0 on the unit circle, $(1, 0)$. So $\sin 18\pi = 0$.
 
 
 27.
@@ -398,7 +402,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $R$, so $\overline{QS}$ is the hypotenuse, and $RS = 17$ is the side opposite angle $Q$. Then $\sin Q = \frac{17}{QS}$, so $QS = \frac{17}{\sin Q}$.
 
 
 28.
@@ -412,7 +416,7 @@ Answer: 22
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 22. In the figure, the side opposite the angle $x^\circ$ is 22 and the hypotenuse is $c$, so $\sin x^\circ = \frac{22}{c}$ and $k = 22$.
 
 
 29.
@@ -426,7 +430,7 @@ Answer: 28
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 28. In the figure, the side opposite the angle $x^\circ$ is 28 and the hypotenuse is $c$, so $\sin x^\circ = \frac{28}{c}$ and $k = 28$.
 
 
 30.
@@ -440,7 +444,7 @@ Answer: 3/5
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/5. In the figure, the right angle is at $A$. The side adjacent to $B$ is $AB = 15$ and the hypotenuse is $BC = 25$, so $\cos B = \frac{15}{25} = \frac{3}{5}$.
 
 
 31.
@@ -454,7 +458,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $T = 3 \cdot \frac{8\pi}{13}$ radians. To convert to degrees, multiply by $\frac{180}{\pi}$: $\frac{8\pi}{13} \cdot \frac{180}{\pi} \cdot 3 = \frac{8}{13}(180)(3)$. Choice D forgets to cancel $\pi$.
 
 
 32.
@@ -472,7 +476,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the height from $Z$ to $\overline{XY}$ is $XZ\sin 53^\circ = 19\sin 53^\circ$. Area $= \frac{1}{2} \cdot 24 \cdot 19\sin 53^\circ = 228\sin 53^\circ$. Choice A forgets the $\frac{1}{2}$.
 
 
 33.
@@ -486,7 +490,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Since $R + S = 90^\circ$, the sine of one angle equals the cosine of the other: $\cos S = \sin R = \frac{\sqrt{11}}{6}$.
 
 
 34.
@@ -504,7 +508,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the height from $Z$ to $\overline{XY}$ is $XZ\sin 54^\circ = 19\sin 54^\circ$. Area $= \frac{1}{2} \cdot 26 \cdot 19\sin 54^\circ = 247\sin 54^\circ$. Choice D forgets the $\frac{1}{2}$.
 
 
 35.
@@ -522,7 +526,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the height from $Z$ to $\overline{XY}$ is $XZ\sin 52^\circ = 17\sin 52^\circ$. Area $= \frac{1}{2} \cdot 24 \cdot 17\sin 52^\circ = 204\sin 52^\circ$. Choice D forgets the $\frac{1}{2}$.
 
 
 36.
@@ -540,7 +544,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the figure, the right angle is at $B$ and the hypotenuse is $AC = 25$. $\tan C = \frac{AB}{BC} = \frac{3}{4}$, so the sides are in the ratio $AB : BC : AC = 3 : 4 : 5$. Since $25 = 5 \cdot 5$, $AB = 3 \cdot 5 = 15$. Choice D is $BC$.
 
 
 37.
@@ -558,7 +562,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, the side opposite the angle $x^\circ$ is 40 and the adjacent side is 39. So $\tan x^\circ = \frac{40}{39}$ and $c = 40$.
 
 
 38.
@@ -572,7 +576,7 @@ Answer: 1.732
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.732. In the figure, the right angle is at $B$ and $\angle C = 30^\circ$, so $\angle A = 60^\circ$. Then $\tan A = \tan 60^\circ = \sqrt{3} \approx 1.732$. (The length 108 is not needed.)
 
 
 39.
@@ -586,7 +590,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{\pi}{6}$ radians is $30^\circ$, and $\tan 30^\circ = \frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}$.
 
 
 40.
@@ -600,7 +604,7 @@ Answer: 1/2
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. In the figure, the right angle is at $B$ and $\angle C = 30^\circ$, so $\angle A = 60^\circ$. Then $\cos A = \cos 60^\circ = \frac{1}{2}$. (The length of $BC$ is not needed.)
 
 
 41.
@@ -614,7 +618,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $\frac{\pi}{3}$ radians is $60^\circ$, and $\cos 60^\circ = \frac{1}{2}$.
 
 
 42.
@@ -628,7 +632,7 @@ Answer: 349.2
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 349.2. In the figure, $\tan\theta = \frac{29.1}{x}$. The law requires $\frac{29.1}{x} \le \frac{1}{12}$, so $x \ge 12 \cdot 29.1 = 349.2$. The least possible $x$ is 349.2 inches.
 
 
 43.
@@ -646,7 +650,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $R$, so $\overline{QS}$ is the hypotenuse, and $RS = 47$ is the side opposite angle $Q$. Then $\sin Q = \frac{47}{QS}$, so $QS = \frac{47}{\sin Q}$.
 
 
 44.
@@ -656,7 +660,7 @@ Answer: 5/3
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5/3. A point on the unit circle at angle $p$ from $(1, 0)$ has coordinates $(\cos p, \pm\sin p)$. Here $\cos p = \frac{5}{\sqrt{34}}$, and since $p$ is the measure of angle $AOB$ (between 0 and $\pi$), $\sin p = \frac{3}{\sqrt{34}}$, which is positive. So $\frac{\cos p}{\sin p} = \frac{5/\sqrt{34}}{3/\sqrt{34}} = \frac{5}{3}$.
 
 
 45.
@@ -670,7 +674,17 @@ Answer: 40/9
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 40/9.
+
+In the figure, angle $BAC$ is a right angle and $\overline{AD}$ is perpendicular to $\overline{BC}$, so $\overline{AD}$ is the altitude to the hypotenuse.
+
+In right triangle $ABD$, $\angle BAD = 90° - w°$. Then $\angle CAD = 90° - \angle BAD = w°$, so $z = w$ and $\tan z° = \tan w°$.
+
+Since $\cos w° = \frac{9}{41}$, take adjacent side 9 and hypotenuse 41. The opposite side is $\sqrt{41^2 - 9^2} = \sqrt{1{,}600} = 40$.
+
+So $\tan z° = \tan w° = \frac{40}{9}$.
+
+(The length $AD = 178$ is not needed; using it as a side of triangle $ABC$ is the common trap.)
 
 
 46.
@@ -688,7 +702,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $R$, so $\overline{QS}$ is the hypotenuse and $SR = 24$ is the side opposite angle $Q$. Then $\sin Q = \frac{24}{QS}$, so $QS = \frac{24}{\sin Q}$. Choice C would use $\cos Q$, but 24 is not adjacent to $Q$.
 
 
 47.
@@ -702,7 +716,7 @@ Answer: 25
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 25. The side opposite the angle $x°$ is 25 and the hypotenuse is $c$, so $\sin x° = \frac{25}{c}$ and $k = 25$.
 
 
 48.
@@ -712,11 +726,19 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 Note: Figure not drawn to scale.
 
 In the triangle shown, what is the value of $\cos x°$?
-Answer: 0.3928
+Answer: 11/28; .3928; .3929
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11/28 (or .3928 or .3929).
+
+In the figure, the right angle is at the bottom left, so the side of length 28 is the hypotenuse.
+
+The leg of length 11 touches the angle $x°$, so it is the adjacent side.
+
+$\cos x° = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{11}{28} \approx 0.3928$.
+
+A common mistake is to use 11 as the opposite side, which gives $\sin x°$ instead.
 
 
 49.
@@ -726,7 +748,7 @@ Answer: 392
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 392. Angle $Y$ is the right angle, so $\overline{XY}$ is the leg opposite the $38°$ angle and $\overline{YZ}$ is the adjacent leg: $XY = 28\tan 38°$. The area is $\frac{1}{2}\cdot 28 \cdot 28\tan 38° = 392\tan 38°$, so $k = 392$.
 
 
 50.
@@ -740,7 +762,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since $\tan A = \sqrt{3}$, $A = 60°$, and in the similar triangle $D = 60°$. With the right angle at $F$, $\overline{DF}$ is the leg adjacent to $D$ and $\overline{DE}$ is the hypotenuse. So $\cos 60° = \frac{53}{DE}$, which gives $\frac{1}{2} = \frac{53}{DE}$ and $DE = 106$.
 
 
 51.
@@ -755,7 +777,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The longest side is $TR = 520$, so the right angle is at $S$ (check: $504^2 + 128^2 = 270{,}400 = 520^2$). Since $W$ corresponds to $T$, $\tan W = \tan T = \frac{\text{opposite}}{\text{adjacent}} = \frac{RS}{ST} = \frac{504}{128} = \frac{63}{16}$. Choice B is $\tan R$.
 
 
 52.
@@ -769,7 +791,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Convert: $\frac{\pi}{10}\cdot\frac{180}{\pi} = 18$ degrees. So $9n = 18$ and $n = 2$.
 
 
 53.
@@ -787,7 +809,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $B$, so $AC = 43$ is the hypotenuse and $AB = 23$ is the leg adjacent to angle $A$. So $\cos A = \frac{23}{43}$.
 
 
 54.
@@ -805,7 +827,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $R$, and angle $y°$ is at $S$. The side opposite $S$ is $QR = 3$ and the adjacent leg is $RS = 7$, so $\tan y° = \frac{3}{7}$. Choice D is $\tan Q$.
 
 
 55.
@@ -815,7 +837,7 @@ Answer: 48.25
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 48.25. Solve $8x - 13 = 321$: $8x = 334$, so $x = 41.75$. Since $\cos A = \sin B$ for acute angles, $A + B = 90°$, so $B = 90 - 41.75 = 48.25$.
 
 
 56.
@@ -833,7 +855,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypotenuse is 63, and the side opposite the angle $x°$ is the leg of length 53. So $\sin x° = \frac{53}{63}$.
 
 
 57.
@@ -851,7 +873,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypotenuse is 57, and the side opposite the angle $x°$ is the leg of length 47. So $\sin x° = \frac{47}{57}$.
 
 
 58.
@@ -869,7 +891,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $B$, so $AC = 40$ is the hypotenuse and $AB = 27$ is the leg adjacent to angle $A$. So $\cos A = \frac{27}{40}$.
 
 
 59.
@@ -887,7 +909,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $B$, so $AC = 48$ is the hypotenuse and $AB = 25$ is the leg adjacent to angle $A$. So $\cos A = \frac{25}{48}$.
 
 
 60.
@@ -901,7 +923,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Since $180° = \pi$ radians, $(36\cdot 180)° = 36\pi$ radians.
 
 
 61.
@@ -919,7 +941,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $R$, and angle $y°$ is at $S$. The side opposite $S$ is $QR = 4$ and the adjacent leg is $RS = 10$, so $\tan y° = \frac{4}{10}$. Choice D is $\tan Q$.
 
 
 62.
@@ -933,7 +955,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Since $2\pi$ radians $= 360°$, $(53)(2)\pi$ radians $= (53)(360)$ degrees.
 
 
 63.
@@ -951,7 +973,17 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+In the figure, the right angle of triangle $RST$ is at $T$, and $X$ and $Z$ lie on $\overline{RS}$. Since $\overline{XY} \parallel \overline{TS}$, angle $X$ equals angle $S$ (corresponding angles), so $\sin X = \sin S$.
+
+From $\tan R = \frac{216}{713}$: the side opposite $R$ is $TS = 216$ and the side adjacent to $R$ is $RT = 713$ (or a multiple of these).
+
+Hypotenuse: $RS = \sqrt{216^2 + 713^2} = \sqrt{46{,}656 + 508{,}369} = \sqrt{555{,}025} = 745$.
+
+$\sin S = \frac{RT}{RS} = \frac{713}{745}$, so $\sin X = \frac{713}{745}$.
+
+Choice B is $\sin R$, not $\sin X$; choice A adds the legs instead of using the Pythagorean theorem; choice D is $\frac{1}{\tan R}$.
 
 
 64.
@@ -969,7 +1001,17 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+In the figure, the right angle of triangle $RST$ is at $T$, and $X$ and $Z$ lie on $\overline{RS}$. Since $\overline{XY} \parallel \overline{TS}$, angle $X$ equals angle $S$ (corresponding angles), so $\sin X = \sin S$.
+
+From $\tan R = \frac{140}{171}$: the side opposite $R$ is $TS = 140$ and the side adjacent to $R$ is $RT = 171$ (or a multiple of these).
+
+Hypotenuse: $RS = \sqrt{140^2 + 171^2} = \sqrt{19{,}600 + 29{,}241} = \sqrt{48{,}841} = 221$.
+
+$\sin S = \frac{RT}{RS} = \frac{171}{221}$, so $\sin X = \frac{171}{221}$.
+
+Choice B is $\sin R$, not $\sin X$; choice A adds the legs instead of using the Pythagorean theorem; choice D is $\frac{1}{\tan R}$.
 
 
 65.
@@ -983,7 +1025,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Since $RS = ST$, the altitude from $S$ meets $\overline{RT}$ at its midpoint, 24 units from $R$. Then $\tan R = \frac{h}{24} = \frac{7}{24}$, so the height is $h = 7$. Area $= \frac{1}{2}\cdot 48 \cdot 7 = 168$. Choice D forgets the $\frac{1}{2}$.
 
 
 66.
@@ -1001,7 +1043,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The right angle is at $R$, and angle $y°$ is at $S$. The side opposite $S$ is $QR = 4$ and the adjacent leg is $RS = 9$, so $\tan y° = \frac{4}{9}$. Choice D is $\tan Q$.
 
 
 67.
@@ -1015,7 +1057,7 @@ Answer: 58
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 58. The right angle is at $K$, so $JL = 59$ is the hypotenuse and $\overline{KL}$ is the leg adjacent to angle $y°$ at $L$. Since $\cos y° = \frac{KL}{59} = \frac{58}{59}$, $KL = 58$.
 
 
 68.
@@ -1029,7 +1071,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $L = 12\cdot\frac{\pi}{2(12)} = \frac{\pi}{2}$ radians, and $\frac{\pi}{2}$ radians $= 90°$.
 
 
 69.
@@ -1043,7 +1085,7 @@ Answer: 23
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 23. The right angle is at $K$, so $JL = 24$ is the hypotenuse and $\overline{KL}$ is the leg adjacent to angle $y°$ at $L$. Since $\cos y° = \frac{KL}{24} = \frac{23}{24}$, $KL = 23$.
 
 
 70.
@@ -1057,7 +1099,7 @@ Answer: 54
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 54. The right angle is at $K$, so $JL = 55$ is the hypotenuse and $\overline{KL}$ is the leg adjacent to angle $y°$ at $L$. Since $\cos y° = \frac{KL}{55} = \frac{54}{55}$, $KL = 54$.
 
 
 71.
@@ -1071,7 +1113,7 @@ Answer: 31
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 31. The right angle is at $K$, so $JL = 32$ is the hypotenuse and $\overline{KL}$ is the leg adjacent to angle $y°$ at $L$. Since $\cos y° = \frac{KL}{32} = \frac{31}{32}$, $KL = 31$.
 
 
 72.
@@ -1089,7 +1131,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $B$, so $AC = 90$ is the hypotenuse. Since $\tan C = \frac{AB}{BC} = \frac{3}{4}$, the sides are in the ratio $3 : 4 : 5$ ($AB : BC : AC$). So $AB = \frac{3}{5}\cdot 90 = 54$.
 
 
 73.
@@ -1103,7 +1145,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{\sin X}{\cos Y} = 1$ means $\sin X = \cos 32°$. For acute angles, $\sin X = \cos Y$ when $X + Y = 90°$, so $X = 90 - 32 = 58$.
 
 
 74.
@@ -1117,7 +1159,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Similar triangles have equal corresponding angles, so $\sin D = \sin A$. With the right angle at $C$, $\tan A = \frac{612}{35}$ gives legs 612 (opposite) and 35 (adjacent), and hypotenuse $\sqrt{612^2 + 35^2} = \sqrt{375{,}769} = 613$. So $\sin D = \frac{612}{613}$.
 
 
 75.
@@ -1131,7 +1173,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $B$, so $A + C = 90°$ and $\sin C = \cos A = \frac{14}{\sqrt{421}}$. Angle $F$ corresponds to angle $C$, so $\sin F = \frac{14}{\sqrt{421}}$ and $\frac{1}{\sin F} = \frac{\sqrt{421}}{14}$. Choice B is $\sin F$ itself, not its reciprocal.
 
 
 76.
@@ -1145,7 +1187,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiply by $\frac{\pi}{180}$: $45\cdot\frac{\pi}{180} = \frac{1}{4}\pi$.
 
 
 77.
@@ -1163,7 +1205,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $B$, so $AC = 55$ is the hypotenuse. Since $\tan C = \frac{AB}{BC} = \frac{3}{4}$, the sides are in the ratio $3 : 4 : 5$ ($AB : BC : AC$). So $AB = \frac{3}{5}\cdot 55 = 33$.
 
 
 78.
@@ -1181,7 +1223,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $R$, so $\overline{QS}$ is the hypotenuse and $SR = 37$ is the side opposite angle $Q$. Then $\sin Q = \frac{37}{QS}$, so $QS = \frac{37}{\sin Q}$. Choice C would use $\cos Q$, but 37 is not adjacent to $Q$.
 
 
 79.
@@ -1199,7 +1241,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $R$, so $\overline{QS}$ is the hypotenuse and $SR = 23$ is the side opposite angle $Q$. Then $\sin Q = \frac{23}{QS}$, so $QS = \frac{23}{\sin Q}$. Choice C would use $\cos Q$, but 23 is not adjacent to $Q$.
 
 
 80.
@@ -1213,7 +1255,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Triangle $XWY$ has a right angle at $W$, so $\tan Y = \frac{WX}{WY} = \frac{507}{676} = \frac{3}{4}$. Since angle $X$ is $90°$, $Y + Z = 90°$, so $\tan Z = \frac{1}{\tan Y} = \frac{4}{3}$. Choice C is $\tan Y$.
 
 
 81.
@@ -1231,7 +1273,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The right angle is at $Z$. The side opposite $X$ is $YZ = 7$ and the adjacent leg is $XZ = 24$, so $\tan X = \frac{7}{24}$. Choice C is $\tan Y$.
 
 
 82.
@@ -1245,7 +1287,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Since $180° = \pi$ radians, $(22\cdot 180)° = 22\pi$ radians.
 
 
 83.
@@ -1263,7 +1305,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $Z$. The side opposite $X$ is $YZ = 204$ and the adjacent leg is $XZ = 272$, so $\tan X = \frac{204}{272} = \frac{3}{4}$. Choice A is $\tan Y$.
 
 
 84.
@@ -1277,7 +1319,15 @@ Answer: 44
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 44.
+
+In the figure, the right angle is at $A$, so the area is $\frac{1}{2}\cdot AB \cdot AC$, with $AB = 4$.
+
+$BC = 22$ is the hypotenuse, and $\overline{AC}$ is the leg adjacent to the angle $x°$ at $C$, so $AC = 22\cos x°$.
+
+Area $= \frac{1}{2}\cdot 4 \cdot 22\cos x° = 44\cos x°$, so $k = 44$.
+
+A common mistake is to write $AC = 22\sin x°$; $\overline{AC}$ is adjacent to the angle at $C$, so it uses cosine.
 
 
 85.
@@ -1291,7 +1341,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $\frac{\pi}{3}$ radians $= 60°$, so $G = 145 - 60 = 85°$ and $H = 85 + 10 = 95°$. In radians, $95\cdot\frac{\pi}{180} = \frac{19\pi}{36}$.
 
 
 86.
@@ -1308,7 +1358,19 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct.
+
+$\tan A = \frac{\sqrt{3}}{3}$ at $A = \frac{\pi}{6}$. Tangent repeats every $\pi$, and in $[0, 2\pi)$ the angles with this tangent are $\frac{\pi}{6}$ and $\frac{7\pi}{6}$. At $\frac{5\pi}{6}$, $\tan = -\frac{\sqrt{3}}{3}$.
+
+Remove full turns ($2\pi = \frac{12\pi}{6}$) from each angle:
+
+I. $\frac{25\pi}{6} - 4\pi = \frac{\pi}{6}$, so $\tan = \frac{\sqrt{3}}{3}$. Works.
+
+II. $\frac{53\pi}{6} - 8\pi = \frac{5\pi}{6}$, so $\tan = -\frac{\sqrt{3}}{3}$. Does not work.
+
+III. $\frac{77\pi}{6} - 12\pi = \frac{5\pi}{6}$, so $\tan = -\frac{\sqrt{3}}{3}$. Does not work.
+
+Only I works. The trap is ignoring the sign: II and III have the right reference angle, $\frac{\pi}{6}$, but lie in the second quadrant, where tangent is negative.
 
 
 87.
@@ -1326,7 +1388,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $B$, so $AC = 19$ is the hypotenuse, and $\overline{AB}$ is the side opposite the $53°$ angle at $C$. So $\sin 53° = \frac{AB}{19}$ and $AB = 19\sin 53°$. Choice A gives $BC$.
 
 
 88.
@@ -1344,7 +1406,19 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+In every triangle the right angle is at $Q$, so $\cos P = \frac{PQ}{PR}$, and $\cos P = \frac{1}{2}$ exactly when $P = 60°$.
+
+A: $\sin P = \frac{QR}{PR} = \frac{38}{76} = \frac{1}{2}$, so $P = 30°$ and $\cos P = \frac{\sqrt{3}}{2}$.
+
+B: $R = 60°$, so $P = 90 - 60 = 30°$ and $\cos P = \frac{\sqrt{3}}{2}$.
+
+C: $R = 30°$, so $P = 90 - 30 = 60°$ and $\cos P = \frac{1}{2}$. This works.
+
+D: $PR = \sqrt{38^2 + 76^2} = 38\sqrt{5}$, so $\cos P = \frac{38}{38\sqrt{5}} = \frac{1}{\sqrt{5}}$.
+
+Choices A and B are traps: they have $\cos R = \frac{1}{2}$ (or $\sin P = \frac{1}{2}$), not $\cos P = \frac{1}{2}$.
 
 
 89.
@@ -1362,7 +1436,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $B$, so $AC = 49$ is the hypotenuse and $AB = 26$ is the leg adjacent to angle $A$. So $\cos A = \frac{26}{49}$.
 
 
 90.
@@ -1376,7 +1450,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The angles sum to $180°$: $90b + 69a + 21a = 180$, so $a + b = 2$. We know $\cos L = \sin K$ when $K + L = 90°$, that is, when $90a = 90$ and $a = 1$. But $a$ is not fixed: for $a = 1$ the values are equal, while for $a = 0.5$ ($K = 34.5°$, $L = 10.5°$) $\cos L \approx 0.98 > \sin K \approx 0.57$. So the comparison cannot be determined.
 
 
 91.
@@ -1394,7 +1468,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $H$ and angle $G = 60°$, so $F = 90 - 60 = 30°$. Then $\cos F = \cos 30° = \frac{\sqrt{3}}{2}$. Choice B is $\cos G$.
 
 
 92.
@@ -1412,7 +1486,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $B$, so $AC = 43$ is the hypotenuse and $AB = 22$ is the leg adjacent to angle $A$. So $\cos A = \frac{22}{43}$.
 
 
 93.
@@ -1430,7 +1504,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, triangle $AEC$ has a right angle at $E$, so angles $A$ and $C$ are complementary. For complementary angles, $\sin C = \cos A = 0.65$.
 
 
 94.
@@ -1444,7 +1518,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The angles sum to $180°$: $90b + 66a + 24a = 180$, so $a + b = 2$. We know $\cos L = \sin K$ when $K + L = 90°$, that is, when $90a = 90$ and $a = 1$. But $a$ is not fixed: for $a = 1$ the values are equal, while for $a = 0.5$ ($K = 33°$, $L = 12°$) $\cos L \approx 0.98 > \sin K \approx 0.54$. So the comparison cannot be determined.
 
 
 95.
@@ -1458,7 +1532,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Corresponding angles of similar triangles are equal, so angle $J$ equals angle $F$ and $\sin(J) = \sin(F) = \frac{144}{145}$.
 
 
 96.
@@ -1476,7 +1550,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at $K$, so $JL = 35$ is the hypotenuse. Since $\tan L = \frac{JK}{KL} = \frac{3}{4}$, the sides are in the ratio $3 : 4 : 5$ ($JK : KL : JL$). So $JK = \frac{3}{5}\cdot 35 = 21$.
 
 
 97.
@@ -1494,7 +1568,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $R$, so $\overline{QS}$ is the hypotenuse and $SR = 22$ is the side opposite angle $Q$. Then $\sin Q = \frac{22}{QS}$, so $QS = \frac{22}{\sin Q}$. Choice C would use $\cos Q$, but 22 is not adjacent to $Q$.
 
 
 98.
@@ -1508,7 +1582,17 @@ Answer: 40/9
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 40/9.
+
+In the figure, angle $BAC$ is a right angle and $\overline{AD}$ is perpendicular to $\overline{BC}$, so $\overline{AD}$ is the altitude to the hypotenuse.
+
+In right triangle $ABD$, $\angle BAD = 90° - w°$. Then $\angle CAD = 90° - \angle BAD = w°$, so $z = w$ and $\tan z° = \tan w°$.
+
+Since $\cos w° = \frac{9}{41}$, take adjacent side 9 and hypotenuse 41. The opposite side is $\sqrt{41^2 - 9^2} = \sqrt{1{,}600} = 40$.
+
+So $\tan z° = \tan w° = \frac{40}{9}$.
+
+(The length $AD = 143$ is not needed; using it as a side of triangle $ABC$ is the common trap.)
 
 
 99.
@@ -1522,7 +1606,7 @@ Answer: 64
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 64. The right angle is at $R$, so $\overline{PQ}$ is the hypotenuse and $PR = 32$ is the side opposite angle $Q$. Then $\sin Q = \frac{32}{PQ} = \frac{1}{2}$, so $PQ = 64$.
 
 
 100.
@@ -1536,7 +1620,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The longest side is $TR = 296$, so the right angle is at $S$ (check: $280^2 + 96^2 = 87{,}616 = 296^2$). Since $W$ corresponds to $T$, $\tan W = \tan T = \frac{RS}{ST} = \frac{280}{96} = \frac{35}{12}$. Choice B is $\tan R$.
 
 
 101.
@@ -1554,7 +1638,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. With two sides and the included angle, area $= \frac{1}{2}\cdot XY \cdot XZ \cdot \sin X = \frac{1}{2}\cdot 28 \cdot 19 \cdot \sin 55° = 266\sin 55°$. Choice A forgets the $\frac{1}{2}$.
 
 
 102.
@@ -1568,7 +1652,7 @@ Answer: 72
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 72. The right angle is at $R$, so $\overline{PQ}$ is the hypotenuse and $PR = 36$ is opposite angle $Q$. Then $\sin Q = \frac{36}{PQ} = \frac{1}{2}$, so $PQ = 72$.
 
 
 103.
@@ -1578,11 +1662,11 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 Note: Figure not drawn to scale.
 
 In the right triangle shown, what is the value of $\tan A$?
-Answer: 1.73
+Answer: 1.732; 1.73
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.732 (or 1.73). The right angle is at $B$ and angle $C = 30°$, so $A = 90 - 30 = 60°$. Then $\tan A = \tan 60° = \sqrt{3} \approx 1.732$. (The length 114 is not needed.)
 
 
 104.
@@ -1596,7 +1680,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. $B = 47\cdot\frac{\pi}{282} = \frac{\pi}{6}$ radians, since $282 = 47\cdot 6$. So $\cos B = \cos\frac{\pi}{6} = \frac{\sqrt{3}}{2}$.
 
 
 105.
@@ -1613,7 +1697,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $R$, so $\overline{QS}$ is the hypotenuse and $RS = 49$ is the side opposite angle $Q$. Then $\sin Q = \frac{49}{QS}$, so $QS = \frac{49}{\sin Q}$. Choice C would use $\cos Q$, but 49 is not adjacent to $Q$.
 
 
 106.
@@ -1631,7 +1715,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $R$, so $\overline{QS}$ is the hypotenuse and $SR = 48$ is the side opposite angle $Q$. Then $\sin Q = \frac{48}{QS}$, so $QS = \frac{48}{\sin Q}$. Choice C would use $\cos Q$, but 48 is not adjacent to $Q$.
 
 
 107.
@@ -1645,7 +1729,7 @@ Answer: 3/4
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/4. The right angle is at $C$. The side opposite $A$ is $BC = 18$ and the adjacent leg is $AC = 24$, so $\tan A = \frac{18}{24} = \frac{3}{4}$.
 
 
 108.
@@ -1661,7 +1745,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Angle $A$ is $45°$, so $\sin A = \sin 45° = \frac{1}{\sqrt{2}}$. The value of $x$ does not change the angle.
 
 
 109.
@@ -1679,7 +1763,19 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+The triangle is a right triangle, so $r + s = 90$. That gives $\cos s° = \sin r°$ and $\sin s° = \cos r°$.
+
+Substitute $s = 90 - r$ into $2r > 11s$: $2r > 990 - 11r$, so $13r > 990$ and $r > 76$.
+
+D: $\frac{\sin r°}{\cos s°} = \frac{\sin r°}{\sin r°} = 1$.
+
+C: $\frac{\sin r°}{\sin s°} = \frac{\sin r°}{\cos r°} = \tan r°$. Since $r > 45$, $\tan r° > 1$.
+
+A and B: $r$ is acute, so $\sin r° < 1$ and $\cos r° < 1$.
+
+So C is the greatest. Choice D is a trap: it always equals exactly 1.
 
 
 110.
@@ -1697,7 +1793,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The right angle is at $B$, so $AC = 37$ is the hypotenuse and $AB = 16$ is the leg adjacent to angle $A$. So $\cos A = \frac{16}{37}$.
 
 
 111.
@@ -1715,7 +1811,19 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+The triangle is a right triangle, so $r + s = 90$. That gives $\cos r° = \sin s°$ and $\sin r° = \cos s°$.
+
+Substitute $s = 90 - r$ into $5r > 19s$: $5r > 1{,}710 - 19r$, so $24r > 1{,}710$ and $r > 71.25$. Then $s < 18.75$.
+
+A and B are equal: $\cos r°\sin r° = \sin s°\cos s°$. Since $\sin s° < \sin 18.75° \approx 0.32$ and $\cos s° < 1$, both are less than 0.32.
+
+C: $\sin^2 r° > \sin^2 71.25° \approx 0.90$.
+
+D: $\cos^3 s° = \sin^3 r°$, which is less than $\sin^2 r°$ because $0 < \sin r° < 1$.
+
+So C is the greatest. Choice D is the trap: cubing a number between 0 and 1 makes it smaller than squaring it.
 
 
 112.
@@ -1733,7 +1841,17 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct.
+
+The triangle is a right triangle, so $r + s = 90$, and $\cos s° = \sin r°$.
+
+Substitute $s = 90 - r$ into $5r > 19s$: $5r > 1{,}710 - 19r$, so $24r > 1{,}710$ and $r > 71.25$. Then $s < 18.75$.
+
+B: $\cos r° = \sin s° < \sin 18.75° \approx 0.32$, while $\sin r° > \sin 71.25° \approx 0.95$.
+
+C and D: $\sin r°$ is multiplied by $\sin s°$ or $\cos s°$, which are between 0 and 1, so each product is less than $\sin r°$.
+
+So $\sin r°$ (choice A) is the greatest. Choice D is the trap: it equals $\sin^2 r°$, which is close to but less than $\sin r°$.
 
 
 113.
@@ -1747,7 +1865,15 @@ Answer: 57
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 57.
+
+In the figure, the right angle is at $A$, so the area is $\frac{1}{2}\cdot AB \cdot AC$, with $AB = 6$.
+
+$BC = 19$ is the hypotenuse, and $\overline{AC}$ is the leg adjacent to the angle $x°$ at $C$, so $AC = 19\cos x°$.
+
+Area $= \frac{1}{2}\cdot 6 \cdot 19\cos x° = 57\cos x°$, so $k = 57$.
+
+A common mistake is to write $AB = 19\cos x°$; $\overline{AB}$ is opposite the angle at $C$, so it equals $19\sin x°$.
 
 
 114.
@@ -1757,7 +1883,7 @@ Answer: 140
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 140. Since $RS = ST$, the altitude from $S$ meets $\overline{RT}$ at its midpoint, 28 units from $T$. Then $\tan T = \frac{h}{28} = \frac{5}{28}$, so the height is $h = 5$. Area $= \frac{1}{2}\cdot 56 \cdot 5 = 140$.
 
 
 115.
@@ -1765,11 +1891,11 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 ![Triangle|260](tests/images/bank-math-trigonometry/fig-4641.svg)
 
 In the triangle shown, the value of $x$ is 39. What is the value of $\sin A$?
-Answer: 0.707
+Answer: .7071; 0.707
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is .7071 (or 0.707). Angle $A$ is $45°$, so $\sin A = \sin 45° = \frac{\sqrt{2}}{2} \approx 0.7071$. The value of $x$ does not change the angle.
 
 
 116.
@@ -1785,7 +1911,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Angle $A$ is $45°$, so $\sin A = \sin 45° = \frac{1}{\sqrt{2}}$. The value of $x$ does not change the angle.
 
 
 117.
@@ -1803,7 +1929,19 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+The triangle is a right triangle, so $r + s = 90$. That gives $\cos s° = \sin r°$ and $\sin s° = \cos r°$.
+
+Substitute $s = 90 - r$ into $4r > 17s$: $4r > 1{,}530 - 17r$, so $21r > 1{,}530$ and $r > 72$.
+
+D: $\frac{\sin r°}{\cos s°} = \frac{\sin r°}{\sin r°} = 1$.
+
+C: $\frac{\sin r°}{\sin s°} = \frac{\sin r°}{\cos r°} = \tan r°$. Since $r > 45$, $\tan r° > 1$.
+
+A and B: $r$ is acute, so $\sin r° < 1$ and $\cos r° < 1$.
+
+So C is the greatest. Choice D is a trap: it always equals exactly 1.
 
 
 118.
@@ -1821,7 +1959,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the figure, the right angle is at $R$, so $\overline{QS}$ is the hypotenuse and $SR = 26$ is the side opposite angle $Q$. Then $\sin Q = \frac{26}{QS}$, so $QS = \frac{26}{\sin Q}$. Choice C would use $\cos Q$, but 26 is not adjacent to $Q$.
 
 
 119.
@@ -1835,7 +1973,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. $\tan C > 1$ means $C > 45°$. Since $B = 90°$, $A = 90° - C < 45°$. Of the choices, only $29°$ is less than $45°$.
 
 
 120.
@@ -1853,7 +1991,19 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+The triangle is a right triangle, so $r + s = 90$. That gives $\cos s° = \sin r°$ and $\sin s° = \cos r°$.
+
+Substitute $s = 90 - r$ into $4r > 15s$: $4r > 1{,}350 - 15r$, so $19r > 1{,}350$ and $r > 71$.
+
+D: $\frac{\sin(r°)}{\cos(s°)} = \frac{\sin(r°)}{\sin(r°)} = 1$.
+
+C: $\frac{\sin(r°)}{\sin(s°)} = \frac{\sin(r°)}{\cos(r°)} = \tan(r°)$. Since $r > 45$, $\tan(r°) > 1$.
+
+A and B: $r$ is acute, so $\sin(r°) < 1$ and $\cos(r°) < 1$.
+
+So C is the greatest. Choice D is a trap: it always equals exactly 1.
 
 
 121.
@@ -1863,7 +2013,15 @@ Answer: 13.5
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13.5.
+
+Use $\sin^2 A + \cos^2 A = 1$: $\sin^2 A = 1 - \frac{77}{81} = \frac{4}{81}$, so $\sin A = \frac{2}{9}$ (positive, since $A$ is acute).
+
+The right angle is at $B$, so $\overline{AC}$ is the hypotenuse and $BC = 3$ is the side opposite $A$: $\sin A = \frac{3}{AC}$.
+
+Then $\frac{3}{AC} = \frac{2}{9}$, so $AC = \frac{27}{2} = 13.5$.
+
+A common mistake is to use $\cos A$ with $BC$; $\overline{BC}$ is opposite $A$, not adjacent.
 
 
 122.
@@ -1881,7 +2039,15 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct.
+
+In the figure, the right angle is at $S$, so $QR = 29$ is the hypotenuse.
+
+For angle $Q$, the opposite leg is $RS = 20$ and the adjacent leg is $QS = 21$.
+
+$\tan Q = \frac{\text{opposite}}{\text{adjacent}} = \frac{20}{21}$.
+
+Choice A is $\tan R$ (the ratio flipped), and choice D is $\sin Q$.
 
 
 `});
