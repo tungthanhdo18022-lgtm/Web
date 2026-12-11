@@ -202,7 +202,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-boundaries.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-10-29"
   },
   {
@@ -242,7 +242,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-command-of-evidence.js",
-    "v": "12",
+    "v": "13",
     "added": "2026-10-29"
   },
   {
