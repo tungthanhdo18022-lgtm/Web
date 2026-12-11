@@ -142,7 +142,7 @@ SATLibrary.manifest([
   },
   {
     "file": "june-2025.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-10-29"
   },
   {
