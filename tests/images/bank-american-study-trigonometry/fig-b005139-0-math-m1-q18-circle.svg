@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="250" viewBox="0 0 300 250">
-<rect x="0" y="0" width="100%" height="100%" fill="white"/>
-<circle cx="150" cy="125" r="105" fill="none" stroke="black" stroke-width="1.8"/>
-<line x1="55" y1="81" x2="240" y2="73" stroke="black" stroke-width="1.8"/>
-<line x1="55" y1="81" x2="245" y2="169" stroke="black" stroke-width="1.8"/>
-<circle cx="55" cy="81" r="4" fill="black"/>
-<text x="41" y="85" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="middle" >A</text>
-<circle cx="240" cy="73" r="4" fill="black"/>
-<text x="252" y="77" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="middle" >D</text>
-<circle cx="245" cy="169" r="4" fill="black"/>
-<text x="257" y="175" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="middle" >B</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="250" viewBox="0 0 300 250"><rect width="100%" height="100%" fill="#fff"/><circle cx="150" cy="125" r="105" fill="none" stroke="#000" stroke-width="1.8"/><path stroke="#000" stroke-width="1.8" d="m55 81 185-8M55 81l190 88"/><circle cx="55" cy="81" r="4"/><text x="41" y="85" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="middle">A</text><circle cx="240" cy="73" r="4"/><text x="252" y="77" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="middle">D</text><circle cx="245" cy="169" r="4"/><text x="257" y="175" font-family="Times New Roman, Times, serif" font-size="15" text-anchor="middle">B</text></svg>

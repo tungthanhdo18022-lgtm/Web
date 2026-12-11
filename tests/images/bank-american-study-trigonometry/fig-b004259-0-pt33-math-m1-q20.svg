@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" font-family="Arial, Helvetica, sans-serif">
-<rect width="520" height="300" fill="white"/>
-<line x1="290" y1="40" x2="470" y2="230" stroke="#000" stroke-width="1.5"/>
-<line x1="290" y1="40" x2="60" y2="260" stroke="#000" stroke-width="1.5"/>
-<line x1="60" y1="260" x2="470" y2="230" stroke="#000" stroke-width="1.5"/>
-<line x1="290" y1="40" x2="355" y2="243" stroke="#000" stroke-width="1.5"/>
-<path d="M 290 40 L 298.253 48.711 L 289.581 57.006 L 281.328 48.295 Z" fill="none" stroke="#000" stroke-width="1.2"/>
-<path d="M 355 243 L 351.341 231.572 L 363.265 230.224 L 366.924 241.652 Z" fill="none" stroke="#000" stroke-width="1.2"/>
-<text x="286" y="32" font-size="15" text-anchor="end" fill="#000">A</text>
-<text x="478" y="235" font-size="15" text-anchor="start" fill="#000">B</text>
-<text x="50" y="280" font-size="15" text-anchor="end" fill="#000">C</text>
-<text x="357" y="267" font-size="15" text-anchor="start" fill="#000">D</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" font-family="Arial, Helvetica, sans-serif" viewBox="0 0 520 300"><path fill="#fff" d="M0 0h520v300H0z"/><path stroke="#000" stroke-width="1.5" d="m290 40 180 190M290 40 60 260m0 0 410-30M290 40l65 203"/><path fill="none" stroke="#000" stroke-width="1.2" d="m290 40 8.25 8.71-8.67 8.3-8.25-8.71Zm65 203-3.66-11.43 11.93-1.35 3.65 11.43Z"/><text x="286" y="32" font-size="15" text-anchor="end">A</text><text x="478" y="235" font-size="15">B</text><text x="50" y="280" font-size="15" text-anchor="end">C</text><text x="357" y="267" font-size="15">D</text></svg>

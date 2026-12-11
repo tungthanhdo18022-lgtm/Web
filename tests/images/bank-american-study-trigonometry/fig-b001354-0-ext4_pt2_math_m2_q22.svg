@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240">
-  <polygon points="80,20 80,200 330,200" fill="none" stroke="black" stroke-width="2"/>
-  <polyline points="80,178 102,178 102,200" fill="none" stroke="black" stroke-width="1.5"/>
-  <text x="60" y="14" font-family="serif" font-size="20" font-style="italic">D</text>
-  <text x="60" y="222" font-family="serif" font-size="20" font-style="italic">E</text>
-  <text x="334" y="222" font-family="serif" font-size="20" font-style="italic">F</text>
-  <text x="48" y="115" font-family="serif" font-size="18">5</text>
-  <text x="200" y="100" font-family="serif" font-size="18">13</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240"><path fill="none" stroke="#000" stroke-width="2" d="M80 20v180h250z"/><path fill="none" stroke="#000" stroke-width="1.5" d="M80 178h22v22"/><text x="60" y="14" font-family="serif" font-size="20" font-style="italic">D</text><text x="60" y="222" font-family="serif" font-size="20" font-style="italic">E</text><text x="334" y="222" font-family="serif" font-size="20" font-style="italic">F</text><text x="48" y="115" font-family="serif" font-size="18">5</text><text x="200" y="100" font-family="serif" font-size="18">13</text></svg>
