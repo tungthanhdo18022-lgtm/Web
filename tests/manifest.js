@@ -157,7 +157,7 @@ SATLibrary.manifest([
   },
   {
     "file": "verbal-june-2025.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-10-29"
   },
   {
@@ -422,7 +422,7 @@ SATLibrary.manifest([
   },
   {
     "file": "real-2026-03-asia-v1.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-11-06"
   },
   {
@@ -432,12 +432,12 @@ SATLibrary.manifest([
   },
   {
     "file": "real-2026-06-asia-v1.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-11-06"
   },
   {
     "file": "real-2026-06-asia-v2.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-11-06"
   },
   {
@@ -462,12 +462,12 @@ SATLibrary.manifest([
   },
   {
     "file": "real-2026-08-us-v2.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-06"
   },
   {
     "file": "real-2026-09-us-v1.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-11-06"
   },
   {
@@ -477,7 +477,7 @@ SATLibrary.manifest([
   },
   {
     "file": "real-2026-10-asia-v2.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-06"
   },
   {
@@ -492,7 +492,7 @@ SATLibrary.manifest([
   },
   {
     "file": "real-2026-10-us-v1.js",
-    "v": "9",
+    "v": "10",
     "added": "2026-11-06"
   },
   {
