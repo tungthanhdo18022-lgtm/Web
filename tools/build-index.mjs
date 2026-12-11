@@ -16,7 +16,7 @@ const TESTS = process.env.TESTS_DIR || TESTS0;
 const args = new Set(process.argv.slice(2));
 const win = loadSite();
 const CFG = win.APP_CONFIG || {};
-const CURATED_IDS = CFG.curatedIds || [];
+const CURATED_IDS = (CFG.topic && CFG.topic.curatedIds) || CFG.curatedIds || [];
 const Tax = win.Taxonomy;
 const manifest = readManifest();
 
