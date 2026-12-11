@@ -34,7 +34,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every line of the poem adds a picture of the marsh at nightfall: the lizard’s “tune,” the wild goose, the “Late cranes,” twilight’s shadows and the “vapours” over the sleeping marshes. Together these images sketch the setting. No person appears (A), nature is not compared to human emotions (C), and animals and plants are mixed throughout rather than listed in two groups (D).
 
 2.
 
@@ -49,7 +49,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first names Nixon’s best-known failing, his part in the Watergate scandal, a tale of “criminality and eroded ethics.” It then says his legacy “is complex” and gives two achievements: opening relations with China and an early attempt at health care reform. Weighing both sides is an assessment of his significance. Choice A ignores Watergate, B is wrong because the associates are only part of the scandal, and D is wrong because the text never says his reputation changed over time.
 
 3.
 
@@ -64,7 +64,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text introduces ohmic heating as a way to preserve food and explains why it is considered an improvement: it generates heat “within the food itself” instead of moving energy in from the surface. It mentions only one country’s research (A), does not propose abandoning conventional methods (C), and names no flaws in ohmic heating (D).
 
 4.
 
@@ -79,7 +79,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Earlier in the sentence, Alfonzo claims that our understanding of decisions about walking is “insufficiently robust.” The underlined portion expands on that claim: studies each emphasize one factor, such as climate or amenities, while real decisions depend on “multiple conditions and needs.” Choice A is wrong because no disagreement is described earlier in the sentence, B because the studies’ methods are never discussed, and C because the portion supports Alfonzo’s argument rather than raising an objection to it.
 
 5.
 
@@ -96,7 +96,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator watches the people on the exercise machines and says “there ain’t nothing funnier than that,” so the text describes an activity he finds amusing. He mentions no problem (A), says nothing about starting middle school (B), and only compares the scene to a movie rather than describing one seen in a theater (C).
 
 6.
 
@@ -111,7 +111,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence says the National Association of Black Journalists was founded “to support Black media professionals and honor people like Wilk,” which summarizes the purpose of its founding. It names no members (A), mentions no challenges (B), and lists no achievements (C).
 
 7.
 
@@ -126,7 +126,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first explains how sheep and barn owls see in 3D (combining an image from each eye to sense depth), then introduces Nityananda’s study showing that mantises also have 3D vision. Choice A is wrong because the text gives no differences between sheep and owls, C because the mantis study does not challenge the description of sheep and owls, and D because the study found mantis 3D vision is “unlike that of other animals.”
 
 8.
 
@@ -141,7 +141,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says listeners who overlook Joplin’s less famous works will miss his full creativity and concludes that these works “deserve as much fame” as his hits. It does not discuss how Joplin learned music (A), compare ragtime and opera in general (B), or recommend other composers (C).
 
 9.
 
@@ -156,7 +156,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes a characteristic of the Aubrey-Maturin books, their abrupt endings, and then gives two views of it: some critics say the books “arbitrarily stop,” while others say they should be read as “a single incredibly long work.” Choice A is wrong because the text does not call The Ionian Mission one of the most complex books, C because it never calls the novels entertaining, and D because it mentions Proust’s work only as a comparison, not to argue about renown.
 
 10.
 
@@ -171,7 +171,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says baleen whales eat up to 30 percent of their body mass in krill per day, and the underlined sentence gives two examples of this: a 30,000 kg humpback could eat 9,000 kg and a 150,000 kg blue whale could eat 45,000 kg. The other choices are wrong because the examples support, not refute, the earlier claim, and they describe eating amounts rather than a surprising series of events or a belief.
 
 11.
 
@@ -186,7 +186,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says people usually picture winged dinosaurs, such as Microraptor, when they think of feathered dinosaurs. The underlined sentence adds that “many dinosaurs that didn’t have wings also had feathers,” so winged dinosaurs were not the only feathered ones. It defines no term (A), says nothing about what the feathers were used for (C), and gives no example itself; the example, Caudipteryx, comes in the next sentence (D).
 
 12.
 
@@ -203,7 +203,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says that “At night in bed” the narrator set herself challenges, and the underlined portion lists two of them: finding the store using backyards and imagining a route to a friend’s house. These are examples of what she thinks about at night. She is not memorizing her phone number (A), giving directions (B), or describing her mother (C).
 
 13.
 
@@ -218,7 +218,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text explains how the NEC began (Hooks and Ward met on tour and “envisioned a theater company”) and why it matters (it has given Black playwrights “a forum for their compelling stories”). Choice A is wrong because the text does not trace how the partnership changed, B because A Raisin in the Sun is only where the two met, and C because Walker’s play is just one example of the NEC’s work.
 
 14.
 
@@ -233,7 +233,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined sentence says that by featuring Blackfeet main characters, the novel “helped to ensure that Indigenous people have a place within the horror genre,” which highlights why its portrayal of Indigenous people matters. It makes no prediction about non-Indigenous authors (A), mentions no view about the novel being based on Jones’s life (B), and asks no question about readers (D).
 
 15.
 
@@ -248,7 +248,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence says horizontal gene transfer can increase antibiotic resistance, so understanding how to prevent it “might result in the mitigation of dangerous pathogens,” a practical benefit of research on the process. It corrects no belief (A), gives no research history (B), and does not compare the threat of two organisms (C).
 
 16.
 
@@ -263,7 +263,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence notes that the impact of shipwrecks on sea life is “of great interest to researchers.” The text then describes Hamdan’s study of two wooden shipwrecks and ends with one finding: microbial diversity peaked about 125 meters from the wrecks. Choice A is wrong because the Cygne’s historical significance is never described, B because the text mentions no scholarly attention to the study or reaction to it, and C because the text does not say what wood the Cygne was built from.
 
 17.
 
@@ -280,7 +280,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Bartley claims that any misfortune in the world always lands on him, and the comparison “like a flock of crows on seed potatoes” is a vivid image that stresses how heavily it descends on him. It is not about an event Mrs. Tarpey doubts (A), it supports rather than counters Bartley’s claim (C), and it is a comparison, not a scene he saw at the fair (D).
 
 18.
 
@@ -295,7 +295,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first identifies an approach to research (community science), then lists its benefits (supporting conservation, sparking youth interest, increasing data), and finally mentions Merrill’s butterfly study, which used that approach. Choice A is wrong because the text does not present the study’s results; B because it does not argue for a new approach or discuss public opinion; C because it does not describe how community science developed or suggest future projects.
 
 19.
 
@@ -310,7 +310,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined sentence gives the name “hyoid” to the U-shaped bone just mentioned, and the rest of the text uses that term to explain why ocelots purr and jaguars roar. It does not explain the hypothesis (A), give the bone’s location, which the previous sentence already did (B), or summarize a debate (D).
 
 20.
 
@@ -325,7 +325,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text explains what made Carson’s album new: it was “the first peer-reviewed rap album,” it was reviewed by both scholars and rap artists, and it combined a mixtape with scholarly essays, helping “redefine how scholarship is created and shared.” Choice A is wrong because the text does not compare the public impact of articles and albums, B because it describes peer review only in one sentence, not step by step, and C because it gives no particular scholar’s opinion of the album.
 
 21.
 
@@ -340,7 +340,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After saying that other animals besides humans use tools, the text gives the octopus’s use of a seashell as one example, then adds herons as another. The sentence is not about humans (A), does not compare how often animals use tools (B), and does not compare octopuses’ and birds’ intelligence (D).
 
 22.
 
@@ -355,7 +355,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says Nixon is “most famous” for the Watergate scandal. The underlined sentence begins “But Nixon’s legacy is complex” and gives his achievements with China and health care policy, which suggests that seeing him only through Watergate is an oversimplification. Choice A is wrong because only one figure’s achievements are given, C because the sentence says nothing about his associates, and D because it does not say historians disregard his accomplishments; it says he “has been praised.”
 
 23.
 
@@ -372,7 +372,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Darius begins by saying “I felt like a tourist.” Babou then fusses over his clothes, looks at him as if he might have something in him “after all,” and says he is glad Darius is there, and Darius ends with “Maybe I wasn’t such a tourist.” Babou’s actions change how Darius sees himself. Choice A is wrong because nothing shows a lack of interest in travel, B because no visit to the United States is mentioned, and C because the text never says Darius had been looking forward to the event.
 
 24.
 
@@ -387,7 +387,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined portion contrasts the two methods: conventional methods move energy in from the surface, while microwave heating creates heat “within the food itself,” which reduces cooking times. That is an advantage of microwave heating. It does not explain why conventional methods are popular (A), stress simplicity (C), or mention flaws (D).
 
 25.
 
@@ -402,7 +402,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text presents Jutfelt and Hedgarde’s conclusion, then notes that their study used only about 16 fish, and that Sundin and colleagues warn small samples can lead to “exaggerated effects.” This is a concern about the study’s findings. The other choices describe topics the text does not discuss: an overlooked aspect of acidification, change over time, or a debate about what causes acidification.
 
 26.
 
@@ -417,7 +417,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says historians see the CEP as “a crucial component” of the movement’s success, and that attendees went home to lead local civil rights efforts. Noting that there were “more than 7,000 in all” stresses how wide the CEP’s impact was. Choice A is wrong because the number concerns attendees, not the range of topics, and B and D are wrong because the text mentions no criticism of the CEP and no attendees’ opinions.
 
 27.
 
@@ -432,7 +432,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first introduces a phenomenon: asteroid 6478 Gault has lost mass on and off since at least 2013. It then rules out two explanations. Ice vaporization is rejected because the loss did not occur at perihelion, and impact ejection is rejected because a single impact cannot account for “multiple loss episodes.” Finally, it presents a third explanation, rotational instability, which the author thinks Luu et al. are “likely correct” about.
+
+Choice A is wrong because the text does put forward an account it finds persuasive. Choice C is wrong because the text contrasts Gault with other asteroids but never says those observations lack credibility. Choice D is wrong because no new evidence for rotational instability is described; the text supports it only by eliminating the other two explanations.
 
 28.
 
@@ -449,7 +451,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Louis keeps the petition with him “at all times,” corners unsigned tribal members wherever they are, and gets signatures whether people are waiting for a baby, laughing or arguing. These details portray his strong commitment. The text does not describe how enthusiastic members are (A), changing attitudes over time (B), or anyone refusing to sign (D).
 
 29.
 
@@ -464,7 +466,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined sentence explains what reduplication is in general: an element of a root word is repeated, sometimes changed, in a related word. The rest of the text discusses this phenomenon in Ojibwe. The language’s origin (B) and the English translations (D) come in the first sentence, and no other languages are compared (C).
 
 30.
 
@@ -479,7 +481,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first presents Simpson and colleagues’ result, that acidification strongly affects the fish’s behavior, then raises a concern: their sample of about 26 fish is small enough to risk biased analysis and “exaggerated effects.” The text does not compare two similar studies (A), describe a trait of the fish species (B), or offer a solution to a problem (D).
 
 31.
 
@@ -494,7 +496,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After describing the team’s model and its clustering algorithm, the underlined sentence says the model “is sure to be invaluable” for finding a city’s best mix of amenities, which stresses how useful it could be. Choice A is wrong because the sentence praises the model, not the algorithm’s accuracy, C because it says nothing about trends in Boston, and D because the difficulty of defining neighborhoods is raised in the previous sentence.
 
 32.
 
@@ -509,7 +511,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes two lines of earlier research (convergence through shared genetic mechanisms and through different ones), notes that their relative prevalence “is still poorly understood,” and says this gap motivated Green and Extavour’s study of both types. This places their study in the context of their field. The text does not evaluate their conclusions (A), say what their study revealed (B), or say they criticized Sucena’s study (C).
 
 33.
 
@@ -524,7 +526,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence explains what reduplication is in general: an element of a root word is repeated, sometimes changed, in a related word. The rest of the text discusses this phenomenon in Nuxalk. The language’s origin (A) and the English translations (B) come in the first sentence, and no other languages are compared (C).
 
 34.
 
@@ -539,7 +541,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text presents Lai and colleagues’ conclusion, then notes that their study used only 12 fish, and that Clements and colleagues warn small samples can lead to “exaggerated effects.” This is a concern about the study’s findings. The other choices describe topics the text does not discuss: change over time, an overlooked aspect of acidification, or a debate about what causes acidification.
 
 35.
 
@@ -556,7 +558,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The lady “gazed disdainfully at the whole house,” and the underlined words spell out what her look seemed to say: she calls the audience “upstarts and provincials” and boasts of arriving later than them. This illustrates her contempt for the others in the theater. It says nothing about perceptive people (B) or her career (C), and it shows pride in arriving last, not urgency to arrive first (D).
 
 36.
 
@@ -573,7 +575,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Saying a young playwright could take “no surer road” to getting a drama produced than going to Don Jerónimo’s home stresses how much his support matters to inexperienced writers. Choice A is wrong because he receives them “with open arms,” B because the phrase says nothing about his view of the plays’ quality, and C because it compares no one’s talent with his.
 
 37.
 
@@ -588,7 +590,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text presents Hamilton and colleagues’ conclusion, then notes that their study used only about 11 fish, and that Clark and colleagues warn small samples can lead to “exaggerated effects.” This is a concern about the study’s findings. The other choices describe topics the text does not discuss: a debate about what causes acidification, change over time, or an overlooked aspect of acidification.
 
 38.
 
@@ -603,7 +605,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the mushrooms’ cooling effect was not limited to the fungi themselves, and the underlined portion gives the key finding: the air “immediately surrounding the mushrooms” got cooler. The next sentence says these reductions “inspired an air-cooling device,” the team’s prototype that cooled a controlled environment by 10°C. So the finding is central to the practical application the text goes on to discuss.
+
+Choice A is wrong because the prototype was not designed to explain the finding; it was built to use it. Choice B is wrong because the cooling of the surrounding air goes beyond the fungi’s own hypothermic state rather than serving as evidence for it. Choice C is wrong because the text never calls the observation unexpected or says it motivated the study; it was one of the study’s results.
 
 39.
 
@@ -618,7 +622,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says many animals use tools and gives examples beyond primates: elephants scratch themselves with branches and woodpecker finches pry out insects with cactus spines. It makes no claim about intelligence (A, C) and does not compare humans with finches (B).
 
 40.
 
@@ -633,7 +637,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first describes the Museo de Las Americas in Denver (founded 1991), then turns to the “more recently founded” Latino Cultural Center in Dallas. It mentions no expansion plans (A), no trend being rejected (B), and no argument about influence on society (C).
 
 41.
 
@@ -650,7 +654,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speakers try to “hew out” their ideas about art with “an ill-balanced axe,” and their “strokes had gone awry.” This image of clumsy chopping stresses how hard they find it to express their ideas clearly, which is why they then turn to a neighbor to fix what they said. Choice A is wrong because no particular artwork is discussed, C because the axe is a figure of speech, not real physical work, and D because the speakers are frustrated with their own statements, not with the conversation.
 
 42.
 
@@ -665,7 +669,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says scientists “have been perplexed” by the ammonite’s huge size since 1895, which is a mystery, and then describes how Ifrim, Gale and colleagues studied 154 fossils and proposed an explanation. Choice A is wrong because no earlier assumption is overturned, C because the fossils are not ranked by how informative they are, and D because the species was discovered in 1895, so it is not new.
 
 43.
 
@@ -680,7 +684,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The energy ladder model says fuel choice depends “mainly” on household income, and the text says Mekonnen and Köhlin’s study shows “how reductive this model is,” because other circumstances, such as local fuel availability, also mattered. The underlined portion admits that income “of course constrained fuel choice.” So it acknowledges a real role for income, the factor whose importance the text says the model overstates.
+
+Choice A is wrong because the portion does not answer an objection to the text’s description of the model. Choice B is wrong because the text never says the energy ladder lacks all empirical support; the underlined portion itself grants that income matters. Choice D is wrong because income being one constraint does not work against the text’s main view, which is only that income is not the sole factor.
 
 44.
 
@@ -697,7 +703,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Yung says Brown had great “strength of moral and religious character,” then says that people who have read her biography will “bear me out in this statement,” meaning they would agree with his view of her. The sentence does not say writers often chose her as a subject (A), explain what made her unique (C), or describe her relationship with Yung (D).
 
 45.
 
@@ -714,7 +720,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence says the learned philosopher could “dissect, anatomise, and give names,” but the causes behind things were “utterly unknown to him.” Victor then says he looked at these barriers to understanding nature and “repined” (complained), so the science available to him did not tell him what he wanted to know. Choice A is wrong because the sentence stresses the limits of science, not its gains, B because no debated controversy is mentioned, and C because the sentence is about the philosopher’s ignorance and does not discuss a practical approach at all.
 
 46.
 
@@ -729,7 +735,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first describes what all baleen whales share: they filter krill through baleen plates and can eat up to 30 percent of their mass per day. It then contrasts the humpback whale (up to 30,000 kg) with the much larger fin whale (80,000 kg, eating as much as 24,000 kg of krill per day), a size difference tied to that feeding trait. Choice A reverses the order of the text, Choice B mentions a change in whale populations that the text never discusses, and Choice C is wrong because the feeding method belongs to “all species of baleen whales,” not only the humpback.
 
 47.
 
@@ -744,7 +750,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence first claims that both cultural centers “contrast with museums that aren’t Indigenous-led,” and the underlined portion elaborates on that contrast by explaining how those museums work: they expect mainly non-Indigenous audiences and use Euro-centric exhibit designs. It does not define a term, answer a criticism, or describe an exception.
 
 48.
 
@@ -761,7 +767,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes Mercedes’s grief as “wild, vehement and all-absorbing,” then shows how she deals with it: because she was “trained to obedience,” she cries only after she “carefully locked her bedroom door.” The text says nothing about insecurity (Choice A), does not call her feelings unusual for her age (Choice B), and gives no reason why Clarence left (Choice C).
 
 49.
 
@@ -776,7 +782,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The investors and enthusiasts predict that conventional books will be displaced by newer media, assuming interactivity is new. The underlined portion counters this by noting that “interactive” texts are “much older than technologists assume,” going back to readers writing notes in margins. Choice A is wrong because the portion undermines the technologists’ view rather than explaining its basis; the text never compares academics with investors (Choice B) or discusses technological challenges of reading (Choice D).
 
 50.
 
@@ -791,7 +797,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first describes what all baleen whales share: they filter krill through baleen plates and can eat up to 30 percent of their mass per day. It then contrasts the humpback whale (up to 30,000 kg) with the much larger northern right whale (80,000 kg, eating as much as 24,000 kg of krill per day), a difference tied to that feeding trait. Choice B is wrong because the feeding method belongs to “all species of baleen whales,” Choice C reverses the order of the text, and Choice D mentions a change in whale populations that the text never discusses.
 
 51.
 
@@ -806,7 +812,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence first claims that both cultural centers “contrast with museums that aren’t Indigenous-led,” and the underlined portion elaborates on that contrast by explaining how those museums work: they expect mainly non-Indigenous audiences and use Eurocentric exhibit designs. It does not answer a criticism, define a term, or describe an exception.
 
 52.
 
@@ -821,7 +827,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text states a concern (pteropods are thought to be “especially vulnerable” to ocean acidification because their shells can dissolve), then presents Peck’s findings that the periostracum “prevents this dissolution” and that pteropods can even rebuild damaged shell walls, which suggests the concern may be overstated. The text does not call for more research (Choice A) or discuss behavior (Choice C), and Choice D reverses the relationship: the periostracum protects the calcium carbonate shell, not the other way around.
 
 53.
 
@@ -836,7 +842,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says copying one walkable feature of Tokyo “may be insufficient” to increase walking elsewhere, because our understanding of walking decisions is “insufficiently robust” and those decisions depend on “multiple conditions and needs.” So the text is about how hard it is to find a reliable way to increase walking. It does not describe what density does to walkability (Choice A), propose improving people’s decisions (Choice B), or compare pedestrian traffic across cities (Choice D).
 
 54.
 
@@ -851,7 +857,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined portion simply adds facts about Douglas Turner Ward, telling us he “worked as an actor, director, and playwright.” It does not show NEC’s importance, compare two people’s achievements, or argue against any claim.
 
 55.
 
@@ -866,7 +872,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that greater Egyptian gerbils are less active in strong moonlight because the extra foraging success does not “offset the higher chance of detection” by predators. Many other nocturnal mammals respond the same way, but Mohol bushbabies “display the opposite pattern”: they do not reduce their activity. The phrase “heavy reliance on visual foraging” names the trait that causes this, since it gives the bushbabies “a different balance of reward and risk.”
+
+Choice A is wrong because the text says nothing about how quickly any animal responds. Choice C is wrong because the bushbabies’ behavior fits a benefits-and-costs explanation; their balance of reward and risk is simply different. Also, the phrase names a trait, not a behavioral pattern. Choice D is wrong because bushbabies are the exception: their activity is not inhibited by moonlight, so their trait cannot show that other mammals are inhibited.
 
 56.
 
@@ -881,7 +889,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says that besides winged dinosaurs, “many dinosaurs that didn’t have wings also had feathers,” and gives Juravenator as an example. It does not say only one species had feathers, explain extinction, or compare dinosaur and bird feathers.
 
 57.
 
@@ -896,7 +904,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text sets up an expectation (“You might think the answer to these questions is obviously no”) and then presents a surprising finding: many seeds germinated in simulated Martian soil, and field mustard did better there (30 percent sprouted) than in Earth soil (4 percent). Choice A is wrong because the text does not study soil composition, Choice C because it does not explain how to simulate Martian soil, and Choice D because water is only a condition of the experiment (“as long as water is supplied”), not the surprising result.
 
 58.
 
@@ -911,7 +919,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text introduces the researchers’ model for predicting a neighborhood’s mix of businesses, describes part of their method (a clustering algorithm to define neighborhoods, since boundaries are “subjective”), and ends with a use for the model: “determining the optimal mix of a city’s amenities.” Choice A is wrong because the model predicts the mix of businesses, not their success, and no other fields are mentioned. The text does not summarize urban development trends (Choice C) or report a key finding (Choice D).
 
 59.
 
@@ -926,7 +934,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first gives the 2015 study’s conclusion that acidification strongly affects the fish’s behavior, then raises a concern: the study relied on a mean sample size of only 6 fish, and Clark’s team warns that small samples can lead to “exaggerated effects.” The other choices describe a problem and solution, a trait of a fish, or a comparison of two studies, none of which the text presents.
 
 60.
 
@@ -941,7 +949,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says copying one walkable feature of San Francisco “may be insufficient” to increase walking elsewhere, because our understanding of walking decisions is “insufficiently robust” and those decisions depend on “multiple conditions and needs.” So the text is about how hard it is to find a reliable way to increase walking. It does not compare pedestrian traffic across cities (Choice B), describe what storefront density does to walkability (Choice C), or propose improving people’s decisions (Choice D).
 
 61.
 
@@ -956,7 +964,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first gives the common view of Nixon: he is “most famous” for the Watergate scandal. Then “But Nixon’s legacy is complex” introduces other facts (his support for tribal sovereignty and his health care reform attempt), showing that the Watergate-only view is too simple. Choice A is wrong because no reasons for historians ignoring an achievement are given; Choice C because Magruder and Woods are not ranked against Nixon; Choice D because nothing argues against Nixon’s role in Watergate.
 
 62.
 
@@ -971,7 +979,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text introduces a survey study of park use in Panama City (53.5%) and Caracas (44.7%), then considers one explanation for the difference, more access to nonpark amenities in Panama City, and rejects it because Panama City respondents reported much lower access. Choice A is wrong because the survey method is never blamed; Choice B because no unresolved park-planning question is posed; Choice D because a single study surveyed both cities.
 
 63.
 
@@ -988,7 +996,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator opens with a general observation: in a boat, “each member of the crew” believes “he is doing everything.” He then supports it with examples from his own trip: Harris thinks he alone has worked, and George thinks he did “all the labor worth speaking of.” Choice A is wrong because the narrator has “always noticed” this, so it is not unexpected; Choice B because he does not discuss his own role; Choice C because the text shows what each man believes, not what each actually contributed.
 
 64.
 
@@ -1003,7 +1011,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Erdrich’s writing “usually” portrays everyday life in Ojibwe communities, “Yet some” of her novels are fantastical and set elsewhere; the underlined sentence gives The Crown of Columbus as an example of this exception. It does not discourage reading the novel, list similarities, or discuss Erdrich’s inspiration.
 
 65.
 
@@ -1018,7 +1026,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. MOMA says video presentations are used only when a playable display is impractical, “but” the author counters that games are “an inherently interactive medium,” a feature “grossly absent” in a video-only presentation. That feature is the basis of the author’s criticism. Choice B is wrong because nothing shows MOMA accepts this claim; Choice C because “inherently” means the trait belongs to all video games, including those in the exhibition; Choice D because the author holds this view rather than criticizing it.
 
 66.
 
@@ -1033,7 +1041,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The book’s “rather abrupt ending” could look like a flaw, but the underlined portion notes that the next book “picks up neatly” where this one ends. The text then concludes (“Thus”) that the ending is “only an issue” if the books are read as independent texts. Choice B is wrong because the text never calls these novels the most engaging; Choice C because the comparison to The Forsyte Saga is about structure, not critical renown; Choice D because the text says nothing about which readers enjoy which book most.
 
 67.
 
@@ -1048,7 +1056,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says copying one walkable feature of Buenos Aires “may be insufficient” to increase walking elsewhere, because our understanding of walking decisions is “insufficiently robust” and those decisions depend on “multiple conditions and needs.” So the text is about how hard it is to find a reliable way to increase walking. It does not propose improving people’s decisions (Choice A), compare pedestrian traffic across cities (Choice B), or describe what shaded streets do to walkability (Choice C).
 
 68.
 
@@ -1063,7 +1071,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined portion simply adds facts about Douglas Turner Ward, telling us he “worked as an actor, director, and playwright.” It does not argue against a claim, compare two people’s achievements, or show NEC’s importance.
 
 69.
 
@@ -1078,7 +1086,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence mentions “winged dinosaurs” with feathers, and the underlined portion gives Yi qi as an example of such a dinosaur. The main argument is about wingless feathered dinosaurs (not Choice B), the underlined portion contrasts nothing (not Choice C), and it describes no feather features (not Choice D).
 
 70.
 
@@ -1093,7 +1101,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first gives the 2011 study’s conclusion that acidification strongly affects the fish’s behavior, then raises a concern: the study used a mean sample size of only about 25 fish, and Clark’s team warns that small samples can lead to “exaggerated effects.” The other choices describe a fish trait, a comparison of two studies, or a problem and solution, none of which the text presents.
 
 71.
 
@@ -1110,7 +1118,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined portion is a comparison that helps the reader picture the columns: they rise from the ground “like ancient trees in a petrified forest.” It says nothing about the narrator’s knowledge, an expected forest visit, or when the buildings fell to ruin.
 
 72.
 
@@ -1127,7 +1135,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator says people are “creatures of the sun” who love “light and life,” which is “why we crowd into the towns and cities.” He then explains that at night the world seems “so lonesome” that people long for “gas-lit streets” and “human voices.” These shared traits explain why people choose to live in cities. Choice B is wrong because the loneliness comes from the empty night, not crowded areas; Choice C reverses the text, since people prefer the towns; Choice D is wrong because the text gives no warning about dismissing rural beauty.
 
 73.
 
@@ -1142,7 +1150,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined sentence says horizontal gene transfer “is common among prokaryotes” but “has rarely been observed among eukaryotes,” contrasting how often the same process has been detected in two groups of organisms. Choice A is wrong because it stresses a difference, not a similarity; Choice B describes the role of the following sentence (“However, new studies suggest…”), not the underlined one; Choice D is wrong because the underlined sentence is about frequency, not the mechanics of two processes.
 
 74.
 
@@ -1157,7 +1165,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After describing private libraries and the first public libraries, the text presents Fernandes’s point that “these two traditions aren’t as distinct as they seem,” since both kinds of owners saw their libraries as “extensions of their personal patronage.” Choice A is wrong because the text never says private libraries disappeared; Choice B because it does not criticize the emperors’ influence; Choice C because the text is not an overview of public access; its main point is the similarity between the two traditions, including the emperor’s library.
 
 75.
 
@@ -1172,7 +1180,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Bloom “praises” Little, Big for its blend of the naive and sentimental modes, showing that “a work can be both.” This is the reason the critic admires the novel. Choice A is wrong because Hollander is only named as a supporter, not compared with Crowley; Choice C states Schiller’s view, which the novel is said to disprove; Choice D is wrong because the text says nothing about what inspired Crowley.
 
 76.
 
@@ -1187,7 +1195,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first identifies an approach to research (community science), then lists its benefits (insight into a scientist’s daily life, sparking youth interest, and more data), and finally mentions Merrill’s butterfly study, which used that approach. Choice A is wrong because the text does not trace how community science developed or suggest future projects; Choice B because it does not present the study’s results; Choice D because it does not argue for a new approach or discuss public opinion.
 
 77.
 
@@ -1202,7 +1210,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text mentions Crowley, who is “not as well known” as the most widely read writers, then names two champions of his work (James Merrill and Harold Bloom), and finally explains why Bloom admires Little, Big: it blends the naive and sentimental modes. Choice A is wrong because the text never explains why Crowley lacks popular appeal; Choice B because it does not describe a successful career; Choice D because it never says his work is difficult to read.
 
 78.
 
@@ -1217,7 +1225,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Studies have stressed factors such as “neighborhood type” and “individual physical fitness,” but the text adds “and so on” and says walking decisions depend on “multiple conditions and needs,” so these factors are only some of many. The text never says people rarely consider these factors (Choice A), never calls them unique to Lisbon (Choice C), and never says Alfonzo thinks they are overemphasized (Choice D).
 
 79.
 
@@ -1234,7 +1242,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first gives the favorable views of Mr. Ely: the laity see him as a man of “remarkable powers and learning,” and his fellow clergy see him as “a discreet and agreeable fellow.” It then lists the careful habits that keep those views intact: he “never got into a warm discussion,” rarely said what he thought, and never let anyone laugh at him. Choice B is wrong because no change in opinion is described; Choice C because people in London are never shown judging him; Choice D because the text does not contrast his public and private conduct.
 
 80.
 
@@ -1249,7 +1257,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text opens with a general statement that Barragán’s career “evolved through distinct phases,” then highlights a transition (after his travels he shifted to modernism), and finally shows that shift in his work: the Mojica building’s “unadorned geometric forms” contrast with the historically inspired Harper de Garibi House. Choice A is wrong because the contrast is with Barragán’s own earlier projects, not other architects; Choice B because the text does not stress his influence; Choice C because the early projects appear only at the end, as a point of contrast.
 
 81.
 
@@ -1264,7 +1272,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Seira et al. found that the messages had “only small and short-lived effects,” yet said they may “nevertheless be worth pursuing” because messaging costs so little. So the underlined portion gives the reason they did not dismiss messaging despite its limited effects. Choice A is wrong because it names no overlooked type of messaging; Choice C because low cost does not make the messages more effective; Choice D is wrong because the cost is “negligible,” so the effects are not small relative to the costs.
 
 82.
 
@@ -1279,7 +1287,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Studies have stressed factors such as “demographic characteristics” and “local norms,” but the text adds “and so on” and says walking decisions depend on “multiple conditions and needs,” so these factors are only some of many. The text never calls them unique to Singapore (Choice A), never says Alfonzo thinks they are overemphasized (Choice B), and never says people rarely consider them (Choice C).
 
 83.
 
@@ -1294,7 +1302,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text introduces the Federalist Papers, then notes that the authorship of a few essays “is in question,” giving No. 62 as an example that may be by Hamilton or Madison. Choice A is wrong because “either Hamilton or Madison” means one author whose identity is uncertain, not two authors; Choice B because the text does not explain why the essays are notable; Choice C because nothing suggests the authors disagreed with the argument.
 
 84.
 
@@ -1309,7 +1317,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Studies have stressed factors such as “demographic characteristics” and “sidewalk width,” but the text adds “and so on” and says walking decisions depend on “multiple conditions and needs,” so these factors are only some of many. The text never says Alfonzo thinks they are overemphasized (Choice A), never says people rarely consider them (Choice C), and never calls them unique to Rome (Choice D).
 
 85.
 
@@ -1326,7 +1334,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Words such as “Every few days” and “In the afternoons, she would” show that the hair washing happened regularly, and Grande describes watching it as a child. The text does not focus on her siblings’ interactions, a changing relationship with Élida, or her feelings about a place.
 
 86.
 
@@ -1341,7 +1349,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence says the approach “has some limits,” and the underlined portion names one: the data “tend to be restricted to places that are customer facing.” It does not discuss neighborhood boundaries, introduce the model (done in the first sentence), or stress the model’s usefulness.
 
 87.
 
@@ -1356,7 +1364,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text claims the adaptation “bears little resemblance” to the original because Davis and Evans did not try to copy it exactly; the underlined sentence supports that claim with examples (omitting an aria, only brief gestures toward the melodies). The benefit of their approach comes in the next sentence, not the underlined one (Choice B), no two works are compared for success (Choice C), and the sentence supports rather than undermines the text (Choice D).
 
 88.
 
@@ -1371,7 +1379,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text gives two reasons scholars value juvenilia: works by later-famous authors “offer insights into their authors’ artistic development,” and works by lesser-known writers are “essential to understanding literary history.” Choice A is wrong because no publishing challenges are described; Choice B because the text does not rank Ashford above Auden; Choice C because young writers are not compared with their adult contemporaries.
 
 89.
 
@@ -1386,7 +1394,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text introduces the Federalist Papers, then notes that the authorship of a few essays “is in question,” giving No. 52 as an example that may be by Hamilton or Madison. Choice B is wrong because nothing suggests the authors disagreed with the argument; Choice C because “either Hamilton or Madison” means one author whose identity is uncertain, not two authors; Choice D because the text does not explain why the essays are notable.
 
 90.
 
@@ -1401,7 +1409,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Studies have stressed factors such as “population density” and “average commuting distance,” but the text adds “and so on” and says walking decisions depend on “multiple conditions and needs,” so these factors are only some of many. The text never says Alfonzo thinks they are overemphasized (Choice A), never calls them unique to Copenhagen (Choice B), and never says people rarely consider them (Choice C).
 
 91.
 
@@ -1418,7 +1426,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The whole text is about Max’s wish to see La Reina: he has “begged Papá” for as long as he can remember, imagines being “a hero among his friends,” and hopes “this summer Papá would finally take him.” The text says nothing about his father’s pride (B), a dislike of summer (C), or not wanting to grow up (D).
 
 92.
 
@@ -1433,7 +1441,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first introduces Hair’s “fast painting” technique. The underlined portion then raises an interpretation of that technique’s effect: that it “accounts for the ethereal qualities now synonymous with the Highwaymen aesthetic.” It calls this conclusion “tempting” (it considers it) “but inaccurate” (it rebuts it), because not all of Hair’s affiliates used his methods, as Roy McLendon’s example shows.
+
+Choice A is wrong because the text mentions no long-standing disagreement among the artists. Choice B is wrong because the underlined portion does not explain how any artist developed a style; McLendon is mentioned after it, and McLendon did not adapt the technique. Choice D is wrong because the text says McLendon “achieved the same effects,” so there is no contrast in aesthetic qualities, and nothing says that artist was peripheral to the group.
 
 93.
 
@@ -1450,7 +1460,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text contrasts a sermon, which is “spoken to the ear” and lasts only as long as memory, with a printed book, which is “a record” that stays in readers’ possession “for ages to come.” Choice A wrongly mentions artists and critics, B wrongly mentions groups of scholars, and C is wrong because the text compares how long the two forms last, not how commonly they are used.
 
 94.
 
@@ -1465,7 +1475,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text introduces Catherine L. Cardelús as “a researcher who studies canopy soil,” then explains what canopy soil is and why it interests Cardelús. No one disagrees with an idea (A, C), and the text does not compare tree sizes (B).
 
 95.
 
@@ -1482,7 +1492,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence before says “Dot grew stronger,” and the underlined sentence shows how: she bounced “for hours to develop her leg muscles.” The sentence describes Dot, not Celestine’s future (A) or sadness (B), and not the narrator’s psychology (C).
 
 96.
 
@@ -1497,7 +1507,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains that adapting the story was hard because it had little dialogue, and the underlined sentence tells how Yamauchi solved this: she made characters speak their thoughts “aloud during conversations.” The text says nothing about influence on later playwrights (A), which work is better known (B), or choosing actors (D).
 
 97.
 
@@ -1514,7 +1524,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence reports The Times’s view that everyone “should be free to do and to look just as he likes.” The next sentence begins with “But” and says culture tries not to make what each person likes the rule, so the author disagrees with that view. Choice A is wrong because nothing shows opinions shifting over time, B because the sentence presents an opposing view rather than supporting evidence, and C because the author does not defend English taste.
 
 98.
 
@@ -1529,7 +1539,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first introduces Hair’s “fast painting” technique. The underlined portion then raises an interpretation of that technique’s effect: that it “accounts for the ethereal qualities now synonymous with the Highwaymen aesthetic.” It calls this conclusion “tempting” (it considers it) “but inaccurate” (it rebuts it), because not all of Hair’s affiliates used his methods, as Harold Newton’s example shows.
+
+Choice A is wrong because the underlined portion does not explain how any artist developed a style, and Newton did not adapt the technique. Choice C is wrong because the text says Newton “achieved the same effects,” so there is no contrast in aesthetic qualities, and nothing says that artist was peripheral to the group. Choice D is wrong because the text mentions no long-standing disagreement among the artists.
 
 99.
 
@@ -1544,7 +1556,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text asks why lynxes purr but lions roar, then gives the researchers’ hypothesis that the difference “may be partly due to” the hyoid bone. It focuses on two cat species, not cats and other animals (A), does not discuss how they communicate with each other (B), and does not rank traits by importance (D).
 
 100.
 
@@ -1561,7 +1573,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator first states a general observation: in a boat, each crew member thinks “he is doing everything.” The underlined sentence gives Harris’s belief that “he alone” had been working as a specific example of that pattern. Choice A is wrong because no obstacle is mentioned, C because Harris is not reacting to the narrator’s idea, and D because Harris is certain, not confused.
 
 101.
 
@@ -1576,7 +1588,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined portion admits that Master and Commander has “a rather abrupt ending” but notes that the next book “picks up neatly” where it stops. This detail supports the next sentence’s point that the sudden ending is “only an issue” if the books are read as independent texts, so it need not be seen as a flaw. The text does not discuss which readers enjoy Post Captain most (A), critical renown (B), or which novels are most engaging (D).
 
 102.
 
@@ -1591,7 +1603,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Barragán’s career “evolved through distinct phases,” from early projects mixing Mexican techniques with Mediterranean design to later modernist and functionalist work. The underlined portion, about “extensive travels abroad,” is biographical information that explains what sparked this change. Choice B is wrong because the two projects represent different phases, not departures from a typical style; C because no argument about Mediterranean design is made; D because the text says nothing about how contemporaries regarded the house.
 
 103.
 
@@ -1606,7 +1618,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Faleiro and colleagues used only 6 fish, and that Clements and colleagues warn that such small samples “can increase the potential for biased analysis.” The underlined sentence adds the next step: such analysis “can contribute to reports of exaggerated effects.” So it elaborates on a possible consequence of the small sample. Choice A is wrong because no shift in understanding is described, C because the sentence questions the reported effect rather than emphasizing it, and D because it continues Clements and colleagues’ point instead of countering it.
 
 104.
 
@@ -1623,7 +1635,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined portions show Caravan going to work “like a culprit,” “always feeling uneasy,” and “expecting a rebuke” for a neglect of duty of which he only “might have been guilty.” So he feels nervous every morning without any actual cause being given. Choice B is wrong because the portions express unease, not dismay about monotony; C because the text never mentions his employers’ expectations; D because the feeling is not described as growing or tied to a specific failed task.
 
 105.
 
@@ -1638,7 +1650,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes the silversword alliance (a plant family found only on the Hawaiian Islands with an “extraordinary range of phenotypes”) and explains that its species diversified from one tarweed ancestor as they “adapted to live in the wide variety of habitats.” Choices A and B are wrong because the text does not say that all plants on the islands belong to the alliance or descend from the tarweed, and A wrongly lists several possible ancestors. Choice D is wrong because no specific habitat for Argyroxiphium sandwicense is described.
 
 106.
 
@@ -1653,7 +1665,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The previous sentence says that “many dinosaurs that didn’t have wings also had feathers,” and the underlined sentence, starting with “For instance,” names one such dinosaur, Ornithomimus. It does not discuss a debate (A), point out weaknesses (B), or name researchers (C).
 
 107.
 
@@ -1668,7 +1680,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes how Davis and Evans changed Gershwin’s opera: they “omitted parts” and made “only brief gestures toward Gershwin’s melodies.” It does not trace their whole collaboration (A), make a general claim about what critics praise (C), or argue that one work is better than another (D).
 
 108.
 
@@ -1685,7 +1697,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says Tía Ana “had already come into the room several times to see if these guests had departed yet.” The next sentence explains why: the parlor had always been her “special province,” used for her school, and it is never in order for class the next morning. So the phrase helps explain her eagerness for the guests to leave. Choice A is wrong because nothing suggests she feels honored, B because the room is her school, not an escape, and C because “betrayed her trust” goes beyond the text.
 
 109.
 
@@ -1700,7 +1712,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says Allan and colleagues used only about 18 fish, and that Clark and colleagues warn that such small samples “can increase the potential for biased analysis.” The underlined sentence adds the next step: such analysis “can contribute to reports of exaggerated effects.” So it elaborates on a possible consequence of the small sample. Choice A is wrong because no shift in understanding is described, B because the sentence questions the reported effect rather than emphasizing it, and C because it continues Clark and colleagues’ point instead of countering it.
 
 110.
 
@@ -1715,7 +1727,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text reports that archaeologists “recently discovered” a food shop in Pompeii and describes what they found there. It does not compare ancient and modern art (A), discuss politics (B), or describe climate (C).
 
 111.
 
@@ -1730,7 +1742,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first says historians of capitalism rarely discuss pre-colonial African capitalism, “implicitly presenting capitalism as external to and imposed on Africa.” It then shows this picture is potentially misleading, since Africanist scholars have found that features of capitalism “predated colonization.” Finally, it accounts for the problem: “One reason for this discrepancy” is that these historians rely on archival data that do not exist for much of pre-colonial Africa.
+
+Choice A is wrong because the text does not describe or evaluate a method used by Africanist scholars. Choice B is wrong because there is no debate about how to interpret archival data; the point is that such data are missing. Choice D is wrong because the text does not say the two groups disagree about which activities count as features of capitalism.
 
 112.
 
@@ -1747,7 +1761,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator suggests the people of Milby might be disappointed to learn the Countess is not as bad as they imagined, then explains why: “Nice distinctions are troublesome,” and it is “so much easier” to decide a neighbor is “good for nothing” than to consider all the circumstances. This is commentary on a human weakness that explains Milby’s view. Choice A is wrong because the text does not speculate on how the opinion could improve, B because the truth is “very far from being as bad as they imagined,” and C because the text criticizes the townspeople rather than asking for empathy for both sides.
 
 113.
 
@@ -1762,7 +1776,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first claims that Barragán’s career “evolved through distinct phases” (a general claim), then describes Barragán’s first projects, which combined Mexican techniques with Mediterranean designs (the early stage), and then explains how travels abroad “later sparked” a turn to modernist and functionalist styles (a later shift). Choice A is wrong because heritage and career choice are not discussed, B because the text describes two models rather than one, and C because it does not discuss lesser-known projects.
 
 114.
 
@@ -1777,7 +1791,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined statement notes that elephants and caribou “tend to have fixed geographic ranges.” The text says this shared trait “prompted some researchers to speculate” that woolly mammoths behaved the same way. The analysis of the mammoth tusk then shows the animal’s range expanded at sexual maturity and contracted again later, so the data did not support a fixed range.
+
+Choice B is wrong because the strontium method did reveal how the mammoth’s range changed. Choice C is wrong because the text presents no theory about exceptions to the pattern. Choice D is wrong because the text never proposes a hypothesis about the origin of fixed ranges.
 
 115.
 
@@ -1792,7 +1808,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence explains what a “microgenre” is, and the next sentence calls hyperpop a microgenre. It does not address an objection (A), name the audience (B), or note an exception (C).
 
 116.
 
@@ -1807,7 +1823,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined portion compares the mantises’ color filters to the filters in 3D glasses once worn at movies, a familiar object that helps readers picture the study. Choice B is wrong because it compares the filters to glasses, not one study to another; C because the movie glasses were not an earlier use of the researchers’ own tool; D because no problem is mentioned.
 
 117.
 
@@ -1822,7 +1838,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The drop in solid fuel use in Thailand is the kind of shift that is “often explained by appeal to the energy ladder,” the model that ties fuel choice mainly to income. The text then says Pundo and Fraser’s study shows this model “to be reductive,” since fuel use depends on several factors. So the Thailand example illustrates a phenomenon that the energy ladder explains often but inadequately. Choice B is wrong because no shared cause with Kenya is suggested, C because the text does not say such changes are unsuitable for testing the model, and D because it presents no two equally compelling explanations.
 
 118.
 
@@ -1837,7 +1853,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined portion defines convergent evolution as what happens “when the same trait evolves independently” in two separate lineages, and the rest of the text discusses studies of convergence. It is not a method of analysis (A), the text does not imply the concept was unclear (B), and it gives no examples of how scientists studied the phenomenon (D).
 
 119.
 
@@ -1852,7 +1868,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first gives two Karuk words, imyah and imyáhyah, then names and describes the phenomenon they show, reduplication, and finally says there are “many examples” of it in Karuk. It does not discuss a controversy (A), other languages (C), or the most frequent Karuk words (D).
 
 120.
 
@@ -1867,7 +1883,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first says historians of capitalism rarely discuss pre-colonial African capitalism, “implicitly presenting capitalism as external to and imposed on Africa.” It then shows this picture is potentially misleading, since Africanist scholars have found that features of capitalism “predated colonization.” Finally, it accounts for the problem: “One reason for this discrepancy” is that these historians rely on archival data that do not exist for much of pre-colonial Africa.
+
+Choice A is wrong because there is no debate about how to interpret archival data; the point is that such data are missing. Choice B is wrong because the text does not describe or evaluate a method used by Africanist scholars. Choice C is wrong because the text does not say the two groups disagree about which activities count as features of capitalism.
 
 121.
 
@@ -1882,7 +1900,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined sentence says the number of Latino cultural institutions in the US “has expanded considerably” since 2000. The next sentence names the National Hispanic Cultural Center, which opened in 2000, as “among the most prominent” of them, so that institution is part of this trend. Choice D is wrong because the Museo de Las Americas was founded in 1991, before the trend; A and B are wrong because the sentence neither contrasts the institutions’ focus nor analyzes how they exhibit art.
 
 122.
 
@@ -1897,7 +1915,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says advertisers “hesitated to jump into a new space,” and the underlined phrase gives a specific reason: production of new television sets “was stalled” during World War II. It does not describe broadcasters’ efforts (A), explain why a type of programming was popular (B), or compare radio with television (D).
 
 123.
 
@@ -1912,7 +1930,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined phrase gives the name, “the silversword alliance,” for the family of related plants that includes Dubautia raillardioides. It does not list species (A), say what makes this species unique (B), or give the species’ own common name (D).
 
 124.
 
@@ -1927,7 +1945,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first introduces a trend: companies offer “more opportunities to purchase customized products than ever before.” It then explains a benefit to companies (consumers will “pay more and wait longer”) and a challenge (it is hard to keep costs low). Choice A is wrong because no manufacturing innovations are discussed, B because no single company is described, and C because the text does not contrast two marketing techniques.
 
 125.
 
@@ -1942,7 +1960,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first reports critics who fault the series’ “abrupt endings.” The underlined portion presents “other critics” who see the books as “a single incredibly long work,” so the endings are not a flaw; this is a positive assessment of that feature. Choice A is wrong because the text says “other critics,” not most, and says nothing about renown; B and C are wrong because the text does not discuss how entertaining the novels are.
 
 126.
 
@@ -1957,7 +1975,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first says historians of capitalism rarely discuss precolonial African capitalism, “implicitly presenting capitalism as external to and imposed on Africa.” It then shows this picture is potentially misleading, since Africanist scholars have found that features of capitalism “predated colonization.” Finally, it accounts for the problem: “One reason for this discrepancy” is that these historians rely on archival data that do not exist for much of precolonial Africa.
+
+Choice A is wrong because the text does not describe or evaluate a method used by Africanist scholars. Choice C is wrong because there is no debate about how to interpret archival data; the point is that such data are missing. Choice D is wrong because the text does not say the two groups disagree about which activities count as features of capitalism.
 
 127.
 
@@ -1972,7 +1992,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text gives facts about the Museum of Latin American Art and the National Hispanic Cultural Center, including each one’s focus: “modern and contemporary art” for the first and “the literature, art, and cultures” of Latin America and US Latino communities for the second. It says nothing about funding (A) or a historical development (D), and gives a collection size for only one institution (B).
 
 128.
 
@@ -1987,7 +2007,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text names a problem (“trouble getting rid of weeds”) and offers a “surprising solution”: eating them. The point about flavor (C) only supports that suggestion, and the text does not discuss the best way to garden (A) or a cooking trend (B).
 
 129.
 
@@ -2004,7 +2024,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text sets up The Times’s view that everyone should do as they like, then makes its main claim with “But culture”: culture tries to bring people nearer to “what is indeed beautiful, graceful, and becoming” and “to get the raw person to like that.” This is a claim about what culture does. Choice A is wrong because nothing describes opinions changing over time, B because the text does not trace how English taste developed, and C because the text is focused on culture’s effect, not on arguing whether beauty is objective or subjective.
 
 130.
 
@@ -2019,7 +2039,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The previous sentence says horizontal gene transfer “has rarely been observed among eukaryotes.” The underlined sentence, starting with “However,” says new studies suggest it is “more common in eukaryotes than originally thought,” implying that the usual view may be wrong. Choice A is wrong because the distinction between the two kinds of transfer is made in the first sentence, B because no research is called fruitless, and C because the comparison of prokaryotes and eukaryotes is made in the previous sentence.
 
 131.
 
@@ -2034,7 +2054,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined portion says a standard definition of culture is “a worthy goal even if impossible to achieve,” and gives the author’s reason: the closer we get to one, the closer we come to “reducing conceptual incoherence in the field.” So it explains why the author thinks this aim would improve sociology. Choice B is wrong because art and laws are given as things culture “might include,” not as an inadequate common definition; C because Silbey’s remark is an observation, and the underlined portion responds to the general uncertainty rather than stating an implication of it; D because the author suggests the problem can be reduced, not that empiricism is an illusion.
 
 132.
 
@@ -2049,7 +2069,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first describes Native fiction of the 1960s and 1970s as “realistic and deeply serious,” then says that “younger Native writers” have recently turned to genres such as fantasy and horror, with Nathan Adler as an example. It does not compare Native and non-Native writers (A), follow one author’s career (B), or praise one writer while criticizing another (C).
 
 133.
 
@@ -2064,7 +2084,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives facts about the Museum of Latin American Art and Casa de Rosado, including each one’s focus: “modern and contemporary art” for the first and “the arts and cultures of Latino communities in Michigan” for the second. It says nothing about funding (A) or a historical development (C), and gives a collection size for only one institution (D).
 
 134.
 
@@ -2079,7 +2099,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first reports a conclusion of Cordéro et al.’s study: some mushrooms use evapotranspiration to stay cooler than their surroundings. It then notes that “it remains unclear what benefits—if any” this behavior provides, and finally gives one possible explanation: coldness may attract insects that spread spores. Choice A is wrong because the researchers themselves offer that explanation, B because no way to overcome a challenge is suggested, and C because the text does not identify a most promising line of research.
 
 135.
 
@@ -2094,7 +2114,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first says Highwaymen paintings share “the same general compositional structures and subjects,” then claims “there was room for individuation” and illustrates it with Sam Newton’s more realistic works. Choice B is wrong because the text does not call the works derivative or reinforce such a view, C because it gives no historical context or unconventional themes, and D because it does not explain how the group began working together or who became most influential.
 
 136.
 
@@ -2109,7 +2129,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text opens with a broad category (“various deceptive displays” that birds use to deter predators), narrows to one such defense, broken-wing display, and ends with one study of it, the literature review by de Framond et al. Choice B is wrong because the text does not explain how the study was conducted; C because the display is not said to occur in most bird species; D because the text does not first discuss a different common behavior, and the study does not confirm the display is a defense.
 
 137.
 
@@ -2129,7 +2149,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem sets the “tempest” that is “raving o’er the ocean” outside against the town’s “land-locked waters” that “swell with an easy motion,” where a canoe “gently glides.” This contrasts the calm waters near Puerto Cabello with rough waters elsewhere. Choice A goes beyond the lines, which describe water rather than daily life; C is wrong because the storm is outside, not expected to arrive in the town; D is wrong because the ship and the pirogue are not compared in appearance.
 
 138.
 
@@ -2144,7 +2164,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text names a characteristic of the series, its “abrupt endings,” then gives two views of it: some critics fault the books for stopping “arbitrarily,” while others say the books should be read as “a single incredibly long work.” Choice A is wrong because the text does not call The Hundred Days one of the most complex books; B because it does not argue for the series’ renown; D because it says nothing about the books being entertaining.
 
 139.
 
@@ -2159,7 +2179,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first discusses Dolly’s late-1970s and early-1980s country-pop recordings, then moves back “A decade earlier” to her folk-influenced songs such as “Jolene.” The other choices describe recommendations, debates or comparisons the text does not make.
 
 140.
 
@@ -2174,7 +2194,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first describes what Highwaymen paintings share, “the same general compositional structures and subjects,” then claims “there was room for individuation” and illustrates it with Al Black, whose works stand out for their “bleakness and minimalism.” Choice B is wrong because the text does not call the works derivative or reinforce that view; C because it does not explain how the group began or name an influential member; D because it gives no historical context or circumstances for new themes.
 
 141.
 
@@ -2189,7 +2209,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text opens with the question “What is a city?” and then explains that the answer varies because countries use different population numbers or other factors. The text does not compare two locations, make a recommendation, or count the cities in any country.
 
 142.
 
@@ -2204,7 +2224,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text introduces Jessica Murray as a canopy soil researcher, describes how dead leaves caught in branches break down into canopy soil, and ends with a claim from her 2023 study that these mats help maintain biodiversity. The other choices mention formation speed, quantity estimates, or reluctant researchers, none of which appear in the text.
 
 143.
 
@@ -2219,7 +2239,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes land art, then cites Sun Tunnels and Circular Surface Planar Displacement Drawing as examples of one characteristic of the genre, the “wildly diverse ways in which it is created.” The text mentions no misconception, no criticism, and no details about the artists’ lives.
 
 144.
 
@@ -2234,7 +2254,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes convergent evolution, gives two examples of studies of it (Sucena and colleagues on shared genetic mechanisms, Wittkopp and colleagues on different mechanisms), and then mentions a third study by Green and Extavour that evaluated both. Choice A is wrong because no assumption is called unfounded; B because the text does not critique any study; C because it does not trace the development of a field or speculate about future studies.
 
 145.
 
@@ -2249,7 +2269,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text names a problem (“getting rid of weeds”) and offers a “surprising solution”: eating them. The text is not about gardening methods, mainly about taste, or about a cooking trend.
 
 146.
 
@@ -2264,7 +2284,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first discusses earlier Native fiction, such as Silko’s Ceremony, which was “realistic and deeply serious,” then says that “Recently, however,” younger Native writers such as Adler have turned to genres like horror. The text neither praises nor criticizes particular writers, compares Native and non-Native fiction, or describes Silko’s recent works.
 
 147.
 
@@ -2281,7 +2301,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Adam offers to stay on board and to “go anywhere that the other suggested,” and this “affectionate willingness” wins Richard’s heart, so the two become “almost like old friends.” The text shows how Adam’s flexibility strengthens their relationship. Choice A is wrong because no journey is planned; B because staying the night on board is only one detail, and the text focuses on the relationship, not on reasons for choosing lodging; C because the text does not show Richard as wary at first (the meeting was “auspiciously begun”).
 
 148.
 
@@ -2296,7 +2316,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text opens with a common criticism, that franchise movies are “predictable,” and then argues that franchise movies are “rarely as stale as some people claim,” citing Logan as “wonderfully original.” Choice A is wrong because no plot is summarized; B and C are wrong because the text does not contrast groups of people who liked and disliked a movie or set audience reactions against critics’ reactions.
 
 149.
 
@@ -2313,7 +2333,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Calling the parlor Tía Ana’s “special province” shows that it is her own space, used for her school, which explains why she has come into the room “several times” to see if the guests have left. Choice A is too strong, since nothing suggests betrayed trust; B is wrong because the text does not show Tía Ana enjoying the room’s other uses; C is wrong because the room is her school, not an escape from social pressures.
 
 150.
 
@@ -2328,7 +2348,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After presenting McLendon’s painting as typical of the Highwaymen, the text reports that some art historians suggest these paintings helped shape lasting “popular perceptions” of Florida, since their subjects are “now seen as classically Floridian.” Choice A is wrong because the text mentions no resurgence in popularity; B because the claim is about the Highwaymen’s paintings in general, not one painting by McLendon; C because the text gives no public reactions to the painting in different periods.
 
 151.
 
@@ -2343,7 +2363,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence states a trend, that Latino cultural institutions in the US have “expanded considerably” since 2000, and the next sentence presents LA Plaza de Cultura y Artes, opened in 2011, as one of the most prominent of them. Choice A is wrong because the sentence compares no focuses; C because it does not discuss how artworks are exhibited; D because the Museo was founded in 1991, before the trend began.
 
 152.
 
@@ -2358,7 +2378,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text presents the energy ladder, a common explanation that fuel choice depends mainly on income, and then says Heltberg’s study shows this model “to be reductive,” since fuel use was influenced by “several factors.” Choice B is wrong because the text does not compare patterns in Bhutan and Nepal; C because it does not discuss the effect of fuel use on income; D because the model concerns fuel choices, not fuel prices.
 
 153.
 
@@ -2373,7 +2393,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. An obvious explanation for a crater is an impact. By noting that the crater’s shape and appearance “did not suggest that it was formed by impact,” the sentence shows the team ruling out that alternative, which, with the ice-volcano evidence, supports their hypothesis. Choice B is wrong because no misconception of the researchers is mentioned; C because the sentence is not about the probe; D because it presents evidence about the crater, not earlier findings that suggested a method.
 
 154.
 
@@ -2388,7 +2408,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined portions give the number of respondents from each city, 618 from Quito and 617 from Montevideo, which are the sizes of the researchers’ samples. They do not offer explanations, counterexamples, or a shift from conclusions to methods.
 
 155.
 
@@ -2403,7 +2423,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence claims community science is “an effective and engaging way to conduct research,” and the underlined sentence lists specific benefits that clarify that claim. It does not contrast with the first sentence, limit a conclusion, or state the purpose of Herzel’s study.
 
 156.
 
@@ -2418,7 +2438,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined portion comments on why Oliveira and colleagues’ use of historical DNA matters: it taps into “a vast but hitherto relatively underutilized source of insight into the biological past.” Choice A is wrong because it does not list future applications; C because it concerns the approach, not the study’s findings; D because it notes that the source has been underused but does not explain why.
 
 157.
 
@@ -2433,7 +2453,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “This relative scarcity” points back to the previous sentence, which says plant-based artifacts “are seldom studied due to their perishable nature.” That scarcity is a challenge for researchers, which made the team’s find “all the more exciting.” Choice A is wrong because the phrase does not distinguish the two types of artifacts; B because no unmet goal is mentioned; C because the discovery is not described as uncertain.
 
 158.
 
@@ -2448,7 +2468,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Parisi’s collection focuses on “the false starts...and mistakes” of real research, and Kean values it for exactly that, arguing that scientists too often leave out this “human stuff.” So both treat the messy, human side of research as an important part of how science works. Choice B is wrong because Kean, not Parisi, uses nonfiction narrative, and the text says nothing about Parisi sharing his accomplishments; C because neither objects to research methods; D because Kean never calls Parisi too modest.
 
 159.
 
@@ -2463,7 +2483,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text summarizes the findings (the ants identify and treat infected wounds, reducing mortality by 90%) and then says the researchers hope the discovery could aid in developing new antibiotics for humans, an area for further research. Choice A is wrong because the ants’ treatment is a finding, not a solution the text proposes; B because the text does not speculate about evolution; D because it does not explain research methods.
 
 160.
 
@@ -2478,7 +2498,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Earlier, the text says the mushroom “appears to be very selective,” and the underlined portion elaborates on that characterization: it is found on stumps and roots of “only a few tree species.” Choice A is wrong because the text says scientists “aren’t entirely sure” why it is distributed this way, so no explanation is given; B because no harm to trees is mentioned; C because the portion gives a specific detail rather than stressing uncertainty.
 
 161.
 
@@ -2493,7 +2513,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text presents the energy ladder, a common explanation that fuel choice depends mainly on income, and then says Mekonnen and Köhlin’s study shows this model “to be reductive,” since fuel use was influenced by “several factors.” Choice A is wrong because the text does not compare patterns in Egypt and Ethiopia; B because it does not discuss the effect of fuel use on income; C because the model concerns fuel choices, not fuel prices.
 
 162.
 
@@ -2508,7 +2528,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “This relative scarcity” points back to the previous sentence, which says plant-based artifacts “are seldom studied due to their perishable nature.” That scarcity is a challenge for researchers, which made the team’s find “all the more exciting.” Choice A is wrong because no unmet goal is mentioned; B because the discovery is not described as uncertain; C because the phrase does not distinguish the two types of artifacts.
 
 163.
 
@@ -2523,7 +2543,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “This relative scarcity” points back to the previous sentence, which says plant-based artifacts “are seldom studied due to their perishable nature.” That scarcity is a challenge for researchers, which made the team’s find “all the more exciting.” Choice A is wrong because no unmet goal is mentioned; B because the discovery is not described as uncertain; D because the phrase does not distinguish the two types of artifacts.
 
 164.
 
@@ -2538,7 +2558,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text reports a new finding: astronomers detected 62 more moons, giving Saturn more than 100 and making it the planet with the most observed moons. The text does not explain how the telescope works, describe Jupiter’s atmosphere, or discuss Hawaii’s history.
 
 165.
 
@@ -2555,7 +2575,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator first says it was “happy” that Barton did not “overhear the conversation” his neighbors had about him, then broadens to all people: seeing how one’s own doings look on the “mental retina of his neighbours” would please no one, since we are all “buoyed up” by our “own conceit.” Choice A is wrong because no disagreement is resolved; C because the narrator does not anticipate later significance; D because the narrator does not say the neighbors’ opinion is justified.
 
 166.
 
@@ -2570,7 +2590,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first presents Byrne and colleagues’ study, which relied on historical DNA, and then explains that this approach remains “relatively underutilized” partly because hDNA is often degraded, a barrier to its wider use. Choice B is wrong because the text says the problem is “not easily remediable” and offers no way to overcome it; C because the study’s findings and their replication are not discussed; D because hDNA is described as underutilized, not as a common method.
 
 167.
 
@@ -2585,7 +2605,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text presents two Muscogee words, hátki and háthaki, names the general phenomenon they show (reduplication), and ends by saying there are “many examples” of it in Muscogee. The text does not discuss frequent words, other languages, or a scholarly controversy.
 
 168.
 
@@ -2600,7 +2620,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence describes how Prud’homme and colleagues studied convergent evolution through a shared genetic mechanism. This is one example of earlier research, which the text later says motivated Green and Extavour’s 2012 study of both types of convergence. Choice A is wrong because Prud’homme’s team is not discussed again; C because their study came before, not after, Green and Extavour’s; D because the sentence defines convergent evolution for the reader rather than clarifying something unclear in the studies.
 
 169.
 
@@ -2615,7 +2635,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first describes a problem, carbon emissions mostly from travel to and from the park, and the underlined sentence suggests how policymakers could reduce them: by encouraging people to visit parks closer to home. The sentence does not describe a harm unique to Yellowstone, say how long policymakers have worked on the issue, or restate a question (the text asks none).
 
 170.
 
@@ -2630,7 +2650,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined portion tells what Bloom praises in Little, Big: how it “adroitly blends” the naive and sentimental modes. This gives his reason for appreciating the book. Choice B describes the explanation after the dash, not the underlined portion; C and D are wrong because no poet’s work is compared and no second critic’s opinion is given.
 
 171.
 
@@ -2647,7 +2667,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator criticizes the rectory’s furnishings (the rooms have “an air of heaviness,” and colors “might have been better chosen”), and the underlined portion suggests a reason they may have been left that way: changing them might have “marred” the rooms’ “thorough clerical aspect.” Choice B is wrong because the furnishings are called “neither gorgeous nor even grand”; C because the portion does not suggest improvements and the text does not call the ornaments inexpensive; D because it offers a reason for the choices rather than admitting a lack of attention.
 
 172.
 
@@ -2664,7 +2684,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence describes an event: in 1845 Yung wrote a composition about an imaginary voyage to New York, a place he later really saw. The next sentence treats this as an example of a general phenomenon, that “our imagination foreshadows” what later becomes real. Choice A is wrong because the event concerns travel, not writing success; B because nothing shows he refused to separate reality and fantasy; C because his sense of adventure is not the point.
 
 173.
 
@@ -2681,7 +2701,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Francie plans to read “all the books in the world,” one a day in alphabetical order, “not skipping the dry ones,” and keeps going even though some books “had been hard going.” The text portrays her determination to meet this goal. It does not focus on one unusual topic, compare reading with other activities, or describe a book she admires.
 
 174.
 
@@ -2696,7 +2716,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text argues that medieval people did care about cleanliness. The underlined portion admits a limit to the bathhouse evidence, that such amenities were available “mainly to town dwellers,” before the sentence adds that bathing in rivers or at home was common everywhere. Choice A is wrong because the text does not compare the popularity of steam baths in rural and urban areas; B because it does not mention earlier historians’ studies; D because it gives no reason why Janega studied bathhouses.
 
 175.
 
@@ -2711,7 +2731,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Argerich seems “relaxed and natural” when she plays, then explains that her “apparent ease” comes from “a tremendous amount of preparation,” and closes by describing that preparation. So the main purpose is to say her performances look effortless because of how she prepares. Choice D describes only a supporting detail; A and C are wrong because the text says nothing about how she chooses pieces or which kinds of music she prefers.
 
 176.
 
@@ -2726,7 +2746,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined sentence gives the reason astrobiologists search for life in the Atacama Desert: it “closely mirrors the extreme environment on Mars.” It points out a similarity rather than a contrast, and it does not discuss which life-forms cannot survive there or limits on research.
 
 177.
 
@@ -2741,7 +2761,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text presents specific Koasati words (misip-lin and mis-lin, lataf-kan and lat-kan), names the general phenomenon they show (subtractive morphology), and ends by saying it is “pervasive in Koasati.” The text does not discuss other languages, translation, or a scholarly controversy.
 
 178.
 
@@ -2756,7 +2776,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says Johnson’s style “underwent an abrupt transformation” on his return in 1938, and the underlined sentence elaborates on that change: he turned away from expressionist landscapes and began painting portraits of Black Americans. Choice B is wrong because the sentence does not discuss his travels; C because it describes his art, not his personal life; D because it supports, rather than questions, the first sentence.
 
 179.
 
@@ -2771,7 +2791,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined portion describes how scholarly accounts usually study the movement, by focusing on its “most militant, outspoken figures,” which makes it “seem uniformly radical.” The text then says Herrera found that looking at neighborhood institutions reveals “an array of political orientations,” so the common approach hides the participants’ ideological diversity. Choice A is wrong because the text does not say other researchers have reevaluated the trend; B because it gives no reason based on scholars’ own politics; D because the misleading impression concerns the movement’s uniformity, not the effectiveness of neighborhood institutions.
 
 180.
 
@@ -2786,7 +2806,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text presents two Nuxalk words, yaki and yacyaaki, names the general phenomenon they show (reduplication), and ends by saying there are “many examples” of it in Nuxalk. The text does not discuss other languages, translation, or a scholarly controversy.
 
 181.
 
@@ -2801,7 +2821,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence introduces Alfred Hair’s “fast painting” technique, which many Highwaymen adopted. The underlined portion then considers a possible interpretation, that this technique “accounts for the ethereal qualities” now linked with the Highwaymen aesthetic, and rejects it as “tempting but inaccurate,” because not all of Hair’s affiliates used his methods. The example of Charles Walker, who painted more deliberately but “achieved the same effects,” backs up that rebuttal.
+
+Choice A is wrong because the text mentions no long-standing disagreement among the artists. Choice B is wrong because the underlined portion is not about how one artist developed a style; it is about whether a technique explains the group’s look. Choice D is wrong because the text never sorts artists into central and peripheral members, and Walker’s work is said to have the same effects, not contrasting ones.
 
 ## Reading and Writing
 
@@ -2820,7 +2842,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator calls Charles James’s “over-attention to words instead of things” his “fault,” but the phrase “if he had one” hedges, admitting that this trait may not really be a fault at all. Choice B is wrong because nothing suggests his efforts to be respected fail. Choice C is wrong because the phrase softens the criticism rather than shifting into it, and Choice D is wrong because the text never mentions readers’ objections.
 
 2.
 
@@ -2835,7 +2857,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first presents green spaces as a strategy for reducing air pollution that is “gaining public support,” then cites a study showing that at the street level the benefit is “minimal and at times positive,” and finally stresses that decision-makers may not realize results are “not always generalizable across spatial scales.” Choice A is wrong because the text does not call for researching alternative solutions, Choice C because it does not explain how an inconsistency has been accounted for, and Choice D because it does not call the method “broadly ineffective”; it works citywide.
 
 3.
 
@@ -2850,7 +2872,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text gives the Tunica words mili and milimilita, names the general phenomenon they show (reduplication), and ends by saying there are “many examples” of it in Tunica. The other choices mention translation, scholarly controversy, or other languages, none of which the text discusses.
 
 4.
 
@@ -2865,7 +2887,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence points to a feature of the Aubrey/Maturin novels, their “abrupt endings,” and reports some critics’ negative view that the books “arbitrarily stop.” Choice A is wrong because the sentence does not say why critics find the books entertaining, Choice B because it does not single out The Truelove as one of the least entertaining books, and Choice C because it does not compare the series’ renown with Powell’s work or claim “most critics” hold a view.
 
 5.
 
@@ -2880,7 +2902,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text gives the Ojibwe words wása and wa-wása, names the general phenomenon they show (reduplication), and ends by saying there are “many examples” of it in Ojibwe. The other choices mention other languages, translation, or scholarly controversy, none of which the text discusses.
 
 6.
 
@@ -2895,7 +2917,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Algeria figures show a large shift away from solid fuel, and the text says “such shifts are often explained” by the energy ladder, which ties fuel choice mainly to income. Heltberg’s study then shows this model to be “reductive,” since fuel use depends on several factors. So the Algeria example illustrates a kind of change that the energy ladder often, but inadequately, explains. Choice A is wrong because the text does not say such changes are unsuited for testing the model, Choice B because it does not present two equally compelling explanations, and Choice C because it does not claim the two trends share a cause.
 
 7.
 
@@ -2910,7 +2932,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first describes Ke Bi and colleagues’ study of the alpine chipmunk, which relied on historical DNA, and then explains that this approach remains “relatively underutilized” partly because hDNA is often degraded, a problem that current methods cannot easily fix. Choice A is wrong because the approach is not presented as common, Choice B because the text says the problem is “not easily remediable” rather than explaining how to overcome it, and Choice C because the study’s findings are not summarized.
 
 8.
 
@@ -2927,7 +2949,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Just before the underlined sentence, Jam notices “a weight thrumming through the floorboards in a low song,” and that is how she knows the painting is done. Saying “Bitter’s feet were singing the news” extends this image: the footsteps tell Jam something. Choice A is wrong because Aloe’s reaction is never described, Choice B because Jam’s interest in music is not discussed, and Choice D because the “singing” is a figure of speech for the sound of footsteps, not literal singing.
 
 9.
 
@@ -2942,7 +2964,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes Lopes and colleagues’ conclusion, then notes their small sample size and Clark and colleagues’ warning that such samples can lead to biased analysis and “exaggerated effects,” which is a concern about the study’s findings. The other choices describe topics the text does not cover: an overlooked aspect of acidification, a debate about its cause, or changes in fish behavior over time.
 
 10.
 
@@ -2957,7 +2979,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first gives an overview of the exhibition (its venue, its thirty North Carolina artists and their range of disciplines) and then explains that its use of “many borrowed works” makes it “atypical for the Nasher Museum.” Choice A is wrong because the text does not explain why those disciplines were included, Choice C because it compares the exhibition only with the Nasher’s usual practice and does not analyze significance, and Choice D because no curators’ goals are presented or evaluated.
 
 11.
 
@@ -2972,7 +2994,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined portion describes what other manuscripts of the time, like the FA, contain, readings “favored by elites,” which sets up the contrast with the HM’s “distinctive emphasis on the popular” and “the practical.” This context shows that the HM is unusual for its time. Choice B is wrong because the FA serves as a typical example, not a poor comparison; Choice C because the text does not stress how common such collections were; and Choice D because the text does not say the HM improves understanding of the FA.
 
 12.
 
@@ -2987,7 +3009,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence before the underlined one says the Calamophyton forests “changed the land significantly,” and the underlined sentence gives examples: roots reduced soil erosion and shed twigs created new habitats. The other choices are wrong because the sentence says nothing about older forests, competing views of when the forest emerged, or how fast it spread.
 
 13.
 
@@ -3004,7 +3026,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator says she and Dot had “a mental connection” and that she understood things about the baby “that her mother could not accept,” then supports this with examples of Dot’s impatience with babyhood. Choice B is wrong because the narrator does not predict Dot will be like Celestine, Choice C because no one is described amusing Dot, and Choice D because physical appearance is never compared.
 
 14.
 
@@ -3019,7 +3041,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives Adelaide as an example of a city that uses shoreline hardening, explains how Prosser et al. studied birds’ responses (using the Index of Waterbird Community Integrity to survey sixty-four species), and then states their conclusion that hardening affects birds more negatively than land development. Choice A is wrong because no hypothesis is mentioned, Choice C because the text ends with the researchers’ conclusion, not a supposition, and Choice D because the text does not discuss the significance of the findings.
 
 15.
 
@@ -3034,7 +3056,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first gives an overview of the exhibition (its venue, its thirty North Carolina artists and their range of disciplines) and then explains that its use of “many borrowed works” makes it “atypical for the Nasher Museum.” Choice A is wrong because the text compares the exhibition only with the Nasher’s usual practice and does not analyze significance, Choice B because no curators’ goals are presented or evaluated, and Choice D because the text does not explain why those disciplines were included.
 
 16.
 
@@ -3049,7 +3071,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined portion describes what other manuscripts of the time, like the FA, contain, readings “favored by elites,” which sets up the contrast with the HM’s “distinctive emphasis on the popular” and “the practical.” This context shows that the HM is unusual for its time. Choice A is wrong because the FA serves as a typical example, not a poor comparison; Choice B because the text does not stress how common such collections were; and Choice D because the text does not say the HM improves understanding of the FA.
 
 17.
 
@@ -3064,7 +3086,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says some historians “differentiate” between well-documented rulers like Otto Boleslawowic and figures like Lestek, whose existence is disputed, and then explains why: the chronicle’s account of Lestek “relies on oral tradition, unlike its records of later rulers.” Choice B is wrong because no claim about Otto is argued, Choice C because the two reigns are not compared favorably, and Choice D because the text calls the chronicle “authentic” but describes no process used to authenticate it.
 
 18.
 
@@ -3079,7 +3101,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence briefly describes a 2020 reissue project that replaced the authors’ “nonfemale pseudonyms” with their female names. The second sentence introduces the response of Rutigliano and other scholars, who see a “lack of nuance and erasure of intention” in the project’s implication that pseudonyms were always forced by social roles. The word “appropriately” then shows the author’s support for their stance.
+
+Choice A is wrong because the text describes no literary movement or study of its features. Choice C is wrong because the project, not the scholars, makes the original assertion; the scholars respond to it. Choice D is wrong because no question about who wrote Middlemarch is raised, and its original publication is not discussed.
 
 19.
 
@@ -3094,7 +3118,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence explains horizontal gene transfer by setting it against vertical gene transfer: one passes genetic material from parent to offspring, the other between organisms “not in a parent-offspring relationship.” The other choices are wrong because the sentence proposes no research, does not argue the processes are alike, and does not correct a common perception.
 
 20.
 
@@ -3109,7 +3133,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes Cripps and colleagues’ conclusion, then notes their small sample size and Sundin and colleagues’ warning that such samples can lead to biased analysis and “exaggerated effects,” which is a concern about the study’s findings. The other choices describe topics the text does not cover: changes in fish behavior over time, a debate about the cause of acidification, or an overlooked aspect of it.
 
 21.
 
@@ -3124,7 +3148,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes land art, says it is notable for “the wildly diverse ways in which it is created,” and then gives two examples, Spiral Jetty and Wheatfield—A Confrontation, that show this variety. The other choices are wrong because the text gives no details about the artists’ lives, no criticism of land art, and no misconception about it.
 
 22.
 
@@ -3139,7 +3163,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The information after the underlined portion says mass extinctions “unfold over thousands or millions of years.” The underlined phrase concedes that, from a geological point of view, this same pace counts as “abrupt.” So it acknowledges that the pace looks different depending on the time scale used. Choice A is wrong because the text raises no uncertainty about bivalves’ pace of extinction, Choice C because the phrase does not support the carbon dioxide explanation, and Choice D because it raises no question about how the extinction began.
 
 23.
 
@@ -3154,7 +3178,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined portion names the “major dimension of social life” that the mongoose example illustrates: contact with same-species outsiders. The rest of the text argues that “interactions with same-species outsiders” contribute to “sophisticated cognitive adaptations” about as much as behaviors within groups do. So the underlined portion identifies the type of social interaction whose role in higher cognition is the text’s main focus.
+
+Choice A is wrong because the analysis mentioned later is “evaluation of relative physical status,” not the act of perceiving someone as an outsider. Choice C is wrong because the text says this dimension applies across species “from the solitary to those with complex sociality,” not to a subset. Choice D is wrong because the portion names a kind of interaction rather than defining a term, and the text’s focus is interactions with outsiders, not complex sociality.
 
 24.
 
@@ -3169,7 +3195,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence briefly describes a 2020 reissue project that replaced the authors’ “nonfemale pseudonyms” with their female names. The second sentence introduces the response of Rutigliano and other scholars, who see a “lack of nuance and erasure of intention” in the project’s implication that pseudonyms were always forced by social roles. The word “appropriately” then shows the author’s support for their stance.
+
+Choice B is wrong because no question about who wrote The Silence of Dean Maitland is raised, and its original publication is not discussed. Choice C is wrong because the text describes no literary movement or study of its features. Choice D is wrong because the project, not the scholars, makes the original assertion; the scholars respond to it.
 
 25.
 
@@ -3184,7 +3212,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined portion gives MOMA’s reason for showing some games only as videos: they “would be impractical to display in a playable form.” The author then critiques this choice, saying interactivity is “grossly absent in a video-only presentation.” Choice B is wrong because the fact about interactivity comes after the underlined portion, Choice C because the underlined portion is MOMA’s claim, not a criticism of MOMA, and Choice D because it states MOMA’s rationale rather than a misconception about video games.
 
 26.
 
@@ -3201,7 +3229,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. When the woman mentions “the author of those wonderful words,” Oscar rises and asks “Which wonderful words?” Once he learns they are “Mr. Wills’ wonderful words,” he “Loses interest and returns to his writing.” His rising and question show a brief hope that she admires his own writing. Choice A is wrong because his rising shows interest, not annoyance; Choice B because nothing suggests he expected her; and Choice D because the moment reveals personal hope, not professional politeness.
 
 27.
 
@@ -3216,7 +3244,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first presents some researchers’ idea that Grande Terre’s species belong to clades older than the island’s split from Gondwana about 80 million years ago. It then reports Pillon et al.’s finding that the Geissois clade there has a crown age of only 7.3 million years, which conflicts with that idea. Choice A is wrong because the study does not explain the researchers’ reasons, Choice C because no explanation of the discrepancy is offered, and Choice D because the text does not say the researchers reconsidered their view.
 
 28.
 
@@ -3231,7 +3259,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says that overemphasizing advances like wheel-fashioned ceramics in innovation studies has spread “the idea that technological change always brings greater complexity.” It then offers Erb-Satullo’s research as “an important exception”: in the Bronze Age Caucasus, simpler goldsmithing processes replaced advanced ones. Choice A is wrong because the text does not summarize studies on an invention’s origins, Choice B because it describes no near-consensus or controversy, and Choice D because it presents no contrasting claim from a related field.
 
 29.
 
@@ -3246,7 +3274,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text explains that the CNN model’s output “aligned with results of prior studies” that measured muscle activity directly, calling this “one of several indications” that the model is accurate. This is evidence that the model works. Choice B is wrong because the text does not describe how the model was refined, Choice C because the prior studies measured muscle activity directly rather than using models, and Choice D because the text does not explain why the researchers used a model instead of direct measurement.
 
 30.
 
@@ -3261,7 +3289,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says that overemphasizing advances like early ceramics manufacturing in innovation studies has spread “the idea that technological change always brings greater complexity.” It then offers Erb-Satullo’s research as “an important exception”: in the Bronze Age Caucasus, simpler goldsmithing processes replaced advanced ones. Choice B is wrong because the text does not summarize studies on an invention’s origins, Choice C because it presents no contrasting claim from a related field, and Choice D because it describes no near-consensus or controversy.
 
 31.
 
@@ -3276,7 +3304,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After explaining that Dussex and colleagues used historical DNA instead of ancient DNA, the underlined portion comments on why this matters: it taps “a vast but hitherto relatively underutilized source of insight into the biological past.” Choice B is wrong because no specific applications are listed, Choice C because the text notes that the source is underutilized but does not explain why, and Choice D because the portion is about the source of data, not the study’s findings about birds.
 
 32.
 
@@ -3291,7 +3319,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The team concluded that the brain treats dream objects as more than “pure imagination.” The underlined portion supports this by comparing dreamers’ smooth eye tracking with how awake, sighted people track real objects, a similar situation that helps justify the conclusion. The other choices are wrong because the text mentions no initial hypothesis that was undermined, no change in the study’s focus, and no real-world implication.
 
 33.
 
@@ -3306,7 +3334,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes The Federalist Papers (their authors, publication and argument) and then explains that most essays’ authorship is certain while a few, such as No. 52, are in question. Choice A is wrong because the essays’ argument is mentioned only briefly and is not called contentious, Choice C because the text never says any essay was written jointly by two people, and Choice D because publication history is only one detail, not the main focus.
 
 34.
 
@@ -3330,7 +3358,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The friend says his soul was made calm “By the lack of anvil and strife,” so “anvil and strife” stands for the noise and conflict that are absent from his present peaceful experience. Choice A is wrong because nature in the poem matches the calm (“this sweet silence”) rather than contrasting with it, Choice B because unspoken understanding is described in other lines, and Choice D because the friend values the absence of “anvil and strife,” not their presence.
 
 35.
 
@@ -3345,7 +3373,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text gives the nickname “the first family of jazz” and then explains it: Ellis Marsalis Jr. and four of his children are acclaimed jazz musicians, and Wynton won the Pulitzer Prize for Music. The other choices are wrong because the text does not compare the musicians’ achievements, explain why Wynton won, or argue that musicians should work together.
 
 36.
 
@@ -3360,7 +3388,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Black’s painting is offered as a typical Highwaymen work, and the main point follows: some art historians suggest Highwaymen paintings helped shape lasting perceptions of Florida, since their imagery “is now seen as classically Floridian.” Choice A is wrong because the claim is about the Highwaymen’s paintings in general, not one painting by Black; Choice C because no resurgence in popularity is described; and Choice D because no public reactions are compared.
 
 37.
 
@@ -3375,7 +3403,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text names two buildings whose metal is “representative of a trend” of pairing modern accents with traditional materials, and then explains what lies behind the trend: metal reflects the post–World War II “emphasis on technological progress,” while natural materials preserve longstanding approaches. Choice A is wrong because the text explains the trend in general, not the events behind these two buildings, Choice B because it does not discuss past uses of the materials, and Choice C because it does not say one approach has had more impact.
 
 38.
 
@@ -3390,7 +3418,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After explaining that Diez del Molino and colleagues used historical DNA instead of ancient DNA, the underlined portion comments on why this matters: it taps “a vast but hitherto relatively underutilized source of insight into the biological past.” Choice A is wrong because the text notes that the source is underutilized but does not explain why, Choice B because no specific applications are listed, and Choice D because the portion is about the source of data, not the study’s findings about mammals.
 
 39.
 
@@ -3405,7 +3433,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Buckner’s painting is offered as a typical Highwaymen work, and the main point follows: some art historians suggest Highwaymen paintings helped shape lasting perceptions of Florida, since their imagery “is now seen as classically Floridian.” Choice B is wrong because no resurgence in popularity is described, Choice C because the claim is about the Highwaymen’s paintings in general, not one painting by Buckner, and Choice D because no public reactions are compared.
 
 40.
 
@@ -3420,7 +3448,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text names two buildings whose metal is “representative of a trend” of pairing modern accents with traditional materials, and then explains what lies behind the trend: metal reflects the post–World War II “emphasis on technological progress,” while natural materials preserve longstanding approaches. Choice A is wrong because it does not discuss past uses of the materials, Choice B because the text explains the trend in general, not the events behind these two buildings, and Choice D because it does not say one approach has had more impact.
 
 41.
 
@@ -3435,7 +3463,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the first postcards “sparked a craze,” and the underlined portion shows how big that craze was: tourists bought postcards from across the US and “billions” were mailed. The other choices are wrong because the portion does not explain the growth of tourism, list souvenirs at the fair, or compare US postcards with those of other countries.
 
 42.
 
@@ -3450,7 +3478,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined portion admits that readers might expect the answer to be “obviously no,” and the text then reports that many plants “can thrive” in simulated Martian soil, so the portion highlights how surprising the findings are. Choice B is wrong because no hypothesis is clarified, Choice C because no objection to the method is raised, and Choice D because the portion treats marsh thistle and pea plants together rather than distinguishing them.
 
 43.
 
@@ -3465,7 +3493,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After describing how NEC was founded, the underlined sentence says that since 1967 its workshops and performances “have given Black playwrights” a forum, which stresses the company’s continuing importance. Choice A is wrong because the sentence focuses on the company rather than adding details about one person, Choice C because it concerns NEC’s influence, not the influence of The River Niger, and Choice D because the founding circumstances are described in the earlier sentences.
 
 44.
 
@@ -3480,7 +3508,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined portion says bison dung “cannot be distinguished from elk dung” by fecal-steroidal profiles. That is why the lake sediment data can show only that “bison, elk, or both” have dominated the watershed. Choice A is wrong because the portion explains the uncertainty about which species, not why dominance stayed unchanged, Choice B because the text describes no shift in dominant species, and Choice C because the portion states a fact that the research relies on rather than an assumption it questions.
 
 45.
 
@@ -3495,7 +3523,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After saying that Dolly Parton was influenced by Appalachian ballads, the text names one of her songs, “My Blue Ridge Mountain Boy,” as an example that “echoes Appalachian ballads.” The sentence names one song, not several ballads (A), and says nothing about disappointment (B) or commercial success (C).
 
 46.
 
@@ -3510,7 +3538,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence describes the two types of teams being compared, humans only and humans with robots, which is a key part of how the experiment was set up. It does not describe a problem (A) or the results (C), which come in the last sentence, and the research question (D) is stated in the second sentence.
 
 47.
 
@@ -3525,7 +3553,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first presents a surprising finding, phosphine in Venus’s clouds, which is “controversial” because Venus is thought to be uninhabitable. It then describes Bains et al. modeling abiotic pathways that could explain it, none of which “adequately explain” the levels, and ends with an implication: the current view of Venus’s chemistry may be insufficient. Choice A is wrong because the text does not compare gas levels on Venus and Earth or discuss practical challenges; C because the team does not question a consensus about the gas or call for future observations; D because the team evaluates chemical pathways, not methodological shortcomings, and is not said to be skeptical.
 
 48.
 
@@ -3540,7 +3568,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The last sentence offers an interpretation, that the motif may have helped “preserve cultural knowledge during a time of ecological and demographic stress.” The underlined portion supplies the basis for that interpretation by noting that the period had “extremely arid conditions and slightly negative population growth.” The text does not discuss the rarity of rock art from the period (A), say that the motif’s production abruptly ceased (B), or explain why the site was chosen (D).
 
 49.
 
@@ -3555,7 +3583,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence draws a practical lesson from Granulo’s finding: companies, “especially those specializing in products of symbolic value,” should weigh efficiency against consumer preferences. Choice A is wrong because the finding concerns symbolic value, not product quality; C because the sentence is a recommendation, not evidence, and the text does not compare high- and low-symbolic-value products in that way; D because it calls for no further research.
 
 50.
 
@@ -3570,7 +3598,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence says that “Since NEC’s founding in 1967,” the company has given Black playwrights “a forum for their compelling stories,” stressing its lasting importance. The circumstances of NEC’s founding (A) are described in the previous sentences, the sentence is about the company rather than a single play (C), and it does not add information about one person (D).
 
 51.
 
@@ -3585,7 +3613,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined portion states the assumptions behind Restrepo’s estimate: a “conservative estimate” of viable compounds and “a doubling of the historical pace of discovery.” These are the “hypothetical conditions” that qualify his conclusion that all compounds could be documented by 2050. It does not explain superheavy elements (A), compare past and current rates (B), or mention human inefficiency (C).
 
 52.
 
@@ -3602,7 +3630,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the waters were “temperamental” and that Ah Boon accepted their “unpredictability.” The three underlined portions show this: one catch was all black pomfrets, while other times the nets held only prawns or squid, or unexpected colorful fish. Choice B is wrong because this trip yielded only one kind of fish; C because Ah Boon’s lack of surprise refers to the uniform catch, not to unusual species; D because the examples show variety, not what he catches most often.
 
 53.
 
@@ -3617,7 +3645,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence says the six-point scale is based on “varying levels of supporting evidence,” and the next sentence shows species scoring differently according to the evidence for their bioluminescence. So it explains what the scores are based on. It does not stress the research’s thoroughness (A), describe how the scale came from the binary system (B), or argue for why a new system was needed (C).
 
 54.
 
@@ -3632,7 +3660,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined portion says key features of pneumatic diverticula “tend not to fossilize,” and the sentence continues with “so” paleontologists have studied living birds as well as fossils. It therefore explains why they use this second approach. Choice A is wrong because the text does not say paleontologists question the bird studies; B because no disagreement is mentioned; C because the text says nothing about earlier misidentifications.
 
 55.
 
@@ -3647,7 +3675,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined portion says that conserving glass eels would also help “several other species that rely on them as a food source,” so the benefit reaches beyond the eels. The text does not rank scientists’ concerns (A), describe the eels’ ecosystem role in the Sargasso Sea (C), or present a study’s finding (D).
 
 56.
 
@@ -3662,7 +3690,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text links García Márquez with magical realism, which could suggest that all his writing fits that style. The underlined sentence corrects this: “despite his popular reputation,” he also wrote “works of strict realism.” It does not compare Chronicle of a Death Foretold with So Far from God (A), discuss influence on García Márquez (B), or judge which works are superior (D).
 
 57.
 
@@ -3677,7 +3705,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first introduces Adeyemi’s “first published work” as “inventive” and “intriguing,” then places her in the Afrofuturist tradition of Delany and Butler, and finally describes that movement’s central traits, speculation about futures and pasts and “meditations on authority.” Choice A is wrong because no political stance or political events are discussed; B because Adeyemi is linked with, not contrasted with, the other writers; D because the text does not summarize the plot or compare the book with more widely read works.
 
 58.
 
@@ -3692,7 +3720,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text presents the common belief that PAs “hinder economic development,” gives a reason the belief persists (assessments miss tourism’s indirect effects), and then describes Zhu et al.’s finding that Abrolhos tourism boosted other sectors, which goes against that belief. Choice A is wrong because no research supports the belief and no novel methodology is mentioned; B because the text does not show that most PAs fall short; D because the text does not endorse the belief or summarize several supporting studies.
 
 59.
 
@@ -3707,7 +3735,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text sets up a distinction: most Native languages belong to families, while isolates such as Washoe and Chitimacha have “no demonstrable genealogical relationship” to other languages. The underlined sentence, introduced by “Yet,” says isolates may be “remnants of families whose other members vanished.” If so, Washoe and Chitimacha once had relatives, so long ago they may not have been isolates at all. The sentence thus suggests that today’s distinction between isolates and family members may not have applied in the distant past.
+
+Choice A is wrong because the sentence says the other family members vanished, not that a nonisolate language influenced Washoe and Chitimacha. Choice B reverses the idea: the extant families are the ones that may have expanded, and the ancestors of the isolates belonged to families rather than being isolates themselves. Choice C is wrong because the sentence does not claim that the historical record overrepresents nonisolate languages; it only says the vanished languages left no record.
 
 60.
 
@@ -3722,7 +3752,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The previous sentence calls it a “reasonable concern” that non-native species may harm ecosystems. The underlined portion then reports that an analysis of 221 studies found “no evidence that nativeness mediates the ecological effects of megafauna,” suggesting the concern is not supported. Choice B is wrong because the text describes no expected pattern in data at its beginning; C because the finding is not called inconclusive; D because it addresses the concern, not the benefit mentioned earlier.
 
 61.
 
@@ -3737,7 +3767,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Shurin defines cyberpunk only by its ideas, “the influence of technology” on human affairs. After “however,” the underlined portion notes that critics see cyberpunk as having “distinctive aesthetic components as well,” suggesting that Shurin’s definition leaves something out. It does not describe a trait of Tiptree’s and Lakshminarayan’s stories (A), it gives only one point of difference, not “several” (B), and it does not say critics reject the anthology as a summary of the genre (C).
 
 62.
 
@@ -3752,7 +3782,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After saying that Dolly Parton was influenced by Appalachian ballads, the text names her song “My Blue Tears” as one that “echoes Appalachian ballads.” The sentence does not discuss commercial success (A) or disappointment (B), and it names one of her own songs, not several folk ballads (D).
 
 63.
 
@@ -3767,7 +3797,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first gives Robeyns’s proposal that taxes on the very wealthy should be increased, then explains that she “cites the work” of Mazzucato, whose findings on government-funded innovation support that proposal. Robeyns uses Mazzucato’s work to support her claim, not to reject it (A), and the text mentions no study inspired by other research (B) or suggestions for further investigation (C).
 
 64.
 
@@ -3782,7 +3812,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text opens with a view shared by “many novelists” (that -ly adverbs should be minimized), gives Graham Greene’s statement as an example, and then describes Blatt’s study of adverb frequency and literary merit. Choice A is wrong because nothing says adverb use is increasing; B because the study supports the view rather than giving a more nuanced take on a stated benefit; C because adverb avoidance is a writing preference, not a phenomenon inherent to fiction, and the text notes no benefit of Blatt’s procedure.
 
 65.
 
@@ -3797,7 +3827,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text asks “What is a city?” and then explains that countries define cities differently, using different population numbers or other factors, so the answer varies. It makes no recommendation (B), does not say only one place is a city (C), and does not count cities in any country (D).
 
 66.
 
@@ -3812,7 +3842,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence presents two groups of critics (those who favor objective methods from the natural sciences and those who privilege the author’s intention) whose views are “at odds” with Gadamer’s. The second sentence, beginning with “Rather,” explains Gadamer’s own view that meaning arises in the interaction between text and reader. Gadamer rejects both views rather than weighing their strengths (A) or drawing from both (D), and the text says nothing about a simplified version of his argument (B).
 
 67.
 
@@ -3827,7 +3857,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text asks how friction affects a rolling object’s speed and then explains that the scientific method is “One way to explore this question.” It does not criticize an experiment (A), present a debate (C), or describe a scientist’s career (D).
 
 68.
 
@@ -3842,7 +3872,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text opens by naming a “challenge” for researchers, that countries define urban settlements differently, gives examples, and ends by saying this variation makes comparison “difficult.” It does not compare urban populations (A), explain why researchers study urbanization (B), or object to any country’s method (D).
 
 69.
 
@@ -3857,7 +3887,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text reports that the team saw signs of what “might be a synganglion” and calls this “an exciting possibility,” because such evidence would show how M. symmetrica relates to other arthropods. Choice A is wrong because the text does not describe how the nerves functioned; B because the fossils’ identity is never questioned; D because the text makes no claim about which arthropods M. symmetrica resembled more.
 
 70.
 
@@ -3872,7 +3902,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains what inspired the land art movement, what land art artists do, and gives an example of a land art work. It does not argue against outdoor art (A), discuss art galleries (C), or describe the benefits of being an artist (D).
 
 71.
 
@@ -3887,7 +3917,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes Zhao’s choices (real events, local nonprofessional actors who put themselves into their roles) and then says this approach “adds powerful resonance” to her films about “place and home.” The text does not mention a background in documentary filmmaking (A), changes in her style over her career (C), or a claim that her films are documentaries (D); it says they are fictional.
 
 72.
 
@@ -3902,7 +3932,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes a common approach, “many initiatives” that curb methane emissions, then gives Stein and Lidstrom’s caution that such efforts can increase nitrous oxide production, and ends with an implication: researchers “need to take such biological interactions into account.” Choice A is wrong because no competing methods are compared; C because the final sentence advises researchers rather than scolding anyone; D because the text does not show that the challenge will intensify over time.
 
 73.
 
@@ -3917,7 +3947,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined portion describes a situation, receiving good news and wanting to share it. The experiment then examines the psychological effect of sharing such news versus keeping it secret. Choice A is wrong because the text does not question the study; B because the underlined portion is not the study’s conclusion and no methodology is critiqued; D because the experiment suggests keeping news secret is beneficial, so it does not validate the instinct to share.
 
 74.
 
@@ -3932,7 +3962,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text claims that bioluminescence is “most commonly found among marine organisms,” and the underlined statistic, that 70% of known luminescent species live in the ocean, supports that claim about environment. The rest of the text discusses only marine species rather than comparing two categories (A), it supports rather than questions the finding (B), and the figure is about many species, not one particular species (C).
 
 75.
 
@@ -3947,7 +3977,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text introduces Linebarger’s Army guide as “his most significant work,” summarizes its idea that propaganda should be as appealing as popular films, and then says this work “shaped the distinctive US approach to promoting national interests,” showing its broader effect. Choice A is wrong because no recent resurgence of interest is mentioned; B because the text does not trace how the guide was developed; C because the text does not call the guide underappreciated or point to its influence on other specific works.
 
 76.
 
@@ -3962,7 +3992,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Alternative-history fiction centers on “what if?” questions, and the underlined questions about India and Soviet cosmonauts are examples of such scenarios. The text does not say historians influenced the writers (B), that writers first raised these ideas (C), or that historians overlooked them (D).
 
 77.
 
@@ -3977,7 +4007,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text explains what inspired the land art movement, what land art artists do, and gives Oppenheim’s Annual Rings as an example. It does not describe the benefits of being an artist (A), argue against outdoor art (B), or discuss art galleries (C).
 
 78.
 
@@ -3992,7 +4022,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined portion states a common assumption, that being happy is the ideal emotional state. The text then says, “however,” that negative emotions can be beneficial, and Lench’s experiment found that participants in the anger condition solved puzzles more successfully, which challenges that assumption. The study was not designed to explain this tendency (A), the tendency does not explain the participants’ behavior (B), and the assumption runs against, rather than underlies, the hypothesis tested (C).
 
 79.
 
@@ -4009,7 +4039,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text shows Celestine dropping her work to pick up her daughter, “ready for her to speak,” and ends by saying that despite her exhaustion “there was a nerve of excitement running through each hour.” It does not suggest she dislikes her job (A), show her imagining her daughter’s future (B), or describe any coworkers (D).
 
 80.
 
@@ -4024,7 +4054,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the team “identified parts of the species’ nervous system,” and the underlined portion names one of those parts, nerves extending into the body parts. It does not describe something missing (A), name a species (B), or explain how the fossils were discovered (C).
 
 81.
 
@@ -4039,7 +4069,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text notes that consumers view exact prices positively, as reflecting “merchant expertise and careful calculation,” then asks why such prices are not more common and gives a reason: they may create “greater cognitive friction” for consumers. Choice B is wrong because the burden described falls on consumers, not merchants; C because the text does not compare different regions; D because the text says exact prices may create friction but does not explain why.
 
 82.
 
@@ -4054,7 +4084,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first underlined portion describes older formations made of “transparent columnar calcite,” which indicate regular rainfall; the second describes younger formations that are opaque and branching with more “growth interruptions,” which indicate “an intermittent water supply.” Together they show the trend “away from stable, relatively high humidity.” Choice B is wrong because the variation increased rather than decreased; C because the contrast is between time periods, not geographic areas; D because it states the opposite of the trend in the text.
 
 83.
 
@@ -4069,7 +4099,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined portion mentions earlier studies suggesting that petal length may indicate nectar volume, a link that could guide hummingbirds’ choices. Maglianesi and team then “found no such association,” so those findings were not replicated. Choice A is wrong because the later hypothesis is about plants’ lack of signaling, and the text says nothing about scientific community support; C because the text does not blame inconclusive results on site differences; D because the text later presents no conclusive explanation of hummingbird visits.
 
 84.
 
@@ -4084,7 +4114,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined sentence explains what a “microgenre” is, a term the text then uses to describe hyperpop. It does not answer an objection (A), describe an exception (B), or say who the audience is (D).
 
 85.
 
@@ -4099,7 +4129,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The drop in Grenada’s solid fuel use is an example of the kind of shift that is “often explained by appeal to the energy ladder.” The text then says Pundo and Fraser’s study shows this model to be “reductive,” since fuel use depends on several factors, not mainly income. Choice A is wrong because the text questions the model, not the usefulness of the Grenada change for testing it; B because the text does not offer two equally compelling explanations; D because no common cause linking Grenada and Kenya is suggested.
 
 86.
 
@@ -4114,7 +4144,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says Brown blends research, activism, and various media, and the last calls Strike Gulf an example of her “multidisciplinary approach and use of diverse sources.” The underlined list of materials (core samples, oil well data, archival information, and video) gives the details that support both claims. The exhibition fits her usual approach rather than departing from it (A), the text mentions no challenges (B), and there is no shift from art to activism (C).
 
 87.
 
@@ -4129,7 +4159,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence names traits that both Anderson and Cochrane showed, “creative thinking, strong problem-solving skills, and persistence,” and says these traits “continue to drive innovation.” It lists traits of the inventors, not impacts of the inventions (A) or features of the inventions (D), and the text mentions no studies (C).
 
 88.
 
@@ -4144,7 +4174,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The previous sentence says shoppers often respond as sellers intend. The underlined sentence, beginning with “However,” points out that some consumers instead link such prices with “lower-quality goods” or see them as “misleading,” which suggests the strategy does not always work. Choice A is wrong because the text says consumers often do respond as intended, so the contrast is not with consumers in general; C because no businesses changing their prices are mentioned; D because the usual reaction is described in the previous sentence, not the underlined one.
 
 89.
 
@@ -4159,7 +4189,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first gives a prediction that trees will spread northward as temperatures rise, then presents survey evidence of “migration lag,” meaning the trees are not doing so, and finally offers an explanation: reduced diversity of fungal partners at the northern edges. Choice A is wrong because no future research is proposed; B because only one prediction is discussed and the evidence contradicts it; D because the text describes no attempted solutions.
 
 90.
 

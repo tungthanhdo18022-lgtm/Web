@@ -17009,7 +17009,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the reason the Pleiades’ appearance changed, and C gives it: two of the stars “have moved so close together that they now appear as one,” so the seven stars described long ago now look like six. Choices A and B describe the old or current appearance without the cause, and D says the cluster “has seven stars” without explaining any change.
 
 132.
 
@@ -17029,7 +17029,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The notes say Wu is “best known” for her 2011 YouTube video, and C presents exactly that achievement with its two million views. Choices A and B list other accomplishments, and D is about Pattillo’s composition rather than Wu.
 
 133.
 
@@ -17049,7 +17049,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is how the salt enables storage, and C explains it: when the salt solidifies at room temperature, energy “stops flowing” and is stored. Choice A only describes the salt, B is about using the stored energy, and D gives the battery’s performance without explaining how the salt works.
 
 134.
 
@@ -17069,7 +17069,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal calls for a quotation from Guirguis about what the sculpture represents, and B quotes her statement that it symbolizes “women who have lifted and supported Egyptian society and culture.” Choice C explains the sculpture’s inspiration with no quotation, while A and D are about her works in general rather than what this sculpture represents (D’s quotation is about her overall aims).
 
 135.
 
@@ -17088,7 +17088,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a similarity among critics’ responses, and C shows that two critics both praised Treuer’s storytelling: O called the book “a marvel of research and storytelling,” and The Economist said “Treuer’s storytelling skills shine.” Choice A gives no critics’ views, B quotes only one critic, and D stresses a difference between two critics.
 
 136.
 
@@ -17108,7 +17108,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to explain how the House of Wisdom preserved knowledge, and D gives the process from the notes: it collected writings from different countries, translated them into Arabic, and made paper versions “to be studied and shared.” Choice A says only that it brought knowledge together, B mentions translators without the process, and C names two preserved authors without saying how they were preserved.
 
 137.
 
@@ -17127,7 +17127,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the thickness of lead-208’s neutron skin, and only A gives the measurement, about 0.28 trillionths of a millimeter. Choices B, C and D mention neutron skins but give no thickness.
 
 138.
 
@@ -17146,7 +17146,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to present both the study and its conclusion. B names the 2013 analysis of cat bone fragments from Quanhucun and its conclusion that the cats “may have been domesticated” 5,300 years ago. Choices A, C and D describe the study or the bones but never state the conclusion about domestication.
 
 139.
 
@@ -17167,7 +17167,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a difference in behavior, and D contrasts the two purposes with “whereas”: jellyfish emit light to startle predators, while black dragonfish do so to locate prey. Choice A stresses a similarity, B describes only black dragonfish, and C defines bioluminescence in general.
 
 140.
 
@@ -17187,7 +17187,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student has two goals: show the decline in unique apple varieties and say why it happened. C does both. It gives the cause, the rise of industrial agriculture, which led farmers to grow mostly a few varieties, and the result, the loss of thousands of varieties “less suitable for commercial growth.”
+
+Choice A focuses on the Lost Apple Project and only hints at the cause. Choice B shows the decline (14,000 varieties then, 15 dominant now) but gives no reason for it. Choice D gives the cause but speaks of crops in general and never mentions apples.
 
 141.
 
@@ -17206,7 +17208,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is how long the museum has existed, and B gives its founding year: it “has served the Pueblo of Zuni since 1992.” Choice A says who founded it but not when, C gives only a vague decade and focuses on its mission, and D is about the museum’s themes.
 
 142.
 
@@ -17226,7 +17228,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the location of the first synchrotron built to provide synchrotron light, and C states that Tantalus “was housed near the University of Wisconsin–Madison.” Choice A gives the year instead of the location, and B and D describe synchrotron light in general.
 
 143.
 
@@ -17246,7 +17248,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is how harsh tundra conditions can be, and A gives the harshest detail: winter temperatures “averaging a frigid −30 degrees Fahrenheit.” Choices B, C and D focus on the animals and plants that survive there, and C even stresses the mild growing season.
 
 144.
 
@@ -17266,7 +17268,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is how hot the Sun is compared with nearby stars. The notes show that 327 of the 357 stars are cooler than the Sun (under 8,900°F), while 11 are hotter (over 10,300°F). So the Sun, at about 9,800°F, is hotter than most of the nearby stars but not all of them, which is exactly what A says.
+
+Choice B gives the Sun’s class and mentions some A and F stars but never compares the Sun’s temperature with the others. Choice C gives the number of cooler stars but never states the Sun’s temperature, so no comparison with the Sun is made. Choice D groups the cooler K and M stars with the hotter A and F stars, so it tells nothing about whether the Sun is hotter or cooler than its neighbors.
 
 145.
 
@@ -17286,7 +17290,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A generalization about the kind of study describes the type of research broadly rather than this study’s details. A does this: scientists have analyzed population trends to learn how legal protections affect conservation, which is what Eberhard, Wilcove and Dobson did with the ESA. Choices B and C state specific facts about ESA species, and D reports this particular study’s finding.
 
 146.
 
@@ -17306,7 +17310,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Introducing both Deren and her film to a new audience requires identifying the filmmaker and describing the film. B names Deren and calls Meshes of the Afternoon one of her most acclaimed films, then describes its key features: silent, with repeated shots of objects and events shown from different points of view. Choices A and D never name Deren, and C names her but says nothing about the film.
 
 147.
 
@@ -17327,7 +17331,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is both affiliation and purpose. B gives their affiliation (the Max Planck Institute for Evolutionary Anthropology) and the purpose of their work, studying Neanderthal genomes to “provide insight into human evolution.” Choice A is about Neanderthals only, and C and D mention the researchers’ work but give neither their affiliation nor its purpose.
 
 148.
 
@@ -17348,7 +17352,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a similarity, and D states what the two elements share: both are alkaline earth metals. Choices A and C stress differences, and B mentions only strontium.
 
 149.
 
@@ -17366,7 +17370,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because the audience already knows Haydn, the sentence should focus on The Creation itself, and D describes it: it retells stories from the Book of Genesis using choral soloists and tone painting. Choices A, B and C focus on Haydn and his other work, and B never names The Creation.
 
 150.
 
@@ -17386,7 +17390,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Presenting the study and its findings means saying who did the study, how, and what it found. A names Pimiento and colleagues and the 2022 study, gives the method (ancient fossils plus scans of modern sharks), and lists findings: the megalodon was around 50 feet long, could travel across multiple oceans, and could consume an orca.
+
+Choice B gives the method and the aim but no findings. Choice C names neither the researchers nor any findings. Choice D introduces the study and the megalodon’s time period but reports nothing the study found.
 
 151.
 
@@ -17405,7 +17411,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is both an explanation and an example. C explains the form (the last word of each line forms part or all of an existing poem) and gives an example, Hayes’s poem “The Golden Shovel.” Choices A and B mention the poem but never explain how the form works, and D gives the form’s origin and inspiration but neither an explanation nor an example.
 
 152.
 
@@ -17424,7 +17430,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. An audience unfamiliar with both the film and its director needs both introduced. D describes the film (highly acclaimed, mixing documentary and fiction) and identifies Varda as the first woman to receive an honorary Palme d’Or. Choice A never mentions the director, B focuses on Varda’s life without describing the film, and C names Varda without telling who she is.
 
 153.
 
@@ -17443,7 +17449,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to present the study and its conclusion, and C gives both: an analysis at the Newen Antug site provided evidence “that canoes were used as coffins” over 800 years ago. Choices A, B and D describe the burial or the analysis but never state the conclusion.
 
 154.
 
@@ -17462,7 +17468,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The task has two parts: make a general claim about sports-related concussions and support it with details. A makes the claim that concussions have both short- and long-term consequences for the brain, then supports it with the two findings: blood biomarkers of tissue injury at two weeks and white matter damage at six months.
+
+Choice B makes a general claim, but its “especially” part is not supported by the notes and it gives no evidence. Choice C gives only one specific example and makes no generalization. Choice D lists two facts without drawing any general conclusion from them.
 
 155.
 
@@ -17482,7 +17490,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A summary should give the study and its main finding. A names Peters’s 2022 study and states the result: as blood pressure increased, dementia risk increased (0.02 at 100 mmHg, up to 0.04 at 180 mmHg). Choices B and C describe the study without its finding, and D gives one isolated number and treats the link as already known, which the notes do not say.
 
 156.
 
@@ -17502,7 +17510,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the crater’s size, and A stresses it by calling Zeleny Gai “a massive crater” and giving its diameter, 3.5 km. Choice B gives no size, C mentions the diameter but emphasizes the research, and D explains how impact craters form in general.
 
 157.
 
@@ -17521,7 +17529,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Supporting Browner’s claim requires stating it and giving evidence for it. D states the claim and then offers an example: Cacéga Ayuwípi incorporates a Chinook hand drum, a traditional Native instrument. Choice A gives no claim or Native element, and B and C repeat the claim without any supporting example.
 
 158.
 
@@ -17542,7 +17550,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a contrast between the two moons’ orbits, and A states it: Adrastea orbits in 0.30 Earth days and Callisto in 16.69, so Adrastea completes its orbit many times faster. Choices B and C present the orbits as alike, and D wrongly calls Adrastea’s orbit circular, although the notes say moons’ orbits are elliptical.
 
 159.
 
@@ -17562,7 +17570,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The mass fraction is the ratio of an element’s total mass to the combined mass of all elements, so C, which gives oxygen’s mass fraction of 297,000 ppm, specifies exactly what the goal asks. Choice A compares oxygen with vanadium, B defines the term without a value, and D gives vanadium’s figure (105 ppm) as oxygen’s.
 
 160.
 
@@ -17583,7 +17591,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A generalization applies to minerals broadly, and C states a general rule (“Any mineral with a Mohs number of 8” can scratch one with a number of 5), using topaz and apatite only as examples. Choices A, B and D each make specific statements about calcite, apatite and topaz rather than about minerals in general.
 
 161.
 
@@ -17602,7 +17610,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is an example of how Ballard blends the two traditions, and D shows it in Pan Indian Rhythms: the piece is in a classical form (Western) and uses Ute notched sticks (Native). Choices A, B and C say that Ballard blended the traditions but never show how the piece does it.
 
 162.
 
@@ -17623,7 +17631,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. An overview of the findings should state the study’s main result. The notes show that the syllable rate varied (7.7 per second in Spanish, 5.3 in Vietnamese), yet the information rate was “approximately consistent across the 17 languages.” C sums this up: the languages differed in syllables per second but conveyed information at roughly the same rate.
+
+Choice A confuses syllables with information and claims Spanish conveyed information faster, which contradicts the consistent IR. Choice B describes what was measured but gives no finding. Choice D focuses on two languages and claims Spanish had the lower information rate, which the notes do not say.
 
 163.
 
@@ -17643,7 +17653,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The mass fraction is the ratio of an element’s total mass to the combined mass of all elements, so C, which gives magnesium’s mass fraction of 154,000 ppm, specifies exactly what the goal asks. Choice A compares magnesium with zinc, B defines the term without a value, and D gives zinc’s figure (40 ppm) as magnesium’s.
 
 164.
 
@@ -17664,7 +17674,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To illustrate the form with one poem, B uses “Towards Autumn” to show the sestina’s features: thirty-nine lines and six end words (listed correctly for that poem) that alternate in a set pattern. Choice A mentions both poems without illustrating the features, C assigns the end words of “Towards Autumn” to “Forage Sestina,” and D assigns the end words of “Forage Sestina” to “Towards Autumn.”
 
 ## Reading and Writing
 
@@ -17687,7 +17697,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is an accomplishment of the NCAI, and C gives one: its advocacy was “a key factor” in passing Public Law 93-638, which acknowledged tribes’ right to self-governance. Choices A and B give facts about the NCAI’s founding and first president, and D wrongly says the NCAI passed the law, when the US Congress did.
 
 2.
 
@@ -17707,7 +17717,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A summary of the findings should state what the study found, and D does: the brain can toggle between capturing olfactory information at one moment and tracking how it changes over time. Choice A refers to “these findings” without clearly stating them, B gives only one of the two methods, and C describes the study’s aim and method, not its findings.
 
 3.
 
@@ -17728,7 +17738,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is both the duration and the purpose of their work. C gives the duration (since 2003, when both founded their museums) and the purpose (to preserve Gullah culture). Choice A focuses on visitors, B gives the purpose but no duration for their work (the 18th century refers to the Gullah people), and D is about Gullah culture rather than Cohen and Rodrigues.
 
 4.
 
@@ -17748,7 +17758,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Plot is reputed to be “the first person to have discovered dinosaur remains,” based on his 1676 book. The 1990 discovery suggests that Khoesan and Basotho peoples may have found a dinosaur phalanx and brought it to the cave centuries before Plot. B connects the two: this evidence suggests Plot may not have been the first, which is the discovery’s significance for his reputation.
+
+Choice A does not mention the 1990 discovery and narrows Plot’s reputation to M. carinatus remains. Choice C describes Benoit’s view of the discovery but never connects it to Plot. Choice D overstates the evidence: the notes say only that the peoples “may have” found the fossil, so nothing “disproved” Plot’s claim that he described dinosaur bones.
 
 5.
 
@@ -17769,7 +17781,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Thucydides explained the conflict as caused by “the rise of Athens and the fear this instilled in Sparta.” Stewart challenges this: he claimed that Athens was not a rising power and that the rivals experienced a “clash of cultures.” C uses Stewart’s quotation to offer a different cause than Athens’s rise, so it both quotes and challenges Thucydides.
+
+Choice A quotes Allison’s theory, which is based on Thucydides and does not challenge him. Choice B quotes Thucydides and mentions a challenge, but the challenge is not made with a quotation. Choice D wrongly says Allison disagreed with Thucydides, when his theory is built on Thucydides’s explanation.
 
 6.
 
@@ -17789,7 +17803,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a contrast in how green is used. In the US, green is used for directional signs on highways, major roadways and minor roadways. In the UK, green is used on major roadways, while highways use blue. B states this difference: US green signs appear on both highways and major roadways, but UK green signs appear only on major roadways.
+
+Choice A is about blue signs, not green ones. Choice C presents a similarity (green on major roadways in both countries) rather than a contrast. Choice D states a similarity and does not mention color at all.
 
 7.
 
@@ -17809,7 +17825,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A generalization about the kind of study describes the type of research broadly, and D does this: researchers have used statistical methods to address questions of authorship in music, as Glickman, Brown and Song did with Beatles songs. Choices A, B and C report the specific finding about the verse of “In My Life,” and A also overstates it as a firm claim.
 
 8.
 
@@ -17829,7 +17845,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the aim of the study, and B states it: Torres “sought to determine how ocean temperature affects where blue whales forage for krill” in the South Taranaki Bight. Choices A and C report the study’s findings, and D describes the subject without saying what Torres wanted to learn.
 
 9.
 
@@ -17849,7 +17865,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The task has two parts: a general claim about the Alta conflict and support for it. D states that the conflict “had a lasting impact” and supports this with two results from the notes: international attention and legal protections for Sámi rights to lands, waters and resources.
+
+Choice A describes what happened during the protests but makes no general claim. Choice B makes the general claim but gives no evidence for it. Choice C gives the results but frames them as facts about Sámi rights rather than making a general claim about the conflict.
 
 10.
 
@@ -17868,7 +17886,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. D makes a general claim (a comet’s orbit “may change over time”) and supports it with the example of 81P/Wild, whose orbit moved from between Uranus and Jupiter to between Jupiter and Mars. Choice A makes the claim with no supporting example, B makes an unrelated comparison to planets, and C gives the example without the generalization.
 
 11.
 
@@ -17888,7 +17906,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The study had two findings: marigold FTWs removed more phosphorus than the control, and they yielded market-quality blooms. C presents both. Choice A gives only the bloom finding and shortens the authors’ hedged conclusion to “commercially viable,” B applies the 52% figure to blooms instead of phosphorus, and D misstates both numbers (65 blooms per square meter, and 52% more phosphorus than the control).
 
 12.
 
@@ -17907,7 +17925,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a generalization about exoplanets supported by examples. D makes a general claim (exoplanet names “have diverse origins”) and backs it with two cases: Phobetor comes from Greek mythology, and Mastika is a Malay word. Choice A states a fact about two specific planets as if it were a rule, B contrasts the masses of two planets without generalizing, and C generalizes about stars, not exoplanets.
 
 13.
 
@@ -17928,7 +17946,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a historical overview of the two theories, so the sentence should show how the debate developed over time. A names both theories, says scholars were divided between them, and says the debate lasted until Ibn al-Haytham’s eleventh-century experiments “largely settled the debate” in favor of intromission. That covers the beginning and the end of the story.
+
+Choice B lumps Euclid, Aristotle and Ibn al-Haytham together as holding the same view and gives no sense of the debate or its outcome. Choice C mentions only intromission (Aristotle and Ibn al-Haytham) and never names the extramission theory, so it does not cover both theories. Choice D describes only Aristotle and the intromission theory, leaving out extramission and how the debate was settled.
 
 14.
 
@@ -17948,7 +17968,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a generalization about nissologists’ definition of an island. D makes the general point that different definitions “can result in huge disparities” in island counts and supports it with Sweden (221,000 islands under one definition, 24 under the other). Choice A describes only one definition, B mentions different counts without generalizing about the effect of the definitions, and C makes a claim about Sweden only.
 
 15.
 
@@ -17968,7 +17988,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to contrast the two samples, and D states a difference: the SEBS sample (4 millimeters) was thicker than the TPU sample (3 millimeters). Choice A states a similarity, while B and C describe the study or torsional heating in general without contrasting the samples.
 
 16.
 
@@ -17988,7 +18008,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to describe the wok’s shape, and C gives it: a “round, wide base” and “high, angled sides.” Choices A and B focus on Grace Young’s book, and D describes what the wok’s design does and where it came from rather than its shape.
 
 17.
 
@@ -18007,7 +18027,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to explain an advantage of the Hanke-Henry calendar. C says its dates fall on the same day of the week each year, so it “supports more predictable scheduling” than the Gregorian calendar. Choice A only compares the calendars’ lengths, B mentions a “problem” without saying what it is or how it would be solved, and D gives background on the calendar’s origin rather than an advantage.
 
 18.
 
@@ -18028,7 +18048,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a similarity between Greenland’s glaciers and icebergs, and B states what they share: both melt and contribute to rising sea levels. Choice A is about icebergs only, C emphasizes a difference (what their melting rates depend on), and D describes only glaciers.
 
 19.
 
@@ -18049,7 +18069,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a similarity between the two inventions, and A says that both “improved on existing designs.” Choices B and D each describe only one invention, and C emphasizes a difference in what the inventions did.
 
 20.
 
@@ -18069,7 +18089,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to specify Ctesiphon’s location, and D says it was “located near present-day Baghdad, Iraq.” Choices A and C do not mention Ctesiphon, and B names it as the capital without saying where it was.
 
 21.
 
@@ -18089,7 +18109,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a difference between the two books, and A contrasts their genres: Equiano’s book is an autobiography, while Sinclair’s is fictional. Choices B and D emphasize what the books have in common (influencing readers, contributing to new legislation), and C focuses on the two laws rather than on a difference between the books themselves.
 
 22.
 
@@ -18109,7 +18129,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a difference between the two muslins, and A contrasts them: Dhaka muslin is handmade with an “extremely fine weave,” while sheeting muslin is machine made with a “coarse weave.” Choice B only says they are different types, C describes muslins’ uses in general, and D describes only sheeting muslin.
 
 23.
 
@@ -18128,7 +18148,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To introduce Hopkins to an unfamiliar audience, the sentence should say who she was and why she matters. B identifies her as an African American writer who created “many genre-defining stories,” including the first African American mystery novel. Choices A, C and D focus on Hagar’s Daughter without telling the audience who Hopkins was or what her career achieved.
 
 24.
 
@@ -18148,7 +18168,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to present the significance of the Hart-Celler Act to an audience unfamiliar with US immigration history. D says the act abolished the national-origins quota system and explains what that system did (it “favored immigrants from northern Europe”), so the audience can see why the change mattered. Choices A and B describe the quota system without saying the act abolished it, and C says the act abolished the “quota system” without explaining what that system was.
 
 25.
 
@@ -18168,7 +18188,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to explain what a quenched galaxy is, and C defines it as a galaxy that “no longer forms stars,” adding that it has entered the poststarburst phase. Choices A, B and D describe starburst galaxies or the quenching process without saying what a quenched galaxy is.
 
 26.
 
@@ -18188,7 +18208,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a difference between the two species’ eggs, and B gives both average lengths (4.46 cm and 7.22 cm) and says the Gavia stellata eggs “were longer,” making the contrast explicit. Choices A and C mention the study without giving the lengths, and D lists the two lengths without emphasizing how they differ.
 
 27.
 
@@ -18208,7 +18228,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. To introduce both Selvon and the novel to a new audience, the sentence should identify the author and tell what the book is. A names Selvon as a Trinidadian author, gives the publication year (1956), calls the novel one of his “most celebrated,” and says what it is about. Choices B and D focus on Moses Ascending and tell little about The Lonely Londoners, and C never names Selvon.
 
 28.
 
@@ -18228,7 +18248,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The audience already knows what environmental DNA is, so the sentence should present the study without defining eDNA. A says who did the study (Oyler-McCance’s team), what they analyzed (water samples from the Florida Everglades), and why (to detect invasive constrictor snakes). Choice B describes eDNA analysis in general rather than this study, and Choices C and D spend words defining eDNA, which this audience does not need; D also leaves out what the study was looking for.
 
 29.
 
@@ -18248,7 +18268,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal has two parts: explain the goal of Brook Farm, and do so with a quotation from Ripley. D names Brook Farm, calls it a utopian community, and quotes Ripley’s stated aim to “guarantee the highest mental freedom, by providing all with labor... [and] the fruits of their industry,” crediting the words to its founder.
+
+Choice A quotes Ripley but never mentions Brook Farm, so the reader does not know which goal is being described. Choice B explains what utopias are in general and uses no quotation. Choice C places Brook Farm in a historical trend but neither states its goal nor quotes Ripley.
 
 30.
 
@@ -18268,7 +18290,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to emphasize the effect of media on Wong’s legacy. The notes say he had “local recognition” in his lifetime and later became “an internationally known folk hero” thanks to his depiction in media. B shows this change, from local fame during his life to international fame created by his “later depiction in television, film, and other media.”
+
+Choice A misstates the notes: Wong’s local fame as a physician and kung fu master came from his life, not from the media depictions. Choice C mentions both the media and his folk-hero status but does not say that the media caused that status. Choice D says media depict his abilities but says nothing about their effect on his legacy.
 
 31.
 
@@ -18289,7 +18313,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is an example of an air mass, and D gives one: a cA, or continental arctic, air mass, which is dry and cold. Choices A, B and C describe air masses or the classification system in general without giving a specific example.
 
 32.
 
@@ -18309,7 +18333,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to emphasize what McKay accomplished before moving to Harlem in 1914. B says that he had published two acclaimed poetry collections in 1912, Songs of Jamaica and Constab Ballads, “while living in Jamaica.” Opening with “Although he is best known as a Harlem Renaissance writer” makes these earlier achievements stand out.
+
+Choice A lists early and later works together without separating what came before Harlem. Choice C focuses on the move to Harlem and what he became known for afterward. Choice D says he lived in Jamaica before the move but names only works from 1922 and 1928, after he moved to Harlem.
 
 33.
 
@@ -18328,7 +18354,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to explain the origin of the species’ name, and D says it was named Mansourasaurus “to recognize the team that discovered it,” a professor and students from Mansoura University. Choices A, B and C describe when the species lived or where and by whom it was found, but none explains where the name came from.
 
 34.
 
@@ -18347,7 +18373,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to describe the style of Houser’s sculptures, and B says they use “abstract, modernist forms” to depict Native American figures. Choice A says his style is distinctive without describing it, C mentions the style’s influence, and D names one sculpture without describing its style.
 
 35.
 
@@ -18367,7 +18393,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to emphasize the significance of Ochoa’s discovery, and A says it “proved critical to deciphering the human genetic code,” which led to a better understanding of how genetic variations affect human health. Choices B and C only describe the discovery and the enzyme, and D shifts the emphasis to Ochoa’s incorrect hypothesis.
 
 36.
 
@@ -18387,7 +18413,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to compare the two species’ extinction risk, and A says C. olivacea has a higher risk than C. furcatus, which matches the notes. Choice B reverses the two species, C says only that both were evaluated without comparing the results, and D mentions only C. olivacea.
 
 37.
 
@@ -18408,7 +18434,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the sculpture’s specific historical context. C says Forever Free (1867) commemorates the Emancipation Proclamation, which had been issued four years earlier (in 1863), tying the work to a particular historical event. Choice A gives a historian’s interpretation and a description of the figures, B mentions a “historically significant” phrase without naming the event it comes from, and D gives facts about the artist rather than the historical context.
 
 38.
 
@@ -18428,7 +18454,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to explain a disadvantage of relying on audio features. The notes say algorithms based on audio features “may fail to accurately identify” the main features of a song with varying acoustic traits, and that algorithms based on fixed traits are “more reliable predictors.” B states both points, so it shows the weakness and its consequence: audio-feature algorithms are less reliable predictors of popularity.
+
+Choice A only says that many algorithms use audio features, with no disadvantage. Choice C says audio features may vary and that descriptive tags are reliable, but it never says that this variation makes audio-feature algorithms fail or less reliable. Choice D describes an advantage of descriptive tags rather than a disadvantage of audio features.
 
 39.
 
@@ -18448,7 +18476,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the order of the two marches, and A uses “After” to show that the UK march came first and the US march followed, which matches the dates. Choice B gives no order, C reverses the order, and D describes only the UK march.
 
 40.
 
@@ -18468,7 +18496,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to use a quotation to emphasize a potential problem with the wood-wide web theory. C quotes Karst and colleagues’ concern that recent claims about common mycorrhizal networks are “disconnected from evidence,” which points to a weakness in the theory’s support. Choices A and B use quotations that show enthusiasm or interest, not a problem, and D mentions concerns without stating them or quoting anyone.
 
 41.
 
@@ -18488,7 +18516,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a generalization about the effect of redesigning a city flag, supported by an example. D makes the general claim that redesigning a poorly designed flag “can create a meaningful symbol of civic pride,” then supports it with Pocatello, whose new flag better represents its geography and civic priorities (and which residents see as a symbol of civic pride).
+
+Choice A states how many cities redesigned their flags but says nothing about the effect of a redesign. Choice B also notes only that Pocatello is one of many cities that redesigned flags, with no effect. Choice C describes the effect in Pocatello alone and makes no generalization.
 
 42.
 
@@ -18508,7 +18538,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The audience already knows the Atlantic Monthly, so the sentence should introduce Halverson’s book without explaining the magazine. A names the author and title and says what the book is about: female authors whose autobiographies appeared in the magazine in the early 1900s. Choices B and C spend their words on background about the magazine, which this audience already knows, and D mentions only one author discussed in the book rather than its subject.
 
 43.
 
@@ -18528,7 +18558,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the primary aim of the study, and A states what Bhosale’s team wanted: “to better understand the mechanics” behind bird nests’ flexible yet cohesive structure. Choice B describes the study’s methods, C describes its findings, and D presents a description of bird nests as if it came from the team’s analysis, without stating the aim.
 
 44.
 
@@ -18548,7 +18578,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to present the study’s results, and A gives them: macaques called out to and gestured at humans holding food more frequently than at empty-handed humans. Choice B describes how the study came about, C states the researchers’ question, and D describes what was studied without saying what was found.
 
 45.
 
@@ -18568,7 +18598,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the reason the Mayflower Compact was created, and the notes say it was created “to establish a common government.” C states this purpose. Choices A and B quote what the signers wanted to do (“plant the first colony”) rather than why the compact itself was created, and D gives facts about its signatories.
 
 46.
 
@@ -18587,7 +18617,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to emphasize the different orders into which Australia’s invertebrates are classified, and B names two orders and what belongs to each: sawflies, wasps, bees and ants in Hymenoptera, and beetles and weevils in Coleoptera. Choices A and D each mention only one order, and C focuses on threats from invasive species.
 
 47.
 
@@ -18608,7 +18638,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to emphasize the relative sizes of the two capitals’ populations, so the sentence should compare them, not just list them. C states that Hanoi (7,781,631) is larger than Ulaanbaatar (907,802), and adds that Ulaanbaatar still makes up a larger share of its country’s population (31.98 percent versus 8.14 percent). Choices A and D list the two populations without comparing them, and B gives the percentages in a confusing way without comparing the cities.
 
 48.
 
@@ -18628,7 +18658,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to compare the two women’s contributions to the March on Washington, and C sets them side by side: Hedgeman worked “behind the scenes to make sure a woman” was among the speakers, and Bates was “the sole woman to speak.” Choice A describes only Bates’s contribution, B compares the women’s careers rather than their roles in the march, and D says only that one of them spoke.
 
 49.
 
@@ -18649,7 +18679,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a similarity between the two sets of paintings, and D states what they share: both are examples of ancient rock art in Somaliland. Choices A and C each describe only one site, and B emphasizes a difference in what the paintings show.
 
 50.
 
@@ -18669,7 +18699,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to begin a narrative about the series, so the sentence should open the story at its start. A introduces Wong and tells when he launched his new web series, Video Game High School (2012), leaving later events for the rest of the narrative. Choice B starts with how the series was celebrated and its award nomination, which belong later in the story, and Choices C and D jump ahead to the nomination (“would go on,” “would later”) instead of beginning the story; D also does not introduce Wong.
 
 51.
 
@@ -18689,7 +18719,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience already knows what a thermal inversion is, so the sentence should present the findings without defining the term. C gives the main finding (gas giants with a thermal inversion were likely to contain heat-absorbing metals) and the possible explanation (the metals may be in the planets’ upper atmospheres). Choice A leaves out the link to thermal inversions, B describes what was studied rather than what was found, and D defines thermal inversion, which this audience does not need.
 
 52.
 
@@ -18709,7 +18739,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal has two parts, and A does both: it defines a Lazarus species as a living species “once believed to be extinct” and gives the mountain pygmy possum as an example. Choice B gives the example without defining the term, C does neither, and D describes the idea without using the term or giving an example.
 
 53.
 
@@ -18729,7 +18759,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to explain where the Perseid meteor shower’s name comes from, and A says it is named for the constellation Perseus, where its radiant is located. Choice B speaks of meteor showers in general, and C and D mention the radiant without explaining the name.
 
 54.
 
@@ -18749,7 +18779,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to contrast the two fibers’ emissivity, and D uses “Whereas” to set the reflective metal fibers’ emissivity of 0.02 against the silicon carbide fibers’ 0.74. Choice A says only that both were analyzed, B states a general principle, and C says the emissivity differed without giving the values or showing the contrast.
 
 55.
 
@@ -18769,7 +18799,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to emphasize the fossil’s significance, and C explains it: with four legs but the skull and teeth of a seal, the fossil “illustrates an early stage in the evolution of pinnipeds” from land-dwelling ancestors. Choice A describes the fossil’s skull without saying why it matters, B says vaguely that the fossil “resembles both” without explaining its importance, and D gives only Rybczynski’s label for it.
 
 56.
 
@@ -18789,7 +18819,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a claim about Iberian orca behavior, supported by the notes. A claims the orcas’ recent destructive behavior “may be the result of understimulation” and supports this with the notes: as the orcas have spent less time hunting (99% less, according to studies), their interactions with marine vessels have increased.
+
+Choice B misstates the notes, which say TAST’s efficacy is still pending “further testing,” not that it is effective. Choice C only reports what the workshop addressed and makes no claim about why the orcas behave this way. Choice D misreads the numbers: the 99% figure is the drop in the orcas’ hunting time, and the notes say tuna increases caused that drop, not the other way around.
 
 57.
 
@@ -18809,7 +18841,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to contrast the two tile styles, and C does this with “whereas”: arista designs are stamped into the tiles, while majolica designs are painted on them. Choices A, B and D only mention the styles or describe one of them, so they do not contrast the two.
 
 58.
 
@@ -18829,7 +18861,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to say who may have first populated the Azores according to the 2015 study, and D names them: “Vikings from Scandinavia.” Choice A gives only the historians’ older belief, Choice B says who may not have been first without saying who was, and Choice C gives the study’s mouse evidence without naming the Vikings.
 
 59.
 
@@ -18849,7 +18881,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to describe how the bicycles are fused, and C gives both details from the notes: they “share the same rear wheel” and face “opposite directions.” Choices A, B and D mention the sculpture or its artist but never say how the bicycles are joined.
 
 60.
 
@@ -18869,7 +18901,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim to refute is that malapportionment in the Storting favors small urban districts. The notes show the opposite: the seat formula gives “1.8 points per unit of land” but only “1 point per resident,” so less populated rural districts with large tracts of land receive “a disproportionate number of seats.” Choice D states exactly this, showing that the formula overrepresents rural districts, which refutes the claim.
+
+Choice A says rural districts are underrepresented and urban districts have the advantage, which contradicts the notes and supports the claim instead of refuting it. Choice B begins by rejecting the claim but then says the formula overrepresents “more populated districts”; that contradicts the notes, and since the urban districts are the more populated ones, it actually agrees with the claim. Choice C only defines malapportionment in general and says nothing about the Storting or which districts benefit.
 
 61.
 
@@ -18889,7 +18923,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a similarity, and D states what both books share: each describes “surreal events occurring in otherwise ordinary” places. Choices A and C emphasize differences (number of stories, setting), and Choice B only gives the two publication dates.
 
 62.
 
@@ -18909,7 +18943,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to contrast the purposes of the two maps, and A uses “while” to set the opening map’s purpose (it “introduces readers to the fictional world”) against the closing map’s (it lets readers “reconstruct the story”). Choices B and D only say that the novel has two maps, and Choice C says each map serves a purpose without saying what either purpose is.
 
 63.
 
@@ -18929,7 +18963,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to present the study and its findings, and D names the 2021 study, gives the result (the bones had “few growth lines” compared with adult bones), and states the conclusion that they belonged to juveniles. Choice A gives only her initial uncertainty, Choice B gives only the study’s subject, and Choice C describes her method; none of them gives the finding.
 
 64.
 
@@ -18949,7 +18983,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to describe how fabric is used in Assertion of Will, and A says the figures’ clothing is made of “fabric pieces stitched to the painting’s canvas.” Choices B, C and D describe the exhibition or the painting without mentioning the fabric.
 
 65.
 
@@ -18969,7 +19003,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a difference, and D uses “whereas” to contrast what each type is made of: carbon for C-type asteroids and silicate minerals for S-type asteroids. Choice A only names the two types, Choice B describes how asteroids are classified in general, and Choice C gives the S-type percentage but leaves the C-type figure vague, so no difference is made clear.
 
 66.
 
@@ -18989,7 +19023,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A narrative about the robots’ creation should begin at the start of that story, and C does so: it gives the inspiration (ants forming bridges) and says Ozkan-Aydin “set out to design” robots with similar behavior. Choice A explains how the finished robots work, Choice B describes the end of the process, and Choice D is about ants rather than the robots’ creation.
 
 67.
 
@@ -19009,7 +19043,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Traditional biennials take place “every two years in a single location,” and B says that “unlike traditional biennials,” the MexiCali Biennial uses different venues on an uneven schedule, which directly emphasizes the difference. Choice A describes the MexiCali Biennial without comparing it to traditional biennials, Choice C defines traditional biennials without naming the MexiCali Biennial, and Choice D presents the two as similar.
 
 68.
 
@@ -19029,7 +19063,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to present the study and its findings, and A names the study (led by Muñoz-Hernández) and its finding: 74 Orchidaceae species in the forests of Oaxaca. Choices B and C give the number of species but do not mention the study, and Choice D describes the study’s purpose and method without giving its finding.
 
 69.
 
@@ -19049,7 +19083,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to emphasize the order of two exhibitions, and A says the 2017 exhibition Wije’wi “was followed a year later” by Ketu’elmita’jik. Choices B and C mention the exhibitions without stressing their order, and Choice D names only one year and does not make clear which came first.
 
 70.
 
@@ -19069,7 +19103,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to contrast the two songs, and B uses “whereas” to show their different subjects: Kentucky coal miners in “Poor Miner’s Farewell” and Nelson Mandela in “Bring Him Back Home.” Choice A states a similarity, and Choices C and D each describe only one song, so neither makes a contrast.
 
 71.
 
@@ -19089,7 +19123,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The notes say alpha brass “can be manipulated at room temperature,” while beta brass “requires heat to manipulate,” so B states a real advantage of alpha brass. Choice A claims an advantage without naming it, Choice C gives only zinc percentages, and Choice D is wrong because beta brass, not alpha brass, has more zinc and is stronger.
 
 72.
 
@@ -19110,7 +19144,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a difference in how the two animals use mimicry, and C contrasts their purposes: crab spiders use it to “ambush their prey,” katydids to “hide from their predators.” Choice A swaps the flowers and leaves, and Choices B and D describe mimicry in general without any difference.
 
 73.
 
@@ -19131,7 +19165,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Painting #12 has an even number, and the notes say the even-numbered paintings are at the Museum of Modern Art in New York City, so A tells the reader where to go. Choice B describes the series’ subject, not a location; Choice C wrongly sends viewers of even-numbered paintings to Washington, DC; and Choice D names both museums without saying which one has Painting #12.
 
 74.
 
@@ -19151,7 +19185,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. To present the influence theory, the sentence must say what the theory holds (the Great Law of Peace influenced the US Constitution), and for an unfamiliar audience it must explain the Great Law of Peace. C does both, calling it “a centuries-old agreement” binding “six Native nations in the northeastern US.” Choice A never mentions the theory or the Constitution, Choice B names the theory without saying what it claims, and Choice D makes a broad claim the notes do not support.
 
 75.
 
@@ -19171,7 +19205,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A generalization about the materials should cover them as a group, and C does: “most” materials are traditional, but some modern ones are used, matching the notes’ “mix of modern and traditional materials.” Choice A describes only one specific material, and Choices B and D describe the dhow or its builders rather than the replicas’ materials.
 
 76.
 
@@ -19191,7 +19225,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to contrast the numbers, and D uses “while” to set “only about 1,200” falls against “over 60,000” finds. Choices A and B define the two categories without giving numbers, and Choice C gives only the number of falls.
 
 77.
 
@@ -19211,7 +19245,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to specify why historians believe Abele designed most of the buildings. The notes give the reasoning: Abele “studied Gregorian and neo-Gothic architecture in Europe,” most of the campus buildings were designed in those same styles, and historians base their belief on “the buildings’ architectural styles.” Choice A states this reason directly (“Given that” the buildings feature styles Abele had studied) and then gives the historians’ belief.
+
+Choice B states the belief but gives no reason for it. Choice C gives the buildings’ styles and the firm but never mentions what historians believe or why the styles point to Abele. Choice D mentions Abele’s studies and the belief but does not say that the buildings are in those styles, so it never explains the reason.
 
 78.
 
@@ -19231,7 +19267,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to compare the two groups of dog breeds, and D does: breeds with erect ears can produce the “ears rotator” action, “like wolves,” while those with flopped or semi-flopped ears cannot. Choice A contradicts the notes, and Choice B reverses them by saying the wolf-like breeds cannot produce the action. Choice C describes the ear shapes themselves and never says that breeds with non-wolf-like ears cannot produce the action.
 
 79.
 
@@ -19251,7 +19287,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The notes say her book was “the only Civil War memoir to be published by a Black woman,” and D states exactly this, emphasizing that her accomplishment is unique. Choices A, B and C describe her life or her book’s availability, not what makes the accomplishment unique.
 
 80.
 
@@ -19271,7 +19307,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to explain “flauna” and give an example. B explains it (a combination of “flora” and “fauna” used to describe plant-animal hybrids) and gives an example: “a parrot with leaves for feathers.” Choice A explains the word but gives no example, Choice C gives neither an explanation nor an example, and Choice D names two paintings without explaining what “flauna” means or what the paintings show.
 
 81.
 
@@ -19291,7 +19327,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A summary should give the study and its main finding, and D does: in the 2019 study, the auks’ landing success rate fell “as wind conditions intensified.” Choice A describes the data collection without any finding, Choice B gives only the purpose of the study, and Choice C gives a single figure without explaining the link between wind and success.
 
 82.
 
@@ -19311,7 +19347,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to introduce the 1983 poetry collection, and C names it (Precario/Precarious), its publisher and year, and its author. Choice A mentions the collection only in passing while focusing on her art exhibition, Choice B never names the collection, and Choice D is about her 1971 art exhibition.
 
 83.
 
@@ -19331,7 +19367,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The 2018 exhibition Guerrero curated was Pacha, Llaqta, Wasichay, and B describes it as featuring “works by seven emerging Latino artists.” Choice A describes the 2020 exhibition instead, Choice C only says she curated exhibitions in both years, and Choice D does not make clear which exhibition is the 2018 one.
 
 84.
 
@@ -19350,7 +19386,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to describe Unwoven Light for an audience that doesn’t know Park, so the sentence should both identify her and describe the work. D introduces her as a “Korean American artist” and describes how light formed colorful prisms passing through the tiled fence. Choice A refers only to “Park” without saying who she is, Choice B does not describe the work, and Choice C describes the fence without saying who Park is.
 
 85.
 
@@ -19370,7 +19406,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To introduce the scientist and her field to a new audience, B names her, says she is a “marine biologist” who “studies coral reefs,” and explains why reefs matter. Choice A does not mention her at all, Choice C describes reefs without naming her, and Choice D names her but does not say who she is or what she studies.
 
 86.
 
@@ -19390,7 +19426,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The notes say infilling is “minimally invasive,” while power grinding “can greatly alter or damage the rock,” and B states this advantage by saying infilling is less invasive than grinding. Choice A mentions only a drawback of power grinding, Choice C lists both methods without comparing them, and Choice D says the methods differ in invasiveness without saying which one is less invasive.
 
 87.
 
@@ -19410,7 +19446,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to present LIGO’s aim and methodology. D gives the aim (a study “designed to detect and analyze gravitational waves”) and the method (a pair of massive interferometers “thousands of miles apart”). Choices A and B focus on the 2015 detection, a result rather than the aim and method, and Choice C gives the method but only refers to LIGO’s “aims” without saying what they are.
 
 88.
 
@@ -19429,7 +19465,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience already knows Mukherjee, so the sentence should focus on the novel, and C names it and says it centers on two women in twentieth-century United States and seventeenth-century India. Choice A never names the novel, and Choices B and D focus on her other works instead of describing this one.
 
 89.
 
@@ -19448,7 +19484,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to give the year Yosemite Falls was completed, and C states it: 1930. Choices A, B and D describe Obata or his method but give no year.
 
 90.
 
@@ -19468,7 +19504,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to support a claim about Tharpe’s contribution to rock ’n’ roll with a quotation, and C makes the claim (“a major impact on rock ’n’ roll”) and supports it by quoting Henderson calling her “the unquestioned founding mother” of the genre. Choices A and B use no quotation, and Choice D quotes Moore about her singing, which says nothing about rock ’n’ roll.
 
 91.
 
@@ -19487,7 +19523,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The study’s methodology is how it was carried out: Kind’s team “reviewed 132 medical school websites” and examined their student policies. B emphasizes this method and its purpose. Choice A gives only a minor fact about where policies can be found, Choice C gives the results, and Choice D gives only the research question.
 
 92.
 
@@ -19508,7 +19544,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a similarity, and C uses “both” to show what the two species share: each can be found in the Atlantic Ocean. Choice A describes only the olive ridley, and Choices B and D emphasize differences (separate scientific names, different species).
 
 93.
 
@@ -19527,7 +19563,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A generalization makes a broad statement about ultramarathons as a group, and C does: using the 37.3-mile and 261-mile examples, it says their lengths range “from a few dozen miles to a few hundred.” Choices A, B and D give specific examples or comparisons of particular races without stating a general point.
 
 94.
 
@@ -19548,7 +19584,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a similarity, and A uses “both” to state what the two refuges share: each was established to protect an endangered species. Choice C stresses a difference (size), and Choices B and D each name only one of the two refuges.
 
 95.
 
@@ -19568,7 +19604,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to give the length of the cable, and D states that the University of Oslo pendulum’s cable is “roughly 14 meters long.” Choices A, B and C describe the pendulum or how it works but give no length.
 
 96.
 
@@ -19588,7 +19624,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to emphasize the geographic similarity, and D states that both newspapers were based in cities in the same state (New York City and Syracuse) and served the Black communities there. Choice A wrongly suggests that the Syracuse Gazette served New York City, Choice B mentions their shared state only briefly while focusing on the broader history of Black newspapers, and Choice C focuses on their dates.
 
 97.
 
@@ -19608,7 +19644,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to explain why humans must get vitamin C from food, and C gives the reason, introduced by “Since”: humans cannot make it in their bodies. Choice A is about other animals, Choice B states that humans must get it from food without explaining why, and Choice D gives the amount in blackberries.
 
 98.
 
@@ -19628,7 +19664,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to specify Spak’s contribution, and A states it: he “played percussion” on Acoustic Soul. Choice B says the album features Spak without saying what he did, and Choices C and D do not mention Spak.
 
 99.
 
@@ -19646,7 +19682,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to say why Allen won the award, and D gives the reason: “seminal contributions to optimizing compiler techniques.” Choice A gives the general reason the award is given, not Allen’s, and Choices B and C say only when or that she won.
 
 100.
 
@@ -19667,7 +19703,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to emphasize Edison’s reliance on Upton, and B says Edison “depended on specialized employees,” including Upton, for many of his inventions. Choices A and C describe Upton without connecting him to Edison’s reliance, and Choice D stresses that employees had careers “independent” of Edison, which the notes do not say and which shifts the focus away from his reliance on them.
 
 101.
 
@@ -19687,5 +19723,5 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience already knows India Arie, so the sentence should introduce the album itself, and C does: Acoustic Soul is her first studio album and features the song “Promises.” Choice A focuses on the song and explains who Arie is, Choice B focuses on Workman’s cello playing, and Choice D describes Arie’s music in general rather than the album.
 `});
