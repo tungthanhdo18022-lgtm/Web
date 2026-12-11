@@ -502,7 +502,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-areas-volumes.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-11-08"
   },
   {
@@ -517,12 +517,12 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-circles.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-command-of-evidence.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-11-08"
   },
   {
@@ -532,17 +532,17 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-exponential-functions.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-exponents-radicals.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-expressions.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
@@ -552,7 +552,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-functions-function-notation.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
@@ -562,52 +562,52 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-linear-equations.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-linear-functions.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-linear-inequalities.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-linear-system-of-equations.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-lines-angles.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-mean-median-mode-range.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-percent-ratio-proportion.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-polynomials.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-probability.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-quadratics.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
@@ -622,7 +622,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-scatterplots.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
@@ -637,17 +637,17 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-american-study-triangles.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-trigonometry.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
     "file": "bank-american-study-unit-conversion.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
@@ -662,12 +662,12 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-math-curated-circles.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
     "file": "bank-math-curated-exponential-functions.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
@@ -682,7 +682,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-math-curated-functions-function-notation.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
@@ -692,7 +692,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-math-curated-linear-functions.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
@@ -732,7 +732,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-math-curated-quadratics.js",
-    "v": "3",
+    "v": "4",
     "added": "2026-11-08"
   },
   {
@@ -742,7 +742,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-math-curated-scatterplots.js",
-    "v": "2",
+    "v": "3",
     "added": "2026-11-08"
   },
   {
