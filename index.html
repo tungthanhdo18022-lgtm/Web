@@ -9,13 +9,21 @@
 <link rel="canonical" href="https://tunnsat.site/">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
-<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <meta property="og:title" content="tunn.sat — Digital SAT practice">
 <meta property="og:description" content="Bluebook-style Digital SAT practice tests with Desmos, timing and instant scoring.">
 <meta property="og:url" content="https://tunnsat.site/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="tunn.sat">
+<meta property="og:image" content="https://tunnsat.site/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="tunn.sat — Bluebook-style Digital SAT practice">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="tunn.sat — Digital SAT practice">
+<meta name="twitter:description" content="Bluebook-style Digital SAT practice tests with Desmos, timing and instant scoring.">
+<meta name="twitter:image" content="https://tunnsat.site/assets/og-image.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"tunn.sat","alternateName":["tunnsat","tunnsat.site"],"url":"https://tunnsat.site/"}</script>
 <!-- Slow-load fix (2026-11-08, staged): katex.min.css + exam.css are no longer
      render-blocking here. app.css alone styles the shell/home; exam.css and
@@ -32,9 +40,21 @@
 <link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js">
 <link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js">
 <link rel="stylesheet" href="assets/css/studio.css?v=champagne5">
+<style>.boot{max-width:640px;margin:12vh auto 0;padding:0 20px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;color:#3d2c1c}.boot h1{font-size:28px;line-height:1.2;margin:0 0 12px}.boot p{font-size:16px;line-height:1.55;margin:0 0 12px;color:#61503d}.boot ul{margin:0 0 16px;padding-left:20px;color:#61503d;line-height:1.6}.boot a{color:#75542e}</style>
 </head>
 <body>
-<div id="app"><noscript>tunn.sat needs JavaScript to run the practice tests.</noscript></div>
+<div id="app"><main class="boot">
+<h1>tunn.sat — Digital SAT practice, Bluebook-style</h1>
+<p>Full-length Digital SAT practice tests that look and feel like the real Bluebook app: built-in Desmos calculator, reference sheet, section timers and instant scoring.</p>
+<ul>
+<li>Practice tests and real monthly tests for Reading &amp; Writing and Math</li>
+<li>Topic drills: build your own set by domain and skill</li>
+<li>Advanced Tests and Elite Tests (very hard Math)</li>
+<li>Premium: the full Real Question Bank, Advanced Tests, 2026 Practice Tests and monthly Prediction Tests</li>
+</ul>
+<p><a href="digital-sat-practice-test/">About the practice tests</a> · <a href="sat-question-bank/">About the question bank</a></p>
+<noscript><p>tunn.sat needs JavaScript to run the practice tests.</p></noscript>
+</main></div>
 <!-- Slow-load fix (2026-11-08, staged): katex.min.js was a 272KB parser-blocking
      script on every page, but math only renders inside the exam/review views.
      It now loads on demand via Latex.ensure() (latex.js), warmed in the
