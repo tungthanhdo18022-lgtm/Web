@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#161616">
-  <polygon points="40,180 260,180 40,40" fill="none" stroke="#161616" stroke-width="2"/>
-  <polyline points="40,164 56,164 56,180" fill="none" stroke="#161616" stroke-width="1.6"/>
-  <text x="22" y="200" font-style="italic">C</text>
-  <text x="266" y="198" font-style="italic">A</text>
-  <text x="24" y="36" font-style="italic">B</text>
-  <text x="144" y="202">6</text>
-  <text x="18" y="114">8</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="220" fill="#161616" font-family="Georgia, 'Times New Roman', serif" font-size="16" viewBox="0 0 300 220"><path fill="none" stroke="#161616" stroke-width="2" d="M40 180h220L40 40z"/><path fill="none" stroke="#161616" stroke-width="1.6" d="M40 164h16v16"/><text x="22" y="200" font-style="italic">C</text><text x="266" y="198" font-style="italic">A</text><text x="24" y="36" font-style="italic">B</text><text x="144" y="202">6</text><text x="18" y="114">8</text></svg>
