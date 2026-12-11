@@ -2857,7 +2857,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence makes a general claim, that KNDN “does much to serve” the Navajo-speaking community, and the second gives the particular ways it does so: local news, music and Navajo-language programming. “Specifically” introduces these details. Choices A and C signal contrast, and Choice B (“As a result”) wrongly presents the programming as a consequence of the service rather than an explanation of it.
 
 6.
 
@@ -2872,7 +2872,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says many mushroom species contain phenolic compounds, and the second names two specific mushrooms in which such compounds were detected, so “For example” fits. Choices A and D signal contrast, and Choice B signals a cause, but the second sentence simply illustrates the first.
 
 7.
 
@@ -2887,7 +2887,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says KCUW-LP “does much to serve” the Umatilla-speaking community, and the second spells out how: local news, music and programming in the Umatilla language. “Specifically” introduces these details. Choices A and C signal contrast, and Choice D (“As a result”) wrongly treats the programming as a consequence of the service rather than a description of it.
 
 8.
 
@@ -2902,7 +2902,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says KYUK “does much to serve” the Yup’ik-speaking community, and the second lists the particular ways it does so: local news, music and Yup’ik-language programming. “Specifically” introduces these details. Choices A and D signal contrast, and Choice B (“As a result”) wrongly presents the programming as a consequence of the service rather than an explanation of it.
 
 9.
 
@@ -2917,7 +2917,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the researchers built their list from “survey data from Western Europe.” The last sentence draws an obvious caution from that fact: European attitudes might not be shared around the world. “Of course” signals that this point is to be expected, given where the data came from.
+
+Choice B (“in other words”) would mean the last sentence restates the previous one, but it adds a new point about other parts of the world. Choice C (“for example”) is wrong because the sentence is not an example of anything said before. Choice D (“in particular”) would single out a specific case of a general point, which the sentence does not do.
 
 10.
 
@@ -2932,7 +2934,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says Teegarden’s Star c is out of reach because it is “12.58 light years away.” The second says Kepler-1410b, at 1,196 light years, is “also inaccessible.” Both planets are too far away to reach, so “Likewise” signals the similarity (and matches the word “also”).
+
+Choice A (“For example”) is wrong because Kepler-1410b is not an example of Teegarden’s Star c; it is a second, parallel case. Choice C (“Instead”) signals a replacement or contrast, but the two planets are alike. Choice D (“As a result”) is wrong because Teegarden’s Star c being far away does not cause Kepler-1410b to be inaccessible.
 
 11.
 
@@ -2947,7 +2951,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes Rankin as an “outspoken abolitionist,” and the last sentence says supporters of the railroad were “Usually” vocal abolitionists like him. The blank sentence describes the exception: some supporters were secretive. “In some cases” signals that this was true only of some supporters, which fits with “Usually” in the next sentence.
+
+Choice A (“Accordingly”) would present secrecy as a consequence of Rankin being outspoken, which makes no sense. Choice C (“For example”) is wrong because secretive supporters are not an example of an outspoken abolitionist like Rankin. Choice D (“However”) would make the sentence claim, in contrast to Rankin, that supporters in general were secretive, which contradicts the next sentence, where they “usually” were vocal.
 
 12.
 
@@ -2962,7 +2968,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Connecticut became a state “when it ratified the US Constitution,” and New York also “attained statehood by ratifying the Constitution.” The two states became states in the same way, so “Likewise” signals the similarity. Choice A signals contrast, Choice B wrongly treats New York as an example of Connecticut, and Choice D signals a result, which the text does not describe.
 
 13.
 
@@ -2977,7 +2983,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says routine extraction of trace elements from brine is “not yet” feasible, and the last sentence says that so far most of these elements have been extracted only “on an experimental basis.” “To date” (meaning “up to now”) fits this description of the current situation. Choice A (“In doing so”) refers back to an action, but the previous sentence describes no action, Choice B wrongly signals the last step in a sequence, and Choice C signals a similarity rather than a description of where things stand now.
 
 14.
 
@@ -2992,7 +2998,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence states the general finding: chimpanzee gesture exchanges occur “at a pace similar to that of human conversations.” The second gives the precise numbers behind that claim, a pause of about 120 milliseconds compared with the human average of 200 milliseconds. “Specifically” introduces this detailed support for the general claim.
+
+Choice A (“By contrast”) is wrong because the second sentence agrees with the first rather than contrasting with it. Choice B (“As a result”) is wrong because the short pauses are not a consequence of the discovery; they are what the discovery is. Choice C (“Nevertheless”) signals something unexpected given the first sentence, but the details confirm the first sentence.
 
 15.
 
@@ -3007,7 +3015,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says “not all volcanoes are the same” and then describes two different types: Água de Pau is a stratovolcano, while Methana is a lava dome. “In contrast” signals this difference. The other choices do not signal a contrast between the two volcanoes.
 
 16.
 
@@ -3022,7 +3030,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says the tower was criticized “When it was completed in 1889,” and the second says the design later “became accepted” and is copied “now.” This is a change that happened over a period of time, so “Over time” fits. Choices B and D would add to or emphasize the criticism, and Choice C (“Therefore”) wrongly presents the acceptance as a result of the protests.
 
 17.
 
@@ -3037,7 +3045,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says Simpson makes intuition and imperfection important parts of her process, and the second describes her “slap-slab” technique, which shows this. “For example” introduces this illustration. The other choices signal contrast, similarity or something happening at the same time.
 
 18.
 
@@ -3052,7 +3060,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says elements are extracted from brine “in much the same way that materials are mined from the earth.” The last sentence gives the name of this process: “brine mining.” Because the name matches the comparison to mining, “Fittingly” (meaning “appropriately”) is the logical transition.
+
+Choice A (“Rather”) would mean the last sentence corrects or replaces the previous one, but it does not. Choice C (“Granted”) introduces a concession, but nothing is being conceded. Choice D (“Next”) signals the next step in a sequence, but the sentence gives a name, not a step.
 
 19.
 
@@ -3067,7 +3077,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence mentions the Mississippi Delta region, where the Delta blues originated, and the second describes what happened in that place, “the alluvial delta between the Mississippi and Yazoo Rivers.” “There” refers back to that region. Choice A (“Thus”) wrongly presents the second sentence as a result, Choice B signals contrast, and Choice C (“Moreover”) only adds a point without linking the music scene to the place named before.
 
 20.
 
@@ -3082,7 +3092,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Climate envelope models predict that trees in the coolest areas will “benefit from a warming climate,” but the study found that warmer temperatures caused “a decrease in growth across all areas” of the piñon’s range. This result goes against the prediction, so the contrasting “though” fits. Choice B (“therefore”) presents the finding as a result of the models, Choice C (“for example”) treats it as an illustration of the prediction, and Choice D (“moreover”) treats it as an additional, agreeing point.
 
 21.
 
@@ -3097,7 +3107,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says the photo shows a blackbird exhaling “what appeared to be rings of smoke.” The next sentence clarifies the obvious truth behind that appearance: the “smoke” was really the bird’s breath in the cold air. “Of course” signals this expected clarification; a bird does not actually breathe out smoke.
+
+Choice A (“Therefore”) is wrong because the bird’s breath is not a result of the photo winning a prize or being taken. Choice B (“Furthermore”) would add a new, separate point, but the sentence explains what the image showed. Choice C (“For example”) is wrong because the sentence does not give an example of anything in the first sentence.
 
 22.
 
@@ -3112,7 +3124,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence mentions the Mississippi Delta region, where the Delta blues originated, and the second describes what happened in that place, “the alluvial delta between the Mississippi and Yazoo Rivers.” “There” refers back to that region. Choice B signals contrast, Choice C (“Thus”) wrongly presents the second sentence as a result, and Choice D (“Moreover”) only adds a point without linking the music scene to the place named before.
 
 23.
 
@@ -3127,7 +3139,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says Hegel’s followers believe sound reasoning must be “forged by the tension of the dialectic,” with each thought containing “the very seeds of its negation.” The second sentence states what follows from that belief: they reject the idea that contradiction weakens logic and see contradiction as “a necessary precursor” to logic. “Accordingly” signals that this view is consistent with, and follows from, the first sentence.
+
+Choices A (“However”) and B (“Still”) signal a contrast or concession, but the two sentences agree. Choice C (“Finally”) signals the last item in a sequence or a conclusion of a series, but the text presents no series of steps.
 
 24.
 
@@ -3142,7 +3156,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the rhinestones added “between twenty-five and fifty pounds” to each outfit, making them heavy, but the next sentence says the fabric was “light and flexible.” “On the other hand” signals this contrast. Choice B (“That is”) introduces a restatement, Choice C (“For instance”) an example, and Choice D (“There”) a place, none of which fits.
 
 25.
 
@@ -3157,7 +3171,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first clause says the researchers “did not perform this analysis on all such ungulates.” The second clause says the same thing in a more specific, positive way: they “focused exclusively on pronghorns and wild horses in New Mexico.” “In other words” signals this restatement.
+
+Choice A (“regardless”) would mean the second clause holds despite the first, but there is nothing to disregard. Choice C (“for instance”) is wrong because focusing on two species is not an example of not analyzing all ungulates; it is a clarification of it. Choice D (“however”) signals a contrast, but the two clauses agree.
 
 26.
 
@@ -3172,7 +3188,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the Curiosity rover “was unable to preserve samples,” and the next sentence says the Perseverance team wanted a mechanism “that could do exactly that.” The team’s goal is a consequence of Curiosity’s limitation, so “Hence” fits. Choice A introduces a detail, Choice B (“Earlier”) contradicts the time order (Perseverance came in 2020, after Curiosity in 2011), and Choice D signals a similarity that the text does not describe.
 
 27.
 
@@ -3187,7 +3203,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text moves from the discovery of Jupiter’s largest moons and of Helike in 2003 to the total number discovered so far, “eighty moons.” “To date” (meaning “up to now”) signals this current count. Choice B is wrong because the total is not an example, Choice C because it does not restate the earlier sentence, and Choice D because it does not correct anything.
 
 28.
 
@@ -3202,7 +3218,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The system classifies instruments by how they produce sound, and the hardingfele produces sound through its strings, so it follows that it is a chordophone. “Thus” signals this conclusion. The other choices signal contrast, addition or similarity.
 
 29.
 
@@ -3217,7 +3233,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says humanity is unlikely to use Kepler-296e anytime soon because it is “737 light years away.” The next sentence says what humanity must do in place of that: focus on planets “within our solar system.” “Instead” signals this alternative. Choice A wrongly signals similarity, Choice C an example, and Choice D (“Next”) conflicts with “first” in the same sentence.
 
 30.
 
@@ -3232,7 +3248,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence names the Tres Zapotes site, and the second tells what was found at that place: a stone head left by the Olmec. “Here” refers back to the site. Choice A introduces a restatement, Choice C a similarity, and Choice D a result, none of which fits.
 
 31.
 
@@ -3247,7 +3263,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says Yalenti argued that black-and-white photography’s use of lines makes it fine art, and the second gives a stronger version of the same view: linear perspective is photography’s “indisputable and exclusive domain,” surpassing even celebrated painters. “Indeed” signals this reinforcement. Choices C and D signal contrast, and Choice B (“In any case”) dismisses what came before, but the two sentences agree.
 
 32.
 
@@ -3262,7 +3278,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cartographers “begin with the riverway’s lowest point,” while hydrologists “begin at the top of the river system.” “By contrast” signals this difference. The other choices signal similarity, an example or a restatement.
 
 33.
 
@@ -3277,7 +3293,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says historians treat thalassocracies (sea powers) as “distinct from tellurocracies” (land powers). The Ottoman Empire, however, was known for “both land and sea supremacy,” so it does not fit neatly into either category. “Of course, the distinction is not always so neat” sets up this exception.
+
+Choice A claims that land powers have overpowered rivals, a point the text never makes and that the Ottoman example does not show. Choice B only repeats the definition of thalassocracies and does not prepare for an empire that controlled both land and sea. Choice C restates the classification idea instead of introducing a case that blurs it.
 
 34.
 
@@ -3292,7 +3310,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text compares the two meteorites and stresses that Fukang is “much smaller.” The last sentence then concedes a point that makes this difference less surprising: Fukang is a stony-iron meteorite, and a size difference between meteorites “of different compositions isn’t unexpected.” “Admittedly” signals this concession.
+
+Choice A (“As a result”) is wrong because Fukang’s composition is not a result of its smaller size. Choice B (“In other words”) is wrong because the sentence adds new information rather than restating the previous one. Choice D (“In conclusion”) is wrong because the sentence does not sum up the text.
 
 35.
 
@@ -3307,7 +3327,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text claims Modernista architects “championed nature,” then admits something that seems to go against this: the building’s archways and panels “couldn’t exactly grow in a forest.” The next sentence returns to the main claim with “Still,” pointing to natural influences in the design. “Granted” signals the concession that comes before “Still.”
+
+Choice A (“Thus”) is wrong because the unnatural features do not follow from the architects championing nature. Choice C (“Furthermore”) would add support for the claim, but the sentence points to a limitation. Choice D (“Similarly”) is wrong because the sentence describes no similarity.
 
 36.
 
@@ -3322,7 +3344,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Olmec reign “ended,” yet their stone statues “remain.” “Still” (meaning “even so”) signals that the statues survived despite the end of the civilization. Choice A signals a result, Choice B a second item in a list, and Choice D an earlier time, none of which fits.
 
 37.
 
@@ -3337,7 +3359,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text claims Modernista architects “championed nature,” then admits something that seems to go against this: Sagrada Família’s archways and turtle statues “couldn’t exactly grow in a forest.” The next sentence returns to the main claim with “Still,” pointing to natural influences in Gaudí’s design. “Granted” signals the concession that comes before “Still.”
+
+Choice B (“Similarly”) is wrong because the sentence describes no similarity. Choice C (“Furthermore”) would add support for the claim, but the sentence points to a limitation. Choice D (“Thus”) is wrong because the unnatural features do not follow from the architects championing nature.
 
 38.
 
@@ -3352,7 +3376,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says Connecticut became a state “when it ratified the US Constitution,” and North Carolina also “attained statehood by ratifying the Constitution.” The two states became states in the same way, so “Likewise” signals the similarity. Choice A signals contrast, Choice B a result, and Choice C wrongly treats North Carolina as an example of Connecticut.
 
 39.
 
@@ -3367,7 +3391,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says sites are added to the World Heritage List because they hold cultural or natural value that UNESCO “wishes to preserve.” The second describes UNESCO acting in line with that purpose: it “recognized the importance” of the Lagoons of New Caledonia and added them “as a natural heritage site.” “Accordingly” (meaning “in keeping with this”) signals that the action follows from the stated criteria.
+
+Choice A (“By contrast”) is wrong because the lagoons fit the description rather than differ from it. Choice B (“Next”) wrongly signals a step in a sequence. Choice D (“In other words”) is wrong because the sentence describes a specific event, not a restatement of the general rule.
 
 40.
 
@@ -3382,7 +3408,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first clause says the cheeses are valued for their “regional authenticity,” and the second explains what that means: they use local ingredients and methods typical of their regions. “That is” signals this clarification. The other choices signal a correction, a contrast or a sequence.
 
 41.
 
@@ -3397,7 +3423,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes the “railway gauge muddle,” in which different track sizes were used across Australia. It says the Dreamworld line used narrow tracks, and the next sentence says that the Mornington line, in another state, used broad gauge tracks. “Meanwhile” (meaning “at the same time, elsewhere”) presents this second, different case alongside the first, which illustrates the muddle.
+
+Choice A (“In fact”) would emphasize or strengthen the previous statement, but the sentence describes a different line. Choice C (“Likewise”) signals similarity, but the two lines used different gauges. Choice D (“For example”) is wrong because the Mornington line is not an example of the Dreamworld line’s narrow tracks.
 
 42.
 
@@ -3412,7 +3440,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says veratric acid “can protect human cells from damage,” and the second explains exactly how: it combats free radicals that can harm cells. “Specifically” introduces this detail. Choice B (“As a result”) wrongly presents the explanation as a consequence, and Choices C and D signal contrast, but the sentences agree.
 
 43.
 
@@ -3427,7 +3455,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Taylor “wanted to make sure that stations like KDKO continued to thrive,” and as a consequence she founded Native Public Media to support them. “Thus” signals this result. The other choices signal contrast or a correction.
 
 44.
 
@@ -3442,7 +3470,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says thalassocracies (sea powers) are “generally considered distinct from” tellurocracies (land powers). The British Empire, however, “extended its hegemony across both land and sea,” so it falls into both categories. “Blurring this line” signals that this example weakens the distinction just described.
+
+Choices B (“Underscoring this difference”) and D (“Exemplifying this distinction”) are wrong because an empire with both land and sea power does not illustrate or strengthen the difference between the two types; it mixes them. Choice C (“Supporting this claim”) is wrong for the same reason: the British Empire is a case that goes against the claim that the two types are distinct.
 
 45.
 
@@ -3457,7 +3487,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says 62 percent of Belgium’s exports were manufactured goods, and the next sentence names its top exports (vaccines, medicines and cars), which are manufactured goods. “Within this category” signals that these items belong to the category just mentioned. Choice A signals a wider view, Choice C a future time, and Choice D a contrast, none of which fits.
 
 46.
 
@@ -3472,7 +3502,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Modern planes have “much sleeker, more streamlined bodies,” and because of that they are more aerodynamic. “For this reason” signals this cause-and-effect relationship. Choices A and C signal contrast, and Choice B signals the last item in a list.
 
 47.
 
@@ -3487,7 +3517,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Taylor “wanted to make sure that stations like KCUW-LP continued to thrive,” and as a consequence she founded Native Public Media to support them. “Thus” signals this result. The other choices signal contrast or a correction.
 
 48.
 
@@ -3502,7 +3532,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the TGP’s block print posters were “easily reproducible” and “highly portable.” Because of these qualities, the prints helped the TGP spread its artwork “throughout Mexico and the world beyond.” “As such” (meaning “being so”) signals that this benefit follows from the prints’ portability. Choice A introduces an example, Choice B a contrast, and Choice C (“To be exact”) a more precise restatement, none of which fits.
 
 49.
 
@@ -3517,7 +3547,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says “Comics by other Black cartoonists followed,” and the next sentence names two such cartoonists, Robb Armstrong and Charlos Gary. “For instance” introduces these examples. The other choices signal an alternative, an earlier time or a contrast.
 
 50.
 
@@ -3532,7 +3562,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence states a cause: for centuries, Italian was “the default language” of most opera scores. The second sentence gives the result: singers today meet a wide range of Italian terms when they follow many eighteenth-century scores. “Thus” (meaning “as a result”) signals this cause-and-effect link.
+
+Choice A (“However”) signals a contrast, but meeting Italian terms is exactly what the first sentence would lead us to expect. Choice B (“Granted”) concedes a point against an argument, and there is no argument here to concede against. Choice C (“Lastly”) marks the final item in a list or sequence, but the text gives no list.
 
 51.
 
@@ -3547,7 +3579,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence describes a tempting but mistaken assumption (that both strips simply aim “to amuse”), and the second gives the truth: Wee Pals also challenges readers with “sociopolitical commentary.” “In reality” signals this correction. Choices A, B and D signal similarity, sequence and restatement, not a correction.
 
 52.
 
@@ -3562,7 +3594,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says R.U.R. made its mark by “introducing the term ‘robot.’” The second sentence adds a further, deeper contribution: the play joined a long tradition of “using artificial beings as mirrors and foils for humanity.” “Beyond the simple coining of a term” moves from the first contribution (a word) to this larger one, and the word “also” in the sentence confirms that a second contribution is being added.
+
+Choice A (“Despite”) signals a contrast, but coining the word does not work against the play’s place in the tradition. Choice B says the play achieved a “lofty goal,” but the text describes no goal, and contributing to the tradition is not presented as a result of coining a word. Choice C contradicts the text, which says the play “left an indelible mark,” not that its influence was limited.
 
 53.
 
@@ -3577,7 +3611,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence describes the steps of the process (collecting sediment samples and analyzing them with OSL dating), and the second gives its final outcome: the engravings’ age. “Ultimately” signals this end result. Choices A and C signal comparison, and Choice D adds a separate point rather than giving the result of the process.
 
 54.
 
@@ -3592,7 +3626,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The tower was first “criticized—even protested,” but over time it earned “not just acceptance but adoration.” “Ultimately” (meaning “in the end”) signals this eventual change. Choice C (“Thus”) wrongly suggests the criticism caused the adoration, Choice B introduces an example, and Choice D signals similarity, but the second sentence reverses the first.
 
 55.
 
@@ -3607,7 +3641,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence says Loke “is also spoken in New York City.” The third sentence narrows that general claim to a precise place: a group of speakers in “the city’s Allerton neighborhood, in the borough of the Bronx.” “Specifically” signals that the sentence gives a more exact detail about the claim just made.
+
+Choice A (“In addition”) would add a new, separate point, but the sentence only makes the previous point more precise. Choice B (“Nonetheless”) signals a contrast or concession, but nothing in the third sentence goes against the second. Choice D (“Meanwhile”) signals something happening at the same time or a shift to another topic, which does not fit a sentence that pins down the same claim.
 
 56.
 
@@ -3622,7 +3658,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says the students learn arts techniques, and the second gives what happens as they use them: they “develop better observational skills.” “In doing so” (meaning “by doing this”) links the result to the action. Choices A and D signal contrast, and Choice C introduces an example, but the second sentence is a result, not an example.
 
 57.
 
@@ -3637,7 +3673,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence says the event “used to be much smaller and more limited geographically,” and the 1930 World Cup, with only 13 teams from Europe and the Americas, is an instance of this. “For example” signals that. The other choices signal addition, a long-awaited event, or contrast.
 
 58.
 
@@ -3652,7 +3688,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence concedes (“Granted”) that parts of Casa Batlló “couldn’t exactly grow in a forest.” The blank then returns to the main claim: natural influences can still be seen in Gaudí’s curves and plant- and animal-inspired flourishes. “Still” (meaning “even so”) signals this point that holds despite the concession. Choices A and B add a similar point, and Choice D restates, but the sentence counters the concession.
 
 59.
 
@@ -3667,7 +3703,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first clause says the researchers “did not perform this analysis on all such ungulates.” The second clause states the same limit in more exact terms: they “focused exclusively on elk in Wyoming.” “In other words” signals that the second clause restates and clarifies the first.
+
+Choice A (“for instance”) would introduce one example of the first clause, but focusing only on elk is not an example; it is the whole scope of the study. Choice B (“regardless”) means “despite that,” but nothing is being set aside. Choice C (“however”) signals a contrast, but the second clause confirms the first rather than going against it.
 
 60.
 
@@ -3772,7 +3810,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence gives a general idea (energy transfers across trophic levels), and the second walks through particular cases: plants feed herbivores, which feed carnivores and omnivores. “For example” signals this illustration. Choices B, C and D signal contrast or similarity.
 
 67.
 
@@ -3787,7 +3825,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Wee Pals was syndicated in 1965, and the other strips came after it, in 1989 and 2008. “Later” signals this time order. Choice D (“Previously”) reverses the order, and Choices B and C signal a restatement or an example.
 
 68.
 
@@ -3802,7 +3840,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence classifies D-2 as “an air-hardening steel.” The second sentence describes what follows from that classification: the steel is properly quenched by “rapidly cooling in air,” which increases its hardness. “As such” (meaning “because it is this kind of thing”) signals that the cooling method follows from D-2 being air-hardening.
+
+Choice A (“Similarly”) would compare D-2 to something else, but no second material is mentioned. Choice B (“For example”) would introduce an example of a general claim, but the first sentence is about D-2 itself, not a group of which D-2 is an instance. Choice D (“Even so”) signals that something happens despite the first point, but cooling in air is exactly what an air-hardening steel would be expected to need.
 
 69.
 
@@ -3817,7 +3857,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says Ternate became “an important port city,” and the second supports and expands that claim by showing how its location helped trade connect ports “from Africa to East Asia.” “Indeed” signals this reinforcement. Choice D (“As a result”) reverses the logic, since the location helped make Ternate important rather than resulting from it, and Choices A and C signal contrast and similarity.
 
 70.
 
@@ -3832,7 +3872,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Citizens voted on election day, and then the winners took office. “Afterward” signals this time sequence. The other choices signal contrast, an alternative or an example.
 
 71.
 
@@ -3847,7 +3887,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says it is tempting to think the painted scene “could only have existed in the artist’s imagination,” and the second corrects this: such competitions “were regular occurrences” in Venice. “In reality” signals the correction. Choices A, B and C signal similarity, result or restatement.
 
 72.
 
@@ -3862,7 +3902,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence claims that Browning’s sculpting “likely inspired his tactile portrayal of abstract concepts in his poetry.” The second sentence gives a clear case that supports this claim: in his poem, a mind is “rolled” out until “creased consciousness lay smooth,” as if shaped by hand. “Indeed” signals that the second sentence confirms and strengthens the first.
+
+Choice A (“Even so”) signals a point that holds despite the previous one, but the poem supports the claim instead of resisting it. Choice B (“Likewise”) signals a similar but separate point, while the quotation is evidence for the same point. Choice D (“Additionally”) adds a new point, but the sentence backs up the existing claim rather than adding a different one.
 
 73.
 
@@ -3877,7 +3919,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first clause says birds have “tetrachromatic vision,” and the second explains what that means: they have a fourth type of cone cell, sensitive to UV light. “That is” signals this explanation. Choice C repeats a contrast the sentence has already made, and Choices A and B signal an example or similarity.
 
 74.
 
@@ -3892,7 +3934,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first clause says that because they are made from perfect geometric shapes, such 3D elements “lack organic realism.” The second clause gives the result of that problem: extra processes like surface texturing “are needed” to reach the realism gamers expect. “Consequently” signals this cause-and-effect relationship.
+
+Choice A (“in sum”) introduces a summary, but the second clause adds a new step rather than summing up. Choice C (“similarly”) signals a parallel point, but the need for texturing is a consequence of the lack of realism, not a similar fact. Choice D (“however”) signals a contrast, but the second clause follows from the first instead of opposing it.
 
 75.
 
@@ -3907,7 +3951,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hatchlings broke free and emerged from the nest, and next they headed toward the ocean. “Then” signals this time sequence. The other choices signal an example, an earlier event or an alternative.
 
 76.
 
@@ -3922,7 +3966,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text contrasts a sleek, aerodynamic vehicle (the Cessna 310) with a boxy semitruck that “encounters more wind resistance.” “On the other hand” signals this contrast. The other choices signal specification, a conclusion or a result.
 
 77.
 
@@ -3937,7 +3981,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence names a place, the L1 Lagrange point, and the second describes what happens at that place: the gravitational forces of the Sun and Earth “reach an equilibrium.” “There” refers back to that location. Choices B, C and D signal an example, a concession or a dismissal, none of which fits.
 
 78.
 
@@ -3952,7 +3996,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Warm air rises, and at the same time cooler air sinks, together “creating a circular movement of air.” “As this occurs” signals that the two movements happen together. Choice D wrongly presents the sinking as replacing the rising, and Choices A and B signal a summary or an example.
 
 79.
 
@@ -3967,7 +4011,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The 2018 World Cup had 32 teams from six continents, while the 1934 one had only 16, mostly from Europe and the Americas. “In contrast” signals this difference. The other choices signal restatement, result or an example.
 
 80.
 
@@ -3982,7 +4026,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Betelgeuse became “40% brighter,” and as a consequence its brightness ranking rose “from 10th to 7th.” “In turn” signals that the second event followed from the first. Choices B and C would present the ranking change as a detail or example of the brightening, and Choice D would introduce a summary, but the ranking change is a result.
 
 81.
 
@@ -3997,7 +4041,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says Earth underwent “many significant geologic and evolutionary changes,” and the second names particular ones: glaciation and the spread of large lycopodian trees. “In particular” signals these specific cases. Choices A, B and D add or compare a separate point, but the sentence specifies the same changes.
 
 82.
 
@@ -4012,7 +4056,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes the steps of a process (“first,” “then”), and disposing of the brine is the last step. “Finally” signals this. The other choices signal contrast, an example or similarity.
 
 83.
 
@@ -4027,7 +4071,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The artist wanted to avoid harsh synthetic dyes, and because of that goal she began experimenting with natural dyes. “With this in mind” signals that the action follows from the goal. Choice D (“Nevertheless”) signals a contrast, Choice A a correction, and Choice B a summary.
 
 84.
 
@@ -4042,7 +4086,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Serial publication “required Wood to sustain readers’ interest” for fifteen months, so she wrote the story to build suspense. “Accordingly” signals that her approach suited this requirement. Choice D (“Regardless of this format”) says the opposite, Choice C signals a contrast, and Choice B introduces an example.
 
 85.
 
@@ -4057,7 +4101,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text first presents Brazilian spinach as helpful: it can absorb “a large quantity of chromium.” The final clause then gives a limitation: its roots “may not reach far enough” and “could leave trace amounts of chromium.” “That said, the plant may not always be able to remove all of the pollutant” introduces this limitation with a word that signals a qualification, and the clause after the semicolon explains it.
+
+Choice A (“Moreover”) adds another benefit, but the following clause describes a drawback. Choice B (“On the contrary”) signals a reversal, and its claim that chromium “can be removed” does not lead into the clause about leftover chromium. Choice D (“For this reason”) presents useful applications as a result, but the following clause is a weakness, not a reason the plant is useful.
 
 86.
 
@@ -4072,7 +4118,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says the swirls at earlier parades came from tickers; the second adds the obvious qualification that tickers were long retired by 1994, so a different paper was used. “Of course” signals this expected but limiting point. Choice C (“As a result”) suggests the retirement was caused by the parades, Choice A introduces an example, and Choice D adds a point without signaling the qualification.
 
 87.
 
@@ -4087,7 +4133,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence links Edwards and the Delta blues: both were “born in Mississippi.” The completed sentence then says their histories are “deeply interwoven,” and the clause after the semicolon supports that by showing that the genre reflected the culture of the very region “where Edwards and his peers grew up.” “Indeed” signals that the sentence strengthens the connection made in the first sentence.
+
+Choice B (“In other words”) claims to restate the first sentence, but the first sentence says nothing about the genre being a fusion of traditions. Choice C shifts to Edwards’s later career, which the following clause, about the genre’s origins, does not discuss. Choice D gives Edwards’s exact birthplace, but the following clause is about the genre’s blend of musical influences, not where Edwards was born.
 
 88.
 
@@ -4102,7 +4150,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says engineers expect reinforced concrete to crack and design the steel “to accommodate this inevitability rather than thwart it entirely.” The next sentence strengthens that point: the steel gives its full support “only upon cracking,” and until then its role is “largely passive.” “Indeed” signals that the sentence confirms and goes further than the previous one.
+
+Choices B (“However”) and C (“Nevertheless”) signal a contrast, but the second sentence agrees with the first instead of opposing it. Choice D (“Thus”) would present the steel’s working only after cracking as a result of engineers’ expectations, but it is a property of the material that explains why cracking is accommodated, not a consequence of the engineers’ plan.
 
 89.
 
@@ -4117,7 +4167,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text lists the steps of fog formation in order (“First,” then the air cools, and “Finally”), and droplet formation is the step that comes next. “Next” signals this. Choice A (“Lastly”) is wrong because another step (“Finally”) follows, and Choices B and D signal an alternative or similarity.
 
 90.
 
@@ -4132,7 +4182,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says many cities display public art, and the seawall in Zadar is an instance of such art. “For instance” signals this example. The other choices signal contrast or the last item in a sequence.
 
 91.
 
@@ -4147,7 +4197,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says India has more English speakers (129 million) than any nation except the US, which might suggest English is widespread there. Yet the final clause says “only about 10% of Indians speak English.” Choice B concedes (“Granted”) that the large number comes from India’s population size, not from how widely English is spoken, and the colon introduces the 10% figure as the explanation.
+
+Choice A claims that English is not most speakers’ first language, but the 10% figure says nothing about first languages. Choice C (“Accordingly”) wrongly presents the 90% figure as a result of India having many English speakers, and the clause after the colon would simply repeat it. Choice D (“As a result”) makes a claim about careers that the 10% figure does not explain and that the text never discusses.
 
 92.
 
@@ -4162,7 +4214,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The system classifies instruments by how they produce sound, and the garmon produces sound through vibrating air, so it is classified as an aerophone. “Thus” signals this conclusion. The other choices signal an alternative, an added point or similarity.
 
 93.
 
@@ -4177,7 +4229,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence says endophytes “serve as a defense mechanism,” and the third explains exactly how: by “fighting off diseases and boosting the tree’s immune system.” “Specifically” signals this detail. The other choices signal a conclusion, an alternative or a contrast.
 
 94.
 
@@ -4192,7 +4244,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The second sentence says “a number” of ticker-tape parades were for the US space program, and the third backs this up with a precise figure: the Apollo 14 parade was one of 10 honoring astronauts. “Indeed” signals that the sentence confirms and sharpens the claim. Choice A (“Therefore”) wrongly presents this as a conclusion, Choice B signals contrast, and Choice C adds a separate point rather than supporting the same one.
 
 95.
 
@@ -4207,7 +4259,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says scholars regard the serial version as “less authoritative” than the book version. The next sentence then gives a reason to value the serial anyway: according to Allingham, serialized texts were the versions in which nineteenth-century readers first “saw itself and its world reflected.” “Still” (meaning “even so”) signals this point that holds despite the scholars’ view, and the claim about the novel’s historical context matches Allingham’s focus on how readers of the time responded.
+
+Choice A (“Accordingly”) says these same scholars emphasize the serial’s appeal, which does not follow from their view that it is less authoritative. Choice B (“Consequently”) repeats the preference for the book version and does not lead into Allingham’s point in favor of the serial. Choice D makes a claim about Bulwer-Lytton’s intentions, but the quotation is about readers, not the author.
 
 96.
 
@@ -4222,7 +4276,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says the code was “surprisingly detailed,” and the second backs this up with a striking fact: almost 300 rules on many subjects. “In fact” signals this emphasis. The other choices signal sequence, an alternative or contrast.
 
 97.
 
@@ -4237,7 +4291,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence gives an assumption (“One might assume”) that Arkona produces the same energy as land farms, and the second corrects it: Arkona’s turbines “produce more energy.” “Actually” signals the correction. The other choices signal an example, a result or a final step.
 
 98.
 
@@ -4252,7 +4306,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text contrasts 2011, when Mercer performed “more than thirty” sets, with 2010, when he performed “fewer than a dozen” times. “On the other hand” signals this contrast. The other choices signal frequency, addition or similarity.
 
 99.
 
@@ -4267,7 +4321,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text explains that historians classify thalassocracies (sea powers) as “distinct from” tellurocracies (land powers). The final clause then gives an empire that does not fit either category cleanly: the Ottoman Empire had “both land and sea supremacy.” “Of course, the distinction is not always so neat” concedes a limit of the classification, and the colon introduces the Ottoman Empire as the case that shows it.
+
+Choice A says tellurocracies have long overpowered their rivals, which the text never discusses and which the Ottoman example does not illustrate. Choice B (“In other words”) restates the classification, but the following clause is an exception to it, not a restatement. Choice C (“Likewise”) repeats the definition of thalassocracies and does not lead into an empire with both kinds of power.
 
 100.
 
@@ -4282,7 +4338,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says many mushroom species contain phenolic compounds such as ferulic acid and p-coumaric acid, and the second names particular mushrooms in which each was found. “For example” signals these instances. The other choices signal contrast or a result.
 
 101.
 
@@ -4297,7 +4353,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second clause restates what “regional authenticity” means: the cheeses are prized for local ingredients and methods typical of their regions. “That is” introduces this kind of clarification. “Rather” and “still” signal contrast, and “then” signals a later step, none of which fits.
 
 102.
 
@@ -4312,7 +4368,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes the steps of a PR election: votes are cast for parties and tabulated, and then seats are awarded in proportion to those votes. The seat awards follow from the vote count, so “accordingly” (meaning “in keeping with that”) fits. “In fact” would emphasize or correct the previous point, “second of all” would add another reason or argument, and “by contrast” signals a difference, which the text does not set up.
 
 103.
 
@@ -4327,7 +4383,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says historians treat thalassocracies (sea powers) as “distinct from” tellurocracies (land powers). The final sentence then gives the British Empire, which had “both land and sea supremacy,” so it fits neither category cleanly. “Of course, the distinction is not always so neat” sets up this exception, and the colon introduces the British Empire as the case that shows it.
+
+Choice A only restates the classification, but the British example does not illustrate it; it blurs it. Choice B repeats the definition of thalassocracies, but the British Empire was not only a sea power. Choice C makes a claim about tellurocracies overpowering rivals that the text never mentions, and the British example is not about that.
 
 104.
 
@@ -4342,7 +4400,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Zimbabwe requires voters to be at least 18, while Austria allows voting at 16, so the second sentence presents a difference. “By contrast” signals that difference; the other choices signal a result, an example or the first item in a list.
 
 105.
 
@@ -4357,7 +4415,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Saying the researchers “did not perform this analysis on all such ungulates” and saying they “focused exclusively on wild horses” express the same idea in two ways, the second more specifically. “In other words” signals this restatement. “However” and “regardless” signal contrast, and “for instance” would introduce one example among several, but the wild horses were the only animals studied.
 
 106.
 
@@ -4372,7 +4430,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The previous sentence concedes (“Granted”) that the home’s rooftop and painted designs “couldn’t exactly grow in a forest.” The next sentence says one still sees natural influences in the architect’s curves and flourishes, which goes against that concession. “Still” (meaning “even so”) signals this. “Furthermore,” “In other words” and “Similarly” all signal agreement or addition, not a turn against the previous point.
 
 107.
 
@@ -4537,7 +4595,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says the amphibians migrate “during the day,” and the next sentence describes what happens “with the sun in the sky.” “At that time” refers back to the daytime migration. “However” signals a contrast, “In other words” a restatement and “For example” an illustration, but the sentence explains why daytime travel is safe for these animals.
 
 118.
 
@@ -4552,7 +4610,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The second sentence gives a more precise detail about the enlistment: Daily joined the sailors of the USS Mohican. “Specifically” signals this added detail. The other choices signal time, a result or a different place, which do not fit.
 
 119.
 
@@ -4567,7 +4625,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because the plant absorbs and stores a large amount of cadmium, the cadmium in the soil decreases; this is a result. “Accordingly” signals that result. The other choices signal a specific detail, a contrast or an addition.
 
 120.
 
@@ -4582,7 +4640,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence gives steps in order: “first consider” one painting, then compare it to another. “Next” signals the second step. “Still,” “therefore” and “instead” signal contrast, result and replacement.
 
 121.
 
@@ -4597,7 +4655,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Gamma Velorum is bright even though it is very far away (840 light-years). Alkaid is less bright but still among the 50 brightest stars. The last sentence then admits a point that makes Alkaid’s ranking less impressive: it is bright largely because it is close, “only 100 light-years from Earth.” “Granted” signals this kind of concession.
+
+Choice A (“Similarly”) is wrong because Alkaid’s brightness comes from being near, which is unlike Gamma Velorum’s brightness despite great distance. Choice C (“Indeed”) would reinforce the previous point, but the last sentence qualifies Alkaid’s ranking instead. Choice D (“As a result”) is illogical: Alkaid’s closeness is not a result of its ranking.
 
 122.
 
@@ -4612,7 +4672,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence describes the method as simple (a cardboard cutout and string), and the second says this “apparently crude technique” was still quite accurate, off by less than a mile. “Still” (meaning “even so”) signals this unexpected result. “Similarly,” “Fittingly” and “In other words” would present the accuracy as a match or restatement of crudeness, which is illogical.
 
 123.
 
@@ -4627,7 +4687,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence gives steps in order: “first consider” one painting, then compare it to another. “Next” signals the second step. “Therefore,” “still” and “instead” signal result, contrast and replacement.
 
 124.
 
@@ -4642,7 +4702,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says Earth underwent “many significant” changes during the Anisian, and the second names specific ones: mountains forming in Asia and the first modern corals. “In particular” introduces these specific examples. “Likewise” and “In addition” would present them as separate from the changes already mentioned, and “By comparison” signals a contrast.
 
 125.
 
@@ -4657,7 +4717,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The previous sentence says practical concerns “counter the bags’ theoretical recyclability”: few people actually recycle them. The last sentence restates this conclusion more bluntly, calling the idea that the bags are recyclable “wishful thinking.” “In other words” signals this restatement. “In response” would need a reply to something, and “At the same time” and “However” signal contrast that is not there.
 
 126.
 
@@ -4672,7 +4732,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Kyudo was “not a medal sport”; instead, it was a demonstration sport. “Rather” introduces the correct description in place of the one just ruled out. The other choices signal a result, an addition or an example.
 
 127.
 
@@ -4687,7 +4747,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says many mushrooms contain phenolic compounds such as protocatechuic acid and biochanin, and the second gives specific cases of mushrooms where these were found. “For example” introduces these illustrations; the other choices signal contrast or a result.
 
 128.
 
@@ -4702,7 +4762,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because the plant absorbs and stores a large amount of copper, the copper in the soil decreases; this is a result. “Accordingly” signals that result. The other choices signal contrast, an addition or a specific detail.
 
 129.
 
@@ -4717,7 +4777,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tabios’s poem is an example of a poem about a painting, and Sharma’s poem also “takes a painting as its subject.” “Likewise” signals this similarity. “Conversely” and “nevertheless” signal contrast, and “hence” signals a result.
 
 130.
 
@@ -4732,7 +4792,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The poem seems “insulated from society,” but scholars argue Wordsworth’s retreat to nature was a response to England’s industrialization. Given that, the last sentence concludes that the poem “bears the imprint” of those changes. “As such” (meaning “for that reason”) signals this conclusion. “Nevertheless” signals contrast, “For example” an illustration and “Moreover” a new point, but the last sentence follows from the scholars’ argument.
 
 131.
 
@@ -4747,7 +4807,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second sentence gives the exact rankings (elephants third, crocodiles fifteenth) that show elephants ranked higher. “Specifically” introduces these precise details. The other choices signal a result, a contrast or a later time.
 
 132.
 
@@ -4762,7 +4822,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Because the plant absorbs and stores a large amount of iron, the iron in the soil decreases; this is a result. “Accordingly” signals that result. The other choices signal a specific detail, a contrast or an addition.
 
 133.
 
@@ -4777,7 +4837,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The previous sentence concedes (“Granted”) that the home’s archways and glasswork “couldn’t exactly grow in a forest.” The next sentence says one still sees natural influences in Raspall’s curves and flourishes, which goes against that concession. “Still” (meaning “even so”) signals this. “Furthermore,” “Similarly” and “In other words” all signal agreement or addition, not a turn against the previous point.
 
 134.
 
@@ -4792,7 +4852,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Panama requires voters to be at least 18, while the Isle of Man allows voting at 16, so the second sentence presents a difference. “By comparison” signals that comparison; the other choices signal the first item in a list, an example or a result.
 
 135.
 
@@ -4807,7 +4867,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. McKnight was a federalist who supported the Constitution, so it makes sense that his essays “disparaged the arguments of the anti-federalists,” who opposed it. “Fittingly” signals that the essays are appropriate given his views. “In other words” would restate, but the essays are a new fact; “by comparison” and “nevertheless” signal a difference or contrast that is not there.
 
 136.
 
@@ -4822,7 +4882,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Hayden’s poem is an example of a poem about a painting, and Ali’s poem also “takes a painting as its subject.” “Likewise” signals this similarity. “Nevertheless” and “conversely” signal contrast, and “hence” signals a result.
 
 137.
 
@@ -4837,7 +4897,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Stevens was an anti-federalist who opposed the Constitution, so it makes sense that his essays “disparaged the arguments of the federalists,” who supported it. “Fittingly” signals that the essays are appropriate given his views. “Nevertheless” and “by comparison” signal a contrast or difference that is not there, and “in other words” would restate, but the essays are a new fact.
 
 138.
 
@@ -4852,7 +4912,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes a process: the researchers collected sediment samples and analyzed them with OSL dating. The last sentence gives the final outcome of that process, an age of about 400,000 years. “Ultimately” signals this end result. “In addition,” “By comparison” and “Similarly” signal an added or compared point, not the outcome.
 
 139.
 
@@ -4867,7 +4927,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The previous sentence says Nauruan “is also spoken in New York City,” and the next sentence gives the precise detail: a group of speakers in the Murray Hill neighborhood. “Specifically” signals this more precise detail. The other choices signal contrast, addition or something happening at the same time.
 
 140.
 
@@ -4882,7 +4942,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Raw acorns taste “extremely bitter,” so they had to be processed before eating; the second sentence is a result of the first. “Therefore” signals that result. The other choices signal contrast, a later time or similarity.
 
 141.
 
@@ -4897,7 +4957,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cone geysers like Rocket Geyser have a “narrow geyser vent,” while fountain geysers erupt “from larger openings.” “In comparison” signals this difference between the two types. The other choices signal a result, a next step or disregard for the previous point.
 
 142.
 
@@ -4912,7 +4972,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text lists the steps of multitrack recording in order: first the drums, then the guitars, and “Last” the vocals. “Next” signals the second step. “Instead” and “In other words” do not show sequence, and “First” is wrong because the drums were the first step.
 
 143.
 
@@ -4927,7 +4987,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The previous sentence says one might assume Bowditch kept his views secret, and the next says his views “were quite well known,” which is the opposite. “On the contrary” signals this rejection of the assumption. The other choices signal a result, an example or an addition.
 
 144.
 
@@ -4942,7 +5002,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence notes that the NPG includes self-portraits by artists such as Strachey. The text after the colon explains that in most NPG portraits the subjects are different from the artists who painted them. So self-portraits, where artist and subject are the same, are unusual in the collection. “Of course, such portraits are anomalies in the context of the museum’s collection” states this, and the colon introduces the reason.
+
+Choice A says Strachey’s portrait is not the only self-portrait, but the text after the colon is about the museum’s other portraits, not other self-portraits. Choice C claims the museum favors self-portraits, which contradicts the statement that most portraits show subjects other than the artist. Choice D says the self-portraits reinforce the museum’s approach, but the colon introduces a description of how they differ from the rest of the collection.
 
 145.
 
@@ -4957,7 +5019,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text after the colon says owners “invest considerably” in decorating their trucks and see them as “personal artistic creations.” “Indeed, owners prize their vehicles as canvases for creative expression” builds on the first sentence and is explained by what follows. Choice A introduces practical functionality, which the text never discusses; B mentions months of planning that the text does not describe; C claims owners expect financial returns, but the text speaks of artistic value, not money.
 
 146.
 
@@ -4972,7 +5034,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The previous sentence says working in teams did not improve humans’ problem-solving. The next says the ants, working as a colony, solved a problem together that “no ant could have solved alone,” which is the opposite result. “Conversely” signals this contrast. “Consequently” signals a result, and “Additionally” and “Likewise” signal addition or similarity.
 
 147.
 
@@ -4987,7 +5049,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says Sirani used “several artistic techniques,” and the second singles out one of them, chiaroscuro. “In particular” signals this specific example. The other choices signal replacement, contrast or a result.
 
 148.
 
@@ -5002,7 +5064,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence describes the iguana “at dawn,” and the second describes what it does “as the day becomes hotter,” a later time. “Later” signals this sequence. “Previously” and “First” point to an earlier time, and “For example” signals an illustration.
 
 149.
 
@@ -5017,7 +5079,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says the amphibians “move safely during the day,” and the next sentence describes what happens “with the sun overhead.” “At that time” refers back to the daytime travel. “However” signals a contrast, “For example” an illustration and “In other words” a restatement, but the sentence explains why daytime travel is safe for these animals.
 
 150.
 
@@ -5032,7 +5094,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says Raman’s anthology includes “generous selections from each poet,” and the second shows this with specific poets whose multiple poems are included. “For example” introduces this illustration. The other choices signal addition, a next step or contrast.
 
 151.
 
@@ -5047,7 +5109,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence describes a preference for point-based judging, measured “numerically.” The next sentence describes Muay Thai, where the winner is determined “not by a point total of separate actions but by an overall evaluation.” This is the opposite approach, so “By contrast with that model” is the logical transition.
+
+Choice A is wrong because Muay Thai judging does not result from the numerical preference; it rejects it. Choice B is wrong because Muay Thai is not another example of point-based judging. Choice D is wrong because Muay Thai’s judging works differently from point-based judging, not for the same purpose.
 
 152.
 
@@ -5062,7 +5126,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says the sculpture is displayed at an outdoor park, and the second explains what it faces in that place: rain, snow, heat and humidity. “There” refers back to Millennium Park. “However” and “Nevertheless” signal contrast, and “In addition” signals an unrelated added point.
 
 153.
 
@@ -5077,7 +5141,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Mintaka is bright even though it is very far away (about 1,400 light-years). Merak is less bright but still among the 50 brightest stars. The last sentence then admits a point that makes Merak’s ranking less impressive: its brightness is “probably explained by its relative closeness,” only about 80 light-years. “Granted” signals this kind of concession.
+
+Choice A (“Indeed”) would reinforce the previous point, but the last sentence qualifies Merak’s ranking instead. Choice B (“Similarly”) is wrong because Merak’s brightness comes from being near, which is unlike Mintaka’s brightness despite great distance. Choice D (“As a result”) is illogical: Merak’s closeness is not a result of its ranking.
 
 154.
 
@@ -5092,7 +5158,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The previous sentence states the researchers’ goal (to find whether the wear patterns fit the cooking of oil-rich flatbreads), and the next describes what they did to reach it. “To that end” (meaning “for that purpose”) signals this. “Nevertheless” signals contrast, “In other words” a restatement and “In addition” an extra, unrelated point.
 
 155.
 
@@ -5107,7 +5173,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The previous sentence says the sculpture is built “at a pavilion for birdwatching in Taiwan,” and the next describes how it looks in that spot, as columns supporting the pavilion. “There” refers back to that place. “For instance” would introduce an example, but the sculpture has already been introduced; “However” signals contrast, and “Later” signals a time sequence the text does not describe.
 
 156.
 
@@ -5122,7 +5188,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence describes what the lizard does “Early in the morning,” and the next describes what it does afterward, “as the temperature rises,” so “Later” signals this time sequence. Choice A introduces an example, B starts a list, and D points to an earlier time.
 
 157.
 
@@ -5137,7 +5203,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence adds another of Guardipee’s achievements (becoming a park ranger) to the one already mentioned (founding a Boy Scout troop), so “In addition” fits. Choice A signals contrast, B signals a more precise detail, and D wrongly places an event from 1932 before one from 1916.
 
 158.
 
@@ -5152,7 +5218,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Avocado plants under drought produce “smaller leaves,” while sugarcane plants under drought get an “elongation of their leaves,” the opposite response, so “by contrast” fits. Choices A, B and D signal addition, a more precise detail and an example, none of which fits two opposite responses.
 
 159.
 
@@ -5167,7 +5233,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “There” refers back to Storm King Art Center, the “outdoor sculpture park” where the sculpture is displayed and therefore faces rain and snow. Choices A, B and D signal addition or contrast, which do not fit a sentence that simply describes conditions at that location.
 
 160.
 
@@ -5182,7 +5248,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers “wanted to determine” whether the use-wear patterns matched the baking of lipid-infused doughs, and the next sentence describes what they did to reach that goal: they baked such doughs in replica trays and compared the wear. “To that end” (meaning “for that purpose”) signals this goal-and-action link. Choice A signals contrast, B a separate added point, and D a restatement, but the sentence describes a method, not the same idea in other words.
 
 161.
 
@@ -5197,7 +5263,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence names a general finding, a “time-pressure effect” on molting, and the next sentence explains what that effect actually was: birds expecting an earlier departure molted faster and grew shorter feathers. “That is” signals this clarification. Choice B treats the observation as a separate point, C signals a concession, and D presents it as a result of the first sentence rather than a description of the same finding.
 
 162.
 
@@ -5212,7 +5278,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says two schools from the same period give “distinctly different answers,” and the next sentence reinforces that point by saying the period is one of “wide-ranging” discourse, not agreement. “Indeed” signals this emphasis. Choice A signals a similar new point, B signals contrast, and D signals an example, but the sentence is a broader conclusion, not an instance.
 
 ## Reading and Writing
 
@@ -5229,7 +5295,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Demonstration sports were meant to showcase sports “related to the host country,” and sumō (Japanese) was shown in Tokyo while pärkspel (Swedish) was shown in Stockholm. “Fittingly” signals that these choices were appropriate given that purpose. Choice B treats the sentence as unrelated added information, and C and D signal contrast where the sentence actually agrees with the purpose.
 
 2.
 
@@ -5244,7 +5310,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text moves up the pyramid level by level (base, second, third), and the sentence describes “the fourth, highest” level, so “Finally” signals the last step in the sequence. Choices B, C and D signal emphasis, an example or an extra point, not the end of a sequence.
 
 3.
 
@@ -5259,7 +5325,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says many puppeteers specialize in one type of puppetry, and Pudumjee (marionettes) and Yoshida (bunraku) are examples of this, so “for instance” fits. Choices A, B and D signal a restatement, a sequence or an alternative, not examples.
 
 4.
 
@@ -5274,7 +5340,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researchers found glaciers “at least 60 million years” old, so they concluded that glaciers existed long before the ice sheet formed 34 million years ago. “Thus” signals this conclusion. Choices B, C and D signal contrast, but the conclusion follows from the finding.
 
 5.
 
@@ -5289,7 +5355,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The system classifies instruments by how they make sound, and the alphorn makes sound through vibrating air, so it is classified as an aerophone. “Thus” signals this result. Choices A and D signal an added or similar point, and C signals an alternative, none of which fits a conclusion.
 
 6.
 
@@ -5304,7 +5370,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence describes the method (the model sorting articles into clusters), and the next sentence gives the final result of that process: the largest cluster was about the Panama Canal Treaty. “Ultimately” signals this end result. Choice A signals an example, B a qualification, and C a restatement, but the sentence reports a new finding, not the method again in other words.
 
 7.
 
@@ -5319,7 +5385,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the statues are “extremely heavy,” and the next sentence backs this up with a striking detail: each weighs over 5 tons. “In fact” signals this emphasis. Choices B, C and D signal an earlier time, a dismissal of the previous point or an alternative.
 
 8.
 
@@ -5334,7 +5400,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “At that time” refers back to the daytime, when the amphibians migrate, and the sentence explains what happens then: their warning colors deter predators that hunt by sight. Choice A signals a restatement and B an example, but the sentence explains why daytime migration is safe; D signals a contrast that is not there.
 
 9.
 
@@ -5349,7 +5415,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The rule is that a brighter star has a lower magnitude number, so the dimmer Alnilam has a higher number (1.69) than the brighter Castor (1.62). “Hence” signals that this example follows from the rule. Choices A and C signal contrast, but the example agrees with the rule, and B adds a separate point rather than showing the rule’s consequence.
 
 10.
 
@@ -5364,7 +5430,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says resins play “several important roles,” and the next sentence names one of them (sealing wounds), so “For example” fits. Choices B and C signal contrast, and D signals a time sequence.
 
 11.
 
@@ -5379,7 +5445,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Loske analyzes the palettes of 50 painters, and by analyzing them she “reveals clues” about their techniques. “In doing so” signals that the second sentence describes what her analysis accomplishes. Choice A signals the last item in a list, and B and C signal a comparison or contrast that the text does not make.
 
 12.
 
@@ -5394,7 +5460,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The adornments made the outfits heavy (adding up to fifty pounds), but the fabric itself was “light and flexible,” which is a contrasting fact. “On the other hand” signals this contrast. Choice A signals a restatement, C refers to a place, and D introduces an example, none of which fits.
 
 13.
 
@@ -5409,7 +5475,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Precisionists aimed for “machine-like perfection” with “geometric shapes,” so it makes sense that their works often show angular structures like skyscrapers and factories. “Accordingly” signals that this subject choice follows from their goals. Choice A signals a final outcome, and C and D signal contrast, but the sentence agrees with the earlier description.
 
 14.
 
@@ -5424,7 +5490,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text sets up “opposing effects” with “On one hand” (dust increases precipitation), and the next sentence gives the opposite effect (dust weakens the storm), so “On the other hand” completes the pair. Choices A, C and D signal an earlier time, a restatement or an example.
 
 15.
 
@@ -5439,7 +5505,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the two groups follow “distinct musical traditions,” describes the former’s norteño tradition, and then turns to the latter’s different banda tradition. “On the other hand” signals this contrast. Choice A signals a restatement, and B and C signal a result or a purpose, none of which fits two contrasting traditions.
 
 16.
 
@@ -5454,7 +5520,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Parents pass blue eyes to their children, and afterward those children could pass the trait to their own future children, so “Later” signals the time sequence. Choices B, C and D signal contrast, an example or an alternative.
 
 17.
 
@@ -5469,7 +5535,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence might suggest the WCA’s work is limited to giving awards, but the next sentence says its efforts “don’t stop there,” adding leadership and professional-development opportunities. “However” signals this shift against that limited impression. Choices A and D introduce an example or a more precise detail of the awards, and C presents the other programs as a result of the awards, which the text does not say.
 
 18.
 
@@ -5484,7 +5550,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first presents a benefit: rattlebush can absorb “a large quantity of cadmium.” The sentence after the blank then gives a limitation, saying the roots “may not reach far enough” and “could leave trace amounts” of cadmium. So the blank must signal a qualification and state that limitation, which is what Choice B does: “That said” introduces a reservation, and “may not always be able to remove all of the pollutant” matches the idea of trace amounts being left behind.
+
+Choice A (“Moreover”) adds another benefit, which clashes with the limitation that follows. Choice C (“On the contrary”) wrongly treats the plant’s ability to remove cadmium as the opposite of what came before, and it does not lead into the root problem. Choice D (“For this reason”) presents the plant’s usefulness as a result, but the following clause describes a weakness, not a reason it is useful.
 
 19.
 
@@ -5499,7 +5567,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. It seems the character on screen is screaming, but the scream “was not made by the actor,” which contradicts that impression, so “However” fits. Choices A, B and D signal similarity, an example or a result.
 
 20.
 
@@ -5514,7 +5582,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. GK13 had 5,179 trees, while GM14 had “only 12,” a sharp difference, so “In contrast” fits. Choices A, C and D signal similarity, a more precise detail or a cause.
 
 21.
 
@@ -5529,7 +5597,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text traces food moving up the pyramid: producers feed herbivores, and those herbivores then feed the next level. “In turn” signals this next step in a chain, where the animals that received food now provide it. Choice A signals contrast, B an example, and D an alternative, none of which fits a step-by-step chain.
 
 22.
 
@@ -5544,7 +5612,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “There” refers back to the L1 Lagrange point named in the previous sentence, and the sentence explains what happens at that position: the Sun’s and Earth’s gravity reach equilibrium. Choice A dismisses the previous point, C introduces an example, and D signals a concession, none of which fits a description of the location.
 
 23.
 
@@ -5559,7 +5627,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says contrafacta have often been tools for “promoting religious and political causes.” The next sentence describes a different use of the form: parodies like “Spam” show the role that “humor and satire” have played. Because the second sentence presents a different, “parallel” role rather than another example of the first one, “By contrast” is the logical transition.
+
+Choice B (“For example”) and Choice C (“Specifically”) would make “Spam” an instance of a song promoting a religious or political cause, which it is not; it is a parody. Choice D (“Fittingly”) suggests the parody is an appropriate consequence of the first sentence, but the text presents it as a different kind of use.
 
 24.
 
@@ -5574,7 +5644,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Here” refers back to the La Venta site in Tabasco, the place where the statue was left behind. Choices A and B signal a result or similarity, and D signals a restatement, none of which fits a sentence about what is found at that place.
 
 25.
 
@@ -5589,7 +5659,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. During performances, the actors showed “suppressed responses” when their names were called, while in nonacting contexts their responses were “normal,” the opposite situation. “Conversely” signals this contrast. Choice A signals a more precise detail, B a similarity, and C a result, but normal responses outside acting do not follow from or resemble the suppressed responses.
 
 26.
 
@@ -5604,7 +5674,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text concedes (“Granted”) that the building’s features “couldn’t exactly grow in a forest,” and the next sentence says that even so, natural influences can be seen in its curves and plant- and animal-inspired flourishes. “Still” (meaning “even so”) signals this point that holds despite the concession. Choices A and B add a similar point, and D restates, but the sentence pushes back against the concession.
 
 27.
 
@@ -5619,7 +5689,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Kármán line marks where an aircraft can no longer stay up “using the force of lift,” and the next sentence says that past this altitude an aircraft stays up “primarily by its velocity.” “Instead” signals that velocity replaces lift. Choice A dismisses the previous point, B introduces an example, and C signals a concession, none of which fits.
 
 28.
 
@@ -5634,7 +5704,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Tampa Bay plant uses reverse osmosis, but the next sentence says “this is not the only way” to desalinate water, which goes against the idea that reverse osmosis is the method. “However” signals this contrast. Choices A, C and D signal similarity, a result or a restatement.
 
 29.
 
@@ -5649,7 +5719,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text moves up the pyramid level by level, and the sentence describes “the fourth, highest” level, so “Lastly” signals the final step. Choices B, C and D signal emphasis, an extra point or an example.
 
 30.
 
@@ -5664,7 +5734,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence states a broad aim (analyzing the animals’ diet), and the next gives the precise aim (the ratio of three plant subtypes), so “Specifically” fits. Choices A, B and C signal an alternative, a contrast or a result.
 
 31.
 
@@ -5679,7 +5749,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The reintroduction kept failing, and the next sentence reports what the researchers found when they looked further into the cause: the nitrogen-adding bacteria had also gone extinct. “Upon closer investigation” signals this discovery. Choice A compares to another project, which the text does not mention, C signals that the discovery happened in spite of the failures when it actually explains them, and D treats the discovery as one of the reintroduction efforts.
 
 32.
 
@@ -5694,7 +5764,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence states a broad aim (analyzing the goats’ diet), and the next gives the precise aim (the ratio of three plant subtypes), so “Specifically” fits. Choices A, B and D signal a contrast, a result or an alternative.
 
 33.
 
@@ -5709,7 +5779,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence places the series in a broad period (“the first half of the twentieth century”), and the next gives the exact years, 1913 to 1915, so “To be exact” fits. Choices B, C and D signal a final step or a contrast.
 
 34.
 
@@ -5724,7 +5794,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because the Inca built roads connecting all parts of their empire, messengers could travel quickly to distant villages, so “As a result” fits this cause and effect. Choices B and C refer to times that make no sense here, and D adds an unrelated point.
 
 35.
 
@@ -5739,7 +5809,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence mentions “various specialized tools,” and barometers and anemometers are examples of these, so “For instance” fits. Choices B, C and D signal similarity, a sequence or a result.
 
 36.
 
@@ -5754,7 +5824,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence reinforces the previous one: Montaigne challenges his own ideas “No matter the essay topic,” and he questions his perspective “regardless of subject matter.” “Indeed” signals this emphasis. Choice A signals an example, B a time, and D a contrast.
 
 37.
 
@@ -5769,7 +5839,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence describes an exact replica of the Eiffel Tower, and the next adds another kind of tribute, towers that are not exact replicas but still “pay homage” to its design. “Moreover” signals this addition. Choices A, B and C signal contrast, a result or something that always happens.
 
 38.
 
@@ -5784,7 +5854,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “There” refers back to India, the country named in the first sentence, and the sentence gives a fact about mango production in that country. Choice A signals a result and C emphasis, but the mango total does not follow from or strengthen the point that one variety comes from India; D signals a more precise detail, but the total is about all mangoes, not the Cheruku rasamu variety.
 
 39.
 
@@ -5799,7 +5869,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Modernista architects “championed nature,” then admits an obvious point that seems to limit this: a building’s archways and glasswork “could not exactly grow in a forest.” “Of course” signals this concession, and “Still” then returns to the natural influences. Choices B and C would add a similar or further point, and D (“Thus”) presents the sentence as a result of the first, which it is not.
 
 40.
 
@@ -5814,7 +5884,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says the urban trend in Burkina Faso “was seen throughout” West Africa, and the next sentence confirms this with regional figures (44.5% rising to 47.7%). “Indeed” signals that the sentence supports and reinforces the previous claim. Choices A and D signal a contrast or correction, and B (“Later”) is wrong because both sets of figures cover the same years, 2015 to 2020.
 
 41.
 
@@ -5829,7 +5899,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Chaucer “didn’t write in Modern English” and then gives what he wrote in instead, Middle English; “rather” introduces this correction or alternative. The other choices signal a result, a similarity or a final step, none of which fits.
 
 42.
 
@@ -5844,7 +5914,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence states that each play is classified as a comedy, history or tragedy, and the next sentence gives examples of plays and their genres, so “for instance” fits. The other choices signal addition, similarity or contrast rather than an example.
 
 43.
 
@@ -5859,7 +5929,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence describes what scientists knew and assumed “In 1940”; the next sentence describes what scientists know now, that androstenone is also found in chokecherry plants. “Today” marks this shift to the present. Choices B, C and D signal an example, a restatement or a result, but the second sentence actually corrects the earlier assumption.
 
 44.
 
@@ -5874,7 +5944,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The metro was expanded “as recently as 2020,” yet it will likely need “further expansions.” “Still” (meaning “even so”) signals that this need exists despite the recent expansion. Choices B and D signal a contrast or replacement that does not fit, and C presents the sentence as an example of the first, which it is not.
 
 45.
 
@@ -5889,7 +5959,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Montaigne works “to question his own perspective,” and his motto “What do I know?” expresses exactly that attitude. “Fittingly” signals that the motto is appropriate given what came before. Choices A and B signal a contrast, and D (“Nowadays”) wrongly suggests a shift to the present day.
 
 46.
 
@@ -5904,7 +5974,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Chaucer “didn’t write in Modern English” and then gives what he wrote in instead, Middle English; “rather” introduces this correction or alternative. The other choices signal a final step, a result or a similarity, none of which fits.
 
 47.
 
@@ -5919,7 +5989,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The JWST is “optimized for infrared wavelengths,” and most light from distant galaxies “is infrared.” Because of these facts, the JWST can give sharper, more informative images, so the second clause is a result of the first, and “consequently” signals that. Choices B and C signal a concession or correction, and D (“in addition”) presents the clause as a separate point rather than a consequence.
 
 48.
 
@@ -5934,7 +6004,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Italian was the default language for opera scores for centuries, and as a result singers today meet “a wide range of Italian terms” in those scores. “Consequently” signals this cause-and-effect relationship. Choices B and D signal a contrast or concession, and C (“Lastly”) signals the final item in a sequence, which the text does not have.
 
 49.
 
@@ -5949,7 +6019,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text contrasts two eclipses: an annular one in 1926 that made the Sun look like a ring and a partial one in 1927 that made it look like a crescent. “On the other hand” signals this contrast. The other choices signal a result, events at the same time, or emphasis.
 
 50.
 
@@ -5964,7 +6034,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes a sequence of steps (soak, “Next” add and simmer), and removing the cloth is the last step, so “Finally” fits. The other choices signal contrast, a result or a correction rather than the last step.
 
 51.
 
@@ -5979,7 +6049,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The JWST is “primarily an infrared telescope,” and most light from distant galaxies “is infrared.” Because of this, it can provide much more information about these galaxies than the Hubble, so the second clause is a result of the first, and “consequently” signals that. Choices B and C signal a contrast, and A (“besides”) adds a separate point instead of a consequence.
 
 52.
 
@@ -5994,7 +6064,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the panda and the crocodile “both landed in the top twenty” of the charismatic-animal list. The next sentence says “no animal outranked the tiger,” meaning the tiger was ranked first. This sets the tiger’s top position against the merely top-twenty position of the other two animals, so the sentence offers a contrast, which “In contrast” signals.
+
+Choice A (“For instance”) is wrong because the tiger’s rank is not an example of the panda and crocodile being in the top twenty. Choice C (“Hence”) is wrong because the tiger’s first place is not a result of the other animals’ rankings. Choice D (“Alternatively”) is wrong because the sentence does not offer another option or possibility.
 
 53.
 
@@ -6009,7 +6081,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Taylor “wanted to make sure that stations like KBFT continued to thrive,” and founding Native Public Media is the action that followed from that goal. “Hence” signals this result. The other choices signal a correction, a contrast or a restatement.
 
 54.
 
@@ -6024,7 +6096,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says many adjectives share an origin with their nouns, and the next says some “do not,” as the “arboreal”/“tree” example shows. “Nevertheless” signals this contrast with the general pattern. Choice B presents a cause, C a more detailed restatement, and D a later event, none of which fits a contrasting point.
 
 55.
 
@@ -6039,7 +6111,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The archways reflect the Modernista love of organic forms, and the decorative features “also take cues from nature.” “Likewise” signals this similarity. The other choices signal contrast or restatement.
 
 56.
 
@@ -6054,7 +6126,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The machine works in steps: it “first” scraped the ice, then sprayed water, and “Lastly” smoothed the ice, so “Next” marks the middle step. The other choices signal an example, a similarity or a contrast.
 
 57.
 
@@ -6069,7 +6141,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. NASA successfully changed the orbit of a moonlet, but scientists “have yet to demonstrate” the same for primary objects like 2013 PY6. “Though” signals this contrast with the success just described. Choices A, C and D signal an example, a similarity or an additional point, but the sentence states a limitation.
 
 58.
 
@@ -6084,7 +6156,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the differences between the two editions are “extreme,” and the claim that some critics see them as “two different novels altogether” strengthens that point. “In fact” signals this emphasis. Choices A and C signal a contrast, and D (“in other words”) signals a restatement, but the clause goes further than the previous one rather than repeating it.
 
 59.
 
@@ -6099,7 +6171,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At lower elevations the snowpack was deepest in early March, while at higher elevations it was deepest in mid-March. “On the other hand” signals this contrast. The other choices signal a restatement, an example or a summary.
 
 60.
 
@@ -6114,7 +6186,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text gives one reason Hilo soil is a fitting state soil (it is abundant) and then a second reason (its role in agriculture). “Additionally” signals this added point. The other choices signal an alternative, a contrast or a time.
 
 61.
 
@@ -6129,7 +6201,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Gomez won a competition in 2014 and created his show in 2017, a later event, so “Later” fits. The other choices signal a replacement, an example or a restatement.
 
 62.
 
@@ -6144,7 +6216,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Montaigne works “to question his own perspective,” and his motto “What do I know?” expresses exactly that attitude. “Fittingly” signals that the motto is appropriate given what came before. Choices B and D signal a contrast, and C (“Nowadays”) wrongly suggests a shift to the present day.
 
 63.
 
@@ -6159,7 +6231,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text moves up the pyramid level by level, and apex predators at “the fourth, highest trophic level” come last, so “Lastly” fits. The other choices signal emphasis, an example or an extra point rather than the final step.
 
 64.
 
@@ -6174,7 +6246,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researchers found that negative adjectives change faster than other words. Since “illegal” is a negative adjective and “crisis” is a noun, the expectation that “illegal” would mutate faster follows from this finding, and “Thus” signals that conclusion. Choice B adds a separate point, C signals a simultaneous event, and D (“However”) wrongly signals a contrast.
 
 65.
 
@@ -6189,7 +6261,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Albert Popa painted on an “unconventional surface,” and his son David has also chosen “an unusual canvas.” “Likewise” signals this similarity. The other choices signal contrast, emphasis or a second step.
 
 66.
 
@@ -6204,7 +6276,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the F-5 is “far more aerodynamic” than the Wright Flyer, and the next sentence gives a precise detail: its lift-to-drag ratio is more than twice the Flyer’s. “Specifically” signals this more exact support. The other choices signal a conclusion or a contrast.
 
 67.
 
@@ -6219,7 +6291,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Modernista architects “championed nature,” then admits an obvious point that seems to limit this: a building’s archways and mosaics “couldn’t exactly grow in a forest.” “Of course” signals this concession, and “Still” then returns to the natural influences. Choice B (“Thus”) presents the sentence as a result of the first, and Choices C and D would add a further or similar point, which it is not.
 
 68.
 
@@ -6234,7 +6306,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Engineers warned against using multiple track widths, but officials did not agree on a single width anyway. “Nevertheless” signals that this happened despite the warning. Choices A and B signal a restatement or a similarity, and C (“For this reason”) wrongly makes the disagreement a result of the warning.
 
 69.
 
@@ -6249,7 +6321,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text lists the steps of a dig in order (grid, then digging and recording), and removing and analyzing the artifacts is the last step, so “Finally” fits. The other choices signal an example, a correction or an earlier time.
 
 70.
 
@@ -6264,7 +6336,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Scientists need “precise, unchanging standards of measurement,” and that need is why metrologists developed the SI. “For this reason” signals this cause-and-effect relationship. The other choices signal contrast, disregard of the first point, or an added point.
 
 71.
 
@@ -6279,7 +6351,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The plant absorbs and stores a large amount of chromium, and as a result the chromium in the soil decreases. “In turn” signals this consequence. The other choices signal an added point, a contrast or a more specific restatement.
 
 72.
 
@@ -6294,7 +6366,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says quick isolation “wasn’t the case with all elements,” and the next says for some of them “the isolation process took years,” as niobium shows. “Sometimes” signals that this happened in some cases, not all. Choices A and B signal an added point or a result, and C (“However”) signals a contrast, but the sentence continues the point already made rather than contrasting with it.
 
 73.
 
@@ -6309,7 +6381,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives one way to choose a band name (be original) and then a different option (name the band after a song). “Alternatively” signals this other option. The other choices signal a result, a restatement or an example.
 
 74.
 
@@ -6324,7 +6396,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Monument 61 was found at San Lorenzo, and the next sentence describes a find at a different site, La Venta. “Elsewhere” signals this change of place. The other choices signal a result, a more specific detail or an example.
 
 75.
 
@@ -6339,7 +6411,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Nazareth believed Elvis’s music is best understood “as an anthology,” and he named his course “Elvis as Anthology” to present that view. “To that end” signals an action taken in service of the idea just described. Choices A and D signal a summary or a restatement, and C (“In addition”) treats the course title as an unrelated extra fact.
 
 76.
 
@@ -6354,7 +6426,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first says the painting fuels the poem’s exploration of “temporality and identity,” and the next sentence adds another thing the poem does: it reflects on poetry and other art forms. “What’s more” signals this added point. Choice B signals a restatement, C a contrast, and D an example, but the sentence offers a new idea.
 
 77.
 
@@ -6369,7 +6441,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Scientists “long debated” the origins of chondrules, and for decades no theory had enough support; at the end of this long search, scientists found strong evidence for shock waves. “Finally” signals this eventual outcome. Choices A and C signal an example or a similarity, and D (“Therefore”) wrongly makes the discovery a result of the earlier theories failing.
 
 78.
 
@@ -6384,7 +6456,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Modernista architects “championed nature,” then admits a point that seems to limit this: a building’s archways and glasswork “couldn’t exactly grow in a forest.” “Granted” signals this concession, and “Still” then returns to the natural influences. Choice C (“Thus”) presents the sentence as a result, and Choices B and D would add a further or similar point, which it is not.
 
 79.
 
@@ -6399,7 +6471,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says many elements, like bromine, were isolated soon after discovery, and the next sentence admits a limit to this: it “wasn’t the case with all elements,” as europium shows. “Granted” signals this concession. Choice A wrongly presents the exception as a result, C signals a similarity, and D signals a restatement.
 
 80.
 
@@ -6414,7 +6486,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text lists three steps marked “First” and “Third,” so the middle step needs “Second.” The other choices signal an example, a result or a replacement.
 
 81.
 
@@ -6429,7 +6501,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Miyake discovered the carbon-14 spike, so it is appropriate that the event was named a “Miyake event” in her honor. “Fittingly” signals that the name suits what came before. Choices B and D signal a similarity or a restatement, and C (“However”) wrongly signals a contrast.
 
 82.
 
@@ -6444,7 +6516,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the project consists of turbines “off the Virginia coast,” and the next sentence gives the precise number of turbines and location (27 miles east of Virginia Beach). “To be exact” signals this more precise detail. The other choices signal a conclusion, a contrast or a result.
 
 83.
 
@@ -6459,7 +6531,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence claims the installation creates a “whimsical yet perplexing experience,” and the next sentence supports this by describing visitors who are “both dazzled and confused.” “Indeed” signals that the sentence confirms and emphasizes the claim. Choices B and D signal a second step or a replacement, and C (“Nevertheless”) wrongly signals a contrast.
 
 84.
 
@@ -6474,7 +6546,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Montaigne’s “expansive, curious mind” meant he “never limited himself to one subject,” so it is expected that this essay, too, ranges beyond its title into his “entire worldview.” “Predictably” signals that this outcome follows naturally from what was just said. Choice A (“Lastly”) marks the final item in a list, Choice B (“That said”) signals a contrast, and Choice D (“Additionally”) adds a separate point rather than an expected result.
 
 85.
 
@@ -6489,7 +6561,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Engineers “warned against using multiple track widths,” yet officials failed to agree on one width anyway. “Nevertheless” signals that the second event happened in spite of the first. Choice A (“For this reason”) wrongly makes the disagreement a result of the warning, Choice B (“In other words”) signals a restatement, and Choice C (“Similarly”) signals a likeness, not a contrast.
 
 86.
 
@@ -6504,7 +6576,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Yau’s allusions are “Typically” subtle, but in this poem he “explicitly identifies” the artwork that inspired it. “Though” signals this contrast between his usual practice and this case. Choices B (“fittingly”) and C (“similarly”) suggest the poem matches what came before, and Choice D (“for example”) would present the explicit reference as an example of subtlety, which it is not.
 
 87.
 
@@ -6519,7 +6591,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says Fluc can both oxidize D-luciferin to cause bioluminescence and act as an ACS enzyme. The next sentence restates this as “a bifunctional enzyme” and explains what that means for identifying light-emitting insects, so “That is” (introducing a clarification) fits. Choice A (“In fact”) and Choice B (“Moreover”) present the sentence as a new or stronger point rather than a restatement, and Choice D (“Nevertheless”) signals a contrast that is not there.
 
 88.
 
@@ -6534,7 +6606,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Moss and Marlow had a goal: giving their female-actor friends “good parts to play.” Creating a show “in which each of the six queens has a starring role” was the action they took to reach that goal, so “To that end” (meaning “for that purpose”) fits. Choices A (“In summary”) and B (“In other words”) signal a restatement, and Choice C (“For example”) signals an example, not an action taken toward a goal.
 
 89.
 
@@ -6549,7 +6621,11 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says the prime meridian was “originally determined using astronomically derived coordinates.” The next sentence admits a point that might seem to weaken that original placement (later calculations revealed “increasingly precise coordinates”) and then counters it with “yet the prime meridian remained unchanged” until the 1980s.
+
+“Granted” is the transition that concedes a point before a counterpoint, and it pairs naturally with “yet” in this sentence.
+
+Choice B (“Again and again”) suggests repeating an action from the first sentence, but the first sentence describes a single original determination. Choice C (“Specifically”) would introduce a detail about how the coordinates were originally derived, which this sentence does not give. Choice D (“To that end”) signals an action taken toward a goal, but the first sentence states no goal that the later calculations served.
 
 90.
 
@@ -6564,7 +6640,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the original ticker tape had “long since been retired” by the time of the 2019 parade, and the next sentence tells what was used at that time: “shredded standard paper.” “Then” (meaning “at that time”) places this detail in the 2019 parade. Choice A (“With this in mind”) suggests a deliberate decision based on the previous point, Choice B (“In addition”) adds a separate point instead of describing the replacement, and Choice D (“In other words”) signals a restatement.
 
 91.
 
@@ -6579,7 +6655,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text lists one anti-counterfeiting step (weaving threads and muscovite into the paper), and the next sentence adds another (stamping the notes with sage-leaf imprints), so “Moreover” signals addition. Choices B and C would treat the stamping as a detail or example of the paper weaving, and Choice D signals a contrast.
 
 92.
 
@@ -6594,7 +6670,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Duchamp intended Fountain to challenge ideas about art, and the next sentence confirms that it “did just that,” so “Indeed” (emphasizing and confirming the previous point) fits. Choice A signals a contrast, and Choices B and C present a separate or similar point rather than a confirmation.
 
 93.
 
@@ -6609,7 +6685,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text states a general rule (“sleek vehicles are more aerodynamic than bulkier ones”), and the Cessna 310’s “streamlined nose” is a specific case of that rule, so “for example” fits. Choices A and D signal a contrast, and Choice C adds a separate point rather than an example.
 
 94.
 
@@ -6624,7 +6700,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence mentions demand for “certain grains,” and the second names those grains, “maize and wheat,” and describes their effect. “In particular” signals that the sentence focuses on specific items within the general category. Choice A (“by comparison”) and Choice C (“alternatively”) signal a contrast or alternative, and Choice B (“second of all”) marks the next item in a list, but the sentence narrows the first point rather than adding a new one.
 
 95.
 
@@ -6639,7 +6715,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says it was “relatively rare” for railroad supporters to hide their antislavery views. The next sentence describes the more common case: they were vocal abolitionists like LeMoyne. “More often” signals this more usual situation. Choice A (“Fittingly”) and Choice B (“Granted”) do not signal what usually happened, and Choice D (“For example”) would need a specific case, not a general statement about most supporters.
 
 96.
 
@@ -6654,7 +6730,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says telling the two ravens apart “can confound even seasoned bird watchers,” and the next sentence supports and strengthens that claim by saying the birds can “appear virtually identical.” “Indeed” signals this emphasis. Choice A (“Instead”) signals a contrast, Choice B (“Moreover”) adds a separate point rather than reinforcing the same one, and Choice D (“Thus”) wrongly makes the similarity a result of the confusion, when it is actually the cause.
 
 97.
 
@@ -6669,7 +6745,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the 424 BCE eclipse was “annular,” and the next sentence explains what that means (the Moon didn’t cover the Sun completely), so “That is” (introducing a clarification) fits. Choices A, C and D signal a time relationship, an example, or a contrast instead.
 
 98.
 
@@ -6684,7 +6760,11 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says Dillard “struggles to reconcile” the contrasting sides of nature, beauty (the goldfish’s “delicate fins”) and harshness (goldfish eating their own eggs). The next sentence gives the conclusion she finally reaches: nature’s “mesmerizing intricacy and pitiless harshness” are “inextricably linked,” like “two branches of the same creek.”
+
+“Ultimately” signals this final outcome of the struggle described before it.
+
+Choice B (“To that end”) presents an action taken for a purpose, but reaching this view is not a step taken to achieve the struggle. Choice C (“Hence”) signals a direct result, but struggling to reconcile ideas does not by itself cause them to be linked. Choice D (“Moreover”) adds a separate point, but the sentence resolves the struggle rather than adding to it.
 
 99.
 
@@ -6699,7 +6779,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Greenidge-Sabral wanted to avoid harsh synthetic dyes, and because of that goal she began using “more environmentally friendly natural dye methods.” “With this in mind” signals an action taken in light of the previous point. Choice B (“To sum up”) signals a summary, Choice C (“Nevertheless”) signals a contrast, and Choice D (“In actuality”) signals a correction of a mistaken idea, none of which fits.
 
 100.
 
@@ -6714,7 +6794,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first concedes that the painting “doesn’t technically represent a fourth dimension,” and the next sentence offers a positive counterpoint: it still gives “a fascinating glimpse” of that other universe. “That said” signals this shift from a limitation to a qualifying point in the painting’s favor. Choice A (“For example”) signals an example, Choice C (“In other words”) a restatement, and Choice D (“Moreover”) an addition, but the sentence pushes back against the previous one.
 
 101.
 
@@ -6729,7 +6809,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Rogerson argued that the USGS had “omitted important considerations,” such as the earth’s curvature, and the logical consequence is that the USGS-determined center “was inaccurate.” “Hence” signals this result. Choice A (“Next”) signals a sequence, and Choices B (“That being said”) and D (“However”) signal a contrast that is not there.
 
 102.
 
@@ -6744,7 +6824,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says “a number” of ticker-tape parades honored aviation achievements, and the next sentence confirms and strengthens that claim with a specific figure: Corrigan’s parade was “just one of 16 honoring pilots.” “Indeed” signals this emphasis. Choice A (“In addition”) presents the sentence as a separate point, Choice B (“Therefore”) treats it as a result, and Choice D (“Nevertheless”) signals a contrast.
 
 103.
 
@@ -6759,7 +6839,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Guard cells help regulate carbon dioxide intake, and the next sentence adds a second function (regulating water loss), so “Additionally” fits. Choices A, C and D signal a conclusion, a contrast, or an earlier time, none of which fits.
 
 104.
 
@@ -6774,7 +6854,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Kho kho “was not a medal sport” at the 1936 Games; the next sentence says what it was instead, “a demonstration sport.” “Rather” signals this correction of the negative statement. Choices A, C and D signal an example, a result, or an addition.
 
 105.
 
@@ -6789,7 +6869,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says names of geological eras “uniformly describe” phases of Earth’s history, while names of periods “are of diverse origins.” “On the other hand” signals this contrast. Choice A (“in turn”) and Choice D (“therefore”) suggest a sequence or a result, and Choice B (“furthermore”) suggests the period names add to the same point instead of differing from it.
 
 106.
 
@@ -6804,7 +6884,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text names one advantage of publishing pseudonymously (shielding a writer from criticism), and the next sentence adds another (helping readers focus on the arguments), so “Moreover” signals addition. Choices B, C and D would present the sentence as a restatement, a detail, or an example of the first advantage, but it is a separate advantage.
 
 107.
 
@@ -6819,7 +6899,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says many countries have sought to gain an advantage in, or even control parts of, space. The next sentence identifies what finally limits those efforts: the Outer Space Treaty “curtails these ambitions.” “Ultimately” signals this final, decisive point. Choice A (“Consequently”) presents the treaty as a result of the ambitions, which the text does not claim, Choice B (“Specifically”) signals a more detailed version of the previous point, and Choice C (“Alternatively”) offers another option.
 
 108.
 
@@ -6834,7 +6914,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Many art historians “challenge the very notion of a distinct Baroque era,” claiming the so-called Baroque style was actually just an extension of Renaissance styling. “In reality” signals that this is, in their view, the truth behind the usual label. Choice B (“first of all”) begins a list, Choice C (“similarly”) signals a likeness, and Choice D (“nevertheless”) signals a contrast within their claim.
 
 109.
 
@@ -6849,7 +6929,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Several female wood ducks visited “dozens of nesting sites” and laid eggs for others to incubate, but Subject 7F64B visited only “a select few” sites and incubated “her eggs herself.” “Alternatively” signals this different behavior. Choices A (“for example”), B (“in particular”) and C (“similarly”) would present 7F64B as a case of the same behavior, which it is not.
 
 110.
 
@@ -6864,7 +6944,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Brown argued that ornaments “can serve a purpose,” and the next sentence gives one such purpose (communicating information about a city’s history and culture), so “For instance” fits. Choices A, B and D signal a contrast, a result, or a final item.
 
 111.
 
@@ -6879,7 +6959,11 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence sets up an expectation: a ring of debris orbiting outside the Roche limit “would likely accrete into a satellite.” The next sentence reports a finding that goes against that expectation: Morgado and colleagues found a ring around Quaoar at 2,500 miles, “well outside” the 1,100-mile Roche limit, that “has remained intact.”
+
+“Though” signals this contrast between what is expected and what was observed.
+
+Choice A (“likewise”) and Choice C (“fittingly”) suggest the finding matches the expectation, when it contradicts it. Choice B (“for example”) would present the Quaoar ring as an example of the rule, but a ring outside the limit that stays intact is an exception to it.
 
 112.
 
@@ -6894,7 +6978,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence gives steps in order: “first consider” Mignon’s painting, then compare it to Chardin’s, so “next” signals the following step. Choices A, C and D signal a contrast or a result rather than a sequence.
 
 113.
 
@@ -6909,7 +6993,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Hayden’s poem is an example of an ekphrastic poem about a painting, and Alexander’s poem does the same thing: it “takes a painting as its subject.” “Likewise” signals this similarity. Choices A and B signal a contrast, and Choice C signals a result.
 
 114.
 
@@ -6924,7 +7008,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The album received “much critical attention and praise,” so it makes sense that few were surprised when it won a Latin Grammy; “Therefore” signals this result. Choices A, C and D signal frequency, contrast, or concession instead.
 
 115.
 
@@ -6939,7 +7023,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Alexander’s poem is an example of an ekphrastic poem about a painting, and Eady’s poem does the same thing: it “takes a painting as its subject.” “Likewise” signals this similarity. Choices A and B signal a contrast, and Choice D signals a result.
 
 116.
 
@@ -6954,7 +7038,11 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Shaula is one of the brightest stars “Despite its great distance from Earth” (570 light-years). Alsephina also ranks among the 50 brightest, but the next sentence admits that its brightness is “likely due to the star’s relative proximity”: it is only 80 light-years away.
+
+“Granted” signals this concession: unlike Shaula, Alsephina has an advantage that helps explain its ranking.
+
+Choice A (“Indeed”) would emphasize and confirm the previous point, but the sentence qualifies Alsephina’s ranking rather than strengthening it. Choice B (“As a result”) reverses cause and effect, since the star’s ranking does not cause its nearness to Earth. Choice D (“Similarly”) is wrong because Shaula is bright in spite of distance, while Alsephina is bright partly because of closeness, so the two cases are not alike.
 
 117.
 
@@ -6969,7 +7057,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Hayden’s poem is an example of an ekphrastic poem about a painting, and Pimentel’s poem does the same thing: it “takes a painting as its subject.” “Likewise” signals this similarity. Choices A and D signal a contrast, and Choice C signals a result.
 
 118.
 
@@ -6984,7 +7072,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researchers found “notable variation in the percentage of native trees” across Amsterdam, and the next sentence gives a specific instance: 54% native trees in GE05 but only 12% in GE04. “Exemplifying this variation” introduces this example. Choice A says the figures were “previously stated,” but they were not; Choice C contradicts the finding the numbers actually support; and Choice D treats the numbers as a result of a conclusion, when they are evidence for it.
 
 119.
 
@@ -6999,7 +7087,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The schooling fish example shows an information cascade that “benefits the collective,” while the sandpiper example shows the spread of misinformation “with unfavorable results.” “Conversely” signals this contrast between a helpful and a harmful case. Choice A (“In other words”) signals a restatement, Choice C (“Indeed”) signals emphasis of the same point, and Choice D (“Consequently”) signals a result, but the second example opposes the first.
 
 120.
 
@@ -7014,7 +7102,11 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The blank must lead into the phrase “resulting in his dance pieces . . . being received not merely as experimental spectacles but as groundbreaking artworks.” The text has already said that decentralized space was a radical, experimental approach. To explain why his work was seen as more than experiment, the missing clause must add something about the quality of the work.
+
+Choice A does this: “Moreover” adds a new point, and his skill and artistry in applying his principles logically result in the pieces being received as artworks.
+
+Choice B describes Cunningham’s talent as a dancer, which does not explain how his dance pieces were received, and “Specifically” wrongly presents it as a detail of the previous sentence. Choice C’s founding of a dance company would not by itself cause his pieces to be seen as groundbreaking artworks, so “Accordingly” does not lead to the result. Choice D’s reputation as an “unpredictable iconoclast” would support the view of his work as experimental spectacle, and “In contrast” signals an opposition that is not there.
 
 121.
 
@@ -7029,7 +7121,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says demonstration sports showcased sports “related to the host country,” so it is appropriate that korfball (popular in the Netherlands) was shown in Amsterdam and kyudo (Japanese) in Tokyo. “Fittingly” signals this match. Choice A (“Additionally”) adds a separate point, and Choices B (“By contrast”) and D (“Nevertheless”) signal a contrast that is not there.
 
 122.
 
@@ -7044,7 +7136,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text gives Cuba as a former colony where Spain’s legacy “can still be seen, and heard,” then describes a different case in which a former colony’s tie “is so tenuous that Spanish is seldom spoken there,” with Sardinia as “an example.” “Sometimes” makes this a statement about some former colonies, not all of them, which fits both the Cuba case and the single example that follows. Choice B (“On the other hand”) would make the sentence a general claim about former colonies that conflicts with Cuba, Choice C (“At the same time”) signals something happening alongside the previous point, and Choice D (“In addition”) treats the opposite situation as an added point.
 
 123.
 
@@ -7059,7 +7151,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researchers wondered whether the spiders spread because of “aggressive behavior,” but they found the opposite: the spiders are “gentle giants.” “Instead” signals that the finding replaced the expected explanation. Choice B (“Therefore”) signals a result, Choice C (“For example”) an example, and Choice D (“In other words”) a restatement.
 
 124.
 
@@ -7074,7 +7166,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Eloi are “fictional creatures,” and because of that they were natural candidates for a book of “fantastical entities from legend and literature.” “As such” (meaning “being that kind of thing”) signals this logical consequence. Choice A (“In reality”) and Choice B (“Granted”) signal a correction or a concession, and Choice C (“For example”) signals an example, none of which fits.
 
 125.
 
@@ -7089,7 +7181,11 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says thalassocracies (sea powers) are “generally considered distinct” from tellurocracies (land powers). The next sentence describes the British Empire, which extended its hegemony “across both land and sea,” so it does not fit neatly into either category.
+
+“Blurring this line” signals that the British Empire is a case that challenges the separation between the two types.
+
+Choice A (“Underscoring this difference”), Choice B (“Exemplifying this distinction”) and Choice C (“Supporting this claim”) all present the British Empire as reinforcing the distinction, but an empire that was powerful on both land and sea weakens it.
 
 126.
 
@@ -7104,7 +7200,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Publishing together under the single name Michael Field was the means by which Bradley and Cooper expressed their “joint creative vision,” so “In this way” (meaning “by this method”) fits. Choice B (“For instance”) signals an example, Choice C (“Later”) a later time, and Choice D (“On the other hand”) a contrast, none of which fits.
 
 127.
 
@@ -7119,7 +7215,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence claims the pseudonym “accomplished far more than simply concealing his authorship,” and the next sentence emphasizes and develops that claim by explaining it was “a complex rhetorical strategy.” “Indeed” signals this reinforcement. Choices A (“Conversely”) and C (“However”) signal a contrast, and Choice B (“In addition”) presents a separate point rather than an elaboration of the same one.
 
 128.
 
@@ -7134,7 +7230,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Most of Italy’s exports were manufactured goods, and the next sentence names the top exports, all manufactured goods (medicines, garments, cars, vehicle parts). “Within this category” signals this narrowing. Choices B, C and D signal a contrast, a broader view, or a future time.
 
 129.
 
@@ -7149,7 +7245,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes a problem that developed over time: the single district “began to struggle” as Iowa’s population grew. The last sentence gives the eventual outcome, the court being split into two districts, so “Ultimately” (meaning “in the end”) fits. Choice A signals a contrast, Choice B adds a separate point, and Choice D introduces an example, but the split is the final result of the struggle.
 
 130.
 
@@ -7164,7 +7260,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first gives a case where the Spanish Empire’s legacy is still heard (Uruguay). The next sentence describes a different, less common situation: a former colony where Spanish is “seldom spoken,” such as Belgium. “Sometimes” signals that this happens in some cases. Choice A would restate the Uruguay point, Choice B would add a similar point, and Choice C would present Belgium’s weak tie as caused by Uruguay’s strong one, which makes no sense.
 
 131.
 
@@ -7179,7 +7275,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In the desiccated state, “metabolic activity falls to extremely low levels.” When rehydrated, the opposite happens: tardigrades “resume active cellular respiration and locomotion.” “conversely” signals this reversal. Choice A presents a result, Choice B a contrast with an expectation (“even so”), and Choice C an emphasis of the previous point, none of which fits the opposite condition being described.
 
 132.
 
@@ -7194,7 +7290,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because biology has “no single agreed-upon concept” of a species, many “competing species concepts” are used. The second clause is a consequence of the first, so “as a result” fits. Choice B would make the competing concepts an example, Choice C would add an unrelated point, and Choice D would signal a contrast, but the clauses describe cause and effect.
 
 133.
 
@@ -7209,7 +7305,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Iceland’s shallow geothermal resource makes geothermal energy practical there, while in regions without active tectonic boundaries drilling is “often economically prohibitive.” “In contrast” signals this opposite situation. Choices B, C and D signal an example, a result and an addition, which do not fit two contrasting cases.
 
 134.
 
@@ -7224,7 +7320,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence makes a general claim (engineers copy biological adaptations), and the second gives a specific case: the Shinkansen nose cone modeled on the kingfisher’s beak. “Specifically” introduces this detailed instance. Choices B, C and D signal a correction, a simultaneous event and a comparison, which do not fit.
 
 135.
 
@@ -7239,7 +7335,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Early neurobiologists thought the adult nervous system was “incapable of generating new functional neurons,” but later researchers “demonstrated active adult neurogenesis.” “However” signals this contradiction. Choices A, C and D signal a result, an addition and a restatement, but the new finding opposes the old theory.
 
 136.
 
@@ -7254,7 +7350,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence states a limit: single-junction cells are capped at about 33% efficiency. The second sentence describes what engineers do because of that limit: they build multi-junction cells “to bypass this thermodynamic constraint.” “Thus” signals this cause-and-effect relationship. Choice A would introduce a detail of the limit, and Choices B and D signal contrast, but the engineers’ work is a response to the limit.
 
 137.
 
@@ -7269,7 +7365,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Reintroduction “faced repeated failures,” and after these failures scientists began investigating whether missing soil bacteria could explain them. “Eventually” signals that this investigation came later, after a period of failed attempts. Choice A signals a similar point, Choice C a contrast, and Choice D (“Regardless”) suggests the scientists ignored the failures, when the failures are what led to the investigation.
 
 138.
 
@@ -7284,7 +7380,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In winter the jet stream “often shifts south,” and in summer it makes “a northward shift.” “Conversely” signals this opposite pattern. Choices A, B and D signal emphasis, contrast with an expectation and an example, which do not fit two opposite seasonal shifts.
 
 139.
 
@@ -7299,7 +7395,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text lists the stages in order (“First,” “Next,” “Then”), and the losing of the tail is the last stage, when the tadpole “becomes an adult frog.” “Finally” marks this last step. The other choices signal a first point, an alternative and an example.
 
 140.
 
@@ -7314,7 +7410,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence makes a general claim: some famous novels once had very different titles. The second sentence gives one case, Ford’s novel first called The Saddest Story and later published as The Good Soldier. “To cite one example” introduces this case. Choice B wrongly presents it as an exception, Choice C refers to “differences” the text has not discussed, and Choice D treats Ford’s novel as separate from the novels already mentioned, when it is one of them.
 
 141.
 
@@ -7329,7 +7425,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says White House pets were once “a diverse menagerie,” including unusual ones like silkworms. The second part says that recently “nearly every White House pet has been a cat or dog.” This is a contrast between unusual past pets and ordinary recent ones, and Choice C signals it: “That said” introduces a contrasting point, and “more conventional choices” matches cats and dogs.
+
+Choice A shifts to how many presidents kept pets, which does not lead into the point about cats and dogs. Choice B introduces pet ownership and public image, which the text never discusses. Choice D comments on Adams’s legacy, which does not connect to recent presidents’ pets.
 
 142.
 
@@ -7344,7 +7442,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Simpson classifies microstates partly by a quantitative standard (population under one million). Theys instead proposes that a country’s status be “self-defined rather than relying on externally imposed or quantitative standards,” which goes against Simpson’s method. “Countering this method of categorization” signals that opposition. Choice A treats Theys’s approach as another example, Choice C says it supports Simpson’s criterion, and Choice D says it questions Montenegro’s population data, which the text never mentions.
 
 143.
 
@@ -7359,7 +7457,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says Chaucer “helped establish Middle English as a major literary language.” The second sentence gives strong evidence that supports and builds on that claim: his manuscripts contain the first uses of over 2,000 English words. “In fact” signals this emphasis. Choices A and D signal contrast, and Choice B (“Besides”) adds a separate point instead of supporting the first one.
 
 144.
 
@@ -7374,7 +7472,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence gives an existing explanation: the barnacles’ small shifts were “attributed to the barnacles’ passive displacement by water currents.” The second sentence reports a finding that conflicts with it: the barnacles moved toward their hosts’ heads, “against the prevailing water flow,” which is “consistent with self-initiated locomotion.” Movement against the current cannot be explained by the current pushing them, so the finding weakens the earlier explanation. “Undermining this explanation” signals exactly that.
+
+Choice A is wrong because the finding does not confirm the passive-displacement idea; it challenges it. Choice C is wrong because the team reached a different conclusion, not a similar one. Choice D is wrong because the finding does not contradict the phenomenon itself (the barnacles do shift position); it contradicts the explanation of that phenomenon.
 
 145.
 
@@ -7389,7 +7489,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence describes the process: collecting sediment samples and analyzing them with OSL dating. The second sentence gives the outcome of that process, the artifacts’ age of 39,000 to 41,000 years. “Ultimately” signals this final result. Choices A, B and D signal an added point, a similarity and a comparison, but the age is the result of the analysis.
 
 146.
 
@@ -7404,7 +7504,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says that in 1863 visitors “openly scoffed at” the rejected paintings. The second sentence says the same canvases were “soon recognized as harbingers of an artistic revolution,” with their features “no longer derided but lauded.” The relationship is a contrast between the early mockery and the later praise, and “Despite their initial dismissive reception” states this contrast directly.
+
+Choice A is wrong because the paintings “departed so startlingly from tradition”; they were not in keeping with traditional works. Choice C is wrong because the later recognition came after the 1863 debut, not before it. Choice D is wrong because the text does not say the recognition was a response to the Paris Salon rejection; it presents the praise as a reversal of the scorn.
 
 147.
 
@@ -7419,7 +7521,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says viewers could “enjoy the beautiful totality” of the eclipse, and the last sentence says they had “just one minute, fifty-five seconds” to watch it. The missing sentence should introduce this limitation, and “The phenomenon was brief, though” does so, with “though” marking the contrast with the enjoyment. Choice A leads to other sights the text never describes, Choice C says nothing about the short duration, and Choice D claims such events are common, which the text does not discuss.
 
 148.
 
@@ -7434,7 +7536,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence describes the footprints on the Ponte dei Pugni, and the second sentence explains what happened at that bridge: fighting competitions, with the footprints marking where combatants stood. “Here” (meaning “at this place”) links the competitions to the bridge. Choice A signals a contrast, Choice B something happening at the same time elsewhere, and Choice C a result, but the competitions explain the footprints rather than result from them.
 
 149.
 
@@ -7449,7 +7551,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The process “includes multiple steps,” and the sentence after the blank begins with “Second,” so the blank must introduce the first step. “First” does this. Choice B (“Next”) implies an earlier step, and Choices C and D signal emphasis and contrast.
 
 150.
 
@@ -7464,7 +7566,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The city expanded its transit system “as recently as 2021,” which might suggest no more work is needed soon. Even so, the system “will likely need to undergo further expansions.” “Nevertheless” signals this contrast with what the recent expansion might suggest. Choice B sets up an opposing case, Choice C an example, and Choice D a replacement, none of which fits.
 
 151.
 
@@ -7479,7 +7581,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Athens used direct democracy, in which citizens voted “personally,” while modern countries “usually elect representatives.” “By contrast” signals this difference. Choices B, C and D signal an example, an addition and a similarity.
 
 152.
 
@@ -7494,7 +7596,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence describes a sequence: votes are cast for parties and “then tabulated,” and after that each party is awarded seats based on its votes. “in turn” signals this next step that follows from the previous one. Choice A signals a contrast, Choice B (“second of all”) adds a second argument rather than a step in a process, and Choice C signals emphasis, not sequence.
 
 153.
 
@@ -7509,7 +7611,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence identifies a limitation: understanding has been limited by “researchers’ inability to accurately measure the tiny, rapid movements of the shrimp.” The second sentence describes how scientists worked around it: they used computer simulations to re-create the claw’s motion and track the water around the bubble. “In light of this limitation” signals that the simulations are a response to the measurement problem.
+
+Choice B is wrong because the text mentions no flawed hypothesis. Choice C is wrong because the problem is a lack of measurement, not a mistaken belief (misconception). Choice D is wrong because the text never says researchers made an error; their difficulty was measuring, not going wrong.
 
 154.
 
@@ -7524,7 +7628,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence describes the book’s prose, and the second adds another feature of the book: its “high-quality images.” “Additionally” signals this added point. Choices A, B and C signal a specific detail, a contrast and a result, which do not fit.
 
 155.
 
@@ -7539,7 +7643,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says the mechanism “modeled celestial movements,” and the second gives the details of how: it showed the positions of the Sun, Moon and five planets. “Specifically” introduces these details. Choices A, B and C signal a contrast, a later event and a similarity.
 
 156.
 
@@ -7554,7 +7658,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence presents Putnam’s argument that social capital eroded as civic organizations, such as “sports clubs,” lost popularity. The sentence after the blank gives bowling data: more people bowled, but far fewer bowled in a league. This is an example of the shift Putnam describes (people still bowl, but alone rather than in groups), and Choice A correctly says the book’s title, Bowling Alone, “alludes to an example of this social shift.”
+
+Choice B is wrong because the bowling data are not presented as critics’ evidence against the book. Choice C is wrong because the data do not point to other forms of group participation. Choice D is wrong because the bowling statistics do not describe broader social implications; they illustrate the decline itself.
 
 157.
 
@@ -7569,7 +7675,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence claims the pseudonym “accomplished far more than simply concealing his authorship.” The second sentence emphasizes and develops that claim by explaining what more it did: it was “a complex rhetorical strategy.” “Indeed” signals this reinforcement. Choice B adds a new point instead of developing the same one, and Choices C and D signal contrast, though the two sentences agree.
 
 158.
 
@@ -7584,7 +7690,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence states the rule: “the brighter a star, the lower its magnitude number.” The second sentence applies it: Dubhe is dimmer than Adhara, so Dubhe has the higher magnitude number. “Hence” (meaning “for this reason”) signals that this follows from the rule. Choices A and C signal contrast, and Choice D adds a new point, but the Dubhe and Adhara comparison follows from the rule.
 
 159.
 
@@ -7599,7 +7705,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the railroad system was “famously uncoordinated,” with trains unable to move between lines of different gauges without “time-consuming conversions.” Because of this confusion, historians call it the “mixed gauge muddle,” so “Hence” (meaning “for this reason”) fits. Choice A would make the name an example, Choice C signals a correction, and Choice D a similarity, but the name is a result of the problems described.
 
 160.
 
@@ -7614,7 +7720,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text contrasts two kinds of volcanoes: Ischia is a complex volcano, while Mount Vsevidof is a stratovolcano. “in contrast” signals this difference. Choices A, C and D signal dismissal, emphasis and a conclusion, which do not fit a comparison of different types.
 
 161.
 
@@ -7629,7 +7735,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence names a location, the L1 Lagrange point, and the second explains what happens at that location: gravity and orbital motion let spacecraft stay in the same position relative to Earth. “There” refers back to that point. Choices B, C and D signal an example, a concession and a dismissal.
 
 162.
 
@@ -7644,7 +7750,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first clause says many birds have “tetrachromatic vision,” and the next clause explains what that means: they have a fourth type of cone cell. “that is” introduces this explanation of the term. Choice A would make the explanation an example, Choice B a similarity, and Choice C a contrast, but the clause defines tetrachromatic vision.
 
 163.
 
@@ -7659,7 +7765,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Air masses over land are “dry” with large temperature swings, while those over oceans “contain lots of moisture” and have “more stable temperatures.” “In contrast” signals this difference. Choices B, C and D signal a result, a sequence and an example.
 
 164.
 
@@ -7674,7 +7780,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says the cucumber has “a defensive mechanism,” and the second names it exactly: proteins that are toxic to the insects. “Specifically” introduces this detail. Choices B, C and D signal a contrast, a contradiction and an earlier time.
 
 165.
 
@@ -7689,7 +7795,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence describes the “mathematical scoring systems” common in combat sports, which reflect a preference for “quantifiable competitions.” The next sentence describes Muay Thai’s traditional scoring, in which the winner is decided “not by a numerical tally of discrete actions but by an overall assessment” of the fight. The two approaches are opposites, so “In marked contrast to this approach” fits.
+
+Choice B is wrong because Muay Thai’s system does not result from the Western preference for quantifiable competitions; it rejects numerical tallies. Choice C is wrong because the two systems are built with different, not similar, intents. Choice D is wrong because Muay Thai’s system is not another example of mathematical scoring; it is the opposite.
 
 ## Reading and Writing
 
@@ -7706,7 +7814,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Mauna Loa’s profile makes it “look a bit like a shield,” and for that reason it makes sense to classify it as a shield volcano. “Therefore” signals this conclusion. Choices A and D signal contrast, and Choice B an example.
 
 2.
 
@@ -7721,7 +7829,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text gives the capacity of one wind farm (588 MW) and then that of another (1,218 MW) so the two can be compared. “By comparison” signals this. Choices B, C and D signal an example, a result and a restatement.
 
 3.
 
@@ -7736,7 +7844,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first two sentences point out that Mintaka is easily visible even though it is “about 1,400 light-years from Earth,” and that Merak is also easily visible. The last sentence admits a qualification: Merak’s visibility is “partly explained by its relative closeness to Earth” (about 80 light-years). In other words, Merak is visible partly because it is close, unlike Mintaka, which is visible despite great distance. “Granted” (meaning “admittedly”) signals this concession.
+
+Choice A (“Indeed”) would introduce a point that reinforces the previous one, but Merak’s closeness qualifies the comparison rather than strengthening it. Choice B (“Similarly”) is wrong because Merak’s closeness is unlike Mintaka’s great distance. Choice D (“As a result”) is wrong because Merak’s closeness is not a result of its being visible; if anything, it is a cause.
 
 4.
 
@@ -7751,7 +7861,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says entanglement “appears to contradict classical physics.” It then says Adlam proposes retrocausality, an idea “also seemingly at odds with classical ideas,” as a way to explain entanglement “without violating classical physics.” Using an idea that seems to clash with classical physics to save classical physics is a seeming contradiction, so “Paradoxically” fits.
+
+Choice B (“By extension”) is wrong because Adlam’s argument does not extend the claim that entanglement contradicts classical physics; it offers a way around that contradiction. Choice C (“Essentially”) would signal a restatement of the first sentence, which the second sentence is not. Choice D (“Predictably”) is wrong because nothing in the text makes Adlam’s surprising proposal expected.
 
 5.
 
@@ -7766,7 +7878,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Measurements showed the tower “was rotating in a concerning way,” and because of this, officials closed the area around it. “As a result” signals this cause and effect. Choices A, B and D signal a comparison, a similarity and an example.
 
 6.
 
@@ -7781,7 +7893,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text lists the steps of the process in order (“First,” “Next”), and slipping paper in and out of the liquid is the last step. “Finally” marks it. Choices A, B and C signal contrast, a result and a correction.
 
 7.
 
@@ -7796,7 +7908,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence describes the Madison as rows of dancers performing steps “in unison.” The next sentence first concedes a point a reader might raise, that “many other dances are also defined by order, repetition, and synchronicity,” and then turns with “but” to what makes the Madison different: its “extreme uniformity.” “Of course” signals this concession of an obvious point before the main claim.
+
+Choice B (“However”) is wrong because the conceded point does not contrast with the first sentence; it agrees that such features are common. Choice C (“Specifically”) is wrong because the sentence is about other dances, not a closer detail of the Madison. Choice D (“Moreover”) would simply add a point, missing the concede-then-contrast structure created by “but.”
 
 8.
 
@@ -7811,7 +7925,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says what metals do not do: share “fixed electron pairs between particular atoms.” The second sentence says what they do instead: they are held together by attraction to “delocalized valence electrons.” “Rather” signals this replacement of the rejected idea. Choices A, C and D signal an example, a result and a similarity.
 
 9.
 
@@ -7826,7 +7940,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Rogerson’s 2015 calculation was “more accurate” than the 1920 one. The next sentence gives an obvious, understandable reason for that gap: the earlier calculation used “only cardboard and string.” “Of course” signals that this point is expected and acknowledges a fair excuse for the older, less accurate result.
+
+Choice B (“Ultimately”) signals a final outcome, but the sentence describes how the earlier calculation was made, not what finally happened. Choice C (“Likewise”) signals a similarity, but the crude equipment is not similar to anything described before. Choice D (“To that end”) signals a step taken to reach a goal, but using cardboard and string was not done in order to make Rogerson’s calculation more accurate.
 
 10.
 
@@ -7841,7 +7957,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Scientists assumed progesterone existed “only in animals,” and the sentence says researchers would later find it in corn, a discovery that came “decades later.” “Eventually” signals this later development. The other choices signal a restatement, an example or an earlier time, none of which fits.
 
 11.
 
@@ -7856,7 +7972,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the names of the eras “describe phases in Earth’s evolutionary history,” while the names of periods “are of diverse origins,” such as a Celtic tribe and a region in Russia. “On the other hand” signals this contrast between the two kinds of names. Choices A (“in turn”) and D (“therefore”) signal a result, and Choice B (“furthermore”) signals an addition, but the second sentence contrasts with the first instead.
 
 12.
 
@@ -7871,7 +7987,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tendurek is a shield volcano with a “low profile,” while Opala features a caldera, a large hollow: a different type, which supports the claim that “not all volcanoes are the same.” “In contrast” signals this difference. The other choices signal a dismissal, a conclusion or an emphasis, not a contrast.
 
 13.
 
@@ -7886,7 +8002,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text compares the two meteorites and says the Estherville meteorite is “much smaller.” The next sentence adds a fact that qualifies this comparison: Estherville is a stony-iron meteorite, and a size difference between meteorites “of different compositions isn’t unexpected.” “Admittedly” signals this concession, a point that makes the size difference less surprising.
+
+Choice A (“In other words”) signals a restatement, but the composition of the meteorite is new information, not a rewording of its size. Choice C (“As a result”) signals that the composition is caused by the size difference, which reverses the logic. Choice D (“In conclusion”) signals a summary of the whole text, but the sentence adds a new qualifying point instead.
 
 14.
 
@@ -7901,7 +8019,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Montaigne “works to question his own perspective throughout his essays.” A personal motto of “What do I know?” suits that habit of questioning, so “Fittingly” is the logical transition. Choices A (“Still”) and D (“Conversely”) signal a contrast, and Choice C (“Nowadays”) signals the present time, but the motto agrees with the earlier point and is about Montaigne’s own life.
 
 15.
 
@@ -7916,7 +8034,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Chaucer “didn’t write in Modern English” and then gives what he wrote in instead: Middle English. “Rather” introduces this correction or alternative. The other choices signal a last step, a result or a similarity, none of which fits.
 
 16.
 
@@ -7931,7 +8049,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says many elements were isolated “shortly after” their discovery, “but this wasn’t the case with all elements.” The next sentence describes what happened with some of those other elements: the isolation process “took years,” as radon’s case (discovered 1899, isolated 1908) shows. “Sometimes” signals that this happened in some cases but not all, which matches the point that this “wasn’t the case with all elements.”
+
+Choice A (“However”) signals a contrast, but the contrast was already made by “but this wasn’t the case”; the new sentence explains that exception instead of contrasting with it. Choice B (“Moreover”) signals an additional, separate point, but the sentence describes the same exception. Choice D (“Thus”) signals a result, but the long isolation process is not caused by anything in the previous sentence.
 
 17.
 
@@ -7946,7 +8066,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says the creeping water primrose “can thrive” in chromium-polluted soil. The next sentence adds a further, separate point about the plant: it also absorbs chromium and reduces its concentration in the soil. “What’s more” signals this addition. Choices A and B signal a contrast, and Choice C (“Consequently”) signals a result, but the second sentence adds to the first rather than opposing it or following from it.
 
 18.
 
@@ -7961,7 +8081,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers found that negative adjectives “evolve most rapidly,” and, at the same time, that negative nouns “evolve most slowly.” “Meanwhile” presents this second, contrasting finding alongside the first. Choice A (“hence”) signals a result, Choice B (“subsequently”) signals a later time, and Choice D (“similarly”) signals a likeness, but the two findings are opposite and are not caused by one another.
 
 19.
 
@@ -7976,7 +8096,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence describes one feature that set Marshallese stick charts apart: they showed changing ocean dynamics. The next sentence adds another distinctive feature: they were “memorized prior to a voyage rather than consulted at sea.” “Moreover” signals this added point. Choices A and D signal a contrast, and Choice C (“Subsequently”) signals a later event, but the second sentence simply adds information.
 
 20.
 
@@ -7991,7 +8111,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence lists Napoleon’s many achievements, such as conquering nearly all of Europe. The next sentence says that “among legal scholars” he is best known for one particular achievement, the Napoleonic Code. “However” signals this contrast between his many accomplishments and the one these scholars focus on. Choice A presents the Code as just one more example, Choice C signals a similarity, and Choice D signals a result, none of which fits.
 
 21.
 
@@ -8006,7 +8126,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says thalassocracies (sea powers) are “generally considered distinct” from tellurocracies (land powers). The British Empire, however, “extended its hegemony across both land and sea,” so it does not fit neatly into either category. “Blurring this line” correctly signals that this example weakens the clear division between the two types.
+
+Choice A (“Exemplifying this distinction”) and Choice B (“Underscoring this difference”) present the British Empire as an example that strengthens the distinction, but an empire of both land and sea does the opposite. Choice C (“Supporting this claim”) also treats the example as support for the claim that the two are distinct, which it is not.
 
 22.
 
@@ -8021,7 +8143,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says many scholars support the co-op model “while acknowledging its challenges,” which is a balanced, nuanced view. The rest of the sentence describes people who lack that balance: those who call the model “inherently unviable” ignore its successes, and those who champion it may understate its challenges. “That said, some experts overlook such nuance” contrasts these one-sided experts with the balanced scholars and introduces the two examples that follow.
+
+Choice B introduces a debate about how to overcome the challenges, but the rest of the sentence is about people ignoring either the successes or the challenges, not about solutions. Choice C mentions “complex solutions,” which the following text never discusses. Choice D contradicts the text, which says the scholars “testify to the economic sustainability” of the model.
 
 23.
 
@@ -8036,7 +8160,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Scientists assumed androsterone existed “only in animals,” and the sentence says researchers would later find it in Swiss cheese plants, a discovery that came “decades later.” “Eventually” signals this later development. The other choices signal an example, a restatement or an earlier time, none of which fits.
 
 24.
 
@@ -8051,7 +8175,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Chaucer “didn’t write in Modern English” and then gives what he wrote in instead: Middle English. “Rather” introduces this correction or alternative. The other choices signal a result, a similarity or a last step, none of which fits.
 
 25.
 
@@ -8066,7 +8190,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text notes that the cheetah and the blue whale ranked highly, landing “in the top twenty.” The next sentence adds a qualification: however well those animals did, “no animal outranked the tiger.” “Still” (meaning “even so”) signals this contrast. Choice A (“In other words”) signals a restatement, Choice B (“As a result”) a cause and effect, and Choice D (“For example”) an example, but the tiger’s rank is none of these.
 
 26.
 
@@ -8081,7 +8205,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says generally that Tucker worked at the JPL, and the next sentence gives the specific job: systems engineer on the Perseverance rover team. “Specifically” signals this more detailed information. The other choices signal a contrast, a last step or a concession, none of which fits.
 
 27.
 
@@ -8096,7 +8220,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Tang admits his ambitions “weren’t very lofty” when he made the site. Despite that modest start, the site “has become an essential resource.” “Nevertheless” signals this contrast with what one might expect. Choice B (“Therefore”) signals a result, Choice C (“Furthermore”) an addition, and Choice D (“Next”) a sequence, but the site’s success is unexpected given its modest beginnings.
 
 28.
 
@@ -8111,7 +8235,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says these volcanoes look “a bit like a shield lying flat on the ground,” and the next sentence says volcanologists call them “shield volcanoes.” The name suits their appearance, so “Fittingly” is the logical transition. Choice A (“Still”) signals a contrast, Choice B (“Besides”) an unrelated addition, and Choice C (“Second”) the next item in a list, none of which fits.
 
 29.
 
@@ -8126,7 +8250,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the Curiosity rover “was unable to preserve samples for future analysis.” Because of that limitation, the Perseverance team “sought to implement a mechanism that could do exactly that.” “Thus” signals this cause-and-effect relationship. Choice A (“Previously”) signals an earlier time, Choice B (“Specifically”) more detail about the same point, and Choice C (“Likewise”) a similarity, none of which fits.
 
 30.
 
@@ -8141,7 +8265,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the two groups “adhere to distinct musical traditions.” Los Palominos works in the tejano tradition, while Banda Los Recoditos follows the banda tradition, which has different roots in time and place. “However” signals this contrast. Choices A and B signal a result or a purpose, and Choice D signals a restatement, but the second group’s tradition contrasts with the first group’s.
 
 31.
 
@@ -8156,7 +8280,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The previous sentence ends with the water reaching the mouth of the Susitna River, and the next sentence describes what happens “at the Susitna’s mouth.” “There” refers back to that location. The other choices signal an example, a dismissal or a replacement, none of which fits.
 
 32.
 
@@ -8171,7 +8295,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says it was “relatively rare” for supporters of the underground railroad to be secretive about their views. The next sentence describes what was usual instead: “they were vocal abolitionists like Bruce.” “More often” signals that this was the more common case, which matches “relatively rare” for the opposite.
+
+Choice A (“Fittingly”) signals that something suits what came before, but the sentence is describing how common something was. Choice B (“Granted”) signals a concession, but nothing is being conceded; the sentence continues the same point. Choice C (“For example”) would need an example of a secretive supporter, but the sentence gives a general statement about the majority instead.
 
 33.
 
@@ -8186,7 +8312,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers found that negative adjectives “evolve most rapidly,” and, at the same time, that negative nouns “evolve most slowly.” “Meanwhile” presents this second, contrasting finding alongside the first. Choice A (“hence”) signals a result, Choice B (“subsequently”) signals a later time, and Choice D (“similarly”) signals a likeness, but the two findings are opposite and are not caused by one another.
 
 34.
 
@@ -8201,7 +8327,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says generally that Latimer “improved upon” Edison’s light bulb design, and the next sentence explains exactly how: by placing cardboard around the carbon filament. “Specifically” signals this more detailed explanation. The other choices signal a later time, a dismissal or a contrast, none of which fits.
 
 35.
 
@@ -8216,7 +8342,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says many elements were isolated “shortly after” their discovery, “but this wasn’t the case with all elements.” The next sentence describes what happened with some of those other elements: the isolation process “took years,” as uranium’s case (discovered 1789, isolated 1841) shows. “Sometimes” signals that this happened in some cases but not all, which matches the point that this “wasn’t the case with all elements.”
+
+Choice A (“However”) signals a contrast, but the contrast was already made by “but this wasn’t the case”; the new sentence explains that exception instead of contrasting with it. Choice B (“Moreover”) signals an additional, separate point, but the sentence describes the same exception. Choice D (“Thus”) signals a result, but the long isolation process is not caused by anything in the previous sentence.
 
 36.
 
@@ -8231,7 +8359,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says that, given the ideas circulating at the time, natural selection was “an obvious next step.” The next sentence draws a conclusion from that: if the theory was the obvious next step, it “may not have been a coincidence” that two scientists reached it independently. “Then” (meaning “in that case” or “therefore”) signals this conclusion.
+
+Choice A (“however”) signals a contrast, but the conclusion agrees with the first sentence. Choice C (“moreover”) signals a separate added point, but the sentence follows logically from the first rather than simply adding to it. Choice D (“for example”) signals an example, but Darwin and Wallace reaching the same idea is presented as a conclusion drawn from the first sentence, not an illustration of it.
 
 37.
 
@@ -8246,7 +8376,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence gives one way a band might choose a name (making it “unique and original”), and the next sentence gives a different option: naming itself after a song by a favorite band. “Alternatively” signals this second option. Choice A (“For instance”) and Choice B (“In other words”) present the second sentence as an example or restatement of the first, and Choice C (“Thus”) presents it as a result, but it is a different approach.
 
 38.
 
@@ -8261,7 +8391,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence describes Stevie Wonder’s “near peerless talent and longevity.” The next sentence gives a fitting consequence: in 1989 he earned a spot in the Rock & Roll Hall of Fame. “Accordingly” signals that this honor follows from his achievements. Choice B (“Besides”) signals an unrelated addition, Choice C (“In other words”) a restatement, and Choice D (“However”) a contrast, none of which fits.
 
 39.
 
@@ -8276,7 +8406,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text moves through the pyramid level by level, from the base to the third level, and the sentence describes the fourth, “highest trophic level.” “Lastly” signals this final item in the sequence. The other choices signal an emphasis, an example or an unrelated addition, none of which fits.
 
 40.
 
@@ -8291,7 +8421,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says many elements were isolated “shortly after” their discovery, “but this wasn’t the case with all elements.” The next sentence describes what happened with some of those other elements: the isolation process “took years,” as magnesium’s case (discovered 1755, isolated 1808) shows. “Sometimes” signals that this happened in some cases but not all, which matches the point that this “wasn’t the case with all elements.”
+
+Choice A (“Thus”) signals a result, but the long isolation process is not caused by anything in the previous sentence. Choice C (“Moreover”) signals an additional, separate point, but the sentence describes the same exception. Choice D (“However”) signals a contrast, but the contrast was already made by “but this wasn’t the case”; the new sentence explains that exception instead of contrasting with it.
 
 41.
 
@@ -8306,7 +8438,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence gives one way a band might choose a name (making it “unique and original”), and the next sentence gives a different option: naming itself after a song by a favorite band. “Alternatively” signals this second option. Choice B (“For instance”) and Choice C (“In other words”) present the second sentence as an example or restatement of the first, and Choice D (“Thus”) presents it as a result, but it is a different approach.
 
 42.
 
@@ -8321,7 +8453,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first says what does not happen in metals (they “do not maintain bonds by sharing and exchanging electrons”), and the next sentence says what holds them together instead. “Rather” introduces this alternative. The other choices signal an example, a result or a similarity, none of which fits.
 
 43.
 
@@ -8336,7 +8468,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The plant absorbs copper and stores it in its roots and shoots, and as a result, “copper concentrations in the soil decrease.” “Accordingly” signals this cause-and-effect relationship. The other choices signal an addition, a contrast or more detail, none of which fits.
 
 44.
 
@@ -8351,7 +8483,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first part of the sentence says historians “have deduced the likely authorship” of many pseudonymous essays, as with “Publius.” The second part says some other pen names “remain as elusive” as they were in the eighteenth century, meaning their authors are still unknown. “Though” signals this contrast between solved and unsolved cases.
+
+Choice A (“indeed”) signals emphasis or support, but the second part contrasts with the first instead of reinforcing it. Choice C (“likewise”) signals a similarity, but unknown authors are the opposite of deduced ones. Choice D (“for example”) would present these pen names as examples of solved cases, but they are exceptions.
 
 45.
 
@@ -8366,7 +8500,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The leopard opens its mouth, and through that action it “allows the scent to reach sensory receptors” on the roof of its mouth. “By doing so” links the action to what it accomplishes. The other choices signal a contrast or a present-day change, none of which fits.
 
 46.
 
@@ -8381,7 +8515,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Through his service in the 2nd Louisiana Infantry, Francis “earned a place in US history” as one of the war’s few Chinese-born American soldiers. “In doing so” links that service to what it achieved. The other choices signal an example, a dismissal or a habit, none of which fits.
 
 47.
 
@@ -8396,7 +8530,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence describes the process the researchers used: collecting sediment samples and analyzing them with OSL dating. The next sentence gives the final result of that process: the tools were “between 50,000 and 137,000 years old.” “Ultimately” signals this outcome. Choices A and D signal a comparison, and Choice C (“In addition”) signals a separate added point, but the sentence gives the result of the process just described.
 
 48.
 
@@ -8411,7 +8545,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text claims that “not all cascades are beneficial.” The next sentence supports that claim with evidence: a study in which warblers followed flock-mates to a habitat that “lacked adequate vegetative cover,” a harmful cascade. “Indeed” signals that this sentence confirms and illustrates the claim just made.
+
+Choice A (“Instead”) signals a replacement, but the study does not replace anything mentioned before. Choice B (“In response”) signals a reaction, but citing the study is not a response to the earlier statement. Choice D (“In addition”) signals a further point of the same kind, but the warbler study supports the claim about harmful cascades rather than adding to the humpback whale example, which was a beneficial cascade.
 
 49.
 
@@ -8426,7 +8562,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says some small modernist periodicals, such as The Dial, “have been explored in depth by scholars.” Voices, by contrast, remains one “about which relatively little is known.” “Though” signals this contrast. Choices A (“likewise”) and B (“moreover”) signal similarity or addition, and Choice D (“for instance”) would present Voices as an example of a well-studied magazine, which it is not.
 
 50.
 
@@ -8441,7 +8577,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says Diker is known for his work as a puppeteer, and the next sentence names the particular type he specializes in: shadow puppetry. “In particular” signals this more specific detail. The other choices signal a contrast, a result of an action or the second item in a list, none of which fits.
 
 51.
 
@@ -8456,7 +8592,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text claims that “not all cascades are beneficial.” The next sentence supports that claim with evidence: a study in which sandpipers “abandoned safe nesting grounds unnecessarily” because of false alarms, a harmful cascade. “Indeed” signals that this sentence confirms and illustrates the claim just made.
+
+Choice A (“In addition”) signals a further point of the same kind, but the sandpiper study supports the claim about harmful cascades rather than adding to the humpback whale example, which was a beneficial cascade. Choice C (“Instead”) signals a replacement, but the study does not replace anything mentioned before. Choice D (“In response”) signals a reaction, but citing the study is not a response to the earlier statement.
 
 52.
 
@@ -8471,7 +8609,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says some small modernist periodicals, such as Others, “have been explored in depth by scholars.” The Evergreen, by contrast, remains one “about which relatively little is known.” “Though” signals this contrast. Choice A (“for instance”) would present The Evergreen as an example of a well-studied magazine, which it is not, and Choices B (“likewise”) and D (“moreover”) signal similarity or addition.
 
 53.
 
@@ -8486,7 +8624,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The previous sentence says a group of Inuktun speakers was found in Manhattan, and the next sentence describes these speakers “in the borough’s Upper West Side neighborhood.” “There” refers back to that place. The other choices signal a similarity, a result or an example, none of which fits.
 
 54.
 
@@ -8501,7 +8639,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says the pseudonym did “far more than simply concealing his authorship,” and the next sentence strengthens that claim by explaining what more it did: it was “a complex rhetorical strategy.” “Indeed” signals this kind of emphasis and elaboration. “Conversely” and “However” signal a contrast, which is wrong because the second sentence agrees with the first, and “In addition” wrongly presents it as a separate new point.
 
 55.
 
@@ -8516,7 +8654,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says Huber is a puppeteer, and the next narrows this down to the specific kind of puppetry he does, so “In particular” fits. The other choices signal a method (“By doing so”), a list step (“Second”) or a contrast (“By contrast”), none of which fits.
 
 56.
 
@@ -8531,7 +8669,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says the pseudonym did “far more than simply concealing his authorship,” and the next sentence strengthens that claim by explaining what more it did: it was “a complex rhetorical strategy.” “Indeed” signals this kind of emphasis and elaboration. “Conversely” and “However” signal a contrast, which is wrong because the second sentence agrees with the first, and “In addition” wrongly presents it as a separate new point.
 
 57.
 
@@ -8546,7 +8684,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes a process step by step: the researchers collected sediment samples, the samples were analyzed with OSL dating, and the blank introduces the final outcome of that process, the carvings’ age. “Ultimately” signals this end result. “By comparison” and “Similarly” signal a comparison, and “In addition” signals an extra point, not the outcome of the analysis.
 
 58.
 
@@ -8561,7 +8699,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence before the blank makes a claim: “not all cascades are beneficial.” The sentence after the blank supports that claim with a specific case, redshanks that “depleted their critical energy reserves” by fleeing false alarms, which is a harmful cascade. “Indeed” signals that the new sentence confirms and strengthens the claim just made.
+
+Choice A (“In response”) wrongly suggests the study was a reaction to the previous statement. Choice C (“Instead”) signals a replacement or alternative, but the redshank example does not replace anything; it supports the point. Choice D (“In addition”) would present the redshank study as just one more item, but it is the evidence for the claim that some cascades are not beneficial, not an extra point added after it.
 
 59.
 
@@ -8576,7 +8716,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says some small modernist periodicals, such as Poetry, “have been explored in depth by scholars.” The Mask is the opposite case: little is known about it. “Though” signals this contrast. “For instance” would make The Mask an example of a well-studied magazine, and “moreover” and “likewise” signal addition or similarity rather than contrast.
 
 60.
 
@@ -8591,7 +8731,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says twentieth-century scholars “largely overlooked” Hemans and focused on more prominent poets. The next sentence describes Singer’s 2014 analysis, which “helps illuminate Hemans’s significant contributions.” Singer’s work therefore responds to and corrects the neglect described earlier, and “Addressing this oversight” signals exactly that.
+
+Choice A (“In accordance with these scholars”) is wrong because Singer does the opposite of what those scholars did; she studies Hemans instead of overlooking her. Choice B (“Illustrating this trend”) would make Singer’s analysis an example of the trend of ignoring Hemans, which it is not. Choice C (“In addition to this research”) treats Singer’s work as adding to the earlier research, but the earlier scholars’ research focused on other poets, and Singer’s work goes against that focus.
 
 61.
 
@@ -8606,7 +8748,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says era names “uniformly” describe phases of Earth’s history, while the next says period names “are of diverse origins.” These two facts contrast, so “on the other hand” fits. “Therefore” and “in turn” signal a result, and “furthermore” signals an added similar point, none of which fits a contrast.
 
 62.
 
@@ -8621,7 +8763,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text moves up the pyramid level by level (base, second, third), and the blank introduces the fourth, “highest” level, the last item in the sequence. “Finally” signals this last step. The other choices signal an example, emphasis or an extra point, not the end of a sequence.
 
 63.
 
@@ -8636,7 +8778,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says many puppeteers specialize in one type of puppetry, and the next sentence gives Kiritake and Mutlu as cases of this. “For instance” signals an example. “Next” signals a sequence, “in other words” a restatement and “instead” an alternative.
 
 64.
 
@@ -8651,7 +8793,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says most Olympic Games included demonstration sports, and the glíma demonstration at the 1912 Olympics is one case of this, so “For example” fits. The other choices signal something happening at the same time, in the future or in contrast.
 
 65.
 
@@ -8666,7 +8808,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says places that left the Spanish Empire “still bear the legacy” of it in their language, as Spanish-speaking Cuba does. The Netherlands is the opposite case: it also left the empire, but Spanish “is rarely spoken” there. “The reverse is true of the Netherlands” signals this opposite situation.
+
+Choice A refers to “This contrast,” but no contrast has been described before the blank for “this” to point back to. Choice B wrongly presents the Netherlands as another example of a place where Spanish remains in the language. Choice D says the “results” (the Spanish legacy) can be heard in the Netherlands, which contradicts the statement that Spanish is rarely spoken there.
 
 66.
 
@@ -8681,7 +8825,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text lists the steps of a method in order: “First,” they suspended the cutout, then they adjusted the suspension point, and “Ultimately” the center was found. “Then” signals the next step. The other choices signal a restatement, an alternative or a first step.
 
 67.
 
@@ -8696,7 +8840,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Mornington line used “broad tracks,” while the Rockhampton line used “narrow gauge tracks,” so the two sentences contrast, and “By contrast” fits. “Similarly” signals likeness, “In sum” a summary and “For instance” an example.
 
 68.
 
@@ -8711,7 +8855,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says most Olympic Games included demonstration sports, and the hurling demonstration at the 1904 Olympics is one case of this, so “For example” fits. The other choices signal something happening at the same time, a contrast or a future event.
 
 69.
 
@@ -8726,7 +8870,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says places that left the Spanish Empire “still bear the legacy” of it in their language, as Spanish-speaking Costa Rica does. Luxembourg is the opposite case: it also left the empire, but Spanish “is rarely spoken” there. “The reverse is true of Luxembourg” signals this opposite situation.
+
+Choice A refers to “This contrast,” but no contrast has been described before the blank for “this” to point back to. Choice B wrongly presents Luxembourg as another example of a place where Spanish remains in the language. Choice D says the “results” (the Spanish legacy) can be heard in Luxembourg, which contradicts the statement that Spanish is rarely spoken there.
 
 70.
 
@@ -8741,7 +8887,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says Erdrich’s anthology “includes generous selections from each poet,” and the next sentence gives a specific case: multiple poems from okpik and Foerster. “For example” signals this illustration. “However” signals a contrast, “Next” a sequence, and “In addition” a new point rather than an example of the one just made.
 
 71.
 
@@ -8756,7 +8902,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says the Code was “surprisingly detailed,” and the next sentence backs this up with a striking fact: almost 300 rules. “In fact” signals this emphasis. “Next” signals a sequence, and “However” and “Otherwise” signal a contrast or alternative.
 
 72.
 
@@ -8771,7 +8917,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The system classifies instruments by how they make sound, and the nyatiti makes sound through its strings. It follows from these two facts that the nyatiti is a chordophone, so “Thus” (signaling a conclusion) fits. “Similarly” and “Furthermore” signal a comparison or added point, and “Instead” an alternative.
 
 73.
 
@@ -8786,7 +8932,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence names a location, the Earth-Moon L2 Lagrange point, and the next sentence describes what happens at that location. “There” refers back to that place. The other choices signal a concession, a dismissal of the previous point or an example.
 
 74.
 
@@ -8801,7 +8947,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The system classifies instruments by how they make sound, and the balalaika makes sound through its strings. It follows from these two facts that the balalaika is a chordophone, so “Thus” (signaling a conclusion) fits. “Instead” signals an alternative, and “Furthermore” and “Similarly” signal an added point or a comparison.
 
 75.
 
@@ -8816,7 +8962,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains that historians classify sea-based powers (thalassocracies) as “distinct from” land-based powers (tellurocracies). The sentence after the blank then gives a case that does not fit either category cleanly: the British Empire had “both land and sea supremacy.” “Of course, the distinction is not always so neat” acknowledges this exception to the neat classification.
+
+Choice A claims tellurocracies have long overpowered their rivals, which the text never discusses, and the British Empire is not an example of it. Choice B merely restates the definition of a thalassocracy and does not lead into an empire with both kinds of power. Choice D restates the classification system, but the British Empire example shows the limits of that system rather than restating it.
 
 76.
 
@@ -8831,7 +8979,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says that of the 206 ticker-tape parades, “a number were for achievements in sports.” The next sentence makes that vague claim more specific and stronger: there were 26 such parades honoring sports champions, and the 2015 parade was one of them. “Indeed” signals this kind of confirmation and emphasis.
+
+Choice A (“In addition”) presents the sentence as a separate new point, but it simply gives the number behind the previous claim. Choice B (“Nevertheless”) signals a contrast, but the two sentences agree. Choice C (“Therefore”) signals a result, but the number of sports parades is not caused by the fact that some parades were for sports.
 
 77.
 
@@ -8846,7 +8996,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says scholars regard the serial version of North and South as “less authoritative” than the book version. The sentence after the blank, citing Allingham, gives a reason the serial version still matters: it was where nineteenth-century readers first “saw itself and its world reflected.” “Still” (meaning “even so”) signals this concession, and the clause about the novel’s historical context is exactly what Allingham’s point supports.
+
+Choice A (“Accordingly”) says these same scholars emphasize the serial version’s appeal, which does not follow from their view that it is less authoritative. Choice B is about Gaskell’s intentions, but Allingham’s point is about readers, not the author. Choice C (“Consequently”) restates the scholars’ preference for the book version, which does not lead into Allingham’s argument for the serial version.
 
 78.
 
@@ -8861,7 +9013,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says some elements, like floral patterns and calligraphy, are “nearly universal” in Pakistani truck art. The sentence after the blank lists features that differ by region: camel bone inlays in Balochistan, wood carvings in Peshawar and disco-inspired designs in Rawalpindi. “Still” signals this contrast with the shared features, and “regional distinctions reveal the tradition’s heterogeneity” (its variety) correctly describes the list that follows.
+
+Choice B says artistic elements are prominent in every region, which does not introduce a list of regional differences. Choice C claims owners have an opportunity to show creativity, which neither follows from the first sentence nor describes the regional list. Choice D says artisans learn from one another, but the list shows regions with distinct styles, not shared influence.
 
 79.
 
@@ -8876,7 +9030,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that historians classify sea-based powers (thalassocracies) as “distinct from” land-based powers (tellurocracies). The sentence after the blank then gives a case that does not fit either category cleanly: the Ottoman Empire had “both land and sea supremacy.” “Of course, the distinction is not always so neat” acknowledges this exception to the neat classification.
+
+Choice A claims tellurocracies have long overpowered their rivals, which the text never discusses, and the Ottoman Empire is not an example of it. Choice C merely restates the definition of a thalassocracy and does not lead into an empire with both kinds of power. Choice D restates the classification system, but the Ottoman Empire example shows the limits of that system rather than restating it.
 
 80.
 
@@ -8891,7 +9047,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that historians classify sea-based powers (thalassocracies) as “distinct from” land-based powers (tellurocracies). The sentence after the blank then gives a case that does not fit either category cleanly: the Ottoman Empire had “both land and sea supremacy.” “Of course, the distinction is not always so neat” acknowledges this exception to the neat classification.
+
+Choice A claims tellurocracies have long overpowered their rivals, which the text never discusses, and the Ottoman Empire is not an example of it. Choice C restates the classification system, but the Ottoman Empire example shows the limits of that system rather than restating it. Choice D merely restates the definition of a thalassocracy and does not lead into an empire with both kinds of power.
 
 81.
 
@@ -8906,7 +9064,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In 2005 LaMontagne performed “more than thirty live sets,” while in 2004 he had performed “fewer than a dozen times.” The two years contrast, so “on the other hand” fits. “Similarly” and “additionally” signal likeness or addition, and “often” makes no sense with a single number of performances in one year.
 
 82.
 
@@ -8921,7 +9079,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says scholars regard the serial version of Middlemarch as “less authoritative” than the collected edition. The sentence after the blank, citing Allingham, gives a reason the serial version still matters: it was where nineteenth-century readers first “saw itself and its world reflected.” “Still” (meaning “even so”) signals this concession, and the clause about the novel’s historical context is exactly what Allingham’s point supports.
+
+Choice A (“Consequently”) restates the scholars’ preference for the book version, which does not lead into Allingham’s argument for the serial version. Choice B is about Eliot’s intentions, but Allingham’s point is about readers, not the author. Choice D (“Accordingly”) says these same scholars emphasize the serial version’s appeal, which does not follow from their view that it is less authoritative.
 
 83.
 
@@ -8936,7 +9096,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence describes Old Faithful’s cycle as “seemingly inhospitable to life,” but Boyd says the geyser is “like a cradle for biodiversity.” “Still” (meaning “even so”) signals this contrast with what one would expect. “Thus” signals a result, and “Specifically” and “In other words” signal detail or restatement, none of which fits a surprising contrast.
 
 84.
 
@@ -8951,7 +9111,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says these amphibians migrate “during the day,” and the next sentence describes what happens then, “with the sun in the sky.” “At that time” refers back to the daytime. “For example” and “In other words” signal an example or a restatement, and “However” signals a contrast, but the second sentence explains why daytime migration is safe for them.
 
 85.
 
@@ -8966,7 +9126,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Monument 4 was found at the La Venta site, and Monument Q was found at a different site, Tres Zapotes, so “Elsewhere” (in another place) fits. The other choices signal a result, a more specific detail or an example.
 
 86.
 
@@ -8981,7 +9141,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says that in Otto I’s and Henry V’s time it was “the norm” for popes to crown emperors. The sentence after the blank shows a change: the empire lasted until 1806, but the last papal coronation was in 1530. “However” signals this contrast, and “the practice would become less common before ceasing altogether” accurately describes the change.
+
+Choice A restates that the two examples were typical, which does not lead into the later end of the practice. Choice B makes a claim about papal authority being paramount, which does not explain the 1530 end of coronations. Choice D says Henry V was the last of his kind, which contradicts the text, since papal coronations continued until 1530.
 
 87.
 
@@ -8996,7 +9158,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says the Spartans were known for their laconic wit even in danger, and the story of their one-word reply, “If,” to Philip II is an example of it. “For instance” signals an example. The other choices signal an alternative, a restatement or a qualification.
 
 88.
 
@@ -9011,7 +9173,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Flying buttresses removed the need for thick, short walls, and because of this, Gothic cathedrals could have thinner, higher walls. “As a result” signals this cause and effect. The other choices signal a similarity, an example or a contrast.
 
 89.
 
@@ -9026,7 +9188,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text gives one thing the Twentieth Amendment requires (inaugurations on January 20), and the next sentence gives another requirement (members of Congress sworn in on January 3). “In addition” signals this added point. “Instead” signals a replacement, and “For instance” and “Specifically” would wrongly make the second requirement an example or detail of the first.
 
 90.
 
@@ -9041,7 +9203,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Tyrian purple was highly prized and that the Phoenicians were famous for it, and the next sentence adds a stronger, surprising point: the name “Phoenicia” itself may have meant “land of purple.” “In fact” signals this emphasis. “Regardless” and “On the contrary” signal dismissal or contrast, and “Lastly” signals the final item in a list, which this text does not have.
 
 91.
 
@@ -9056,7 +9218,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says the Inca used quipus to record countable information, and the next sentence adds another possible use: recording more complex information, like stories. “In addition” signals this added point. “As a result” signals a cause and effect, and “In other words” and “For example” signal a restatement or an example, but stories and myths are a different kind of information.
 
 92.
 
@@ -9071,7 +9233,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence gives one concern about televising oral arguments (participants performing for cameras), and the next gives a second concern (viewers seeing only misleading short clips). “Additionally” signals this added reason. “However” and “In comparison” signal a contrast or comparison, and “For example” would wrongly make the second concern an example of the first.
 
 93.
 
@@ -9086,7 +9248,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text lists Hammurabi’s major achievements, conquering Mesopotamia and building Babylon, but then says he is “mainly remembered” for something else, his code of laws. “However” signals this contrast. “Therefore” signals a result, “likewise” a similarity and “for instance” an example.
 
 94.
 
@@ -9101,7 +9263,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence describes the rocket failure, and the next describes what the CEO did after it happened. “Afterward” signals this order in time. The other choices signal an added point, emphasis or a similarity.
 
 95.
 
@@ -9116,7 +9278,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Many butterflies have “bold, brightly colored wings,” while some have wings that are “almost completely colorless,” so the sentences contrast and “However” fits. The other choices signal similarity, an earlier time or a restatement.
 
 96.
 
@@ -9131,7 +9293,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says the installation felt “both ‘familiar and distant.’” The next sentence supports and develops this: it resembled a familiar “movie theater” but one in a “subterranean coal mine,” a distant place. “Indeed” signals this confirmation. “Next” signals a sequence, and “Nevertheless” and “Instead” signal a contrast or alternative, but the second sentence agrees with the first.
 
 97.
 
@@ -9146,7 +9308,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Song of Lawino “inspired a generation of East African writers,” so it is appropriate that writers who adopted its style are named after its author, Okot. “Fittingly” signals that the naming suits what came before. “Nevertheless,” “By comparison” and “Instead” signal a contrast, comparison or alternative, but the naming follows naturally from the poem’s influence.
 
 98.
 
@@ -9161,7 +9323,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the soldiers’ contribution “was overlooked for decades,” and the next sentence tells what happened later, in 2017: lawmakers created a day of recognition. “Then” signals this next event in time. “Lastly” signals the final item in a list, “Similarly” a likeness and “For example” an example, none of which fits.
 
 99.
 
