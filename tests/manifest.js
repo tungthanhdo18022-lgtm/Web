@@ -217,7 +217,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-rhetorical-synthesis.js",
-    "v": "8",
+    "v": "9",
     "added": "2026-10-29"
   },
   {
@@ -247,7 +247,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-inferences.js",
-    "v": "10",
+    "v": "11",
     "added": "2026-10-29"
   },
   {
