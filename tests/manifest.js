@@ -212,22 +212,22 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-transitions.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-10-29"
   },
   {
     "file": "bank-rw-rhetorical-synthesis.js",
-    "v": "9",
+    "v": "10",
     "added": "2026-10-29"
   },
   {
     "file": "bank-rw-words-in-context.js",
-    "v": "9",
+    "v": "10",
     "added": "2026-10-29"
   },
   {
     "file": "bank-rw-text-structure-and-purpose.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
