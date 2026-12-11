@@ -1,16 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" font-family="Liberation Serif, Georgia, serif" font-size="13">
-<line x1="60" y1="260" x2="60" y2="190" stroke="#161616" stroke-width="2"/>
-<line x1="60" y1="190" x2="130" y2="120" stroke="#161616" stroke-width="2"/>
-<line x1="130" y1="120" x2="270" y2="120" stroke="#161616" stroke-width="2"/>
-<line x1="270" y1="120" x2="410" y2="260" stroke="#161616" stroke-width="2"/>
-<line x1="60" y1="260" x2="130" y2="260" stroke="#161616" stroke-width="2"/>
-<line x1="130" y1="260" x2="410" y2="260" stroke="#161616" stroke-width="2"/>
-<line x1="60" y1="190" x2="130" y2="260" stroke="#161616" stroke-width="2"/>
-<line x1="130" y1="120" x2="130" y2="260" stroke="#161616" stroke-width="2"/>
-<line x1="270" y1="120" x2="130" y2="260" stroke="#161616" stroke-width="2"/>
-<polyline points="60,248 72,248 72,260" fill="none" stroke="#161616" stroke-width="1.5"/>
-<polyline points="68,182 77,190 68,199" fill="none" stroke="#161616" stroke-width="1.5"/>
-<polyline points="130,132 142,132 142,120" fill="none" stroke="#161616" stroke-width="1.5"/>
-<polyline points="262,129 270,137 279,129" fill="none" stroke="#161616" stroke-width="1.5"/>
-<text x="42" y="270">A</text><text x="42" y="195">B</text><text x="122" y="108">C</text><text x="262" y="108">D</text><text x="418" y="270">E</text><text x="122" y="282">F</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" font-family="Liberation Serif, Georgia, serif" font-size="13" viewBox="0 0 480 320"><path stroke="#161616" stroke-width="2" d="M60 260v-70m0 0 70-70m0 0h140m0 0 140 140m-350 0h70m0 0h280M60 190l70 70m0-140v140m140-140L130 260"/><path fill="none" stroke="#161616" stroke-width="1.5" d="M60 248h12v12m-4-78 9 8-9 9m62-67h12v-12m120 9 8 8 9-8"/><text x="42" y="270">A</text><text x="42" y="195">B</text><text x="122" y="108">C</text><text x="262" y="108">D</text><text x="418" y="270">E</text><text x="122" y="282">F</text></svg>
