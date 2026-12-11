@@ -212,7 +212,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-transitions.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
@@ -222,12 +222,12 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-words-in-context.js",
-    "v": "10",
+    "v": "11",
     "added": "2026-10-29"
   },
   {
     "file": "bank-rw-text-structure-and-purpose.js",
-    "v": "8",
+    "v": "9",
     "added": "2026-10-29"
   },
   {
@@ -422,7 +422,7 @@ SATLibrary.manifest([
   },
   {
     "file": "real-2026-03-asia-v1.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-11-06"
   },
   {
@@ -432,7 +432,7 @@ SATLibrary.manifest([
   },
   {
     "file": "real-2026-06-asia-v1.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-11-06"
   },
   {
