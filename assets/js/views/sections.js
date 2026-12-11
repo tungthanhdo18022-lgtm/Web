@@ -152,7 +152,7 @@
         if (!ts.length) return;
         h += '<div class="rt-pop-group">' + (region === 'INT' ? 'International' : 'US') + '</div><div class="rt-chips">';
         ts.forEach(function (t) {
-          h += '<button type="button" class="rt-chip' + (selTest === t ? ' is-selected' : '') + '" data-id="' + U.esc(t.id) + '">' + 'Version ' + (t._letter || '?') + '</button>';
+          h += '<button type="button" class="rt-chip' + (selTest === t ? ' is-selected' : '') + '" aria-pressed="' + (selTest === t) + '" data-id="' + U.esc(t.id) + '">' + 'Version ' + (t._letter || '?') + '</button>';
         });
         h += '</div>';
       });
