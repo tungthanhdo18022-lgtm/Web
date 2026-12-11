@@ -247,7 +247,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-inferences.js",
-    "v": "9",
+    "v": "10",
     "added": "2026-10-29"
   },
   {
