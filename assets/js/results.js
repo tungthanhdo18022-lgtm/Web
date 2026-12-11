@@ -37,7 +37,7 @@
     var body;
     if (q.subject === 'rw') {
       var parts = P.splitStem(q.prompt);
-      body = Rich.htmlFiguresFirst(parts.passage) + (parts.stem ? '<div class="q-stem" style="margin-top:10px">' + Rich.html(parts.stem) + '</div>' : '');
+      body = '<div class="rv-rw">' + Rich.htmlFiguresFirst(parts.passage) + (parts.stem ? '<div class="q-stem" style="margin-top:10px">' + Rich.html(parts.stem) + '</div>' : '') + '</div>';
     } else body = Rich.htmlPrompt(q.prompt, res.test);
     var ans;
     if (q.type === 'mcq') {

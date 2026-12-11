@@ -114,13 +114,20 @@ body.is-dragging, body.is-dragging * { cursor: col-resize !important; user-selec
 /* Figures & tables (always above the passage) */
 .q-figure { margin: 0 0 14px; text-align: center; }
 .q-fig { max-width: 100%; height: auto; display: inline-block; }
+/* R&W charts (2026-12-11): many were authored at 260px and read too small;
+   show them at the pane width, capped so they stay sharp and proportionate. */
+.ex-left .q-figure .q-fig, .rv-rw .q-figure .q-fig { width: 100% !important; max-width: 520px; }
 .q-fig-note { font-size: .9em; font-style: italic; text-align: center; margin: -6px 0 12px; }
 .q-table-wrap { max-width: 100%; overflow-x: auto; margin: 0 0 14px; }
 /* Table title travels with its table: bold, centered, above it. */
-.q-table-wrap > b:first-child { display: block; text-align: center; margin: 2px 0 8px; }
-.q-table { border-collapse: collapse; margin: 0 auto; font-family: var(--serif); font-size: .95em; }
-.q-table th, .q-table td { border: 1px solid #000; padding: 4px 10px; text-align: center; vertical-align: middle; }
-.q-table th { font-weight: 700; background: #fff; }
+.q-table-wrap > b:first-child { display: block; text-align: center; margin: 2px auto 10px; max-width: 34em; font-size: .92em; line-height: 1.35; }
+/* Table look (2026-12-11): light grid, tinted header row, roomier cells. */
+.q-table { border-collapse: separate; border-spacing: 0; margin: 0 auto; font-family: var(--serif); font-size: .93em; border: 1px solid #CFC6B8; border-radius: 8px; overflow: hidden; background: #fff; }
+.q-table th, .q-table td { border: 0; border-right: 1px solid #E4DDD1; border-bottom: 1px solid #E4DDD1; padding: 7px 14px; text-align: center; vertical-align: middle; }
+.q-table tr > :last-child { border-right: 0; }
+.q-table tr:last-child > td { border-bottom: 0; }
+.q-table th { font-weight: 700; background: #F3EEE5; color: var(--bb-ink); }
+.q-table tbody tr:nth-child(even) td { background: #FBF9F5; }
 .ch-t .q-table-wrap { margin: 0; }
 .ch-t .q-table { margin: 0; font-size: .92em; }
 /* Compact tables (2026-11-06, RW table size audit): applied by the renderer

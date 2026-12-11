@@ -12213,29 +12213,6 @@ Choice A reverses the order: MFS, at 5.86 Ma, is closer to the Hh3-Hh4 boundary 
 
 100.
 
-Percentages of Form 4720s Filed and Total Penalties Assessed on Private Foundations, by Taxable Activity, 2005
-| Category | Self-dealing | Taxable expenditures | Undistributed income |
-| --- | --- | --- | --- |
-| Percentage of forms | 9 | 3 | 88 |
-| Percentage of penalties | 40 | 4 | 56 |
-
-While US public charities, like Kaiser Foundation Hospitals, must file Form 990 yearly with the IRS, private foundations, such as the David and Lucile Packard Foundation, must file a different form, 990-PF. In addition, foundations that engage in certain prohibited activities must also file Form 4720 and pay penalty taxes on the money involved. Prohibited activities for private foundations include “self-dealing” (conducting activities that benefit foundation insiders), making taxable expenditures such as outlays for lobbying, and failing to cross a required threshold in making charitable distributions from income.
-
-The data in the table best support which conclusion about organizations that filed Form 4720 in 2005?
-A. Those that failed to meet the minimum charitable distribution requirement must have paid higher penalties, on average, than those organizations that filed Form 990 but also filed Form 4720 for the same reason did.
-B. Those that engaged in self-dealing must have paid higher penalties, on average, than those that failed to meet the minimum charitable distribution requirement did.
-C. Those that engaged in self-dealing and had taxable expenditures collectively paid a greater portion of the total penalty than those that failed to meet the minimum charitable distribution requirement did.
-D. Those that failed to meet the minimum charitable distribution requirement filed a majority of the forms but did not pay a majority of the penalties.
-Answer: B
-Domain: Information and Ideas
-Skill: Command of Evidence
-Difficulty: Hard
-Explanation: Choice B is correct. Self-dealing accounted for only 9% of Form 4720s but 40% of penalties, while undistributed income (failing to meet the distribution requirement) accounted for 88% of forms but only 56% of penalties. Per form, self-dealing cases therefore made up far more of the penalties (about 40 ÷ 9 ≈ 4.4 versus 56 ÷ 88 ≈ 0.6), so they must have paid higher penalties on average.
-
-Choice A is wrong because the table has no data separating Form 990 filers. Choice C is wrong because self-dealing and taxable expenditures together account for 40% + 4% = 44% of penalties, less than the 56% for undistributed income. Choice D is wrong because 56% of penalties is a majority.
-
-101.
-
 Hypothesizing that reliance on smartphones for information retrieval will lead a person to incorrectly remember instances of phone-assisted retrieval as instances of retrieval from memory, researchers asked participants general knowledge trivia questions, instructing them to answer certain questions using only their smartphone and other questions using only their memory. When surveyed a week later, participants exhibited higher levels of misattribution for answers retrieved in the smartphone condition than for those retrieved in the memory condition, a finding that the researchers claimed supported their hypothesis.
 
 Which question would be most useful to answer in determining the validity of the researchers’ claim as it is presented in the text?
@@ -12249,7 +12226,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: The claim rests on misattribution, which requires that participants truly did not know the answers before using their phones. If they already knew the information, attributing it to memory would be correct, not misattribution, so D probes the key vulnerability. A asks about accuracy, B about memory decay, and C about confidence, none of which isolates whether the misattribution finding is genuine.
 
-102.
+101.
 
 The Bantu expansion refers to the gradual dispersal of Bantu-speaking peoples across much of sub-Saharan Africa over approximately 3,500 years, starting about 4,000–5,000 years ago (ya). Citing the discovery of pounding equipment dating as far back as 5,000 ya consistent with processing of plant foods, some researchers have asserted that the Bantu expansion can be explained by the farming/language dispersal hypothesis. This hypothesis proposes that the dispersal of many of the world’s large language families was driven primarily by the adoption of agriculture.
 
@@ -12266,7 +12243,7 @@ Explanation: Choice D is correct. The researchers claim the Bantu expansion, whi
 
 Choice A links Bantu speakers with farming, which fits the assertion. Choice B shows early Bantu speakers actively cultivating plants, which is consistent with a farming-driven expansion. Choice C only shows that the word for yams is older than the Bantu arrival in their homeland; it does not show whether agriculture drove the dispersal.
 
-103.
+102.
 
 A 2025 study presents evidence that bonobos are capable of rudimentary compositionality—they can organize sounds such that the order carries meaning. Townsend’s team claimed that bonobos sometimes paired calls in specific orders and that the contexts indicate they were deliberate communications.
 
@@ -12281,7 +12258,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: The claim is compositionality: order carries meaning. In B, a lone whistle signals group organization, but a whistle preceded by a peep occurs in charged social situations—order and context changing meaning—supporting the claim. A describes one call’s function (no order). C denies human-like syntax, undermining it. D says reversed order leaves meaning identical, refuting order-carried meaning.
 
-104.
+103.
 
 While researching a topic, a student has taken the following notes:
 • Danielsdottir et al.’s 2007 study of planktonic ecosystems used a nutrient-phytoplankton-zooplankton (NPZ) model.
@@ -12302,7 +12279,7 @@ Explanation: Choice A is correct. The goal is to challenge the model used by Dan
 
 Choice C names mixotrophic species but does not use the notes on what phytoplankton and zooplankton do, so it does not explain why the two-type split is a problem. Choice B misstates the model, which is built on producers and consumers rather than disregarding them. Choice D speaks about NPZ models in general rather than Danielsdottir et al.’s study, and its point about nutrient cycling is not in the notes.
 
-105.
+104.
 
 Scholars cite Men of Maize, the 1949 novel by Guatemalan author Miguel Ángel Asturias, as a foundational text of magical realism, the Latin American style of fiction in which antirealistic plot devices—often borrowed from the spiritual and narrative traditions of Indigenous and colonial societies in the Americas—are deployed in an otherwise realistic mode of representation typical of the modern novel. This style has exerted a decisive influence on authors in the United States, including Susan Power, <u>whose 1994 novel The Grass Dancer resembles classic magical realist novels in its juxtaposition of literary realism with long-established cultural traditions—namely, those of the Dakota people of the northern plains.</u>
 
@@ -12319,7 +12296,7 @@ Explanation: Choice B is correct. The claim is that The Grass Dancer resembles m
 
 Choice A says Dakota traditions figure in Latin American magical realism, which the text does not claim, and it does not describe the novel’s mix of realism and tradition. Choice C sets realistic against antirealistic modes and treats Dakota traditions as present throughout, rather than placing them against realism. Choice D sets Dakota traditions against Latin American magical realism, not against literary realism.
 
-106.
+105.
 
 Scientists study the abundance and the activity ratios (AR)—the relative radioactive decay rates—of two uranium (U) isotopes in bodies of water to track sediment transport and deposition and to monitor groundwater quality. However, isotope abundance and AR are not always uniform across a single body of water, which may affect the reliability of results if sampling is not sufficiently representative. Chen Zhao et al. analyzed concentrations of the isotope U-238 and the U-234/U-238 AR at multiple depths and locations in two lakes in China, finding no significant variation in values within the same lake.
 
@@ -12334,7 +12311,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Choice C is correct. Zhao et al. found “no significant variation” in values at different depths and locations within each lake, so a sample from one spot represents the whole lake, and localized sampling is likely reliable there. Choice A is wrong because these findings show uniformity rather than a reason to check it, Choice B because the text never compares the two lakes with each other, and Choice D because the text says nothing about whether the number of samples was sufficient.
 
-107.
+106.
 
 Fracture Toughness Values for CrMnFeCoNi and CrCoNi at Various Temperatures
 | Temperature (kelvins) | CrCoNi initiation toughness | CrCoNi propagation toughness | CrMnFeCoNi initiation toughness | CrMnFeCoNi propagation toughness |
@@ -12357,7 +12334,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. Most HEAs and MEAs lose toughness as temperature falls, so Liu et al.’s alloys differ if they are tougher at colder temperatures. Both alloys’ initiation and propagation toughness are lower at 293 kelvins than at 20 kelvins (CrCoNi 400 vs. 545 and 303 vs. 383; CrMnFeCoNi 218 vs. 263 and 215 vs. 460). Choice A compares the two alloys rather than showing how temperature affects them, Choice B is false (CrCoNi’s propagation toughness is always lower than its initiation toughness), and Choice C describes the size of the changes, not whether toughness rises as temperature falls.
 
-108.
+107.
 
 The Enchanted April is a 1922 novel by Elizabeth von Arnim. In the novel, Lady Caroline and three other English women are vacationing at an Italian castle. In the course of the trip, Lady Caroline comes to feel a sense of bitterness that she conceals from her companions: ________.
 
@@ -12372,7 +12349,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: The claim needs bitterness plus concealment. D gives both: "deep cynicism" and "disillusionment" inside, a "gracious and charming outside." A shows relief, not bitterness; B shows irritation at being asked to translate; C shows indignation masked as docility but lacks the bitterness of cynicism and disillusionment.
 
-109.
+108.
 
 Studies have demonstrated that positive feedback enhances real-world exercise performance and exercisers’ psychological experience of physical activity. Nicole Trewick and team tested their prediction that positive feedback would produce analogous results among participants cycling on a stationary bike in a virtual reality environment. After monitoring participants’ pedaling rate and heart rate to determine the effects on their physical endurance (e.g., their ability to sustain a certain target pedaling and heart rate) of feedback (positive, negative, or neutral) delivered at regular intervals, the researchers used participants’ questionnaire responses to assess their psychological experience of the task.
 
@@ -12387,7 +12364,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: The predicted psychological effect is better experience (enjoyment), measured by questionnaire; the predicted physical effect is better endurance, measured by sustained heart and pedaling rates. A reports exactly this split: positive-feedback participants reported greater enjoyment but similar durations. B–D describe negative or neutral feedback effects, which can’t test the prediction.
 
-110.
+109.
 
 Studies of Cougar Population Density
 | Study authors | Location | Methods | Study area (square kilometers) | Maximum density (cougars per 100 square kilometers) |
@@ -12410,7 +12387,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: The claim is that the gap between Sweanor’s 2.00 (radio-collar tracking) and Russell’s 6.70 (biopsy darting, snow backtracking) might be “artificially large” — a method artifact. If radio-collar tracking underestimates density, Sweanor’s figure is too low and the gap is inflated, so D explains it. A would widen the gap; B (impracticality) and C (commonness) say nothing about measurement bias.
 
-111.
+110.
 
 Vegetation has two primary mechanisms by which it reduces air pollution: deposition (absorption of pollutants) and, the more effective, dispersion (dilution of pollutants by ventilation). Accordingly, establishment of green space to reduce major air pollutants such as fine particulate matter in urban areas receives considerable attention. Research by Zander S. Venter et al. comprised data from air-quality monitoring stations in Austria, the US state of California, and thousands of other global locations over a ten-year span, coupled with aerial imagery of those locations from the same period. The researchers ultimately recommended that reducing anthropogenic emissions remain the primary focus of urban air-quality improvement efforts.
 
@@ -12425,7 +12402,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Venter et al. recommend prioritizing emissions reduction over green-space establishment. B accounts for this: green space’s negative association with fine particulate matter is only moderate overall and weakens or reverses on busy tree-lined streets where cover hinders ventilation — so emissions cuts must lead. A would support green space; C and D do not explain the recommendation.
 
-112.
+111.
 
 Population and Area Data for Four Cities in 2018
 | City | Country | UN estimate | Reported city proper | Reported metropolitan | Metropolitan area (square kilometers) |
@@ -12448,7 +12425,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. If the UN’s figure for Bogotá (10,574,000) is far larger than the city proper population (7,963,000), the UN likely counted people outside the city limits. Choice B uses a number (1,569) that is not in the table, Choice C compares city proper populations without involving the UN estimates, and Choice D refers to city proper areas, which the table does not give.
 
-113.
+112.
 
 The following text is adapted from Anton Chekhov’s 1898 play Uncle Vanya. Professor Serebrakoff retires and moves to his country estate, which Vanya manages with the help of Sonia, the professor’s daughter from a previous marriage. Chekhov portrays the professor as being unable to adjust to living at the country estate, as is evident when ______
 
@@ -12463,7 +12440,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The professor contrasts the life he is “used to” (his library, the lecture hall, his colleagues’ esteem) with being “plunged into this wilderness” among “stupid people,” which shows he cannot adjust to country life. Choice A is about practical affairs in general, Choice B is about avoiding Vanya, and Choice D is Vanya’s attack on his work; none shows trouble adjusting to the estate.
 
-114.
+113.
 
 Many believe that lullabies, characterized by their less steady beat, contain some acoustic features that are universally calming to infants. In a study, Constance M. Bainbridge and colleagues played both a lullaby sung in the Western Nahuatl language and a non-lullaby sung in the Serbian language to a group of infants. The researchers also measured the infants’ heart rates, as a reduced heart rate is considered a measure of relaxation. They claim that the lullaby did indeed relax the infants.
 
@@ -12478,7 +12455,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The text says “a reduced heart rate is considered a measure of relaxation,” so substantially lower heart rates during the lullaby than the non-lullaby would show that the lullaby relaxed the infants. Choice A is about irregular heart rates, not lower ones, Choice B reports parents’ choices rather than the infants’ response, and Choice D concerns the singer, not relaxation.
 
-115.
+114.
 
 Contributions of Three Key Industries to Oklahoma Economy in 2017
 | Industry | Approximate contribution |
@@ -12500,7 +12477,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice A is correct. Tribal economic activity (\$7,312,400,000) is more than administration/waste (\$5,830,600,000) but less than real estate (\$18,314,700,000). The other choices misstate these comparisons.
 
-116.
+115.
 
 Annual Average Hours of Highway Traffic Delay per Auto Commuter
 | Year | Jacksonville, Florida | Albuquerque, New Mexico | Boise, Idaho | New York City, New York |
@@ -12525,7 +12502,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice B is correct. The student claims smaller areas had less congestion than very large cities but that congestion still worsened there. Boise’s delay was always lower than New York City’s, yet it rose from 16 to 28 hours while New York’s rose from 43 to 63. Choice A gives only a single low value, Choice C is false (Albuquerque was always lower than New York, e.g., 33 vs. 57 in 1996), and Choice D is false (New York had 45 hours in 1992).
 
-117.
+116.
 
 Ranking of Environmental and Sociocultural Benefits of Urban Agriculture (scale of 1 to 25; 1=highest)
 | Social or ecological service | Project leaders | Stakeholders | General public |
@@ -12551,7 +12528,7 @@ Explanation: Choice D is correct. The conclusion is about how the general public
 
 Choice A is about physical health, not attitudes and outlooks. Choice B is false: raw materials (15) ranked lower than attitudes and outlooks (4) for the public. Choice C is accurate (stakeholders ranked it 1) but describes stakeholders’ views, not the general public’s.
 
-118.
+117.
 
 Some fuel additives contain cerium oxide nanoparticles (CeO₂-NPs), which can leach into waterways and soils via wastewater. In a 2015 study, Maël Garaud and colleagues found that CeO₂-NPs can accumulate in the bodies of zebra mussels (Dreissena polymorpha). While bioaccumulation of manufactured nanoparticles may be inherently worrisome, it has been hypothesized that CeO₂-NP bioaccumulation in invertebrates like D. polymorpha could serve a valuable proxy role, obviating the need for manufacturers to conduct costly and intrusive sampling of vertebrate species—such as rainbow trout (Oncorhynchus mykiss), commonly used in regulatory compliance testing—for nanoparticle bioaccumulation, as environmental protection laws currently require.
 
@@ -12566,7 +12543,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice B is correct. The hypothesis is that CeO₂-NP buildup in zebra mussels could stand in for testing rainbow trout. A proxy works only if one species’ results reliably reflect the other’s, so if the two species take up CeO₂-NPs at different rates in a way researchers do not understand, mussel results cannot be used to predict trout results. Choice A shows consistency within each species, which does not weaken the proxy, and Choices C and D concern other nanoparticles and harmful effects, not whether mussel buildup mirrors trout buildup.
 
-119.
+118.
 
 A student is writing a research paper on the history of irrigation in the southwestern United States, situating the development of Lake Sabrina (a man-made body of water created in Inyo County, California, in 1908) in a larger historical context. In order to emphasize irrigation’s importance, the student claims that irrigation is humanity’s principal use of water.
 
@@ -12581,7 +12558,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. If about 70% of the world’s water withdrawals go to irrigation, irrigation is humanity’s principal use of water. The other choices are about the history or methods of irrigation, not how much water it uses.
 
-120.
+119.
 
 Annual Mean Forest Patch Size for Three Land Use Capability Classes in the Chorotega Region, Costa Rica
 | Year | Class VIII (cannot be used for commercial crops) | Class VI (severe limitations on use for crops) | Class VII (very severe limitations on use for crops) |
@@ -12604,7 +12581,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. Regrowth after the mid-1980s is shown by mean patch size rising from 1986 to 2000 in every class (35 to 60, 20 to 35, and 27 to 48). Choice B is false (patch sizes dropped sharply in 1986), and Choices A and D compare classes within a single year, which cannot show regrowth.
 
-121.
+120.
 
 Uncle Vanya: Scenes from Country Life in Four Acts is an 1898 play by Anton Chekhov, originally written in Russian. In the play, Professor Serebrakoff and his wife Helena have come to stay at their country estate, which Vanya manages with the help of Sonia, the professor’s daughter from a previous marriage. Chekhov portrays the professor as being unable to adjust to living at the country estate, as is evident when ______
 
@@ -12619,7 +12596,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The professor contrasts the life he is “used to” (his library, the lecture hall, his colleagues’ esteem) with being “plunged into this wilderness” among “stupid people,” which shows he cannot adjust to life at the estate. Choice B is about practical affairs in general, Choice C is Vanya’s view of the professor’s fame, and Choice D is about getting old, not about the estate.
 
-122.
+121.
 
 Fish whose DNA has been modified to include genetic material from other species are known as transgenic. Some transgenic fish have genes from jellyfish that result in fluorescence (that is, they glow in the dark). Although these fish were initially engineered for research purposes in the 1990s, they were sold as pets in the 2000s and can now be found in the wild in creeks in Brazil. A student in a biology seminar who is writing a paper on these fish asserts that their escape from Brazilian fish farms into the wild may have significant negative long-term ecological effects.
 
@@ -12634,7 +12611,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice D is correct. It names a possible long-term harm to the ecosystem: through interbreeding, fluorescence could spread to wild fish and make them “more vulnerable to predators.” The other choices describe sex ratios, a lack of studies, or uncertainty about where the fish are, not negative effects.
 
-123.
+122.
 
 Contributions of Three Key Industries to Oklahoma Economy in 2017
 | Industry | Approximate contribution |
@@ -12656,7 +12633,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice D is correct. Tribal economic activity (\$7,312,400,000) is more than construction (\$6,797,300,000) but less than health care (\$13,727,300,000). The other choices misstate these comparisons.
 
-124.
+123.
 
 Pyramids in Egypt and the Americas
 | Pyramid | Country | Height (meters) | Age (years before present) |
@@ -12679,7 +12656,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice D is correct. The table lists the Tikal Temple IV’s height as 70 meters. The other heights belong to other pyramids.
 
-125.
+124.
 
 Studies of the Effects of Tilling vs. No Tilling on Crop Yields
 | Authors | Crop | Crop yield with tilling (kilograms per hectare) | Crop yield with no tilling (kilograms per hectare) |
@@ -12702,7 +12679,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. To show the yield increase is not specific to winter wheat, the sentence needs a different crop for which tilling also raised yield. Issaka and colleagues found rice yield of 6,400 kg/ha with tilling vs. 6,300 kg/ha without, the same kind of association. Choice A is wrong because maize yielded less with tilling (3,884 vs. 5,716), Choice B repeats the winter wheat result, and Choice D gives a range of yields without comparing tilling and no tilling.
 
-126.
+125.
 
 The phrase omo-ropmo bilak is a past-oriented expression used by members of the Yupno, an Indigenous group in Papua New Guinea, that translates to “a couple of years ago.” Rafael Núñez and colleagues recorded Yupno speakers explaining several of these temporal-related words and phrases and coded each speaker’s manual gestures. Previous research has found evidence of Spanish speakers referring to the front/back axis to describe events in time, and many researchers believe that this tendency to make temporal distinctions along imagined linear axes is universal. However, Núñez and colleagues claim that this tendency is not in fact ubiquitous.
 
@@ -12719,7 +12696,7 @@ Explanation: Choice B is correct. The claim to support is that making temporal d
 
 Choice A concerns which hand is used, not how time is laid out. Choice C concerns how often gestures occur indoors versus outdoors, not their direction. Choice D points to a similarity with Spanish, which would not show that the tendency is absent among the Yupno.
 
-127.
+126.
 
 Total Areas of Five Tribal Nations around the United States
 | Tribal nation | Location | Area (square miles) |
@@ -12743,7 +12720,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. The table lists the Jicarilla Apache Nation’s area as 1,374 square miles. The other figures belong to other tribal nations.
 
-128.
+127.
 
 Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism Salpingoeca rosetta, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies of how S. rosetta responds when exposed to another type of single-celled organism, bacteria, including Tristan Barbeyron’s work with Zobellia galactonovorans bacteria and Yoshihide Matsuo’s work with Zobellia uliginosa bacteria. Alegado and colleagues concluded that both Z. galactonovorans and Z. uliginosa might have played a role in the development of multicellular organisms.
 
@@ -12758,7 +12735,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice A is correct. Colony formation is the link to multicellular life, so if S. rosetta formed colonies when exposed to each of the two bacteria, both might have played a role. Choices C and D support only one of the two species, and Choice B concerns which studies tested the amount of exposure, not whether both bacteria triggered colonies.
 
-129.
+128.
 
 Pyramids in Egypt and the Americas
 | Pyramid | Country | Height (meters) | Age (years before present) |
@@ -12781,7 +12758,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. The table lists the Nohoch Mul Pyramid’s height as 42 meters. The other heights belong to other pyramids.
 
-130.
+129.
 
 Studies of the Effects of Tilling vs. No Tilling on Crop Yields
 | Authors | Crop | Crop yield with tilling (kilograms per hectare) | Crop yield with no tilling (kilograms per hectare) |
@@ -12804,7 +12781,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. To show the yield increase is not specific to spring barley, the sentence needs a different crop for which tilling also raised yield. Ngwira and colleagues found maize yield of 3,214 kg/ha with tilling vs. 2,285 kg/ha without. Choice C is wrong because rice yielded less with tilling (2,534 vs. 5,226), Choice B repeats the spring barley result, and Choice D gives a range of yields without comparing tilling and no tilling.
 
-131.
+130.
 
 Average Total Agricultural Export Growth Rate, Five Years Pre- and Post-FTA with the United States
 | Export growth | Canada (NAFTA) | Costa Rica (CAFTA-DR) | Mexico (NAFTA) |
@@ -12825,7 +12802,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The student claims joining an FTA increases the growth rate of agricultural exports. Canada’s growth rate fell from 4.7 before NAFTA to 3.1 after, the opposite of the claim. Choices A and C describe Mexico and Costa Rica, whose growth rates rose, which supports the claim, and Choice B does not compare rates before and after joining.
 
-132.
+131.
 
 Minimum and Maximum Depths of Stony Coral Species in Caribbean and Indo-Pacific Waters
 | Species | Minimum depth (meters) | Maximum depth (meters) |
@@ -12848,7 +12825,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. The mesophotic zone begins at 30 meters, and Acropora anthocercis is found no deeper than 10 meters, the shallowest maximum depth in the table and the farthest from that zone. Agaricia grahamae (Choice A) already reaches 115 meters, and Acropora striata and Danafungia scruposa (Choices C and D) reach 25 and 27 meters, closer to the zone.
 
-133.
+132.
 
 Average Hours Worked per Person per Year in 1950 and 2017
 | Country | 1950 | 2017 | Change in hours | Percent change in hours |
@@ -12871,7 +12848,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice D is correct. The UK’s decrease (−24%) is smaller than Germany’s (−44%) but larger than Australia’s (−21%) and Mexico’s (−7%). Choice A misstates these comparisons, Choice B is false because hours fell in the UK, and Choice C is false because Germany’s decline (1,074 hours) was larger than the UK’s (514).
 
-134.
+133.
 
 Impact of Three Key Industries on Oklahoma Economy in 2017
 | Industry | Approximate total contribution by industry | Number of people employed by industry | Average contribution per employee by industry |
@@ -12893,7 +12870,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. Tribal economic activity’s contribution per employee (\$141,510) is higher than manufacturing’s (\$130,403) and construction’s (\$87,994). Choice A is false (construction’s total is lowest), Choice C is false (manufacturing leads in total contribution and employees), and Choice D is false (51,674 vs. 77,247 employees).
 
-135.
+134.
 
 A creole language is an amalgam of a lexifier, or primary contributor of grammar and vocabulary, with one or more substrates, or secondary contributors. English-lexifying creoles in North America, such as Afro-Seminole Creole, rely on West African substrates, while Hawaiian Pidgin relies on ‘Ōlelo Hawai‘i, the Polynesian language of the Native Hawaiian people, with further contributions from Korean and other East Asian languages, Portuguese, and Spanish. This is a heterogeneous history, even for a creole language. Moreover, numerous similarities are found among the East Asian substrates, as well as between Portuguese and Spanish. Thus, it can be challenging to credit certain words or features of grammar or pronunciation to any one substrate.
 
@@ -12910,7 +12887,7 @@ Explanation: Choice D is correct. The challenge is that, because Hawaiian Pidgin
 
 Choice A concerns speakers shifting toward English in some settings, not tracing features to substrates. Choice B ends by saying the syntax “confirms” an origin in ‘Ōlelo Hawai‘i, so the source is settled. Choice C credits the feature to ‘Ōlelo Hawai‘i; the other Polynesian languages it mentions are not named as substrates of Hawaiian Pidgin, so there is no competing source.
 
-136.
+135.
 
 Nautilids are marine mollusks that begin growing their shells before emerging from their eggs and continue to add shell segments throughout their lifetimes. The walls between their shells’ chambers are called septa, and the concentration of the isotope oxygen-18 they contain exactly reflects the isotope’s concentration in the water at the depth at which the septa formed. Paleontologist Amane Tajika and colleagues examined each of the septa in two nautilid shells, finding that sample F13 had a higher concentration of the isotope than sample M03 did, the researchers concluded that F13 must have formed at a significantly lower temperature than M03 did.
 
@@ -12925,7 +12902,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The researchers reasoned from a higher oxygen-18 concentration in F13 to a lower formation temperature, so they need evidence that more oxygen-18 goes with colder water. Choice C gives that link: deeper water has more oxygen-18 and is colder, so a septum with more oxygen-18 formed in colder water. Choices A and B both pair higher oxygen-18 with warmer water, which would contradict the conclusion. Choice D also pairs more oxygen-18 with warmer water and conflicts with the text’s point that septa “exactly” reflect the water’s concentration.
 
-137.
+136.
 
 Annual Forest Edge Density by Land Use Capability Class, Chorotega Region, Costa Rica
 | Year | Class VII (very severe limitations on use for crops) | Class VI (severe limitations on use for crops) | Class I-IV (suitable for crops) |
@@ -12948,7 +12925,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. The sentence needs the 1986 high, and the highest 1986 value in the table is 166 for Class I-IV, which is approximately 160. Choice A is wrong because Class VII was 120 in 1986, not 140, and Choices C and D give low values that do not appear for 1986.
 
-138.
+137.
 
 Studies of Cougar Population Density
 | Study authors | Location | Methods | Study area (square kilometers) | Maximum density (cougars per 100 square kilometers) |
@@ -12971,7 +12948,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice B is correct. Sweanor et al. used radio-collar tracking and reported 2.00 cougars per 100 square kilometers, while Choate et al. used helicopter surveying and reported 10.24. If radio-collar tracking underestimates density, Sweanor’s figure is too low, which makes the gap between the two studies “artificially large.” Choice C would make the gap artificially small, since Choate’s higher figure would really be even higher. Choices A and D are about where methods are practical or common, not about how accurate they are.
 
-139.
+138.
 
 Annual Forest Edge Density by Land Use Capability Class, Chorotega Region, Costa Rica
 | Year | Class I-IV (suitable for crops) | Class VIII (cannot be used for commercial crops) | Class VI (severe limitations on use for crops) |
@@ -12994,7 +12971,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice D is correct. The highest 1986 value in the table is 166 for Class I-IV, which is approximately 160. Choice B is wrong because Class VIII was 106 in 1986, not 140, and Choices A and C give low values that do not match any 1986 figure.
 
-140.
+139.
 
 Broken-Wing Display in Various Bird Species
 | Species name | Common name | Order | Performs broken-wing display? |
@@ -13018,7 +12995,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The students claim broken-wing display is “exclusive to shorebirds” (order Charadriiformes). The table shows that the sooty grouse (Galliformes) and the pine warbler (Passeriformes) both perform the display, so birds that are not shorebirds do it too. Choices A, B and C only describe shorebirds that do or don’t perform it, or non-shorebirds that don’t, none of which shows the behavior outside shorebirds.
 
-141.
+140.
 
 The bird species Tachyphonus surinamus (the fulvous-crested tanager) practices a foraging strategy known as sallying (catching insects in flight and returning to a perch to eat them), enabling it to scan for prey and predators simultaneously. Conversely, Percnostola rufifrons (the black-headed antbird), with which T. surinamus shares territory in French Guiana, practices foliage gleaning (picking insects off leaves), substantially limiting the bird’s field of vision while foraging. Biologist Ari Martínez and colleagues hypothesized that the greater vulnerability inherent in the latter strategy is reflected in greater sensitivity to predator warning signals from neighboring species.
 
@@ -13033,7 +13010,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The hypothesis is that the foliage gleaner, P. rufifrons, is more sensitive than the sallying T. surinamus to “predator warning signals from neighboring species.” In Choice D, alarm calls from another local species make P. rufifrons avoid predators while T. surinamus does not react, which is exactly that difference. Choice A shows T. surinamus reacting to P. rufifrons calls but not the reverse, the opposite pattern. Choice B uses random noise, not warning signals, and Choice C shows T. surinamus as the more sensitive bird.
 
-142.
+141.
 
 Broken-Wing Display in Various Bird Species
 | Species name | Common name | Order | Performs broken-wing display? |
@@ -13057,7 +13034,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The students claim broken-wing display is “exclusive to shorebirds” (order Charadriiformes). The table shows that the yellow-billed cuckoo (Cuculiformes) and the pine warbler (Passeriformes) both perform it, so the behavior is not limited to shorebirds. Choices A, B and D only describe shorebirds that do or don’t perform it, or a non-shorebird that doesn’t, none of which shows the behavior outside shorebirds.
 
-143.
+142.
 
 The bird species Corapipo gutturalis (the white-throated manakin) practices a foraging strategy known as sallying (catching insects in flight and returning to a perch to eat them), enabling it to scan for prey and predators simultaneously. Conversely, Philydor pyrrhodes (the cinnamon-rumped foliage-gleaner), with which C. gutturalis shares territory in French Guiana, practices foliage gleaning (picking insects off leaves), substantially limiting the bird’s field of vision while foraging. Biologist Ari Martínez and colleagues hypothesized that the greater vulnerability inherent in the latter strategy is reflected in greater sensitivity to predator warning signals from neighboring species.
 
@@ -13072,7 +13049,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The hypothesis is that the foliage gleaner, P. pyrrhodes, is more sensitive than the sallying C. gutturalis to “predator warning signals from neighboring species.” In Choice A, alarm calls from another local species make P. pyrrhodes avoid predators while C. gutturalis does not react, which is exactly that difference. Choice B shows C. gutturalis reacting to P. pyrrhodes calls but not the reverse, the opposite pattern. Choice C uses random noise, not warning signals, and Choice D shows C. gutturalis as the more sensitive bird.
 
-144.
+143.
 
 High-speed rail (HSR) systems have trains that move at much higher speeds than traditional trains. HSR is expanding in the United Kingdom, Poland, and many other countries around the world. The United States, however, has been slow to build HSR systems. Researchers surveyed United States residents about their attitudes toward HSR. <u>The researchers claim that this survey reveals that there is strong support for building more HSR lines in the United States.</u>
 
@@ -13087,7 +13064,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. The claim is that there is “strong support for building more HSR lines,” and this respondent calls HSR “wonderful” and says the United States needs to build more lines. Choices A and B express a preference for buses or airports instead, and Choice D only describes travel experience without any opinion about building HSR.
 
-145.
+144.
 
 Broken-Wing Display in Various Bird Species
 | Species name | Common name | Order | Performs broken-wing display? |
@@ -13111,7 +13088,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The students claim broken-wing display is “exclusive to shorebirds” (order Charadriiformes). The table shows that the great horned owl (Strigiformes) and the ringed teal (Anseriformes) both perform it, so the behavior occurs outside shorebirds. Choices B, C and D only describe shorebirds that do or don’t perform it, or a non-shorebird that doesn’t, none of which shows the behavior outside shorebirds.
 
-146.
+145.
 
 The bird species Monasa atra (the black nunbird) practices a foraging strategy known as sallying (catching insects in flight and returning to a perch to eat them), enabling it to scan for prey and predators simultaneously. Conversely, Myrmotherula axillaris (the white-flanked antwren), with which M. atra shares territory in French Guiana, practices foliage gleaning (picking insects off leaves), substantially limiting the bird’s field of vision while foraging. Biologist Ari Martínez and colleagues hypothesized that the greater vulnerability inherent in the latter strategy is reflected in greater sensitivity to predator warning signals from neighboring species.
 
@@ -13126,7 +13103,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The hypothesis is that the foliage gleaner, M. axillaris, is more sensitive than the sallying M. atra to “predator warning signals from neighboring species.” In Choice A, alarm calls from another local species make M. axillaris avoid predators while M. atra does not react, which is exactly that difference. Choice B shows M. atra reacting to M. axillaris calls but not the reverse, the opposite pattern. Choice C uses random noise, not warning signals, and Choice D shows M. atra as the more sensitive bird.
 
-147.
+146.
 
 Studies of Cougar Population Density
 | Study authors | Location | Methods | Study area (square kilometers) | Maximum density (cougars per 100 square kilometers) |
@@ -13149,7 +13126,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice B is correct. Quiroga et al. used regular camera trapping and reported 1.26 cougars per 100 square kilometers, while Choate et al. used helicopter surveying and reported 10.24. If camera trapping underestimates density, Quiroga’s figure is too low, which makes the gap between the two studies “artificially large.” Choice A would make the gap artificially small, since Choate’s higher figure would really be even higher. Choices C and D are about where methods are practical or common, not about how accurate they are.
 
-148.
+147.
 
 Impact of Three Key Industries on Oklahoma Economy in 2017
 | Industry | Approximate total contribution by industry | Number of people employed by industry | Average contribution per employee by industry |
@@ -13171,7 +13148,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. Tribal economic activity’s average contribution per employee was \$141,510, higher than construction (\$87,994) and professional services (\$110,157). Choice A is wrong because it employed 51,674 people versus 77,247 in construction; Choice B is wrong because it was not highest in total contribution or employment; Choice D is wrong because construction had the lowest total contribution.
 
-149.
+148.
 
 A creole language is an amalgam of a lexifier, or primary contributor of grammar and vocabulary, with one or more substrates, or secondary contributors. English-lexifying creoles in the Caribbean, such as Virgin Islands Creole, rely on West African substrates, while Hawaiian Pidgin relies on ʻŌlelo Hawaiʻi, the Polynesian language of the Native Hawaiian people, with further contributions from Korean and other East Asian languages, Portuguese, and Spanish. This is a heterogeneous history, even for a creole language. Moreover, numerous similarities are found among the East Asian substrates, as well as between Portuguese and Spanish. Thus, it can be challenging to credit certain words or features of grammar or pronunciation to any one substrate.
 
@@ -13188,7 +13165,7 @@ Explanation: Choice C is correct. The challenge in the text is that, because sev
 
 Choice A is about speakers shifting toward English in some contexts, not about tracing features to substrates. Choice B ends by saying the syntax “confirms” an origin in ʻŌlelo Hawaiʻi, so the source is settled, not uncertain. Choice D credits the “th” substitution to ʻŌlelo Hawaiʻi; the other Polynesian languages it mentions are not named in the text as substrates of Hawaiian Pidgin, so they do not create competing sources.
 
-150.
+149.
 
 Broken-Wing Display in Various Bird Species
 | Species name | Common name | Order | Performs broken-wing display? |
@@ -13212,7 +13189,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The students claim broken-wing display is “exclusive to shorebirds” (order Charadriiformes). The table shows that the sooty grouse (Galliformes) and the sandhill crane (Gruiformes) both perform it, so the behavior occurs outside shorebirds. Choices A, B and C only describe shorebirds that do or don’t perform it, or a non-shorebird that doesn’t, none of which shows the behavior outside shorebirds.
 
-151.
+150.
 
 Organic Compounds Detected in Sequential Extracts from A0106
 | Solvent (sequence #) | Alkanes | Dimethyl sulfides | Naphthalene |
@@ -13237,7 +13214,7 @@ Explanation: Choice A is correct. The rinses were done in order, so a compound f
 
 Choice B gives counts but does not say which extracts hold the compounds, so it does not show either one was still present at the third step. Choice C covers only alkanes and says nothing about dimethyl sulfides being present. Choice D is about the second extract, which shows alkanes were present at the second step but not that any remained for the third, and it shows no dimethyl sulfides at all.
 
-152.
+151.
 
 Economists have demonstrated that herding—in which individuals converge on the same action by imitating the economic decisions of one or more peers—occurs among investors. Investigating whether herding also occurs among nations in matters of economic policy, Maru Etta-Nkwelle examined changes in the foreign currency reserves of emerging economies in various world regions in the years following the widespread financial crisis of 1997. Etta-Nkwelle posited that herding would manifest in regional peer countries converging on the same foreign currency accumulation rate regardless of each country’s observable circumstances. She found that Asian countries showed evidence of herding but African countries did not.
 
@@ -13254,7 +13231,7 @@ Explanation: Choice C is correct. Etta-Nkwelle defined herding as peer countries
 
 Choice A is about what share of reserves is foreign versus domestic currency, which does not explain whether countries converge on the same accumulation rate. Choice B is about which currencies were held, not how fast reserves were accumulated. Choice D describes the crisis’s immediate effects on reserves, but it does not explain why African countries would not later imitate one another’s accumulation rates.
 
-153.
+152.
 
 A team of public transportation experts in Oceanside, California, is creating a new light rail stop for the SPRINTER system that will service a neighborhood in which a stop does not currently exist. To decide where to place the stop, the team is using a survey from ten years ago that asked how far neighborhood residents would be willing to walk to a light rail stop. The team also looked at studies showing that people’s willingness to walk to public transit is influenced by factors like weather and the presence of well-enforced low speed limits for cars. A researcher has argued that the survey does not accurately reflect the feelings of today’s residents of this neighborhood.
 
@@ -13269,7 +13246,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The text says willingness to walk to transit is influenced by factors such as “well-enforced low speed limits.” If speed limit enforcement in the neighborhood has increased substantially in the past ten years, residents’ willingness to walk has likely changed, so the ten-year-old survey may no longer reflect today’s residents. Choice A concerns cyclists, which the text does not link to willingness to walk; Choice B is about current riders’ satisfaction with stops; Choice C describes a weather effect but not a change over the ten years.
 
-154.
+153.
 
 The 1958 production of Maybe Tuesday was the first Broadway show for which Ann Roth was credited as a costume designer. Roth was among the Broadway costume designers interviewed by Sara Jablon-Roberts and Eulanda A. Sanders for their study of historical accuracy in costume design for shows with a historical setting. They found that even designers who value historical accuracy will often include contemporary design elements that don’t fit with the historical period. In a research paper about theatrical costume design, a student argues that costume designers for modern productions of plays such as the musical Our Town (set in the early 1900s) sometimes include such elements unintentionally.
 
@@ -13284,7 +13261,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice A is correct. The student argues that designers sometimes include contemporary elements “unintentionally.” The designer in Choice A says designers’ “habits and tastes” will always be influenced by modern styles, which means modern elements creep in without the designer intending them. Choice B is about the effect of accurate costumes on audiences, Choice C is about a focus on accessories, and Choice D states a principle of accuracy without suggesting any unintended modern elements.
 
-155.
+154.
 
 Average Overlap between Immature Orangutans’ Diets (ID) and Their Mothers’ Diets (MD)
 | Category | individual 8 (female) | individual 17 (male) |
@@ -13307,7 +13284,7 @@ Explanation: Choice A is correct. The hypothesis is that immature males “shoul
 
 Choice B is wrong because 59 is more than half, not “significantly less than half.” Choice C misreads the table: 59 and 76 belong to two different individuals, and 15 and 19 are a different category, not ranges for one individual. Choice D is accurate but describes something both individuals have in common, so it does not show the male–female difference the hypothesis predicts.
 
-156.
+155.
 
 Paleontologist Amane Tajika and colleagues analyzed the shells of two marine mollusks called nautilids that were harvested from New Caledonia. The researchers found that samples from shell sections that formed before hatching, including sample F04, formed in 20–22°C water, whereas samples from sections that formed after hatching, including M27, formed in 13–15°C water. These findings are consistent with the temperatures Fijian nautilids encounter during their corresponding stages of development. Because water temperature varies with depth, a biology student hypothesized that the New Caledonian nautilids lay their eggs at approximately the same depth as Fijian nautilids do.
 
@@ -13322,7 +13299,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The student assumes that since New Caledonian eggs develop at the same temperatures as Fijian eggs and temperature varies with depth, the eggs are laid at the same depth. If water near New Caledonia is colder at any given depth than water near Fiji, then 20–22°C water would be found at a different (shallower) depth there, so matching temperatures would not mean matching depths. Choice A suggests Fijian nautilids lay eggs at the New Caledonian depth, which supports the hypothesis. Choice B is about nautilids after hatching, and Choice D is about 13–15°C water, which is not the egg-stage temperature.
 
-157.
+156.
 
 Brown Bears in Katmai National Park, Alaska
 | Bear identification number | Sex | Age (years) | Approximate weight (pounds) |
@@ -13345,7 +13322,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice D is correct. Bear 122 is 3 years old, younger than bears 117 (6), 157 (7) and 123 (11). Choices A, B and C name older bears.
 
-158.
+157.
 
 Certain species, such as Hay’s Spring amphipods (Stygobromus hayi), lack functional eyes or ocular organs altogether and rely on other mechanisms for navigation. Licheng Yuan and colleagues investigated such mechanisms in the Chinese red-headed centipede (Scolopendra subspinipes mutilans), which has no organs with photoreceptors (light-detecting cells) but can sense and avoid sunlight. The researchers placed individual specimens in a clear container (container 1) connected to a container covered in black tape (container 2) and then exposed the containers to simulated sunlight. They observed a rapid increase in the temperature of the centipedes’ antennae with the onset of exposure, followed by the centipedes’ escape to container 2. Based on their observations, the researchers concluded that thermal receptors in the antennae are likely responsible for light detection in the centipedes.
 
@@ -13360,7 +13337,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The researchers concluded that heat-sensing receptors in the antennae detect light. If covering the antennae with reflective material, which would keep sunlight from heating them, made the centipedes stay in the lit container longer, then heating of the antennae is what triggers their escape. Choice A shows other body parts also heat up, which does not point to the antennae. Choice B shows the centipedes fleeing even when temperatures were reduced, which suggests heat is not what they sense. Choice C compares species and says nothing about how the detection works.
 
-159.
+158.
 
 Some rubber compounds contain zinc oxide nanoparticles (ZnO-NPs), which can leach into waterways and soils via wastewater. In a 2020 study, Ashig Hussain Mir and colleagues found that ZnO-NPs can accumulate in the bodies of silkworms (Bombyx mori). While bioaccumulation of manufactured nanoparticles may be inherently worrisome, it has been hypothesized that ZnO-NP bioaccumulation in invertebrates like B. mori could serve a valuable proxy role, obviating the need for manufacturers to conduct costly and intrusive sampling of vertebrate species—such as black rats (Rattus rattus), commonly used in regulatory compliance testing—for nanoparticle bioaccumulation, as environmental protection laws currently require.
 
@@ -13375,7 +13352,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The hypothesis is that ZnO-NP buildup in B. mori could serve as a “proxy” for buildup in vertebrates such as R. rattus. A proxy is only useful if its measurements predict the other species’ levels, so finding “no reliable correlation” between the two species would undermine it. Choice A describes a fixed ratio, which would let B. mori levels predict R. rattus levels and so supports the hypothesis. Choices B and C describe differences between the species that do not stop B. mori from tracking R. rattus.
 
-160.
+159.
 
 Percentages of Form 4720s Filed and Total Penalties Assessed on Private Foundations, by Taxable Activity, 2005
 | Category | self-dealing | taxable expenditures | undistributed income |
@@ -13396,7 +13373,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. Self-dealing (40%) and taxable expenditures (4%) together account for 44% of penalties, which is smaller than the 55% for undistributed income (not meeting the distribution requirement). Choice B is wrong because self-dealing made up 9% of forms but 40% of penalties, while undistributed income made up 88% of forms but 55% of penalties, so self-dealing penalties were higher on average, not lower. Choice A brings in Form 990 filers, who are not in the data, and Choice D refers to a following year the table does not cover.
 
-161.
+160.
 
 Change in Average Traffic Delay After End of Restriction
 | Time of day | previously restricted | previously unrestricted |
@@ -13421,7 +13398,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The sentence describes a surprising effect: delays grew during periods outside the restricted rush hours and on roads that were never restricted. From 7:00 to 8:00 p.m., which is outside rush hour, delays rose by 2 on previously restricted roads and by 1.1 on previously unrestricted roads, the largest increase for unrestricted roads in the table. Choice A shows a smaller increase (0.6) on only one type of road. Choices B and D refer to rush-hour periods, where increases were expected; Choice D also gives a time span (4:30–7:30 p.m.) that is not in the table.
 
-162.
+161.
 
 Volcanoes Active since 1800 and since 1960 in Two Countries
 | Category | New Zealand | El Salvador |
@@ -13442,7 +13419,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. New Zealand has 8 volcanoes active since 1960, compared with El Salvador’s 3. Choice A reverses this comparison, Choice B is wrong because the numbers since 1800 are 9 and 5, and Choice D is wrong because New Zealand has 9 volcanoes active since 1800.
 
-163.
+162.
 
 Latino Population Share and Share of LOBs in Four US Metropolitan Areas
 | Metropolitan area | Latino population | Latino population share | Number of LOBs | Share of LOBs |
@@ -13465,7 +13442,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. The exception is an area where the share of LOBs is larger than the Latino population share. Only Miami–Fort Lauderdale–West Palm Beach fits: 47.0% of LOBs versus a 43.3% population share. In the other three areas, the population share is larger than the share of LOBs.
 
-164.
+163.
 
 The writer and illustrator of Moominsummer Madness (1970) and many other Moomin stories for children didn’t initially set out to be known as a children’s author. While Tove Jansson accomplished a great deal as a painter and cartoonist, she became widely popular as the creator of the Moomin characters she is still best remembered for today—Moomintroll, Little My, and other eccentric figures. A student who is researching children’s literature asserts that even though this outcome wasn’t what Jansson had intended, <u>she committed to the role she found herself in.</u>
 
@@ -13480,7 +13457,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The student claims that although Jansson did not plan to be known for the Moomins, she “committed to the role.” Choice D shows that commitment: even though she was “intensely private,” she personally answered thousands of fan letters about the Moomins. Choice B suggests she stepped away from Moomin work, and Choices A and C are about her other activities, not her commitment to the Moomin role.
 
-165.
+164.
 
 Editor Jared Shurin’s enormous 2023 anthology The Big Book of Cyberpunk comprises 108 stories. Shurin’s volume is chronologically expansive, featuring such stories as James Tiptree Jr.’s “The Girl Who Was Plugged In” (1973) and Yudhanjaya Wijeratne’s “The State Machine” (2020). In his introduction, Shurin defines cyberpunk as a subgenre of speculative fiction concerning “the influence of technology on the scale, the pace, or the pattern of human affairs”; however, some critics assert that <u>cyberpunk is a literary movement that is in large part aesthetic rather than idea-driven.</u>
 
@@ -13495,7 +13472,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The underlined claim is that cyberpunk is mostly “aesthetic rather than idea-driven.” Choice D says that what sets cyberpunk apart is an affection for 1980s pop culture objects such as mirrored sunglasses, which is a matter of style, not ideas. Choice A lists themes, which supports an idea-driven view. Choice B is about where stories were first published, and Choice C only says Shurin’s definition is too broad.
 
-166.
+165.
 
 Cover crops, such as barley, are planted by many farmers between main growing seasons. While these crops are known for increasing biodiversity, Axel Don and his coauthor argued in a 2015 study that cover crops’ role in supporting soil carbon sequestration deserves more attention. Cover crops remove carbon dioxide (CO2) from the air and convert it to organic compounds; some of these compounds are stored in the soil as soil organic carbon (SOC), which contributes to the buildup of SOC stocks over time. Based on data from numerous farm fields, Don and his coauthor concluded that cover crops contribute meaningfully to soil carbon sequestration and, if widely adopted, could help offset agricultural emissions of atmospheric CO2 and other greenhouse gases.
 
@@ -13510,7 +13487,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. Don and his coauthor concluded that cover crops “contribute meaningfully” to storing carbon in soil. If fields without cover crops have significantly lower SOC stocks than fields with several years of cover crops, then cover crops are building up soil carbon, which fits the conclusion. Choice B compares growing barley alone versus with other cover crops, not cover crops versus none. Choice C is about variation in SOC, not the amount stored. Choice D suggests cover crops sequester less where emissions are high, which would not support their use to offset emissions.
 
-167.
+166.
 
 Editor Jared Shurin’s enormous 2023 anthology The Big Book of Cyberpunk comprises 108 stories. Shurin’s volume is chronologically expansive, featuring such stories as Samuel R. Delany’s “Time Considered as a Helix of Semi-Precious Stones” (1968) and Beth Cato’s “Apocalypse Playlist” (2020). In his introduction, Shurin defines cyberpunk as a subgenre of speculative fiction concerning “the influence of technology on the scale, the pace, or the pattern of human affairs”; however, <u>some critics assert that cyberpunk is a literary movement that is in large part aesthetic rather than idea-driven.</u>
 
@@ -13525,7 +13502,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice B is correct. The underlined claim is that cyberpunk is mostly “aesthetic rather than idea-driven.” Choice B says that what sets cyberpunk apart is an affection for 1980s pop culture objects such as mirrored sunglasses, which is a matter of style, not ideas. Choice C lists themes, which supports an idea-driven view. Choice A only says Shurin’s definition is too broad, and Choice D is about where stories were first published.
 
-168.
+167.
 
 Brown Bears in Katmai National Park, Alaska
 | Bear identification number | Sex | Age (years) | Approximate weight (pounds) |
@@ -13548,7 +13525,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The pattern is that females are smaller than males “of the same age,” so the comparison must use a female and a male of equal age. Bear 319 (female, 10 years, about 330 pounds) and bear 150 (male, 10 years, about 950 pounds) fit this. Choices B, C and D each compare bears of different ages (10 and 7, 10 and 11, and 11 and 7), so they do not illustrate the pattern.
 
-169.
+168.
 
 Potential Land Scarcity for Green Hydrogen Production in 2050 with 10% Solar or 10% Wind Coverage
 | Renewable technology | Italy | Nigeria | United Kingdom |
@@ -13571,7 +13548,7 @@ Explanation: Choice A is correct. A scarcity factor above 1 means there is not e
 
 Choice B says the claim is fully supported, but the United Kingdom’s solar value (1.6) shows insufficient land; the table also says nothing about hydrogen produced per unit of land. Choice C wrongly treats Nigeria as the exception, even though its solar value is below 1, and wrongly includes the United Kingdom. Choice D says no country could use solar, but Italy and Nigeria have solar values below 1.
 
-170.
+169.
 
 Dracula is an 1897 novel by Bram Stoker. In the story, English lawyer Jonathan Harker has traveled to Transylvania to conduct business with Count Dracula at his castle. In his journal, Harker conveys his belief that he has become Dracula’s prisoner: __________.
 

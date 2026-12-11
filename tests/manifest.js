@@ -242,7 +242,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-command-of-evidence.js",
-    "v": "14",
+    "v": "15",
     "added": "2026-10-29"
   },
   {
