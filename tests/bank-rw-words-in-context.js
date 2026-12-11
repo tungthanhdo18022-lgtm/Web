@@ -10867,7 +10867,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator says the seasonal changes on open land are “just as perceptible” to “a close observer” as in woodland, but their signs are “less trite and familiar” than “the bursting of the buds or the fall of the leaf.” So the changes are less noticeable to a casual eye, and “obtrusive” means conspicuous (easily noticed, standing out).
+
+Choice A: “stubborn” describes resistance to change, which has nothing to do with how noticeable the changes are. Choice B: “expansive” refers to size or extent, but the contrast is about how easily the changes are seen. Choice C: “insolent” (rude, disrespectful) describes a person’s behavior, not seasonal changes.
 
 103.
 
@@ -10882,7 +10884,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cot’s romantic paintings altered subjects “to appear more beautiful or heroic than they actually were,” so they exaggerated, or magnified, their positive traits. “Rectify” (correct) and “counteract” (work against) suggest reducing those traits, and “apprehend” (grasp or arrest) does not describe how a painting presents a subject.
 
 104.
 
@@ -10897,7 +10899,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Like cacao, which is “no longer identical” to its wild ancestor, maize “also” differs from its ancestor: a few small kernels became “numerous fleshy kernels.” So maize varies from its ancestor. The other choices do not describe being different from something.
 
 105.
 
@@ -10912,7 +10914,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes a “juxtaposition” of “sleek, contemporary elements and traditional organic materials in a single design,” so the blank must mean combining the two, which is synthesis. “Diffusion” means spreading out, “designation” means naming, and “analysis” means examining parts; none describes bringing elements together in one design.
 
 106.
 
@@ -10927,7 +10929,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Moths that could “detect the pulses” of hunting bats could avoid being caught, so the ability let them evade (escape) predation. “Attain” (achieve) is the opposite, “enact” means carry out, and “annul” means officially cancel, as with a law or contract.
 
 107.
 
@@ -10942,7 +10944,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Vernet’s romantic paintings altered subjects “to appear more beautiful or heroic than they actually were,” so they exaggerated, or magnified, their positive traits. “Counteract” (work against) and “rectify” (correct) suggest reducing those traits, and “apprehend” (grasp or arrest) does not describe how a painting presents a subject.
 
 108.
 
@@ -10957,7 +10959,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The technologies enable observation “without a human presence in the field,” and the examples show them working in “inaccessible areas of wetlands where traditional observation methods fail.” So they have overcome long-standing problems in wildlife research, which is what “surmounted” means.
+
+Choice A: “attributed” means credited or assigned to a cause, which does not describe solving challenges. Choice B: “underpinned” means supported or strengthened, the opposite of overcoming a challenge. Choice D: “subjugated” means brought a people or territory under control by force, which does not fit research challenges.
 
 109.
 
@@ -10972,7 +10976,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Pils’s romantic paintings altered subjects “to appear more beautiful or heroic than they actually were,” so they exaggerated, or magnified, their positive traits. “Rectify” (correct) and “counteract” (work against) suggest reducing those traits, and “apprehend” (grasp or arrest) does not describe how a painting presents a subject.
 
 110.
 
@@ -10987,7 +10991,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Scales are known for color and pattern, but their role “goes beyond visual display”: they “also detach when moths are caught in a spiderweb.” This describes a second use, so the word is utility (usefulness). “Frailty” (weakness) misses the point that this is a function, “tendency” is too vague, and “attractiveness” is limited to the visual display the sentence says is exceeded.
 
 111.
 
@@ -11002,7 +11006,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The corpus shows that “go” is “the seventh most commonly used verb,” and this supports the linguist’s assumption, so the assumption is that “go” is ubiquitous (found everywhere, very common). Frequency data says nothing about whether the word is misused, diminishing or authoritative.
 
 112.
 
@@ -11017,7 +11021,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Participants made “small ear movements without realizing it,” which suggests humans may have some capacity (ability) to wiggle their ears. “Weakness,” “kindness” and “job” do not fit the finding.
 
 113.
 
@@ -11032,7 +11036,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Reviewers “praised the book” and it won an award, so the response to (reaction to) the book has been very positive. Neglect, confusion and inspiration do not match praise and an award.
 
 114.
 
@@ -11047,7 +11051,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Pale hearts in teleosts were “once thought to be related to their polar habitats,” but researchers have now found pale hearts in “tropical teleost species” as well. If the trait shows up in both cold and tropical habitats, it may not depend on habitat at all, so it could be irrespective of (unrelated to) habitat.
+
+Choice B: “mediated by” habitat would mean habitat brings it about, which is the old idea the new finding challenges. Choice C: myoglobin deficiency cannot be “predictive of” habitat if it appears in both polar and tropical species. Choice D: nothing in the text suggests the deficiency is “obscured by” (hidden by) habitat.
 
 115.
 
@@ -11064,7 +11070,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. León and Eugene leave home, but Andrew decides not to go with them; the narrator thinks Andrew “did not like to follow their ways.” He did not want to copy what his brothers were doing, so “follow” means imitate.
+
+Choice A: “justify” means defend or give reasons for, but Andrew is choosing not to act like his brothers, not explaining their choices. Choice C: “mention” would mean Andrew simply did not like talking about their ways, which does not explain why he stayed. Choice D: “restore” means bring back, which does not fit.
 
 116.
 
@@ -11079,7 +11087,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers found links between glucosinolates and “growth conditions,” but “Although” signals a limit: the variations could not be credited to soil microbes “specifically,” so they could not be attributed to them. “Forestalled by” (prevented by), “subverted by” (undermined by) and “excluded from” do not describe identifying a cause.
 
 117.
 
@@ -11094,7 +11102,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Reviewers “praised the book” and it won an award, so the response to (reaction to) the book has been very positive. Inspiration, neglect and confusion do not match praise and an award.
 
 118.
 
@@ -11109,7 +11117,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researchers found links between glucosinolates and “growth conditions,” but “Although” signals a limit: the variations could not be credited to soil microbes “specifically,” so they could not be attributed to them. “Subverted by” (undermined by), “excluded from” and “forestalled by” (prevented by) do not describe identifying a cause.
 
 119.
 
@@ -11124,7 +11132,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence says developments at the “earlier Mirador sites” were “a historical precondition for the sophistication” of later cities. Caracol, a later city, built on those achievements, so it was a beneficiary of them (it gained from them).
+
+Choice A: an “antithesis” is a direct opposite, but the text describes a debt, not a contrast. Choice B: a “replica” is a copy, but the text says the earlier sites made later sophistication possible, not that Caracol copied them. Choice D: an “archetype” is the original model, which reverses the order; the Mirador sites came first, not Caracol.
 
 120.
 
@@ -11139,7 +11149,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The staff “consulted numerous sources to ensure the accuracy of the displays,” which shows careful, thorough research, or rigor. “Shallowness” is the opposite, and the text says nothing about the research being new (“novelty”) or little known (“obscurity”).
 
 121.
 
@@ -11154,7 +11164,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The fellowship “was created to honor” exceptional artists, so it was given to Derrane to celebrate (honor) his contributions. Choosing, discovering and investigating are not ways of honoring someone.
 
 122.
 
@@ -11169,7 +11179,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Humidity is maintained “To prevent excessive microbial growth,” but “Nonetheless” signals that fungi can still grow when humidity rises above the maximum. So they can proliferate (multiply rapidly). “Abate” (decrease) is the opposite, and “recalibrate” (readjust) and “rehabilitate” (restore to health) do not describe fungal growth.
 
 123.
 
@@ -11184,7 +11194,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The artists are “creating this new sound,” so they are developing a new genre. The genre is new, so they cannot be repeating, remembering or correcting it.
 
 124.
 
@@ -11199,7 +11209,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The murals benefit their communities by “enhancing public spaces and encouraging people from different backgrounds to work together,” so the projects enrich (improve) them. The other choices do not describe benefits.
 
 125.
 
@@ -11214,7 +11224,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Pazcoguin wanted “a forthright, open portrait of ballet culture,” and the book is “a testament to that original concept,” so it is unusually candid (frank and honest). “Aloof” (distant, reserved) is the opposite of open, and nothing in the text says the book is especially detailed (“meticulous”) or full of ideals (“idealistic”).
 
 126.
 
@@ -11229,7 +11239,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The portrayals are “unflattering,” and the Scarlet Witch example ends by “showing the dangers of possessing great power.” A portrayal that shows the danger of something serves as a warning, so the word is admonitions (cautionary warnings).
+
+Choice A: “exonerations” (clearings from blame) would defend the characters, not show them losing control and harming others. Choice C: “obfuscations” (deliberate confusions) does not fit, since the example makes a clear point. Choice D: “venerations” (acts of deep respect) contradicts “unflattering.”
 
 127.
 
@@ -11246,7 +11258,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Peter makes a calculation “after consulting the ship’s chart,” meaning after looking at and studying it for information, or considering it. He is not advising, thwarting (blocking) or persuading a chart.
 
 128.
 
@@ -11261,7 +11273,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Ice appeared in winter, and “repeat observations in other seasons revealed no ice,” which shows the ice comes and goes with the seasons. So the observations confirmed its seasonal nature. They came after the ice was seen, so they did not predict it; they did not neglect it; and they show that the ice is seasonal without explaining why.
 
 129.
 
@@ -11276,7 +11288,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The colon introduces the finding: “although the government regularly defaulted on debt,” it ran a larger surplus than Britain, a “model of fiscal virtue.” Defaulting on debt while running a large surplus is a surprising mismatch, which is an incongruity.
+
+Choice B: a “harbinger” is a sign of something to come, but the finding describes two facts about the same government, not a sign of a future event. Choice C: a “sanction” is an official approval or penalty, which the analysis does not describe. Choice D: an “exemplar” is a model to imitate; the model of fiscal virtue in the text is Britain, and a government that regularly defaulted is not presented as one.
 
 130.
 
@@ -11291,7 +11305,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The second sentence describes sashiko’s origins as a “working-class mending technique” born of “economic necessity” that “conserved valuable cotton scraps.” This describes a context of scarcity and thrift, or austerity. Using sashiko patterns as mere ornament could hide that background.
+
+Choice A: “cohesion” (unity) is not what the origins describe. Choice B: “disparity” (inequality or difference) would require a comparison between groups, which the text does not make. Choice C: “dynamism” (energy, constant change) does not match a technique driven by need and saving material.
 
 131.
 
@@ -11306,7 +11322,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tools made of wood and other organic materials are perishable, so little evidence survives. One well-preserved find at a single site, Gantangqing, cannot show that populations “throughout East Asia” made such tools, so the broad claim remains conjectural (based on guesswork, not proven). The word “despite” fits: even with this find, the claim is still unproven.
+
+Choice A: “circular” describes reasoning that assumes its own conclusion, which the text does not discuss. Choice C: “disprovable” misses the issue; the problem is a lack of evidence to prove the claim, not a way to disprove it. Choice D: “elusive” means hard to find or grasp, which might describe evidence but not a claim that people are making.
 
 132.
 
@@ -11321,7 +11339,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Authors helped “shape” a “distinctly Mexican literary tradition,” so literature was a medium through which the nation realized (brought into being) its identity. “Overcame,” “decried” (criticized) and “evaded” are all negative and contradict the nation building its own identity.
 
 133.
 
@@ -11336,7 +11354,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The example evaluates research through “a count of other scholars’ citations,” so the method is to enumerate (count) references to the research. “Abridge” (shorten), “transpose” (switch the order of) and “circumvent” (get around) do not describe counting.
 
 134.
 
@@ -11351,7 +11369,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Once together” shows the scholars gathered to talk, so they convened (came together for a meeting). The other choices do not mean meeting.
 
 135.
 
@@ -11366,7 +11384,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The blank describes forms such as “the poem” that stay “recognizable as such even as they evolve,” in contrast with new, “pathbreaking” forms. So they are established (long-standing, accepted) forms. “Innovative” describes the pathbreaking forms instead, and “elusive” and “ambiguous” contradict being recognizable.
 
 136.
 
@@ -11381,7 +11399,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The entries were hoaxes, “invented entries” for a town and a general, so they were finally recognized as fictitious (made up). “Conscientious” (careful), “straightforward” and “profound” do not describe fake entries that had to be deleted.
 
 137.
 
@@ -11396,7 +11414,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The corpus shows that “life” is “the ninth most commonly used noun,” and this supports the linguist’s assumption, so the assumption is that “life” is ubiquitous (found everywhere, very common). Frequency data says nothing about whether the word is authoritative, diminishing or misused.
 
 138.
 
@@ -11411,7 +11429,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Shakespeare’s influence is “clear” in literature and “similarly” so in other media, so it is apparent (easy to see). “Subtle” is the opposite, and nothing suggests it is unusual or excessive.
 
 139.
 
@@ -11426,7 +11444,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Thorne was a “staunch defender of unregulated markets,” but “However” signals a reversal: he now argues for “strict government oversight.” So he renounces (formally rejects) his former views. He does not discover his own views, “complains” would need an added preposition, and “denotes” means indicates.
 
 140.
 
@@ -11441,7 +11459,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text is about “how country music fans find new songs,” so fans look on social media to discover new music. Repeating, memorizing and calculating are not ways of finding new songs.
 
 141.
 
@@ -11456,7 +11474,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The engineers changed the high-temperature method “by introducing a specific catalyst” so it works at room temperature, so they modified it. They did more than examine it, and “guaranteed” and “organized” do not describe changing a process.
 
 142.
 
@@ -11471,7 +11489,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After the museum’s collection, visitors can “turn to Chicago’s streets” for more art, which adds to their experience, so they supplement it. “Mitigate” (lessen) and “provoke” do not fit, and one satisfies a desire, not an experience.
 
 143.
 
@@ -11486,7 +11504,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Crain “incorporated” hymns into folk-pop and Pura Fé “combined” Indigenous rhythms with R&B, so these artists merge Indigenous music with other styles. Comparing, replacing and exaggerating do not mean combining.
 
 144.
 
@@ -11501,7 +11519,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Dutcher “incorporated” traditional songs into experimental pop and Pura Fé “combined” Indigenous rhythms with R&B, so these artists fuse (blend) Indigenous music with other styles. The examples show combining, not analyzing, acquiring or exaggerating.
 
 145.
 
@@ -11516,7 +11534,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The team has spotted “over one hundred” satellites, while many astronomers are happy with “only one or two,” so its discoveries have been plentiful (numerous). The other choices do not describe a large number.
 
 146.
 
@@ -11531,7 +11549,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Too much emphasis on invention creates a “pro-innovation bias,” and the next sentence calls it “the dominant view.” A dominant bias spreads throughout the field, so it pervades (is present throughout) studies of the history of technology, and attention to discontinuance is needed as “a necessary corrective.”
+
+Choice B: “foments” means stirs up or provokes, such as trouble; the bias shapes existing studies rather than provoking them. Choice C: “abridges” means shortens, which says nothing about a bias running through the field. Choice D: “supersedes” means replaces; the bias is part of the studies, not a replacement for them.
 
 147.
 
@@ -11546,7 +11566,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says elements of the mission style “have been reproduced throughout the state,” and the Santa Fe Depot is given as an example, so its design copies, or imitates, the mission style. Choice A (“renovate”) means repair an existing building, and Choices C (“reject”) and D (“neglect”) contradict the idea that the style was reproduced.
 
 148.
 
@@ -11561,7 +11581,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The study “raised concern,” and the text has just said that healthy genetic diversity supports the bees’ robustness. A finding would be worrying only if diversity were lacking, so the study must have revealed a “paucity” (a scarcity or shortage) of diversity. The note that the study also saw potential “to enhance the number of bees” carrying new variants fits this: it suggests a way to add diversity that is currently low.
+
+Choice B (“redundancy,” an unnecessary excess) suggests too much diversity, which would not cause concern. Choice C (“disparity,” an inequality or gap between things) does not describe an amount of diversity and gives no reason for worry. Choice D (“repository,” a storehouse) suggests the bees hold a rich supply of diversity, the opposite of a concerning finding.
 
 149.
 
@@ -11576,7 +11598,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because A. vittata “corresponds in physiology, behavior, and ecology” to other endangered Amazona species, the approach that worked for it could likely be repeated with them, so it may be “replicable” across the genus. Choices B (“comprehensible”), C (“observable”) and D (“redeemable”) do not express the idea of repeating a successful approach with similar species.
 
 150.
 
@@ -11591,7 +11613,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The colon explains the blank: the language keeps “the same pleasant musical quality on the page,” so the poems are “melodic.” The other choices do not describe a pleasant musical quality, and “jarring” means the opposite.
 
 151.
 
@@ -11606,7 +11628,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The example describes firms that “locate near one another” to share a pool of skilled workers, so agglomeration economies are the benefits firms enjoy when they gather, or “concentrate,” in a region. Choice A (“dissipate”) means scatter, the opposite; Choice C (“recur”) means happen again; and Choice D (“terminate”) means end, none of which describes firms clustering together.
 
 152.
 
@@ -11621,7 +11643,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The second sentence describes the long literary history of Hawai’i, from traditional Kānaka Maoli stories to earlier writers, so that history came before Tonouchi’s work: his work is “preceded” by it. The other choices do not fit: a history cannot summarize, overlook, or replace (“supplant”) his work.
 
 153.
 
@@ -11636,7 +11658,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mukherjee et al. claim that “low financial stakes reduce loss aversion.” To test that claim, Mrvka et al. would need scenarios with low stakes, that is, “nominal” (very small, token) amounts of money.
+
+Choice B (“indeterminate,” not clearly fixed) and Choice C (“negotiable,” open to bargaining) say nothing about whether the stakes are low. Choice D (“idiosyncratic,” peculiar to one person) also has nothing to do with the size of the amounts being tested.
 
 154.
 
@@ -11651,7 +11675,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence says pricing made a “much less pronounced contribution” than distribution breadth, but it still contributed, so pricing was hardly “immaterial to” (far from irrelevant to) brand success. Choice A (“contingent on”) reverses the relationship, saying pricing depends on success; Choice B (“determinative of”) would mean hardly decisive for, which clashes with “though” and the idea that pricing still mattered; Choice D (“uncharacteristic of”) does not make sense here.
 
 155.
 
@@ -11666,7 +11690,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conjecture was posed in 1611 and not proved until 2005, “before yielding” to Hales, so for centuries it “confounded” (baffled) many mathematicians. A problem cannot disregard, indoctrinate, or appease people (Choices A, B and D).
 
 156.
 
@@ -11681,7 +11705,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text explains that long corollas “impede broad access” to the nectar, which helps the plant save resources for “more efficient pollinators.” Hummingbirds with bills “shorter than the corolla” cannot easily reach the nectar, so the long corolla may “deter” (discourage) their visits.
+
+Choice A (“obscure”) means hide or make unclear, which does not describe how the plant affects visits. Choice B (“concentrate”) and Choice C (“induce,” bring about) suggest the corolla attracts these birds, the opposite of a structure that impedes access to them.
 
 157.
 
@@ -11696,7 +11722,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first says vegetation improves air quality partly through ventilation. “However,” the Romanian data show that on busy streets with many trees, “ventilation has minimal effect on the air quality.” So the benefit does not always actually happen; it is not always “realized.”
+
+Choice A (“immoderate,” excessive) would mean the benefit is sometimes too large, but the data show it is sometimes too small. Choice C (“unappreciated”) is about people failing to value the benefit, yet the text calls it “often-cited.” Choice D (“compressed”) does not describe whether a benefit occurs.
 
 158.
 
@@ -11711,7 +11739,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In contrast with collections of polite readings favored by elites, the HM leans toward “popular entertainments” and practical texts, so it reflects a strong “proclivity” (natural inclination or preference) toward them. Choice A (“skepticism”) and Choice D (“ambivalence”) suggest doubt or mixed feelings, not a strong preference, and Choice C (“sagacity,” wisdom) does not take “toward” this way.
 
 159.
 
@@ -11726,7 +11754,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The particles’ ability to detect biomarkers comes from their physiochemical properties, so the function “derives” from them. The other choices (“deviates,” “withdraws,” “refrains”) do not describe something having its source in something else.
 
 160.
 
@@ -11741,7 +11769,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The entries were hoaxes that persisted “before they were finally recognized as falsehoods,” so knowledgeable readers should have realized they were fake, or “spurious.”
+
+Choice B (“scrupulous,” careful and honest) is the opposite of a hoax. Choice C (“palpable,” obvious or tangible) does not mean false; it describes how easy something is to notice, not what readers should have realized about it. Choice D (“compulsory,” required) has nothing to do with whether entries are true.
 
 161.
 
@@ -11756,7 +11786,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Humidity is controlled to prevent “excessive microbial growth,” but “Nonetheless,” bacteria can still multiply rapidly, or “proliferate,” when local humidity exceeds the maximum. Choice A (“abate,” lessen) is the opposite of what high humidity would cause, and Choices B (“recalibrate”) and D (“rehabilitate”) do not describe bacterial growth.
 
 162.
 
@@ -11771,7 +11801,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Unlike his impulsive predecessor, the director “carefully analyzed every potential risk,” which shows “circumspection” (caution and careful thought). The other choices describe fairness, repeatability, and gradual loss, not careful caution.
 
 163.
 
@@ -11786,7 +11816,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The critics praised one film as “a vital artifact of its time” and the other as “electrifying,” so they “commended” (praised) the films. The other choices do not describe praise.
 
 164.
 
@@ -11801,7 +11831,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Once the batteries stop working, the devices are thrown away, which means the gadgets cannot “function” (work) without working batteries. Choices A (“expand”), C (“decide”) and D (“separate”) do not explain why dead batteries make the devices useless.
 
 165.
 
@@ -11816,7 +11846,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis lacked “empirical data,” and the fossil discovery now makes the theory “difficult to dismiss,” so the discovery supports and emphasizes the argument, which is what “underscore” means. Choice D (“undermine”) is the opposite; Choice A (“create”) is wrong because the argument already existed; Choice B (“congratulate”) does not make sense for evidence.
 
 166.
 
@@ -11831,7 +11861,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Scholars are expanding their focus to senior citizens, which corrects, or redresses, the trend of “overemphasizing teenagers and young adults.” Choices A (“Exacerbating,” making worse) and C (“Epitomizing,” being a perfect example of) suggest the scholars are continuing the trend, and Choice D (“Precluding,” preventing in advance) does not fit a trend that is already “long-standing.”
 
 167.
 
@@ -11846,7 +11876,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Wilson’s book was “among the presenter’s favorite books as a child” and inspired her career, so she had “an affinity for” (a natural liking for) the work. Choices A (“complacency,” self-satisfaction) and B (“ambivalence,” mixed feelings) do not express the fondness the text describes, and Choice D (“a stipulation,” a condition) does not make sense.
 
 168.
 
@@ -11861,7 +11891,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The next sentence restates the idea: “Once wearing clothing turned into a widespread, familiar practice.” So clothing became “ubiquitous” (found everywhere). Choices B (“divisive”), C (“provisional,” temporary) and D (“feasible,” possible) do not mean widespread.
 
 169.
 
@@ -11876,7 +11906,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text gives two reasons the war is not well remembered in Britain: it is “overshadowed” by the conflict with Napoleonic France, and it left Britain neither gaining nor losing “significant territory or position.” Both reasons point to a weak, uncertain place in memory, so the war has “a tenuous” place.
+
+Choice B (“an enduring”) and Choice D (“a conspicuous,” highly noticeable) say the war is strongly remembered, which the reasons contradict. Choice C (“a contentious,” disputed) suggests controversy, but the text describes the war as overlooked, not argued over.
 
 170.
 
@@ -11896,7 +11928,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker is looking at the cliffs again, so “behold” means “regard” (look at). The speaker does not own (Choice B), escape (Choice C), or ignore (Choice D) the cliffs.
 
 171.
 
@@ -11911,7 +11943,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The misconception is disproved by the fact that the painters “employ a range of styles,” from traditional tribal arts to modernism to blends of traditions. A range of styles disproves the idea that Native art is all alike, or “homogeneous.”
+
+Choice A (“uncontroversial”) is not challenged by variety of style; the text says nothing about controversy. Choice B (“individualistic”) would actually be supported, not disproved, by artists working in many different ways. Choice C (“theoretical”) has nothing to do with the range of styles the text describes.
 
 172.
 
@@ -11926,7 +11960,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The counts are “underestimates” because many scientists believe there are “hundreds of species from this time that we have not discovered,” so most extinct animals are “unknown.” Choices A (“applicable”), B (“controversial”) and D (“interconnected”) do not explain why the counts would be too low.
 
 173.
 
@@ -11941,7 +11975,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence contrasts how Fauset’s editing work was “largely eclipsed by her success as a novelist” with recent scholarship that explores her “instrumental role” at The Crisis. That scholarship brings the editing work to the front of attention, so her contributions “are foregrounded.”
+
+Choice B (“remain obscure”) contradicts the recent scholarship that highlights her work. Choice C (“are subsumed,” absorbed into something larger) repeats the old situation of being eclipsed, not what the new scholarship does. Choice D (“seem anomalous,” seem out of place) is not supported; the scholarship presents her role as central, not odd.
 
 174.
 
@@ -11956,7 +11992,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A zero-day flaw is “unknown to software vendors,” so the challenge is to find, or “identify,” the vulnerability “before malicious actors can find” it. Choice D (“leveraging”) is what hackers do, and Choices A (“reassuring”) and B (“asking”) do not make sense with “the vulnerability’s existence.”
 
 175.
 
@@ -11971,7 +12007,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Weissenbruch’s painting “instead focuses on something decidedly mundane,” so it avoids, or eschews, the mythological and heroic subjects of the establishment painters. Choices B (“Expounding,” explaining in detail), C (“Caricaturing”) and D (“Appraising,” evaluating) all suggest the painting engages with those grand subjects, which “instead” rules out.
 
 176.
 
@@ -11986,7 +12022,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence contrasts the differences between blue holes and cenotes with what they share: “both are water-filled sinkholes” formed in the same way. Because of their differences, they are not usually seen as “analogous” (similar), “but” they actually have this similarity. Choice A (“distinct”) is the opposite, since their differences would make people see them as distinct; Choices B (“incongruous”) and D (“explicable”) do not set up the contrast with “but.”
 
 177.
 
@@ -12001,7 +12037,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The examples show Polynesian languages with few consonants: Tokelauan has “eleven” and ’Ōlelo Hawai’i has “eight,” while the global median is “over twenty-two.” So these languages have “a modest” (small) array of consonant sounds.
+
+Choice A (“a musical”) describes how the sounds might feel, which the numbers say nothing about. Choice B (“an unvarying”) is not supported, since the two examples have different numbers of consonants. Choice C (“an exclusive,” restricted to one group) is not shown; the text compares only the number of consonants, not whether other languages share them.
 
 178.
 
@@ -12016,7 +12054,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The herbarium specimens “represent only brief moments” in a plant’s development, which is a limitation. Studies of live plants would fill that gap, so combining the two would “complement” the research and give “a fuller understanding.”
+
+Choice A (“Anticipating”) means coming before, but the herbarium research already exists. Choice B (“Foregrounding”) would mean giving the herbarium research more emphasis than the live-plant studies, which does not fix its limitation. Choice D (“Categorizing”) means sorting into groups and does not describe adding one kind of study to another.
 
 179.
 
@@ -12033,7 +12073,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The post gave directions to the village, but people “never came there,” so they never “followed” the direction. Choices A (“Approved”), B (“Altered”) and C (“Allowed”) do not explain why no one came to the village.
 
 180.
 
@@ -12050,7 +12090,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The “figures” are “moving down the road” and are then called “strollers,” so they are people seen as dark shapes, or “human shapes.” Choices A, B and C give number-related meanings of “figures” that do not fit people walking on a road.
 
 181.
 
@@ -12065,7 +12105,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The data are stored on “technologies that are now obsolete,” so the project must rescue, or “salvage,” the data to make them available to Petro. Choices B (“improve”), C (“amend,” change) and D (“simplify”) suggest altering the data, not rescuing them from outdated storage.
 
 182.
 
@@ -12080,7 +12120,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The colon introduces an explanation: the ancestry of Oneida white corn traces back step by step, to a population in Arizona “circa 275 BCE,” then to “older populations in northern Mexico,” and finally to southern Mexico around “7000 BCE.” Corn reached the Oneida through a long series of stages across places and time, so its spread was “incremental” (happening in gradual steps).
+
+Choice A (“idiosyncratic,” peculiar or unusual) is wrong because the text says other eastern tribes’ varieties share this pattern. Choice B (“opaque,” unclear) contradicts the clear lineage the text lays out. Choice C (“volatile,” unstable or erratic) is not supported by the steady, step-by-step path described.
 
 183.
 
@@ -12095,7 +12137,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subjects’ eyes looked at “where the target ball would have gone if the ball that altered its path did not exist.” Imagining what would have happened under conditions that did not actually occur is “counterfactual” thinking.
+
+Choice A (“ambivalent,” having mixed feelings) does not describe the eye movements. Choice C (“analogical,” based on comparison with a similar case) and Choice D (“associative,” based on linking ideas together) do not capture the key point: picturing an alternative outcome that did not happen.
 
 184.
 
@@ -12110,7 +12154,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text contrasts “tools of abstraction” that examine “broad phenomena” with microhistories that focus on “singular individuals” to show how events were experienced “at a human level.” The contrast implies that broad methods wipe out, or “efface,” the particularity of individuals.
+
+Choice A (“misconstrue,” interpret wrongly) goes too far: the text says these methods leave individuals out, not that they misread them. Choice C (“preempt,” act before or prevent in advance) does not describe losing individual detail. Choice D (“accentuate,” emphasize) is the opposite of the point, since microhistories are needed to bring that particularity back.
 
 185.
 
@@ -12125,7 +12171,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The CCZ’s biota is “poorly sampled,” and the samples “cannot be presumed to be representative,” so there is no reliable basis for estimating how many other invertebrates live there. The number is therefore “inestimable” (impossible to estimate).
+
+Choice A (“infinitesimal,” extremely small) claims a size the text gives no basis for, and two new species were just discovered. Choice B (“verifiable”) is the opposite of what poor sampling allows. Choice C (“tenuous,” weak or flimsy) describes a claim or link, not an unknown number.
 
 186.
 
@@ -12140,7 +12188,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The minaret is one of the features “almost always included” in mosque designs, a “standard” feature, so it is a “hallmark” (a typical, distinguishing feature) of mosque architecture. Choices A (“rejection”), C (“duplicate”) and D (“motivation”) do not describe a characteristic feature.
 
 187.
 
@@ -12155,7 +12203,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The example says many subscribers kept paying long after they “had stopped valuing their subscriptions,” and sellers “profited from those customers’ passivity.” This passivity, a tendency to stay in the current state rather than act, is consumer “inertia,” and the model benefits retailers when it is high.
+
+Choice B (“evasion,” avoiding something) does not describe simply failing to cancel. Choice C (“decisiveness”) is the opposite of passivity; decisive consumers would cancel promptly. Choice D (“turnover,” customers leaving and being replaced) would hurt a subscription business rather than benefit it.
 
 188.
 
@@ -12170,7 +12220,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The theory says higher wages raise productivity through loyalty. But when the raises are paid for by cutting staff hours, “the resulting workplace stress negates any gains in morale.” A strategy that cancels out the intended gains weakens, or undermines, the theory’s intended benefits.
+
+Choice A (“imply”) does not describe cancelling out benefits. Choice B (“promote”) and Choice D (“extend”) say the strategy helps or enlarges the benefits, the opposite of what “negates” shows.
 
 189.
 
@@ -12185,7 +12237,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Government records give a “precise timeline” but “lack insight into the personal motivations” of leaders. Adding diaries and letters fills that gap, so they “complement” the records and produce a fuller, “more nuanced” narrative. Choices A (“Categorizing”), C (“Foregrounding”) and D (“Anticipating”) do not describe pairing one source with another to fill in what it lacks.
 
 ## Reading and Writing
 
@@ -12202,7 +12254,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The book’s reception “has been very good,” and it won an award, so reviewers, booksellers and librarians have “recommended” it. The other choices describe negative or neglectful reactions.
 
 2.
 
@@ -12217,7 +12269,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Edwards’s works are “widely praised,” so he receives substantial “acclaim” (public praise). Guidance, sympathy and tolerance (Choices A, C and D) are not the same as praise.
 
 3.
 
@@ -12232,7 +12284,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the app’s “main purpose” was sharing locations and calls image-sharing the “secondary feature.” So image-sharing was “subordinate to” (ranked below, less important than) the main purpose.
+
+Choice B is wrong because nothing says image-sharing was copied or repeated in the location feature. Choice C is wrong because image-sharing was not taken out of the main purpose; it was a separate feature. Choice D is wrong because “intrinsic to” means an essential part of, which contradicts calling image-sharing a “secondary feature.”
 
 4.
 
@@ -12247,7 +12301,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text contrasts where Hernandez’s works are shown now (in museums) with where her early murals “were displayed” (outdoor public spaces), so “displayed” fits. Choice A makes no sense for works that already exist, and Choices C and D do not set up the contrast between places of display.
 
 5.
 
@@ -12262,7 +12316,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The trend of giving only numbers is explained by the cause that follows: there are over 500,000 known bodies. To be “attributed to” something means to be caused by it. “Referred,” “alluded” and “entrusted” do not express a cause.
 
 6.
 
@@ -12277,7 +12331,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. High flow velocity keeps particles suspended, so when velocity drops, suspension stops and particles are “thus deposited.” “Interrupting” (stopping) fits. Choices A and D would mean increasing or speeding up suspension, the opposite of what happens, and Choice B (“obscuring,” hiding) does not describe a physical effect on suspension.
 
 7.
 
@@ -12292,7 +12346,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence says fragmentation “inevitably” leads to “alterations to local ecological processes,” and the rest of the sentence discusses how “the changes” affect different caterpillar species. So fragmentation must bring about these changes, and “engenders” means causes or produces.
+
+Choice B (“attenuates,” weakens) would mean fragmentation reduces the alterations, but the text treats the changes as real effects with an impact. Choice C (“preempts,” prevents or forestalls) would mean the alterations do not happen, which contradicts “the changes will likely have a greater impact.” Choice D (“subsumes,” includes within a larger category) does not describe fragmentation producing changes.
 
 8.
 
@@ -12307,7 +12363,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The extinct animals may have had air sacs linked to tubelike extensions in their bones, and “such structures are found in modern birds.” Because birds share these structures, paleontologists use bird respiratory systems as stand-ins to study the extinct animals’ systems. “Proxies for” means substitutes or stand-ins for.
+
+Choice A (“emissaries for”) means messengers or representatives sent on a mission, which does not fit body systems. Choice B (“harbingers of”) means signs that come before something, but birds came after these long-extinct animals. Choice D (“subordinates of”) means lower in rank, which says nothing about why birds are useful for study.
 
 9.
 
@@ -12322,7 +12380,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If charities compensate donors for nuisance costs, they will “favor attracting a few large donors over many small donors.” That makes sense only if the nuisance cost is about the same whatever the donation size: paying one large donor’s cost is cheaper than paying many small donors’ costs. So the costs are “independent of” (not affected by) donation size.
+
+Choice A (“supplemental to”) means added on to, which does not explain the preference for large donors. Choice B (“predictive of”) would mean the costs indicate donation size, the opposite of the logic. Choice D (“subsumed in,” included in) would make the costs part of the donation, which the text does not suggest.
 
 10.
 
@@ -12337,7 +12397,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The fellowship was created “to raise public awareness” about exceptional artists, so giving it to Samten serves to “promote” (draw attention to) his contributions. Choices A, B and C do not describe raising awareness of someone’s work.
 
 11.
 
@@ -12352,7 +12412,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Renewables already make up “over 60%” of Chile’s electricity, and Chile is in an “advantageous position” because of its resources, so it could “augment” (increase) that proportion. Choice A (“induce”) means to cause, not to increase. Choice C (“alleviate,” lessen) and Choice D (“exhaust,” use up) suggest reducing the proportion, which does not fit an advantage.
 
 12.
 
@@ -12367,7 +12427,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. We “do not know enough” to say “with certainty” what the statue meant, so firm claims about it should be treated “skeptically” (with doubt). The other choices do not express doubt.
 
 13.
 
@@ -12382,7 +12442,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The artworks are inaccessible because they need software like Adobe Flash, which was “discontinued in 2021,” so the software is “defunct” (no longer in use). Choice D (“ubiquitous,” everywhere) is the opposite, and Choices A and B do not explain why the works can no longer be viewed.
 
 14.
 
@@ -12397,7 +12457,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The blank describes forms like the short story, which are contrasted with “rarer” forms that are “unclassifiable.” So the short story is a standard, established form, and “orthodox” means conventional. Choices A (“neutral”) and C (“intermediate”) do not mean standard, and Choice B (“equivocal,” unclear) better describes the unclassifiable forms, not the short story.
 
 15.
 
@@ -12412,7 +12472,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The “but” says nineteenth-century writers should be considered “just as integral” to the canon, which implies that post-Revolution works take up more than their fair share of it. “Outsized” (unusually large) fits. Choice A (“overlooked”) contradicts that emphasis, and Choices C (“unspecified”) and D (“erratic”) do not set up the contrast.
 
 16.
 
@@ -12431,7 +12491,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker goes into the wood pulled by its “silent call,” so “drawn” means attracted or “enticed.” The other choices do not describe being pulled toward a place.
 
 17.
 
@@ -12446,7 +12506,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After the colon, the text explains that naming is “entirely the choice of whoever discovers it,” so naming is not “mandatory” (required). Choices B and D would wrongly say naming is not allowed or not possible, though 1250 Galanthus was named, and Choice C (“selective”) does not fit the explanation about choice.
 
 18.
 
@@ -12461,7 +12521,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence contrasts features for running with “the features needed for flying,” so the parallel word must mean needed. “Essential” fits. The other choices do not mean needed.
 
 19.
 
@@ -12476,7 +12536,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The fossils can reveal “important details about the time in which KNM-KP 271 lived,” so they can “illuminate” (shed light on) the Pliocene epoch. The other choices do not mean to clarify or reveal.
 
 20.
 
@@ -12491,7 +12551,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Scholars “regularly” call Alcott’s works representative of transcendentalism, and the “but” introduces a problem with that view: it “risks disregarding the subtleties” in his style. The blank must therefore concede that the reasons look strong before the criticism. “Irrefutable” (impossible to disprove) gives that concession.
+
+Choice A (“pretentious,” showing off) and Choice C (“incongruous,” out of place or inconsistent) are criticisms, so they would not contrast with the criticism after “but.” Choice B (“provocative,” likely to cause controversy) does not fit reasons that scholars accept so “regularly.”
 
 21.
 
@@ -12506,7 +12568,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the colon, buyers who had not wanted the cards “suddenly thronged the market,” so the price rise brought about a sudden increase in demand. “Precipitating” means causing something to happen suddenly. Choice C (“stabilizing”) contradicts the sudden change, and Choices A (“monetizing”) and D (“exploiting”) do not describe creating demand.
 
 22.
 
@@ -12521,7 +12583,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Imports reduce expenses for the average consumer, but for those far from ports, high transport costs could cancel out those savings. “Nullify” means to cancel out. Choices A, B and C (“underestimate,” “misconstrue,” “denigrate”) describe judging or criticizing, which costs cannot do.
 
 23.
 
@@ -12536,7 +12598,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says public understanding of economics is “central” and that economics cannot remain “the domain only of experts.” So knowledge of economics is not “superfluous” (unnecessary). Choice A would say only that the knowledge can be gained, which does not explain why it must not be left to economists, and Choices B (“equitable”) and C (“commonplace”) do not sum up the point that the knowledge is important.
 
 24.
 
@@ -12551,7 +12613,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The robots are designed to resemble humans “so that people will find it easier to interact with them,” and features like bipedal locomotion serve that goal. So these features help to “buttress” (strengthen or support) people’s feelings of comfort. The “but” then gives the limit: a robot that looks too human “unsettles” people.
+
+Choice A (“mitigate,” lessen), Choice B (“constrict,” restrict) and Choice C (“repudiate,” reject) would all mean the features reduce comfort, which contradicts “To that end” and the contrast with the “uncanny valley.”
 
 25.
 
@@ -12566,7 +12630,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Djamaa el Djazair is “one of the largest mosques in the world,” so few buildings can “match” (equal) its size. The other choices do not compare size.
 
 26.
 
@@ -12581,7 +12645,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The gas and dust “cannot be touched,” but Imara makes 3D-printed models of them, so they need not remain completely “intangible” (impossible to touch) to researchers. Choices A, B and D do not connect to the idea of touching.
 
 27.
 
@@ -12596,7 +12660,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Radar and sonar are “too costly,” while the Wi-Fi changes give users “a cheap way” to detect people. So the alternative is comparatively “inexpensive.” Choice D (“impractical”) contradicts the positive tone, and Choices A and C have nothing to do with cost.
 
 28.
 
@@ -12611,7 +12675,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Critics praise the novel “despite the damage” that Soviet censors did to it, and “wrought by” means caused or done by. Choice A (“bestowed on”) would mean the censors received the damage. Choices C and D (“allocated to,” “concealed from”) also make the censors the receivers of the damage, not its cause.
 
 29.
 
@@ -12626,7 +12690,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The delta is where “the river mixes with the sea,” so it is the “interface between” (meeting point of) the two. The other choices do not describe a place where two things meet.
 
 30.
 
@@ -12641,7 +12705,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After the dash, the text says Ware’s compositions “can potentially be explained in as many ways as there are people,” and it speaks of a listener’s “reasoning.” So the music can have many “interpretations.” Choices A, B and C (“performances,” “revisions,” “influences”) do not refer to ways of explaining or understanding a piece.
 
 31.
 
@@ -12656,7 +12720,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The period had “flourishing literary production,” later called a “flood of interesting writing,” so Esquivel contributed to an “outpouring” (large flow) of writing. Choices B, C and D (“overturning,” “censure,” “protection”) do not describe producing a large amount of work.
 
 32.
 
@@ -12671,7 +12735,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Wave power “varies in unpredictable ways,” so it is not “consistent.” The other choices do not describe steadiness.
 
 33.
 
@@ -12686,7 +12750,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Breeding changed the squash from a “hard rind and bitter flesh” to the “soft rind and mild-tasting flesh that now characterize it,” so the crop “acquired” (gained) these traits. Choice C (“surrendered”) means gave up, the opposite, and Choice D (“retrieved”) wrongly implies the crop once had these traits. Choice A (“inspired”) does not describe gaining traits.
 
 34.
 
@@ -12701,7 +12765,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the semicolon, the text says the accuracy “was nearly the same for both,” so the performance was “similar to” that on Boston images. The other choices do not mean alike.
 
 35.
 
@@ -12716,7 +12780,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The next sentence calls his portraits “characteristic works” and “esteemed,” so Edwards is known for painting portraits: he has a “reputation for” it. The other choices do not describe being known for something.
 
 36.
 
@@ -12731,7 +12795,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The dash explains the goal: to see whether these traits are linked to “considerable variations in venom potency.” “Considerable” matches “a substantial” effect. The other choices do not mean large or significant.
 
 37.
 
@@ -12750,7 +12814,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker waits for the wind to “blow,” so the sail and sailor are not moving or working: they are “inactive.” The other choices do not describe a lack of activity.
 
 38.
 
@@ -12765,7 +12829,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Maize “doesn’t closely resemble any wild plant,” so its ancestor was unclear until genetic research “revealed” (made known) that it was teosinte grass. The other choices do not mean to uncover or show.
 
 39.
 
@@ -12780,7 +12844,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Unlike” Saeki, who used European methods, Hashimoto “adhered to” (stuck with) Japanese approaches, as the ink and silk scroll example shows. Choice A means avoided, the opposite, and Choices B and D (“awarded,” “reprimanded”) make no sense with “approaches.”
 
 40.
 
@@ -12797,7 +12861,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The uncle names finding the beginning as the hardest “part” of telling a story, so “part” means a piece or “element” of the process. Choices A, B and D (“zone,” “melody,” “blob”) do not describe a step in telling a story.
 
 41.
 
@@ -12812,7 +12876,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The “but” contrasts what some economists assume with Faggio’s finding that “certain factors influence some industry groupings more strongly than others.” So the economists must assume the reasons are “consistent” (the same) across sectors. Choice B (“variable”) is what Faggio shows, so it would not contrast. Choices A (“combined”) and D (“artificial”) do not set up this contrast.
 
 42.
 
@@ -12827,7 +12891,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Readers “enjoyed” the book, and it won the Newbery Medal, so they also “praised” it. Choices A and D are negative, and Choice B wrongly makes readers the book’s authors.
 
 43.
 
@@ -12842,7 +12906,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The presentation aimed to give attendees an “understanding” of successful authors’ techniques, so it fostered “insight into” them. Choices B and D (“obliviousness,” “hesitancy”) are the opposite of understanding, and Choice C (“exceptions to”) does not describe learning techniques.
 
 44.
 
@@ -12857,7 +12921,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The example given is “the sixth most commonly used password,” so the approach being described is the one most people use: the “popular” approach. Choice C (“complex”) contradicts the easy password “monkey,” and Choices A (“creative”) and B (“useful”) are not supported by the example.
 
 45.
 
@@ -12872,7 +12936,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Indeed” signals that the digital analysis supported Schwartz’s claim about the two faces, so she “corroborated” (confirmed with evidence) their structural resemblance. Choices B (“amalgamated,” merged) and D (“consolidated,” combined) would mean she joined the faces rather than tested them, and Choice C (“promulgated,” announced publicly) does not describe confirming something through analysis.
 
 46.
 
@@ -12887,7 +12951,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Reviewers “praised the book,” and it won an award, so its “reception” (how it was received) was positive. Choices A, B and D do not describe how people responded to the book.
 
 47.
 
@@ -12902,7 +12966,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If music can have many meanings, an interpretation is hard to call incorrect as long as its supporting evidence is “reasonable” (sensible). Choices A (“inferior”) and C (“repetitive”) would weaken the interpretation, and Choice B (“identical”) does not fit evidence that supports different interpretations.
 
 48.
 
@@ -12917,7 +12981,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text concludes that readers who don’t know Spanish can “easily read both works,” which makes sense only if Castillo handles Spanish the same way Cisneros does, so Castillo’s approach is “similar to” Cisneros’s. Choices A, B and C don’t explain why both works would be easy to read for the same reason.
 
 49.
 
@@ -12932,7 +12996,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the Yupno lack clocks and don’t measure age, “but this does not imply” something about them; the next sentence shows their language has many expressions for time, such as “next week.” So the Yupno are not “inattentive to” (not paying attention to) time. Choices A, B and D (relying on, very careful about, or obsessed with time) are not what someone would wrongly conclude from the Yupno’s lack of clocks, and the evidence about their language does not address them.
 
 50.
 
@@ -12947,7 +13011,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The blank names something that a corpus analysis can “support” and that the text then calls a “hypothesis,” so it must be an assumption that has not yet been tested: a “supposition.” A “scheme” is a plan, a “synopsis” is a summary, and a “recognition” suggests something already known to be true rather than an idea needing support.
 
 51.
 
@@ -12962,7 +13026,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes an “outpouring” of many kinds of writing and calls it a “flood of interesting writing,” so literary production was “prolific” (producing a great amount). Choices A and B suggest little or uneven output, and Choice C (“disfavored”) conflicts with the claim that this writing draws so much scholarly attention.
 
 52.
 
@@ -12977,7 +13041,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The critics say limitarianism requires cooperation between governments, “a goal that is likely unachievable,” so they view it as “utopian” (idealistic but impractical). “Viable” means workable, the opposite of the critics’ point; “perfunctory” (done carelessly) and “punitive” (meant to punish) do not match the reason given, which is about whether the goal can be achieved.
 
 53.
 
@@ -12992,7 +13056,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Keawe was chosen for the fellowship for her “lifetime contributions to the arts,” so the fellowship exists to “honor” (recognize and show respect for) exceptional artists. The other choices don’t describe giving recognition to artists.
 
 54.
 
@@ -13007,7 +13071,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Both examples show artists combining Indigenous music with other styles: Crain “incorporated” Choctaw hymns into folk-pop and Black Belt Eagle Scout “combined” powwow-style melodies with rock. So the artists “fuse” (blend) the styles. The other choices don’t mean combining.
 
 55.
 
@@ -13022,7 +13086,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says no justification will persuade some drivers to accept a higher toll, which makes sense if they already think the current toll is “exorbitant” (far too high). “Warranted” (justified) would make them open to the toll, and “equivocal” and “contentious” don’t describe the toll’s cost.
 
 56.
 
@@ -13037,7 +13101,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text contrasts the time “when few had been discovered” with now, when naming each minor planet “has become nearly impossible.” So the task used to be “feasible” (possible to do). Choice B means impossible, the opposite, and Choices A and D don’t set up the contrast.
 
 57.
 
@@ -13052,7 +13116,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The nose is “delicate” and sticks out, “making it especially easy to break,” so it is the most “fragile” part of a sculpted head. The other choices don’t explain why noses are missing.
 
 58.
 
@@ -13067,7 +13131,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Unlike” Asai Chū, who adopted European methods, Takeuchi worked in the Japanese way, for example by applying pigments to silk. So Takeuchi “embraced” (willingly adopted) traditional Japanese approaches. The other choices suggest rejecting or ignoring those approaches, which the example contradicts.
 
 59.
 
@@ -13082,7 +13146,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Scholars thought silk spread beyond China in the second century CE, but new evidence shows silk was used in the Indus Civilization “at least 1,000 years earlier.” That evidence “contradicted” (went against) the old view. The other choices don’t describe evidence showing a view to be wrong.
 
 60.
 
@@ -13097,7 +13161,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text warns against treating the Manchester textile cluster as “representative of industrial agglomeration generally,” because a key driver there, knowledge spillovers, was largely absent in another industry. So Faggio et al. caution against “extrapolating from” this one example, that is, drawing general conclusions from it. “Convening with” means meeting with, “corroborating” means confirming, and “scrutinizing” means examining closely, which the researchers would not warn against.
 
 61.
 
@@ -13112,7 +13176,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tracking how often a scholar’s work is cited is a way to judge its importance, as the Goldin example shows: her frequent citations indicate her work “has been quite significant.” So the blank means “assess” (evaluate). Counting citations does not use, change or weaken the research’s importance, so Choices A, B and C don’t fit.
 
 62.
 
@@ -13127,7 +13191,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Williams was chosen because he “has contributed so much to the arts,” so the fellowship honors artists for their “achievements.” Suspicions, assumptions or predictions are not things an artist would be honored for.
 
 63.
 
@@ -13142,7 +13206,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker says “there is no better example of the form” than Wilson’s work, so no one has ever “eclipsed” (surpassed) it. “Convened” (gathered), “augmented” (added to) and “cited” (referred to) don’t express that no other work is better.
 
 64.
 
@@ -13157,7 +13221,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The phrase “or, conversely,” signals the opposite of “historically significant,” so the blank needs a word meaning unimportant: “inconsequential.” Choice D (“momentous”) means significant, not its opposite, and Choices B and C (kind, real) are not opposites of significant.
 
 65.
 
@@ -13172,7 +13236,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The fellowship honors exceptional artists, and it was “given to” Burns “because of his lifetime contributions to the arts,” so he was “chosen” to receive it. The other choices don’t fit a person who received the fellowship for his contributions.
 
 66.
 
@@ -13189,7 +13253,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Esteban walks to his seat “without looking at the rest of us,” going there without stopping or turning aside, so “straight” means “directly.” The text describes how he moved, not that he was happy, honest or formal.
 
 67.
 
@@ -13206,7 +13270,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrator sees novelty as “little more than timid variations on what’s already been,” meaning nothing is new at its core, so “essentially” means “fundamentally.” Choice A means on the surface only, the opposite, and Choices B and D don’t fit.
 
 68.
 
@@ -13221,7 +13285,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The novel is told from three separate characters’ viewpoints (the mother’s, the father’s and the daughter’s), so the perspectives are “distinct” (different from each other). The text gives no basis for calling them unknown, unintended or required.
 
 69.
 
@@ -13236,7 +13300,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The linguist assumes “own” appears quite often, and the corpus shows it is “the eighth most commonly used adjective,” so the data “validate” (confirm) the assumption. “Refute” means disprove, the opposite, and “transpose” and “entail” don’t mean confirming.
 
 70.
 
@@ -13253,7 +13317,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The girl’s “thick curtain of long, coily hair” nearly covers her, so “practically” means “almost.” The other choices don’t describe how fully the hair covers her.
 
 71.
 
@@ -13268,7 +13332,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The word “but” contrasts with the idea that Greco-Roman sculpture idealizes people, so many sculptures depict people in “unflattering” ways, showing them as less attractive than an ideal. The other choices don’t contrast with idealizing.
 
 72.
 
@@ -13283,7 +13347,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The site is about 20 years older “than scholars thought when first encountering Machu Picchu in 1911,” so the new date differs from the “original” (first) estimate. The other choices don’t refer to that earlier estimate.
 
 73.
 
@@ -13298,7 +13362,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. By 1830, “over 90 percent” of the Cherokee people could read and write the script, so it achieved “widespread” use. Choice D (“infrequent”) is the opposite, and Choices B and C don’t describe how many people used it.
 
 74.
 
@@ -13313,7 +13377,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Despite the critics’ doubts, Whatley kept up his “determined advocacy,” and pick-your-own farms are now found throughout the United States, so the concerns didn’t “hinder” (hold back) his efforts. The critics’ concerns would not be expected to enhance, misrepresent or aggravate his efforts.
 
 75.
 
@@ -13328,7 +13392,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Banisadr himself names Bosch as an inspiration (“indeed”), so recognizing Bosch’s influence is by no means “unimportant.” “However” then adds that another work may have had a greater impact, which fits: Bosch matters, even if Gilgamesh may matter more. Choices A, B and D would make the sentence say that recognizing Bosch’s influence is not substantial, satisfying or appropriate, which conflicts with Banisadr’s own statement.
 
 76.
 
@@ -13343,7 +13407,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says people who did hard tasks first “became more skilled and productive workers over time,” so those who did easy tasks first were less “efficient” (productive). The other choices describe personality traits that the study does not discuss.
 
 77.
 
@@ -13358,7 +13422,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The word “though” contrasts the “many studies” of high altitude with studies of places below sea level, so there must be few of the latter: a “paucity of” (shortage of) studies. Choice C (“profusion of,” meaning an abundance of) is the opposite. A “quarrel about” studies or “verisimilitude in” (appearance of truth in) studies doesn’t set up the contrast with “many studies,” and neither would explain what inspired the new research.
 
 78.
 
@@ -13373,7 +13437,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sumner helped found Howard University’s psychology department, an action that increased opportunities for Black students to study psychology, so he was a “proponent of” (supporter of) that goal. He worked for the goal rather than benefiting from it (Choice C), and Choices B and D don’t describe someone who actively supported it.
 
 79.
 
@@ -13388,7 +13452,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The larvae that heard healthy reef sounds were “twice as likely” to show signs of settling down, so they reacted most strongly to the recordings: they were the most “responsive.” Choice B (“inactive”) is the opposite, “liked” doesn’t fit the sentence, and nothing suggests the larvae were “distressed.”
 
 80.
 
@@ -13403,7 +13467,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text is about how a monarch’s reign was shaped by “questions of legitimacy,” so the factors that mattered were those that let the monarch strengthen or support his right to the throne: “buttress.” “Disengage” (withdraw from), “annotate” (add notes to) and “reciprocate” (return in kind) don’t describe supporting a claim to the throne.
 
 81.
 
@@ -13418,7 +13482,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The word “but” sets up a contrast: the artisans “don’t strictly observe every tradition,” such as using motors instead of bellows. So they generally “adhere to” (follow) the techniques passed down in their families. “Experiment with” and “improve on” would suggest changing the traditions, which doesn’t contrast with the example, and “grapple with” (struggle with) is not supported.
 
 82.
 
@@ -13433,7 +13497,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The novel has an “enormous cast of characters,” a “complicated, wandering plot,” and page numbers that count backward, all signs of its “complexity.” The other choices don’t describe these features.
 
 83.
 
@@ -13448,7 +13512,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Some experts think the set was buried on purpose, but “without clear evidence,” archaeologists can only guess, or “speculate about,” what happened. Dismissing, expanding on or cataloging what happened doesn’t fit a lack of evidence.
 
 84.
 
@@ -13463,7 +13527,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Bell “worked closely with Woolf” to create cover art, so their collaboration was a creative “partnership.” A rebellion or disagreement conflicts with working closely together, and a “discovery” doesn’t describe their relationship.
 
 85.
 
@@ -13480,7 +13544,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Alice says the snow sounds “just as if someone was kissing the window,” describing a light, mild sound, so “soft” means “gentle.” The other choices don’t describe a sound like that.
 
 86.
 
@@ -13497,7 +13561,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Marija is so busy making sure “others conformed to the proprieties” (proper behavior) that she does not observe those proprieties herself as she is “bowling every one out of the way” and “scolding.” So “consider” means to take into account and follow. She is not failing to admire, decide on or have opinions about the proprieties; she cares about them a great deal for others, so Choices B, C and D don’t fit.
 
 87.
 
@@ -13512,7 +13576,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mechanical recycling is criticized for its “environmental impact” and “loss of material quality,” and the next sentence presents a “cleaner” alternative, so mechanical recycling is considered “inadequate” (not good enough). Choice D (“satisfactory”) is the opposite, and “resilient” and “dynamic” don’t describe these drawbacks.
 
 88.
 
@@ -13527,7 +13591,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The colon explains the blank: the genes are “present yet having essentially no effect,” which is what “dormant” (inactive) means. Choice B (“lacking”) contradicts “present,” and “decisive” and “variable” don’t mean having no effect.
 
 89.
 
@@ -13542,7 +13606,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The cities are “establishing reward points and other incentives,” so they are “instituting” (setting up) programs. The other choices don’t mean creating programs.
 
 90.
 
@@ -13557,7 +13621,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Stentor roeseli switches escape strategies when one fails, which the text calls sophisticated behavior. This suggests single-celled organisms may not be limited to “rudimentary” (basic, simple) behaviors. “Aggressive,” “evolving” and “advantageous” are not the opposite of sophisticated, so the evidence would not show that the organisms go beyond them.
 
 91.
 
@@ -13572,7 +13636,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Many critics prefer art that is “cryptic or overtly challenging,” so Hannock’s paintings may get little attention because they seem the opposite: easy to understand and enjoy, or “accessible.” This also fits their being “appealing to viewers.” “Innovative,” “subversive” and “profound” are qualities that would interest those critics, not explain why they ignore the paintings.
 
 92.
 
@@ -13587,7 +13651,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The next sentence calls hiccups “uncontrollable contractions,” so the diaphragm contracts “involuntarily” (without the person’s control). The other choices don’t mean uncontrollably.
 
 93.
 
@@ -13602,7 +13666,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says each species has its own “series of repeated flashes and pauses,” and a repeated series is a pattern. Quantities, decorations and agreements do not describe a repeated sequence of flashes and pauses.
 
 94.
 
@@ -13617,7 +13681,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim “fails to account for” recent discoveries and would need to address them “to be convincing,” so it is weak and poorly supported, which is what “tenuous” means. Choice A (“disorienting”) means confusing, which the text does not say. Choice C (“nuanced”) is a compliment, the opposite of the criticism, and Choice D (“unoriginal”) is about originality, not about missing evidence.
 
 95.
 
@@ -13634,7 +13698,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The water is so clear that it is “almost invisible,” letting Muir see the plants and fishes beneath it, so “clear” means transparent (see-through). The other choices describe ideas or explanations, not water.
 
 96.
 
@@ -13649,7 +13713,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Wauneka “continuously worked” for decades, traveling widely and writing a dictionary, so her effort was persistent (steady and ongoing). Impartial (unbiased), offhand (casual) and mandatory (required) do not describe this long, continuous work.
 
 97.
 
@@ -13666,7 +13730,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. As Drowne carves day by day, the figure gains “greater precision,” and its “misty outline” becomes more graceful, so the work acquired (took on) precision. Choice B (“acknowledged”) and Choice D (“speculated”) are actions a person does, not a wooden figure, and Choice C (“imitated”) wrongly suggests the work copied precision from something else.
 
 98.
 
@@ -13681,7 +13745,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes “rigid expectations” and “socially dictated gender roles,” so the expectations were prescribed (laid down as rules) by society. Choice A (“interjected”) means inserted into a conversation, Choice B (“committed”) does not fit expectations, and Choice C (“illustrated”) suggests society merely showed the expectations rather than imposing them.
 
 99.
 
@@ -13696,7 +13760,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If the painting may be by a student working under Vermeer, that would undercut the view of Vermeer as a “solitary artist,” so the finding is negating (canceling) that understanding. Choices C (“entrenching”) and D (“substantiating”) mean strengthening the view, the opposite of the effect, and Choice B (“prefiguring”) means foreshadowing, which does not fit.
 
 100.
 
@@ -13713,7 +13777,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mr. Ryder had decided to propose and only had to settle “the time” to ask, which he then does by picking the evening of the ball, so “determine” means choose. Influence, demonstrate and measure do not describe deciding on a time.
 
 101.
 
@@ -13728,7 +13792,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Gilliam “explored a different style,” which means he was creating (making) quilt-like paintings in that style. Predicting, refusing and hiding do not describe making a new kind of painting.
 
 102.
 
@@ -13743,7 +13807,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Astronomers “predicted” kilonovas from “calculations and models,” and the prediction was later confirmed, so it was a theory. It was not evidence (that came later), a constant or an experiment.
 
 103.
 
@@ -13758,7 +13822,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The colon introduces a list of “many accomplishments,” from teaching and poetry to a grammar book and an institute, so her contributions are extensive (wide-ranging). The text does not say they are pragmatic, controversial or universal.
 
 104.
 
@@ -13773,7 +13837,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The workshop is criticized for promoting “conventional approaches,” and many graduates “comply with narrative conventions,” so it promotes strict adherence to (close following of) those approaches. Choice B (“contempt for”) is the opposite, and Choices A (“obliviousness to”) and C (“indecision about”) do not match graduates who comply with conventions.
 
 105.
 
@@ -13788,7 +13852,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The next sentence says that “instead of using standard shapes and colors” she explored “innovative forms and daring hues,” so she avoided traditional designs. Creative and bold describe what she used, not what she avoided, and understandable does not contrast with “innovative.”
 
 106.
 
@@ -13803,7 +13867,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After the colon the text lists several connected relationships among the three plants (structure, weed control, nitrogen), so the web is intricate (complex, with many interconnected parts). Choices A (“indecipherable”) and C (“obscure”) wrongly suggest the relations cannot be understood, though the text explains them clearly, and Choice B (“ornamental”) means decorative.
 
 107.
 
@@ -13818,7 +13882,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The blank names “the latter term,” which the text defines as the “specific, often rigid, demands” a party publicly insists upon, and such stated demands are positions. Waste, advice and rewards do not mean demands made in bargaining.
 
 108.
 
@@ -13833,7 +13897,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The 1970s mode is contrasted with earlier stories “whose politics were less deliberately signaled,” so the 1970s writing signaled its feminism openly, which is what “overtly” means. Choice D (“inadvertently”) means unintentionally, the opposite, and Choices A (“prudently,” meaning cautiously) and C (“cordially,” meaning warmly) do not express open signaling.
 
 109.
 
@@ -13854,7 +13918,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Fabry says the human worker “was not effective” and cannot keep pace with modern labor, so it no longer fulfills (meets) the requirements of modern engineering. Explains, rebuts and defends all treat “answers” as a reply in an argument, which does not fit requirements.
 
 110.
 
@@ -13869,7 +13933,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The example gives “the first description” of the seven-day week, a concept that persists today, so Sumerian civilization introduced (first brought in) such concepts. Inherited would mean they came from an earlier culture, and transformed and overlooked do not fit a first description.
 
 111.
 
@@ -13884,7 +13948,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The basking shark was classified as a full ectotherm, but researchers showed its body is “consistently 1.0 to 1.5°C warmer than the water,” so the classification could no longer be defended, which is what “untenable” means. Choice A (“unequivocal”) means certain, the opposite, Choice C (“inconsolable”) describes a grieving person, and Choice D (“unanticipated”) means unexpected, which does not describe a position that the new data disproved.
 
 112.
 
@@ -13899,7 +13963,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the colon the text says “nearly a dozen” of Delany’s characters are poets or writers, so being a poet is not atypical (unusual) in his work. The example says nothing about the occupation being infallible, lucrative or tedious.
 
 113.
 
@@ -13914,7 +13978,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The example shows people sharing videos about their hair and audience members sharing pictures during performances, so Zollar lets people be involved in (take part in) her creative process. The text gives no support for people being nervous about, completing or delaying the process.
 
 114.
 
@@ -13929,7 +13993,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The blank describes forms like “the novel” that remain “recognizable as such,” in contrast to new, “pathbreaking” forms, so they are established (long accepted) forms. Choice C (“innovative”) fits the pathbreaking forms instead, and Choices B (“ambiguous”) and D (“elusive”) contradict the idea that these forms are easily recognizable.
 
 115.
 
@@ -13946,7 +14010,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The plan sounds “very neatly and simply arranged,” but the “only difficulty” is that Alice has no idea how to carry it out, so “simply” means easily, without complication. Faintly, hastily and foolishly do not fit a plan that seems neat and “excellent.”
 
 116.
 
@@ -13961,7 +14025,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The bones suggest Little Foot “had adapted to life in the trees,” which follows only if they were comparable to (similar to) the bones of apes that climb often. Surpassed by, independent of and obtained from would not support that conclusion.
 
 117.
 
@@ -13978,7 +14042,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Beckoning” appears in a list with “seductive” and “charming,” words for things that attract, so it means inviting. Demanding, signaling (a literal gesture) and shifting do not fit this description of how attractive cities are.
 
 118.
 
@@ -13993,7 +14057,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The citadel includes “a near replica of a famed Teotihuacán temple,” which shows it shares features with, or has commonalities with, Teotihuacán architecture and is evidence of “outside influence.” Choice A (“refinements of”) claims an improvement the text does not mention, Choice B (“precursors of”) reverses the direction of influence, and Choice D (“animosities toward”) means hostility, which does not fit.
 
 119.
 
@@ -14008,7 +14072,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Johnson rejected a “unified vision” and promoted his contributors’ “authorial autonomy,” and Du Bois and Locke “diverged” from this, so their decisions were more dogmatic (rigidly insisting on their own views). Choice D (“unpretentious”) would match Johnson’s “self-effacement,” not the contrast, and Choices A (“proficient”) and C (“ambiguous”) do not express the opposite of granting contributors freedom.
 
 120.
 
@@ -14023,7 +14087,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains why more spending power had only “mixed effects” on where people choose to live: location choices are “not fully reducible to economic factors.” The blank completes the other half of that idea, saying the choices are also shaped by “noneconomic factors such as access to strong local social networks.” To be mediated by something is to be influenced or shaped by it, so the choices are mediated by these noneconomic factors.
+
+Choice A (“transposed with”) means switched with, which makes no sense for choices and factors. Choice C (“decoupled from”) means separated from, the opposite of the point that noneconomic factors affect the choices. Choice D (“antecedent to”) means coming before, which would wrongly suggest the choices precede the factors instead of being influenced by them.
 
 121.
 
@@ -14038,7 +14104,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Because we “cannot observe past climates directly,” scientists use computer models to imitate that climate, so they simulate it. Inventing or exaggerating it would ignore the “physical evidence,” and a past climate cannot be preserved.
 
 122.
 
@@ -14053,7 +14119,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Kimmerer says this harvesting method lets new plants “repopulate the space” with “an overall increase in number and vigor,” so it replenishes (refills) the wild populations. Choice A (“selects”), Choice B (“originates”) and Choice C (“conditions”) do not express that the populations are restored and increased.
 
 123.
 
@@ -14068,7 +14134,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The example says Thomas’s brushstrokes “were inspired by” light shining through a tree’s leaves, so the garden influenced her work. Restricted, announced and distracted do not fit something that inspired her art.
 
 124.
 
@@ -14085,7 +14151,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sara “could tell stories” and begins to invent “wonderful things” while telling them, so “invent” means create (make up). Mislead, disguise and discover do not describe making up a story.
 
 125.
 
@@ -14100,7 +14166,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Strange images, experimental syntax and “opaque subject matter” make the poems hard to understand, which is why scholars debate them, so they are difficult to interpret. Delegate, compose and renounce do not connect to the poems being hard to understand.
 
 126.
 
@@ -14115,7 +14181,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the water is “too deep,” the young plants can be uprooted and destroyed, so they are sensitive to (strongly affected by) water depth. Choice A (“immune”) is the opposite, Choice C (“limited”) does not express being harmed by a condition, and Choice D (“receptive”) means open or welcoming, which does not fit the danger described.
 
 127.
 
@@ -14132,7 +14198,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. On the beach Gogol picks up rocks, so “collects” means gathers. Increases, makes and ignores do not describe picking up rocks.
 
 128.
 
@@ -14149,7 +14215,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mr. Spring Fragrance is reading, but “his ears” take in the words that come “through the open window,” so “receiving” means hearing. Choice A (“denying”) is the opposite, and Choices B (“entering”) and C (“carrying”) do not describe what ears do with words.
 
 129.
 
@@ -14164,7 +14230,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Jemisin is praised for her “willingness to thwart expectations and avoid formulaic plots,” so she declines to conform to (follow) the genre’s conventions. Declining to question, react to or perceive the conventions would not match avoiding them.
 
 130.
 
@@ -14179,7 +14245,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Such _______ stimuli” refers back to the “harmless” vibration or warming and contrasts them with a stimulus that “seems less benign,” so the word must mean harmless: innocuous. Choice A (“deceptive”) is not supported, Choice C (“novel”) means new, and Choice D (“impractical”) does not fit stimuli the text calls harmless.
 
 131.
 
@@ -14194,7 +14260,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The analysts are “expecting to see continued growth” and make a statement about 2028 revenues, so they predicted the increase. They did not produce, deny or worry about it.
 
 132.
 
@@ -14209,7 +14275,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. People at the store “would share news and help spread it,” so the store was a source of information. Rival, condition and waste do not describe a place where people get news.
 
 133.
 
@@ -14224,7 +14290,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cannon’s work has “tension among” his influences, and the list shows they are very different: realistic European portraiture, vivid pop art, and flatstyle, which rejects depth. Such sharply different influences are disparate. Choices A (“complementary”) and D (“interchangeable”) suggest the influences fit together or are alike, which would not create tension, and Choice B (“unknown”) is contradicted by the text naming them.
 
 134.
 
@@ -14241,7 +14307,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The phrase describes what happened when she “started to talk,” and she was “loud and unrelenting,” so she seemed to talk all the time. The text says nothing about sitting still, changing her mind or being well liked; in fact, her sister’s friends could “hardly stand” riding with her.
 
 135.
 
@@ -14256,7 +14322,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Listing on the review site is free and brings a 5 percent revenue increase on average, yet 33 percent of restaurants never listed, so some businesses do not optimize (make the most of) their marketing. Choices A (“adorn”), C (“endorse”) and D (“counteract”) do not describe failing to take a free, effective step.
 
 136.
 
@@ -14271,7 +14337,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The carte de visite made photos cheap and easy for “everyday people,” who “loved exchanging” them, so it helped popularize photography. Weaken and isolate are the opposite, and praise does not describe spreading its use.
 
 137.
 
@@ -14286,7 +14352,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. De La Cruz’s lab includes engineers, biologists, chemists and physicists and uses insights from “all those fields,” so his work goes beyond, or transcends, the boundaries between disciplines. Choice D (“reinforcing”) is the opposite, Choice A (“epitomizing”) would mean the work is a perfect example of those boundaries, and Choice C (“anticipating”) does not fit.
 
 138.
 
@@ -14303,7 +14369,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “This quality” refers back to Gatsby’s “resourcefulness of movement,” a trait that shows up as “restlessness,” so “quality” means a characteristic (a typical feature of a person). The other choices mean a level of excellence, high status, or an achievement, none of which describes a trait breaking through his manner.
 
 139.
 
@@ -14318,7 +14384,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Before the three-light signal was developed, traffic lights had “only” red and green lights, so they “featured” (included) those lights. Traffic lights cannot avoid, appreciate or disregard their own lights.
 
 140.
 
@@ -14333,7 +14399,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The colon explains what kind of site the Haifanggou Formation is: it “has yielded a vast diversity of fossils,” so it is a “fruitful” (productive) site. Choice B (“unassailable,” impossible to attack or question) and Choice D (“quantified,” measured) do not describe a site rich in fossils, and Choice C (“obscure,” little known) is not supported by the text.
 
 141.
 
@@ -14348,7 +14414,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text calls Harjo’s attitude “this rejection,” and his series shows Native teenagers in a modern setting rather than the distant past, so he “repudiates” (rejects) television’s tendency. “Proclaims” and “foretells” do not mean rejecting, and “recants” means taking back one’s own earlier statement.
 
 142.
 
@@ -14363,7 +14429,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the physicists “closely examine the behavior of subatomic particles,” so they spend their time “inspecting” (looking closely at) what is invisible. Selecting, creating and deciding do not match closely examining.
 
 143.
 
@@ -14378,7 +14444,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Alemán’s passion for “bold colors” and the “rich history and colors” of her community carries into her art, so her artworks are “vivid” (bright and intense). “Unknown,” “definite” and “reserved” (restrained) do not reflect bold colors.
 
 144.
 
@@ -14400,7 +14466,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Summer is a “time of pause” for the speaker, a “silent space” when “inspiration lags, and feeling sleeps,” so “a void” means an empty space, one with nothing happening in it. Choice A is wrong because the pause is not useless: it is “Gathering strength for efforts yet to come.” Choices C and D are not suggested by the poem.
 
 145.
 
@@ -14415,7 +14481,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The next sentence gives an example: scholars “may inadvertently overlook nuances” in Hughes’s work, so the grouping leads them to “discount” (disregard) subtleties. “Denounce” means to criticize openly, which is not unintentional, and “magnify” and “scrutinize” are the opposite of overlooking.
 
 146.
 
@@ -14430,7 +14496,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Despite” sets up a contrast with Hegel’s influence, and the text describes his “frustratingly dense prose” that readers must “penetrate,” so his works seem “opaque” (hard to understand) at first. “Authoritative” would not contrast with being influential, “empirical” does not describe dense prose, and “facile” (simplistic) is the opposite.
 
 147.
 
@@ -14445,7 +14511,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the colon, the text explains that bees “will forage beyond patches of low species richness to acquire multiple resource types.” So the prediction fails when dense patches contain few species, that is, when their flowers are “homogeneous” (all of the same kind). Choices A, C and D (“depleted,” “immature,” “dispersed”) do not relate to species richness, which is the condition the text describes.
 
 148.
 
@@ -14460,7 +14526,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The dodder flowers “at the same time as the host plant,” so what it achieves with its host is “synchronization” (making events happen at the same time). Hibernation, prediction and moderation do not describe flowering at the same time.
 
 149.
 
@@ -14475,7 +14541,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A coin made in the fourth century and “era-appropriate building materials” support the idea that the amphitheater dates to that century, so the discoveries “provide” evidence for the theory. “Dismiss,” “regulate” and “refuse” do not describe finds that support a theory.
 
 150.
 
@@ -14490,7 +14556,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Maples “already thrive in a wide variety of climates,” and their changes in response to a new climate would be “relatively small and easily achieved,” so they may “adapt to” (adjust to) changes in climate well. The other choices do not describe how a tree responds to changing conditions.
 
 151.
 
@@ -14505,7 +14571,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the North Star “inspired readers to relocate” by printing a letter about easy fortunes in California, so such newspapers “stimulated” (encouraged) westward migration. “Opposed” and “disregarded” contradict this, and “assigned” does not make sense.
 
 152.
 
@@ -14520,7 +14586,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The “but” signals that Luo’s research challenges the view of Mesozoic mammals, and his evidence is variety: they “weren’t all ground-dwelling insectivores,” and some ate plants or could glide. So the earlier view was that they were not a very “diverse” (varied) group. Choices A, B and D (“predatory,” “obscure,” “localized”) are not what the evidence of different diets and lifestyles counters.
 
 153.
 
@@ -14535,7 +14601,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Perez keeps the familiar structures of canonical poems while changing their content, and this form is what invites readers to see how climate change alters “ostensibly familiar experiences.” So the form is “integral” (essential) to the poems’ meaning. Choice A (“antithetical,” opposed) contradicts this role, and Choices B (“resigned”) and C (“invulnerable”) do not describe a relationship between form and meaning.
 
 154.
 
@@ -14550,7 +14616,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes the “sudden appearance and rapid diversification” of animal remains, so the change was “abrupt” (sudden). Nothing suggests it was a catastrophe, hard to find (“elusive”), or about to happen (“imminent”).
 
 155.
 
@@ -14573,7 +14639,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker lowers the window coverings before getting into bed, so “drew the shades far down” means pulled them down. Drained, inspired and sketched do not describe moving window shades.
 
 156.
 
@@ -14588,7 +14654,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The example says people find blues and greens “more appealing,” so some colors are more “attractive to” viewers. The other choices have nothing to do with appeal.
 
 157.
 
@@ -14603,7 +14669,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the mineral differences between the two samples “may not indicate substantial compositional variations” in the asteroid. That makes sense if, at the tiny scale of the samples, minerals are unlikely to be “uniform” (evenly distributed), so small samples would differ even if the asteroid as a whole does not. “Neglected,” “redundant” and “ongoing” do not explain why the differences would be unimportant.
 
 158.
 
@@ -14618,7 +14684,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lawrence “paid close attention to all the details of his Harlem neighborhood,” so being “observant” was part of his process. Nothing in the text suggests he was skeptical, critical or confident.
 
 159.
 
@@ -14633,7 +14699,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The semicolon is followed by an explanation: Hu identified “broad similarities between two seemingly different phenomena” (ants moving in colonies and light moving through snow). Using such a comparison is relying on “an analogy.” The text mentions no collaboration, accessory, or contradiction.
 
 160.
 
@@ -14648,7 +14714,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The problem is that biomolecules are hard to get through the cell wall, and carbon nanotubes “can cross cell walls,” so they may let researchers “overcome” (get past) the problem. Conceptualizing, neglecting or illustrating the problem would not solve it.
 
 161.
 
@@ -14663,7 +14729,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The researchers “proved this idea wrong,” so they did it by “demonstrating” (showing with evidence) that there are three species. Pretending, complaining and requiring would not prove anything.
 
 162.
 
@@ -14678,7 +14744,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Scholars doubted the helmets were Viking, and the new dates place them “centuries before the Vikings existed,” so the findings “justify” (show to be right) the scholars’ skepticism. Choice A is wrong because the skepticism came first (“long been skeptical”); Choices B and C do not describe evidence confirming a view.
 
 163.
 
@@ -14693,7 +14759,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Being included “suggested that a business was an important part of the community,” which is a benefit, so being featured was “advantageous.” Choices A and B suggest harm or deception, and Choice D (“unremarkable”) contradicts the importance being featured signaled.
 
 164.
 
@@ -14708,7 +14774,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The relationship is “mutually beneficial”: the tree gives the fungus carbon, and the fungus gives something back by helping the tree absorb nitrogen. That is, the fungus “reciprocates” (returns the favor). Overreacting, retaliating (taking revenge) and deviating do not describe a return benefit.
 
 165.
 
@@ -14725,7 +14791,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Mr. Brooke’s travels in his youth are said to have given him a “rambling habit of mind,” so “contracted” means developed or acquired. Restricted, described and settled do not mean gaining a habit.
 
 166.
 
@@ -14740,7 +14806,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Researchers offer gift cards “to entice study participants,” so people who join in response to that offer are responding to “an inducement” (an incentive to act). Choice A (“a propensity,” a tendency) and Choice C (“a paradigm,” a model) do not describe an offer, and Choice D (“an appeasement”) means giving in to someone to calm them, not offering a reward to join.
 
 167.
 
@@ -14755,7 +14821,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Photography and writing are called his “two passions,” and they culminate in a book combining them, so the blank describes his “enthusiasm for” them. Indifference, concern and surprise do not match passions.
 
 168.
 
@@ -14770,7 +14836,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The images are “new,” and Jeyifous made them by photographing the models and layering the photos, so he “created” them. Validated, challenged and restored do not describe making new images.
 
 169.
 
@@ -14785,7 +14851,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Planet formation in binary systems “should” be “nearly impossible,” and the explanation Rafikov and Silsbee found involves “a complex set of factors.” So the existence of such planets has lacked “a straightforward” (simple) explanation. Choice A (“discernible”) would mean no explanation could be seen at all, yet a complex one was found; Choices C and D (“inconclusive,” “unbiased”) do not contrast with a complex explanation.
 
 170.
 
@@ -14808,7 +14874,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The scene is barren, with no “sheltering roof” under “heavy and gray” skies, so “sheltering” means protective, giving cover from the weather. Restrictive, affectionate and suspicious do not describe a roof’s role here.
 
 171.
 
@@ -14825,7 +14891,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator hopes things will be normal “once I had sent off the manuscript,” so she looks forward to “completing,” or finishing, the work. Destroying, advertising and rejecting do not fit sending off a finished manuscript.
 
 172.
 
@@ -14840,7 +14906,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Cucurbits faced extinction after losing their seed dispersers, “however” people began raising them as crops, which made sure they survived, so the farming was “ensuring” their survival. Verifying, multiplying and comforting do not describe securing survival.
 
 173.
 
@@ -14855,7 +14921,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Most animals cannot pass on somatic mutations, but elkhorn coral did, so it is an “anomaly” (an exception to the usual pattern). The finding is not a hypothesis, an affinity (liking), or a corroboration (confirmation) of the general rule.
 
 174.
 
@@ -14870,7 +14936,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The exhibition includes works by five generations, from her great-grandfather to her niece, so it “spans” (extends across) five generations. It does not borrow, judge or neglect generations.
 
 175.
 
@@ -14885,7 +14951,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Latro loses his memory when he sleeps, so he writes down experiences to keep them, carefully choosing which ones to “preserve.” Suspecting, suggesting and imagining do not fit recording memories.
 
 176.
 
@@ -14900,7 +14966,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Handedness is “easy to observe” in humans, but researchers need special tasks “to reveal” it in other animals, so in animals the trait is less “recognizable.” Nothing in the text says it is less intriguing, significant or useful.
 
 177.
 
@@ -14915,7 +14981,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Weber’s experiments were “key,” and later scientists “used as the basis” for their own work, so his work was “foundational.” “Supplementary,” “repetitive” and “ineffective” contradict this basic role.
 
 178.
 
@@ -14930,7 +14996,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The company already controlled 85% of California’s railways and then “further solidified” its position by completing a major route, so it was strengthening its “dominance” (control). Creativity, insignificance and neutrality do not describe controlling most of the railways.
 
 179.
 
@@ -14947,7 +15013,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The painter often agreed to “compromise his art” because “it was difficult for him to say no,” so the people who bought and demanded his work began to “determine” it in the sense of dictate, or control, what he painted. “Conclude,” “evaluate” and “select” do not capture that control over his art.
 
 180.
 
@@ -14962,7 +15028,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because the fossils are “so well preserved,” the team has been able to “obtain” (get) detailed information from them. Occupying, hoarding or reserving information makes no sense here.
 
 181.
 
@@ -14977,7 +15043,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text is about the plant’s size as the largest in the world, so it “spans” (covers) about 200 square kilometers. Acknowledges, produces and advances do not describe the area a plant covers.
 
 182.
 
@@ -14992,7 +15058,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Nectar volume “poorly predicted” how often hummingbirds visited plants, so if nectar does affect their foraging, its exact role is still “elusive” (hard to identify). Choice A (“ephemeral,” short-lived) and Choice C (“incipient,” just beginning) do not describe something not yet understood, and Choice B (“incredulous,” disbelieving) describes a person, not a role.
 
 183.
 
@@ -15007,7 +15073,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The examples show Dutcher and Pimienta combining Indigenous music with experimental pop and Latin pop, so these artists refuse to keep the styles separate; they “reject” (refuse to accept) the distinctions between them. They do not replace, simply observe or hide those distinctions.
 
 184.
 
@@ -15022,7 +15088,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Pico honors “the centrality of nature” in his tribe’s beliefs but also expresses “distaste for being in wilderness settings,” so his feelings are mixed. “Ambivalence toward” means having mixed or conflicting feelings about something. “Responsiveness” and “mastery” ignore his distaste, and “renunciation” (rejection) ignores his honoring of nature.
 
 185.
 
@@ -15037,7 +15103,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Many one-way trips move bicycles away from some locations and pile them up at others. The sentence contrasts the blank with “other areas with insufficient supply,” so the blank must describe locations with too many bicycles; “saturated with” means filled to excess with. Choice D (“depleted of”) describes a shortage, which is what the “other areas” have, so it removes the contrast. Choices A (“susceptible to”) and B (“contingent on”) do not describe having too many bicycles.
 
 186.
 
@@ -15052,7 +15118,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ochoa has no “definite idea” of when it might happen, and the next sentence calls her view a “conjecture,” so she “speculates” (forms a guess without firm evidence). “Demands” and “establishes” are too forceful or certain, and “doubts” is the opposite of her view.
 
 187.
 
@@ -15069,7 +15135,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The wind is described as coming in “delightful little gusts,” in contrast to a “rough” wind, so “rough” means harsh or violent. Scratchy, basic and vague do not describe a strong, unpleasant wind.
 
 188.
 
@@ -15086,7 +15152,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator says his soul “left its body” and left only a “trembling” suggestion of its existence within him, so only a faint sign of it remained; “suggestion” means a trace. Choices B, C and D (opinion, dispute, command) describe statements or arguments, not a faint remaining sign of something.
 
 189.
 
@@ -15101,7 +15167,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The exhibit is called “essential viewing,” so it would be a mistake to “overlook” (fail to notice or ignore) it. Complicating, amplifying or assembling the exhibit does not fit the point that people should see it.
 
 190.
 
@@ -15116,7 +15182,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Widening the highway may lead to “even higher pollution levels and gridlock,” which harms the city’s goals, so the strategy is “detrimental” (harmful) to them. Respectable, complicated and conventional do not express harm.
 
 191.
 
@@ -15131,7 +15197,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The team used the way some metals’ magnetic fields change under stress to measure stress in pipes “from a distance,” so they “exploited” (made use of) that tendency. Choice A (“hypothesized”) is wrong because the team “showed” the effect could be measured, not merely proposed it; Choice B (“discounted”) means dismissed, and Choice C (“redefined”) is not supported by the text.
 
 192.
 
@@ -15146,7 +15212,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Speaking Quechua was a “challenge” that she met by getting help with pronunciation and “taking classes in the language,” so she was “inexperienced with” speaking it. “Prepared for” and “skilled in” contradict her need for help, and “excited about” does not set up the contrast signaled by “but.”
 
 193.
 
@@ -15163,7 +15229,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The galleries are set up so that “the name of every picture is plainly seen,” which describes how they are laid out, so “arranged” means organized. The text is not about ranking, scheduling or discussing the pictures.
 
 194.
 
@@ -15178,7 +15244,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The broken area allowed Schoenemann “to view the inner structure of the organism’s eye,” so it gave, or “offered,” fresh insight. Insight is not resolved, adjusted or directed by a broken fossil.
 
 ## Reading and Writing
 
@@ -15197,7 +15263,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The vases were “marked at about twelve or fourteen dollars,” so “marked” refers to the price shown on them: priced. Staged, stained and watched make no sense with a dollar amount.
 
 2.
 
@@ -15212,7 +15278,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Two of the foremost ballet dancers of the twentieth century were Osage, so using ballet to tell Osage stories is “a suitable” (fitting, appropriate) choice. The word “because” gives a reason that supports the choice, which rules out “arbitrary” and “unpredictable,” and “determined” does not describe a choice.
 
 3.
 
@@ -15227,7 +15293,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The protagonist is “ricocheting chaotically across time,” so the journey is “haphazard” (random and disorderly). “Premeditated” means planned, the opposite; “inspirational” does not match the chaos; and “fruitless” would mean the reunion fails, but the reader only “wonders” whether it will happen.
 
 4.
 
@@ -15242,7 +15308,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Affordable video cameras gave artists capabilities “previously unavailable,” so their access to the technology was “newfound” (recently gained). Delicate, inevitable and habitual do not describe access that has only just become possible.
 
 5.
 
@@ -15257,7 +15323,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Historians presented leaders as “the major actors” and ordinary workers as “nearly devoid of agency,” so they “marginalize” (treat as unimportant) rank-and-file workers. “Epitomize” (be a perfect example of), “extol” (praise) and “substantiate” (prove) do not describe pushing workers to the side.
 
 6.
 
@@ -15272,7 +15338,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researchers asked whether false memories come from seeing wrong versions of images, and found they are “not explained by familiarity with erroneous versions of the images.” Familiarity comes from previous “exposure to” (contact with or experience of) those versions. “Compliance with” (obeying), “criteria for” (standards for) and “forfeiture of” (giving up) do not describe having seen the images.
 
 7.
 
@@ -15287,7 +15353,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The semicolon is followed by “this recognition,” so researchers recognized, or “acknowledged,” her work as groundbreaking. “Ensured” does not fit, and “denied” and “underestimated” contradict the recognition.
 
 8.
 
@@ -15304,7 +15370,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The zoo was “huge” and covered “numberless acres,” so “spread” means extended over a large area. Hidden, discussed and coated do not describe the zoo’s size.
 
 9.
 
@@ -15319,7 +15385,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Klein used features “generally seen as flaws,” and his work was “so unorthodox” that he struggled to find a publisher, so he “defied” (went against) the conventions of photography. He did not review, respect or prevent them.
 
 10.
 
@@ -15334,7 +15400,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The editors say the book “should be of interest to researchers as well as current and aspiring entrepreneurs,” so it is meant to “appeal to” (attract the interest of) both groups. Evaluating, bewildering or detracting from these leaders does not match that purpose.
 
 11.
 
@@ -15349,7 +15415,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Okuma “challenges this view” because her work is both shown in a major art museum and sold in her boutique, so the critics’ view must be that fine art and fashion rarely “intersect” (meet or overlap). Prevail, succumb and diverge do not set up a view that her work combining the two would challenge.
 
 12.
 
@@ -15364,7 +15430,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The fern has the largest known genome, and extremely large genomes have “high biological costs,” so an even larger genome is unlikely to appear; its record is unlikely to be “superseded” (replaced by something greater). Choice A (“protracted,” lengthened in time) and Choice C (“curtailed,” cut short) do not fit a record for size, and Choice D (“obviated,” made unnecessary) makes no sense here.
 
 13.
 
@@ -15379,7 +15445,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Dingle “skillfully winds” palm fronds around sweetgrass by hand to create a look “no factory can reproduce,” so the baskets are “handmade from” these materials. The other choices do not describe what the baskets are made of or how.
 
 14.
 
@@ -15394,7 +15460,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Researchers who argued that Bronze Age societies were ruled by men might be persuaded by the new evidence to admit, or “concede,” that women may also have led. Choice C (“refute”) means to disprove, the opposite of being persuaded; Choice A (“waive,” give up a right) and Choice D (“require”) do not fit.
 
 15.
 
@@ -15409,7 +15475,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Historians “dismissed them as a hoax,” so they could not “validate” (confirm) the letters’ authenticity. Interpreting, relating or accommodating authenticity does not explain why the letters were dismissed.
 
 16.
 
@@ -15424,7 +15490,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. State taxes have “almost no effect” on most people’s decisions, while jobs, housing and climate are “strong influences,” so taxes are “overshadowed by” (made less important than) those other factors. Choice D (“irrelevant to”) would mean taxes have no connection to the other factors, not that they matter less than them, and Choices A and B do not show taxes mattering less.
 
 17.
 
@@ -15441,7 +15507,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator and the horses are afraid, but “however” shows the driver was not; he was not “disturbed,” meaning alarmed or upset. Disorganized, offended and interrupted do not contrast with fear.
 
 18.
 
@@ -15456,7 +15522,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The all-female cast plays “an array of female characters,” including a mother and several daughters, so the cast “comprises” (is made up of) these characters. A cast does not engulf, encourage or provoke the characters.
 
 19.
 
@@ -15471,7 +15537,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The corona brightens “preceding a flare,” giving “an advance indication,” so the brightening appears above the region where a flare is about to happen; “impending” means about to occur. Choice A (“antecedent,” coming before) has the wrong time relation, Choice C (“innocuous,” harmless) contradicts the text’s point that flares can interfere with telecommunications, and Choice D (“perpetual,” constant) contradicts the idea of a single coming eruption.
 
 20.
 
@@ -15486,7 +15552,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Video meetings may be “less conducive to brainstorming” because participants’ minds don’t wander, so this may “impede” (hinder) creativity. Recommend, criticize and construct do not express a negative effect on creativity.
 
 21.
 
@@ -15501,7 +15567,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Eastlake’s essay questioned photography as fine art, so in it she “asserted” (stated firmly) that photographs’ value was informational rather than creative. “Doubted” would reverse her position, and “exposed” and “discovered” do not describe stating an opinion in an essay.
 
 22.
 
@@ -15516,7 +15582,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The example says people can take “simple steps” to “avoid introducing” invasive organisms, which shows the loss is “preventable.” The other choices may be true but are not supported by an example about avoiding the problem.
 
 23.
 
@@ -15531,7 +15597,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Painters “around the world” used Velázquez’s techniques, so his influence was not “confined to” (limited to) Spain. The other choices do not set up the contrast with influence spreading beyond Spain.
 
 24.
 
@@ -15546,7 +15612,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Drivers who strongly believe the toll is already too high will not welcome a proposal to raise it, and the text says advocates should target a “more persuadable” group instead; so these drivers are unlikely to be “receptive to” (open to) the proposal. Choice B (“apprised of,” informed about) is about awareness, not persuasion, Choice C (“incensed by,” angered by) is the opposite of what the sentence needs, and Choice D (“cited in”) does not fit.
 
 25.
 
@@ -15563,7 +15629,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The light left the objects long ago and is “only now” reaching Earth, so “reaching” means arriving at. Light does not consult with, run to or cling to Earth.
 
 26.
 
@@ -15578,7 +15644,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Xoconochco was “hundreds of kilometers” from the capital, and goods needed “a long overland journey” to get there, so its location was “peripheral” (on the outer edge). Unobtrusive, concealed and approximate do not describe being far from the center.
 
 27.
 
@@ -15595,7 +15661,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. John tried to make his mother comfortable with his wish to travel, but she found his desires “incomprehensible” and responded with “self-pity and tears,” so “reconcile his mother to” means get her to accept the idea. She has nothing to apologize for (Choice B), there is nothing to match (Choice C), and they have not been separated, so reuniting (Choice D) does not fit.
 
 28.
 
@@ -15610,7 +15676,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Hurston and Hughes wrote the play together, “most writers prefer working alone,” and “working together” cost them their friendship, so the play is an example of “collaboration.” The other choices are not about working together.
 
 29.
 
@@ -15625,7 +15691,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tribal citizens worked alongside scientists as partners, so the Crow Tribe and Montana State University collaboration “exemplifies” (is a typical example of) the model. The other choices do not describe being an example of the model.
 
 30.
 
@@ -15640,7 +15706,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The discovery was “truly surprising” because wood has “high susceptibility to rot,” so wooden objects “rarely” survive that long. Sturdily, carelessly and simply do not explain why the survival is surprising.
 
 31.
 
@@ -15655,7 +15721,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The production had “the opposite effect,” “wearying audiences instead of energizing them,” so the playwrights hoped it would be “rousing” (exciting, energizing). The other choices are not the opposite of wearying.
 
 32.
 
@@ -15670,7 +15736,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The act ensured the trail “would not be sold or commercially developed,” so its purpose was to “protect” the wilderness areas. Borrowing, postponing or decorating the areas does not fit.
 
 33.
 
@@ -15685,7 +15751,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After the colon, the text explains that güiro sounds “can differ” depending on several factors, so they are highly “variable” (changeable). Overlooked, powerful and routine do not describe sounds that differ.
 
 34.
 
@@ -15700,7 +15766,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The colon introduces Juarez’s “many significant accomplishments,” such as strengthening the national government and advancing Indigenous rights, so he was an “important” figure. Nothing in the text suggests he was unpredictable, secretive or ordinary.
 
 35.
 
@@ -15715,7 +15781,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Johnny gourd is described by its features, “a hard rind and bitter flesh,” so “possesses” (has) is the word that fits. A gourd cannot assist, refuse or request anything.
 
 36.
 
@@ -15730,7 +15796,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The study found that one helpful act makes bystanders “more likely to offer help” and can “inspire still others,” so kindness can “foster” (encourage and spread) prosocial behavior. “Require” is too strong, “remember” makes no sense here, and “discourage” is the opposite of what the study found.
 
 37.
 
@@ -15745,7 +15811,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The council makes the laws, and the chief and cabinet put them into effect “by devising policies and administering services,” so they “implement” (carry out) the laws. They do not presume, improvise or mimic laws.
 
 38.
 
@@ -15764,7 +15830,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Love, April and the gold of the hair are “mingled together” like “the blending” of a plant with a perfume, so “mingled” means combined (mixed). The poem is not about identifying, remembering or celebrating these things.
 
 39.
 
@@ -15779,7 +15845,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The colon explains that the delta is “constantly evolving,” with channels and land that “change in size and shape,” so it is “mutable” (changeable). The text says nothing about it being habitable or secluded, and “homogeneous” (uniform) does not describe constant change.
 
 40.
 
@@ -15794,7 +15860,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes “a huge diversity of languages,” spread across two continents, so the variety is “immense” (very large). “Limited” and “ordinary” contradict “huge diversity,” and the text names specific languages, so the variety is not “unknown.”
 
 41.
 
@@ -15809,7 +15875,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence lists the different ways predators give food to their young (leaving prey nearby, bringing live prey, feeding them from their mouths), so the animals differ in how they “provide” food. The examples are not about avoiding, guessing or describing food.
 
 42.
 
@@ -15824,7 +15890,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Critics “praised Tsang for creatively transforming” a museum rotunda, so they found the piece “inventive” (original and creative). “Restrained” does not fit a massive, dynamic exhibit, and “inexplicable” and “mystifying” suggest confusion, not praise for creativity.
 
 43.
 
@@ -15839,7 +15905,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The museum cares for the photographs “so that audiences can continue to view them well into the future,” which means it is “preserving” (protecting) them. Replacing, inventing or counting the photographs would not keep them viewable for the future.
 
 44.
 
@@ -15854,7 +15920,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The accessory spleen seems “functionless,” but “rather” introduces the researchers’ contrasting idea that it “may actively support diving mechanisms.” So the researchers think its role is not “latent” (inactive or hidden); it is active. “Operative” (working) would say the opposite of the researchers’ point, and “replicable” and “predetermined” have nothing to do with whether the formation is active.
 
 45.
 
@@ -15869,7 +15935,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The word “instead” shows that Millet turned away from the “mythological and heroic subject matter” of establishment painters and chose something “decidedly mundane,” so he was “eschewing” (avoiding) that subject matter. “Expounding” (explaining in detail), “caricaturing” (mocking by exaggerating) and “appraising” (evaluating) would all mean he engaged with those subjects rather than avoiding them.
 
 46.
 
@@ -15884,7 +15950,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A national trail would get government “protections” that other areas lack, so it would “promote” (help advance) the preservation efforts. “Ignore” and “reduce” say the opposite, and “inspire” suggests starting efforts that already exist rather than strengthening them.
 
 47.
 
@@ -15899,7 +15965,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The dash explains what the historians did: “they assumed” that large households spent less per person, and Logan later disproved this “supposition.” So the historians “surmised” (guessed without firm evidence). “Contrived” means to invent or arrange by trickery, while “questioned” and “regretted” do not match the historians simply assuming the idea was true.
 
 48.
 
@@ -15914,7 +15980,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence contrasts two effects: the delays will “extend its time frame” but are unlikely to make the projection wrong “entirely.” So the delays will not “invalidate” (prove false) the projection. Delays cannot “dispute” or “withdraw” a projection, as only people do those things, and “underscore” (emphasize) does not fit the idea that the delays challenge the projection.
 
 49.
 
@@ -15929,7 +15995,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researchers study how consumers “develop their attitudes toward brands,” and the example shows that rounded logos made brands seem “significantly more approachable” than angular ones. So logo shape is “a contributing factor” in forming those attitudes. The text compares no other case (Choice B), does not say the effect had been overlooked (Choice C), and describes no contradiction that would make it a paradox (Choice D).
 
 50.
 
@@ -15944,7 +16010,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Although” sets up a contrast: the genre was dominated by white male authors, yet Butler “broke into the field” and later won a major fellowship. So she did not see the genre as “impenetrable” (impossible to get into). Choices A and C would mean she thought poorly of the genre, which the text never suggests, and “indecipherable” (impossible to understand) does not fit a field she was trying to enter.
 
 51.
 
@@ -15961,7 +16027,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The rose had seemed to absorb nothing, but then its dried petals “stirred” and turned crimson “as if the flower were reviving from a deathlike slumber.” A dead flower coming back to life is a remarkable change, so “a singular” means an extraordinary (unusual). Nothing suggests the change was lonely, disagreeable or merely acceptable.
 
 52.
 
@@ -15976,7 +16042,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Taleb says the best way “to predict” how long something will last is to see how long it “has survived so far,” so its age is the strongest “indicator of” (sign of) its remaining life. The other choices do not describe a tool for prediction.
 
 53.
 
@@ -15991,7 +16057,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The phrase “on the other hand” contrasts with a plant “experiencing insect damage”; a plant with smooth, “uniformly green” leaves is a “healthy” one. “Struggling” would match the damaged plant, and “beneficial” and “simple” do not contrast with damage.
 
 54.
 
@@ -16006,7 +16072,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Schomburg “asked” friends and colleagues to bring back rare objects from their travels, so he “depended on” (relied on) them to get these items. Admiring, disagreeing with or warning them would not explain how he got the materials.
 
 55.
 
@@ -16021,7 +16087,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The principle is not to generalize from subjects who are not representative. The colon then explains that the experiment drew conclusions about a “human” tendency from “a handful of male college-age individuals” at one university, so it is an example that “illustrates” (shows) the principle. The experiment does not refute or supersede the principle, and an experiment cannot “critique” a principle; here it is the thing being criticized.
 
 56.
 
@@ -16036,7 +16102,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Birds helped others “remove the trackers,” which made it “more difficult for the researchers to obtain data,” so the behavior “impeded” (hindered) the study. “Aided” and “clarified” say the opposite, and the behavior did not “expose” the study.
 
 57.
 
@@ -16051,7 +16117,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Escher creates objects that “at first appear normal but on closer inspection are, in fact, impossible,” which is a “paradox” (something that seems possible but contradicts itself). Geometry, beauty and color do not capture this idea of the seemingly normal turning out impossible.
 
 58.
 
@@ -16066,7 +16132,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The bird gets food from the crocodile’s teeth while the crocodile’s dental health improves, so each depends on the other: the relationship is “interdependent.” The text explains the relationship clearly, so it is not “inexplicable,” and “enthralling” and “inarticulate” do not describe a relationship of mutual benefit.
 
 59.
 
@@ -16081,7 +16147,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Duckworth found that sustained effort helps determine “success,” so people with high perseverance are more likely to “attain” (reach) their long-term goals. Neglecting, analyzing or recalling goals does not connect perseverance to success.
 
 60.
 
@@ -16096,7 +16162,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The discovery confirmed a prediction of Einstein’s theory and gave astronomers “a firmer ground” for further work, so it “clarified” (made clearer) our understanding of the universe. “Confused” and “belittled” contradict this positive result, and “revolutionized” suggests overturning our understanding, while the text describes confirming an existing prediction.
 
 61.
 
@@ -16111,7 +16177,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each character has “rich and unique life experiences and histories,” so interesting that a reader might wish each had “his or her own novel.” This makes their lives “dynamic” (full and lively). “Meaningless” and “benign” (harmless) conflict with this praise, and although the lives are “truncated,” “shattered” misses the point that they are rich enough to fill separate novels.
 
 62.
 
@@ -16126,7 +16192,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Contemporaries “focused only” on her Imagist work, though she wrote in “a variety of forms and genres,” so they took “a limited” view of her work. “An expansive” view is the opposite, and the text does not call their view imaginative or complicated.
 
 63.
 
@@ -16141,7 +16207,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The movement’s “central message of nonconformity” shows it disagreed with the traditional values of the 1950s, so it was marked by “dissension from” those values. “Gratitude towards,” “adherence to” and “deference to” all suggest acceptance of traditional values, the opposite of nonconformity.
 
 64.
 
@@ -16156,7 +16222,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The fossils were found “exclusively” in southern China, and anyone claiming to find them elsewhere “would be mistaken,” so the species was “restricted to” (limited to) that region. “Eliminated from” and “unknown to” contradict where the fossils were found, and “common in” does not rule out other regions.
 
 65.
 
@@ -16171,7 +16237,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The word “but” contrasts the usual view of pure water with the finding that water microdroplets can turn into “caustic hydrogen peroxide” through a chemical reaction. So water is not usually considered “reactive” (likely to undergo chemical change). Viable, contaminated and common do not set up this contrast.
 
 66.
 
@@ -16188,7 +16254,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The professor complains that the new glasses “don’t suit me,” so they are hard on his eyes: “trying” means taxing (straining or tiring). He is not saying the glasses attempt or sample anything, and “soothing” is the opposite of his complaint.
 
 67.
 
@@ -16203,7 +16269,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Whitsett’s “ground-breaking development” made possible the first untethered spacewalks, so his contributions were “avant-garde” (new and pioneering). “Dubious” and “futile” contradict the success described, and “galvanizing” (spurring others to act) is not supported, since the text describes his invention, not its effect on other people.
 
 68.
 
@@ -16218,7 +16284,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Although dark matter’s importance is “widely accepted,” something about its influence “continues to elude the scientific community.” What eludes scientists is a full “understanding of” that influence, which motivates the research. An “acknowledgment of” its influence does not elude scientists, since its importance is accepted, and neither “argument about” nor “allegiance to” is something that eludes people.
 
 69.
 
@@ -16233,7 +16299,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Spinoza believed all things tend “to continue to exist and enhance themselves” and would stop existing only if acted on by outside forces, so their tendency is to “persevere” (keep going). Deteriorate, perish and disappear are the opposite.
 
 70.
 
@@ -16248,7 +16314,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If humans see their own emotions in animals, it suggests that humans “can empathize” with many creatures, so human emotions are “attributed to” (assigned to) animals by observers. The other choices do not describe people seeing emotions in the animals they watch.
 
 71.
 
@@ -16263,7 +16329,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The colon introduces reasons the idea looks good: reusing tires “would be beneficial” for the environment, and “Furthermore,” tire walls tested as “more structurally robust” than concrete. So the possibility is “auspicious” (promising). “Ludicrous” contradicts these positive points, “derivative” (unoriginal) is not supported, and “innovative” is about newness, while the evidence given is about benefits and promise.
 
 72.
 
@@ -16278,7 +16344,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Based on past growth and new policies, experts “project” (predict) that sales will keep setting records. “Guarantee” is too certain for a forecast, and “reject” and “deny” contradict the growth trend described.
 
 73.
 
@@ -16293,7 +16359,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The fishermen use both “motorized boats and GPS tracking” and “age-old knowledge,” so they “integrate” (combine) traditional methods with modern technology. They do not belittle or replace traditional methods, and “contemplate” means they only think about it, not that they use both.
 
 74.
 
@@ -16308,7 +16374,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The team found “four new species,” and the text calls it a “finding,” so they “discovered” the species. New species cannot be reintroduced, the finding was not discounted, and one explores places, not species.
 
 75.
 
@@ -16323,7 +16389,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Prosopagnosia is also called “face blindness,” so it is the “incapacity” (inability) to recognize faces. “Capability” is the opposite, and “tendency” and “reluctance” do not describe a condition caused by brain damage.
 
 76.
 
@@ -16338,7 +16404,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Therefore” shows that the location explains why the risk to human life is “minimal,” so the volcano must be in “a remote” area with few people. A hazardous, active or mountainous area would not explain a low risk to people.
 
 77.
 
@@ -16353,7 +16419,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The script appears nowhere else and no one has deciphered any part of it, so the manuscript’s meaning remains “enigmatic” (mysterious). “Coherent” is the opposite, and “venerable” (old and respected) and “multifarious” (varied) do not follow from the text being undeciphered.
 
 78.
 
@@ -16368,7 +16434,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Tonal languages use pitch changes to tell words and phrases apart, which explains why their speakers have “heightened sensitivity” to pitch. So these languages “distinguish” words using pitch. “Enunciate” means to pronounce clearly, “suggest” is vague, and “camouflage” (hide) is the opposite of making pitch meaningful.
 
 79.
 
@@ -16383,7 +16449,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text is about the elements that help a business build credibility with consumers, so the business must “foster” (encourage or develop) trust. “Invalidate” means the opposite, “fortify” suggests strengthening trust that already exists rather than building it among potential consumers, and “demarcate” (mark the limits of) makes no sense here.
 
 80.
 
@@ -16398,7 +16464,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Kurzweil says AI “will undoubtedly become smarter” than people “within this generation,” a statement about the future, so he “predicts” it; the text also calls it a “possibility.” A future possibility cannot already be proved (A), the text does not say anything requires it (B), and Kurzweil asserts it rather than “denies” it (D).
 
 81.
 
@@ -16413,7 +16479,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Despite “initial skepticism,” Despommier kept promoting vertical farming, and the next sentence credits his “persistence and dedication,” so he remained “resolute” (firm and determined). “Menacing” (threatening) and “subdued” (quiet, restrained) don’t match persistence, and “misunderstood” ignores the clue that his dedication led cities to embrace rooftop gardening.
 
 82.
 
@@ -16428,7 +16494,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Electroreception is “the ability to detect electrical impulses,” so the shark has a heightened “sensitivity” (ability to sense) to electrical stimuli. “Allergy,” “indifference” and “aversion” describe a bad reaction, a lack of response, or a dislike, none of which would help the shark find prey.
 
 83.
 
@@ -16443,7 +16509,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mindfulness “can improve physical and cognitive function,” and the blank names what leads to “improvements in overall well-being,” so these are its “benefits.” “Drawbacks” are negatives, and “basics” and “physics” don’t describe effects that improve well-being.
 
 84.
 
@@ -16458,7 +16524,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Bloom’s study showed that working from home “can actually increase productivity,” which goes against the belief that remote work decreases productivity, so economists have “questioned” (doubted) that belief. “Muddied” (made unclear) and “usurped” (seized power from) don’t fit, and “articulated” (expressed) would mean the economists stated the belief rather than doubted it.
 
 85.
 
@@ -16473,7 +16539,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Plants that “simply respond to their environment” are being described as “passive” (acting only in reaction), and evidence of plant memory challenges that view. “Courageous” and “assertive” describe active qualities, and “adaptable” is consistent with plant memory rather than challenged by it.
 
 86.
 
@@ -16488,7 +16554,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The judicial branch is responsible for “protecting” citizens’ civil rights and, in a parallel role, for “maintaining” (upholding) the constitution’s “established principles.” Courts don’t copy principles (A), principles that are already “established” don’t need determining (C), and “dismissing” them would be the opposite of protecting them.
 
 87.
 
@@ -16503,7 +16569,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because Shakespeare gave “no stage directions” on the ghost, directors are free to choose for themselves, so they have the “liberty” (freedom) to follow their own interpretations. The lack of directions gives them freedom, not “instruction” (C), and “confusion” and “dedication” don’t fit being able “to indulge their own artistic interpretations.”
 
 88.
 
@@ -16518,7 +16584,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Newitz argues that political tensions and natural disasters “left their marks” on Pompeii but “did not erase it,” so the surviving city shows evidence of those forces; it is “a testament to” (evidence of) them. A “sanctuary from” the forces would mean it escaped them, a “harbinger of” would mean it came before them as a sign, and an “accessory to” would mean it helped them, none of which matches a city marked by those forces.
 
 89.
 
@@ -16533,7 +16599,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Robeyns accepts that some jobs “should therefore earn a higher income than others,” meaning some difference in wealth is acceptable, so “disparity” (inequality, difference) fits. “Assurances,” “security” and “confidentiality” don’t describe differences in wealth between people.
 
 90.
 
@@ -16550,7 +16616,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Mrs. Wilkins stays “where she was” and reaches out to the bowl to take an orange, so “reaching across to” means “stretching toward.” She doesn’t join with, gain on, or arrive at the bowl, since she never moves from her place.
 
 91.
 
@@ -16565,7 +16631,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The installation’s “success” shows art projects helping their communities by “enhancing public spaces and encouraging tourism,” so they “enrich” (improve) those communities. “Avoid,” “deny” and “predict” don’t describe improving a community.
 
 92.
 
@@ -16580,7 +16646,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Breton’s realist style emphasizes “accuracy” in showing ordinary working people, while Gleyre’s romantic style “instead” made subjects look better than reality with staged settings and “unblemished skin.” The word “instead” signals that the two styles are opposites, so realism largely “rejected” romantic conventions. “Imitated,” “extended” and “epitomized” (was a perfect example of) all suggest the styles share conventions, which the text contradicts.
 
 93.
 
@@ -16595,7 +16661,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The concern was that modal statements “aren’t evaluable” in formal logic because they depend on natural language. Marcus responded by creating a “purely symbolic, nonlinguistic method,” which removes the basis of that concern, so she sought to “obviate” (get rid of or prevent) it. “Corroborate” and “vindicate” would mean supporting or justifying the concern, the opposite of her goal, and “delineate” (describe precisely) doesn’t explain why she built a new method.
 
 94.
 
@@ -16610,7 +16676,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The centipedes lack eyes and photoreceptors, so they rely on “thermal receptors” instead to detect and avoid sunlight; they “compensate for” (make up for) a missing ability. They don’t “capitalize on” (take advantage of) or “depend on” a lack of eyes, and “advocate for” (argue in favor of) makes no sense here.
 
 95.
 
@@ -16625,7 +16691,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In 1838 some entries only “read like outlines of parts of the concept,” so twenty years before publication the theory was just beginning to form, an “incipient” (early, developing) idea. Outlines of only parts of the idea are not “conclusive” (C) or “entrenched” (firmly established, B), and the text mentions no one disputing the idea (A).
 
 96.
 
@@ -16640,7 +16706,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence says factors behind the Saiga antelope’s extinction “may be applicable to endangered species today,” so lessons from past declines are “relevant” (applicable, useful) to policy. The text doesn’t say the lessons are simplified, “idiosyncratic” (peculiar to one case, the opposite of applicable), or “debatable.”
 
 97.
 
@@ -16655,7 +16721,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Rothko used fields of color so that emotions reached the viewer “purely through visual form,” meaning the emotions were “conveyed” (communicated) to the viewer. “Neglected” contradicts his purpose, and “enjoyed” and “endured” don’t describe emotions being delivered through visual form.
 
 98.
 
@@ -16670,7 +16736,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. An ectotherm’s body temperature does not stay above the water temperature, yet Dolton et al. found the basking shark’s body stays “1.0 to 1.5 degrees Celsius above ambient.” This finding conflicts with its classification as a “full ectotherm,” so it is “incongruous with” (inconsistent with) that classification. “Indicative of” would mean the finding supports the classification, and “opportune for” and “subordinate to” don’t describe how evidence relates to a classification.
 
 99.
 
@@ -16685,7 +16751,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A plot that weaves together “three different timelines and a dozen unreliable narrators” is “complicated” (complex, with many parts). “Tough,” “hideous” and “intense” don’t describe a plot made of many interwoven parts.
 
 100.
 
@@ -16700,7 +16766,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The entries are called “fictitious” hoaxes, so when they were finally recognized for what they were, they were seen as “fabrications” (invented, false content) and deleted. They were not real improvements (A), studies (C) or true disclosures (D).
 
 101.
 
@@ -16715,7 +16781,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Despite” signals a contrast between what researchers claimed and the actual “myopic focus on a few countries,” so they claimed their research was complete and thorough, its “exhaustiveness.” The narrow focus contradicts a claim of thoroughness, not a claim of being widespread (B), new (C) or unchangeable (D).
 
 102.
 
@@ -16730,7 +16796,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dashes define the blank as “variations in size, shape, and material,” and such differences among particles are “inconsistencies” (lack of uniformity). “Incompatibilities” suggests particles that can’t exist together, and “disruptions” and “restraints” don’t mean variations.
 
 103.
 
@@ -16745,7 +16811,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Technicians once focused “almost exclusively on mechanical systems,” but electric vehicles now demand entirely new skills and “a complete rethinking” of training, so they have “upended” (overturned) the old approach. Electric vehicles came after that approach, so they didn’t precede it (A), they changed it rather than standardized it (B), and nothing suggests they misrepresented it (D).
 
 104.
 
@@ -16760,7 +16826,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The mihrab is “foundational to traditional mosque architecture,” and even mosques mixing styles include such “standard features,” so it is “a quintessential” (most typical, essential) aspect of mosque design. Nothing says it is “imposing” (large and impressive) or “embellished” (decorated), and a standard, traditional feature is the opposite of “unprecedented.”
 
 105.
 
@@ -16775,7 +16841,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. These drivers view the fee “as already excessive,” so they believe the toll is “exorbitant” (unreasonably high). “Warranted” (justified) is the opposite of their view, and “contentious” (controversial) and “equivocal” (unclear) don’t express that the price is too high.
 
 106.
 
@@ -16790,7 +16856,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Before 1917 there was no procedure senators could call on to end a long debate, and in 1917 one was created; a formal procedure is “invoked” (put into use). “Improvised” doesn’t fit a formal measure, “abolished” and “partitioned” don’t describe using a measure “to end a debate.”
 
 107.
 
@@ -16805,7 +16871,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After prices rose, new buyers who “hadn’t previously wanted” cassettes “thronged the market,” so the price rise created demand, “engendering” (producing) it. This creation of new demand is the “counterintuitive effect.” “Exploiting,” “monetizing” and “appraising” (judging the value of) don’t describe bringing new demand into existence.
 
 108.
 
@@ -16820,7 +16886,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The study challenged the accepted view, finding that “as many as half of the hunters” were female, so the view being challenged was that female participation was “negligible” (too small to matter). “Commonplace” and “inevitable” would match the new finding rather than the view it challenged, and “satisfactory” doesn’t describe an amount of participation.
 
 109.
 
@@ -16835,7 +16901,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The blank names an idea that corpus analysis can “support” and that the text calls “that hypothesis,” so it is a “supposition” (an assumption to be tested). A “recognition” implies the fact is already known, a “scheme” is a plan, and a “synopsis” is a summary.
 
 110.
 
@@ -16856,7 +16922,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The “wild secluded scene” brings thoughts of “more deep seclusion,” meaning an even greater, more “intense” solitude. “Tough,” “hideous” and “complicated” don’t describe a degree of seclusion.
 
 111.
 
@@ -16873,5 +16939,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker seeks “a now that can breed futures like bread in our children’s mouths,” so their dreams will not reflect the speaker’s own lost dreams. The comparison to bread that feeds children shows that the present is meant to nourish and help a better future grow, so “breed” means “nurture.”
+
+Choice A is wrong because “incite” means to stir up something, such as trouble or action, not to raise and sustain. Choice C is wrong because the speaker is concerned with nourishing a better future for children, not with increasing the number of futures. Choice D is wrong because “fabricate” suggests making something up or manufacturing it, which doesn’t match the image of feeding children.
 `});
