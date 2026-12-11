@@ -226,7 +226,7 @@
       }
       if (!found) {
         var l = doc.createElement('link');
-        l.rel = 'stylesheet'; l.href = 'assets/css/exam.css?v=3.0.17-tables';
+        l.rel = 'stylesheet'; l.href = 'assets/css/exam.css?v=3.0.18-tables';
         doc.head.appendChild(l);
       }
       if (global.Latex && global.Latex.ensure) global.Latex.ensure().catch(function () {});

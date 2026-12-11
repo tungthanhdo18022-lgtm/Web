@@ -34,7 +34,7 @@
       var done = false, timer = null;
       function fin() { if (!done) { done = true; if (timer) clearTimeout(timer); resolve(); } }
       var l = doc.createElement('link');
-      l.rel = 'stylesheet'; l.href = 'assets/css/exam.css?v=3.0.17-tables';
+      l.rel = 'stylesheet'; l.href = 'assets/css/exam.css?v=3.0.18-tables';
       l.onload = fin; l.onerror = fin;
       timer = setTimeout(fin, 3000);
       doc.head.appendChild(l);
