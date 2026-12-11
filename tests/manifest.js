@@ -207,7 +207,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-form-structure-and-sense.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-10-29"
   },
   {
@@ -232,7 +232,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-cross-text-connections.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
@@ -247,7 +247,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-inferences.js",
-    "v": "8",
+    "v": "9",
     "added": "2026-10-29"
   },
   {
