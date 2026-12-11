@@ -29,7 +29,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 focuses on poetic form: it contrasts experimental work like Williams’s with Cullen’s conventional forms and argues that scholars give too much weight to experimentation. Text 2 says that focusing on “experimental versus conventional poetic forms” has inhibited “inquiry into other points of stylistic correspondence.” So the author of Text 2 would see Text 1’s emphasis on form as keeping scholars from considering the full range of the period’s style.
+
+Choice B: Text 2 says nothing about the reading experience. Choice C: Text 2 does not say distant reading has disproved Text 1’s view; it says distant reading can reveal other shared stylistic elements. Choice D contradicts Text 2, which treats the focus on form as limiting other study, not complementing it.
 
 2.
 
@@ -50,7 +52,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 claims the City of Gastronomy honor is “well known” among residents and tourists. Text 2 disagrees: without “an intentional effort” to promote the food scene, “many current and potential visitors” may not even know about Gaziantep’s food. So the author of Text 2 would suggest the status may not be widely known among people outside the city, such as potential visitors from abroad.
+
+Choice B is wrong because Text 2 does not argue about whether the honor was deserved. Choice C is wrong because Text 2 focuses only on tourism and marketing, not other benefits. Choice D is wrong because neither text says chefs were mainly responsible for the recognition.
 
 3.
 
@@ -71,7 +75,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says excluding other pathways was “a crucial step Zhang and colleagues’ study did not take,” so its author would answer no. Text 2 calls separating root systems a “necessary precaution” and argues that even Fernandez’s barriers cannot rule out other pathways; a study without such barriers would exclude even less. So both authors would answer no.
+
+Choice A: Text 1 never discusses whether such a material exists, and Text 2 suggests it does not. Choice C is a point of disagreement: Text 1 says Fernandez’s barriers excluded “all pathways other than the CMN,” while Text 2 says liquids could still pass through. Choice D: neither text addresses whether plants use both pathways.
 
 4.
 
@@ -92,7 +98,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 says better genre classification “could have many benefits for users,” but Text 1 questions whether genre is useful at all, since categories are “ambiguous, subjective, and simplistic,” and music may be better understood “with concepts other than genre.” The other choices raise points Text 1 does not make.
 
 5.
 
@@ -113,7 +119,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says South Dakota structures “are typically not built to resist” expansive soil, and Text 2 says vapor barriers between foundations and soil can “significantly reduce” the damage. So Mostafiz and colleagues would encourage using vapor barriers in new construction. Choice A assumes South Dakota structures already have vapor barriers, which Text 1 does not say; Choice B is wrong because Text 1 says no resistance techniques are typically used; Choice D suggests a step neither text mentions.
 
 6.
 
@@ -134,7 +140,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says scholarship overrepresents fragmented narrative structures and gives “woefully little attention” to coherent, linear ones, so its picture of the period’s style is lopsided. Text 2 says the focus on “fragmentation versus coherence” has kept scholars from studying “other points of stylistic correspondence.” Both authors therefore see current scholarship as capturing only part of the period’s style.
+
+Choice A: Text 1 never mentions computers, and Text 2 presents distant reading as a useful addition, not as making other methods obsolete. Choice B: only Text 1 points to a neglected work, and Text 2 does not call for rehabilitating reputations. Choice D contradicts Text 2, which wants more study of style, not a move beyond it.
 
 7.
 
@@ -155,7 +163,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says structures in northern and western Nebraska “are typically not built to resist” expansive soil, while Text 2 says “building structures on pile supports” can significantly reduce the damage. So Mostafiz and colleagues would encourage pile supports for new structures. Choice D assumes existing structures already rest on pile supports, which Text 1 does not say; Choice B is wrong because no resistance techniques are typically used; Choice A suggests a step neither text mentions.
 
 8.
 
@@ -176,7 +184,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says structures in western Arkansas “are typically not built to resist” expansive soil, and Text 2 says vapor barriers between foundations and soil can “significantly reduce” the damage. So Mostafiz and colleagues would encourage vapor barriers in new construction. Choice D assumes existing structures already have vapor barriers; Choice C is wrong because no resistance techniques are typically used; Choice B suggests a step neither text mentions.
 
 9.
 
@@ -197,7 +205,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 2 argues it is “wrong to fault a writer” for what he never intended, and that Asimov’s “lack of characterization is central to his thematic aims,” so flat characters are not necessarily a flaw. The other choices go against Text 2’s point or claim things it never says.
 
 10.
 
@@ -218,7 +226,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says the collaboration will likely “improve the quality of any joint conservation projects,” and Text 2 says incorporating tribal knowledge “tends to lead to better conservation outcomes.” Neither text claims collaboration reduces warming (A) or ranks which species’ efforts are more effective or important (B, D).
 
 11.
 
@@ -239,7 +247,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says the collaboration will likely “improve the quality of any joint conservation projects,” and Text 2 says incorporating tribal knowledge “tends to lead to better conservation outcomes.” Neither text claims collaboration reduces warming (B) or ranks which species’ efforts are more important or effective (C, D).
 
 12.
 
@@ -260,7 +268,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 2 argues it is “wrong to fault a writer” for what he never intended, and that Asimov’s “lack of characterization is central to his thematic aims,” so flat characters are not necessarily a flaw. The other choices go against Text 2’s point or claim things it never says.
 
 13.
 
@@ -281,7 +289,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says the firefly faces “significantly worse outcomes,” while the white tailed deer “likely won’t require the conservation efforts that the firefly will.” Text 2 says agencies must focus on the species “most in need of conservation efforts.” Together, both would favor focusing on the firefly. Choices A and C bring in collaboration, which neither text discusses, and Choice D contradicts Text 1’s point that the deer likely won’t need such efforts.
 
 14.
 
@@ -302,7 +310,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lorde says poets can write “between shifts” and practice “even if they must earn their living in another way,” so for her a full-time job is not a major obstacle. Text 2 says serious practice and training require “time not often available to those who must also work full-time jobs,” so its author sees a job as a real obstacle. Choice A is not a disagreement (Text 2 does not discuss other art forms), and Choices B and C raise issues Lorde does not address.
 
 15.
 
@@ -323,7 +331,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says separating root systems is “a crucial step He and colleagues’ study did not take,” so their study could not rule out other pathways. Text 2 calls that separation a “necessary precaution” and argues that even with it, Meding and Zasoki could not prove a CMN was responsible. A study without even that precaution, like He and colleagues’, therefore could not produce compelling CMN evidence either. Both authors would agree.
+
+Choice A is Text 1’s view only; Text 2 says liquids could still pass through the barriers. Choice B is rejected by Text 2 for the same reason. Choice D contradicts both texts, which say the barrier must let fungal strands through.
 
 16.
 
@@ -344,7 +354,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 presents the story of spectators fleeing as fact and uses it to mark “a major cultural shift.” Text 2 says there is “no contemporary evidence” the audience was alarmed, and that the story survives because our belief that film was “transformative” is so strong that we invented a “founding myth.” So Text 2’s author would see Text 1’s description as driven by a sense of film’s significance rather than by facts.
+
+Choice A: Text 2’s “before” and “after” contrast is about cultural history, not historians feeling superior to today’s audiences. Choice B: Text 2 says historians share the belief in film’s transformative power, not that they consider it naïve. Choice D: Text 2 says there is no evidence early audiences were alarmed, so the myth does not capture their actual feelings.
 
 17.
 
@@ -365,7 +377,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says the lake trout faces “significantly worse outcomes,” while the bald eagle “likely won’t require the conservation efforts that the lake trout will.” Text 2 says agencies must focus on the species “most in need of conservation efforts.” Together, both would favor focusing on the lake trout. Choices A and D bring in collaboration, which neither text discusses, and Choice C contradicts Text 1’s point that the eagle likely won’t need such efforts.
 
 18.
 
@@ -386,7 +398,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 2 accepts that “many other predation relief studies show an increase in prey abundance,” which supports the principle, but its own study found no effect on large, slowly reproducing white-tailed deer. So the principle has support but may not apply to all prey. Choice A is wrong because Text 2 points to the type of prey studied, not methodological flaws; Choice B because Text 2 does not discuss whether findings were accepted; Choice C because Text 2 explains the difference by traits of the prey, not the predators.
 
 19.
 
@@ -407,7 +419,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 accepts that “many other predation relief studies show an increase in prey abundance,” which supports the principle, but its own study found no effect on large, slowly reproducing Dall sheep. So the principle has support but may not apply to all prey. Choice D is wrong because Text 2 points to the type of prey studied, not methodological flaws; Choice B because Text 2 does not discuss whether findings were accepted; Choice C because Text 2 explains the difference by traits of the prey, not the predators.
 
 20.
 
@@ -428,7 +440,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says Asimov’s characters “discuss ideas rather than emotions,” and Text 2 says Foundation consists mostly of “people discussing science and politics” with little about their lives. Choice B is wrong because Text 1 calls his style “mediocre”; Choices A and D raise points Text 1 never makes.
 
 21.
 
@@ -449,7 +461,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says Asimov’s characters “discuss ideas rather than emotions,” and Text 2 says Foundation consists mostly of “people discussing science and politics” with little about their lives. Choice C is wrong because Text 1 calls his style “mediocre”; Choices A and D raise points Text 1 never makes.
 
 22.
 
@@ -470,7 +482,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 2 says studies showing that prey increase when predators are removed often involve “small, rapidly reproducing prey” like mice, unlike “large, slowly reproducing prey” like white-tailed deer, and that this “could account for the difference” in results. Blackwell’s study involved house mice, so Text 2’s author would likely say its result is partly due to traits of house mice (small size, fast reproduction) that deer lack.
+
+Choice A: Text 2 never discusses the size ratio between predator and prey. Choice B: Text 2 says many studies of small prey, including birds and frogs, show the same increase, so it is not unique to house mice. Choice C: Text 2 explains the difference by traits of the prey, not the predators.
 
 23.
 
@@ -491,7 +505,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 says studies showing that prey increase when predators are removed often involve “small, rapidly reproducing prey” like mice, unlike “large, slowly reproducing prey” like moose, and that this “could account for the difference” in results. Risbey’s study involved ash-grey mice, so Text 2’s author would likely say its result is partly due to traits of these mice (small size, fast reproduction) that moose lack.
+
+Choice B: Text 2 never discusses the size ratio between predator and prey. Choice C: Text 2 explains the difference by traits of the prey, not the predators. Choice D: Text 2 says many studies of small prey, including birds and rabbits, show the same increase, so it is not unique to ash-grey mice.
 
 24.
 
@@ -512,7 +528,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says scholarship overrepresents fragmented narrative structures and gives “woefully little attention” to coherent, linear works, so its picture of the period is lopsided. Text 2 says the long focus on “fragmentation versus coherence” has blocked inquiry into “other points of stylistic correspondence.” Both authors see the current focus as limiting and imply it needs to change.
+
+Choice A: Text 2 does not argue for moving beyond style; it wants more attention to style. Choice B: Text 1 never mentions computers, and Text 2 does not call existing methods obsolete. Choice D: only Text 1 points to a neglected work, and Text 2 does not call for rehabilitating reputations.
 
 25.
 
@@ -533,7 +551,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says scholarship overrepresents fragmented narrative structures and gives “woefully little attention” to coherent, linear works, so its picture of the period is lopsided. Text 2 says the long focus on “fragmentation versus coherence” has blocked inquiry into “other points of stylistic correspondence.” Both authors see the current focus as limiting and imply it needs to change.
+
+Choice B: only Text 1 points to a neglected work, and Text 2 does not call for rehabilitating reputations. Choice C: Text 1 never mentions computers, and Text 2 does not call existing methods obsolete. Choice D: Text 2 does not argue for moving beyond style; it wants more attention to style.
 
 26.
 
@@ -554,7 +574,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 describes a problem: countries define urban settlements differently, which makes comparison hard. Text 2 describes a new “degree of urbanization” measure with “global criteria,” which offers a possible solution. The other choices do not match Text 2, which neither changes the topic, calls for more investigation, nor adds new difficulties.
 
 27.
 
@@ -575,7 +595,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says Impressionists “likely chose these colorful frames” to stand apart from convention, and Text 2 says they chose them “for aesthetic reasons.” They disagree on why, but both see the choice as deliberate. The other choices are not supported by either text.
 
 28.
 
@@ -598,7 +618,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the underlined portion, the narrator speaks directly to the reader and says “you would have learned to love them if you had known Caleb Garth,” as if Caleb were a personal acquaintance. Text 2 says such direct addresses, in which the narrator reminisces about characters, foreground “the narrator’s own fictionality” and counteract the tendency to identify the narrator with Eliot.
+
+Choice A is wrong because Text 2 treats this gesture as separating narrator from author, not as proof of Eliot’s descriptive talent. Choice B is wrong because the underlined portion reveals no character’s thoughts. Choice D credits the affection to Eliot herself, which is exactly the narrator–author identification Text 2 says these gestures work against; nothing says the mannerisms will be “universally” endearing either.
 
 29.
 
@@ -619,7 +641,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says the firefly faces “significantly worse outcomes,” while the American crow “likely won’t require the conservation efforts that the firefly will.” Text 2 says agencies must focus on the species “most in need of conservation efforts.” Together, both would favor focusing on the firefly. Choices A and C bring in collaboration, which neither text discusses, and Choice D contradicts Text 1’s point that the crow likely won’t need such efforts.
 
 30.
 
@@ -640,7 +662,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 presents only one cause for Nadir, an asteroid impact, supported by its features. Text 2 considers two other possible causes, erosion and tectonic deformation, and explains why each is unlikely. Choice A reverses the focus (Text 1 lists features Nadir has); Choice B is wrong because Text 2 rules out alternatives, which supports the impact explanation rather than arguing against it; Choice C is wrong because neither text conveys excitement.
 
 31.
 
@@ -661,7 +683,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says Meding and Zasoski used barriers “to keep the plants’ root systems separate,” and Text 2 agrees they separated the root systems, “thereby excluding root-to-root transmission.” Choices B and D contradict Text 2 (liquids can pass through, and the barrier must let fungal strands through), and Choice C goes beyond Text 1, which says only that Wahbi’s study skipped a step, not what it found.
 
 32.
 
@@ -682,7 +704,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says Weremijewicz and colleagues used barriers “to keep the plants’ root systems separate,” and Text 2 agrees they separated the root systems, “thereby excluding root-to-root transmission.” Choices A and B contradict Text 2 (liquids can pass through, and the barrier must let fungal strands through), and Choice C goes beyond Text 1, which says only that He’s study skipped a step, not what it found.
 
 33.
 
@@ -703,7 +725,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says organ pipe cacti provide shade that protects tepary beans “from the harshest heat and light,” and Text 2 says farmers plant the beans in the cacti’s shade “for protection from the sun and heat.” The other choices are unsupported, and Choice D reverses which plant needs shade.
 
 34.
 
@@ -724,7 +746,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says the birds’ rhythmic patterns “appear to be unique to individual birds,” and Text 2’s biologists found that the tools varied “significantly more than would occur through chance alone,” with no imitation. Both point to individual preferences. Choice B is wrong because neither text says these tools are used for foraging; Choice C contradicts the finding that the tools vary a lot; Choice D contradicts the finding of no imitation.
 
 35.
 
@@ -747,7 +769,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 says the countryside, “accessible via King’s Cross,” stands for idealism, authentic personal connection, and “the infinite,” in contrast to London’s materialism. In Text 1, King’s Cross suggests “Infinity” to Margaret, stands apart from “the materialism of life,” and is a portal to an adventure that may be “prosperous” but not in “the ordinary language of prosperity.” So Text 2’s author would see King’s Cross as a gateway suggesting a non-material richness tied to the countryside.
+
+Choice A reverses the station’s role: Text 1 links King’s Cross to a comment on materialism, not to materialism invading the country. Choice C is wrong because Margaret is not disillusioned; the station suggests Infinity and “eternal adventure.” Choice D is wrong because Text 1 calls St. Pancras’s splendours “facile” and uses King’s Cross to point beyond materialism, not to show capitalism’s dominance.
 
 36.
 
@@ -768,7 +792,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Anbar et al. treat the Mo increase as a sign that “atmospheric oxygen briefly increased 2.5 Ga.” Slotznick et al. found volcanic debris, a Mo host, and microfractures through which fluid could have caused oxidative weathering “long after debris deposition.” In their view, the Mo could have been released much later, so it does not show an oxygen increase at 2.5 Ga. The two teams would answer this question differently.
+
+Choice B: Anbar et al. say oxygen levels were negligible before 2.5 Ga, and Slotznick et al. say nothing about earlier levels. Choice C: Slotznick et al. do not dispute that the Mo increase exists; they question its cause and timing. Choice D: both teams tie the Mo to oxidative weathering; they disagree about when it happened, not whether it did.
 
 37.
 
@@ -789,7 +815,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says the habitable zone for hycean planets begins at about 1 AU and that K2-18 b sits “right on the inner edge” of it. Text 2 says the hydrogen-rich atmospheres of K2-18 b and similar planets cause “elevated surface temperatures and increased water evaporation,” moving the inner edge out to 3.85 AU. A planet at the old inner edge would then lie well inside the new one, too hot to keep liquid water. So Tsai et al. would argue that the planet’s atmosphere makes surface water unlikely.
+
+Choice A reverses the problem: under Tsai et al.’s view, K2-18 b is too close to its star, not too far. Choice B is wrong because Tsai et al. find surface temperatures higher than earlier assessments, so earlier estimates would be too low. Choice C is wrong because Text 2 says nothing about other types of planets being within the HZ.
 
 38.
 
@@ -810,7 +838,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says most studies focus on “ongoing relationships,” while Salman-Engin and colleagues showed a benefit from connecting with strangers. The model in Text 2 includes only strong, close, and weak ties within one’s social network, leaving strangers out, so the researchers would see it as missing a category that can improve well-being. Choices B, C and D raise issues (relationship length, expectations, distinctions among close ties) that Text 1 does not discuss.
 
 39.
 
@@ -831,7 +859,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says scientists “have a lot to learn” about sloths and that sloths are hard to study, and Text 2 describes biologists using a monitor to “discover the previously hidden activities” of sloths, so both discuss scientists’ efforts to understand sloths. Only Text 1 compares extinct and living sloths (Choice A), only Text 2 mentions monitoring devices (Choice C), and neither discusses changes in habitats (Choice D).
 
 40.
 
@@ -852,7 +880,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 2 admits that “many other predation relief studies” show prey increasing, which supports the principle, but Gulsby’s study found that removing coyotes had no significant effect on white-tailed deer, which suggests the principle may not hold for large, slowly reproducing prey. So the principle has support but is not universal. Choice A is wrong because Text 2 never says those studies are not accepted; Choice B because Text 2 points to traits of the prey, not the predators; Choice C because Text 2 does not mention methodological flaws.
 
 41.
 
@@ -873,7 +901,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 describes objections to the word “curry” (Jaffrey called it inaccurate, Pawar suggested abandoning it), while Text 2 explains why chef Pandya still calls some of his dishes curries, so both give views on the use of the term. The other choices are at most minor details or are not discussed.
 
 42.
 
@@ -894,7 +922,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says many of today’s artists make albums “much longer” than in the past, and Text 2 says many new albums “are longer and have more songs.” Neither text discusses loudness, sales or artwork, so Choices A, B and D are unsupported.
 
 43.
 
@@ -915,7 +943,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 claims UNESCO’s selection has clearly boosted tourism. Text 2 does not deny a benefit, but it says cities “must still create effective marketing strategies to benefit fully,” because many visitors may not know about the city’s food. So the author would say tourism could grow further if more people knew about the city’s status. Choices A, C and D raise points (credit for the selection, whether it was overdue, benefits beyond tourism) that Text 2 does not address.
 
 44.
 
@@ -936,7 +964,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 says studies of entrepreneurial training have “widespread methodological shortcomings,” and gives Hansemark’s study of only 19 students as an example that makes it “difficult to say” whether the training worked. So the author would say the results are unknown because the studies are not designed to give firm conclusions. Choice A (negative results) and Choice C (no positive results) claim more than Text 2 says, and Choice D blames differences among the programs, which Text 2 never discusses.
 
 45.
 
@@ -957,7 +985,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 concludes that Ollantay “was probably created in the late 1700s,” while Text 2 says it is most likely “an Inca work from the 1500s.” Their main disagreement is when the play was created. Choices A, C and D each assume one side’s view or raise questions neither text discusses.
 
 46.
 
@@ -978,7 +1006,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined claim says the cave finds reveal early human occupation, which assumes the objects are tools made by people. Text 2 says it is “premature to characterize them as tools,” since they may have broken off naturally and no other signs of human activity have been found. So the claim rests on an unsupported assumption about the stone pieces. Choice A and Choice C are too accepting of the claim, and Choice D brings in evidence about the Clovis people that Text 2 never mentions.
 
 47.
 
@@ -999,7 +1027,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 praises Fernandez’s design but criticizes He and colleagues’ study for skipping “a crucial step”: separating the plants’ root systems. Text 2 criticizes Fernandez’s design, noting that a barrier that lets hyphae through would also let liquids through, so the observed transfer cannot be credited to the CMN alone. Each text therefore critiques the methodology of a study about nutrient transfer through a CMN.
+
+Choice A is wrong because neither text discusses a common misunderstanding about how likely nutrient transfer is. Choice B is wrong because neither text assumes that most transfer happens through a CMN; Text 2 even questions whether transfer can be attributed to it. Choice C is wrong because neither text proposes an alternative method of study.
 
 48.
 
@@ -1020,7 +1050,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 presents one cause for Nadir, a high-velocity asteroid impact, and lists the features that fit it. Text 2 evaluates two other possible causes, carbonate dissolution and salt withdrawal, and explains why each is unlikely or cannot explain the central uplift. Choice D is wrong because Text 2 does not argue against the impact explanation; ruling out alternatives actually supports it. Choice A is wrong because Text 2 conveys no excitement, and Choice B is wrong because Text 1 lists features Nadir has, not features it lacks.
 
 49.
 
@@ -1041,7 +1071,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 says studies of entrepreneurial training have “widespread methodological shortcomings” and notes that Harris’s study lacked a control group, making it “difficult to say” whether the training had an effect. So the author would say the results are unknown because the studies cannot support definitive conclusions. Choice B blames differences among programs, which Text 2 does not discuss, and Choices C and D claim negative or no positive results, which goes beyond what Text 2 says.
 
 50.
 
@@ -1062,7 +1092,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says ornithologists assumed a singing canyon wren, a temperate species, must be a male, and that a “similar assumption can’t be made” about tropical birds, where females sing as often as males. This implies that the assumption is reasonable for temperate species, where females are taken not to sing. Text 2 rejects that: a female canyon wren can sing, and female song is “more common among temperate species than currently assumed.” So the two authors would disagree about whether one can assume that temperate females don’t sing.
+
+Choice A is wrong because Text 2 says nothing about tropical birds, so it gives no reason to reject Text 1’s claim about them. Choice C is wrong because Text 2’s point that females sing less often than males refers to temperate species, not tropical ones. Choice D is wrong because Text 2 makes no claim about how common female song is in the tropics.
 
 51.
 
@@ -1083,7 +1115,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 presents the long-held view of birdsong as a male trait. Odom and colleagues say this “mischaracterization” is largely the result of bias: most research has been done near universities in the temperate northern hemisphere, where female song is less common than in the tropics. So they would argue that the view was shaped by the study sites researchers chose.
+
+Choice A is wrong because Odom and colleagues do not discuss why male birds evolved to sing. Choice B is wrong because they do not compare the purposes of male songs in temperate and tropical zones. Choice D is wrong because the bias they describe is about where research was done, not a preference for studying male birds.
 
 52.
 
@@ -1104,7 +1138,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Kahneman and Tversky concluded that losses have a greater psychological impact than equal gains. Harinck et al. found loss aversion only in high-stakes contexts (such as 50 euros), not low-stakes ones (such as 2 euros), so they would say the effect depends on the size of the amounts involved. Choice A (gathering data) and Choice C (claims about other fields) raise points neither text discusses, and Choice D ignores Harinck et al.’s key finding that loss aversion depends on the stakes.
 
 53.
 
@@ -1125,7 +1159,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says Capital and Ideology has a less rigorous structure than the earlier book, and Text 2 says it “has different aims than Piketty’s earlier books,” with sections that do not all support a central thesis. Both authors therefore see its structure as different from the earlier work. Choice A is wrong because Text 1 does not mention Vollmann (and Text 2 makes a comparison, not a claim of influence); Choice B is wrong because Text 2 would not call the earlier book superior; Choice D is wrong because Text 1 says the digressions “muddy” the reasoning.
 
 54.
 
@@ -1146,7 +1180,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 explains why living sloths are hard for scientists to study, and Text 2 describes scientists using a backpack monitor to record sloths’ activities, so both discuss the scientific study of sloths. Neither text discusses climate change, caring for sloths or differences between prehistoric and living sloths.
 
 55.
 
@@ -1167,7 +1201,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says Capital and Ideology has a less rigorous structure than the earlier book, and Text 2 says it “has different aims than Piketty’s earlier books,” with sections that do not all support a central thesis. Both authors therefore see its structure as different from the earlier work. Choice A is wrong because Text 1 does not mention Vollmann (and Text 2 makes a comparison, not a claim of influence); Choice B is wrong because Text 2 would not call the earlier book superior; Choice C is wrong because Text 1 says such digressions “muddy” the reasoning.
 
 56.
 
@@ -1188,7 +1222,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says the sloths’ “inaccessibility has made it hard for scientists to study them,” and Text 2 refers to “the previously hidden activities of sloths,” so both agree sloths have been hard to observe. Neither text discusses lifespan or tree preferences, and neither calls sloths unpleasant.
 
 57.
 
@@ -1209,7 +1243,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 cites Cikovsky’s view that Inness “glorifies” the railroad, treating the painting as a sign of Inness’s attitude. Text 2 says it is “impossible to deduce” Inness’s attitude because the painting was commissioned by the railroad company’s president. Choice A is wrong because neither text discusses accuracy or embellishments; Choice B because neither compares the painting with Inness’s other work; Choice D because Text 1 presents the painting as unusual among artists of the time, and Text 2 does not mention other painters.
 
 58.
 
@@ -1230,7 +1264,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 2 argues that it is wrong to fault Asimov for what he never meant to do, and that his “lack of characterization is central to his thematic aims.” So flat characters need not be a flaw. The other choices add ideas Text 2 never states or, in Choice B, contradict its description of Foundation.
 
 59.
 
@@ -1251,7 +1285,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 notes that earlier research in “non-boreal ecosystems” found that warmer summers help invasive species more than native ones, and it implies this may apply to warming Alaska. Text 2 describes a study near Fairbanks, a boreal site, where neither the native O. secunda nor the invasive C. arborescens changed its growth in warmer summers. This finding suggests the earlier results may not apply to boreal ecosystems; it questions how far they generalize.
+
+Choice A is wrong because Text 1 does not describe a methodological problem for Text 2 to avoid. Choice B is wrong because Text 2 found no trend to explain, so it offers no alternative explanation. Choice C is wrong because Text 2 does not show the earlier findings were invalid in non-boreal ecosystems; it only shows a different result in another kind of ecosystem.
 
 60.
 
@@ -1272,7 +1308,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined claim says public art that is not bland enough to appease everyone “almost inevitably provokes backlash,” which treats the backlash as caused by the provocative content of the work itself. The critics in Text 2 say norm-defying pieces are judged more harshly when they are not integrated with their surroundings in a way that prepares passersby to appreciate them, and are judged better in museums. So the reaction also depends on the setting and presentation, not only on the work’s own attributes.
+
+Choice A is wrong because the critics do not discuss whether civic leaders are easily placated. Choice B is wrong because the critics suggest provocative art can succeed in public if it is integrated well, so they do not say only universally appealing art belongs there. Choice C is wrong because the critics are discussing “norm-defying” pieces, so they do not claim unconventionality is unrelated to the reaction.
 
 61.
 
@@ -1293,7 +1331,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Rose and colleagues say temperate female songbirds sing less often and in duller tones than males, making it “easy for researchers to miss” them. So the apparent difference between temperate and tropical female song may partly come from how hard female song is to detect. Choice A gives a different reason (where research is done) that Text 2 does not mention, and Choices B and D raise male tropical song and mating seasons, which Text 2 never discusses.
 
 62.
 
@@ -1314,7 +1352,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says many researchers think falling temperatures drove the Norse out of Greenland, and Text 2 says researchers argue a drought played a bigger role, so both address why the settlers left. Neither text gives a global temperature, says how often droughts occurred or mentions a first sediment sample.
 
 63.
 
@@ -1335,7 +1373,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 praises the earlier book for chapters that build “a clear, coherent argument” and says the sequel’s digressions “muddy its reasoning,” so it judges Capital and Ideology as failing to make one coherent argument. Text 2 says the book “has different aims,” compares it to a work whose stated theme is mainly “an excuse for a polymath to map his own mind,” and says no section is extraneous even if it does not support the central thesis. So Text 2 holds that a single tight argument is not the book’s goal.
+
+Choice A is wrong because Text 1 criticizes the digressions for their effect on the argument, not Piketty’s qualifications, and Text 2 says nothing about academics working outside their fields. Choice C is wrong because Text 2 does not say the sequel is superior to the earlier book. Choice D is wrong because Text 1 does not mention Burton.
 
 64.
 
@@ -1356,7 +1396,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both texts praise folk art. Text 1 does so through folk art’s own qualities: its “intimate connection to quotidian life” and Yanagi’s “beauty of the warm and familiar.” Text 2 praises mingei by comparing it with other kinds of production: it rejects “mass-produced consumer goods” and has an authenticity that “fine art” cannot match.
+
+Choice A is wrong because neither text stresses that folk art is mainly utilitarian, and Text 1 does not discuss a decorative function. Choice B is wrong because Text 1 does not say folk art resists change, and Text 2 says mingei rejects consumer goods, not that consumer culture changed how folk art is made. Choice C is wrong because both texts use Japanese examples, and Text 2 does not present a universal trait of folk art showing up in one tradition; its distinctive move is the comparison with other modes of production.
 
 65.
 
@@ -1377,7 +1419,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says many researchers blame cold weather for the Norse leaving Greenland, and Text 2 says researchers argue drought mattered more, so both address why the settlers left. Neither text gives a global temperature, mentions a first sediment sample or says how often droughts occurred.
 
 66.
 
@@ -1398,7 +1440,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined claim proposes using flux data from existing monitors to stand in for unmonitored areas. Malone et al. found the towers are concentrated where emissions are high, which “seriously compromises the representativeness” of the data, so they would doubt that unmonitored fluxes can be reliably estimated this way. The texts do not address the importance of measuring CH₄ (Choice B), whether such fluxes exist (Choice C) or sensor sensitivity (Choice D).
 
 67.
 
@@ -1419,7 +1461,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says Xiao and colleagues “excluded all pathways other than the CMN.” Text 2 agrees they separated the root systems, but says the barrier would also let liquids through, so the design “cannot ensure” that transfer came through the CMN. Text 1 thus overstates how effective the method was. Choice A is wrong because Text 1 clearly distinguishes the two studies, Choice B because Text 2 agrees about what the design aimed to do, and Choice D because Text 2 mentions no contradicting studies.
 
 68.
 
@@ -1440,7 +1482,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says Meng and colleagues “excluded all pathways other than the CMN.” Text 2 agrees they separated the root systems, but says the barrier would also let liquids through, so the design “cannot ensure” that transfer came through the CMN. Text 1 thus overstates how effective the method was. Choice D is wrong because Text 1 clearly distinguishes the two studies, Choice C because Text 2 agrees about what the design aimed to do, and Choice B because Text 2 mentions no contradicting studies.
 
 69.
 
@@ -1461,7 +1503,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 describes vernacular artists as working “outside the mainstream art world” and says institutions have brought their work “out of obscurity.” Text 2 says the distinction between vernacular and “high” art is misleading: vernacular artists show “a familiarity with prevailing trends,” and mainstream artists credit vernacular works as influences. So the author of Text 2 would suggest that Text 1 overstates how separate vernacular artists are from the mainstream.
+
+Choice A is wrong because Text 1 does not argue that the public will readily embrace these works, and Text 2 does not discuss public reception. Choice C is wrong because Text 1 never says any terms are misleading. Choice D is wrong because Text 2 says institutional efforts can uphold misleading distinctions, not that institutions are unsuitable venues, and the question asks about the characterization of the artists.
 
 70.
 
@@ -1482,7 +1526,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says “myriad other factors” besides GDP affect people’s quality of life, so its author would likely agree that factors like social relationships and community activity could matter in France just as in the United Kingdom. Choices A and B make claims about correlation and economic measurement that Text 1 does not support, and Choice C conflicts with Text 1’s point that France has relied on GDP.
 
 71.
 
@@ -1503,7 +1547,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The approach in Text 1 uses CH4 flux data from existing monitors to stand in for fluxes in unmonitored areas. Malone et al. found that the EC towers are “disproportionately concentrated” where biogenic CH4 emissions are known to be elevated. If data from these high-emission sites are used for unmonitored areas, which are not concentrated in such places, the estimates for those areas would likely be too high.
+
+Choice A is wrong because Malone et al. criticize where the towers are, not how sensitive they are. Choice B is wrong because the approach uses the towers’ data elsewhere; it does not change the accuracy of the data collected at the towers. Choice C is wrong because Text 2 makes no distinction between some regions and most regions.
 
 72.
 
@@ -1524,7 +1570,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says Grande Terre split from Gondwana about 80 million years ago, carrying Gondwanan species with it, and that some researchers think some of today’s species come from clades older than the split. Text 2 says the stick insect clade, at 41.1 million years, is among the oldest of the island’s living clades, and that nearly all living species belong to clades that “originated much more recently.” So the clades of today’s species appear to be younger than the split, which means few if any of the original Gondwanan species belonged to them.
+
+Choice A is wrong because 2.0 million years is the crown age of the Goodeniaceae clade, not a date when species returned from nearby islands. Choice B is wrong because the Gondwanan species were already on the island 80 million years ago, so their clades must be older than that; the 41.1-million-year figure applies to today’s stick insect clade. Choice D is wrong because Text 2 implies most living clades are too young to descend from the Gondwanan species, not that most of them have living descendants.
 
 73.
 
@@ -1545,7 +1593,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mercado and colleagues note that research usually focuses on ongoing relationships, and they showed that greeting a stranger (a bus driver) increased positive affect. The model in Text 2 includes only strong, close and weak ties within a person’s social network, so it leaves out strangers, the kind of connection their study found beneficial. Choices A, C and D raise relationship duration, close-versus-casual classification and expectations about interactions, none of which Text 1 discusses.
 
 74.
 
@@ -1566,7 +1614,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 says Ifrim’s team “expanded our understanding” of ammonites in general, which makes the study useful to the field, but it points out a gap: there is “no direct evidence” that mosasaurs interacted with seppenradensis, so the part of the conclusion about escaping mosasaurs might be unfounded. Choice B (outdated, amount of data) is not discussed, Choice C is wrong because the concern is about seppenradensis, not leptophylla, and Choice D is wrong because Text 2 does not mention mosasaur evolution.
 
 75.
 
@@ -1587,7 +1635,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 2 warns that ecosystems are hard to generalize about and that predictions made “without close attention to local circumstances are likely to fail.” So the author would most likely accept the Great Lakes predictions if they came from a thorough study of conditions in the Great Lakes themselves.
+
+Choice A is wrong because predicting different responses to different amounts of warming says nothing about attention to local conditions. Choice B is wrong because matching predictions for other species is a form of generalizing, which Text 2 warns against. Choice D is wrong because relying on similarities to other ecosystems is also generalizing across places, rather than studying the Great Lakes closely.
 
 76.
 
@@ -1608,7 +1658,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 praises the film’s “remarkable visual style,” and Text 2 credits Fincher’s success to his “extraordinary visual style,” so both agree his work has an impressive visual style. The other choices are not supported by either text, and Choice C contradicts Text 2.
 
 77.
 
@@ -1692,7 +1742,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says Squire’s team recorded insect visits only between 11 a.m. and 4 p.m. Text 2 says moths forage at night and that pollen deposition was much higher during their nocturnal foraging, so the author would say Squire’s observations may miss these important nighttime interactions. Choice A (other plant species) and Choice D (vertebrate pollinators) are not discussed in Text 2, and Choice C is wrong because Squire’s team did not record nighttime visits at all, so there was nothing to mix up.
 
 81.
 
