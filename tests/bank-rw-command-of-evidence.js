@@ -9234,27 +9234,6 @@ Explanation: GC H. virginiana (71.2% water) exceeds LF A. rubrum (67.4%); water 
 
 128.
 
-Potential Land Scarcity for Green Hydrogen Production in 2050 with 10% Solar or 10% Wind Coverage
-| Renewable technology | China | France | United Kingdom |
-| --- | --- | --- | --- |
-| solar | 0.3 | 0.55 | 1.55 |
-| wind | 2.95 | 2.25 | 2.6 |
-
-Using hydrogen produced with renewable energy (green hydrogen) can help reduce a country’s industrial carbon emissions, but scaling to meet growing demand is contingent on having sufficient space for renewable energy infrastructure. Assuming a scenario in which 10% coverage of currently eligible land by such infrastructure is feasible, researchers calculated a scarcity factor (with values above 1 indicating insufficient land) for the United Kingdom, France, and China by comparing the amount of land required for electricity production adequate to the country’s projected 2050 demand for green hydrogen with the amount of available land. A student reviews the findings and suggests that in the given scenario, those countries could meet the demand with solar energy alone but not with wind alone.
-
-Which choice best describes the extent to which the student’s claim is supported by data from the table?
-A. The scarcity factors imply that all three countries will produce more hydrogen per unit of land by using only solar energy than by using only wind energy, which suggests that the solar coverage scenario is more feasible than the wind coverage scenario; therefore, the student’s claim is fully supported.
-B. France has the lowest scarcity factor for wind among the three countries, suggesting that it will likely need to supplement the use of wind energy with the use of solar energy; therefore, the student’s claim is not supported for France but is for the United Kingdom and China.
-C. The scarcity factors indicate that although France and China would have the capacity to use only solar energy but not only wind energy to meet green hydrogen demands, the United Kingdom would not have the capacity to meet demands using either solar or wind energy; therefore, the student’s claim is only supported for France and China.
-D. The scarcity factors indicate that even though solar energy installations require less land than wind energy installations do, none of the countries will be able to dedicate 10% of available land for solar energy use; therefore, the student’s claim isn’t supported for any of the three countries.
-Answer: C
-Domain: Information and Ideas
-Skill: Command of Evidence
-Difficulty: Hard
-Explanation: Solar factors (0.3, 0.55) are below 1 for China and France but ~1.55 for the UK; wind exceeds 1 everywhere, so the claim holds only for France and China.
-
-129.
-
 Ronald Reagan had the career of a man with a charmed life, rising from a sports radio announcer in Iowa, to an actor in films such as <u>The Winning Team</u>, to governor of California, to president of the United States. Reagan as a politician is often thought of as being a strict ideological conservative, but this belief obscures the practicality that led to his success—<u>he was willing to compromise and cooperate with people he disagreed with in order to advance his objectives</u>.
 
 Which quotation from a historian, if true, would most effectively support the claim in the underlined portion?
@@ -9268,7 +9247,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: The party did not control the legislature but still got its amended priorities passed = compromise.
 
-130.
+129.
 
 <u>Philoctetes</u> is a play by Sophocles that was first performed in 409 BCE. In the play, Odysseus and Neoptolemus must retrieve Philoctetes—a master archer who is believed necessary for the Greeks to win the Trojan War—from a cave on a deserted island where Odysseus and others had abandoned him with a debilitating injury earlier in the war. Odysseus suggests that the plan for returning with Philoctetes rests on Neoptolemus not having been part of the group that abandoned him: ______
 
@@ -9283,7 +9262,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: ‘Thou didst sail forth... nor with the foremost band’ = Neoptolemus was not in the group that abandoned Philoctetes.
 
-131.
+130.
 
 Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism Salpingoeca rosetta, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies about how S. rosetta responds when exposed to another type of single-celled organism, bacteria, including Jean-François Bernardet’s work with Flavobacterium johnsoniae bacteria and George M. Garrity’s work with Microscilla marina bacteria. Alegado and colleagues concluded that neither F. johnsoniae nor M. marina are likely to have played a significant role in the development of multicellular organisms.
 
@@ -9298,7 +9277,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: No colonies formed on exposure to either bacterium → they are unlikely to have played a role in the development of multicellular organisms.
 
-132.
+131.
 
 Women Judges and Magistrates on High Courts, 2009–2013
 | Year | Gabon | Philippines | Sweden |
@@ -9322,7 +9301,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Sweden 2009=2013=6, higher than Gabon (4) and Philippines (3) in 2013.
 
-133.
+132.
 
 Correlations Between Direct Observation and Estimates of Start, End, and Length of Growing Season Derived from SIF Data Sets
 | Category | Data set A | Data set C | Data set E |
@@ -9344,7 +9323,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Tương quan start-of-season (0.53/0.72/0.26) cao hơn hẳn end-of-season (âm) ở cả 3 datasets → end khó ước lượng chính xác.
 
-134.
+133.
 
 The bird species Myiobius barbatus (the bearded flycatcher), which forages in relatively dense vegetation, and Platyrinchus saturatus (the cinnamon-crested spadebill), which forages in open areas or low-density vegetation, share territory in French Guiana with Thamnomanes caesius (the cinereous antshrike), which emits a loud alarm call when it detects predators. Biologist Ari Martinez and colleagues, who studied the ecological community the species share, hypothesized that there is an inverse relationship between birds’ field of vision while foraging and their sensitivity to alarm calls from neighboring species.
 
@@ -9359,7 +9338,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The hypothesis is an inverse relationship: birds with a smaller field of vision while foraging should be more sensitive to neighbors’ alarm calls. M. barbatus forages in “relatively dense vegetation” (limited view), while P. saturatus forages in open areas (wide view), so D, where only M. barbatus reacts to the T. caesius calls, fits the hypothesis. Choice A shows no difference between the two species, Choice B shows species foraging like M. barbatus not reacting, which works against the hypothesis, and Choice C compares P. saturatus’s responses to two different calls instead of comparing the two species.
 
-135.
+134.
 
 New research suggests that coffee could have a positive effect on cardiovascular health. Although caffeine is coffee’s most well-known constituent, the beverage contains more than 100 biologically active components. In a study led by Jiyoung Kim, researchers at Seoul National University concluded that non-caffeinated compounds likely play a role in the positive relationship between coffee consumption and health.
 
@@ -9374,7 +9353,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. The researchers concluded that non-caffeinated compounds likely contribute to coffee’s health benefits. Decaffeinated coffee producing a beneficial enzyme shows a benefit that does not come from caffeine. Choice A only compares caffeine amounts, and Choices C and D involve caffeinated or regular coffee, so the benefit could still come from caffeine.
 
-136.
+135.
 
 It was only when Alma Thomas turned away from figurative art and toward abstraction that she rose to acclaim as an artist. When the solidity of her line gave way to broken, vibrant colors, the beauty she had long seen emerged.
 
@@ -9389,7 +9368,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The writer claims Thomas’s art succeeded once she moved from figurative art and solid lines to abstraction with “broken, vibrant colors.” Choice C contrasts a realistic 1964 painting that “feels labored” with a 1970 painting that “glows with rich splashes of purple and blue,” matching that change. Choices A, B and D describe her subjects or beliefs without comparing her figurative and abstract work.
 
-137.
+136.
 
 Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism Salpingoeca rosetta, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies of how S. rosetta responds when exposed to another type of single-celled organism, bacteria, including John P. Bowman’s work with Algoriphagus ratkowskyi bacteria and Iftikhar Ahmed’s work with Algoriphagus boritolerans bacteria. Alegado and colleagues concluded that both A. ratkowskyi and A. boritolerans might have played a role in the development of multicellular organisms.
 
@@ -9404,7 +9383,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice A is correct. The conclusion is that both A. ratkowskyi and A. boritolerans might have played a role, so both Bowman’s and Ahmed’s studies must show S. rosetta forming colonies after exposure. Choices B and C support only one of the two bacteria, and Choice D supports neither.
 
-138.
+137.
 
 Veronica L. Bura, Akito Y. Kawahara, and Jayne E. Yack investigated the evolution and function of sound production in silk moth and hawk moth caterpillars. They found that during harmless simulated attacks on isolated caterpillars, 33% of the tested species produced sound, which ranged from clicks in Manduca pellenia to whistles in Rhodinia fugax. Although some insects use sound to communicate with members of the same species, the researchers claim that the caterpillar sounds recorded in their study are directed primarily at predators.
 
@@ -9419,7 +9398,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice B is correct. The researchers claim the caterpillar sounds are aimed mainly at predators. If predators such as chickens and yellow warblers stop attacking in response to the sounds, the sounds clearly affect predators. Choices A and D only describe which sounds species make, and Choice C suggests whistles cannot even be detected by bird predators, which weakens the claim.
 
-139.
+138.
 
 Psychologists Gregory Bryant, Dorsa Amir, and colleagues investigated cross-cultural perceptions of spontaneous (real) laughter and volitional (fake or forced) laughter. Study participants from 21 societies, including those in Austria and Turkey, listened to randomized recordings of 18 spontaneous laughs taken from natural conversations between pairs of women and 18 volitional laughs produced separately by 18 different women in response to an instruction to laugh. Analysis of the participants’ evaluations of the laughs prompted the team to conclude that the ability to distinguish between spontaneous and volitional laughter appears to be universal across cultures.
 
@@ -9436,7 +9415,7 @@ Explanation: Choice D is correct. The team concluded that the ability to tell sp
 
 Choice A stresses variation within and across societies, which does not suggest a shared ability. Choice B suggests judgments of laughter differ with community size, which points to cultural differences and would weaken the conclusion. Choice C is about judging how well people know each other, not about distinguishing kinds of laughter, and covers only two societies.
 
-140.
+139.
 
 Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism Salpingoeca rosetta, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies of how S. rosetta responds when exposed to another type of single-celled organism, bacteria, including Eric W. Triplett’s work with Dyadobacter fermentans bacteria and Jung-Hoon Yoon’s work with Algoriphagus marincola bacteria. Alegado and colleagues concluded that both D. fermentans and A. marincola might have played a role in the development of multicellular organisms.
 
@@ -9451,7 +9430,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice D is correct. The conclusion is that both D. fermentans and A. marincola might have played a role, so S. rosetta must form colonies when exposed to each one. Choices A and C support only one of the bacteria, and Choice B is about testing the amount of exposure, not whether colonies formed.
 
-141.
+140.
 
 A number of artists associated with hyperpop, a movement in electronic music that emerged in the 2010s, aggressively manipulate their recorded voice. The singer Dorian Electra, for example, shifts the pitch of their vocals to be much deeper than that of Electra’s natural range. And even the hyperpop artists who don’t rely on pitch-shifting, such as Rina Sawayama, often distort their vocals using digital tools. By persistently modifying the voice, hyperpop invites the listener to reflect on the extent to which digital technology mediates the human experience today.
 
@@ -9466,7 +9445,7 @@ Skill: Central Ideas and Details
 Difficulty: Medium
 Explanation: Choice C is correct. The text ends by saying that by modifying the voice, hyperpop invites listeners to reflect on how much “digital technology mediates the human experience today,” so the manipulation comments on present-day social conditions. Choice A goes too far, since the text never calls technology’s influence negative. Choices B and D bring in ideas (continuity of experience, listeners’ sense of self) that the text does not discuss.
 
-142.
+141.
 
 The phrase usa-don sonda is a future-oriented expression used by members of the Yupno, an Indigenous group in Papua New Guinea, that translates to “next week.” Rafael Núñez and colleagues recorded Yupno speakers explaining several of these temporal-related words and phrases and coded each speaker’s manual gestures. Previous research has found evidence of Spanish speakers referring to the left/right axis to describe events in time, and many researchers believe that this tendency to make temporal distinctions along imagined linear axes is universal. However, Núñez and colleagues claim that this tendency is not in fact ubiquitous.
 
@@ -9485,7 +9464,7 @@ In Choice B, the direction of a future gesture depends on the land: speakers fac
 
 Choice A only compares how often gestures occur indoors and outdoors. Choice C shows which hand is used, but not any way of locating past and future. Choice D shows a similarity with Spanish, which does not suggest the tendency is absent among the Yupno.
 
-143.
+142.
 
 Periods of subfreezing temperatures in Alaska have been growing shorter in response to climate warming, potentially enabling increased carbon dioxide (CO2) absorption through greater productivity of creeping dogwood (Cornus canadensis) plants and other vegetation, but also potentially enabling increased CO2 output through greater heterotrophic respiration (CO2 generated by the activity of soil microorganisms). Hydrologist Yonghong Yi and her colleagues developed a model incorporating numerous inputs—years of solar radiation and snow cover data among them—to evaluate the effects of warming on the CO2 balance in Alaska, concluding that net CO2 is likely to increase if warming hastens spring snow melt.
 
@@ -9504,7 +9483,7 @@ Choice A gives both: early melt reduces soil moisture for plant growth (less CO2
 
 Choice B would mean more absorption with no change in output, so net CO2 would fall. Choice C lowers both absorption and output, so the net effect is unclear. Choice D raises both plant growth and respiration, so the net effect is again unclear.
 
-144.
+143.
 
 Mooseberry (Viburnum edule) plants are native to Alaska, where harsh conditions have historically impeded potential invasive species. As the boreal climate has warmed in recent decades, however, common knotgrass (Polygonum aviculare) plants have established themselves in Alaska. It has been suggested that warming-induced delays in the onset of subfreezing temperatures in autumn can benefit invasives more than native species; to evaluate this possibility, biologists Christa Mulder and Katie Spellman tracked V. edule and P. aviculare, along with other native and invasive species, over several years, concluding that invasives are advantaged by delays in subfreezing temperature onset in Alaska.
 
@@ -9519,7 +9498,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: In years with late subfreezing onset, both species extended leaf production, but “much greater” for the invasive P. aviculare — direct evidence that invasives gain more from the delay, supporting the conclusion. C is the strongest distractor, but it has the invasive stopping sooner, which would contradict the conclusion.
 
-145.
+144.
 
 The bird species Myiobius barbatus (the bearded flycatcher) shares some territory in French Guiana with Thamnomanes caesius (the cinereous antshrike), which emits a loud alarm call when it detects predators. Biologist Ari Martinez and colleagues recorded T. caesius alarm calls and played them in the vicinity of wild M. barbatus. Finding that the birds often froze in place or scattered into vegetation upon hearing the calls, they concluded that M. barbatus associates T. caesius alarm calls with danger.
 
@@ -9534,7 +9513,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The researchers concluded that M. barbatus reacts because it associates T. caesius alarm calls specifically with danger. If the birds ignored random-noise control sounds, their freezing or scattering was a response to the alarm calls, not to any sound at all. Choice A is about other species, Choice B does not rule out a reaction to any sound, and Choice C suggests the birds reacted to the researchers themselves, which weakens the conclusion.
 
-146.
+145.
 
 The bird species Malacoptila fusca (the white-chested puffbird) practices a foraging strategy known as sallying (catching insects in flight and returning to a perch to eat them), enabling it to scan for prey and predators simultaneously. Conversely, Myrmotherula guttata (the rufous-bellied antwren), with which M. fusca shares territory in French Guiana, practices foliage gleaning (picking insects off leaves), substantially limiting the bird’s field of vision while foraging. Biologist Ari Martínez and colleagues hypothesized that the greater vulnerability inherent in the latter strategy is reflected in greater sensitivity to predator warning signals from neighboring species.
 
@@ -9549,7 +9528,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The hypothesis is that M. guttata, whose foliage gleaning limits its vision, is more sensitive to neighbors’ warning signals than M. fusca, which can scan for predators while sallying. Choice C shows exactly that: M. guttata reacted to another local species’ alarm calls and M. fusca did not. Choice A shows both species reacting to the alarm calls, Choice B shows the opposite pattern, and Choice D shows M. fusca reacting to M. guttata’s calls but not the reverse, which also contradicts the hypothesis.
 
-147.
+146.
 
 Hypothesizing that lullabies, characterized by their slow tempos, are universally calming to infants, Constance M. Bainbridge and colleagues played a lullaby sung in the Scottish Gaelic language and a non-lullaby sung in the Seri language to a group of infants. The team found that the infants’ heart rates decreased more during the lullaby than during the non-lullaby. Since a decrease in heart rate is associated with relaxation, the team concluded that the lullaby relaxed the infants. Noting that reduced heart rate can also be associated with increased attention, one critic argues that instead, the lullaby simply attracted the infants’ attention. Bainbridge and colleagues also measured pupil size, as pupils typically become larger when a stimulus captures a person’s attention.
 
@@ -9564,7 +9543,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The critic says the lullaby only caught the infants’ attention, and the text says pupils “typically become larger” when something captures attention. If pupils were smaller during the lullabies, the infants were likely not more attentive, which weakens the critic’s claim. Choice A shows no difference in attention, which does not address the heart-rate result, and Choices B and D are about familiarity and parents’ preferences, not attention.
 
-148.
+147.
 
 Dinosaurs, with the exception of the ancestors of birds, disappeared during a mass extinction 65 million years ago when an asteroid struck the Earth. Because a high metabolic rate has generally been suggested as one of the key advantages when it comes to surviving mass extinctions, some genetic paleontologists have proposed that birds survived while non-avian dinosaurs did not because of the birds’ increased metabolic capacity.
 
@@ -9579,7 +9558,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice D is correct. The proposal is that birds survived because of their higher metabolic capacity. If many dinosaurs with very high metabolic rates still went extinct, a high metabolism did not ensure survival, which undermines the proposal. Choice B only suggests some non-avian dinosaurs “likely” had high rates, which is weaker and less direct, while Choices A and C fit with or do not challenge the proposal.
 
-149.
+148.
 
 Hypothesizing that lullabies, characterized by their lower melodic complexity, are universally calming to infants, Constance M. Bainbridge and colleagues played a lullaby sung in the Luk Saami language and a non-lullaby sung in the Tundra Nenets language to a group of infants. The team found that the infants’ heart rates and pupil size both decreased more during the lullaby than during the non-lullaby. Since a decrease in heart rate is associated with relaxation, the team concluded that the lullaby relaxed the infants. However, noting that reduced heart rate can also be associated with increased attention, one critic argues that instead, the lullaby simply attracted the infants’ attention.
 
@@ -9594,7 +9573,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice C is correct. The critic says the lullaby simply drew the infants’ attention, but the text reports that pupil size “decreased more during the lullaby.” If attention usually comes with larger pupils, smaller pupils suggest the infants were not more attentive, which weakens the critic. Choice A is about blinking, which the study did not report, and Choices B and D are about preference and familiarity, not attention.
 
-150.
+149.
 
 Callie W. Babbitt, Hema Madaka, and colleagues assembled a database of materials used in consumer electronics by studying products in the lab and by gathering data from similar product studies. The team gave each of these studies a rating for level of traceability (with a higher rating for clearer description of procedures) and for category consistency (with a higher rating for using materials categories more closely aligned with the categories in the team’s database). Based on these ratings, a second research team concluded that the methodology was better explained in a study by Jaco Huisman and colleagues than it was in a study by Oguchi Masahiro and colleagues.
 
@@ -9609,7 +9588,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The traceability rating measures how clearly a study describes its procedures, so it is the rating that reflects how well the methodology is explained. If Huisman’s study had a lower traceability rating than Oguchi’s, Oguchi’s methodology was explained better, which challenges the conclusion. Choice C is about category consistency, which does not measure explanation, and Choices B and D fit the conclusion rather than challenge it.
 
-151.
+150.
 
 Callie W. Babbitt, Hema Madaka, and colleagues assembled a database of materials used in consumer electronics by studying products in the lab and by gathering data from similar product studies. The team gave each of these studies a rating for level of traceability (with a higher rating for clearer descriptions of procedures) and for category consistency (with a higher rating for using materials categories more closely aligned with the categories in the team’s database). Based on these ratings, a second research team concluded that the methodology was better explained in a study by Greg L. Kozak and Gregory A. Keoleian than it was in a study by Martin Streicher-Porte and colleagues.
 
@@ -9624,7 +9603,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The traceability rating reflects how clearly a study describes its procedures, so it measures how well the methodology is explained. If Kozak and Keoleian’s study had a lower traceability rating than Streicher-Porte’s, the conclusion that Kozak and Keoleian explained their methodology better would be challenged. Choice A is about consistency, which measures category alignment, not explanation, and Choices B and C would not contradict the conclusion.
 
-152.
+151.
 
 Life Among the Piutes is an 1883 autobiographical narrative by Sarah Winnemucca Hopkins. In the work, Winnemucca directly addresses the reader to establish her authority and credibility, writing ______
 
@@ -9639,7 +9618,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice A is correct. Winnemucca addresses the reader (“My dear reader”) and establishes her authority by citing her experience and saying “I know what I am talking about.” Choices C and D address readers but do not establish her credibility, and Choice B neither addresses the reader nor builds authority.
 
-153.
+152.
 
 The Underdogs is a 1915 novel by Mariano Azuela, originally written in Spanish. In the novel, the town of Juchipila is depicted as a striking sight for a group of soldiers as they view it from afar: ______
 
@@ -9654,7 +9633,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. It shows Juchipila seen from afar (“rose in the distance”) as a striking sight, “white, bathed in sunlight, shining.” Choice A describes hills, not the town; Choice B shows the soldiers already in the town’s streets; and Choice D describes the sierra.
 
-154.
+153.
 
 Frederick Douglass is an 1895 poem by Paul Laurence Dunbar. In the poem, Dunbar praises Douglass for his honesty and refusal to be intimidated, writing ______
 
@@ -9669,7 +9648,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. “He spoke straightforward” shows Douglass’s honesty, and “fearlessly uncowed” shows his refusal to be intimidated. The other choices praise his generosity, his devotion to a cause, or describe a pause in conflict, not his honesty and courage.
 
-155.
+154.
 
 I Know Why the Caged Bird Sings is a 1969 novel written by Maya Angelou. In the novel, the main character struggles to accept her African American race while growing up in the Southern United States.
 
@@ -9686,7 +9665,7 @@ Explanation: Choice C is correct. The claim is that the main character struggles
 
 Choice A shows her admiring white girls and hoping a dress will make her look like them, but it centers on the dress and does not show how she sees her own race. Choice B imagines people apologizing for not knowing who she was, which says nothing directly about race. Choice D is a general statement about the pain of being a Southern Black girl, not this character’s own struggle to accept her race.
 
-156.
+155.
 
 In her essay entitled “Slouching Towards Bethlehem,” Joan Didion describes her experiences in California in the spring of 1967 while proving a darker side of this period existed even though it is often admired for its claimed pursuit of peace and love.
 
@@ -9703,7 +9682,7 @@ Explanation: Choice B is correct. The claim has two parts: spring 1967 had a dar
 
 Choice A lists troubling images, but it does not tie them to spring 1967 or contrast them with the period’s admired side. Choice C simply describes Didion’s arrival in San Francisco and shows no darker side. Choice D describes drifting adolescents, but like A, it does not set this against how the period is admired.
 
-157.
+156.
 
 Cane is a 1923 novel by Jean Toomer. In one portion of the novel, Toomer establishes a contrast between the narrator’s attitude towards life and the attitude of the narrator’s love interest, Avey, writing ______
 
@@ -9718,7 +9697,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice D is correct. It sets the two attitudes against each other: Avey shows “indifference to things,” while the narrator says “I was ambitious.” The other choices describe the setting, Avey’s silence, or a tender moment, without contrasting their attitudes toward life.
 
-158.
+157.
 
 The Monster is an 1898 story by Stephen Crane. In the story, the character of Jim, a young boy, accidentally damages a peony (a flower) in the yard while his father is tending to the lawn. Crane depicts the dedication and care with which his father typically cares for his lawn, writing ______
 
@@ -9733,7 +9712,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice B is correct. The father shaves the lawn “as if it were a priest’s chin” (with great care), has worked at it “all during the season,” and the grass is “strong and healthy,” which shows both dedication and care. Choices A and D focus on the broken flower and Jim, and Choice C only shows the father pausing the mower.
 
-159.
+158.
 
 The 2000 production of The Green Bird was the first Broadway show for which Constance Hoffman was credited as a costume designer. Hoffman was among the Broadway costume designers interviewed by Sara Jablon-Roberts and Eulanda A. Sanders for their study of historical accuracy in costume design for shows with a historical setting. They found that even designers who value historical accuracy will often include contemporary design elements that don’t fit with the historical period. In a research paper about theatrical costume design, a student argues that costume designers for modern productions of Shakespeare’s A Midsummer Night’s Dream (set in ancient Greece) sometimes include such elements unintentionally.
 
@@ -9750,7 +9729,7 @@ Explanation: Choice D is correct. The student claims that designers of modern A 
 
 Choice A is about accessories and does not mention contemporary elements or this play. Choice B mentions the play, but the designer departs from the historical style on purpose (“flexibility is required”), so the elements are intentional. Choice C insists costumes “must always” match the period and criticizes mixed styles, which does not show a designer including contemporary elements by accident.
 
-160.
+159.
 
 The Underdogs is a 1915 novel by Mariano Azuela, originally written in Spanish. In the novel, a group of soldiers travel through a canyon, where their collective mood becomes strongly affected by the strenuous conditions of their journey: ______
 
@@ -9765,7 +9744,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. It shows the hard conditions (the sun “beating down”) affecting the soldiers’ mood: it “dulled their minds and bodies” and they fell “silent.” Choice D describes the difficult ride but not the soldiers’ mood, and Choices A and B describe the scenery or the route.
 
-161.
+160.
 
 In a paper for an art history class, a student claims that Gwen John’s circa 1915 painting Mère Poussepin marks a significant change in John’s artistic development.
 
@@ -9780,7 +9759,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. If John’s paintings before Mère Poussepin belong to an earlier style “to which she never returned,” the painting marks a lasting change in her development. The other choices discuss the painting’s meaning, quality, or originality, not a change in her work.
 
-162.
+161.
 
 Cane is a 1923 novel by Jean Toomer. In one portion of the novel, Toomer uses figurative language to connect the narrator’s urban environment of Washington, DC, and the rural South of the narrator’s past, writing, ______
 
@@ -9795,7 +9774,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. It uses figurative language (soil of the narrator’s Southern homeland falling “like a fertile shower”) to link the South with “the lean streets” of Washington, DC. Choice B describes Washington literally, Choice C uses a simile about Washington only, and Choice D describes a valley without linking it to the city.
 
-163.
+162.
 
 Poetry is a 1919 poem by Marianne Moore. The poem highlights an ambivalence toward poetry as the speaker acknowledges its merits while also expressing a sense of displeasure, writing ______
 
@@ -9810,7 +9789,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The claim is that the speaker feels both displeasure and appreciation. Choice D shows both: reading poetry “with a perfect contempt for it” (displeasure), yet finding “a place for the genuine” in it (merit). Choices B and C express only criticism of certain poetry, and Choice A argues that other kinds of writing are important, without showing displeasure toward poetry.
 
-164.
+163.
 
 In a paper for an art history class, a student claims that Agnes Martin’s 1957 painting Harbor Number 1 marks a significant change in Martin’s artistic development.
 
@@ -9825,7 +9804,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. If Martin’s paintings before Harbor Number 1 belong to an earlier style “to which she never returned,” the painting marks a lasting change in her development. The other choices discuss the painting’s meaning, originality, or quality, not a change in her work.
 
-165.
+164.
 
 A student is writing a paper about classical composer Florence Beatrice Price for a music class. In the paper, the student claims that <u>Price used African instruments in one of her compositions.</u>
 
@@ -9840,7 +9819,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. It states that Price included “African drums,” African instruments, in her Symphony no. 1. The other choices are about her studies, the discovery of her scores, and her success, not African instruments.
 
-166.
+165.
 
 “The Monster” is an 1898 story by Stephen Crane. In the story, the character of Jim, a young boy, is playing in his yard while his father mows the lawn; while Jim is pulling a cart behind him, he accidentally damages a peony (a flower). Crane depicts Jim’s initial belief that the damage might be repaired or concealed: ______
 
@@ -9855,7 +9834,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. Jim tries “to stand [the peony] on its pins, resuscitated,” which shows he first believes he can fix the damage, though it only hangs “limply.” Choice B shows him leading his father to the flower, the opposite of concealing it; Choice C takes place before the accident; and Choice D describes the father, not Jim’s belief.
 
-167.
+166.
 
 “No, Thank You, John” is an 1862 poem by Christina Rossetti. In the poem, Rossetti depicts a female speaker’s rejection of the romantic advances of a man named John. The speaker encourages John to pursue another relationship rather than wait for her to change her mind, saying ______
 
@@ -9870,7 +9849,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. The speaker suggests that “Meg or Moll” would take pity on John and tells him not to “remain single for my sake,” encouraging him to pursue someone else. The other choices reject John or offer friendship, but do not urge him to seek another relationship.
 
-168.
+167.
 
 A student is writing a research paper on the history of irrigation in the United States, situating the development of the Bear River Reservoir (created in Amador County, California, in 1900) in a larger historical context. The student claims that innovation in irrigation practices throughout the United States has led to designs with increased efficiency.
 
@@ -9887,7 +9866,7 @@ Explanation: Choice D is correct. The student claims that innovation in irrigati
 
 Choice A is about how humidity affects the need for irrigation, not innovation or efficiency. Choice B says greater efficiency would be valuable, but it does not show that any innovation has increased efficiency. Choice C describes an old system whose features are “still in use today,” which shows continuity, not innovation leading to greater efficiency.
 
-169.
+168.
 
 Uncle Vanya: Scenes from Country Life in Four Acts is an 1898 play by Anton Chekhov, originally written in Russian. In the play, Professor Serebrakoff and his wife Helena have come to stay at their country estate, which Vanya manages with the help of Sonia, the professor’s daughter from a previous marriage. Chekhov portrays the relationship between Vanya and Professor Serebrakoff as being much more strained than it once was, as is evident when ______
 
@@ -9904,7 +9883,7 @@ Explanation: Choice A is correct. The claim has two parts: the relationship is s
 
 Choice B shows Vanya’s resentment, but he says he was never thanked “neither in my youth nor now,” so it suggests the problem has always existed rather than grown worse. Choice C shows Vanya criticizing the professor, but gives no sign that their relationship used to be better. Choice D shows the professor’s resentment, but likewise says nothing about how their relationship once was.
 
-170.
+169.
 
 Poems is an 1895 collection of poetry by Frances E.W. Harper. In one of Harper’s poems, the speaker criticizes activists who champion humanitarian causes in other countries while overlooking local concerns, saying ______
 
@@ -9919,7 +9898,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The speaker addresses those who “plead for” the exile “from far-distant shores” and reminds them that men are suffering “around your own doors,” criticizing activists who overlook local problems. Choice A blesses the speaker’s land, Choice B warns oppressors of God’s justice, and Choice C praises unity, so none criticizes activists for ignoring local concerns.
 
-171.
+170.
 
 Pyramids in Egypt and the Americas
 | Pyramid | Country | Height (meters) | Age (years before present) |
@@ -9942,7 +9921,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. The table gives the Tikal Temple IV’s age as 1,300 years before present. Choices A, C and D are the ages of La Danta, the Pyramid of Khafre, and the Pyramid of Amenemhet I.
 
-172.
+171.
 
 Women Judges and Magistrates on High Courts, 2009–2013
 | Year | Slovenia | Finland | Dominican Republic |
@@ -9966,7 +9945,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice D is correct. The example must show countries where the number of women judges decreased or stayed the same from 2009 to 2013. The Dominican Republic went from 5 to 4 (a decrease) and Finland had 7 in both years (unchanged), so both parts of D fit. Choices A and B begin with Slovenia, which went from 4 to 5, an increase. Choice C starts with Finland but then compares countries in 2013, which says nothing about a decrease or no change.
 
-173.
+172.
 
 Studies of the Effects of Tilling vs. No Tilling on Crop Yields
 | Authors | Crop | Crop yield with tilling (kilograms per hectare) | Crop yield with no tilling (kilograms per hectare) |
@@ -9989,7 +9968,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The blank needs a study showing the opposite of Jug’s result, that is, higher yields with no tilling. Huang’s rice yield was 5,226 kilograms per hectare with no tilling versus 2,534 with tilling, an increase of about 2,700, larger than the roughly 950 difference Jug found in favor of tilling. Choice B shows the same effect as Jug (3,062 vs. 2,670 for soybeans), Choice C lists tilled yields without comparing them to no-till yields, and Choice D repeats Jug’s own winter wheat result.
 
-174.
+173.
 
 Annual Average Hours of Highway Traffic Delay per Auto Commuter
 | Year | New York City, New York | Beaumont, Texas | Allentown-Bethlehem, Pennsylvania |
@@ -10014,7 +9993,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The student claims congestion was worse in large cities but also worsened over time in smaller areas. Allentown-Bethlehem’s delay was lower than New York City’s every year (for example, 18 vs. 42 hours in 1990), yet both rose (Allentown-Bethlehem 18 to 35, New York City 42 to 62). Choice B is true but does not show any increase over time, while Choices C and D are false (New York City had 45 hours in 1992 and always more delay than Allentown-Bethlehem).
 
-175.
+174.
 
 Minimum and Maximum Depths of Stony Coral Species in Caribbean and Indo-Pacific Waters
 | Species | Minimum depth (meters) | Maximum depth (meters) | Range (meters) |
@@ -10037,7 +10016,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice C is correct. Agaricia fragilis has a range of 92 meters (10 to 102), the largest in the table. The other species have ranges of only 5, 17 and 24 meters.
 
-176.
+175.
 
 Hydroelectric Power Plants in the United States
 | Plant | State | Mode | Generators in plant | Average annual generation (MWh/yr) | Water source |
@@ -10060,7 +10039,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The example must show a peaking plant generating more power per year than some run-of-river plants. Great Falls, a peaking plant, averages 124,392 MWh/yr, more than both run-of-river plants, Kansas River (15,345) and Scanlon (7,511). Choice B is about generators and is false (Kansas River has 11, Scanlon 4), Choice C contradicts the table, and Choice D compares two run-of-river plants.
 
-177.
+176.
 
 Forest Cover Area in the Chorotega Region of Costa Rica, by Land Use Capability Class
 | Year | Class VI (severe limitations on use for crops) | Class VII (very severe limitations on use for crops) | Class I-IV (valuable for crops) |
@@ -10083,7 +10062,7 @@ Skill: Command of Evidence
 Difficulty: Easy
 Explanation: Choice B is correct. Regrowth means forest area went back up, and from 1979 to 2000 every class increased: Class VI from 263 to 523, Class VII from 342 to 761, and Class I-IV from 342 to 1036. Choices A and D compare classes within a single year, which shows no change over time, and Choice C describes the earlier loss of forest, not regrowth.
 
-178.
+177.
 
 US Hydroelectric Power Plants, 2019
 | Plant | State | Mode | Generators in plant | Average power generation (MWh/yr) | Water source |
@@ -10106,7 +10085,7 @@ Skill: Command of Evidence
 Difficulty: Medium
 Explanation: Choice A is correct. The text needs an example of a peaking plant that generates more MWh/yr than some run-of-river plants. Richard B. Russell, a peaking plant, generates 394,195 MWh/yr, more than both run-of-river plants (Kaw Hydro, 103,163, and Kankakee, 1,832). Choice B is about the number of generators, not power generated; Choice C has a run-of-river plant beating a peaking plant, the opposite of the claim; and Choice D is false, since 103,163 is less than 394,195.
 
-179.
+178.
 
 Days per Winter That Lakes Have Surface Ice
 | Lake | Latitude (degrees) | 1980–81 | 1985–86 | 1990–91 | 1995–96 | 2000–01 | 2005–06 |
