@@ -47,6 +47,7 @@ C. $18.36$
 D. $126.35$
 Answer: A
 Domain: Problem-Solving and Data Analysis
+Difficulty: Medium
 Explanation: The model decreases as $x$ increases, so $b$, the factor by which $y$ is multiplied each time $x$ increases by $1$, must satisfy $0 < b < 1$. Of the choices, only $0.83$ is between $0$ and $1$; as a check, the curve falls from about $125$ at $x = 0$ to about $10$ at $x = 14$, and $125(0.83)^{14} \approx 9$.
 
 5.
