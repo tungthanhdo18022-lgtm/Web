@@ -14,7 +14,7 @@ description: Question bank — American Study: 71 Mean/Median/Mode & Range quest
 
 1.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B000006-0-ext100_math1-math-math1-q06-boxplot.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b000006-0-ext100_math1-math-math1-q06-boxplot.svg)
 
 The box plot represents the distribution of time spent at the gym on a certain day, in hours, of 20 Monster Gym members. Which of the following interpretations of the box plot is true?
 
@@ -64,7 +64,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 3.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B000031-0-ext100_math2-math-math2-q09-histogram.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b000031-0-ext100_math2-math-math2-q09-histogram.svg)
 
 The histogram shows the distribution of the ages of all 43 students in a certain senior literature course. Which of the following is true?
 
@@ -89,7 +89,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 4.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B000043-0-ext100_math2-math-math2-q21-dotplots.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b000043-0-ext100_math2-math-math2-q21-dotplots.svg)
 
 Dot plots $A$ and $B$ represent the distribution of 25 integer values each from data sets $X$ and $Y$, respectively. Each value in data set $Y$ is greater than the corresponding value in data set $X$ by 11. Which of the following descriptions about the relationship between data sets $X$ and $Y$ is true?
 
@@ -185,7 +185,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 7.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B000528-0-ext28_33_pt8-math-1-q08.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b000528-0-ext28_33_pt8-math-1-q08.svg)
 
 A gardener wants to know how many vegetables are ripe on his farm. Out of the 100 different square plots in his garden, he randomly selects five of them and counts how many ripe vegetables there are in each plot. The results are shown in the bar graph. Based on the mean of the sample, which of the following is the best estimate for the number of ripe vegetables in the entire farm?
 
@@ -210,7 +210,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 8.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B000541-0-ext28_33_pt8-math-1-q21.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b000541-0-ext28_33_pt8-math-1-q21.svg)
 
 The histogram summarizes the total distance people traveled to visit a city for a convention. If the average distance traveled for anyone who traveled 50 miles or more is 57.82 miles, approximately what is the greatest possible mean distance traveled by all who attended the convention?
 
@@ -235,7 +235,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 9.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B000586-0-ext28_pt7frag-math-2-q22.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b000586-0-ext28_pt7frag-math-2-q22.svg)
 
 Larry built his own program to produce a random integer between 1 and 50 forty times. The histogram shows the distribution of numbers. Based on the results, which statement best describes the relationship between the mean and median?
 
@@ -260,7 +260,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 10.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B000648-0-ext33_pt9partial-math-1-q08.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b000648-0-ext33_pt9partial-math-1-q08.svg)
 
 The number of minutes it took for people to complete a survey is represented in the box plot shown. What is the median amount of time, in minutes, it took for people to complete the survey?
 
@@ -285,7 +285,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 11.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B001342-0-ext4_pt2_math_m2_q10.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b001342-0-ext4_pt2_math_m2_q10.svg)
 
 The box plots shown summarize the data in two sets: Set $A$ and Set $B$. Based on the box plots, which of the following statements about Set $A$ and Set $B$ must be true?
 
@@ -368,7 +368,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 14.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B002974-0-pt1-math-q09-dotplots.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b002974-0-pt1-math-q09-dotplots.svg)
 
 The dot plots show 13 data values from group I and 13 data values from group II. Which of the following statements best compares the means and standard deviations of the values for each group?
 
@@ -430,7 +430,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 16.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B003093-0-pt16-math-q08-pie.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b003093-0-pt16-math-q08-pie.svg)
 
 According to a study done by the Bureau of Labor Statistics, on a typical day between the years 2003 and 2006, about 16% of Americans aged 15 and older exercised. The pie chart below shows the distribution of the length of time those people spent exercising each day.
 
@@ -663,7 +663,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 25.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B003580-0-pt23-math-q05-dotplots.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b003580-0-pt23-math-q05-dotplots.svg)
 
 The dot plots below show the distribution of the values of two data sets. Which of the following is(are) true?
 I. The median of the values in data set X is greater than the median of the values in data set Z.
@@ -690,7 +690,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 26.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B003673-0-pt25-math-m1-q22.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b003673-0-pt25-math-m1-q22.svg)
 
 The box plots above summarize the distribution of the number of fish caught each day on two commercial fishing boats for a season. By how many fish does the median number of fish caught each day on Boat B exceed the median number on Boat A?
 
@@ -722,7 +722,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 28.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B003774-0-pt26-math-m2-q04.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b003774-0-pt26-math-m2-q04.svg)
 
 Based on the two box plots above, which of the following statements is true?
 
@@ -762,7 +762,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 30.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B003966-0-pt3-math-q21-boxplot.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b003966-0-pt3-math-q21-boxplot.svg)
 
 The box summarizes the distribution of 100 distinct values in a data set. Which of the following intervals contains the most data values?
 
@@ -826,7 +826,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 32.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B003978-0-pt3-math-q11-dotplots.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b003978-0-pt3-math-q11-dotplots.svg)
 
 Data set X and data set Y are represented by the dot plots shown. Which of the following is (are) true?
 I. The median of data set X is greater than the median of data set Y.
@@ -877,7 +877,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 34.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004067-0-pt31-math-m2-q03.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004067-0-pt31-math-m2-q03.svg)
 
 The histogram summarizes the distribution of height, in inches, for a sample of 50 adults, where the first bar represents people who have a height of at least 60 inches but less than 65 inches, the second bar represents people who have a height of at least 65 inches but less than 70 inches, and so on. According to the histogram, how many adults in the sample have a height of at least 65 inches but less than 70 inches?
 
@@ -902,7 +902,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 35.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004068-0-pt31-math-m2-q02.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004068-0-pt31-math-m2-q02.svg)
 
 What is the mean of the lengths of the sides of the triangle shown?
 
@@ -919,7 +919,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 36.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004178-0-pt32-math-m2-q14.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004178-0-pt32-math-m2-q14.svg)
 
 A researcher selected 200 workers at a certain company and asked each of them to estimate the time, in hours, they spend on the computer at work each week. The results are summarized in the histogram shown. The first bar represents the number of workers who spend less than 10 hours on a computer at work each week. The second bar represents the number of workers who spend at least 10 hours but less than 20 hours on a computer at work each week, and so on. Based on the histogram, how many of the 200 workers estimated that they spend less than 30 hours on the computer at work each week?
 
@@ -976,7 +976,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 38.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004283-0-pt33-math-m2-q22.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004283-0-pt33-math-m2-q22.svg)
 
 Which of the given data sets has a greater standard deviation?
 
@@ -1025,7 +1025,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 40.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004377-0-pt34-math-m2-q18.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004377-0-pt34-math-m2-q18.svg)
 
 Two data sets are summarized by the box plots shown. Based on the box plots, which of the following must be true?
 
@@ -1050,7 +1050,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 41.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004557-0-pt37-math-m2-q02.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004557-0-pt37-math-m2-q02.svg)
 
 Mohs' scale of hardness can be used to compare substances. The dot plot displays the hardness value of each of 15 substances. What is the median hardness value of the 15 substances?
 
@@ -1176,7 +1176,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 46.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004667-0-pt38-math-m2-q14.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004667-0-pt38-math-m2-q14.svg)
 
 The daily high temperatures, in degrees Fahrenheit, for a city in the month of February in 2017 are summarized in the box plot shown. Which of the following is closest to the median of high temperatures, in degrees Fahrenheit, of the city in February 2017?
 
@@ -1201,7 +1201,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 47.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004668-0-pt38-math-m2-q15.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004668-0-pt38-math-m2-q15.svg)
 
 Each of the three data sets represented by the three dot plots has 15 values. The medians of data sets A, B, and C are 𝑎, 𝑏, and 𝑐, respectively. What is the relationship between 𝑎, 𝑏, and 𝑐?
 
@@ -1260,7 +1260,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 49.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004755-0-pt40-math-m2-q04.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004755-0-pt40-math-m2-q04.svg)
 
 The dot plot shows the number of eggs in each of 13 wood duck nests. How many of these nests had exactly 11 eggs?
 
@@ -1285,7 +1285,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 50.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004758-0-pt40-math-m2-q07.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004758-0-pt40-math-m2-q07.svg)
 
 The histogram summarizes the distribution of uncollected value-added tax (VAT), in billions of euros, for 18 European Union countries in 2014. The first bar represents all values less than 0.5 billion euros. The second bar represents all values of at least 0.5 billion euros but less than 1.0 billion euros, and so on. How many of the countries had less than 2.0 billion euros in uncollected VAT?
 
@@ -1302,7 +1302,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 51.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004853-0-math-m2-q04-boxplot.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004853-0-math-m2-q04-boxplot.svg)
 
 The box plot summarizes the number of seats in the US House of Representatives currently allocated to each of the 50 states. What is the median number of allocated seats in the US House of Representatives?
 
@@ -1350,9 +1350,9 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 53.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004863-0-math-m2-q14-hist-a.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004863-0-math-m2-q14-hist-a.svg)
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004863-1-math-m2-q14-hist-b.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004863-1-math-m2-q14-hist-b.svg)
 
 Data sets A and B are summarized in the graphs above. Each data set consists of 12 whole numbers. Which of the following statements must be true?
 
@@ -1400,7 +1400,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 55.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B004957-0-math-m2-q08-europe-bars.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b004957-0-math-m2-q08-europe-bars.svg)
 
 | Country | Land area (km²) |
 | --- | --- |
@@ -1517,7 +1517,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 60.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B005151-0-math-m2-q08-miami.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b005151-0-math-m2-q08-miami.svg)
 
 The graph above shows average daily high and low temperatures recorded in Miami, Florida, during the years 1966-1992. In the period between 1966 and 1992, during which of the following months was the average daily low temperature in Miami, Florida, closest to 75 ◦ F?
 
@@ -1542,7 +1542,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 61.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B005153-0-math-m2-q08-miami.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b005153-0-math-m2-q08-miami.svg)
 
 The graph above shows average daily high and low temperatures recorded in Miami, Florida, during the years 1966-1992. In the month for which the average daily high temperature in Miami was closest to 80°F, what was the average daily low temperature for the month?
 
@@ -1590,7 +1590,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 63.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B005261-0-math-m2-q20-cities.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b005261-0-math-m2-q20-cities.svg)
 
 The graph above shows the average daily temperature for City A(which is in the Northern Hemisphere) and City B (which is in the Southern Hemisphere) over the course of a year. Which of the following is the most accurate statement about this information?
 
@@ -1715,7 +1715,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 68.
 
-![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-B005520-0-pt61-math-1-q07.svg)
+![Figure|260](tests/images/bank-american-study-mean-median-mode-range/fig-b005520-0-pt61-math-1-q07.svg)
 
 Which of the following statements is true regarding the standard deviations of data sets 1 and 2?
 

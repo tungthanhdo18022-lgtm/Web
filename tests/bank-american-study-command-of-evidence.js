@@ -96,7 +96,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 4.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000055-0-ext100_rw1_early-rw-rw1-q11-recollection.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000055-0-ext100_rw1_early-rw-rw1-q11-recollection.svg)
 
 Cognitive psychologists are examining the influence of various mnemonic techniques on long-term memory retention in participants from two distinct age groups. They have employed the method of loci, the keyword method, and the peg-word method in their study and gathered data on the average number of items recalled by participants after one week.
 
@@ -275,7 +275,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 10.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000084-0-ext100_rw1_late-rw-rw1-q13-deforestation.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000084-0-ext100_rw1_late-rw-rw1-q13-deforestation.svg)
 
 Ecologists are investigating the impact of deforestation on the biodiversity of three different ecosystems: tropical rainforests, temperate forests, and boreal forests. They have collected data on the average number of species found in these ecosystems before and after deforestation events. Ecologists claim depending on the kinds of species existing within a certain ecosystem, the extent to which deforestation impacts species varies, for certain species have immunity to the effects of the less-oxygen filled environment created by deforestation.
 
@@ -377,7 +377,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 14.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000138-0-ext16_pt5_rw_m1_q13.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000138-0-ext16_pt5_rw_m1_q13.svg)
 
 As people have become increasingly conscious of their impact on the environment, “green” products—those that have a less negative environmental impact from their production or use, compared to standard products—have been developed for home use, from paint on the walls to sources of heat. While these products often have a larger upfront cost, the positive ecological impact is often not the only benefit. For example, geothermal heat pumps, widely considered the most eco-friendly way to heat a house, ______
 
@@ -549,7 +549,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 20.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000264-0-ext20_b2_q14_penguin.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000264-0-ext20_b2_q14_penguin.svg)
 
 In the seminal research article "Repercussions of Melting Polar Ice Caps on Penguin Populations," scientists from the renowned Institute for Arctic Studies present compelling findings. The research highlights the rapid increase in temperature and subsequent melting of the polar ice caps, which has led to the significant decrease of penguin colonies in the Antarctic region. However, researcher Elizabeth Hayden and Caleb Jones noted that the decrease in penguin population doesn't seem to be uniform across all colonies. In fact, they argue, some colonies are declining at a much faster rate than others, hinting at underlying factors beyond just ice melting.
 
@@ -576,7 +576,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 21.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000265-0-ext20_b2_q15_plant_growth.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000265-0-ext20_b2_q15_plant_growth.svg)
 
 Botanists Isabella Clark and John Peterson conducted a study on the influence of temperature and light on the growth rate of plants. By observing plant growth under different temperature and light conditions, they concluded that plants grow more quickly when they receive more light and are at optimal temperatures. Essentially, the more light plants receive and the closer the temperature is to their optimal range, the faster they grow.
 
@@ -728,7 +728,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 27.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000341-0-ext20_b5_q10_body_fat.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000341-0-ext20_b5_q10_body_fat.svg)
 
 Rapid brain growth during the first year of life is connected with an unusual feature of newborn human infants: their striking plumpness. The proportion of body fat in a human baby increases further over the first nine months after birth, building up to about a quarter of body weight. Even though babies do not lose their baby fat right after birth, the percentage of body weight composed of fat in their bodies slowly goes down. The fat percentage of body weight in human females is less at age 20 months than at age ______
 
@@ -794,7 +794,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 29.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000344-0-ext20_b5_q13_energy_cost.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000344-0-ext20_b5_q13_energy_cost.svg)
 
 An average electricity cost is measured by dividing the solar photovoltaic cost by the total Megawatt-Hour (MWh). In 2009, the US average electricity cost was \$120/MWh. After studying the figure that shows the projected average levelized cost for power plants generated by various fuels in 2017, a student determined that the cost of ______ is projected to be closest to the 2009 US average electricity cost.
 
@@ -846,7 +846,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 31.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000369-0-ext20_g1_q11_confidence.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000369-0-ext20_g1_q11_confidence.svg)
 
 Every day, we use all five senses to identify objects and interact with our surroundings. To us, a certain sensory detail is largely useful in the moment only as much of such information garnered fades rather quickly from our minds. A common perspective is that the sense of touch is, by far, of limited use over a long term, and especially when compared to the visual system. However, a new study by Fabian Hutmacher and Christof Kuhbandner, researchers at the University of Regensburg, hypothesized that the memories generated from sense of touch and sight could be far more complex and long-lasting than previously thought. They conducted a research to see how a person's level of confidence in his or her memory formed by the senses affects how long the memories can last.
 
@@ -923,7 +923,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 34.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000397-0-ext20_g3_q12_apple_browning.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000397-0-ext20_g3_q12_apple_browning.svg)
 
 Empire apples are prone to a condition that causes the flesh of the apple to turn brown. Traditionally, apple producers have dealt with this problem by leaving the apples in the open air for three weeks before storing them in a controlled atmosphere with tightly regulated temperature, humidity, and carbon dioxide levels. Nowadays a chemical 1-MCP (1-methylcyclopropene) marketed as SmartFresh has been used by fruit growers since 2002 in the United States and elsewhere to preserve the crispness, lengthen the storage life, and lessen the browning of Empire apples. Scientists did an experiment to see whether 1-MCP is truly effective in reducing the browning of Empire apples. The results showed that the flesh of untreated Empire apples that are first stored in the open air undergoes substantially less browning than the flesh of untreated Empire apples that are immediately put into storage in a controlled environment. However, when Empire apples are treated with 1-MCP, ______
 
@@ -950,7 +950,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 35.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000398-0-ext20_g3_q13_sodamap.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000398-0-ext20_g3_q13_sodamap.svg)
 
 Today's researchers have found that the veritable army of trained volunteers traveling the country conducting face-to-face interviews can sometimes be replaced by another army: the vast array of individuals volunteering details about their lives —and, inadvertently, their language —through social media. Brice Russ of Ohio State University, for example, has employed software to sort through postings on one social media site in search of particular words and phrases of interest as well as the location from which users are posting. From these data, he was able, among other things, to confirm regional variations in people's terms for soft drinks. In the United States, "soda" is commonly heard in the middle and the eastern and western edges of the United States, ______
 
@@ -1059,7 +1059,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 39.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000452-0-ext20_g5_q13_tree_costs.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000452-0-ext20_g5_q13_tree_costs.svg)
 
 Some claim that maintaining trees is too expensive, as a city incurs costs for such things as planting, pruning, and tree-waste removal. However, a 2005 study of tree costs and benefits in five US cities demonstrated that trees offer an ample return on investment. In each city, the financial benefits of trees (including energy savings, atmospheric CO2 reductions, and air-quality benefits) exceeded costs, on average. Fort Collins, Colorado, for instance, incurred ______
 
@@ -1086,7 +1086,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 40.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000477-0-ext28_33_pt8-rw-1-q11.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000477-0-ext28_33_pt8-rw-1-q11.svg)
 
 In the Eastern European country of Moldova, a debate rages over whether the official language is Moldovan or Romanian. While linguists concur the two are like American English and British English—dialects of the same language—the issue stems from the nation's history: Moldova alternated between Russian and Romanian rule before declaring independence in 1992. Under Russian control, the language was written in Cyrillic, the Russian alphabet, and referred to as Moldovan. Romanian, however, is written in the Latin alphabet, similar to English, Spanish, and other Western European languages. Upon its independence, Moldova opted to use the Latin alphabet, but whether the language should be called Moldovan or Romanian remains divisive, ______.
 
@@ -1113,7 +1113,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 41.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000505-0-ext28_33_pt8-rw-2-q12.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000505-0-ext28_33_pt8-rw-2-q12.svg)
 
 In 2023, two major unions representing actors and writers went on strike to protest low wages. The unions demanded higher royalties, stronger intellectual property protections of voices and likenesses, and streamlined audition procedures. Studio executives agreed to the likeness protections and new audition requirements but labeled the union wage demands unrealistic, citing declining ticket sales and low streaming subscriptions. Though stereotyped as multimillionaires, most actors do not earn as much as their general population counterparts: ______
 
@@ -1140,7 +1140,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 42.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000625-0-ext33_pt9partial-rw-2-q12.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000625-0-ext33_pt9partial-rw-2-q12.svg)
 
 To investigate the effect of different liquids on plant growth, a student in a biology class planted five hyacinth bulbs in the same fertilizer and placed them on a countertop where all plants received an equal amount of sunlight. The student then watered the plants with different liquids for twelve days and tracked the plants' growth. The student concluded that watering plants with a diluted energy drink solution produced the fastest growth.
 
@@ -1167,7 +1167,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 43.
 
-![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-B000628-0-ext33_pt9partial-rw-2-q15.svg)
+![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-b000628-0-ext33_pt9partial-rw-2-q15.svg)
 
 The three-sector model of economics splits economies into three parts: primary, secondary, and tertiary. The primary sector contains industries like agriculture that extract raw materials from the environment. Industries that manufacture products comprise the secondary sector. The tertiary sector encompasses immaterial work like financial services, insurance, health care, education, and entertainment. The three-sector model suggests that as a country's economy develops, a higher percentage of its citizens will work in the tertiary sector. Using the model, an economist examined the percentage of employment by sector in Rwanda and Ethiopia from 1991 to 2021 and concluded that towards the end of that period, Ethiopia's level of development began to lag behind Rwanda's.
 
@@ -1194,7 +1194,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 44.
 
-![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-B000629-0-ext33_pt9partial-rw-2-q16.svg)
+![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-b000629-0-ext33_pt9partial-rw-2-q16.svg)
 
 In 2021, the FDA approved a new drug for weight management called Wegovy. The drug uses medication known as semaglutide to decrease appetite, thus triggering weight loss. Its widespread use in Hollywood has generated massive attention on social media, but an annual course of Wegovy costs \$16,000, thereby restricting its accessibility to affluent individuals or those covered by generous insurance plans. This substantial cost factor might also contribute to the drug's notably low continuation rate, as a majority of users discontinue usage within a year. These factors suggest Wegovy will follow other recent diet trends: for example, ______.
 
@@ -1248,7 +1248,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 46.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000675-0-ext40_a1_q13_rd_spending.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000675-0-ext40_a1_q13_rd_spending.svg)
 
 Business analysts Maria Martinez, James Li, and Charles Hughes have examined the spending patterns on Research and Development (R&D) among tech and pharmaceutical companies over three distinct periods. The researchers observe that these sectors demonstrate an increasing commitment to innovation and development across the studied periods.
 
@@ -1417,7 +1417,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 52.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000703-0-ext40_a2_q14_grasshoppers.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000703-0-ext40_a2_q14_grasshoppers.svg)
 
 Ecologist Laura Smith conducted a field experiment to study the effect of grasshoppers on plant diversity. She set up two plots of land: one with grasshoppers and the other without. Over a 12-week period, she counted the number of different plant species in both plots. Smith concluded that the decrease in plant diversity in the plot with grasshoppers was entirely due to the presence of the grasshoppers.
 
@@ -1697,7 +1697,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 62.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000781-0-ext40b_s1_q11_solar_cost.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000781-0-ext40b_s1_q11_solar_cost.svg)
 
 Adapted from Ramez Naam, “Smaller, Cheaper, Faster: Does Moore’s Law Apply to Solar Cells?” ©2011 by Scientific American.
 
@@ -1726,7 +1726,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 63.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000783-0-ext40b_s1_q13_bee_losses.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000783-0-ext40b_s1_q13_bee_losses.svg)
 
 Adapted from Dennis van Engelsdorp et al., “Preliminary Results: Honey Bee Colony Losses in the United States, Winter 2012-2013.” ©2013 by the Bee Informed Partnership.
 
@@ -1755,7 +1755,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 64.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000808-0-ext40b_s2_q11_nuuk_temps.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000808-0-ext40b_s2_q11_nuuk_temps.svg)
 
 Most of Greenland’s interior is covered by a thick layer of ice and compressed snow known as the Greenland Ice Sheet. The size of the ice sheet fluctuates seasonally. In the winter, the sheet thickens as additional snow falls, and average daily low temperatures can drop to 12 degrees Fahrenheit. Typically, the ice sheet begins to show evidence of thawing in late summer followed by several weeks of higher temperatures. In summer, average daily high temperatures in Greenland can rise to slightly above 50 degrees Fahrenheit, partially melting the ice. The typical temperature that the Greenland Ice Sheets started to thaw from 1961 to 1990 was around 32 degrees. After studying the graph, a student asserted that the Greenland Ice Sheet must have melted the most by mid-July.
 
@@ -1782,7 +1782,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 65.
 
-![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-B000836-0-ext40b_s3_q12_touch_accuracy.svg)
+![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-b000836-0-ext40b_s3_q12_touch_accuracy.svg)
 
 To us, a sense of touch is largely useful in the moment only, as much of the information that came from physical contact with an object fades rather quickly. However, a new study by Fabian Hutmacher and Christof Kuhbandner, researchers at the University of Regensburg, found that the sense of touch generates memories that are far more complex and long-lasting than previously thought. In the study, blindfolded participants touched the same objects and simply rated how pleasant each object felt with no intentional effort to memorize. In a surprise memory test one week later, participants were no longer blindfolded and had to visually identify which of two nearly identical objects they had touched before—and without having previously seen either or having another opportunity to touch. Yet even when participants felt unsure and had to guess the accuracy rate remained high. The mean accuracy of participants who said they guessed when visually identifying objects was slightly ______
 
@@ -1902,7 +1902,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 69.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000889-0-ext40b_s5_q11_revenue_streams.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000889-0-ext40b_s5_q11_revenue_streams.svg)
 
 Zabrocki’s experience working in many different capacities in the music industry is a common one: a 2011 survey of 5,371 performers conducted by the nonprofit Future of Music Coalition demonstrated the vast majority of respondents earned revenue in multiple ways. Researchers identified eight types of work that musicians commonly do to earn revenue, including composing original music, writing lyrics, and performing live. Researchers claim that most musicians would require two or three revenue streams. For example, the number of the respondents whose entire revenue comes from a single type of work is only ______
 
@@ -1929,7 +1929,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 70.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000891-0-ext40b_s5_q13_vista.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000891-0-ext40b_s5_q13_vista.svg)
 
 In the AmeriCorps VISTA (Volunteers in Service to America) program, each VISTA member works full time for one year at a private nonprofit or public agency in a low-income community. A 2015 study asked VISTA alumni to rate the program’s success in helping them build various career-specific skills. Five of these skills—communicating in writing, conducting oneself professionally, working independently, meeting deadlines, and prioritizing tasks—were grouped under the heading “Managing Self and Work.” A recent graduate of the program claims that the AmeriCorps VISTA program assists its members in preparing for their future careers. While a mere 4% said the program improved their skills in this area “very little or not at all,” ______
 
@@ -1956,7 +1956,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 71.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000916-0-ext40b_s6_q11_genres.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000916-0-ext40b_s6_q11_genres.svg)
 
 Research conducted by the International Society for Music Appreciation has uncovered interesting patterns in the popularity of different musical genres over the years. The article titled “Evolving Tastes: A Look at Music Genre Popularity Over Decades” offers compelling insights. As the music industry continues to evolve, certain genres wax and wane in popularity. Interestingly, the rise of digital platforms seems to be influencing these trends, allowing for lesser-known genres to reach a wider audience and garner increased appreciation. Over the past few decades, while Pop and Rock have seen fluctuations in popularity, ______
 
@@ -2015,7 +2015,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 73.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000920-0-ext40b_s6_q15_books.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000920-0-ext40b_s6_q15_books.svg)
 
 Educators Laura White and Michael Turner researched the impact of reading habits on student performance. They collected data on the number of books students read monthly and their performance scores. White and Turner propose that the more books students read, the higher their performance scores are, indicating that reading habits play a crucial role in student performance.
 
@@ -2117,7 +2117,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 77.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000996-0-ext40b_s9_q10_bee_losses.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000996-0-ext40b_s9_q10_bee_losses.svg)
 
 Adapted from Dennis van Engelsdorp et al., “Preliminary Results: Honey Bee Colony Losses In the United States, Winter 2012-2013,” ©2013 by the Bee Informed Partnership.
 
@@ -2146,7 +2146,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 78.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000997-0-ext40b_s9_q11_organic_yield.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000997-0-ext40b_s9_q11_organic_yield.svg)
 
 In the Nature analysis, scientists from McGill University in Montreal and the University of Minnesota performed an analysis of 66 studies comparing conventional and organic methods across 34 different crop species, from fruits to grains to legumes. They found that organic farming delivered a lower yield for every crop type, though the disparity varied widely. The organic yield as a percentage of convention yield is ______
 
@@ -2173,7 +2173,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 79.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B000998-0-ext40b_s9_q12_body_fat.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b000998-0-ext40b_s9_q12_body_fat.svg)
 
 Adapted from Christopher Kuzawa, “Adipose Tissue in Human Infancy and Childhood.” ©1998 by Wiley-Liss, Inc.
 
@@ -2283,7 +2283,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 83.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001078-0-ext44_a2_q11_chlorophyll.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001078-0-ext44_a2_q11_chlorophyll.svg)
 
 Photosynthesis, a process vital for plant growth and energy production, is known to become less efficient when plants are exposed to glyphosate, a common herbicide. Elise McCarthy and her team at Oregon State University hypothesized that glyphosate adversely affects the level of chlorophyll in plants, which is crucial for photosynthesis. To test this hypothesis, they conducted an experiment with two groups of soybean plants (Glycine max): one group was exposed to glyphosate, while the other was not, serving as a control group. They measured the chlorophyll content in both groups ten days after exposure.
 
@@ -2476,7 +2476,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 90.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001132-0-ext44_b2_q11_solar.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001132-0-ext44_b2_q11_solar.svg)
 
 The United States has seen a significant increase in solar energy production over the past decade, with some states leading the way due to their favorable climates and policies. In 2019, the U.S. Energy Information Administration reported on solar energy production across various states. According to the 2019 data, California produced 27,900 Gigawatt-hours of solar energy, and ______
 
@@ -2661,7 +2661,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 97.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001188-0-ext48-u2-q13-chart.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001188-0-ext48-u2-q13-chart.svg)
 
 Social and political scholars have been observing and analyzing the pattern of voter turnout in general elections over the past few decades in different parts of the world. As part of a recent study, they closely examined the trends in Country X and Country Y, two nations that have undergone significant political and social transformations since the turn of the millennium. The researchers found evidence suggesting that the efforts by the governments of both nations to simplify the voting process and make it more accessible to their citizens have had a positive impact. They hypothesized that these changes have led to an overall increase in voter turnout in general elections over the last 20 years.
 
@@ -2763,7 +2763,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 101.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001240-0-ext48-u4-q11-chart.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001240-0-ext48-u4-q11-chart.svg)
 
 The pattern of social media usage reflects the levels of engagement and familiarity with digital technology. A 2020 study by the Institute for Digital Society revealed trends in social media usage across different age groups. The data showed that younger individuals tend to spend more time on social media, with a noticeable decrease in usage as age increases. According to the study, individuals aged 16-24 spent an average of 3.6 hours daily on social media, and ______
 
@@ -2940,7 +2940,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 108.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001421-0-p32_fat_percent.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001421-0-p32_fat_percent.svg)
 
 Adapted from Christopher Kuzawa, “Adipose Tissue in Human Infancy and Childhood.” ©1998 by Wiley-Liss, Inc. Rapid brain growth during the first year of life is connected with an unusual feature of newborn human infants: their striking plumpness. The proportion of body fat in a human baby increases further over the first nine months after birth, building up to about a quarter of body weight. Even though babies do not lose their baby fat right after birth, the percentage of body weight composed of fat in their bodies slowly goes down. The fat percentage of body weight in 60-month-old males is most similar to the fat percentage of body weight that humans possess at age ______
 
@@ -2996,7 +2996,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 110.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001423-0-p34_organic_yield.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001423-0-p34_organic_yield.svg)
 
 Figures adapted from Verena Seufert, Navin Ramankutty, and Jonathan A. Foley, “Comparing the Yields of Organic and Conventional Agriculture.” ©2012 by Nature Publishing Group. In the Nature analysis, scientists from McGill University in Montreal and the University of Minnesota performed an analysis of 66 studies comparing conventional and organic methods across 34 different crop species, from fruits to grains to legumes. They claim that organic farming delivered a lower yield for every crop type, though the disparity varied widely.
 
@@ -3023,7 +3023,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 111.
 
-![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-B001424-0-p35_sherman_tax.svg)
+![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-b001424-0-p35_sherman_tax.svg)
 
 Adapted from Hannah Druckenmiller, “At Wind Speed: How the US Wind Industry Is Rapidly Growing Our Local Economies” ©2012 by Natural Resources Defense Council. Recent studies demonstrate that wind farms, which can consist of up to several hundred large wind turbines, have yielded significant gains in both employment and per capita income for the communities in which they are constructed. Besides benefiting individuals by bringing jobs and raising income levels. Wind farms also benefit communities by increasing property tax revenues, which can result in a range of civic improvements. In the case of Sherman County, Oregon, where a number of wind farms have been built since 2002, property tax revenue ______
 
@@ -3075,7 +3075,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 113.
 
-![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-B001449-0-p48_epa_waste.svg)
+![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-b001449-0-p48_epa_waste.svg)
 
 Over the past generation, people in many parts of the United States have become accustomed to dividing their household waste products into different categories for recycling. Recently, some US cities have added a new category: compost, organic matter such as food scraps and yard debris. Most people think of banana peels, eggshells, and dead leaves as “waste,” but compost is actually a valuable resource with multiple practical uses. Compost can be converted into a garden fertilizer that improves plant growth, a soil texture enhancement that provides nutrients to soil, and a natural gas that can be used as fuel for transportation or heating and cooling systems.In spite of all compost’s potential uses, however, most of this so-called waste is wasted. According to the Environmental Protection Agency (EPA), along with over 13 million tons of yard debris, over ______
 
@@ -3177,7 +3177,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 117.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001478-0-p65_mermaid_parade.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001478-0-p65_mermaid_parade.svg)
 
 To investigate the effect of the accessibility of editing tools on readers’ contribution to online sites, a student in a social studies class counted the distribution of 118 photographers that contributed to the 3000 photos collected for the 2005 Coney Island Mermaid Parade to Flickr, an online platform where anyone can freely edit or contribute to content. The student concluded that with unlimited access to tools to make edits on online periodicals, everyone's participation increased equally.
 
@@ -3279,7 +3279,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 121.
 
-![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-B001529-0-p95_disciplines.svg)
+![Figure|360](tests/images/bank-american-study-command-of-evidence/fig-b001529-0-p95_disciplines.svg)
 
 Adapted from Paul C. Avey and Michal C. Desch, “Does the Academy Matter?” ©2014 by The FP Group. Columnist Nicholas Kristof published an op-ed titled “Smart Minds, Slim Impact,” in which he criticized the disconnect between academic research, specifically in the social sciences, and policymaking. Prompted by Kristof’s charges, the magazine Foreign Policy shared the results of a survey of 234 current and former senior government officials. The survey results make clear that policymakers do not regard relevant academic disciplines as useful in decision-making. The results of the survey assert that fewer than 5 percent of respondents assigned the “not very useful” rating to the disciplines of economics, international affairs, area studies, and history.
 
@@ -3375,7 +3375,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 124.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001557-0-p111_vpn.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001557-0-p111_vpn.svg)
 
 In the latest survey of Internet Security and Privacy, a trend emerged regarding the public's concerns over data privacy and the measures they take to protect their personal information. The survey report, "Online Privacy: Public Perception and Practice," examined the use of VPNs (Virtual Private Networks) as one method of protection. The results demonstrate a distinct increase in VPN usage over the years, reflecting the public's growing apprehension about their online privacy. Over the past decade, the percentage of internet users using VPNs has ______
 
@@ -3427,7 +3427,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 126.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001561-0-p114_rd_innovation.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001561-0-p114_rd_innovation.svg)
 
 Economists Julia Brown and Robert Walker conducted a study to examine the link between spending on Research & Development (R&D) and innovation. Using data from both developing and developed countries, they claim that the more a country invests in R&D, the higher its innovation score is.
 
@@ -3554,7 +3554,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 131.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001639-0-ext52-u1-q12-chart.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001639-0-ext52-u1-q12-chart.svg)
 
 The shift towards renewable energy sources has been accelerating since the 1990s, but this transformation hasn't been consistent across countries. Countries like Country B, for instance, had already made significant strides towards renewable energy in the 1990s. However, the primary drivers of the global increase in renewable energy utilization since 1990 have been countries like Country C, which went from ______
 
@@ -3689,7 +3689,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 136.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001667-0-ext52-u2-q13-chart.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001667-0-ext52-u2-q13-chart.svg)
 
 Antioxidants such as phenolics and flavonoids in fruits can be enhanced by certain environmental factors. Julia Chen and her team at Cornell University hypothesized that exposing apples to UV light increases their antioxidant activity, as measured by the levels of total phenolics and flavonoids. To test this hypothesis, they conducted an experiment with two groups of apples: one group was exposed to UV light, while the other group was not, serving as a control. After the treatment period, they measured the levels of total phenolics and flavonoids in both groups of apples.
 
@@ -3774,7 +3774,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 139.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001695-0-ext52-u3-q14-chart.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001695-0-ext52-u3-q14-chart.svg)
 
 Increased uncertainty concerning a nation's monetary policies can complicate strategic planning for corporations, but the quantifications for such uncertainty have typically lacked refinement. Recently, economic researcher Emily Kondo studied patterns in news stories to derive not only a general measure of monetary policy uncertainty but also specific measures related to distinct domains of economic policy, such as interest rates or employment policy. Her investigations revealed that a broad measure may not fully encapsulate the uncertainty around specific policy domains, as seen in the case of Japan, where general economic policy uncertainty ______
 
@@ -4075,7 +4075,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 150.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001776-0-ext56_u2_q14_chart.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001776-0-ext56_u2_q14_chart.svg)
 
 Lead, copper, zinc, nickel, and cadmium are known industrial pollutants, often released into the environment through industrial processes and waste. A team of environmental scientists analyzed the concentrations of these trace elements in Arctic and Antarctic ice samples. The Arctic has more industrialized nations in close proximity than the Antarctic, and the team hypothesized that this would result in higher concentrations of these pollutants in Arctic ice.
 
@@ -4210,7 +4210,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 155.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001827-0-ext56_u4_q11_chart.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001827-0-ext56_u4_q11_chart.svg)
 
 In 2016, coffee consumption trends revealed interesting patterns globally, particularly in Nordic countries. These countries are renowned for their high coffee consumption per capita, a reflection of cultural preferences and the social importance of coffee. Finland, for instance, led the world in coffee consumption per capita in 2016. This high level of consumption underscores the deep-rooted coffee culture in Finland. Among these top coffee-consuming countries in 2016, ______
 
@@ -4287,7 +4287,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 158.
 
-![Graph|260](tests/images/bank-american-study-command-of-evidence/fig-B001881-0-ext63_u2_q11_graph.svg)
+![Graph|260](tests/images/bank-american-study-command-of-evidence/fig-b001881-0-ext63_u2_q11_graph.svg)
 
 In the latest survey of Internet Security and Privacy, a trend emerged regarding the public's concerns over data privacy and the measures they take to protect their personal information. The survey report, "Online Privacy: Public Perception and Practice," examined the use of VPNs (Virtual Private Networks) as one method of protection. The results demonstrate a distinct increase in VPN usage over the years, reflecting the public's growing apprehension about their online privacy. Over the past decade, the percentage of internet users using VPNs has ______
 
@@ -4398,7 +4398,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 162.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B001907-0-ext63_u3_q10_chart.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b001907-0-ext63_u3_q10_chart.svg)
 
 Columnist Nicholas Kristof published an op-ed titled “Smart Minds, Slim Impact,” in which he criticized the disconnect between academic research, specifically in the social sciences, and policymaking. Prompted by Kristof's charges, the magazine Foreign Policy shared the results of a survey of 234 current and former senior government officials. The survey results make clear that policymakers do not regard relevant academic disciplines as useful in decision-making. The results of the survey assert that fewer than 5 percent of respondents assigned the “not very useful” rating to the disciplines of economics, international affairs, area studies, and history.
 
@@ -4691,7 +4691,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 172.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002016-0-ext67-u3-q11-solar-cost.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002016-0-ext67-u3-q11-solar-cost.svg)
 
 Last week, specialists from nationwide gathered at the IEEE Photovoltaics Specialists Conference in Tampa, Florida. Although the solar panel manufacturing industry is currently sluggish because supply far exceeds demand, people in the industry remain optimistic about its long-term prospects. Martin Green, professor at the University of New South Wales, thinks that the direct cost of solar power will continue to go down. He projected that the average cost of solar photovoltaic power is to be equal to the 2009 US average electricity cost by year ______.
 
@@ -4718,7 +4718,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 173.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002018-0-ext67-u3-q13-bee-losses.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002018-0-ext67-u3-q13-bee-losses.svg)
 
 Honeybees play an important role in the agriculture industry by pollinating crops. However, entire colonies of honeybees are dying off without warning. Known as colony collapse disorder (CCD), this emerging, unexplained crisis will have a detrimental impact on global agriculture if its causes and solutions are not determined. Since the emergence of CCD around 2006, bee mortality rates have ______
 
@@ -4827,7 +4827,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 177.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002101-0-ext71-u2-q15-books-performance.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002101-0-ext71-u2-q15-books-performance.svg)
 
 Educators Laura White and Michael Turner researched the impact of reading habits on student performance. They collected data on the number of books students read monthly and their performance scores. White and Turner propose that the more books students read, the higher their performance scores are, indicating that reading habits play a crucial role in student performance.
 
@@ -4994,7 +4994,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 183.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002178-0-ext75-u1-q11-handedness.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002178-0-ext75-u1-q11-handedness.svg)
 
 In most mammals, the left hemisphere of the brain controls the right side of the body, the right hemisphere controls the left, and the corpus callosum allows communication between hemispheres. However, a recent finding of handedness in marsupials suggest that a trait other than the presence of a corpus callosum correlates with handedness: bipedalism. Researchers at Saint Petersburg State University observed marsupials walking on either two legs (bipeds) or four (quadrupeds) and performing tasks such as bringing food to their mouths. While eating, the eastern gray kangaroo, red-necked wallaby, red kangaroo and, brush-tailed bettong, all bipedal marsupials, preferred using their left forelimb, as revealed by ______
 
@@ -5054,7 +5054,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 185.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002180-0-ext75-u1-q13-lapping.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002180-0-ext75-u1-q13-lapping.svg)
 
 In 2010 a team of researchers at the Massachusetts Institute of Technology recorded high-speed movies of house cats lapping water to determine how a house cat’s tongue curls on its way to a water bowl, and how water then adheres to the back of the tongue. The researchers discovered that the speed and precision of a house cat’s laps also play important roles in the lapping process. On top of that, they claim that the frequency of lapping varies depending on the mass of the cat based on the data collected from online videos of larger cats lapping liquid from a zoo in New England. For example, while house cats lap between three-and-a-half and four times every second, lions lap ______ times every second.
 
@@ -5131,7 +5131,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 188.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002231-0-ext75-u3-q10-bee-losses.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002231-0-ext75-u3-q10-bee-losses.svg)
 
 Honeybees play an important role in the agriculture industry by pollinating crops. However, entire colonies of honeybees are dying off without warning. Known as colony collapse disorder (CCD), this emerging, unexplained crisis will have a detrimental impact on global agriculture if its causes and solutions are not determined. In the winter of 2012-2013, the ______ 31 percent of the colonies that pollinate crops.
 
@@ -5158,7 +5158,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 189.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002232-0-ext75-u3-q11-organic-yield.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002232-0-ext75-u3-q11-organic-yield.svg)
 
 In the Nature analysis, scientists from McGill University in Montreal and the University of Minnesota performed an analysis of 66 studies comparing conventional and organic methods across 34 different crop species, from fruits to grains to legumes. They found that organic farming delivered a lower yield for every crop type, though the disparity varied widely. The organic yield as a percentage of convention yield is ______
 
@@ -5185,7 +5185,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 190.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002233-0-ext75-u3-q12-body-fat.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002233-0-ext75-u3-q12-body-fat.svg)
 
 Rapid brain growth during the first year of life is connected with an unusual feature of newborn human infants: their striking plumpness. The proportion of body fat in a human baby increases further over the first nine months after birth, building up to about a quarter of body weight. A team of scientists claims that although all healthy babies typically do not lose their baby fat after birth and maintain it for up to three years, the percentage of body weight composed of fat in humans differs by gender.
 
@@ -5312,7 +5312,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 195.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002313-0-ext79-b11-trade-revenue.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002313-0-ext79-b11-trade-revenue.svg)
 
 A recent study published in the Journal of Global Economics analyzed the impact of global trade on national economies. The article, titled "Global Trade: A Comparative Analysis of Developed and Developing Economies," draws on data from various countries to examine trends over several decades. It is evident from the study that while developed nations continue to benefit significantly from global trade, developing nations also show promising growth, albeit with some variation. Despite a noticeable gap in trade revenue, the data shows that ______
 
@@ -5422,7 +5422,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 199.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002317-0-ext79-b15-exercise-heart.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002317-0-ext79-b15-exercise-heart.svg)
 
 Health scientists Anna Thompson and Peter Stevens studied the correlation between exercise frequency and heart health. They gathered data on how frequently individuals exercised and their heart health scores. Thompson and Stevens suggest that the more frequently individuals exercise, especially at high intensity, the healthier their hearts are.
 
@@ -5499,7 +5499,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 202.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002341-0-ext79-c12-otter-density.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002341-0-ext79-c12-otter-density.svg)
 
 It has long been known that the sea otters living along the West Coast of North America help keep kelp forests in their habitat healthy and vital. Kelp forests protected by sea otters can absorb as much as twelve times the amount of carbon dioxide from the atmosphere as those where sea urchins are allowed to devour the kelp. The presence of otters also increased the carbon storage of kelp forests by 4.4 to 8.7 megatons annually, offsetting the amount of carbon dioxide emitted by three million to six million passenger cars each year. The otters keep kelp forests healthy by feeding on sea urchins and other herbivorous invertebrates that graze voraciously on kelp. With sea otters to keep the population of sea urchins in check, kelp forests can flourish. In fact, ______
 
@@ -5526,7 +5526,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 203.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002342-0-ext79-c13-touch-accuracy.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002342-0-ext79-c13-touch-accuracy.svg)
 
 To us, a sense of touch is largely useful in the moment only, as much of the information that came from physical contact with an object fades rather quickly from our minds. However, a new study by Fabian Hutmacher and Christof Kuhbandner, researchers at the University of Regensburg, found that the sense of touch generates memories that are far more complex and long-lasting than previously thought. In the study, blindfolded participants studied each object with their hands for 10 seconds each and completed a memory test to identify the object with blindfolds still on. When the memory test occurred just after the study period, participants chose the correct object correctly 94 percent of the time. Just as impressively, when the memory test occurred a week later, the participants could ______
 
@@ -5578,7 +5578,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 205.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002367-0-ext79-d11-coworking.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002367-0-ext79-d11-coworking.svg)
 
 Whenever people think of a freelancer, they often picture a person by herself working, staring into a computer screen and wearing headphones to avoid distraction. However, an article published by Forbes magazine in 2018 discussed how coworking spaces—designated locations that, for a fee, individuals can use to conduct their work—are becoming increasingly popular for those freelancers and anyone working remotely. The spaces are usually stocked with standard office equipment, such as photocopiers, printers, and fax machines. In addition to equipment, the spaces often include small meeting areas and larger rooms for hosting presentations. The Forbes article interviewed Shella Lani, a freelancer who's been working at a coworking space close to her home, who described coworking spaces as “melting pots of creativity.” She said that the most valuable resources provided by coworking spaces are actually the people who use them.
 
@@ -5680,7 +5680,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 209.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002395-0-ext83-a12-productivity-employment.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002395-0-ext83-a12-productivity-employment.svg)
 
 Impressive advances in computer technology are increasingly adopted in various fields, from manufacturing, clerical, and financial services. That robots can replace people might seem obvious to anyone who's worked in automotive manufacturing or as a travel agent. However, MIT business scholars Erik Brynjolfsson and Andrew McAfee believe that rapid technological change has been destroying jobs faster than it is creating them. For years after World War II, the productivity and total employment in the United States used to closely track each other, with increases in jobs corresponding to increases in productivity. Beginning in 2000, however, Brynjolfsson found that productivity continues to rise robustly but employment suddenly wilts. For example, the widest gap between percentages of productivity and employment was in year ______.
 
@@ -5758,7 +5758,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 212.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002421-0-ext83-b11-study-fates.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002421-0-ext83-b11-study-fates.svg)
 
 Every year, social and behavioral scientists dedicate their lives to experiments. While some produce significant findings, many researchers generate null results—when researchers fail to see an effect that should be detectable. People expect all results to be published in journals, no matter whether the findings may potentially sway public and social policy or have little or no effect. In a recent study, Stanford political economist Neil Malhotra and two of his graduate students examined every study since 2002 that was funded by a competitive grants program called TESS. Malhotra's team tracked down working papers from most of the experiments that weren't published, and for the rest asked grantees what had happened to their results. Not unexpectedly, the statistical strength of the findings made a huge difference in whether they were ever written or published. Studies with mixed results ______
 
@@ -5893,7 +5893,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 217.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002448-0-ext83-c11-twitter-influence.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002448-0-ext83-c11-twitter-influence.svg)
 
 With 48 U.S. news organizations, a team of social scientists manipulated the type of news stories run to assess the influence of news media on public opinion. They manipulated the type of news stories run, and then assigned a "treatment" week when they wouldn't. This way they could tell whether those particular stories were having any effect on public discussion. Two of the five of the news outlets wrote stories on race, immigration. On average, Americans wrote more than 13,000 additional social media posts about a specific policy area on the day the stories ran and in the following 5 days. Also, the cluster of stories swayed people's opinion by 2.3% in the ideological direction of the opinion article.
 
@@ -5920,7 +5920,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 218.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002449-0-ext83-c12-seed-production.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002449-0-ext83-c12-seed-production.svg)
 
 California enjoys a Mediterranean-style climate, with cool and relatively moist winters and dry, hot summers, so it is not surprising that the European yellow star-thistle Centaurea solstitialis established a wild population there. First introduced around 1923, the Californian star-thistle evolved in isolation from their Spanish ancestors for up to eighty-six generations. Daniel Montesinos, an ecologist, decided to transfer pollen from Spanish to Californian plants and found that Californian star-thistles produced 44 per cent fewer seeds per flower when they were fertilized using Spanish pollen than when they were supplied with Californian pollen. Over the period since the plants were introduced to California, the compatibility of the Spanish to the Californian star-thistle has declined.
 
@@ -5947,7 +5947,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 219.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002450-0-ext83-c13-ant-decisions.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002450-0-ext83-c13-ant-decisions.svg)
 
 We fawn over ants' incredible collective achievements. Together, ant colonies can raise gardens and livestock, build living rafts, and run vaccination programmes. But ants also make mistakes when the crowd's wisdom turns into foolishness. House-hunting Temnothorax ants find a new nest, workers spread out from their colony to search for good real estate. If one nest site is clearly better than the other, individual ants actually outperform colonies. However, when picking the best of two closely-matched locations, group solutions are more effective. This is because together, the colony can amplify small differences between closely-matched sites and smooth out bad choices from errant individuals.
 
@@ -6049,7 +6049,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 223.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002532-0-ext87-b14-penguin-colonies.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002532-0-ext87-b14-penguin-colonies.svg)
 
 In the seminal research article "Repercussions of Melting Polar Ice Caps on Penguin Populations," scientists from the renowned Institute for Arctic Studies present compelling findings. The research highlights the rapid increase in temperature and subsequent melting of the polar ice caps, which has led to the significant decrease of penguin colonies in the Antarctic region. However, researcher Elizabeth Hayden and Caleb Jones noted that the decrease in penguin population doesn't seem to be uniform across all colonies. In fact, they argue, some colonies are declining at a much faster rate than others, hinting at underlying factors beyond just ice melting.
 
@@ -6076,7 +6076,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 224.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002533-0-ext87-b15-plant-growth.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002533-0-ext87-b15-plant-growth.svg)
 
 Botanists Isabella Clark and John Peterson conducted a study on the influence of temperature and light on the growth rate of plants. By observing plant growth under different temperature and light conditions, they concluded that plants grow more quickly when they receive more light and are at optimal temperatures. Essentially, the more light plants receive and the closer temperature is to their optimal range, the faster they grow.
 
@@ -6295,7 +6295,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 232.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002611-0-ext91-a12-apple-browning.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002611-0-ext91-a12-apple-browning.svg)
 
 Empire apples are prone to a condition that causes the flesh of the apple to turn brown. Traditionally, apple producers have dealt with this problem by leaving the apples in the open air for three weeks before storing them in a controlled atmosphere with tightly regulated temperature, humidity, and carbon dioxide levels. Nowadays a chemical 1-MCP (1-methylcyclopropene) marketed as SmartFresh has been used by fruit growers since 2002 in the United States and elsewhere to preserve the crispness, lengthen the storage life, and lessen the browning of Empire apples. Scientists did an experiment to see whether 1-MCP is truly effective in reducing the browning of Empire apples. The results showed that the flesh of untreated Empire apples that are first stored in the open air undergoes substantially less browning than the flesh of untreated Empire apples that are immediately put into storage in a controlled environment. However, when Empire apples are treated with 1-MCP, ______
 
@@ -6322,7 +6322,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 233.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002612-0-ext91-a13-soft-drink-map.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002612-0-ext91-a13-soft-drink-map.svg)
 
 Today’s researchers have found that the veritable army of trained volunteers traveling the country conducting face-to-face interviews can sometimes be replaced by another army: the vast array of individuals volunteering details about their lives—and, inadvertently, their language—through social media. Brice Russ of Ohio University, for example, has employed software to sort through postings on one social media site in search of particular words and phrases of interest as well as the location from which users are posting. From these data, he was able, among other things, to confirm regional variations in people’s terms for soft drinks. In the United States, “soda” is commonly heard in the middle and the eastern and western edges of the United States, ______
 
@@ -6349,7 +6349,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 234.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002637-0-ext91-b11-touch-memory.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002637-0-ext91-b11-touch-memory.svg)
 
 Every day, we use all five senses to identify objects and interact with our surroundings. To us, a certain sensory detail is largely useful in the moment only as much of such information garnered fades rather quickly from our minds. A common perspective is that the sense of touch is, by far, of limited use over the long term, and especially when compared to the visual system. However, a new study by Fabian Hutmacher and Christof Kuhbandner, researchers at the University of Regensburg, hypothesized that the memories generated from sense of touch and sight could be far more complex and long-lasting than previously thought. They conducted a research to see how a person’s level of confidence in his or her memory formed by the senses affects how long the memories can last.
 
@@ -6426,7 +6426,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 237.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002663-0-ext91-c10-body-fat.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002663-0-ext91-c10-body-fat.svg)
 
 Rapid brain growth during the first year of life is connected with an unusual feature of newborn human infants: their striking plumpness. The proportion of body fat in a human baby increases further over the first nine months after birth, building up to about a quarter of body weight. Even though babies do not lose their baby fat right after birth, the percentage of body weight composed of fat in their bodies slowly goes down. The fat percentage of body weight in human females is less at age 20 months than at age ______
 
@@ -6681,7 +6681,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 246.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002747-0-ext95-b13-engine-compression.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002747-0-ext95-b13-engine-compression.svg)
 
 The compression ratio of an engine significantly affects its overall performance and fuel efficiency. Often, traditional engine designs fall short, with suboptimal compression ratios that limit performance. To address this issue, automotive engineer Tim Chu and his team developed and tested a novel engine design, which they labeled Engine A. They compared this new design's compression ratio against that of a traditional engine, utilizing a range of models for their analysis. The results were promising, leading the team to conclude that their innovative design holds the potential for considerable improvements in engine performance and efficiency.
 
@@ -6879,7 +6879,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 253.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002853-0-extnonum_pt1-rw-rw2-q13-temperature.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002853-0-extnonum_pt1-rw-rw2-q13-temperature.svg)
 
 A team of scientists is closely monitoring the temperature fluctuations in the United States to assess the impact of rising greenhouse gas emissions on the environment. After reviewing the data, they determined that ______
 
@@ -6931,7 +6931,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 255.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002925-0-pt1-rw-q14-kelp.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002925-0-pt1-rw-q14-kelp.svg)
 
 It has long been known that the sea otters living along the West Coast of North America help keep kelp forests in their habitat and vitality. They do this by feeding on sea urchins and other herbivorous invertebrates that graze voraciously on kelp. With sea otters to keep the population of sea urchins in check, kelp forests can flourish. In fact, ______
 
@@ -6958,7 +6958,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 256.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002951-0-pt1-rw-q13-coworking.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002951-0-pt1-rw-q13-coworking.svg)
 
 The article, published by Forbes magazine, explained that coworking spaces are designated locations that, for a fee, individuals can use to conduct their work. What most caught the interest, though, was a quotation from someone who described coworking spaces as "melting pots of creativity." The article refers to a 2012 survey in which ______. The article goes on to suggest that the most valuable resources provided by coworking spaces are actually the people who use them.
 
@@ -6985,7 +6985,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 257.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B002964-0-pt1-rw-q26-upvote.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b002964-0-pt1-rw-q26-upvote.svg)
 
 Duncan Watts, a network scientist at Microsoft Research in New York City, agrees with that conclusion. "[But] one question is whether the positive [herding] bias is specific to this site" or true in general, Watts says. He points out that the category of the news items in the experiment had a strong effect on how much people could be manipulated. "I would have thought that 'business' is pretty similar to 'economics,' yet they find a much stronger effect (almost 50% stronger) for the former than the latter. What explains this difference? If we're going to apply these findings in the real world, we'll need to know the answers."
 
@@ -7012,7 +7012,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 258.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B003510-0-pt23-rw-q11-pie.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b003510-0-pt23-rw-q11-pie.svg)
 
 The Global Amphibian Assessment completed its first round of evaluating the status of all then-recognized species in 2004, finding 32.5% of the known species of amphibians to be “globally threatened” by using the established top three categories of threat of extinction (i.e. Vulnerable, Endangered, or Critically Endangered); 43% of species have declining populations. In general, greater numbers as well as proportions of species are at risk in tropical countries. Updates from the Global Amphibian Assessment are ongoing and show that, although new species described since 2004 are mostly too poorly known to be assessed, >20% of analyzed species are in the top three categories of threat. Species from montane tropical regions, especially those associated with stream or stream side habitats, are most likely to be severely threatened.
 
@@ -7039,7 +7039,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 259.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B003511-0-pt23-rw-q12-pies.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b003511-0-pt23-rw-q12-pies.svg)
 
 Thirty years ago, 50 different corporations owned 90% of the American broadcast and news media. Today, just 6 large conglomerates control that same 90% of all media. These huge corporations have successfully lobbied the U.S. Congress to loosen or dismantle federal antitrust regulations. These regulations were designed to prevent any one corporation from driving out its competition and controlling public discourse. The debate on this issue centers on the balance between liberties and governmental interference. Some argue that a corporation’s freedom to acquire media and voice its opinion trumps any right the public may have to diverse points of view. Others argue that our constitutional freedom of the press requires regulation in order to maintain a free market of ideas and an informed citizenry. According to data from 2007, the American media does not quite look like America. Although fully 33% of the American population was minority, ______
 
@@ -7163,7 +7163,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 263.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B003806-0-pt27-rw-1-q13.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b003806-0-pt27-rw-1-q13.svg)
 
 The recovery of southern sea otters appears to have taken an upturn, according to results from the annual California sea otter survey released by the U.S. Geological Survey. Yet despite an overall increase in sea otter abundance, sharks have been “taking a bite” out of the portion of the population that could fuel expansion into new areas. “There’s much more to the story here than the main finding would suggest,” said Dr. Tim Tinker, a research ecologist who leads the USGS sea otter research program. “We are looking into various factors that may be affecting the survey results, including a boom in urchin abundance from Big Sur to Monterey that may explain the uptick in numbers in the range center, and high levels of shark bite mortality that are likely responsible for continued declines at the north and south ends of the range.”
 
@@ -7246,7 +7246,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 266.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B004001-0-pt31-rw-m1-q12.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b004001-0-pt31-rw-m1-q12.svg)
 
 El Nino is a climate pattern in which water in the Pacific Ocean near the equator becomes hotter than usual, affecting the atmosphere and weather around the world. Although El Nino climate conditions are unpredictable, they typically occur every few years and can change the weather in the United States, particularly in the southern states and in California. Climatologists have found that although El Nino years do not bring heavy rains every month, the difference in rainfall during the winter in El Nino years can be much greater than the difference during other seasons. Los Angeles, for example, receives around 15mm of rain on in May on average and during El Nino years, whereas ______
 
@@ -7273,7 +7273,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 267.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B004391-0-pt35-rw-m1-q10.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b004391-0-pt35-rw-m1-q10.svg)
 
 Percentage of Registered Nurses by Field Data from US Bureau of Labor Statistics, June, 2021. Nursing is one of the fields in most demand, with an anticipated annual growth rate of 7 percent through 2029. Although some nurses work only in hospitals, there are actually many options. Especially as the population ages and nurses are needed to tend to the daily needs of seniors. For example, __________
 
@@ -7300,7 +7300,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 268.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B004418-0-pt35-rw-m2-q10.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b004418-0-pt35-rw-m2-q10.svg)
 
 Median annual wages for urban and regional planners in selected industries in the United States, May, 2019 The median annual wage for urban and regional planners was \$73,050 in May 2018. The median wage is the wage at which half the workers in an occupation earned more than that amount and half earned less. The lowest 10 percent earned less than \$45,180, and the highest 10 percent earned more than \$114,170. The median rate varies depending on the field of the planning as well. For instance, the median income is _____
 
@@ -7352,7 +7352,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 270.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B004589-0-pt38-rw-m1-q12.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b004589-0-pt38-rw-m1-q12.svg)
 
 Research suggests that REM sleep in animals is homeostatically regulated: animals compensate for periods of REM sleep deprivation by increasing subsequent REM sleep. When on land, fur seals get enough REM sleep, but during the weeks they’re in the water, they get almost none. In a study of fur seals’ sleep habits, researchers recorded the REM sleep (as a percentage of baseline) of fur seals once they had returned to land. They concluded that REM sleep may not be homeostatically regulated in fur seals, citing as evidence the fact that the seals in the study ______
 
@@ -7489,7 +7489,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 275.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B004688-0-pt40-rw-m1-q13.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b004688-0-pt40-rw-m1-q13.svg)
 
 A sociology student is reading an essay on the median age of first marriage in Western countries throughout the twentieth century. The author of the essay cites factors common to these countries that the author believes caused an increase in the median age of first marriage, such as new technologies that shortened the time needed for domestic chores, making two-person households less necessary and living alone more viable. The student asserts that beyond these factors there must be additional ones specific to particular Western countries that influenced the increase of age at first marriage.
 
@@ -7696,7 +7696,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 283.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B005079-0-rw-m1-q12-health-expenditure.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b005079-0-rw-m1-q12-health-expenditure.svg)
 
 The continuing rise in health care costs can be attributed to a number of factors, including the aging of the population, high pricing by pharmaceutical and medical technology companies, excessive litigation in the healthcare field, and consistent demand (as people will always need these services). The accompanying graph depicts the increase in healthcare costs as a percentage of the total Gross Domestic Product (GDP) of a country, or the proportion of a country's economic output that is spent on healthcare. An example that effectively illustrates a significant increase in the cost of healthcare in a short period of time is _______
 
@@ -7773,7 +7773,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 286.
 
-![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-B005694-0-test4-rw-m2-q12-tourists.svg)
+![Figure|260](tests/images/bank-american-study-command-of-evidence/fig-b005694-0-test4-rw-m2-q12-tourists.svg)
 
 Safari tourism in Africa highlights exotic creatures including elephants, lions, rhinos, hippos, and big game. However, the region is also replete with natural features or attractions that tourists gravitate toward, particularly those in search of outstanding scenic sites or who desire an environmental adventure. There are dozens of awe-inspiring national parks throughout Africa like Mt. Kilimanjaro in Tanzania and Zuma Rock in Nigeria. However, local conditions make it hard to travel in some places. For example, due to the infrastructure for accommodating visitors, travel in Togo in 2016 was: ______
 

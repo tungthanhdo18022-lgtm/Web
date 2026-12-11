@@ -67,10 +67,10 @@ Explanation: Answer key only; the source books do not include an explanation for
 4.
 
 Which of the following graphs best shows a strong negative association between x and y?
-A.![Graph|250](tests/images/bank-math-curated-scatterplots/fig-da3-mc-c-2-A.svg)
-B.![Graph|250](tests/images/bank-math-curated-scatterplots/fig-da3-mc-c-2-B.svg)
-C.![Graph|250](tests/images/bank-math-curated-scatterplots/fig-da3-mc-c-2-C.svg)
-D.![Graph|250](tests/images/bank-math-curated-scatterplots/fig-da3-mc-c-2-D.svg)
+A.![Graph|250](tests/images/bank-math-curated-scatterplots/fig-da3-mc-c-2-a.svg)
+B.![Graph|250](tests/images/bank-math-curated-scatterplots/fig-da3-mc-c-2-b.svg)
+C.![Graph|250](tests/images/bank-math-curated-scatterplots/fig-da3-mc-c-2-c.svg)
+D.![Graph|250](tests/images/bank-math-curated-scatterplots/fig-da3-mc-c-2-d.svg)
 Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots

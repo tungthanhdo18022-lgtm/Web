@@ -83,7 +83,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 4.
 
-![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-B000223-0-ext16_pt5_math_m2_q22.svg)
+![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-b000223-0-ext16_pt5_math_m2_q22.svg)
 
 The given graph in the $xy$-coordinate plane represents an inequality. The coordinate $(2, −1)$ is placed on the graph. If another inequality is graphed on the coordinate plane, which of the following will result in the coordinate $(2, −1)$ staying in the shaded area?
 
@@ -248,13 +248,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 $5y + 3x ≤ 15$. The solution set to the inequality above is represented by the line and shaded region of the graph in which of the following $xy$-planes?
 
-A. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B003268-0-pt18-math-m1-q09-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b003268-0-pt18-math-m1-q09-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B003268-1-pt18-math-m1-q09-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b003268-1-pt18-math-m1-q09-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B003268-2-pt18-math-m1-q09-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b003268-2-pt18-math-m1-q09-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B003268-3-pt18-math-m1-q09-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b003268-3-pt18-math-m1-q09-choice-d.svg)
 
 Answer: A
 
@@ -530,13 +530,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 In which of the following graphs does the shaded region consist of the solutions to y ≥ 2x + 3?
 
-A. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B004171-0-pt32-math-m2-q08-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b004171-0-pt32-math-m2-q08-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B004171-1-pt32-math-m2-q08-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b004171-1-pt32-math-m2-q08-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B004171-2-pt32-math-m2-q08-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b004171-2-pt32-math-m2-q08-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B004171-3-pt32-math-m2-q08-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b004171-3-pt32-math-m2-q08-choice-d.svg)
 
 Answer: A
 
@@ -555,13 +555,13 @@ y < 2x − 4
 y > −3x + 1
 Which of the following shaded regions represents all the solutions of the given system of inequalities?
 
-A. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B004257-0-pt33-math-m1-q18-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b004257-0-pt33-math-m1-q18-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B004257-1-pt33-math-m1-q18-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b004257-1-pt33-math-m1-q18-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B004257-2-pt33-math-m1-q18-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b004257-2-pt33-math-m1-q18-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-B004257-3-pt33-math-m1-q18-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-linear-inequalities/fig-b004257-3-pt33-math-m1-q18-choice-d.svg)
 
 Answer: A
 
@@ -576,7 +576,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 26.
 
-![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-B004363-0-pt34-math-m2-q04.svg)
+![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-b004363-0-pt34-math-m2-q04.svg)
 
 The shaded region shown represents all the solutions to a system of inequalities. Which ordered pair (x, y) is a solution to this system?
 
@@ -601,7 +601,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 27.
 
-![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-B004536-0-pt37-math-m1-q03.svg)
+![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-b004536-0-pt37-math-m1-q03.svg)
 
 The shaded region shown in the graph represents all the solutions to which inequality?
 
@@ -626,7 +626,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 28.
 
-![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-B004773-0-pt40-math-m2-q22.svg)
+![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-b004773-0-pt40-math-m2-q22.svg)
 
 The shaded region shown in the 𝑥𝑦 -plane represents the solutions to which of the following systems of inequalities?
 
@@ -678,7 +678,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 30.
 
-![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-B004965-0-math-m2-q18-shaded.svg)
+![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-b004965-0-math-m2-q18-shaded.svg)
 
 The shaded region shown represents the solutions to which inequality?
 
@@ -745,7 +745,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 33.
 
-![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-B005064-0-math-m2-q19-quadrants.svg)
+![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-b005064-0-math-m2-q19-quadrants.svg)
 
 If the system of inequalities $y ≤ 2x + 3$ and $y > x − 4$ are graphed in the xy-plane above, which quadrant contains <u>no</u> solutions to the system?
 
@@ -793,7 +793,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 35.
 
-![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-B005132-0-math-m1-q11-quadrants.svg)
+![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-b005132-0-math-m1-q11-quadrants.svg)
 
 If the system of inequalities y ≥− $\frac{5}{2}$ x + 1 and y ≤− $\frac{1}{2}$ x + $\frac{5}{2}$ is graphed in the xy -plane, which quadrant contains no solutions to the system?
 
@@ -1033,7 +1033,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 46.
 
-![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-B005725-0-test4-math-m1-q16-shaded.svg)
+![Figure|260](tests/images/bank-american-study-linear-inequalities/fig-b005725-0-test4-math-m1-q16-shaded.svg)
 
 If the shaded region represents the solutions to an inequality, which of the following inequalities is represented by the graph below?
 

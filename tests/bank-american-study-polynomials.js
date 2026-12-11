@@ -230,7 +230,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 11.
 
-![Figure|260](tests/images/bank-american-study-polynomials/fig-B000660-0-ext33_pt9partial-math-1-q20.svg)
+![Figure|260](tests/images/bank-american-study-polynomials/fig-b000660-0-ext33_pt9partial-math-1-q20.svg)
 
 The graph of $y = g(x)$ is shown on the $xy$-plane. If $a$ is a constant and $a > 0$, which of the following could be the equation of $g(x)$?
 
@@ -255,7 +255,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 12.
 
-![Figure|260](tests/images/bank-american-study-polynomials/fig-B000661-0-ext33_pt9partial-math-1-q21.svg)
+![Figure|260](tests/images/bank-american-study-polynomials/fig-b000661-0-ext33_pt9partial-math-1-q21.svg)
 
 The polynomial function $f(x) = ax^4 + bx^3 + cx^2 + dx + e$, where $a$, $b$, $c$, $d$, and $e$ are constants, is graphed on the coordinate plane. If $f(x)$ is written in factored form, which of the following must be one of the factors of $f(x)$?
 
@@ -488,13 +488,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 23.
 
-![Graph|260](tests/images/bank-american-study-polynomials/fig-B003078-0-pt16-math-q15-graph-a.svg)
+![Graph|260](tests/images/bank-american-study-polynomials/fig-b003078-0-pt16-math-q15-graph-a.svg)
 
-![Graph|260](tests/images/bank-american-study-polynomials/fig-B003078-1-pt16-math-q15-graph-b.svg)
+![Graph|260](tests/images/bank-american-study-polynomials/fig-b003078-1-pt16-math-q15-graph-b.svg)
 
-![Graph|260](tests/images/bank-american-study-polynomials/fig-B003078-2-pt16-math-q15-graph-c.svg)
+![Graph|260](tests/images/bank-american-study-polynomials/fig-b003078-2-pt16-math-q15-graph-c.svg)
 
-![Graph|260](tests/images/bank-american-study-polynomials/fig-B003078-3-pt16-math-q15-graph-d.svg)
+![Graph|260](tests/images/bank-american-study-polynomials/fig-b003078-3-pt16-math-q15-graph-d.svg)
 
 Which of the following could be the graph of $y = (x + 1)(x − 2)(x + 4)$?
 
@@ -1105,7 +1105,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 51.
 
-![Figure|260](tests/images/bank-american-study-polynomials/fig-B004247-0-pt33-math-m1-q07.svg)
+![Figure|260](tests/images/bank-american-study-polynomials/fig-b004247-0-pt33-math-m1-q07.svg)
 
 The graph of y = (x + k)^{2}, where k is a constant, is shown. What is the value of k?
 
@@ -1439,7 +1439,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 67.
 
-![Graph|260](tests/images/bank-american-study-polynomials/fig-B005037-0-math-m1-q14-g-graph.svg)
+![Graph|260](tests/images/bank-american-study-polynomials/fig-b005037-0-math-m1-q14-g-graph.svg)
 
 The function $y = g(x)$ is graphed in the xy-plane above. Which of the following equations could describe $g(x)$?
 
@@ -1560,7 +1560,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 72.
 
-![Figure|260](tests/images/bank-american-study-polynomials/fig-B005163-0-math-m2-q20-cubic.svg)
+![Figure|260](tests/images/bank-american-study-polynomials/fig-b005163-0-math-m2-q20-cubic.svg)
 
 The function y = f(x) is graphed in the xy-plane above on the interval − 2 ≤ x ≤ 2. Which of the following indicates the range of x values on this interval for which f(x) > 2x + 4?
 

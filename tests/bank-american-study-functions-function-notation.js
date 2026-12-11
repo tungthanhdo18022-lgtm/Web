@@ -81,7 +81,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 4.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B000030-0-ext100_math2-math-math2-q08-rational.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b000030-0-ext100_math2-math-math2-q08-rational.svg)
 
 An overview of the graph of $y = \frac{1}{x−3} + 2$ is shown.
 
@@ -238,7 +238,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 11.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B000662-0-ext33_pt9partial-math-1-q22.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b000662-0-ext33_pt9partial-math-1-q22.svg)
 
 The graph of the function $g(x) − 5$ is shown. What is the function of $g(x)$?
 
@@ -263,7 +263,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 12.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B001323-0-ext4_pt2_math_m1_q13.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b001323-0-ext4_pt2_math_m1_q13.svg)
 
 The complete graph of the function $f$ in the $xy$-plane is shown. For how many values of $x$ is $f(x)$ equal to 2.5?
 
@@ -288,7 +288,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 13.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B001328-0-ext4_pt2_math_m1_q18.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b001328-0-ext4_pt2_math_m1_q18.svg)
 
 The graph of $f(x)$ is shown. If the function $g(x) = f(x) + 2$, what must be true of $g(x)$?
 
@@ -345,7 +345,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 15.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B001349-0-ext4_pt2_math_m2_q17.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b001349-0-ext4_pt2_math_m2_q17.svg)
 
 The graph of $y = f(x) + 3$ is shown. Which of the following equations defines the linear function $f$?
 
@@ -425,7 +425,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 19.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B003106-0-pt16-math-q21-quadrants.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b003106-0-pt16-math-q21-quadrants.svg)
 
 The graph in the $xy$-plane above shows the linear function $f$.
 
@@ -452,17 +452,17 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 20.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B003178-0-pt17-math-m1-q17.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b003178-0-pt17-math-m1-q17.svg)
 
 The graph of the function $f$ is shown in the $xy$-plane below. The function $f$ is defined by $f(x) = mx + b$, where $m$ and $b$ are constants. Which of the following could be the graph of the function $g$, where $g(x) = −mx − b$?
 
-A. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B003178-1-pt17-math-m1-q17-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b003178-1-pt17-math-m1-q17-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B003178-2-pt17-math-m1-q17-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b003178-2-pt17-math-m1-q17-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B003178-3-pt17-math-m1-q17-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b003178-3-pt17-math-m1-q17-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B003178-4-pt17-math-m1-q17-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b003178-4-pt17-math-m1-q17-choice-d.svg)
 
 Answer: C
 
@@ -477,7 +477,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 21.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B003179-0-pt17-math-m1-q18.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b003179-0-pt17-math-m1-q18.svg)
 
 The entire graph of $y = f(x)$ is shown in the $xy$-plane below. Which of the following could be the product of all the values of $x$ for which $f(x) = 0$?
 
@@ -502,7 +502,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 22.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B003181-0-pt17-math-m1-q20.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b003181-0-pt17-math-m1-q20.svg)
 
 The graph of the function $f$ is shown in the $xy$-plane above. The equation that describes $f(x) = ab^x$, where $a$ and $b$ are integers. What is the value of $a$?
 
@@ -727,7 +727,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 33.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B003683-0-pt25-math-m2-q10.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b003683-0-pt25-math-m2-q10.svg)
 
 The figure above shows a graph with six regions that correspond to temperature, in degrees Fahrenheit (°F), and humidity conditions, in grams of water vapor per cubic meter of air (g/m³), that will result in different snow crystal shapes when the crystals are grown in a laboratory. Based on the graph, which of the following is a combination of temperature and humidity at which prisms will be formed?
 
@@ -775,7 +775,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 35.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B003857-0-pt27-math-1-q10.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b003857-0-pt27-math-1-q10.svg)
 
 $f(x) = −\frac{1}{2}(x − 4) + 1$ Which of the following could be the graph of the function f above in the xy-plane?
 
@@ -800,7 +800,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 36.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B003956-0-pt3-math-q11-line.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b003956-0-pt3-math-q11-line.svg)
 
 The graph of the linear function $f(x) = mx + 2$ is shown in the $xy$-plane, where $m$ is a constant and $−4 ≤ x ≤ 4$. What is the value of $m$?
 
@@ -840,7 +840,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 38.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B004058-0-pt31-math-m1-q17.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b004058-0-pt31-math-m1-q17.svg)
 
 The graphs of the linear functions f and g are shown in the xy-plane above. Which of the following defines g in terms of f?
 
@@ -955,13 +955,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The rational function r is defined for all values of x except x = 0. The table shows several values of x and the corresponding values of r(x). Which of the following could be the graph of y = r(x) in the xy-plane?
 
-A. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B004341-0-pt34-math-m1-q04-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b004341-0-pt34-math-m1-q04-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B004341-1-pt34-math-m1-q04-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b004341-1-pt34-math-m1-q04-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B004341-2-pt34-math-m1-q04-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b004341-2-pt34-math-m1-q04-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B004341-3-pt34-math-m1-q04-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b004341-3-pt34-math-m1-q04-choice-d.svg)
 
 Answer: A
 
@@ -976,11 +976,11 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 44.
 
-![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B004342-0-pt34-math-m1-q05-graph-i.svg)
+![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b004342-0-pt34-math-m1-q05-graph-i.svg)
 
-![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B004342-1-pt34-math-m1-q05-graph-ii.svg)
+![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b004342-1-pt34-math-m1-q05-graph-ii.svg)
 
-![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B004342-2-pt34-math-m1-q05-graph-iii.svg)
+![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b004342-2-pt34-math-m1-q05-graph-iii.svg)
 
 The function f is defined by f(x) = 2x + c, where c is a constant. Which of the following could be the graph of y = f(x) in the xy-plane?
 
@@ -1066,7 +1066,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 48.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B004376-0-pt34-math-m2-q17.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b004376-0-pt34-math-m2-q17.svg)
 
 The graph of y = f(x) is shown, where a, b, c, and d are constants. What is the value of f(0)?
 
@@ -1091,7 +1091,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 49.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B004535-0-pt37-math-m1-q02.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b004535-0-pt37-math-m1-q02.svg)
 
 The graph of y = f(x) is shown. What is the value of f(0)?
 
@@ -1185,7 +1185,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 53.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B004658-0-pt38-math-m2-q05.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b004658-0-pt38-math-m2-q05.svg)
 
 The curve models the number of fish in a certain population. Which of the following is closest to the number of fish in the population 16 months after January 2015?
 
@@ -1210,7 +1210,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 54.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B004732-0-pt40-math-m1-q03.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b004732-0-pt40-math-m1-q03.svg)
 
 The curve shown models the number of vinyl records, in millions, sold in each year from 2005 to 2015 in the United States. For what year does the model estimate that the number of vinyl records sold was 5 million?
 
@@ -1258,7 +1258,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 56.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B004752-0-pt40-math-m2-q01.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b004752-0-pt40-math-m2-q01.svg)
 
 The graph of the linear function f is shown, where y = f(x). Which equation defines f?
 
@@ -1471,7 +1471,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 65.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B005059-0-math-m2-q14-hyperbola.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b005059-0-math-m2-q14-hyperbola.svg)
 
 $f(x) = \frac{x−1}{x−2}$
 The function $y = f(x)$ is graphed on the xy-plane above. If the equation $y = x − 1$ is drawn on the same set of axes, which of the following is a point of intersection of the two graphs?
@@ -1560,13 +1560,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 69.
 
-![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B005262-0-math-m2-q21-graph-a.svg)
+![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b005262-0-math-m2-q21-graph-a.svg)
 
-![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B005262-1-math-m2-q21-graph-b.svg)
+![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b005262-1-math-m2-q21-graph-b.svg)
 
-![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B005262-2-math-m2-q21-graph-c.svg)
+![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b005262-2-math-m2-q21-graph-c.svg)
 
-![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-B005262-3-math-m2-q21-graph-d.svg)
+![Graph|260](tests/images/bank-american-study-functions-function-notation/fig-b005262-3-math-m2-q21-graph-d.svg)
 
 In a particular video game, the "strength rating" of a player is an integer from 1 to 6 based on the number of consecutive hours the player has remained in the game without being eliminated. Every player's strength rating increases by 1 unit for every whole hour, or part thereof, that the player remains in the game, up to 6 hours. Which of the graph shows the strength rating of a player as a function of the time the player remains in the game?
 
@@ -1637,7 +1637,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 72.
 
-![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-B005537-0-pt61-math-2-q02.svg)
+![Figure|260](tests/images/bank-american-study-functions-function-notation/fig-b005537-0-pt61-math-2-q02.svg)
 
 What is the y -intercept of the graph shown?
 

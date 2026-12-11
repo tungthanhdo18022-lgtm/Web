@@ -1050,7 +1050,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 46.
 
-![Figure|260](tests/images/bank-american-study-expressions/fig-B005448-0-pt55-math-2-q11.svg)
+![Figure|260](tests/images/bank-american-study-expressions/fig-b005448-0-pt55-math-2-q11.svg)
 
 A ball was dropped from a height of 1.5 meters and hit the ground several times. The graph above represents the height ℎ, in the meters, of the ball t seconds after it was dropped. Of the following, which best approximates the maximum height, in meters, of the ball between the second and third time it hit the ground?
 

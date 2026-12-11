@@ -14,7 +14,7 @@ description: Question bank — American Study: 44 Exponents & Radicals questions
 
 1.
 
-![Graph|260](tests/images/bank-american-study-exponents-radicals/fig-B000019-0-ext100_math1-math-math1-q19-graph.svg)
+![Graph|260](tests/images/bank-american-study-exponents-radicals/fig-b000019-0-ext100_math1-math-math1-q19-graph.svg)
 
 A part of the graph of $f(x) = 2\sqrt{2x} − 5$ on the $xy$-plane is shown above. Each point of the graph of $f(x)$ is translated by 6 in a positive $x$-direction, forming a new graph identical to the graph of $g(x)$. Which equation defines $g(x)$?
 
@@ -56,7 +56,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 3.
 
-![Figure|260](tests/images/bank-american-study-exponents-radicals/fig-B000041-0-ext100_math2-math-math2-q19-parabolas.svg)
+![Figure|260](tests/images/bank-american-study-exponents-radicals/fig-b000041-0-ext100_math2-math-math2-q19-parabolas.svg)
 
 $f(x) = 2(x − 2)^{2} + 2$
 $g(x) = \frac{1}{3}(x − 5)^{2} + 3$

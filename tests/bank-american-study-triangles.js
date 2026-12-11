@@ -14,7 +14,7 @@ description: Question bank — American Study: 47 Triangles questions.
 
 1.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B000015-0-ext100_math1-math-math1-q15-triangle.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b000015-0-ext100_math1-math-math1-q15-triangle.svg)
 
 Among the internal angles in right triangle $ABC$, angle $B$ has the largest value. If angle $A$ equals $39°$, what is the value, in degrees, of angle $C$?
 
@@ -31,7 +31,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 2.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B000038-0-ext100_math2-math-math2-q16-trapezoids.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b000038-0-ext100_math2-math-math2-q16-trapezoids.svg)
 
 Trapezoids $ABCD$ and $BPQC$ are similar, where sides $CD$ and $DA$ of $ABCD$ correspond to $QC$ and $CB$ of $BPQC$, respectively. If angle $P$ measures $63°$, what is the value, in degrees, of angle $A$?
 
@@ -224,7 +224,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 11.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B002978-0-pt1-math-q13-coord.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b002978-0-pt1-math-q13-coord.svg)
 
 In the xy-plane shown, $\overline{AC}$ and $\overline{CD}$ are congruent. Point E (not shown), with coordinates $(x, y)$, will be placed on the plane so that $\triangle DEC$ is congruent to $\triangle ABC$. Which of the following could be the value of $y$?
 
@@ -249,7 +249,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 12.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003008-0-pt1-math-q21-triangle.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003008-0-pt1-math-q21-triangle.svg)
 
 Note: Figure not drawn to scale.
 
@@ -291,7 +291,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 14.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003101-0-pt16-math-q16-rhombus.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003101-0-pt16-math-q16-rhombus.svg)
 
 In the rhombus shown above, $E$ is the midpoint of $\overline{BD}$.
 
@@ -318,7 +318,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 15.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003107-0-pt16-math-q22-triangle.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003107-0-pt16-math-q22-triangle.svg)
 
 In the figure above, $\overline{AB}$ is parallel to $\overline{DE}$, and $\overline{DC}$ is twice the length of $\overline{AD}$.
 
@@ -337,7 +337,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 16.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003164-0-pt17-math-m1-q03.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003164-0-pt17-math-m1-q03.svg)
 
 Right triangles $ABC$ and $XYZ$ below are similar. What is the tangent of angle $Z$?
 
@@ -385,7 +385,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 18.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003290-0-pt18-math-m2-q09.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003290-0-pt18-math-m2-q09.svg)
 
 A video screen has a height of 36 inches and a diagonal length of 60 inches, as shown in the figure above. What is the area, in square inches, of the video screen?
 
@@ -402,7 +402,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 19.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003299-0-pt18-math-m2-q18.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003299-0-pt18-math-m2-q18.svg)
 
 In the $\triangle ACE$ above, $\overline{BD}//\overline{AE}$. If $BD = 19$ and $AE = 31$, what is the value of $\frac{CD}{DE}$?
 
@@ -442,7 +442,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 21.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003499-0-pt20-math-m2-q22.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003499-0-pt20-math-m2-q22.svg)
 
 In the figure above, the side with length 𝑐 is the longest side of the triangle. If 𝑏 = 6 and 𝑐 = 13, what is one possible integer value of 𝑎?
 
@@ -505,7 +505,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 24.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003767-0-pt26-math-m1-q18.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003767-0-pt26-math-m1-q18.svg)
 
 In triangle ABC above, side CA is extended to point D. Which of the following expresses x in terms of y and z?
 
@@ -530,7 +530,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 25.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003778-0-pt26-math-m2-q09.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003778-0-pt26-math-m2-q09.svg)
 
 Note: Figure not drawn to scale.
 
@@ -572,7 +572,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 27.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B003984-0-pt3-math-q17-triangles.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b003984-0-pt3-math-q17-triangles.svg)
 
 In the figure above, all the triangles are isosceles right triangles. What is the ratio of $AB$ to $FE$?
 
@@ -597,7 +597,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 28.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B004086-0-pt31-math-m2-q21.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b004086-0-pt31-math-m2-q21.svg)
 
 The figure above represents Liliana's position, D, on a map relative to her home, H, and the highway, AB, that passes nearby. If the distances shown in the diagram are in miles, and AH and BH form a right angle at H, what is the length, in miles, of DE, the shortest distance between Liliana's position and the highway, AB
 
@@ -622,7 +622,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 29.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B004151-0-pt32-math-m1-q08.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b004151-0-pt32-math-m1-q08.svg)
 
 In the figure above, BD̅ ∥ AE̅. What is the length of AE̅?
 
@@ -639,7 +639,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 30.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B004158-0-pt32-math-m1-q16.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b004158-0-pt32-math-m1-q16.svg)
 
 In quadrilateral LMNO above, what is the length of LM̅?
 
@@ -718,7 +718,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 33.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B004464-0-pt35-math-m2-q07.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b004464-0-pt35-math-m2-q07.svg)
 
 If 1 foot = 12 inches, what is the area of the triangle (not drawn to scale) below in $ft^2$?
 
@@ -743,7 +743,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 34.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B004542-0-pt37-math-m1-q09.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b004542-0-pt37-math-m1-q09.svg)
 
 What is the length of side 𝐴𝐶 in right triangle 𝐴𝐵𝐶 below?
 
@@ -817,7 +817,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 37.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B004741-0-pt40-math-m1-q12.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b004741-0-pt40-math-m1-q12.svg)
 
 What is the length of line segment 𝐵𝐶 in the triangle shown?
 
@@ -842,7 +842,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 38.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B004837-0-math-m1-q10-prism.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b004837-0-math-m1-q10-prism.svg)
 
 What is the volume, in cubic units, of the right triangular prism shown?
 
@@ -867,7 +867,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 39.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B004868-0-math-m2-q19-triangle.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b004868-0-math-m2-q19-triangle.svg)
 
 What is the length of side AC in the triangle below?
 
@@ -907,7 +907,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 41.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B005065-0-math-m2-q20-bowtie.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b005065-0-math-m2-q20-bowtie.svg)
 
 In the figure above, segment $AB$ is parallel to segment $DE$, and segment $AE$ is perpendicular to segment $BD$. What is the area of triangle $DCE$?
 
@@ -932,7 +932,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 42.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B005225-0-math-m1-q06-triangle.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b005225-0-math-m1-q06-triangle.svg)
 
 In triangle DAE above, segment BC is parallel to segment DE. What is the length of segment AB?
 
@@ -949,7 +949,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 43.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B005430-0-pt55-math-1-q15.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b005430-0-pt55-math-1-q15.svg)
 
 In the figure above, 𝐵𝐶 = 5, and the length of line segment 𝐴𝐷 is half the length of line segment 𝐶𝐷. What is the length of line segment 𝐷𝐸?
 
@@ -974,7 +974,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 44.
 
-![Figure|260](tests/images/bank-american-study-triangles/fig-B005445-0-pt55-math-2-q08.svg)
+![Figure|260](tests/images/bank-american-study-triangles/fig-b005445-0-pt55-math-2-q08.svg)
 
 The solid lines in the figure above represent the route of a football player, and the dashed line represents the distance from his starting point to the point at which the player was stopped. What is the value of x?
 

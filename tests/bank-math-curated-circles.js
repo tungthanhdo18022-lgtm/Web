@@ -388,10 +388,10 @@ Explanation: Answer key only; the source books do not include an explanation for
 
 $(x − 4)^{2} + (y − 5)^{2} = 36$
 Which of the following circle graphs is best represented by the equation shown above?
-A.![Graph|250](tests/images/bank-math-curated-circles/fig-geo2-mc-c-11-A.svg)
-B.![Graph|250](tests/images/bank-math-curated-circles/fig-geo2-mc-c-11-B.svg)
-C.![Graph|250](tests/images/bank-math-curated-circles/fig-geo2-mc-c-11-C.svg)
-D.![Graph|250](tests/images/bank-math-curated-circles/fig-geo2-mc-c-11-D.svg)
+A.![Graph|250](tests/images/bank-math-curated-circles/fig-geo2-mc-c-11-a.svg)
+B.![Graph|250](tests/images/bank-math-curated-circles/fig-geo2-mc-c-11-b.svg)
+C.![Graph|250](tests/images/bank-math-curated-circles/fig-geo2-mc-c-11-c.svg)
+D.![Graph|250](tests/images/bank-math-curated-circles/fig-geo2-mc-c-11-d.svg)
 Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
@@ -558,10 +558,10 @@ Explanation: Answer key only; the source books do not include an explanation for
 
 $(x − 4)^{2} + (y − 2)^{2} = 49$
 Which of the following circle graphs is best represented by the equation shown above?
-A.![Graph|250](tests/images/bank-math-curated-circles/fig-geo6-mc-nc-6-A.svg)
-B.![Graph|250](tests/images/bank-math-curated-circles/fig-geo6-mc-nc-6-B.svg)
-C.![Graph|250](tests/images/bank-math-curated-circles/fig-geo6-mc-nc-6-C.svg)
-D.![Graph|250](tests/images/bank-math-curated-circles/fig-geo6-mc-nc-6-D.svg)
+A.![Graph|250](tests/images/bank-math-curated-circles/fig-geo6-mc-nc-6-a.svg)
+B.![Graph|250](tests/images/bank-math-curated-circles/fig-geo6-mc-nc-6-b.svg)
+C.![Graph|250](tests/images/bank-math-curated-circles/fig-geo6-mc-nc-6-c.svg)
+D.![Graph|250](tests/images/bank-math-curated-circles/fig-geo6-mc-nc-6-d.svg)
 Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles

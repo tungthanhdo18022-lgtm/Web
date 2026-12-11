@@ -14,7 +14,7 @@ description: Question bank — American Study: 40 Trigonometry questions.
 
 1.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B000017-0-ext100_math1-math-math1-q17-circle.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b000017-0-ext100_math1-math-math1-q17-circle.svg)
 
 Points $B, C,$ and $D$ are on a circle with center $A$. Angle $BAC$ (angle $x$) equals $0.8\pi$ and angle $CAD$ (angle $y$) equals $0.5\pi$, each in radians. What is the measure of the smaller angle $BAD$, in radians? (The picture is not drawn to scale.)
 
@@ -39,7 +39,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 2.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B000032-0-ext100_math2-math-math2-q10-triangle.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b000032-0-ext100_math2-math-math2-q10-triangle.svg)
 
 In a right triangle $ABC$ where angle $B = 90°$, the hypotenuse is 13 inches long, and the side opposite angle A is 12 inches long. What is $\cos(A)$?
 
@@ -64,7 +64,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 3.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B000036-0-ext100_math2-math-math2-q14-triangle.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b000036-0-ext100_math2-math-math2-q14-triangle.svg)
 
 Straight line $CH$ bisects the area of an equilateral triangle $ABC$. What is the value of angle $ACH$ in radians?
 
@@ -181,7 +181,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 8.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B001354-0-ext4_pt2_math_m2_q22.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b001354-0-ext4_pt2_math_m2_q22.svg)
 
 Triangle $DEF$ shown is similar to triangle $PQR$ (not shown), and $DE = 2PQ$. What is the value of $\sin R$?
 
@@ -213,7 +213,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 10.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B002990-0-pt1-math-q03-triangle.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b002990-0-pt1-math-q03-triangle.svg)
 
 In the right triangle above, $\sin \theta = \frac{2}{5}$. If $AC = \sqrt{n}$, what is the value of $n$?
 
@@ -230,7 +230,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 11.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B003200-0-pt17-math-m2-q17.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b003200-0-pt17-math-m2-q17.svg)
 
 Note: Figure not drawn to scale.
 
@@ -257,7 +257,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 12.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B003273-0-pt18-math-m1-q14.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b003273-0-pt18-math-m1-q14.svg)
 
 In the figure above, $CD = 5$ and $AD = 8$. What is the value of the cosine of $∠AEB$?
 
@@ -282,7 +282,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 13.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B003363-0-pt19-math-m1-q06.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b003363-0-pt19-math-m1-q06.svg)
 
 In right triangle 𝐴𝐵𝐶 above, 𝐵𝐶 = 8. If the cosine of 𝑥° is $\frac{\sqrt{3}}{2}$, what is the length of 𝐴𝐵?
 
@@ -352,7 +352,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 17.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B003579-0-pt23-math-q04-angle.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b003579-0-pt23-math-q04-angle.svg)
 
 In the figure below, what is the value of $x$, in radians?
 
@@ -400,7 +400,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 19.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B003955-0-pt3-math-q10-triangle.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b003955-0-pt3-math-q10-triangle.svg)
 
 In $\triangle ABC$ shown, $\sin(x°) = \frac{8}{13}$. What is the value of $\cos(y°)$?
 
@@ -425,7 +425,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 20.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B004054-0-pt31-math-m1-q12.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b004054-0-pt31-math-m1-q12.svg)
 
 Right triangles ABC and DEF are shown. Which of the following statements about these triangles is true?
 
@@ -450,7 +450,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 21.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B004259-0-pt33-math-m1-q20.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b004259-0-pt33-math-m1-q20.svg)
 
 In the figure, AD and CB intersect at point D. AD = 8, and BD = 6. What is the value of tan C?
 
@@ -467,7 +467,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 22.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B004347-0-pt34-math-m1-q10.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b004347-0-pt34-math-m1-q10.svg)
 
 In triangle ABC shown, what is sin B?
 
@@ -507,7 +507,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 24.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B004445-0-pt35-math-m1-q10.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b004445-0-pt35-math-m1-q10.svg)
 
 If triangle $PQR$ (not shown) is similar to triangle $DEF$ shown below and $DE = 2PQ$, what is the value of $\sin R$?
 
@@ -570,7 +570,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 27.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B004764-0-pt40-math-m2-q13.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b004764-0-pt40-math-m2-q13.svg)
 
 In the figure shown, points A and B lie on a circle in the 𝑥𝑦 -plane with radius 1, where O is the center of the circle. The measure, in radians, of angle 𝐴𝑂𝐵 is Θ. If Θ = $\frac{𝑛π}{12}$, what is the value of 𝑛?
 
@@ -625,7 +625,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 30.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B005139-0-math-m1-q18-circle.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b005139-0-math-m1-q18-circle.svg)
 
 Segment AB is a diameter of the circle above, and AB = $\frac{20}{π}$. If the measure of < BAD is $\frac{π}{5}$ radians, what is the length of arc AD?
 
@@ -680,7 +680,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 33.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B005337-0-pt46-math-1-q20.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b005337-0-pt46-math-1-q20.svg)
 
 In the figure above, point 𝑂 is the center of the circle and segment 𝐴𝐶 is tangent to the circle at point 𝐵 such that 𝐵𝐶 = 5 $\sqrt{3}$. If sin(x°) = $\frac{\sqrt{3}}{2}$ and the area of the shaded sector is k π, what is the value of k?
 
@@ -697,7 +697,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 34.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B005348-0-pt46-math-2-q09.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b005348-0-pt46-math-2-q09.svg)
 
 Note: Figure not drawn to scale.
 
@@ -739,7 +739,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 36.
 
-![Figure|260](tests/images/bank-american-study-trigonometry/fig-B005424-0-pt55-math-1-q09.svg)
+![Figure|260](tests/images/bank-american-study-trigonometry/fig-b005424-0-pt55-math-1-q09.svg)
 
 In the right triangle above, the tangent of ∠A is $\frac{4}{3}$. What is the sine of ∠B?
 

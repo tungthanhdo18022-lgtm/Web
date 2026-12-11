@@ -446,7 +446,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 21.
 
-![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-B003194-0-pt17-math-m2-q11.svg)
+![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-b003194-0-pt17-math-m2-q11.svg)
 
 A pump can be set to extract water from a pool at one of three different rates: 1 gallon per minute, 4 gallons per minute, or 8 gallons per minute. The graph below shows the amount of water left in the pool from the time the pump was turned on. How many minutes after being turned on was the pump switched to a rate of 8 gallons per minute?
 
@@ -929,7 +929,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 43.
 
-![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-B003886-0-pt27-math-2-q17.svg)
+![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-b003886-0-pt27-math-2-q17.svg)
 
 The segmented bar graph above shows the distribution of students at a university by school in 2010 and 2011. There were 10,000 students enrolled at the university in 2010. If there were 3,000 more students enrolled at the School of Engineering in 2011 than in 2010, which of the following best approximates the increase in the total number of students enrolled at the university from 2010 to 2011?
 
@@ -1015,7 +1015,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 47.
 
-![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-B004048-0-pt31-math-m1-q04.svg)
+![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-b004048-0-pt31-math-m1-q04.svg)
 
 In the figure shown, AB̅ ∥ CD̅, and AD̅ and BC̅ intersect at point E. If the ratio of AB̅ to CD̅ is 3 to 2 and CE̅ = 6, what is the length of BE̅?
 
@@ -1334,7 +1334,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 61.
 
-![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-B004659-0-pt38-math-m2-q06.svg)
+![Figure|260](tests/images/bank-american-study-percent-ratio-proportion/fig-b004659-0-pt38-math-m2-q06.svg)
 
 What is the ratio of AB to BC?
 

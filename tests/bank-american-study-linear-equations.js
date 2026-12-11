@@ -879,7 +879,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 42.
 
-![Figure|260](tests/images/bank-american-study-linear-equations/fig-B003176-0-pt17-math-m1-q15.svg)
+![Figure|260](tests/images/bank-american-study-linear-equations/fig-b003176-0-pt17-math-m1-q15.svg)
 
 Two lines intersect in the figure above. What is the value of $x$?
 

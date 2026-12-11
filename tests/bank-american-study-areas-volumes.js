@@ -37,7 +37,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 2.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B000042-0-ext100_math2-math-math2-q20-cuboid.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b000042-0-ext100_math2-math-math2-q20-cuboid.svg)
 
 The base of a 32-foot-deep cuboid diving pool is a square with 20 feet of each side. The pool is full of water of which density equals 62.4 pounds per cubic foot. Which of the following is closest to the total mass of the water in pounds?
 
@@ -108,7 +108,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 5.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B000527-0-ext28_33_pt8-math-1-q07.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b000527-0-ext28_33_pt8-math-1-q07.svg)
 
 What is the volume of the rectangular prism shown, in cubic meters?
 
@@ -171,7 +171,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 8.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B000658-0-ext33_pt9partial-math-1-q18.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b000658-0-ext33_pt9partial-math-1-q18.svg)
 
 Two identical spheres, each with a volume of $972\pi$ cubic inches, fit perfectly inside a rectangular prism, as shown. What is the volume of the rectangular prism, in cubic inches?
 
@@ -320,7 +320,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 15.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B003398-0-pt19-math-m2-q19.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b003398-0-pt19-math-m2-q19.svg)
 
 The figure above represents a rectangular painting with a frame that is 2 inches wide. The expression 2𝑥^{2} −(𝑥 − 4)(2𝑥 − 4) represents the area of the frame, in square inches. What does the quantity (𝑥 − 4)(2𝑥 − 4) in the expression represent?
 
@@ -469,7 +469,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 22.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B003865-0-pt27-math-1-q18.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b003865-0-pt27-math-1-q18.svg)
 
 The figure and formula above are used to calculate the volume V of a conical frustum, using the distance h between the circular base with radius a and the circular base with radius b. If the ratio of a to b is 2:3, which of the following expresses h in terms of V and a?
 
@@ -540,7 +540,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 25.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B004061-0-pt31-math-m1-q18.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b004061-0-pt31-math-m1-q18.svg)
 
 Which of the following functions M best represents the area of the figure shown?
 
@@ -565,7 +565,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 26.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B004073-0-pt31-math-m2-q07.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b004073-0-pt31-math-m2-q07.svg)
 
 The right circular cylinder shown has a radius of 3 inches and a height of 6 inches. The volume of the cylinder is xπ cubic inches. What is the value of x?
 
@@ -582,7 +582,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 27.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B004074-0-pt31-math-m2-q09.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b004074-0-pt31-math-m2-q09.svg)
 
 The 6-by-5 rectangle shown is divided into four rectangular regions, A, B, C, and D. The area of region A is what fraction of the area of the 6-by-5 rectangle?
 
@@ -645,7 +645,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 30.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B004276-0-pt33-math-m2-q16.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b004276-0-pt33-math-m2-q16.svg)
 
 In the right rectangular prism shown, what is the length, in feet (ft), of diagonal AG (not shown)?
 
@@ -815,7 +815,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 38.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B004845-0-math-m1-q18-patio.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b004845-0-math-m1-q18-patio.svg)
 
 A patio is to be made using square paving stones that are all the same size. There will be no gaps between the paving stones, and they will not overlap. The line in the xy-plane above represents the relationship between the area y, in square feet, of the patio and the number of paving stones, x, used to make the patio. The top surface of each paving stone is a square with side length k feet. What is the value of k?
 
@@ -909,7 +909,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 42.
 
-![Figure|260](tests/images/bank-american-study-areas-volumes/fig-B005142-0-math-m1-q21-prism.svg)
+![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b005142-0-math-m1-q21-prism.svg)
 
 The metal beam shown above is a right prism with parallel faces in the shape of a cross. Each cross-shaped face of it is composed of five identical squares, each with a side length of 6 inches. If the beam has a depth of 72 inches, what is the volume, in cubic feet, of the beam? (1 foot = 12 inches)
 

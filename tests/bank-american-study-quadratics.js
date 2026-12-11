@@ -14,7 +14,7 @@ description: Question bank — American Study: 153 Quadratics questions.
 
 1.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B000007-0-ext100_math1-math-math1-q07-parabola.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b000007-0-ext100_math1-math-math1-q07-parabola.svg)
 
 The figure above shows the graph of the quadratic function $y = f(x)$ on the $xy$-plane. How many different real root(s) does the quadratic equation $f(x) = 0$ have?
 
@@ -87,7 +87,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 4.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B000187-0-ext16_pt5_math_m1_q08.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b000187-0-ext16_pt5_math_m1_q08.svg)
 
 The graph of the function $f(x)$ is shown. What value(s) of $x$ satisfy $f(x) = 0$?
 
@@ -231,7 +231,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 10.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B000533-0-ext28_33_pt8-math-1-q13.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b000533-0-ext28_33_pt8-math-1-q13.svg)
 
 The graph of $y = h(x)$ is shown in the $xy$-plane. Which of the following could be the equation of $h(x)$?
 
@@ -328,7 +328,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 14.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B000544-0-ext28_33_pt8-math-2-q02.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b000544-0-ext28_33_pt8-math-2-q02.svg)
 
 Two equations are graphed on the $xy$-coordinate plane as shown in the graph. Which coordinate point is the solution to the system of equations?
 
@@ -790,13 +790,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 $f(x) = x^2 − 1$
 $g(x) = −x^2 + 3$. The function $f$ and $g$ are defined above. Which of the following graphs in the $xy$-plane is the graph of $y = g(x) − f(x)$?
 
-A. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003272-0-pt18-math-m1-q13-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b003272-0-pt18-math-m1-q13-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003272-1-pt18-math-m1-q13-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b003272-1-pt18-math-m1-q13-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003272-2-pt18-math-m1-q13-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b003272-2-pt18-math-m1-q13-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003272-3-pt18-math-m1-q13-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b003272-3-pt18-math-m1-q13-choice-d.svg)
 
 Answer: D
 
@@ -951,7 +951,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 41.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B003462-0-pt20-math-m1-q07.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b003462-0-pt20-math-m1-q07.svg)
 
 A system of one linear and one quadratic equation is graphed in the xy-plane above. How many solutions does the system of equations have?
 
@@ -1094,7 +1094,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 47.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B003566-0-pt23-math-q13-parabola.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b003566-0-pt23-math-q13-parabola.svg)
 
 The graph of the quadratic function $g$ is shown in the $xy$-plane below. Which of the following could define $g$?
 
@@ -1285,7 +1285,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 56.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B003754-0-pt26-math-m1-q05.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b003754-0-pt26-math-m1-q05.svg)
 
 The graph above shows the quadratic function f. The stopping distance f(x), in meters (m), is the distance required to stop a vehicle based on the speed x, in kilometers per hour (km/hr), of the vehicle. Which of the following is the best interpretation of the equation f(91) = 110 in the context of the problem?
 
@@ -1325,17 +1325,17 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 58.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B003758-0-pt26-math-m1-q09-stem.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b003758-0-pt26-math-m1-q09-stem.svg)
 
 The graph of y = f(x) is shown in the xy-plane. Which of the following graphs could be the graph of y = f(x) + 2 in the xy-plane?
 
-A. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003758-1-pt26-math-m1-q09-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b003758-1-pt26-math-m1-q09-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003758-2-pt26-math-m1-q09-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b003758-2-pt26-math-m1-q09-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003758-3-pt26-math-m1-q09-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b003758-3-pt26-math-m1-q09-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B003758-4-pt26-math-m1-q09-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b003758-4-pt26-math-m1-q09-choice-d.svg)
 
 Answer: D
 
@@ -1350,7 +1350,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 59.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B003760-0-pt26-math-m1-q11.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b003760-0-pt26-math-m1-q11.svg)
 
 Which of the following is an equation of the quadratic function graphed in the xy-plane above?
 
@@ -1570,7 +1570,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 69.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B003948-0-pt3-math-q03-parabola.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b003948-0-pt3-math-q03-parabola.svg)
 
 The graph of the quadratic function $f$ is shown in the $xy$-plane. Which of the following are the coordinates of the $y$-intercept of $f$?
 
@@ -1650,7 +1650,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 73.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B003980-0-pt3-math-q13-parabola.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b003980-0-pt3-math-q13-parabola.svg)
 
 The graph of the function $f$ defined by $f(x) = (x + 2)^{2} − 1$ is shown in the $xy$-plane above. Line $l$ intersects the graph of $f$ at points $A$ and $B$, as shown. If point $A$ is the vertex of the graph of $f$, which of the following points does NOT lie on line $l$?
 
@@ -1852,7 +1852,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 82.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B004172-0-pt32-math-m2-q09.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b004172-0-pt32-math-m2-q09.svg)
 
 The xy-plane shows a point of intersection between a line and a parabola. The point of intersection has coordinates (p, q). If the vertex of the parabola is at (3, 14), what is the value of p?
 
@@ -1909,13 +1909,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 Which of the following could be the graph of the equation y = (x + 1)(x + 5)?
 
-A. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B004355-0-pt34-math-m1-q18-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b004355-0-pt34-math-m1-q18-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B004355-1-pt34-math-m1-q18-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b004355-1-pt34-math-m1-q18-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B004355-2-pt34-math-m1-q18-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b004355-2-pt34-math-m1-q18-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-quadratics/fig-B004355-3-pt34-math-m1-q18-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-quadratics/fig-b004355-3-pt34-math-m1-q18-choice-d.svg)
 
 Answer: B
 
@@ -2198,7 +2198,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 98.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B004671-0-pt38-math-m2-q18.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b004671-0-pt38-math-m2-q18.svg)
 
 An equation for the graph shown is y = (x − 1)(x + b), where b is a constant. What is the value of b?
 
@@ -2330,13 +2330,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 104.
 
-![Graph|260](tests/images/bank-american-study-quadratics/fig-B004829-0-math-m1-q02-graph-a.svg)
+![Graph|260](tests/images/bank-american-study-quadratics/fig-b004829-0-math-m1-q02-graph-a.svg)
 
-![Graph|260](tests/images/bank-american-study-quadratics/fig-B004829-1-math-m1-q02-graph-b.svg)
+![Graph|260](tests/images/bank-american-study-quadratics/fig-b004829-1-math-m1-q02-graph-b.svg)
 
-![Graph|260](tests/images/bank-american-study-quadratics/fig-B004829-2-math-m1-q02-graph-c.svg)
+![Graph|260](tests/images/bank-american-study-quadratics/fig-b004829-2-math-m1-q02-graph-c.svg)
 
-![Graph|260](tests/images/bank-american-study-quadratics/fig-B004829-3-math-m1-q02-graph-d.svg)
+![Graph|260](tests/images/bank-american-study-quadratics/fig-b004829-3-math-m1-q02-graph-d.svg)
 
 | x | −1 | 0 | 1 |
 | --- | --- | --- | --- |
@@ -2411,7 +2411,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 107.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B004935-0-math-m1-q10-field.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b004935-0-math-m1-q10-field.svg)
 
 Some football field surfaces in the United States are higher in the center than at the sides, as represented in the figure above, so that water drains from the field. The height difference, f(x), in feet, between the left side and a point x feet from the left side is represented by the function f(x) = −0.00026(x − 80)^{2} + 1.666. In the xy-plane, which of the following is the best interpretation of f(40) = 1.25 in this context?
 
@@ -2607,7 +2607,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 116.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B005137-0-math-m1-q16-parabola.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b005137-0-math-m1-q16-parabola.svg)
 
 The figure above shows the graph of quadratic function y = g(x) in the xy-plane. If this graph were shifted up one unit, it would coincide with the function y = h(x) (not shown). Which of the following is the equation that defines h(x)?
 
@@ -3035,7 +3035,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 136.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B005453-0-pt55-math-2-q16.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b005453-0-pt55-math-2-q16.svg)
 
 The graph shown intercepts the x -axis at (x, 0). What is the value of x?
 
@@ -3138,7 +3138,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 141.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B005544-0-pt61-math-2-q09.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b005544-0-pt61-math-2-q09.svg)
 
 If the x-intercept of the graph shown is (a, 0), what is the value of a?
 
@@ -3216,7 +3216,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 145.
 
-![Figure|260](tests/images/bank-american-study-quadratics/fig-B005710-0-test4-math-m1-q01-parabola.svg)
+![Figure|260](tests/images/bank-american-study-quadratics/fig-b005710-0-test4-math-m1-q01-parabola.svg)
 
 Which of the following represents the equation of the graph below?
 

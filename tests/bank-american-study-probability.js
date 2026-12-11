@@ -60,7 +60,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 3.
 
-![Figure|260](tests/images/bank-american-study-probability/fig-B000022-0-ext100_math1-math-math1-q22-cards.svg)
+![Figure|260](tests/images/bank-american-study-probability/fig-b000022-0-ext100_math1-math-math1-q22-cards.svg)
 
 | Suit | Numerals | Faces |
 | --- | --- | --- |
@@ -407,7 +407,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 16.
 
-![Figure|260](tests/images/bank-american-study-probability/fig-B003974-0-pt3-math-q07-grid.svg)
+![Figure|260](tests/images/bank-american-study-probability/fig-b003974-0-pt3-math-q07-grid.svg)
 
 A square is divided into 100 small squares, as shown. If one of the 100 small squares is selected at random, what is the probability that it is shaded? (Express your answer as a decimal or fraction, not as percent.)
 

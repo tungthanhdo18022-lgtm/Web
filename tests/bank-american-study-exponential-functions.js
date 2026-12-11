@@ -87,7 +87,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 4.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B000201-0-ext16_pt5_math_m1_q22.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b000201-0-ext16_pt5_math_m1_q22.svg)
 
 A researcher models the population of lizards on an island using the equation $p(t) = 80(1 + a)^{t}$, where $t$ is the number of years after the initial observation and $0 < a < 1$. The partial graph of $p(t)$ is shown. What is the best interpretation of $a$ in this context?
 
@@ -308,7 +308,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 14.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B001340-0-ext4_pt2_math_m2_q08.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b001340-0-ext4_pt2_math_m2_q08.svg)
 
 Which could be the equation of the graph shown above in the $xy$-plane?
 
@@ -711,7 +711,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 31.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B003762-0-pt26-math-m1-q13.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b003762-0-pt26-math-m1-q13.svg)
 
 The exponential function g is graphed in the xy-plane shown, where y = g(x). If g(m) = 0, where m is a constant, what is the value of m?
 
@@ -776,7 +776,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 34.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B003957-0-pt3-math-q12-decay.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b003957-0-pt3-math-q12-decay.svg)
 
 The graph of the function $f(x) = 200\left(\frac{1}{2}\right)^{\frac{x}{k}}$ shown in the $xy$-plane models the amount $f(x)$ of a 200-gram sample of a certain isotope of uranium that would remain $x$ billion years after the sample is obtained. In the function, $k$ is a positive constant. What is the value of $k$?
 
@@ -816,7 +816,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 36.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B003977-0-pt3-math-q10-exp.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b003977-0-pt3-math-q10-exp.svg)
 
 In the $xy$-plane, the graph of an exponential equation is shown. The graph of a linear equation (not shown) intersects the graph of the exponential equation at $(2, 3)$ and $(7, 6)$. The point $(c, r)$ is on the exponential graph, and the point $(c, t)$ is on the linear graph, where $r < t$. Which of the following could be the value of $c$?
 
@@ -934,7 +934,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 41.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B004242-0-pt33-math-m1-q02.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004242-0-pt33-math-m1-q02.svg)
 
 The graph of y = f(x) is shown. What is the value of f(0)?
 
@@ -989,7 +989,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 43.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B004252-0-pt33-math-m1-q13.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004252-0-pt33-math-m1-q13.svg)
 
 What is an equation of the graph shown?
 
@@ -1121,7 +1121,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 49.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B004444-0-pt35-math-m1-q09.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004444-0-pt35-math-m1-q09.svg)
 
 Which of the following equation best represents the graph below?
 
@@ -1169,7 +1169,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 51.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B004545-0-pt37-math-m1-q12.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004545-0-pt37-math-m1-q12.svg)
 
 What is an equation of the graph shown?
 
@@ -1232,7 +1232,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 54.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B004644-0-pt38-math-m1-q13.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004644-0-pt38-math-m1-q13.svg)
 
 The graph of 𝑦 = 2^{𝑥} − 𝑎 is shown, where 𝑎 is a constant. What is the value of 𝑎?
 
@@ -1343,13 +1343,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The function 𝑓 is defined by 𝑓 (𝑥) =− 3^{𝑥}. Which of the following is the graph of 𝑦 = 𝑓 (𝑥) in the 𝑥𝑦 -plane?
 
-A. ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B004736-0-pt40-math-m1-q07-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004736-0-pt40-math-m1-q07-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B004736-1-pt40-math-m1-q07-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004736-1-pt40-math-m1-q07-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B004736-2-pt40-math-m1-q07-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004736-2-pt40-math-m1-q07-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B004736-3-pt40-math-m1-q07-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004736-3-pt40-math-m1-q07-choice-d.svg)
 
 Answer: C
 
@@ -1364,7 +1364,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 60.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B004744-0-pt40-math-m1-q15.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004744-0-pt40-math-m1-q15.svg)
 
 The graph of the exponential equation 𝑦 = (1.495) ^{𝑥} + 𝑘 is shown in the 𝑥𝑦 -plane, where 𝑘 is a constant. What is the value of 𝑘?
 
@@ -1396,7 +1396,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 62.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B004769-0-pt40-math-m2-q18.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004769-0-pt40-math-m2-q18.svg)
 
 An equation of the graph shown is 𝑝 = 18.5 ($\frac{1}{2}$)^{$\frac{ℎ}{𝑐}$}, where 𝑐 is a constant. Which of the following is closest to the value of 𝑐?
 
@@ -1421,13 +1421,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 63.
 
-![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B004828-0-math-m1-q01-graph-a.svg)
+![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004828-0-math-m1-q01-graph-a.svg)
 
-![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B004828-1-math-m1-q01-graph-b.svg)
+![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004828-1-math-m1-q01-graph-b.svg)
 
-![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B004828-2-math-m1-q01-graph-c.svg)
+![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004828-2-math-m1-q01-graph-c.svg)
 
-![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B004828-3-math-m1-q01-graph-d.svg)
+![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004828-3-math-m1-q01-graph-d.svg)
 
 What is the graph of the equation of y = 3^{x}?
 
@@ -1452,7 +1452,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 64.
 
-![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B004834-0-math-m1-q07-f-graph.svg)
+![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004834-0-math-m1-q07-f-graph.svg)
 
 The graph of the function f is shown. What is the value of x for f(x) = 0?
 
@@ -1523,7 +1523,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 67.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B004937-0-math-m1-q12-decay.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004937-0-math-m1-q12-decay.svg)
 
 What is an equation of the graph shown?
 
@@ -1718,7 +1718,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 76.
 
-![Graph|260](tests/images/bank-american-study-exponential-functions/fig-B005620-0-test1-math-m1-q09-graph.svg)
+![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b005620-0-test1-math-m1-q09-graph.svg)
 
 Which of the following equation best represents the graph below?
 
@@ -1758,7 +1758,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 78.
 
-![Figure|260](tests/images/bank-american-study-exponential-functions/fig-B005726-0-test4-math-m1-q17-exp.svg)
+![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b005726-0-test4-math-m1-q17-exp.svg)
 
 Which of the following expressions is represented by the graph below?
 

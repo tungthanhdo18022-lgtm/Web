@@ -14,7 +14,7 @@ description: Question bank — American Study: 152 Linear Functions questions.
 
 1.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B000027-0-ext100_math2-math-math2-q05-line.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b000027-0-ext100_math2-math-math2-q05-line.svg)
 
 What is the $y$-intercept of the graph shown?
 
@@ -246,7 +246,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 11.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B000542-0-ext28_33_pt8-math-1-q22.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b000542-0-ext28_33_pt8-math-1-q22.svg)
 
 The graph shows the height of a tree after a certain number of years. Let $h(t)$ represent the height of the tree after $t$ years. Assuming the function is always linear, for which value of $t$ will $h(t)$ equal 260?
 
@@ -341,7 +341,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 15.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B000584-0-ext28_pt7frag-math-2-q20.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b000584-0-ext28_pt7frag-math-2-q20.svg)
 
 Which of the following equations best represents the graph shown?
 
@@ -419,7 +419,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 18.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B001336-0-ext4_pt2_math_m2_q04.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b001336-0-ext4_pt2_math_m2_q04.svg)
 
 Which equation could represent line $l$ (not shown), which is perpendicular to the line $m$?
 
@@ -490,7 +490,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 21.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B002900-0-extnonum_pt1-math-math2-q11-pizza.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b002900-0-extnonum_pt1-math-math2-q11-pizza.svg)
 
 The graph shown displays the cost, $C$, of a pizza as determined by the number of toppings, $t$. What does the $C$-intercept represent in the graph?
 
@@ -515,7 +515,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 22.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B002989-0-pt1-math-q02-lineab.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b002989-0-pt1-math-q02-lineab.svg)
 
 Which of the following is an equation of line $AB$ in the xy-plane shown?
 
@@ -540,7 +540,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 23.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B002995-0-pt1-math-q08-ghr.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b002995-0-pt1-math-q08-ghr.svg)
 
 Line segment $GH$ and point $R$ are shown in the xy-plane. If line $l$ (not shown) contains point $R$ and is perpendicular to line segment $GH$, which of the following is an equation of line $l$?
 
@@ -565,7 +565,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 24.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003067-0-pt16-math-q04-line.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003067-0-pt16-math-q04-line.svg)
 
 The graph of a line is shown in the $xy$-plane above.
 
@@ -745,7 +745,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 32.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003195-0-pt17-math-m2-q12.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003195-0-pt17-math-m2-q12.svg)
 
 The price of an investment over a period of 5 years is shown in the graph below. During which of the following time periods did the price of the investment have the largest increase?
 
@@ -862,7 +862,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 37.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003264-0-pt18-math-m1-q05.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003264-0-pt18-math-m1-q05.svg)
 
 Which of the following is the equation of a line that is perpendicular to the line graphed in the $xy$-plane above?
 
@@ -961,7 +961,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 41.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003295-0-pt18-math-m2-q14.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003295-0-pt18-math-m2-q14.svg)
 
 Which of the following is an equation of the line graphed in the $xy$-plane above?
 
@@ -986,7 +986,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 42.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003361-0-pt19-math-m1-q04.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003361-0-pt19-math-m1-q04.svg)
 
 Line 𝑙 is shown in the 𝑥𝑦 − 𝑝𝑙𝑎𝑛𝑒 above. Line 𝑚 (not shown) is parallel to line 𝑙 and passes through the point (0, 3). Which of the following is an equation of line 𝑚?
 
@@ -1036,13 +1036,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The Conowingo Reservoir had an original storage capacity of 300,000 acre-feet at the end of 1928, the year in which it was built. Starting in 1929, sediment carried downstream by the Susquehanna River collected in the reservoir and began reducing the reservoir’s storage capacity at the approximate rate of 1,700 acre-feet per year. Which of the following could be a graph of the reservoir’s capacity 𝑐, in acre-feet, as a function of time 𝑡, in years, after 1928
 
-A. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003389-0-pt19-math-m2-q10-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003389-0-pt19-math-m2-q10-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003389-1-pt19-math-m2-q10-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003389-1-pt19-math-m2-q10-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003389-2-pt19-math-m2-q10-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003389-2-pt19-math-m2-q10-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003389-3-pt19-math-m2-q10-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003389-3-pt19-math-m2-q10-choice-d.svg)
 
 Answer: A
 
@@ -1080,7 +1080,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 46.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003395-0-pt19-math-m2-q16.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003395-0-pt19-math-m2-q16.svg)
 
 The graph above shows the price that a chemical company charges for an order of fragrance oil, depending on the weight of the order. Based on the graph, which of the following statements must be true?
 
@@ -1128,7 +1128,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 48.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003464-0-pt20-math-m1-q10.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003464-0-pt20-math-m1-q10.svg)
 
 The graph above models the number of gallons, 𝑔, of gasoline remaining in the gas tank of a golf cart after traveling ℎ hours. Which of the following is an equation of this graph?
 
@@ -1168,7 +1168,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 50.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003470-0-pt20-math-m1-q15.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003470-0-pt20-math-m1-q15.svg)
 
 In the 𝑥𝑦 -plane above, line 𝑡 passes through the origin and has a slope of $\frac{1}{2}$. What is the value of 𝑥?
 
@@ -1217,13 +1217,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 Each row of the table above gives a pair of values for the variables 𝑥 and 𝑦. There is a linear relationship between 𝑥 and 𝑦. Which of the following graphs could represent the relationship?
 
-A. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003488-0-pt20-math-m2-q11-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003488-0-pt20-math-m2-q11-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003488-1-pt20-math-m2-q11-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003488-1-pt20-math-m2-q11-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003488-2-pt20-math-m2-q11-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003488-2-pt20-math-m2-q11-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003488-3-pt20-math-m2-q11-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003488-3-pt20-math-m2-q11-choice-d.svg)
 
 Answer: B
 
@@ -1296,7 +1296,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 55.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003495-0-pt20-math-m2-q18.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003495-0-pt20-math-m2-q18.svg)
 
 Lewis and Clark’s expedition to the Pacific Ocean from Missouri began in May of 1804. The graph above shows their distance traveled, in miles, for 18 months. Assuming a constant rate of travel between each consecutive pair of the five specific points shown, consisting of their starting point and four other points, which of the following statements is NOT consistent with the graph?
 
@@ -1321,7 +1321,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 56.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003559-0-pt23-math-q06-line.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003559-0-pt23-math-q06-line.svg)
 
 The equation of the graph in the $xy$-plane above is written in the form $y = mx + b$. What is the value of $m$?
 
@@ -1435,7 +1435,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 61.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003665-0-pt25-math-m1-q14.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003665-0-pt25-math-m1-q14.svg)
 
 Which of the following could be an equation for the graph shown in the xy-plane above?
 
@@ -1462,13 +1462,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 ax + by = b In the equation above, a and b are constant and 0 < a < b. Which of the following could represent the graph of the equation in the xy-plane?
 
-A. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003669-0-pt25-math-m1-q18-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003669-0-pt25-math-m1-q18-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003669-1-pt25-math-m1-q18-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003669-1-pt25-math-m1-q18-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003669-2-pt25-math-m1-q18-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003669-2-pt25-math-m1-q18-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B003669-3-pt25-math-m1-q18-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b003669-3-pt25-math-m1-q18-choice-d.svg)
 
 Answer: C
 
@@ -1710,7 +1710,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 74.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003960-0-pt3-math-q15-humidity.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003960-0-pt3-math-q15-humidity.svg)
 
 The given line graph shows the relative humidity recorded at different times of the day at the weather station. According to the graph, at what time did the maximum recorded relative humidity occur?
 
@@ -1735,7 +1735,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 75.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B003972-0-pt3-math-q05-line.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b003972-0-pt3-math-q05-line.svg)
 
 The graph of the equation $3x − 9y + C = 0$, where $C$ is a constant, is shown in the $xy$-plane. What is the value of $C$?
 
@@ -1998,7 +1998,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 87.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004240-0-pt33-math-m1-q01.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004240-0-pt33-math-m1-q01.svg)
 
 The line shown is the graph of an equation in the form y = mx + b, where m and b are constants. Which of the following statements about m and b is true?
 
@@ -2046,7 +2046,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 89.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004251-0-pt33-math-m1-q11.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004251-0-pt33-math-m1-q11.svg)
 
 An office is buying fine-tip pens for \$1.00 each and bold-tip pens for \$2.00 each, including sales tax. The graph models the possible combinations of pens the office can buy. What is the total amount of money the office is spending on pens?
 
@@ -2094,7 +2094,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 91.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004269-0-pt33-math-m2-q06.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004269-0-pt33-math-m2-q06.svg)
 
 The graph shows the relationship between a hiker's elevation, in feet, at various points along a trail and the time, in minutes, since the hiker began the trail. What was the total time, in minutes, that the hiker's elevation was decreasing?
 
@@ -2119,7 +2119,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 92.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004338-0-pt34-math-m1-q01.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004338-0-pt34-math-m1-q01.svg)
 
 A farmer collected pods from two species of bean plant, Species A and Species B. Within each species, the number of seeds in each pod is the same. However, the pods from Species A contain a different number of seeds than the pods of Species B. The farmer collected a total of 90 seeds. The possible numbers of pods needed from each species to obtain 90 seeds are shown in the graph, where x is the number of Species A pods and y is the number of Species B pods. Which of the following is the best interpretation using the y-intercept?
 
@@ -2144,7 +2144,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 93.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004344-0-pt34-math-m1-q07.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004344-0-pt34-math-m1-q07.svg)
 
 In the xy-plane above, $\overline{BC}$ is perpendicular to line l (not shown). If line l contains the origin, which of the following is an equation of line l?
 
@@ -2184,7 +2184,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 95.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004466-0-pt35-math-m2-q09.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004466-0-pt35-math-m2-q09.svg)
 
 Which of the following equations best represents the equation of the following graph?
 
@@ -2247,7 +2247,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 98.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004544-0-pt37-math-m1-q11.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004544-0-pt37-math-m1-q11.svg)
 
 The line shown models the number of cubic yards of soil, 𝑥, and mulch, 𝑦, a landscaper can purchase for \$150. What is the price per cubic yard of soil?
 
@@ -2310,7 +2310,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 101.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004574-0-pt37-math-m2-q19.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004574-0-pt37-math-m2-q19.svg)
 
 Line 𝑘 and point 𝑃 are shown in the 𝑥𝑦 -plane, Line 𝑙 (not shown) is perpendicular to line 𝑘 and passes through point 𝑃. Which of the following is an equation of line 𝑙?
 
@@ -2350,7 +2350,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 103.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004639-0-pt38-math-m1-q08.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004639-0-pt38-math-m1-q08.svg)
 
 For part of a trip, a car traveled directly away from its starting point at a constant speed. The graph shows the car's distance from its starting point, in miles, for times from 2.0 hours to 2.5 hours after the start of the trip. What was the speed of the car, in miles per hour, during this part of the trip?
 
@@ -2453,13 +2453,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 The equation 2.49𝑝 + 3.99𝑟 = 84.75 can be used to represent the relationship between 𝑝 pounds of peanuts and 𝑟 pounds of raisins that can be purchased for a total of \$84.75. Which of the following graphs best represents the relationship between the number of pounds of peanuts and the number of pounds of raisins in this context?
 
-A. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B004742-0-pt40-math-m1-q13-choice-a.svg)
+A. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b004742-0-pt40-math-m1-q13-choice-a.svg)
 
-B. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B004742-1-pt40-math-m1-q13-choice-b.svg)
+B. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b004742-1-pt40-math-m1-q13-choice-b.svg)
 
-C. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B004742-2-pt40-math-m1-q13-choice-c.svg)
+C. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b004742-2-pt40-math-m1-q13-choice-c.svg)
 
-D. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-B004742-3-pt40-math-m1-q13-choice-d.svg)
+D. ![Graph|260](tests/images/bank-american-study-linear-functions/fig-b004742-3-pt40-math-m1-q13-choice-d.svg)
 
 Answer: C
 
@@ -2489,7 +2489,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 110.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004840-0-math-m1-q13-line-l.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004840-0-math-m1-q13-line-l.svg)
 
 Line l is shown in the xy-plane above. Which of the following is an equation of line l?
 
@@ -2537,13 +2537,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 112.
 
-![Graph|260](tests/images/bank-american-study-linear-functions/fig-B004926-0-math-m1-q01-graph-a.svg)
+![Graph|260](tests/images/bank-american-study-linear-functions/fig-b004926-0-math-m1-q01-graph-a.svg)
 
-![Graph|260](tests/images/bank-american-study-linear-functions/fig-B004926-1-math-m1-q01-graph-b.svg)
+![Graph|260](tests/images/bank-american-study-linear-functions/fig-b004926-1-math-m1-q01-graph-b.svg)
 
-![Graph|260](tests/images/bank-american-study-linear-functions/fig-B004926-2-math-m1-q01-graph-c.svg)
+![Graph|260](tests/images/bank-american-study-linear-functions/fig-b004926-2-math-m1-q01-graph-c.svg)
 
-![Graph|260](tests/images/bank-american-study-linear-functions/fig-B004926-3-math-m1-q01-graph-d.svg)
+![Graph|260](tests/images/bank-american-study-linear-functions/fig-b004926-3-math-m1-q01-graph-d.svg)
 
 What is the graph of y = $\frac{3}{2}$x − 4?
 
@@ -2653,7 +2653,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 117.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B004966-0-math-m2-q19-elephant.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b004966-0-math-m2-q19-elephant.svg)
 
 The graph shows the mass, in kilograms, of an African elephant from birth to age 20 years. What was the average rate of change in mass, in kilograms per year, of the elephant from age 6 years to age 10 years?
 
@@ -2739,7 +2739,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 121.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B005053-0-math-m2-q08-line.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b005053-0-math-m2-q08-line.svg)
 
 Which of the following equations best describes the graph above?
 
@@ -2802,7 +2802,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 124.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B005144-0-math-m2-q01-line.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b005144-0-math-m2-q01-line.svg)
 
 Which of the following is an equation representing the line shown in the figure above?
 
@@ -2850,7 +2850,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 126.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B005230-0-math-m1-q11-lines.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b005230-0-math-m1-q11-lines.svg)
 
 In the xy-plane above, if line l is perpendicular to line m, what is the value of a?
 
@@ -3059,7 +3059,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 135.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B005357-0-pt46-math-2-q18.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b005357-0-pt46-math-2-q18.svg)
 
 Which equation could represent the graph shown in the xy -plane?
 
@@ -3130,7 +3130,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 138.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B005436-0-pt55-math-1-q21.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b005436-0-pt55-math-1-q21.svg)
 
 The point with coordinates (3, n) lies on the line shown. What is the value of n?
 
@@ -3178,7 +3178,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 140.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B005457-0-pt55-math-2-q20.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b005457-0-pt55-math-2-q20.svg)
 
 A line is shown in the xy -plane above. A second line (not shown) is parallel to the line shown and passes through the points (1,1) and (3, c), where c is a constant. What is the value of c?
 
@@ -3371,7 +3371,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 149.
 
-![Figure|260](tests/images/bank-american-study-linear-functions/fig-B005555-0-pt61-math-2-q20.svg)
+![Figure|260](tests/images/bank-american-study-linear-functions/fig-b005555-0-pt61-math-2-q20.svg)
 
 The graph of a line in the xy - plane is shown. The point (2, y) is on the line. What is the value of y?
 
@@ -3396,13 +3396,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 150.
 
-![Graph|260](tests/images/bank-american-study-linear-functions/fig-B005737-0-test4-math-m2-q06-graph-a.svg)
+![Graph|260](tests/images/bank-american-study-linear-functions/fig-b005737-0-test4-math-m2-q06-graph-a.svg)
 
-![Graph|260](tests/images/bank-american-study-linear-functions/fig-B005737-1-test4-math-m2-q06-graph-b.svg)
+![Graph|260](tests/images/bank-american-study-linear-functions/fig-b005737-1-test4-math-m2-q06-graph-b.svg)
 
-![Graph|260](tests/images/bank-american-study-linear-functions/fig-B005737-2-test4-math-m2-q06-graph-c.svg)
+![Graph|260](tests/images/bank-american-study-linear-functions/fig-b005737-2-test4-math-m2-q06-graph-c.svg)
 
-![Graph|260](tests/images/bank-american-study-linear-functions/fig-B005737-3-test4-math-m2-q06-graph-d.svg)
+![Graph|260](tests/images/bank-american-study-linear-functions/fig-b005737-3-test4-math-m2-q06-graph-d.svg)
 
 Which of the following graphs represents the equation $12x + 4y = 8$?
 

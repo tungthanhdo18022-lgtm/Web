@@ -398,7 +398,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 18.
 
-![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-B002968-0-pt1-math-q03-system.svg)
+![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-b002968-0-pt1-math-q03-system.svg)
 
 The equations in a system are graphed in the xy-plane shown. Which of the following ordered pairs $(x, y)$ is the solution to this system?
 
@@ -459,7 +459,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 21.
 
-![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-B003068-0-pt16-math-q05-system.svg)
+![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-b003068-0-pt16-math-q05-system.svg)
 
 The graphs of two equations in a system of equations are shown in the $xy$-plane above.
 
@@ -569,7 +569,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 26.
 
-![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-B003180-0-pt17-math-m1-q19.svg)
+![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-b003180-0-pt17-math-m1-q19.svg)
 
 In the $xy$-plane, what is the solution $(x, y)$ to the system of equations graphed above?
 
@@ -610,7 +610,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 28.
 
-![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-B003358-0-pt19-math-m1-q01.svg)
+![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-b003358-0-pt19-math-m1-q01.svg)
 
 The lines in the 𝑥𝑦 − 𝑝𝑙𝑎𝑛𝑒 above are the graphs of two linear equations. What is the solution (𝑥, 𝑦) to the system formed by the equations?
 
@@ -739,7 +739,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 34.
 
-![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-B003679-0-pt25-math-m2-q06.svg)
+![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-b003679-0-pt25-math-m2-q06.svg)
 
 Line l and k in the xy-plane above are the graphs of the equations in a system. How many solutions does the system of equations have?
 
@@ -921,7 +921,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 42.
 
-![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-B004072-0-pt31-math-m2-q08.svg)
+![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-b004072-0-pt31-math-m2-q08.svg)
 
 The equation in a system are graphed in the xy-plane shown. Which of the following points (x, y) is the solution to this system?
 
@@ -1343,13 +1343,13 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 61.
 
-![Graph|260](tests/images/bank-american-study-linear-system-of-equations/fig-B004855-0-math-m2-q06-graph-a.svg)
+![Graph|260](tests/images/bank-american-study-linear-system-of-equations/fig-b004855-0-math-m2-q06-graph-a.svg)
 
-![Graph|260](tests/images/bank-american-study-linear-system-of-equations/fig-B004855-1-math-m2-q06-graph-b.svg)
+![Graph|260](tests/images/bank-american-study-linear-system-of-equations/fig-b004855-1-math-m2-q06-graph-b.svg)
 
-![Graph|260](tests/images/bank-american-study-linear-system-of-equations/fig-B004855-2-math-m2-q06-graph-c.svg)
+![Graph|260](tests/images/bank-american-study-linear-system-of-equations/fig-b004855-2-math-m2-q06-graph-c.svg)
 
-![Graph|260](tests/images/bank-american-study-linear-system-of-equations/fig-B004855-3-math-m2-q06-graph-d.svg)
+![Graph|260](tests/images/bank-american-study-linear-system-of-equations/fig-b004855-3-math-m2-q06-graph-d.svg)
 
 y = −$\frac{1}{2}$x − 3
 y = −5x − 7
@@ -1428,7 +1428,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 64.
 
-![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-B004952-0-math-m2-q05-dolphins.svg)
+![Figure|260](tests/images/bank-american-study-linear-system-of-equations/fig-b004952-0-math-m2-q05-dolphins.svg)
 
 A marine biologist tracked the distance of two bottlenose dolphins from an ocean beacon. The graph shows the distance of each dolphin from the beacon after the marine biologist began tracking them. After how many seconds were the dolphins the same distance from the beacon?
 

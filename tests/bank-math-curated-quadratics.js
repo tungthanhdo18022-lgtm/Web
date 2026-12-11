@@ -894,7 +894,7 @@ Explanation: Answer key only; the source books do not include an explanation for
 59.
 
 Which of the following does NOT represent the same system of equations as the other three choices?
-A.![Graph|250](tests/images/bank-math-curated-quadratics/fig-adv5-mc-c-1-A.svg)
+A.![Graph|250](tests/images/bank-math-curated-quadratics/fig-adv5-mc-c-1-a.svg)
 B. A system of equations with a unique solution at $(4, 1)$
 C. Function I:
 | $x$ | $−1$ | 0 | 1 |

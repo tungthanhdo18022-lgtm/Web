@@ -14,7 +14,7 @@ description: Question bank — American Study: 59 Circles questions.
 
 1.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B000014-0-ext100_math1-math-math1-q14-circle.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b000014-0-ext100_math1-math-math1-q14-circle.svg)
 
 What is the area of a circle whose center is $A(2, 2)$ and is tangent to both $x$-axis and $y$-axis?
 
@@ -169,7 +169,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 8.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B001318-0-ext4_pt2_math_m1_q08.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b001318-0-ext4_pt2_math_m1_q08.svg)
 
 The circle shown has center $O$. If the measure of angle $DRE$ is $35°$, what is the measure of angle $EOD$?
 
@@ -265,7 +265,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 12.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B002994-0-pt1-math-q07-circle.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b002994-0-pt1-math-q07-circle.svg)
 
 The circle above has center $O$, and $\overline{AC}$ is the diameter of the circle. If the radius of the circle is $\frac{4}{3}$ and the length of arc $\widehat{BC}$ is $\frac{2\pi}{5}$, what is the value of $x$?
 
@@ -290,7 +290,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 13.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B003070-0-pt16-math-q07-circle.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b003070-0-pt16-math-q07-circle.svg)
 
 The circle above has center $O$ and $OC = \frac{1}{2}$.
 
@@ -317,7 +317,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 14.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B003098-0-pt16-math-q13-sun.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b003098-0-pt16-math-q13-sun.svg)
 
 The figure above represents the relative positions of the Sun, Earth, and Mars at a particular time when the distance from the Sun to Mars is approximately 220,000,000 kilometers and the distance from the Sun to Earth is approximately 149,000,000 kilometers.
 
@@ -344,7 +344,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 15.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B003182-0-pt17-math-m1-q21.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b003182-0-pt17-math-m1-q21.svg)
 
 In the circle below, $C$ is the center. If the measure of $∠ABC$ is $60°$ and radius $BC = 10$, what is the length of $AB$?
 
@@ -376,7 +376,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 17.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B003667-0-pt25-math-m1-q16.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b003667-0-pt25-math-m1-q16.svg)
 
 Triangle FGH is inscribed in the circle above. If arc F͡G is congruent to arc G͡H, and the measure of ∠G is 30°, what is the measure of ∠H?
 
@@ -401,7 +401,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 18.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B003690-0-pt25-math-m2-q17.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b003690-0-pt25-math-m2-q17.svg)
 
 The diagram above represents Edward T.Hall's concept of space surrounding a person defined by four non-overlapping regions. Intimate space is the region inside a circle of radius 1 foot. Personal space is the region within a circle of radius 4 feet but outside intimate space. Social space is the region within a circle of radius 12 feet but outside personal space. Public space is the region within a circle of radius 25 feet but outside social space. What is the area, in square feet, of the shaded region representing a person's social space?
 
@@ -426,7 +426,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 19.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B003882-0-pt27-math-2-q13.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b003882-0-pt27-math-2-q13.svg)
 
 In the figure above, $\overline{BD}$ is a diameter of the circle and △ABC is a right triangle. The circle is tangent to $\overline{AC}$ at point D. If AD = 9 and CD = 4, what is the length of $\overline{BD}$?
 
@@ -466,7 +466,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 21.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B003891-0-pt27-math-2-q22.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b003891-0-pt27-math-2-q22.svg)
 
 In the figure above, △RST is equilateral and each side of △RST is the diameter of a semicircle. If the total length of the three semicircles is 9π, what is the perimeter of △RST?
 
@@ -514,7 +514,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 23.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B003989-0-pt3-math-q22-circles.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b003989-0-pt3-math-q22-circles.svg)
 
 In the figure above, three circles are tangent to each other at points $A$, $B$ and $C$, as shown. If the radius of each circle is 9, what is the length of arc $\widehat{AB}$?
 
@@ -539,7 +539,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 24.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B004057-0-pt31-math-m1-q14.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b004057-0-pt31-math-m1-q14.svg)
 
 In the xy-plane above, the circle has its center at the origin and point (−8, 6) lies on the circle. What is the circumference of the circle?
 
@@ -587,7 +587,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 26.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B004170-0-pt32-math-m2-q07.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b004170-0-pt32-math-m2-q07.svg)
 
 In the figure above, line segment AC is tangent to the circle with center O at point B. Line segments AO and CO intersect the circle at points D and E, respectively. If the circumference of circle O is 72, what is the length of minor arc DE?
 
@@ -650,7 +650,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 29.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B004266-0-pt33-math-m2-q05.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b004266-0-pt33-math-m2-q05.svg)
 
 The circle graph shows the number of people who belong to group A, B, or C, where each person belongs to only one group. How many more people belong to group C than group B?
 
@@ -675,7 +675,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 30.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B004280-0-pt33-math-m2-q20.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b004280-0-pt33-math-m2-q20.svg)
 
 Point O is the center of the circle shown. Line segment ED is tangent to the circle at point C, and the measure of minor arc BC is 40°. What is the measure of angle CDO?
 
@@ -746,7 +746,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 33.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B004450-0-pt35-math-m1-q15.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b004450-0-pt35-math-m1-q15.svg)
 
 What is the length of the minor arc $AB$, given that the diameter of the circle is 12 cm and the measure of the angle of sector $AOB$ is $72°$?
 
@@ -824,7 +824,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 37.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B004839-0-math-m1-q12-circle-tangent.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b004839-0-math-m1-q12-circle-tangent.svg)
 
 In the figure shown, C is the center of the circle and $\overline{AB}$ is tangent to the circle at A. Which of the following is true about the measure of angle BAC?
 
@@ -910,7 +910,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 41.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B004956-0-math-m2-q09-circle.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b004956-0-math-m2-q09-circle.svg)
 
 In the circle above, point O is the center, and diameter $\overline{AC}$ bisects $\overline{BD}$ at point E. The radius of the circle is 8, and EC = 1. If BE = $\sqrt{k}$, what is the value of k?
 
@@ -927,7 +927,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 42.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B005039-0-math-m1-q16-circle-tangent.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b005039-0-math-m1-q16-circle-tangent.svg)
 
 In the figure above, two tangent segments, $AP$ and $BP$, are drawn to the circle with center $C$, and the measure of arc $ADB$ is 240°. Which of the following must be true?
 
@@ -977,7 +977,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 44.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B005067-0-math-m2-q22-circle-trs.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b005067-0-math-m2-q22-circle-trs.svg)
 
 In the figure above, $SR = 10$ and $TS = 24$. If the area of the circle is $k\pi$, what is the value of $k$?
 
@@ -1002,7 +1002,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 45.
 
-![Graph|260](tests/images/bank-american-study-circles/fig-B005130-0-math-m1-q09-system-graph.svg)
+![Graph|260](tests/images/bank-american-study-circles/fig-b005130-0-math-m1-q09-system-graph.svg)
 
 The system of three equations shown above is graphed in the xy-plane. How many solutions does this system have?
 
@@ -1027,7 +1027,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 46.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B005158-0-math-m2-q15-circle-triangle.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b005158-0-math-m2-q15-circle-triangle.svg)
 
 The segment RS is a diameter of the circle below. If the circumference of this circle is $\frac{13π}{2}$ and RT = 2.5, what is the area of triangle RTS?
 
@@ -1052,7 +1052,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 47.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B005161-0-math-m2-q18-circles.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b005161-0-math-m2-q18-circles.svg)
 
 In the figure above, each of the three smaller circles is tangent to the other two and has a diameter of 2 centimeters. The larger circle has a diameter of 6 centimeters. What fraction of the area of the larger circle is shaded?
 
@@ -1077,7 +1077,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 48.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B005239-0-math-m1-q20-circle-arc.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b005239-0-math-m1-q20-circle-arc.svg)
 
 In the xy-plane above, point O is the center of the circle. If arc AB has a length of 2 π, what is the measure of ∠ AOB in degrees? (Ignore the degree symbol when gridding.)
 
@@ -1113,7 +1113,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 50.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B005255-0-math-m2-q14-circle.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b005255-0-math-m2-q14-circle.svg)
 
 In the xy-plane above, segment AB is a diameter of the circle and point C is one of the two x-intercepts of the circle. What are the coordinates of point C?
 
@@ -1138,7 +1138,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 51.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B005435-0-pt55-math-1-q20.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b005435-0-pt55-math-1-q20.svg)
 
 In the figure above, the circle has center 𝐴, and line segment 𝐶𝐵 is tangent to the circle at point 𝐶. If 𝐴𝐵 = 1.0 and 𝐶𝐵 = 0.8, what is the length of the diameter of the circle?
 
@@ -1201,7 +1201,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 54.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B005523-0-pt61-math-1-q10.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b005523-0-pt61-math-1-q10.svg)
 
 In the figure shown, 𝑂 is the center of the circle and a = 120. If the area of the circle is 72. What is the area of the shaded region?
 
@@ -1302,7 +1302,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 59.
 
-![Figure|260](tests/images/bank-american-study-circles/fig-B005745-0-test4-math-m2-q14-tangent.svg)
+![Figure|260](tests/images/bank-american-study-circles/fig-b005745-0-test4-math-m2-q14-tangent.svg)
 
 PQ and QR are tangents and points P and R lie on the circle. If ∠PSR = 80° and ∠PQR = $a\pi$, what is the value of $a$?
 

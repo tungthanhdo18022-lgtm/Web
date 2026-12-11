@@ -571,10 +571,10 @@ Explanation: Answer key only; the source books do not include an explanation for
 39.
 
 If the number of bacteria in a petri dish doubles each hour, which of the following graphs could model the number of bacteria?
-A.![Graph|260](tests/images/bank-math-curated-exponential-functions/fig-da3-mc-c-13-A.svg)
-B.![Graph|260](tests/images/bank-math-curated-exponential-functions/fig-da3-mc-c-13-B.svg)
-C.![Graph|260](tests/images/bank-math-curated-exponential-functions/fig-da3-mc-c-13-C.svg)
-D.![Graph|260](tests/images/bank-math-curated-exponential-functions/fig-da3-mc-c-13-D.svg)
+A.![Graph|260](tests/images/bank-math-curated-exponential-functions/fig-da3-mc-c-13-a.svg)
+B.![Graph|260](tests/images/bank-math-curated-exponential-functions/fig-da3-mc-c-13-b.svg)
+C.![Graph|260](tests/images/bank-math-curated-exponential-functions/fig-da3-mc-c-13-c.svg)
+D.![Graph|260](tests/images/bank-math-curated-exponential-functions/fig-da3-mc-c-13-d.svg)
 Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions

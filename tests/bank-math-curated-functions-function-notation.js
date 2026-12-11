@@ -453,10 +453,10 @@ Explanation: Answer key only; the source books do not include an explanation for
 ![Graph|250](tests/images/bank-math-curated-functions-function-notation/fig-adv6-mc-c-5.svg)
 
 The graph of $y = f(x)$ is shown below. If $g(x) = 2f(−x)$, which of the following is the graph of $y = g(x)$?
-A.![Graph|250](tests/images/bank-math-curated-functions-function-notation/fig-adv6-mc-c-5-A.svg)
-B.![Graph|250](tests/images/bank-math-curated-functions-function-notation/fig-adv6-mc-c-5-B.svg)
-C.![Graph|250](tests/images/bank-math-curated-functions-function-notation/fig-adv6-mc-c-5-C.svg)
-D.![Graph|250](tests/images/bank-math-curated-functions-function-notation/fig-adv6-mc-c-5-D.svg)
+A.![Graph|250](tests/images/bank-math-curated-functions-function-notation/fig-adv6-mc-c-5-a.svg)
+B.![Graph|250](tests/images/bank-math-curated-functions-function-notation/fig-adv6-mc-c-5-b.svg)
+C.![Graph|250](tests/images/bank-math-curated-functions-function-notation/fig-adv6-mc-c-5-c.svg)
+D.![Graph|250](tests/images/bank-math-curated-functions-function-notation/fig-adv6-mc-c-5-d.svg)
 Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation

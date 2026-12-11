@@ -665,10 +665,10 @@ Explanation: Answer key only; the source books do not include an explanation for
 41.
 
 If k is a positive constant and $k ≠ 1$, which graph could be the graph of $y + x = k(x − y)$ on the $xy$-plane?
-A.![Graph|250](tests/images/bank-math-curated-linear-functions/fig-adv7-mc-c-16-A.svg)
-B.![Graph|250](tests/images/bank-math-curated-linear-functions/fig-adv7-mc-c-16-B.svg)
-C.![Graph|250](tests/images/bank-math-curated-linear-functions/fig-adv7-mc-c-16-C.svg)
-D.![Graph|250](tests/images/bank-math-curated-linear-functions/fig-adv7-mc-c-16-D.svg)
+A.![Graph|250](tests/images/bank-math-curated-linear-functions/fig-adv7-mc-c-16-a.svg)
+B.![Graph|250](tests/images/bank-math-curated-linear-functions/fig-adv7-mc-c-16-b.svg)
+C.![Graph|250](tests/images/bank-math-curated-linear-functions/fig-adv7-mc-c-16-c.svg)
+D.![Graph|250](tests/images/bank-math-curated-linear-functions/fig-adv7-mc-c-16-d.svg)
 Answer: B
 Domain: Algebra
 Skill: Linear Functions
@@ -805,10 +805,10 @@ Explanation: Answer key only; the source books do not include an explanation for
 50.
 
 Jane opened a savings account with \$500. Each month, she deposits \$150. Which graph represents v, the value of the savings account, as a function of t, the number of months since the account was opened?
-A.![Graph|260](tests/images/bank-math-curated-linear-functions/fig-alg4-mc-nc-1-A.svg)
-B.![Graph|260](tests/images/bank-math-curated-linear-functions/fig-alg4-mc-nc-1-B.svg)
-C.![Graph|260](tests/images/bank-math-curated-linear-functions/fig-alg4-mc-nc-1-C.svg)
-D.![Graph|260](tests/images/bank-math-curated-linear-functions/fig-alg4-mc-nc-1-D.svg)
+A.![Graph|260](tests/images/bank-math-curated-linear-functions/fig-alg4-mc-nc-1-a.svg)
+B.![Graph|260](tests/images/bank-math-curated-linear-functions/fig-alg4-mc-nc-1-b.svg)
+C.![Graph|260](tests/images/bank-math-curated-linear-functions/fig-alg4-mc-nc-1-c.svg)
+D.![Graph|260](tests/images/bank-math-curated-linear-functions/fig-alg4-mc-nc-1-d.svg)
 Answer: D
 Domain: Algebra
 Skill: Linear Functions

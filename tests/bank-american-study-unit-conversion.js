@@ -510,7 +510,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 24.
 
-![Figure|260](tests/images/bank-american-study-unit-conversion/fig-B004955-0-math-m2-q08-europe-bars.svg)
+![Figure|260](tests/images/bank-american-study-unit-conversion/fig-b004955-0-math-m2-q08-europe-bars.svg)
 
 | Country | Land area (km²) |
 | --- | --- |

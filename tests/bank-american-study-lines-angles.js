@@ -29,7 +29,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 2.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B000585-0-ext28_pt7frag-math-2-q21.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b000585-0-ext28_pt7frag-math-2-q21.svg)
 
 In the figure shown, line $c$ and line $d$ are parallel. If the measure of angle 1 is 134° and the measure of angle 3 is 68°, what is the measure of angle 2, in degrees?
 
@@ -54,7 +54,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 3.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B000656-0-ext33_pt9partial-math-1-q16.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b000656-0-ext33_pt9partial-math-1-q16.svg)
 
 In the figure shown, line $m$ is parallel to line $n$. What is the value of $y$?
 
@@ -79,7 +79,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 4.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B002875-0-extnonum_pt1-math-math1-q08-lines.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b002875-0-extnonum_pt1-math-math1-q08-lines.svg)
 
 In the figure given, lines $q$ and $r$ are parallel, and lines $m$ and $n$ are parallel. If the measure of angle 1 is $130°$, what is the measure of angle 2?
 
@@ -104,7 +104,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 5.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B002997-0-pt1-math-q10-grid.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b002997-0-pt1-math-q10-grid.svg)
 
 A student walks $x$ kilometers (km) along a straight path from point $P$ to point $Q$ to point $R$. What is the total distance, $x + y$, in km, that the student walks?
 
@@ -129,7 +129,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 6.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B003467-0-pt20-math-m1-q12.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b003467-0-pt20-math-m1-q12.svg)
 
 In the figure above, 𝐴𝐷, 𝐵𝐸, and 𝐶𝐹 all intersect at point G. Which of the following must be equivalent to 𝑧?
 
@@ -154,7 +154,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 7.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B003663-0-pt25-math-m1-q12.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b003663-0-pt25-math-m1-q12.svg)
 
 In the figure above, segments AE and BD are parallel. If angle BDC measures 58° and angle ACE measures 62°, what is the measure of angle CAE?
 
@@ -179,7 +179,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 8.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B003676-0-pt25-math-m2-q03.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b003676-0-pt25-math-m2-q03.svg)
 
 In the figure, three lines intersect at point P. If x = 65 and y = 75, what is the value of z?
 
@@ -204,7 +204,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 9.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B003959-0-pt3-math-q14-lines.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b003959-0-pt3-math-q14-lines.svg)
 
 The figure shows lines $p$, $q$, and $r$ in the same plane. If the line $p$ is parallel to line $q$, what is the value of $x$?
 
@@ -252,7 +252,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 11.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B004632-0-pt38-math-m1-q01.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b004632-0-pt38-math-m1-q01.svg)
 
 Two lines intersect as shown. What is the value of 𝑥?
 
@@ -277,7 +277,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 12.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B004636-0-pt38-math-m1-q05.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b004636-0-pt38-math-m1-q05.svg)
 
 Quadrilateral 𝐴𝐵𝐶𝐷 is shown. Which equation shows how the measures of the angles of the quadrilateral are related?
 
@@ -302,7 +302,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 13.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B005036-0-math-m1-q13-angle.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b005036-0-math-m1-q13-angle.svg)
 
 In the figure above, what is the measure of the larger angle?
 
@@ -327,7 +327,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 14.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B005321-0-pt46-math-1-q04.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b005321-0-pt46-math-1-q04.svg)
 
 If lines a and b are parallel in the figure above, what is the value of x + y?
 
@@ -352,7 +352,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 15.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B005351-0-pt46-math-2-q12.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b005351-0-pt46-math-2-q12.svg)
 
 The figure above shows an octagon with eight congruent sides and eight congruent angles. Points A, B, and C are collinear and points D,E, and F are collinear. What is the value of x?
 
@@ -377,7 +377,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 16.
 
-![Figure|260](tests/images/bank-american-study-lines-angles/fig-B005437-0-pt55-math-1-q22.svg)
+![Figure|260](tests/images/bank-american-study-lines-angles/fig-b005437-0-pt55-math-1-q22.svg)
 
 In the figure shown, line b intersects parallel lines p and r. What is the value of a?
 
