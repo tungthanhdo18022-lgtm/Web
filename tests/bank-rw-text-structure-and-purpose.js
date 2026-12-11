@@ -4869,7 +4869,7 @@ Explanation: Choice C is correct. The text describes Beal’s 1879 seed experime
 When favorable environmental conditions trigger population blooms in the Wadden Sea intertidal zone, the single-celled foraminifer Ammonia confutestita reaches exceptionally high densities of over 400 individuals per cubic centimeter in surface sediments. Each organism stores approximately 413 picomoles of phosphate internally. Scientists calculated that across the entire Wadden Sea coastal area (11,500 square kilometers), this one species collectively holds about 1,880 tons of phosphate in the top centimeter of sediment—<u>roughly 5% of Germany’s yearly phosphorus fertilizer usage.</u> Similar measurements from other regions show comparable storage by various foraminifera species.
 
 Which choice best describes the function of the underlined portion in the text as a whole?
-A. It notes the extent of A. confutestita’s phosphate storage to highlight the importance of the Wadden Sea intertidal zone in meeting Germany’s phosphorous needs.
+A. It notes the extent of A. confutestita’s phosphate storage to highlight the importance of the Wadden Sea intertidal zone in meeting Germany’s phosphorus needs.
 B. It quantifies phosphate storage by A. confutestita in the Wadden Sea intertidal zone to emphasize that the species has an exceptionally high impact for a foraminifer.
 C. It offers a relative percentage to help convey the density of A. confutestita in the Wadden Sea intertidal zone during population blooms.
 D. It introduces a point of comparison to illustrate the scale of the phosphate storage by A. confutestita in the Wadden Sea intertidal zone.
@@ -7391,7 +7391,7 @@ The distant snowy sails, glide spirit like,
 Into an unknown world, to feel the sweet
 Enchantment of the sea thrill all the soul,
 Clearing the clouded brain, making the heart
-Leap joyous as it own bright, singing waves!
+Leap joyous as its own bright, singing waves!
 
 Which choice best describes the function of the underlined portion in the text as a whole?
 A. It portrays the surroundings as an imposing and intimidating scene.

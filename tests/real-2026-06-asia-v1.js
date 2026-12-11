@@ -518,12 +518,12 @@ As used in the text, what does the word “breathes” most nearly mean?
 A. Relinquishes
 B. Absorbs
 C. Imparts
-D. Surrender
+D. Surrenders
 Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The husband's name 'breathes valor and life and courage to the people' — it gives those qualities to them. 'Imparts' (C) means to give or communicate a quality. 'Relinquishes' and 'Surrender' mean giving up, and 'Absorbs' means taking in — the opposite direction.
+Explanation: The husband's name 'breathes valor and life and courage to the people' — it gives those qualities to them. 'Imparts' (C) means to give or communicate a quality. 'Relinquishes' and 'Surrenders' mean giving up, and 'Absorbs' means taking in — the opposite direction.
 
 6.
 

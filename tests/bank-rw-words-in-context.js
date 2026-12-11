@@ -1082,7 +1082,7 @@ Explanation: Choice B is correct. The next sentence says the sloth’s disappear
 
 69.
 
-Although our knowledge of the Pliocene epoch and the lives of hominids during this time was once ______, recent analyses of fossils like that of the individual known as LH 4, discovered in Tanzania in 1974, have sharpened our picture of what a day in the life of LH4 may have looked like.
+Although our knowledge of the Pliocene epoch and the lives of hominids during this time was once ______, recent analyses of fossils like that of the individual known as LH 4, discovered in Tanzania in 1974, have sharpened our picture of what a day in the life of LH 4 may have looked like.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. unprecedented
@@ -1507,7 +1507,7 @@ Choice A (“unattainable”) would make the sentence say only that the public c
 
 96.
 
-Possessing an outstanding collection of public art, Chicago has everything from monumental sculptures like Joan Miró’s Afiró’s Chicago at sites like Brunswick Piaza to innovative street art like Justus Roe’s mural South Shore located on South Exchange Avenue. The ______ public art on display in the city can thus satisfy any art lover.
+Possessing an outstanding collection of public art, Chicago has everything from monumental sculptures like Joan Miró’s Chicago at sites like Brunswick Plaza to innovative street art like Justus Roe’s mural South Shore located on South Exchange Avenue. The ______ public art on display in the city can thus satisfy any art lover.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. breadth of
@@ -1981,7 +1981,7 @@ Explanation: Choice A is correct. The dash explains that other economists “cle
 
 126.
 
-The following text is adapted from Jhumpa Lahiri’s 2003 novel The Namesake Gogol is an elementary school student in Massachusetts.
+The following text is adapted from Jhumpa Lahiri’s 2003 novel The Namesake. Gogol is an elementary school student in Massachusetts.
 
 In art class, his favorite hour of the week, he <u>carves</u> his name with paperclips into the bottoms of clay cups and bowls. He pastes uncooked pasta to cardboard, and leaves his <u>signature</u> in fat brush strokes below paintings.
 
@@ -2107,7 +2107,7 @@ Explanation: Choice B is correct. The speaker says “there is no better example
 
 134.
 
-The Village Politicians, painted in the realist style by Wilhelm Leibl, depicts a group of peasants clustered together in conversation and emphasizes accuracy in its portrayal of the experiences of ordinary working people. This style largely _____ the conventions of the romantic style evident in many paintings by Thomas Couture, which instead accentuated their subjects’ positive traits by, for example, placing them in staged settings with expensive looking decorations and presenting them with smooth, unblemished skin.
+The Village Politicians, painted in the realist style by Wilhelm Leibl, depicts a group of peasants clustered together in conversation and emphasizes accuracy in its portrayal of the experiences of ordinary working people. This style largely _____ the conventions of the romantic style evident in many paintings by Thomas Couture, which instead accentuated their subjects’ positive traits by, for example, placing them in staged settings with expensive-looking decorations and presenting them with smooth, unblemished skin.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. rejected
@@ -2293,7 +2293,7 @@ Explanation: Choice A is correct. The delta is “a constantly evolving network�
 
 146.
 
-To notice subtle variations in the progression of the still life painting genre in Europe, first consider Tomás Hiepes’s “Still Life with Birds and Hares” from 1643; ______ compare it to Adolphe Félix Cals’s “still Life with Vegetables, Partridge, and a jug” from 1858.
+To notice subtle variations in the progression of the still life painting genre in Europe, first consider Tomás Hiepes’s “Still Life with Birds and Hares” from 1643; ______ compare it to Adolphe Félix Cals’s “Still Life with Vegetables, Partridge, and a Jug” from 1858.
 
 Which choice completes the text with the most logical transition?
 A. instead,
@@ -2558,7 +2558,7 @@ Choice B (“promulgated”) means officially announced or spread, not confirmed
 
 163.
 
-The Apollo Moon landings (1969–1972) brought atmospheric sensors and seismic sensors to the Moon and produced large amounts of data. Researcher Renee Weber, who is investigating tectonic activity on the Moon, continues to use Apollo’s data, demonstrating that the missions’ value to science is ______
+The Apollo Moon landings (1969–1972) brought atmospheric sensors and seismic sensors to the Moon and produced large amounts of data. Researcher Renee Weber, who is investigating tectonic activity on the Moon, continues to use Apollo’s data, demonstrating that the missions’ value to science is ______.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. displaced
@@ -2765,7 +2765,7 @@ Choice B (“acquire,” obtain) does not fit, because researchers cannot obtain
 
 176.
 
-The Gleaners, painted in the realist style by jean-Francois Millet, depicts peasants picking stray wheat from a field after the harvest. The realists’ emphasis on accurately portraying the experiences of average working people was largely a rejection of the romantic style evident in many paintings by Paul Delaroche, which instead ______ their subjects’ beauty or heroism while hiding al imperfection.
+The Gleaners, painted in the realist style by Jean-Francois Millet, depicts peasants picking stray wheat from a field after the harvest. The realists’ emphasis on accurately portraying the experiences of average working people was largely a rejection of the romantic style evident in many paintings by Paul Delaroche, which instead ______ their subjects’ beauty or heroism while hiding all imperfection.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. mock
@@ -3151,7 +3151,7 @@ Choice A (“imperative,” necessary) and Choice D (“decisive”) do not expr
 
 4.
 
-The 2023 anthology The Big Book of Cyberpunk contains 108 stories, including Fritz Leiber’s “Coming Attraction” (1950) and Erica Satifka’s “Act of Providence” (2021). With its chronological scope, it is more comprehensive than the much shorter 1986 cyberpunk anthology Mirrorshades, but Mirrorshades’s careful selection of stories makes that anthology more ______
+The 2023 anthology The Big Book of Cyberpunk contains 108 stories, including Fritz Leiber’s “Coming Attraction” (1950) and Erica Satifka’s “Act of Providence” (2021). With its chronological scope, it is more comprehensive than the much shorter 1986 cyberpunk anthology Mirrorshades, but Mirrorshades’s careful selection of stories makes that anthology more ______.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. capacious
@@ -3170,7 +3170,7 @@ Choice A (“capacious,” able to hold a lot) describes the bigger anthology, n
 
 The following text is from William Carlos Williams’s 1925 creative nonfiction book In the American Grain. Williams is discussing how works by nineteenth-century US poet and fiction writer Edgar Allan Poe were received by American readers.
 
-Poe must suffer by his originality. invent that which is new, even if it be made of <u>pine from your own yard</u>, and there’s none to know what you have done. lt is because there’s no name. This is the cause of Poe’s lack of recognition. He was American. He was the astounding, inconceivable growth of his locality.
+Poe must suffer by his originality. Invent that which is new, even if it be made of <u>pine from your own yard</u>, and there’s none to know what you have done. It is because there’s no name. This is the cause of Poe’s lack of recognition. He was American. He was the astounding, inconceivable growth of his locality.
 
 As used in the text, what does the underlined figurative phrase most nearly mean?
 A. Personal experiences that are hard for others to comprehend
@@ -3723,7 +3723,7 @@ Choice A (“meticulous,” extremely careful and precise) contradicts the idea 
 
 The following text is from Edward Gibbon’s 1796 Memoirs of My Life and Writings. Gibbon reflects on publishing a volume of his series The History of the Decline and Fall of the Roman Empire.
 
-I am at a loss how to describe the success of the work, without <u>betraying</u> the vanity of the writer, The first impression was exhausted in a few days; a second and third edition were scarcely adequate to the demand.
+I am at a loss how to describe the success of the work, without <u>betraying</u> the vanity of the writer. The first impression was exhausted in a few days; a second and third edition were scarcely adequate to the demand.
 
 As used in the text, what does the word “betraying” most nearly mean?
 A. Forsaking
@@ -4451,7 +4451,7 @@ Explanation: Choice C is correct. Translators “consulted those drafts,” so t
 
 85.
 
-The Apollo Moon landings (1969–1972) left charged particle detectors and equipment too heavy for liftoff on the Moon and produced large amounts of data. Researcher Philip Metzger, who is investigating the long-term effects of being on the Moon, continues to use Apollo’s data, demonstrating that the missions’ value to science ______
+The Apollo Moon landings (1969–1972) left charged particle detectors and equipment too heavy for liftoff on the Moon and produced large amounts of data. Researcher Philip Metzger, who is investigating the long-term effects of being on the Moon, continues to use Apollo’s data, demonstrating that the missions’ value to science ______.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. persists
@@ -5062,12 +5062,12 @@ As used in the text, what does the word “breathes” most nearly mean?
 A. Relinquishes
 B. Absorbs
 C. Imparts
-D. Surrender
+D. Surrenders
 Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Choice C is correct. The chief’s name gives “valor and life / And courage to the people,” so “breathes” means “imparts” (gives or passes on). Choices A (“relinquishes”) and D (“surrender”) mean giving something up, which has a negative sense of loss that does not fit this praise, and Choice B (“absorbs”) means taking in rather than giving out.
+Explanation: Choice C is correct. The chief’s name gives “valor and life / And courage to the people,” so “breathes” means “imparts” (gives or passes on). Choices A (“relinquishes”) and D (“surrenders”) mean giving something up, which has a negative sense of loss that does not fit this praise, and Choice B (“absorbs”) means taking in rather than giving out.
 
 124.
 
@@ -7078,7 +7078,7 @@ Explanation: Choice C is correct. Realism stressed “accurately representing”
 
 56.
 
-The swordfish can swim very fast—up to 97 kilometers per hour (km/hr) but it is significantly slower than the frigatebird, which can fly at speeds up to 153 km/hr. The difference between these speeds is largely _____ of the fact that the features that make flight possible do less to limit top speeds than the features suitable for swimming through water.
+The swordfish can swim very fast—up to 97 kilometers per hour (km/hr)—but it is significantly slower than the frigatebird, which can fly at speeds up to 153 km/hr. The difference between these speeds is largely _____ of the fact that the features that make flight possible do less to limit top speeds than the features suitable for swimming through water.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. a consequence
@@ -7170,7 +7170,7 @@ Choice A (“irreproachable,” beyond criticism) and Choice B (“unequivocal,�
 
 62.
 
-A number of recording artists _____ distinctions between Indigenous music and other musical styles. For example, Inuit singer-songwriter Tanya Tagaq incorporated Inuit throat singing into electronic music on her album Tongue, and Swinomist/Inupiaq musician Black Belt Eagle Scout combined powwow-style melodies with rock on her album At the Party with My Brown Friends.
+A number of recording artists _____ distinctions between Indigenous music and other musical styles. For example, Inuit singer-songwriter Tanya Tagaq incorporated Inuit throat singing into electronic music on her album Tongue, and Swinomish/Inupiaq musician Black Belt Eagle Scout combined powwow-style melodies with rock on her album At the Party with My Brown Friends.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. disguise
@@ -7581,7 +7581,7 @@ Explanation: Choice D is correct. The colon explains why the discrepancy is unsu
 
 89.
 
-Though it does not guarantee a book’s commercial success, _____ can play a big role in that success: a well-executed marketing campaign helped to make Danielle Steel’s novel The Gift, the fourth-best-selling novel of 1994.
+Though it does not guarantee a book’s commercial success, _____ can play a big role in that success: a well-executed marketing campaign helped to make Danielle Steel’s novel The Gift the fourth-best-selling novel of 1994.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. originality
@@ -10336,7 +10336,7 @@ Explanation: Choice D is correct. The second sentence says the factors behind ex
 
 69.
 
-Some robots such as Surena (developed in 2008) and COMAN (developed in 2012) are designed to resemble humans so that people will find it easier to interact with them. To this end, certain features such as the ability to respond to voice commands can help to create the comforting semblance of humanity, but a robot that appears too similar to humans can make people feel more unsettled than ______
+Some robots such as Surena (developed in 2008) and COMAN (developed in 2012) are designed to resemble humans so that people will find it easier to interact with them. To this end, certain features such as the ability to respond to voice commands can help to create the comforting semblance of humanity, but a robot that appears too similar to humans can make people feel more unsettled than ______.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. soothed
@@ -11570,7 +11570,7 @@ Explanation: Choice B is correct. The text says elements of the mission style �
 
 148.
 
-Given that healthy genetic diversity supports honey bee population robustness—a matter of public interest given the bees’ crucial role as pollinators of many crops, such as watermelon, a study revealing a _______ of diversity among US honey bees raised concern, though it also noted the potential to enhance the number of bees carrying several newly discovered genetic variants (e.g., A2-829-4-USA).
+Given that healthy genetic diversity supports honey bee population robustness—a matter of public interest given the bees’ crucial role as pollinators of many crops, such as watermelon—a study revealing a _______ of diversity among US honey bees raised concern, though it also noted the potential to enhance the number of bees carrying several newly discovered genetic variants (e.g., A2-829-4-USA).
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. paucity
@@ -13184,7 +13184,7 @@ The National Heritage Fellowship was created to honor exceptional folk and tradi
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. achievements
-B. suspicious
+B. suspicions
 C. assumptions
 D. predictions
 Answer: A
@@ -15725,7 +15725,7 @@ Explanation: Choice C is correct. The production had “the opposite effect,” 
 
 32.
 
-The Appalachian Trail is a hiking path in the eastern United States. Much of the 2,000 mile trail passes through wilderness areas. In order to _______ those areas, the United States Congress passed the National Trails System Act in 1968, ensuring that the trail would not be sold or commercially developed.
+The Appalachian Trail is a hiking path in the eastern United States. Much of the 2,000-mile trail passes through wilderness areas. In order to _______ those areas, the United States Congress passed the National Trails System Act in 1968, ensuring that the trail would not be sold or commercially developed.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. borrow

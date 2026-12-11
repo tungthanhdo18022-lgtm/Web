@@ -442,7 +442,7 @@ Choice A (“On the other hand”) signals a contrast, but the small 1962 tourna
 
 29.
 
-Modernista architects championed nature in their designs. ______ the domed entryway and ornate floral ironwork of Umbracle, a Modernista pavilion designed by Josep Fontserè i Mestre, couldn’t exactly grow in a forest. Still, one sees natural influences in Fontserè i Mestre’s penchant for curves (rather than right angles) and plant-and animal-inspired flourishes.
+Modernista architects championed nature in their designs. ______ the domed entryway and ornate floral ironwork of Umbracle, a Modernista pavilion designed by Josep Fontserè i Mestre, couldn’t exactly grow in a forest. Still, one sees natural influences in Fontserè i Mestre’s penchant for curves (rather than right angles) and plant- and animal-inspired flourishes.
 
 Which choice completes the text with the most logical transition?
 A. Similarly,
@@ -1766,7 +1766,7 @@ Explanation: Choice A is correct. The sentence before the blank says the probe s
 
 113.
 
-Generally, sleek vehicles are more aerodynamic than bulkier ones. For example, the streamlined nose of the T-38 Talon iet helps it glide through wind with relative ease. ______ a boxy semitruck encounters more wind resistance, making it less aerodynamic.
+Generally, sleek vehicles are more aerodynamic than bulkier ones. For example, the streamlined nose of the T-38 Talon jet helps it glide through wind with relative ease. ______ a boxy semitruck encounters more wind resistance, making it less aerodynamic.
 
 Which choice completes the text with the most logical transition?
 A. As a result,
@@ -4419,7 +4419,7 @@ Explanation: Choice C is correct. Saying the researchers “did not perform this
 
 106.
 
-Nineteenth-century Modernista architects championed nature in their designs. Granted, the domed rooftop and painted floral designs of Casa Lleó Morera, a Modernista private home designed by Lluís Domènech i Montaner, couldn’t exactly grow in a forest. ______ one sees natural influences in Doménech i Montaner’s penchant for curves (rather than right angles) and plant- and animal-inspired flourishes.
+Nineteenth-century Modernista architects championed nature in their designs. Granted, the domed rooftop and painted floral designs of Casa Lleó Morera, a Modernista private home designed by Lluís Domènech i Montaner, couldn’t exactly grow in a forest. ______ one sees natural influences in Domènech i Montaner’s penchant for curves (rather than right angles) and plant- and animal-inspired flourishes.
 
 Which choice completes the text with the most logical transition?
 A. Still,
@@ -4811,7 +4811,7 @@ Explanation: Choice B is correct. The second sentence gives the exact rankings (
 
 132.
 
-Soil polluted with iron (a heavy metal) is harmful to many plants and animals, but the plant species Limnocharis flava, or yellow velvetleaf, not only thrives in such conditions but also helps remediate them. As a metal hyperaccumulator, Limnocharis fava absorbs a large amount of iron and stores it safely in its roots and shoots; ______ iron concentrations in the soil decrease.
+Soil polluted with iron (a heavy metal) is harmful to many plants and animals, but the plant species Limnocharis flava, or yellow velvetleaf, not only thrives in such conditions but also helps remediate them. As a metal hyperaccumulator, Limnocharis flava absorbs a large amount of iron and stores it safely in its roots and shoots; ______ iron concentrations in the soil decrease.
 
 Which choice completes the text with the most logical transition?
 A. specifically,
