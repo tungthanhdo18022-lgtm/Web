@@ -1302,7 +1302,7 @@ D. | $x$ | $f(x)$ |
 | −6 | −28 |
 | 0 | −14 |
 | 6 | −7 |
-| 12 | −3.5
+| 12 | −3.5 |
 Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions

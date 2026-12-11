@@ -1026,8 +1026,8 @@ Explanation: The interior angles of a triangle sum to $180°$, so $x = 180 - 18 
 What value of $p$ is the solution to the equation $10p − 11p = 11$?
 
 A. −11
-B. −\dfrac{1}{11}
-C. \dfrac{1}{11}
+B. $−\dfrac{1}{11}$
+C. $\dfrac{1}{11}$
 D. 11
 Answer: A
 Domain: Algebra
@@ -1067,8 +1067,8 @@ Explanation: 26 is $d(0)$, the distance of the flag from the ground before it is
 
 The function $f$ is defined by $f(x) = \frac{4}{5}x − \frac{7}{5}$. For what value of $x$ does $f(x) = 5$?
 
-A. \dfrac{9}{2}
-B. \dfrac{32}{5}
+A. $\dfrac{9}{2}$
+B. $\dfrac{32}{5}$
 C. 8
 D. 32
 Answer: C

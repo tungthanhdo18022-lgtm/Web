@@ -661,18 +661,20 @@ Explanation: The exception is a country where the 2050 share is not larger than 
 
 13.
 
-Having demonstrated that the power conversion efficiency of new perovskite photovoltaic cells is nearly indistinguishable from that of cells recycled multiple times, Xun Xiao and colleagues evaluated the levelized cost of electricity (LCOE)-a measure of cost per produced electricity unit that incorporates materials acquisition costs as well as operating costs-for power plants utilizing each type of cell. With a modeled 15-year cell lifetime, the LCOE of plants using new cells was4.99 cents per kilowatt hour, whereas that of plants using cells recycled three times was 4.05 cents per kilowatt hour. <u>Moreover, the LCOE differential grew from 18.8% to 31.3% when the modeled cell lifetime was reduced by two-thirds.</u>
+Having demonstrated that the power conversion efficiency of new perovskite photovoltaic cells is nearly indistinguishable from that of cells recycled multiple times, Xun Xiao and colleagues evaluated the levelized cost of electricity (LCOE)—a measure of cost per produced electricity unit that incorporates materials acquisition costs as well as operating costs—for power plants utilizing each type of cell. With a modeled 15-year cell lifetime, the LCOE of plants using new cells was 4.99 cents per kilowatt hour, whereas that of plants using cells recycled three times was 4.05 cents per kilowatt hour. <u>Moreover, the LCOE differential grew from 18.8% to 31.3% when the modeled cell lifetime was reduced by two-thirds.</u>
 
 Based on the text, which choice, if true, best accounts for the observation presented in the underlined sentence?
 A. Although less expensive than producing new cells, recycling cells does incur costs, and thus reducing cell lifetimes entails greater cumulative costs.
-B. Securing new cell materials is more expensive than recycling cell materials, and thus more frequent cell replacement entails greater disparity in cumulative costs
-C. Securing new cell materials is more expensive than recycling cell materials, and thus more frequent cell replacement entails greater disparity in cumulative costs
+B. Cells can be recycled multiple times without a significant decrease in power conversion efficiency, and thus recycling cells more frequently does not change the LCOE for plants using recycled cells.
+C. Securing new cell materials is more expensive than recycling cell materials, and thus more frequent cell replacement entails greater disparity in cumulative costs.
 D. As the modeled cell lifetime decreases, plant operating costs increase, and thus the LCOE for plants using new cells diverges from that of plants using recycled cells.
-Answer: D
+Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The printed key is D: when the modeled cell lifetime is cut by two-thirds, cells must be replaced far more often, so plant operating costs rise — and because each replacement carries the higher material cost of new cells, the LCOE for new-cell plants pulls further away from that for recycled-cell plants, widening the gap from 18.8% to 31.3%. Note the source prints choices B and C identically (both state the material-cost mechanism), a print defect; the key as printed is D.
+Explanation: Choice C is correct. With a 15-year cell life, plants with recycled cells were 18.8% cheaper per kilowatt-hour (4.05 versus 4.99 cents). When the cell life was cut by two-thirds, cells had to be replaced three times as often, and the gap grew to 31.3%. If new cell materials cost more than recycled ones, then every extra replacement adds more cost for new-cell plants than for recycled-cell plants, so the difference widens.
+
+Choice A explains why costs rise for recycled cells, which would narrow the gap, not widen it. Choice B says recycling more often does not change the LCOE for recycled-cell plants, but it gives no reason for new-cell costs to rise faster. Choice D blames higher operating costs, but nothing indicates these differ between the two kinds of plants.
 
 14.
 

@@ -63,7 +63,7 @@ Explanation: The hypothesis says sensors with the greatest pressure-difference i
 
 The following text is adapted from Anthony Trollope's 1855 novel *The Warden*. The narrator is describing a rectory, the residence of a clergyperson.
 
-*Let us observe the well-furnished breakfast-parlour at Plumstead Episcopi, and the comfortable air of all the belongings of the rectory. Comfortable they certainly were, but neither gorgeous nor even grand; indeed, considering the money that had been spent there, the eye and taste might have been better served; there was an air of heaviness about the rooms which might have been avoided without any sacrifice of propriety: colours might have been better chosen and lights more perfectly diffused; __but perhaps in doing so the thorough clerical aspect of the whole might have been somewhat marred.__*
+Let us observe the well-furnished breakfast-parlour at Plumstead Episcopi, and the comfortable air of all the belongings of the rectory. Comfortable they certainly were, but neither gorgeous nor even grand; indeed, considering the money that had been spent there, the eye and taste might have been better served; there was an air of heaviness about the rooms which might have been avoided without any sacrifice of propriety: colours might have been better chosen and lights more perfectly diffused; __but perhaps in doing so the thorough clerical aspect of the whole might have been somewhat marred.__
 
 Which choice best states the function of the underlined portion in the text as a whole?
 A. It offers a potential explanation for the furnishing choices the narrator critiques.
@@ -163,7 +163,7 @@ Explanation: Mirrorshades is shorter than the 2023 anthology yet praised for "ca
 
 The following text is from George Eliot's 1857 short story *The Sad Fortunes of the Rev. Amos Barton*. In the text, the narrator addresses the reader directly and alludes to a discussion among Rev. Amos Barton's neighbors.
 
-*It was happy for the Rev. Amos Barton that he did not, like us, overhear the conversation recorded in the last chapter. Indeed, what mortal is there of us, who would find his satisfaction enhanced by an opportunity of comparing the picture he presents to himself of his own doings, with the picture they make on the mental retina of his neighbors? We are poor plants buoyed up by the air-vessels of our own conceit: alas for us, if we get a few pinches that empty us of that windy self-subsistence! The very capacity for good would go out of us.*
+It was happy for the Rev. Amos Barton that he did not, like us, overhear the conversation recorded in the last chapter. Indeed, what mortal is there of us, who would find his satisfaction enhanced by an opportunity of comparing the picture he presents to himself of his own doings, with the picture they make on the mental retina of his neighbors? We are poor plants buoyed up by the air-vessels of our own conceit: alas for us, if we get a few pinches that empty us of that windy self-subsistence! The very capacity for good would go out of us.
 
 Which choice best states the overall structure of the text?
 A. The narrator expresses relief that a disagreement was resolved more expediently than expected and then indicates how the situation might have gone differently.
@@ -177,7 +177,7 @@ Explanation: The opening focuses on Barton not overhearing his neighbors' view o
 
 12.
 
-*Philosophers note that many people have an intuitive sense that while we ought not to lie, there may be circumstances in which lying is permissible. If this intuition is correct and we lack an inviolable duty to speak truthfully, what grounds opposition to lying in the first place? Japa Pallikkathayil has advanced one answer by appealing to a duty to respect others' agential interests: the possession of false beliefs constrains agency, and thus we ought not to impede the formation of true beliefs unless doing so prevents a greater constraint on someone's agency or an otherwise impermissible end.*
+Philosophers note that many people have an intuitive sense that while we ought not to lie, there may be circumstances in which lying is permissible. If this intuition is correct and we lack an inviolable duty to speak truthfully, what grounds opposition to lying in the first place? Japa Pallikkathayil has advanced one answer by appealing to a duty to respect others' agential interests: the possession of false beliefs constrains agency, and thus we ought not to impede the formation of true beliefs unless doing so prevents a greater constraint on someone's agency or an otherwise impermissible end.
 
 Which choice best states the main idea of the text?
 A. Pallikkathayil's argument suggests that if we have a duty to respect other people's agential interests and if possession of false beliefs constrains agency, then we have an inviolable duty to speak truthfully.
@@ -219,7 +219,7 @@ Explanation: “A plano convex lens ____________ the laser on the center … ens
 
 15.
 
-*Studies of ocean wave breaking have predominantly focused on traveling waves (those propagating along the horizontal plane), so Mark McAllister et al. utilized a circular wave tank to produce and study spike waves, axisymmetric standing waves that can erupt vertically when traveling waves propagating in opposing directions intersect. Traveling waves break when wave steepness (height-to-length ratio) passes a critical threshold: breaking thus constrains wave height. McAllister et al. found that spike waves can exceed that constraint, as other factors than just steepness (e.g. jet stability and cavity shape) mediate spike-wave breaking.*
+Studies of ocean wave breaking have predominantly focused on traveling waves (those propagating along the horizontal plane), so Mark McAllister et al. utilized a circular wave tank to produce and study spike waves, axisymmetric standing waves that can erupt vertically when traveling waves propagating in opposing directions intersect. Traveling waves break when wave steepness (height-to-length ratio) passes a critical threshold: breaking thus constrains wave height. McAllister et al. found that spike waves can exceed that constraint, as other factors than just steepness (e.g. jet stability and cavity shape) mediate spike-wave breaking.
 
 Which choice best states the main idea of the text?
 A. McAllister et al. suggest that spike waves can form when traveling waves propagating in opposing directions intersect and that spike waves tend to be higher than traveling waves.
@@ -235,7 +235,7 @@ Explanation: Spike waves form when traveling waves intersect in opposing directi
 
 The following text is from Anthony Trollope's 1855 novel *The Warden*. Charles James is the son of a high-ranking clergy member.
 
-*Charles James was an exact and careful boy; he never committed himself; he well knew how much was expected from the eldest son of the Archdeacon of Barchester, and was therefore mindful not to mix too freely with other boys. He had not the great talents of his younger brothers, but he exceeded them in judgment and propriety of demeanour; his fault, __if he had one__, was an over-attention to words instead of things; there was a thought too much finesse about him, and, as even his father sometimes told him, he was too fond of a compromise.*
+Charles James was an exact and careful boy; he never committed himself; he well knew how much was expected from the eldest son of the Archdeacon of Barchester, and was therefore mindful not to mix too freely with other boys. He had not the great talents of his younger brothers, but he exceeded them in judgment and propriety of demeanour; his fault, __if he had one__, was an over-attention to words instead of things; there was a thought too much finesse about him, and, as even his father sometimes told him, he was too fond of a compromise.
 
 Which choice best states the function of the phrase "if he had one" in the text as a whole?
 A. It acknowledges that the qualities in Charles James the narrator goes on to describe may not actually be undesirable characteristics.

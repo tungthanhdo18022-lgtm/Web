@@ -63,9 +63,13 @@ Explanation: The monitors show sloths sleep only about nine hours a day, disprov
 
 The following text is adapted from the 1895 poem “Shadow River” by Emily Pauline Johnson (Tekahionwake). The speaker is looking at the reflections of plants in a river.
 
-The little fern-leaf, bending Upon the brink, its green reflection greets, And kisses soft the shadow that it meets With touch so fine, The border line
-
-The keenest vision can’t <u>define</u>; So perfect is the blending.
+The little fern-leaf, bending  
+Upon the brink, its green reflection greets,  
+And kisses soft the shadow that it meets  
+With touch so fine,  
+The border line  
+The keenest vision can’t <u>define</u>;  
+So perfect is the blending.
 
 As used in the text, what does the word “define” most nearly mean?
 

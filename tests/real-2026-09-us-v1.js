@@ -129,8 +129,6 @@ The following text is from Hope Jahren’s 2016 memoir <i>Lab Girl</i>. The auth
 
 My strongest memory of our garden is not how it smelled, or even looked, but how it sounded. It might strike you as fantastic, but you really can hear plants growing in the Midwest. At its peak, sweet corn grows a whole inch every single day and as the layers of husk shift slightly to accommodate this expansion, you can hear it as a low continuous rustle if you stand inside the rows of a cornfield on a perfectly still August day.
 
-©2016 by A. Hope Jahren
-
 Which choice best describes the main purpose of the text?
 A. To consider how people’s reactions to a common experience are different from the author’s own reaction
 B. To contrast a steady aspect of the author’s life with the perpetual changes in her environment
