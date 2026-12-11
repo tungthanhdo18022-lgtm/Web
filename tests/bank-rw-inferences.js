@@ -6849,7 +6849,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The theory blames Rapa Nui’s collapse on residents’ carelessness in “despoiling” the palm forests. But the evidence shows residents “adapted to environmental conditions,” and other factors such as disease and conflict “played a crucial role.” So it seems unlikely that the residents’ lack of environmental awareness was what ultimately caused the collapse. Choice A still treats deforestation as a cause of collapse, Choice B introduces political issues the text never mentions, and Choice D is about fiction, not what the evidence shows.
 
 86.
 
@@ -6864,7 +6864,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Noxious moths emit ultrasonic pulses that warn bats away, and bats learn to avoid moths making those signals. The calpine moths “do not produce noxious compounds,” yet their pulses “closely resemble” the warning signals of noxious dalcerid moths. A harmless species copying a harmful species’ signal would gain protection from bats, which is exactly the phenomenon Choice D describes.
+
+Choice A goes beyond the text, which says nothing about how prevalent such signaling is compared with earlier studies. Choice B is wrong because it describes mimicry between two unpalatable species, but the calpine moths are not noxious. Choice C contradicts the logic of the study: nothing in the text shows bats telling the mimic apart from the noxious moths, so the researchers had no basis to call the mimicry ineffective.
 
 87.
 
@@ -6879,7 +6881,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text warns that a lack of artifacts might reflect a real cultural shift or might just be an effect of “gaps in the archaeological record.” The dataset shows a “steep drop” in gold artifacts beginning around 1500 BCE. If many more sites from after 1500 BCE are in the dataset than sites from before it, the later period is better sampled, not more poorly sampled. A drop in gold objects despite more sites cannot be blamed on a gap in the record, so it likely reflects genuine cultural change.
+
+Choice A compares the Caucasus with sites outside the region and says nothing about a change over time within it. Choice B links gold finds to distance from gold sources, which does not address whether the drop after 1500 BCE is real. Choice D compares two sites with each other and does not involve the change before and after 1500 BCE.
 
 88.
 
@@ -6894,7 +6898,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Lomahaftewa keeps her culture alive through technique: she uses abstract motifs from Hopi arts instead of the European figurative mode. Abeyta, “on the other hand,” uses the European figurative mode but takes his subject matter from his own tribe’s traditions, so he transmits his culture through content rather than through a tribally specific technique. Choices B, C and D attribute beliefs or doubts about styles of art to Abeyta that the text never mentions.
 
 89.
 
@@ -6909,7 +6913,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Tan and Goh found a link between positive attitudes and purchase intentions for environmentally sustainable residences. The second team measured attitudes toward a different good, a mobile phone, and used Tan and Goh’s finding to conclude that the group with the most positive attitude would be most likely to buy the phone. That reasoning only works if the attitude–purchase link found for homes also holds for phones, that is, if the type of good does not substantially change the relationship.
+
+Choice B concerns what shapes consumers’ attitudes, but the researchers measured attitudes directly and did not need to explain them. Choice C is unnecessary because the researchers surveyed South Korean attitudes themselves rather than borrowing Malaysian ones. Choice D raises the actual sustainability of goods, which plays no part in the researchers’ reasoning.
 
 90.
 
@@ -6924,7 +6930,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Echo sounder mapping has “limitations” in blue holes, so the researchers used a CTD profiler, which recorded depths around 420 meters, far deeper than the 274 meters found by echo sounding. That suggests the profiler is better suited to this job. But the profiler “was unable to confirm detection of the bottom,” so another approach is likely needed to find the true maximum depth.
+
+Choice A is wrong because the profiler already reached about 420 meters without confirming the bottom, so the bottom may well be deeper than 420 meters, not between 274 and 420. Choice B is wrong because the text never says the two methods give reliable estimates when used together. Choice C is wrong because the text never says echo sounding is more accurate at greater depths; it gave the shallower reading.
 
 91.
 
@@ -6939,7 +6947,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Biophilic designs connect buildings with nature and use “organic or biomorphic forms,” so curves are common because they recall the shapes of living things such as plants and animals. The other choices are about practicality, a contrast with nature, or regional customs, none of which follows from the text.
 
 92.
 
@@ -6954,7 +6962,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text grants that Percy’s beliefs may have inspired parts of Frankenstein but says the novel “stands on its own as a work of literary genius.” So critics who treat Percy’s influence as the primary motivation risk oversimplifying why Mary Shelley wrote it. The text does not mention other individuals (Choice B), a too-personal reading of both writers (Choice A), or mistaken assumptions about the marriage (Choice D).
 
 93.
 
@@ -6969,7 +6977,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Ants have useful effects but also “negative effects,” such as increasing honeydew-producing species and “spreading pathogens,” so using ants for pest control may have unintended environmental consequences. Choice C ignores these negative effects, Choice B brings in other species the text does not discuss, and Choice D goes too far by saying scientists cannot tell whether ants are a net positive in any situation.
 
 94.
 
@@ -6984,7 +6992,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If the curator is right, the dress was worn in 1865, but the dating shows the sleeves are from 1975–2005, more than a hundred years later. Both can be true only if the original sleeves were replaced long after the dress was made. Choice A does not explain why the sleeves themselves are modern, and Choices B and D make claims about other dresses that the text does not support.
 
 95.
 
@@ -6999,7 +7007,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Stonehenge’s purpose “has long been debated” and that its design and construction “span different time periods,” suggesting its functions shifted over time. Because it changed across eras, its original function remains a point of debate. The text says nothing about Stonehenge’s location (Choice A) or about other monuments (Choice B), and it does not rank religious uses over astronomy (Choice D).
 
 96.
 
@@ -7014,7 +7022,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Incas grew crops on terraces and preserved them by “freeze-drying” them in the cold overnight temperatures. Preserving crops lets people keep them for later, so these methods allowed the Incas to store crops despite the harsh climate. The text does not say they harvested all year (Choice B), that citizens lived longer (Choice C), or that crops were shielded from the cold, which the Incas actually used (Choice D).
 
 97.
 
@@ -7029,7 +7037,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In mice, fruit flies and humans, removing the receptor for an odor makes the animal unable to smell it. Yet mosquitoes lacking the receptor for smelling blood “were still able to find humans.” So researchers cannot assume that mosquitoes follow the same receptor-to-odor pattern as those other animals. Choices B and D contradict the result, and Choice A compares damaged and undamaged mosquitoes, which the study did not do.
 
 98.
 
@@ -7044,7 +7052,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Paleontologists believed an undocumented prehistoric species could not survive undetected, but the coelacanth, thought extinct for sixty-six million years, was found alive in 1938. This suggests a prehistoric species can go undiscovered for longer than expected. The text gives no information on breeding population size (Choice A), ignored evidence (Choice C), or dinosaurs (Choice D).
 
 99.
 
@@ -7059,7 +7067,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The researchers found that memory consolidation, in which the brain “stores” memories “more effectively,” depends on “the amount and quality of sleep.” So more high-quality sleep should improve a person’s ability to retain memories. Choices A and B predict decreases, which the findings do not support, and Choice C is about connections between memories, which the text does not discuss.
 
 100.
 
@@ -7074,7 +7082,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Popol Vuh reflects “pre-colonial Mayan beliefs,” yet some passages show “Catholic and European influence,” suggesting contact with those groups. So scholars would conclude that most of the culture predates colonization but some elements were shaped after contact with European and Catholic ideas. Choice A goes too far by saying all such references should be treated as separate from Mayan belief, Choice C invents the scribe’s knowledge of European languages, and Choice D ignores the European influence that the text points out.
 
 101.
 
@@ -7089,7 +7097,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Engineers want to copy the memory property of neurons in computer memory, and VO2 has “a similar memory property to that of neurons,” so VO2 could be useful for developing computer memory. The text does not say neurons use VO2 (Choice B), that VO2 responds to sensory organs (Choice C), or that engineers can use neurons themselves (Choice D).
 
 102.
 
@@ -7104,7 +7112,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Manufacturing jobs declined in the United States and Canada, yet the total for all three NAFTA countries increased. The only way the total could rise is if Mexico gained more jobs than the other two countries lost combined. The other choices make claims about factories, costs, or types of goods that the text gives no information about.
 
 103.
 
@@ -7119,7 +7127,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The technique starts with an “outrageous or unappealing” request that is likely to be refused, then follows with a more reasonable one. Asking for a 50% raise and then a 5% raise fits that pattern. Choices B and D start with modest requests, and Choice C asks for the more reasonable amount first.
 
 104.
 
@@ -7134,7 +7142,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A valid study must compare leaders with similar people who are not leaders, but it is “hard to anticipate” who will become a leader. So researchers will have trouble building a good control group and making an accurate comparison. The other choices make claims about data quality, former leaders, or group size that the text does not support.
 
 105.
 
@@ -7149,7 +7157,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Los Corchos method works but is “challenging at scale” because coral pieces must be cultivated and moved one by one. The new coating is “simple-to-apply,” made from “inexpensive and abundant” materials, and lasts over six months without maintenance, so it likely can be used far more widely. Choice B contradicts the low cost of the materials, Choice C limits the benefit to elkhorn reefs without support, and Choice D predicts a closer match in natural conditions that the text never suggests.
 
 106.
 
@@ -7164,7 +7172,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Several facts point to a close relationship between the fox and the people. The fox lived at the site “at the same time as human inhabitants,” the people may have “deliberately buried” it, and although wild D. avus mainly ate meat, this fox’s diet, “like that of the humans,” included plants. A fox that ate like humans and was buried by them was likely living with them, perhaps as a companion animal.
+
+Choice B compares how much meat the humans and the fox ate, which the text does not measure. Choice C is wrong because the text only says D. avus resembled a jackal; it compares this fox’s diet with the humans’ diet, not with jackals’. Choice D is about how the people hunted, which the evidence about the fox does not address.
 
 107.
 
@@ -7179,7 +7189,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Scholars are warned that today’s common beliefs “may have been unfamiliar to Tanner and his contemporaries.” Scholars who forget this risk judging the painting by present-day standards that may not fit its time. The other choices introduce ideas the text never mentions, such as conflating views, Tanner’s political activity, or a critique of other artists.
 
 108.
 
@@ -7194,7 +7204,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Around 2,000 years ago, Siberian dogs began interbreeding with Near Eastern breeds, and Near Eastern artifacts such as glass beads appeared. Since the Siberian people show “no evidence of having traveled extensively outside Siberia,” the dogs and artifacts most likely were brought from the Near East to Siberia. Choice B contradicts the lack of travel, and Choices C and D describe specific trades that the text gives no evidence for.
 
 109.
 
@@ -7209,7 +7219,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The model showed that ectotherms’ body temperatures “inexorably decrease toward the ambient temperature,” and the Pacific halibut is an ectotherm. Basking sharks stay 1.0 to 1.5°C above the water temperature, yet their body temperature still “declines as the ambient temperature falls.” So for both the halibut and the basking shark, body temperature depends at least partly on the water temperature.
+
+Choice A compares the variability of tuna and mako body temperatures with the basking shark’s, but the text gives no data on tuna or makos. Choice C is wrong because the basking shark’s temperature does not stay fixed; it falls with the water temperature. Choice D makes the same error for the basking shark and also claims the oceanic whitetip’s temperature varies when the water temperature is stable, which the text never suggests.
 
 110.
 
@@ -7224,7 +7236,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sharma and Dayal found that the more environmentally effective a product is perceived to be, the more likely a consumer is to buy it. College students rated the skin-care product’s environmental effectiveness higher than any other group did, so, if that finding applies, they may be more likely than other groups to buy it. Choice A ignores this difference between groups, and Choices B and D point the opposite way from what the finding predicts.
 
 111.
 
@@ -7239,7 +7251,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Most aerogels are “brittle” and eventually fracture from repeated exposure to high heat. Duan’s aerogel is flexible: it “contracts rather than expands when heated” and “fully recovers” after being compressed to 5% of its volume. That suggests it will be less prone to the brittleness that makes other aerogels break down. The text says nothing about its proportion of air pockets (Choice A), and it gives no reason to think it handles heat worse (Choice B) or rapid heating worse (Choice C).
 
 112.
 
@@ -7254,7 +7266,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The social norm is that the time spent obtaining a gift reflects its thoughtfulness. Digital gift cards can be bought online “from anywhere,” so they take little effort to get, while physical cards may have to be bought in person. Recipients actually view digital cards as “superior” in terms of usage, yet 94.8 percent of participants said giving a physical card is more socially acceptable. This suggests givers see digital cards as low-effort, and so less thoughtful, and wrongly assume recipients value them less.
+
+Choice A is wrong because the issue is the effort to obtain the card, not the effort to use it. Choice B contradicts the text, which says recipients view digital cards as superior. Choice C is wrong because the text gives no sign that the effort of obtaining physical cards makes them less desirable to recipients; the effort is what makes them seem thoughtful.
 
 113.
 
@@ -7269,7 +7283,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the doctors’ status as experts “wasn’t ignored but rather was outweighed” by the “experiential relevance” of the two messengers. Former trial volunteers had gone through the experience participants were considering, while doctors had not. So participants likely judged the volunteers more credible because that shared experience mattered more to them than the doctors’ credentials.
+
+Choice A says participants were skeptical of the doctors’ credentials, but the text says those credentials were not ignored, only outweighed, and it treats the volunteers’ experience as more relevant than the doctors’. Choice C is about how positive the messages were, which the text does not discuss. Choice D focuses on participants’ own experience rather than on the messengers’ experience, which is the point of “experiential relevance.”
 
 114.
 
@@ -7284,7 +7300,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. One theory says bipedalism began in a mostly ground-based knuckle-walking ancestor. The text introduces a contrasting observation with “But”: orangutans stand on two legs in trees while reaching for fruit. This suggests bipedalism may instead have evolved because it helped a tree-dwelling ancestor. The other choices claim things about timing, ground-to-tree movement, or how easily knuckle-walkers moved in trees that the text does not support.
 
 115.
 
@@ -7299,7 +7315,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Earlier models explained early quasars by including “supersonic streaming motions or other extreme and implausible environmental conditions.” Whalen, Latif and colleagues concluded that these quasars could form partly through rare convergences of gases, without such conditions. If that is right, models of the early universe would no longer need those implausible conditions, so they could rest on more credible assumptions.
+
+Choice A claims those conditions were results of quasar formation, which the text never suggests; it says only that they were not needed. Choice B reverses the point: the new conclusion suggests earlier models gave supersonic streaming motions too much importance, not too little. Choice C contradicts the text, which says these quasars are “known to have developed” within the first billion years.
 
 116.
 
@@ -7314,7 +7332,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The songs describe building clam gardens “to foster the healthy development of clams,” a staple food. As clam gardening became more common, clam size and productivity increased even though “harvesting pressure increased.” That supports the idea that the practice in the songs kept clams a sustainable food source. The text does not discuss where the practice came from (Choice A), how closely people follow it today (Choice B), or a shift to other foods (Choice C).
 
 117.
 
@@ -7329,7 +7347,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Digital technologies lowered book production costs, but the decreases were “most significant” in manufacturing and distribution, which happen after authoring, editing and design. So the costs of writing, editing and designing were less affected by the technologies. The text says nothing about long works (Choice A), customer expectations (Choice B), or the number of titles and copies printed (Choice C).
 
 118.
 
@@ -7344,7 +7362,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The weight of thousands of bees “would seem to place immense strain” on the nest, but the bees form pyramids with more bees at the base and fewer at each higher level. The researchers imply that this arrangement may reduce strain on the nest. The other choices mention suffocation, intervention, or wax production, which the text does not discuss.
 
 119.
 
@@ -7359,7 +7377,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ancestral Puebloans “dispersed suddenly in the late 1200s,” abandoning villages that farmed crops and turkeys. Modern Rio Grande Valley turkeys descend partly from Mesa Verde turkeys, with shared genetic markers appearing “only after 1280.” This suggests some Ancestral Puebloans moved to the Rio Grande Valley at that time and brought their farming practices with them. The text says nothing about terrain (Choice A), gives no evidence about turkey raising in the valley before 1280 (Choice C), and shows practices moving from Mesa Verde outward, not the reverse (Choice D).
 
 120.
 
@@ -7374,7 +7392,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Wild tucos are most active during the day, but captive tucos are not, so the lab setting likely interferes with their patterns of rest and activity. Choice A reverses this, and Choices B and C make claims about dark-eyed juncos, for which the text gives no findings.
 
 121.
 
@@ -7389,7 +7407,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says Wace, writing the Roman de Brut in 1155, did not merely adapt Geoffrey’s History but “added to it,” “introducing the famous Round Table.” If the Round Table was introduced by Wace in 1155, it was not part of the earlier Arthurian stories. Vita Sancti Cadoci was composed in the 11th century, before Wace, so the legends its author drew on would not have included the Round Table.
+
+Choice A makes a claim about historical accuracy that the text never discusses. Choice B contradicts the text: since Wace introduced the Round Table, there were no earlier works about it for Geoffrey to have available. Choice C compares the overall content of three works, but the text gives no such comparison.
 
 122.
 
@@ -7404,7 +7424,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Notes show that “much of the collection’s content predates the initial invasion,” but some poems contain “inarguable references” to Spanish beliefs and customs. The best explanation is that most of the collection is older but some material was added after the Spanish invasion. Choice B is about knowledge of Spanish, which the text does not discuss; Choice C is unsupported, since the text does not mention borrowing before the invasion; and Choice D contradicts the word “inarguable.”
 
 123.
 
@@ -7419,7 +7439,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The 2010 census reported nearly double the species of the 2000 census, and the text says this difference was only “partly attributable” to newly described invertebrates. The other factor is uncertainty about “how to evaluate microorganisms as species,” so researchers’ decisions on this question “can be highly consequential.” Because the two censuses had similar counts for vertebrates, plants and algae, much of the remaining difference likely came from microorganisms. That fits Coll and colleagues treating some microorganism differences as separate species where Bianchi and Morri treated them as variation within a species.
+
+Choice A contradicts the text, which says new invertebrates explain the gap only in part. Choice C points the wrong way: being less sensitive to how much a species varies would lead researchers to split more forms into separate species, which would raise Bianchi and Morri’s count, not lower it. Choice D says Coll and colleagues underestimated microorganism species, but the text suggests their higher count came from counting more of them.
 
 124.
 
@@ -7434,7 +7456,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The altered plants, which lacked their own ELF3 protein, flowered like the unmodified plants at 22°C but did not speed up flowering at 27°C. So ELF3 is what lets A. thaliana respond to higher temperatures. Choice A is unsupported, since the text names only one other species; Choice B is about ELF3 production levels, which were not measured; and Choice D wrongly treats 22°C as a minimum for flowering.
 
 125.
 
@@ -7449,7 +7471,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The study found two patterns in zoo chimpanzees. First, vitamin D levels are “lower in spring than in summer,” following the seasonal drop in UVB. Second, “regardless of season,” chimpanzees with unlimited outdoor access have higher vitamin D levels than those with limited access. Putting these together, giving chimpanzees unlimited outdoor access in spring may help make up for the lower UVB of that season.
+
+Choice B is wrong because the text gives no evidence of new adaptations; it says chimpanzees lack such adaptations. Choice C compares the size of the two effects, but the text only says both matter, not which matters more. Choice D concerns how much vitamin D is made per unit of UVB, which the study did not measure.
 
 126.
 
@@ -7464,7 +7488,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Uto-Aztecan languages share many words, including botanical terms, from a common ancestor, but they do not share maize vocabulary, even though all the tribes grow maize. If the family had already split into northern and southern branches before the tribes got maize, each branch would have developed its own maize words, which explains the missing shared vocabulary. Choice A would make shared maize words more likely, not less; Choice B concerns variation within each branch, which the text does not discuss; and Choice C claims the two branches acquired maize at roughly the same time, which the text never supports and which does not fit maize spreading northward from Mexico.
 
 127.
 
@@ -7479,7 +7503,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Shakespeare’s tragedies have broad themes that “still appeal to today’s audiences,” but understanding the history plays “can require a knowledge of several centuries of English history.” So many people today are likely to find the history plays less engaging than the tragedies. The text does not compare Shakespeare with twentieth-century plays (Choice B), rank Romeo and Juliet among the tragedies (Choice C), or discuss experts’ preferences (Choice D).
 
 128.
 
@@ -7494,7 +7518,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Conventional ETL fabrication can lose “up to 80%” of the nanoparticle solution, which increases “the cost of manufacturing at scale,” and spray coating may avoid that problem. So conventional fabrication is likely less suitable for large-scale manufacturing than spray coating. Choices B and C compare it with ETL methods for other architectures or other established methods, which the text never discusses, and Choice D claims the method limits the cells’ effectiveness, which the text does not say.
 
 129.
 
@@ -7509,7 +7533,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both species prefer areas with standing water “for more than 60 days per year,” so neither is very drawn to areas with standing water for far fewer than 60 days. Choice D is wrong because small white herons prefer deep water during breeding season, and the text does not discuss other species (Choice B) or features that attract the other heron (Choice C).
 
 130.
 
@@ -7524,7 +7548,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the 300 series of austenitic stainless steel is “often used for aerospace tubing,” while the 200 series “is used for dishwashers.” It also says the 200 series has “less nickel and more manganese than the 300 series.” So steel for aerospace tubing (300 series) has less manganese than steel for dishwashers (200 series).
+
+Choice A: the magnetic properties come from ferritic steel’s higher iron content, and induction cookers use ferritic steel, while aerospace tubing uses austenitic steel, so nothing suggests the two are similar magnetically. Choice B gets the first part right (both are austenitic, so both have the face-centered cubic structure), but reverses the nickel comparison: the 300 series has more nickel, not less. Choice C misuses the 10.5% figure, which refers to chromium in ferritic steel, not manganese.
 
 131.
 
@@ -7539,7 +7565,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the play’s refusal of narrative coherence “hinges on” the spatial fragmentation created by the venue’s “immense and intricate layout.” If the production depends this heavily on one particular space, it would be hard to reproduce exactly in a venue with a different layout.
+
+Choice A: the text never compares the New York venue with venues from earlier productions. Choice B: the text says audiences cannot experience the whole production, but it never says they find this disappointing; the fragmentation is presented as the point of the play. Choice D: the text mentions no recommended itinerary; audience members wander “at their own pace.”
 
 132.
 
@@ -7554,7 +7582,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The protocol is meant to ensure that Indigenous communities are compensated, but it lets corporations keep their agreements with communities “confidential.” If the agreements are secret, outside observers cannot check whether the compensation in them is fair. Choices A, B and D describe effects (less corporate profit, less research, discouraged learning) that confidentiality would not plausibly cause and that the text does not connect to it.
 
 133.
 
@@ -7569,7 +7597,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says competition “tends to favor intelligence and thus large, complex brains,” and that brains shrank relative to bodies while competition was moderate. So when competition intensified, conditions would favor an increase in brain size relative to body size. The other choices describe effects (a body-size advantage, food shortages, new niches) that the text does not link to stronger competition.
 
 134.
 
@@ -7584,7 +7612,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A valid study needs a control group of people who do not hold office but are “otherwise similar” to office-holders. Because researchers cannot control who wins elections, they cannot easily create such a group, so finding an appropriate control group is difficult. The other choices are not supported: the text says nothing about a lack of data on politicians out of office or about studying only former office-holders, and Choice C contradicts the need for a similar control group.
 
 135.
 
@@ -7599,7 +7627,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The attraction to faces had been seen in social animals that care for their young, which might suggest it is linked to social life or parental care. But Testudo tortoises “live alone and do not engage in parental care,” and their hatchlings still preferred the face-like image. So the attraction is not necessarily an adaptation for social interaction or parental care. Choice A: the text says nothing about stimuli seeming threatening. Choice C contradicts the text, which treats the attraction as innate. Choice D: adult tortoises were not tested.
 
 136.
 
@@ -7614,7 +7642,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Acasta rocks from about 4.02 bya resemble modern rocks formed in a plume setting, but rocks from about 3.75 bya and 3.6 bya resemble modern rocks formed in a subduction setting. So subduction-like processes were occurring by 3.75 bya at the latest. Choice B gets the timing wrong, since the 4.02 bya rocks resemble plume rocks, not subduction rocks. Choice C goes beyond the evidence about a few rock samples, and Choice D: the text never questions the rocks’ ages.
 
 137.
 
@@ -7629,7 +7657,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Infected workers stop doing “their share of labor to sustain the colony,” and uninfected workers must also “feed, groom, and transport them.” So the uninfected workers carry both the extra work left by the infected ants and the work of caring for them. That double burden is the most likely reason their lifespans are shortened.
+
+Choice A: the text never says uninfected workers become infected through caring for infected ants, and infection actually extends lifespan, so exposure would not explain shorter lives. Choice C describes an advantage for uninfected workers, which does not explain why they die sooner. Choice D is about colonies without parasites and the length of the study, which says nothing about why uninfected workers in parasitized colonies live shorter lives.
 
 138.
 
@@ -7644,7 +7674,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Brecht wanted theater to produce “an intellectual rather than an emotional response,” and Cloud 9 shows his influence by placing audiences “at a distance” so they interrogate patriarchy and colonialism. Distance makes audiences less emotionally involved (dispassionate) and lets them think critically about those questions. Choice A focuses on the characters, which Brecht wanted audiences to look beyond. Choice B: the play aims at patriarchy and colonialism, not unrelated topics. Choice C: the text mentions no comparison between Brecht’s Germany and Churchill’s England.
 
 139.
 
@@ -7659,7 +7689,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Deeply saturated colors are usually an “honest signal” of fitness because they require carotenoids, which confer health benefits. Male Ramphocelus tanagers can look deeply saturated through feather microstructures “without the birds necessarily having to maintain a carotenoid-rich diet.” So their color may not reflect their actual fitness, which makes it a possibly dishonest signal. Choice A reverses this: a signal not tied to carotenoids is not honest in the text’s sense. Choice B is unsupported, since the microstructures create the same appearance, and Choice C raises a question the text does not address.
 
 140.
 
@@ -7674,7 +7704,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Consumers expect “faster and faster delivery,” but delivery companies struggle with last-mile logistics, and innovations meant to help create “their own complications.” So consumers’ expectations may be growing faster than companies can realistically meet. Choices B and C bring in volume fluctuations and consumer satisfaction, which the text does not discuss, and Choice D contradicts the text, which shows companies actively trying to solve the problem.
 
 141.
 
@@ -7689,7 +7719,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Gift giving in the guilds “both signaled and conferred social status,” and the craft guilds were made up of “highly discerning producers and consumers.” Peers with that expertise would judge the skill in a handmade gift, so such gifts could maintain and raise a craftsperson’s reputation among peers. Choice A: the text says nothing about keeping techniques secret. Choices B and D compare the craft guilds with the largest guilds in ways the text does not support.
 
 142.
 
@@ -7704,7 +7734,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Marketplaces emerge when people want to trade resources they control for resources they “don’t control.” Scholars underestimated the variety of the Maya landscape, so they assumed different regions produced much the same things. In that case, marketplaces would offer few products different from those people already had, and scholars concluded there were none. Choices A, B and D (outside traders, farming practices, producing surpluses) do not follow from a mistaken belief about ecological diversity.
 
 143.
 
@@ -7719,7 +7749,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Linguists watched meng- start as a tag on social media, spread as a prefix in posts, and then “move into spoken Bahasa Indonesia.” Since similar cases occur in other languages, social media does more than record language change; it helps cause it. The other choices are not supported: the text does not compare informal and formal language, does not single out Bahasa Indonesia as exceptional, and does not call the evidence misleading.
 
 144.
 
@@ -7734,7 +7764,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Small dark herons “prefer areas with extensive canopy cover,” but this “was not true for little blue herons.” So adding tree canopy is less likely to attract little blue herons than small dark herons. The other choices bring in other species, lifespan, or an effect on both herons that the study did not address.
 
 145.
 
@@ -7749,7 +7779,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Monkeys given easy tasks and monkeys given physically demanding tasks were judged “by the same criteria,” so a monkey might fail because the task was hard to do physically, not because it was less intelligent. The results could therefore show differences in cognitive ability that do not really exist. Choices B and D make claims about kinds of tasks the text never discusses, and Choice C concerns other species, which is not the flaw the text describes.
 
 146.
 
@@ -7764,7 +7794,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says mosses need enough sunlight for photosynthesis “but not so much that they risk drying out.” Moss under the semitransparent quartz grew 62% longer shoot tissue than moss on the open soil, which suggests the quartz lets through some light but less of it, so the moss can keep more moisture. Choice A is unsupported, since no other mosses were studied. Choice B contradicts the better growth under quartz, and Choice D: the text says nothing about crystal thickness.
 
 147.
 
@@ -7779,7 +7809,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Dramaturges help writers of plays and musicals “hone the works’ stories and characters,” and some choreographers are also concerned with storytelling and characterization and see their dances as “narrative through movement.” So it is unsurprising that such choreographers would hire dramaturges to refine the narrative elements of their dances. Choices A and D stay in theater and do not connect to choreographers, and Choice C makes a claim about audiences that the text never addresses.
 
 148.
 
@@ -7794,7 +7824,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Calculation Mode aims to minimize “both financial cost and personal inconvenience.” The green plans “cap electricity usage,” which is a kind of personal inconvenience. Since Calculation Mode participants still chose the standard plan “even when the green option was cheaper,” they likely judged that the inconvenience of the cap outweighed the savings.
+
+Choice A: the text gives no evidence that Calculation Mode participants ignored the savings, or that the other groups did either. Choice B: social impact belongs to the Role Mode, and the text says nothing about what Calculation Mode participants did or did not realize about themselves. Choice D: the text says the green option was cheaper, and nothing suggests participants doubted this; the cap on usage explains their choice without any doubt about cost.
 
 149.
 
@@ -7809,7 +7841,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The modern alpaca gets only 64 percent of its genetic material from its wild ancestor (the vicuña), while the llama gets 95.5 percent from its wild ancestor (the guanaco). Since the interbreeding mixed the two, it left alpacas much further from their wild ancestor than llamas are from theirs. Choice B is wrong because the interbreeding happened only 400 to 600 years ago, long after the alpaca was domesticated about 7,000 years ago. Choices A and D make claims about genetic diversity and wild populations that the text does not address.
 
 150.
 
@@ -7824,7 +7856,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Larval reef fish are drawn toward light, and for A. ocellaris, incubation in the presence of ALAN “completely inhibited hatching.” So if these fish settled in areas regularly exposed to ALAN, their reproductive success would be at risk. Choices A and D contradict the text, which says ALAN had “no significant effect” on spawning frequency or fertilization. Choice C compares A. ocellaris with other species that were not studied.
 
 151.
 
@@ -7839,7 +7871,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. These scientists say the known benefits of sleep seem “insufficient to explain” why prolonged deep sleep became so widespread despite its risks. This implies that deep sleep likely has other benefits that have not yet been discovered. The other choices make broad claims about most traits or about priorities in research that the text does not make.
 
 152.
 
@@ -7854,7 +7886,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Specificity is “the probability of returning a negative result in the absence of the focal pathogen.” In store-bought pear juice (a real-world food), the paper turned purple only in the O157:H7 test, which shows the aptamers bound to their target. The papers stayed pink in the tests with other E. coli strains and other bacteria, which means the tests correctly gave negative results when the focal pathogen was absent: a high degree of specificity.
+
+Choice A compares specificity across different focal pathogens, but only aptamers targeting O157:H7 were tested. Choice B is not supported: the other E. coli strains did not cause false positives, so the results give no evidence that their similarity to O157:H7 creates uncertainty. Choice C assumes the aptamers tend to bind to other strains, but the pink papers suggest they did not.
 
 153.
 
@@ -7869,7 +7903,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ethnographers have analyzed Indigenous songs for decades but have “only recently” recognized that many songs encode ecological knowledge. So they may want to look again at their earlier analyses with this new perspective in mind. Choice A reverses the new view, and Choices C and D raise issues (influence between peoples, individual versus social use) that the text does not discuss.
 
 154.
 
@@ -7884,7 +7918,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text states that volunteering is good “for society as a whole,” yet only 6% of youths surveyed think volunteering helps fix problems in society overall. So volunteering may be even more helpful than many young people realize. The other choices are not supported: the survey says nothing about where youths can volunteer or how to find opportunities, and Choice C makes a comparison the text does not make.
 
 155.
 
@@ -7899,7 +7933,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says much of the knowledge of plants’ medicinal uses is “reflected in the vocabulary” of Indigenous languages. So by keeping these languages in use, tribal nations also preserve that knowledge about medicinal plants. The other choices go beyond the text: preserving a language does not add new plants to it, move terms into English, or give physical access to plants.
 
 156.
 
@@ -7914,7 +7948,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A handedness study needs “a minimum of 176 individuals” to give a representative result, but Aruguete’s study had 27 and Goodall’s had 8. Since neither study is large enough, neither provides enough evidence for a meaningful comparison. Choices A and D wrongly call Aruguete’s study reliable, and Choice C claims Goodall made a specific error, which the text does not support.
 
 157.
 
@@ -7929,7 +7963,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Polynesian varieties diverged from South American ones “over 100,000 years ago,” but Polynesia was “peopled only in the last three thousand years.” The plant was therefore in Polynesia long before any people were, so humans likely played no role in bringing it there. Choices A and D make claims about when and what was cultivated or domesticated that the DNA findings do not address, and Choice B contradicts the 100,000-year divergence.
 
 158.
 
@@ -7944,7 +7978,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Interruptions increase enjoyment of a pleasant experience, and the researchers expected the “opposite effect” for an unpleasant one. So they expected participants whose noise was interrupted to rate the experience as more negative than those who heard it without breaks. The other choices (growing irritation, time, volume) are not the opposite of increased enjoyment.
 
 159.
 
@@ -7959,7 +7993,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If some artifacts date from the thirteenth century but the settlement was not founded until the fourteenth century, the artifacts existed before the settlement did. They must therefore have been made elsewhere and brought to Kuulo Kataa later, for example through trade or migration. The other choices do not resolve the conflict between the two dates.
 
 160.
 
@@ -7974,7 +8008,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Isla specializes in the Nazca Lines yet did not recognize the whalelike figure, and he searched for it “from the air” with a drone over a wide area. This suggests he thought the figure was somewhere he had not come across on the ground. Choices A and D make claims about the whale species and the figure’s age that the text never raises, and Choice B contradicts his decision to search in Peru.
 
 ## Reading and Writing
 
@@ -7991,7 +8025,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Starving urchins in barrens are less appealing to “many predators” because they are less nutritious. Yet the sunflower sea stars chose the nutritionally poor urchin in 37.5% of trials, not far below the 42.7% for the rich urchin. So these sea stars do not always avoid poor urchins. Since barrens are full of poor urchins, a recovery of the declining sunflower sea star population could help control urchin barrens.
+
+Choice A: the study offered only urchins, so it says nothing about other marine animals. Choice B: the sea stars did feed on both kinds of urchins, and the text says nothing about how well they thrive in kelp forests. Choice C: the study did not compare sunflower sea stars with other sea star species.
 
 2.
 
@@ -8006,7 +8042,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Perovskite captures “the blue range” of light while silicon captures “the red range,” and only the combination reaches 29.5% or more, since perovskite alone is “no more efficient” than silicon. So the combined cells are more efficient because together they use more of the solar spectrum. Choice B contradicts the statement about perovskite-only cells. Choices C and D go beyond the text, which neither dismisses solar power nor discusses other minerals.
 
 3.
 
@@ -8021,7 +8057,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The farmers used Haudenosaunee techniques, but few of them had “seen Haudenosaunee farms firsthand,” and independent invention is ruled out. So they most likely learned the techniques from other people who were more directly influenced by the Haudenosaunee. The other choices bring in crop suitability, other regions, or a later date, none of which explains how the farmers learned the techniques.
 
 4.
 
@@ -8036,5 +8072,5 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A chicken cries out only when another chicken is present. In the second condition another chicken is visible, so the subject would cry out. In the first condition, a chicken that cannot recognize itself would mistake its reflection for another chicken and also cry out. So without self-recognition, the subject would likely cry out in both conditions. Choice A ignores that another chicken is visible in the second condition, Choice C wrongly has the subject stay silent in that condition, and Choice D concerns something the study did not test.
 `});
