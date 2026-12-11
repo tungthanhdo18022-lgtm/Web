@@ -342,11 +342,13 @@ A. nations; Estonia
 B. nations: Estonia
 C. nations Estonia
 D. nations, Estonia
-Answer: D
+Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Estonia and Norway” tells which of the thirty-eight member countries the writer means, so the names are essential information and are not set off by punctuation. No comma, colon or semicolon belongs between “fellow OECD nations” and the names that identify them, just as no comma would come between “member nation” and “Finland.”
+
+Choice D treats the names as extra, removable information, but without them the sentence would not say which nations had these prices. Choice B’s colon cannot follow “OECD nations,” which is not a complete clause, and choice A’s semicolon would cut the sentence into two fragments.
 
 23.
 
@@ -3715,11 +3717,13 @@ A. empowerment—not only in India—
 B. empowerment not only in India,
 C. empowerment, not only in India,
 D. empowerment—not only in India
-Answer: B
+Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The dash after “empowerment” introduces the phrase that explains where the women hoped to promote it: “not only in India but also around the world.” The paired conjunction “not only… but also” links two parallel phrases and takes no punctuation between its parts.
+
+Choice B puts an unneeded comma before “but also,” splitting the paired conjunction. Choice A’s second dash and choice C’s second comma do the same, cutting “not only in India” off from “but also around the world.”
 
 72.
 
@@ -6957,11 +6961,13 @@ A. nations; Colombia
 B. nations, Colombia,
 C. nations, Colombia
 D. nations Colombia
-Answer: C
+Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Colombia and Iceland” tells which of the thirty-eight member countries the writer means, so the names are essential information and are not set off by punctuation. Nothing should separate “the fellow OECD nations” from the names that identify them.
+
+Choices B and C use commas to treat the names as extra, removable information, but without them the sentence would not say which nations had these prices. Choice A’s semicolon would cut the sentence into two fragments.
 
 102.
 

@@ -48,7 +48,7 @@ Days per Winter That Lakes Have Surface Ice
 
 It is common for freshwater lakes near or above a latitude of 45° north of the equator, like Lake Mjøsa in Norway, to accumulate surface ice in winter. The amount and duration of ice depends on many factors, including local weather conditions as well as the lake’s depth, volume, and surface area, but a climate researcher claims that some lakes in these latitudes have seen a decline in the duration of ice between the early 1980s and the mid-2000s.
 
-Which choice best describes data from the graph that support the researcher’s claim?
+Which choice best describes data from the table that support the researcher’s claim?
 A. Näckten had approximately 175 days of ice in the winter of 1980–81 and approximately 135 days of ice in the winter of 2005–06.
 B. None of the three lakes had fewer days of ice in the winter of 1980–81 than they did in the winter of 2005–06.
 C. Spirit Lake had approximately 100 days of ice in the winter of 1980–81 and approximately 125 days of ice in the winter of 2005–06.
@@ -241,7 +241,7 @@ Women Judges and Magistrates on High Courts, 2009–2013
 
 A report from an international organization that monitors the numbers of women serving as judges or magistrates on various nations’ highest courts, such as the Supreme Court of Justice and the Constitutional Court in Belgium and the Supreme Court in Honduras, indicates that, other than the countries that had more women on these courts in 2013 than in 2009, for some the number in 2013 was less than that in 2009, and for others it was the same in both years. For instance, the number of women judges and magistrates on high courts in _____
 
-Which choice most effectively uses data from the graph to complete the example?
+Which choice most effectively uses data from the table to complete the example?
 A. Belgium was the same in 2013 as in 2009, but it had more women on its high courts than either Armenia or Honduras did in 2013.
 B. Honduras was lower in 2013 than in 2009, whereas the number in Belgium was the same in 2013 as in 2009.
 C. Armenia was greater in 2013 than in 2009, whereas the number in Honduras was lower in 2013 than in 2009.
@@ -392,12 +392,12 @@ Which choice most effectively uses data from the table to complete the statement
 A. 2,285 square miles.
 B. 707 square miles.
 C. 1,583 square miles.
-D. 6,693 square miles.
+D. 6,963 square miles.
 Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice A is correct. The table lists the Blackfeet Nation in Montana with an area of 2,285 square miles. Choice B is the Northern Cheyenne Tribe’s area, Choice C is the Mandan, Hidatsa, and Arikara Nation’s, and Choice D (6,693) does not appear in the table.
+Explanation: Choice A is correct. The table lists the Blackfeet Nation in Montana with an area of 2,285 square miles. Choice B is the Northern Cheyenne Tribe’s area, Choice C is the Mandan, Hidatsa, and Arikara Nation’s, and Choice D is the Cherokee Nation’s area, which is in Oklahoma.
 
 21.
 
@@ -586,7 +586,7 @@ Humility Scores for Participants’ Scenario Responses
 
 Jia Hu and colleagues hypothesized that workplace leaders who reflect on lessons learned from past mistakes are likely to exhibit more humility than leaders who don’t engage in such reflection. To test this, the team placed 301 managers in one of three groups. Participants in two experimental groups were asked to reflect on a mistake, one group focusing on a mistake that resulted in learning and the other group focusing on a mistake that didn’t result in learning. Participants in a control group were asked to reflect on their daily routine. All the participants then described how they would respond to a workplace scenario. After evaluating the responses for evidence of humility, the researchers concluded that their hypothesis was correct.
 
-Which choice best describes data in the graph that support the researchers’ conclusion?
+Which choice best describes data in the table that support the researchers’ conclusion?
 A. The managers who reflected on a past mistake that resulted in learning exhibited more humility on average than the managers in the other two groups did.
 B. None of the three groups’ average humility scores exceeded 3.5.
 C. The managers in the control group exhibited only slightly less humility on average than the managers in the two experimental groups did.
@@ -825,7 +825,7 @@ Percentage of Maize Exported by Three Countries for Marketing Years 2009/2010–
 
 Argentina, Brazil, and the United States are among the world’s leading producers of maize (corn), and each country exports a certain percentage of maize each marketing year, which runs from March to February in Argentina and Brazil and from September to August in the United States. A student is researching those percentages and finds that for the marketing year 2012/2013, the percentage of maize exported by ______
 
-Which choice most effectively uses data from the graph to complete the text?
+Which choice most effectively uses data from the table to complete the text?
 A. Argentina decreased from the previous marketing year but remained the highest among the three countries.
 B. Brazil exceeded the percentage exported by Argentina for the first time.
 C. the United States reached its highest point during the five marketing years.
@@ -861,7 +861,7 @@ Orientation of Leaf Pairs in Grapevines
 
 Auxins are a class of hormones that influence plant growth, including leaf orientation (the tendency of leaves to be larger on one side of their long central axis than the other). University of California, Berkeley biologist Ciera Martinez and colleagues noted that in certain plants in which leaves grow in pairs, auxins will typically be concentrated in opposite sides of each leaf in the pair (e.g., on the left side of one leaf in the pair and the right side of the other). Accordingly, they hypothesized that paired leaves should tend to show opposite-side orientation, and they tested their hypothesis by examining paired leaves from several species of grapevines.
 
-Which choice best describes data from the graph that support Martinez and colleagues’ hypothesis?
+Which choice best describes data from the table that support Martinez and colleagues’ hypothesis?
 A. Although the number of leaf pairs showing same-side orientation is fairly high in the riverbank grape, it is much lower in both the Amur grape and graybark grape.
 B. In the riverbank grape, graybark grape, and Amur grape, all the leaf pairs show opposite-side orientation.
 C. Although the exact ratio varies by species, the riverbank grape, graybark grape, and Amur grape all show more leaf pairs with opposite-side orientations than with same-side orientations.
@@ -1213,7 +1213,7 @@ Days per Winter That Lakes Have Surface Ice
 
 It is common for freshwater lakes near or above a latitude of 45° north of the equator, like Opeongo Lake in Canada, to accumulate surface ice in winter. The amount and duration of ice depends on many factors, including local weather conditions as well as the lake’s depth, volume, and surface area, but a climate researcher claims that some lakes in these latitudes have seen a decline in the duration of ice between the early 1980s and the mid-2000s. She cites as a typical example _____
 
-Which choice most effectively uses data from the graph to complete the researcher’s example?
+Which choice most effectively uses data from the table to complete the researcher’s example?
 A. both Lake Neusiedl and Oulujärvi, which had fewer than 195 days of ice in the winter of 1980–81.
 B. Oulujärvi, which had fewer days of ice in the winter of 2005–06 than it did in the winter of 1980–81.
 C. Lake Neusiedl, which had more days of ice in the winter of 2005–06 than it did in the winter of 1980–81.
@@ -1332,7 +1332,7 @@ Forest Area for Three Land Use Capability Classes in the Chorotega Region, Costa
 | 1986 | 525 | 350 | 260 |
 | 2000 | 975 | 1025 | 505 |
 
-To understand the extent of deforestation in the Chorotega region of Costa Rica, Juan Pablo Arroyo Mora and colleagues used historical aerial photography and remote sensing data to track changes in the forest cover area across different land use capability classes (categories that indicate possible uses of forest land). Due to the Chorotega region’s accessibility, various types of forested areas were converted to cattle pasture as rising international meat prices drove a cattle ranching boom in the 1960s and 1970s. By the mid-1980s, however, increased public awareness and environmental reforms, along with a decline in meat prices, triggered a natural regrowth process, as evident by the ______
+To understand the extent of deforestation in the Chorotega region of Costa Rica, Juan Pablo Arroyo-Mora and colleagues used historical aerial photography and remote sensing data to track changes in the forest cover area across different land use capability classes (categories that indicate possible uses of forest land). Due to the Chorotega region’s accessibility, various types of forested areas were converted to cattle pasture as rising international meat prices drove a cattle ranching boom in the 1960s and 1970s. By the mid-1980s, however, increased public awareness and environmental reforms, along with a decline in meat prices, triggered a natural regrowth process, as evident by the ______
 
 Which choice most effectively uses data from the graph to complete the assertion?
 A. decrease in the forest cover area for all classes from 1960 to 1979.
@@ -1500,7 +1500,7 @@ Annual Average Hours of Highway Traffic Delay per Auto Commuter
 
 In a college course on urban affairs, a student asserts that increased traffic congestion in the United States in the 1990s was present both in very large cities such as New York City, New York, and smaller areas such as Albany-Schenectady-Troy, New York, and Beaumont, Texas; though those smaller areas may have been less affected by traffic congestion than very large cities, this congestion also worsened in them over time.
 
-Which choice best describes data from the graph that support the student’s claim?
+Which choice best describes data from the table that support the student’s claim?
 A. In at least one of the three urban areas shown, the amount of traffic delay was less than 20 hours per commuter per year at one point between 1990 and 2000.
 B. In 1992, the amount of traffic delay in the New York City, New York, area was less than 30 hours per commuter per year.
 C. While the annual number of hours of traffic delay per commuter was always lower in the Albany-Schenectady-Troy, New York, area than in the New York City, New York, area for each year between 1990 and 2000, the amount of traffic delay rose in both areas during this period.
@@ -1620,7 +1620,7 @@ Explanation: Choice B is correct. A lower heart rate is the text’s measure of 
 Memoirs of Elleanor Eldridge is an 1838 historical account by Elleanor Eldridge and Frances Harriet Whipple Green. In the book, the authors assert that people don’t need to be famous to be worthy of memoirs, writing, ______
 
 Which quotation from Memoirs of Elleanor Eldridge most effectively illustrates the claim?
-A. “Then let no one turn with too much [fussiness] from the simple story of the humble Eleanor, though it may contain few, or none, of the thrilling charms of poetry and passion.”
+A. “Then let no one turn with too much [fussiness] from the simple story of the humble Elleanor, though it may contain few, or none, of the thrilling charms of poetry and passion.”
 B. “There is often a kind of [deceptive] light, playing around such [famous] names, calculated to dazzle and mislead, by their false luster, until the eye can no longer receive the pure light of Truth, or the mind appreciate real excellence, or intrinsic worth.”
 C. “It should not be considered essential to the interest and value of biography, that its subject be of exalted rank, or illustrious name.”
 D. “How careful ought we to be to speak nothing but the truth, even in regard to the most trifling circumstances; and not only so, but to be well assured that what we suppose to be true, is truth, before we receive it as such.”
@@ -1658,9 +1658,9 @@ Explanation: Choice B is correct. The hypothesis predicts that immature males di
 Water flowing around an obstruction creates vortices (patterns of swirls) of varying size; by detecting the vortices, fish can determine the size and position of the obstruction. Testing by Yuzo R. Yanagitsuru, Otar Akanyeti, and James C. Liao using models of three head shapes—narrow (low ratio of width to length), intermediate, and wide (high ratio of width to length)—showed that for large vortices, fish with intermediate heads would be better able than narrow-headed fish to distinguish between vortices and general turbulence in the water. A second research team has therefore hypothesized that in low-visibility conditions, intermediate-headed fish will be more likely than narrow-headed fish to detect obstructions that create large vortices.
 
 Which finding, if true, would most directly support the second research team’s hypothesis?
-A. A study using obstructions that created large vortices in low-visibility conditions found that some specimens of the intermediate-headed black sea bass (Centropristis striates) bumped into the obstructions more often than other specimens of the same fish did.
-B. A study using obstructions that created large vortices in low-visibility conditions found that the narrow-headed flat needlefish (Ablennes hians) bumped into obstructions more often than the intermediate-headed black sea bass (Centropristis striates) did.
-C. A study using obstructions that created large vortices in low-visibility conditions found that the intermediate-headed black sea bass (Centropristis striates) bumped into the obstructions just as often as the narrow-headed flat needlefish (Ablennes hians) did.
+A. A study using obstructions that created large vortices in low-visibility conditions found that some specimens of the intermediate-headed black sea bass (Centropristis striata) bumped into the obstructions more often than other specimens of the same fish did.
+B. A study using obstructions that created large vortices in low-visibility conditions found that the narrow-headed flat needlefish (Ablennes hians) bumped into obstructions more often than the intermediate-headed black sea bass (Centropristis striata) did.
+C. A study using obstructions that created large vortices in low-visibility conditions found that the intermediate-headed black sea bass (Centropristis striata) bumped into the obstructions just as often as the narrow-headed flat needlefish (Ablennes hians) did.
 D. A study using obstructions that created large vortices in low-visibility conditions found that the flat needlefish (Ablennes hians), which has a relatively narrow head, bumped into more than half of the obstructions.
 Answer: B
 Domain: Information and Ideas
@@ -1681,7 +1681,7 @@ Women Judges and Magistrates on High Courts, 2009–2013
 
 A report from an international organization that monitors the numbers of women serving as judges or magistrates on various nations’ highest courts, such as the Supreme Court in Sweden and the Supreme Court in Honduras, indicates that among the countries that had a different number of women on these courts in 2013 than they had in 2009, the number increased in some countries but decreased in others. For instance, the number of women judges and magistrates on high courts in ______
 
-Which choice most effectively uses data from the graph to complete the example?
+Which choice most effectively uses data from the table to complete the example?
 A. Honduras was lower in 2013 than in 2009, whereas the number in Sweden was the same in 2013 as in 2009.
 B. Kenya was greater in 2013 than in 2009, whereas the number in Honduras was lower in 2013 than in 2009.
 C. Kenya was greater in 2013 than in 2009, whereas the number in Sweden was the same in 2013 as in 2009.
@@ -1853,7 +1853,7 @@ Average Overlap between Immature Orangutans’ Diets (ID) and Their Mothers’ D
 
 Male orangutans typically disperse from the territory in which they were born when they reach maturity, whereas females typically do not. Beatrice Ehmann and her colleagues showed that this difference in life trajectory is reflected in the diets of immature orangutans, with females’ diets overlapping more with their mothers’ diets than males’ diets do. For example, on average, individual 9’s mother shared approximately _____
 
-Which choice most effectively uses data from the graph to complete the example?
+Which choice most effectively uses data from the table to complete the example?
 A. 16% of its diet with individual 9’s diet, whereas individual 12’s mother shared approximately 72% of its diet with individual 12’s diet.
 B. 81% of its diet with individual 9’s diet, whereas individual 12’s mother shared approximately 72% of its diet with individual 12’s diet.
 C. 81% of its diet with individual 9’s diet, whereas individual 12’s mother shared approximately 20% of its diet with individual 12’s diet.
@@ -1935,7 +1935,7 @@ Volcanoes Active since 1800 and since 1960 in Two Countries
 
 A student is collecting data about countries with volcanoes that have been active in the time since 1800 and in the time since 1960. The student records that Nicaragua has _____
 
-Which choice most effectively uses data from the graph to complete the statement?
+Which choice most effectively uses data from the table to complete the statement?
 A. no volcanoes that have been active since 1800.
 B. the same number of volcanoes that have been active since 1800 as Tanzania has.
 C. more volcanoes that have been active since 1960 than Tanzania has.
@@ -1974,7 +1974,7 @@ Women Judges and Magistrates on High Courts, 2009–2013
 
 A report from an international organization that monitors the numbers of women serving as judges or magistrates on various nations’ highest courts, such as the Supreme Court in Sweden and the Supreme Court of Justice in Uruguay, indicates that among the countries that had a different number of women on these courts in 2013 than they had in 2009, the number increased in some countries but decreased in others. For instance, the number of women judges and magistrates on high courts in _____
 
-Which choice most effectively uses data from the graph to complete the example?
+Which choice most effectively uses data from the table to complete the example?
 A. Sri Lanka was greater in 2013 than in 2009, whereas the number in Sweden was the same in 2013 as in 2009.
 B. Uruguay was lower in 2013 than in 2009, whereas the number in Sweden was the same in 2013 as in 2009.
 C. Sri Lanka was greater in 2013 than in 2009, whereas the number in Uruguay was lower in 2013 than in 2009.
@@ -2277,12 +2277,12 @@ Which choice best describes data from the table that weaken the student’s clai
 A. Although agricultural exports from Mexico decreased over the five years before NAFTA, a reversal in this trend was observed over the five years after Mexico joined NAFTA.
 B. Although agricultural exports from Chile grew over the five years after Chile joined CLFTA, their growth rate was even higher in the five years before CLFTA.
 C. All the countries shown had positive growth in agricultural exports over the five years after joining their respective FTAs, but their rates of export growth varied.
-D. Over the five years after Honduras joined CAFTA-DR, agricultural exports from Honduras grew at a rate of about 28.8 percent, which is higher than the rate over the five years before Honduras joined the agreement.
+D. Over the five years after Honduras joined CAFTA-DR, agricultural exports from Honduras grew at a rate of about 27.8 percent, which is higher than the rate over the five years before Honduras joined the agreement.
 Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice B is correct. Chile’s agricultural export growth rate was 26.5 before CLFTA but only 10 after it, so joining the FTA was followed by a lower growth rate, which weakens the claim. Choices A and D describe increases in growth rate (Mexico and Honduras), which support the claim (and the table shows 27.8 for Honduras, not 28.8). Choice C says nothing about how the rates changed after joining.
+Explanation: Choice B is correct. Chile’s agricultural export growth rate was 26.5 before CLFTA but only 10 after it, so joining the FTA was followed by a lower growth rate, which weakens the claim. Choices A and D describe increases in growth rate (Mexico and Honduras), which support the claim. Choice C says nothing about how the rates changed after joining.
 
 120.
 
@@ -2470,12 +2470,12 @@ Which choice best describes data from the table that weaken the student’s clai
 A. Although agricultural exports from Nicaragua grew over the five years after Nicaragua joined CAFTA-DR, their growth rate was even higher in the five years before CAFTA-DR.
 B. All the countries shown had positive growth in agricultural exports over the five years after joining their respective FTAs, but their rates of export growth varied.
 C. Although agricultural exports from Mexico decreased over the five years before NAFTA, a reversal in this trend was observed over the five years after Mexico joined NAFTA.
-D. Over the five years after El Salvador joined CAFTA-DR, agricultural exports from El Salvador grew at a rate of about 21.8 percent, which is higher than the rate over the five years before El Salvador joined the agreement.
+D. Over the five years after El Salvador joined CAFTA-DR, agricultural exports from El Salvador grew at a rate of about 21 percent, which is higher than the rate over the five years before El Salvador joined the agreement.
 Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice A is correct. Nicaragua’s agricultural export growth rate was 23 before CAFTA-DR but only 16.7 after it, so joining the FTA was followed by a lower growth rate, which weakens the claim. Choices C and D describe increases in growth rate (Mexico and El Salvador), which support the claim (and the table shows 21 for El Salvador, not 21.8). Choice B says nothing about how the rates changed after joining.
+Explanation: Choice A is correct. Nicaragua’s agricultural export growth rate was 23 before CAFTA-DR but only 16.7 after it, so joining the FTA was followed by a lower growth rate, which weakens the claim. Choices C and D describe increases in growth rate (Mexico and El Salvador), which support the claim. Choice B says nothing about how the rates changed after joining.
 
 130.
 
@@ -2868,7 +2868,7 @@ Explanation: Choice B is correct. Saying that thinking about a pleasure to come 
 Cardiff, Wales, has installed engineered structures—mainly breakwalls—along 87% of its shoreline to protect infrastructure from storm surges and other hazards, a practice known as shoreline hardening. Investigating the impact of such structures on waterbird communities at various sites in the Chesapeake Bay on the US East Coast, Diann Prosser et al. hypothesized that shoreline hardening more negatively affects waterbirds than does land development for uses such as housing or agriculture. To evaluate the responses of local waterbird species, including the osprey, to landscape alterations, the researchers utilized the Index of Waterbird Community Integrity (IWCI), on which a low score corresponds to low community integrity.
 
 Which finding, if true, would most directly support the researchers’ hypothesis?
-A. Waterbird communities at Back River, a site with a relatively high percentage of developed land and a relatively low percentage of hardened shoreline, had higher average IWCI scores than did waterbird communities at Margothy, a site with a lower percentage of developed land but a higher percentage of hardened shoreline.
+A. Waterbird communities at Back River, a site with a relatively high percentage of developed land and a relatively low percentage of hardened shoreline, had higher average IWCI scores than did waterbird communities at Magothy, a site with a lower percentage of developed land but a higher percentage of hardened shoreline.
 B. Waterbird communities at Langford, a site with a relatively high percentage of developed land and a relatively low percentage of hardened shoreline, had lower average IWCI scores than did waterbird communities at Mill, a site with a lower percentage of developed land but a higher percentage of hardened shoreline.
 C. Waterbird communities at Stony and Curtis, two sites with relatively high percentages of developed land and hardened shoreline, had similar IWCI scores, whereas waterbird communities at Ware and Honga, two sites with relatively low percentages of developed land and hardened shoreline, had widely differing IWCI scores.
 D. Waterbird communities at Old Road, a site with a relatively high percentage of developed land and hardened shoreline, had lower average IWCI scores than did waterbird communities at Onancock, a site with a relatively low percentage of developed land and hardened shoreline.
@@ -2876,7 +2876,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice A is correct. The hypothesis is that hardened shoreline harms waterbirds more than developed land does. Back River (more development, less hardening) had higher IWCI scores, meaning healthier communities, than Margothy (less development, more hardening), so hardening is linked to the worse outcome. Choice B shows the opposite, Choice C does not compare development with hardening, and Choice D has high levels of both at one site, so it cannot separate their effects.
+Explanation: Choice A is correct. The hypothesis is that hardened shoreline harms waterbirds more than developed land does. Back River (more development, less hardening) had higher IWCI scores, meaning healthier communities, than Magothy (less development, more hardening), so hardening is linked to the worse outcome. Choice B shows the opposite, Choice C does not compare development with hardening, and Choice D has high levels of both at one site, so it cannot separate their effects.
 
 150.
 
@@ -3616,7 +3616,7 @@ Which statement, if true, would account for data shown in the table and would il
 A. In early 2019, unusually heavy rains washed excessive nutrients into the bay, leading to algal blooms that prevented sunlight from reaching many seagrass species.
 B. In early 2018, a fungal infection that affects widgeon grass and eelgrass but does not affect other types of seagrass spread through the bay.
 C. Between 2012 and 2017, the total area covered by widgeon grass and the total area covered by all types of seagrass increased as water temperatures in the bay increased.
-D. Water temperatures in the bay increased slowly from 2012 to 2018. But in early 2019 there was an unprecedently large increase in temperatures, which reached levels that can be tolerated by few seagrass species other than widgeon grass.
+D. Water temperatures in the bay increased slowly from 2012 to 2018. But in early 2019 there was an unprecedentedly large increase in temperatures, which reached levels that can be tolerated by few seagrass species other than widgeon grass.
 Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
@@ -4158,7 +4158,7 @@ Annual Number of Forest Patches for Three Land Use Capability Classes in the Cho
 | 1986 | 1330 | 1390 | 1495 |
 | 2000 | 1450 | 1570 | 1590 |
 
-To understand the extent of deforestation in the Chorotega region of Costa Rica, Juan Pablo Arroyo Mora and colleagues used historical aerial photography and remote sensing data to track changes in the total number of forest patches in areas of different land use capability classes (categories that indicate possible uses of forest land). Due to the Chorotega region’s accessibility, various types of forested areas were converted to cattle pasture as rising international meat prices drove a cattle ranching boom in the 1960s and 1970s: this conversion is evident in the ______
+To understand the extent of deforestation in the Chorotega region of Costa Rica, Juan Pablo Arroyo-Mora and colleagues used historical aerial photography and remote sensing data to track changes in the total number of forest patches in areas of different land use capability classes (categories that indicate possible uses of forest land). Due to the Chorotega region’s accessibility, various types of forested areas were converted to cattle pasture as rising international meat prices drove a cattle ranching boom in the 1960s and 1970s: this conversion is evident in the ______
 
 Which choice most effectively uses data from the table to complete the assertion?
 A. high number of patches in class VII and class VI in 1986.
@@ -5304,7 +5304,7 @@ Note: Values are approximate.
 
 Researcher Helen O’Neill and her team were studying sponges in the family Irciniidae when they discovered that three of the sponges were functioning as microhabitats for banded sand catsharks (Atelomycterus fasciatus). Additionally, <u>the team found that male and female A. fasciatus share the same sponge (the same microhabitat)</u>, a behavior not found among Port Jackson sharks (Heterodontus portusjacksoni), another seabed-dwelling species.
 
-Which choice best describes data from the graph that support the underlined claim?
+Which choice best describes data from the table that support the underlined claim?
 A. Each of the three sponges was inhabited by at least one male A. fasciatus and at least one female A. fasciatus.
 B. Sponge 1 was inhabited by 17 male A. fasciatus.
 C. Each of the three sponges was inhabited by at least one male A. fasciatus and at least one undetermined A. fasciatus.
@@ -5341,7 +5341,7 @@ Maximum Charge Measured for Various Pollinators
 
 Studies have shown that plants usually have a negative electrical charge, while bees and other pollinators tend to have a positive charge. Because negatively and positively charged objects attract, a team of researchers examined whether this mechanism plays a role in the transmission of pollen between plants and pollinators. The researchers’ experiments showed that positive charges above 200 picocoulombs (pC) could draw pollen grains to a pollinator, so they concluded that both bumblebees and European peacock butterflies can attract pollen.
 
-Which choice best describes data from the graph that support the team’s conclusion?
+Which choice best describes data from the table that support the team’s conclusion?
 A. Both the bumblebees and the European peacock butterflies were found to have maximum charges greater than 200 pC.
 B. The bumblebees were found to have a maximum charge many times greater than that found for the houseflies.
 C. The European peacock butterflies were found to have a greater maximum charge than the bumblebees and the houseflies were found to have.
@@ -5363,7 +5363,7 @@ Number of the 23 Non-native Tree Species Grown in Three Countries
 
 Elisabeth Pötzelsberger and colleagues gathered data on 23 non-native tree species grown in Europe. They analyzed reports from Denmark, Finland, and Belgium about the number of these species grown by the timber industries in those countries. The researchers concluded that none of these countries’ timber industries grow all 23 species.
 
-Which choice best describes data from the graph that support Pötzelsberger and colleagues’ conclusion?
+Which choice best describes data from the table that support Pötzelsberger and colleagues’ conclusion?
 A. There are species other than those reported by Belgium that are important to its timber industry, but they’re native to the country.
 B. Some of the species that Finland reported are not among the 23 tree species that Pötzelsberger and colleagues were evaluating.
 C. Denmark, Finland, and Belgium each reported at least 4 of the 23 species.
@@ -5725,7 +5725,7 @@ Note: Values are approximate where between gridlines.
 
 Lin-Tai Ho and colleagues counted fish in a tide pool in Taiwan at several times during the year and found that some species had a significantly higher maximum population count than others. For example, the highest count for the Indo-Pacific sergeant was 28 individuals in October of 2001, whereas the highest count for the streaky rockskipper was _____
 
-Which choice most effectively uses data from the graph to complete the example?
+Which choice most effectively uses data from the table to complete the example?
 A. 10 individuals in April of 2001.
 B. 13 individuals in January of 2001.
 C. 38 individuals in October of 2001.
@@ -5747,7 +5747,7 @@ Maximum Charge Measured for Various Pollinators
 
 Terrestrial plants typically carry a negative electrical charge, while hummingbirds and other pollinators tend to accumulate a positive charge. A team of researchers therefore hypothesized that electrostatic attraction (mutual attraction between objects with opposite charges) might enhance pollen transmission between plants and their pollinator species. The team’s experiments showed that the maximum positive charge of foraging honeybees is sufficiently high to facilitate electrostatic pollen transfer, a finding that suggests that _____
 
-Which choice most effectively uses data from the graph to complete the text?
+Which choice most effectively uses data from the table to complete the text?
 A. houseflies should demonstrate the opposite tendency.
 B. Anna’s hummingbirds should also demonstrate this capacity.
 C. the minimum positive charge necessary for a pollinator to induce electrostatic attraction must be greater than 100 pC.
@@ -5886,7 +5886,7 @@ Note: Values are approximate percentages of total penalty.
 
 While US public charities, like Commonfund, must file Form 990 yearly with the IRS, private foundations, such as Lilly Endowment Inc., must file a different form, 990-PF. In addition, foundations that engage in certain prohibited activities must also file Form 4720 and pay a penalty tax on the money involved. Private foundations are prohibited from holding excess interests in a business enterprise, self-dealing (conducting activities that benefit foundation insiders), making taxable expenditures such as outlays for lobbying, and failing to cross a required threshold in making charitable distributions from income. Out of the organizations that filed Form 990-PF in the years 2003–2005, ______
 
-Which choice most effectively uses data from the graph to complete the assertion?
+Which choice most effectively uses data from the table to complete the assertion?
 A. those that also filed Form 4720 collectively paid larger penalties for failing to meet the minimum charitable distribution requirement than for other reasons.
 B. those that also filed Form 4720 paid a larger penalty for failing to meet a minimum charitable distribution requirement than those organizations that filed Form 990 but also filed Form 4720 for the same reason.
 C. those that were also required to file Form 4720 because they had excess holdings in a business enterprise paid, on average, a larger penalty than those organizations that filed Form 4720 because they engaged in self-dealing.
@@ -5895,7 +5895,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice A is correct. In each year, “undistributed income” (failing to meet the required charitable distributions) made up the largest share of total penalties: about 79%, 77% and 55%, more than any other reason. Choice B compares with Form 990 filers, which the graph does not cover. Choices C and D treat the percentages as average penalties or as shares of organizations, but the values are percentages of the total penalty.
+Explanation: Choice A is correct. In each year, “undistributed income” (failing to meet the required charitable distributions) made up the largest share of total penalties: about 79%, 77% and 55%, more than any other reason. Choice B compares with Form 990 filers, which the table does not cover. Choices C and D treat the percentages as average penalties or as shares of organizations, but the values are percentages of the total penalty.
 
 135.
 
@@ -6397,7 +6397,7 @@ Explanation: Choice B is correct. The text says the potential for residential de
 Baltimore, Maryland, has installed shoreline-hardening structures—mainly jetties—along 71% of its shoreline to protect infrastructure from wave erosion and other hazards. To evaluate the responses of waterbirds at sites in the Chesapeake Bay on the US East Coast to shoreline hardening and other landscape alterations, Diann Prosser et al. surveyed waterbird communities consisting of sixty-four species, including the tundra swan and the great blue heron. Utilizing the Index of Waterbird Community Integrity (IWCI), on which a low score corresponds to low community integrity, the researchers concluded that shoreline hardening more negatively affects waterbirds than does land development for uses such as housing or agriculture.
 
 Which finding, if true, would most directly challenge the researchers’ conclusion?
-A. Waterbird communities at Margothy, a site with a relatively low percentage of developed land and a relatively high percentage of hardened shoreline, had lower average IWCI scores than did waterbird communities at Back River, a site with a higher percentage of developed land and a lower percentage of hardened shoreline.
+A. Waterbird communities at Magothy, a site with a relatively low percentage of developed land and a relatively high percentage of hardened shoreline, had lower average IWCI scores than did waterbird communities at Back River, a site with a higher percentage of developed land and a lower percentage of hardened shoreline.
 B. Waterbird communities at Stony and Curtis, two sites with relatively high percentages of developed land and hardened shoreline, had similar IWCI scores, whereas waterbird communities at Ware and Honga, two sites with relatively low percentages of developed land and hardened shoreline, had widely differing IWCI scores.
 C. Waterbird communities at Mill, a site with a relatively low percentage of developed land and a relatively high percentage of hardened shoreline, had higher average IWCI scores than did waterbird communities at Langford, a site with a higher percentage of developed land and a lower percentage of hardened shoreline.
 D. Waterbird communities at Old Road, a site with a relatively high percentage of developed land and hardened shoreline, had lower average IWCI scores than did waterbird communities at Onancock, a site with a relatively low percentage of developed land and hardened shoreline.
@@ -6835,7 +6835,7 @@ Explanation: Choice A is correct. Consumers benefit from lower prices. Under the
 Providence, Rhode Island, has installed shoreline-hardening structures—mainly breakwalls—along 62% of its shoreline to protect infrastructure from sea-level rise and other hazards. To evaluate the responses of waterbirds at sites in the Chesapeake Bay on the US East Coast to shoreline hardening and other landscape alterations, Diann Prosser et al. surveyed waterbird communities consisting of sixty-four species, including the brown pelican and the red knot. Utilizing the Index of Waterbird Community Integrity (IWCI), on which a low score corresponds to low community integrity, the researchers concluded that shoreline hardening more negatively affects waterbirds than does land development for uses such as housing or agriculture.
 
 Which finding, if true, would most directly challenge the researchers’ conclusion?
-A. Waterbird communities at Margothy, a site with a relatively low percentage of developed land and a relatively high percentage of hardened shoreline, had lower average IWCI scores than did waterbird communities at Back River, a site with a higher percentage of developed land and a lower percentage of hardened shoreline.
+A. Waterbird communities at Magothy, a site with a relatively low percentage of developed land and a relatively high percentage of hardened shoreline, had lower average IWCI scores than did waterbird communities at Back River, a site with a higher percentage of developed land and a lower percentage of hardened shoreline.
 B. Waterbird communities at Stony and Curtis, two sites with relatively high percentages of developed land and hardened shoreline, had similar IWCI scores, whereas waterbird communities at Ware and Honga, two sites with relatively low percentages of developed land and hardened shoreline, had widely differing IWCI scores.
 C. Waterbird communities at Old Road, a site with a relatively high percentage of developed land and hardened shoreline, had lower average IWCI scores than did waterbird communities at Onancock, a site with a relatively low percentage of developed land and hardened shoreline.
 D. Waterbird communities at Mill, a site with a relatively low percentage of developed land and a relatively high percentage of hardened shoreline, had higher average IWCI scores than did waterbird communities at Langford, a site with a higher percentage of developed land and a lower percentage of hardened shoreline.
@@ -13208,7 +13208,7 @@ Average Overlap between Immature Orangutans’ Diets (ID) and Their Mothers’ D
 
 Male orangutans typically disperse from the territory in which they were born when they reach maturity, whereas females typically do not. Beatrice Ehmann and her colleagues hypothesized that this difference in life trajectory should be reflected in the diets of immature orangutans: males should share fewer of their mothers’ dietary preferences than females do since those preferences tend to be particular to the food resources available in the local area and may be of relatively low utility beyond it.
 
-Which choice best describes data from the graph that support Ehmann and colleagues’ hypothesis?
+Which choice best describes data from the table that support Ehmann and colleagues’ hypothesis?
 A. The percent of the mother’s diet shared with its offspring’s diet was smaller for individual 17 than for individual 8, and the percent of the individual’s diet not shared with its mother’s diet was greater for individual 17 than for individual 8.
 B. The majority of the diet of the mother of individual 8 was shared with the diet of individual 8, whereas significantly less than half the diet of the mother of individual 17 was shared with the diet of individual 17.
 C. The percent of individual 8’s mother’s diet that was shared with individual 8’s diet ranged from approximately 59% to approximately 76%, whereas the percent of individual 17’s mother’s diet that was shared with individual 17’s diet ranged from approximately 15% to approximately 19%.
@@ -13297,7 +13297,7 @@ Percentages of Form 4720s Filed and Total Penalties Assessed on Private Foundati
 
 While US public charities, like Habitat for Humanity International, must file Form 990 yearly with the IRS, private foundations, such as Lilly Endowment Inc., must file a different form, 990-PF. In addition, foundations that engage in certain prohibited activities must also file Form 4720 and pay a penalty tax on the money involved. Prohibited activities for private foundations include “self-dealing” (conducting activities that benefit foundation insiders), making taxable expenditures such as grants to noncharitable entities, and failing to cross a required threshold in making charitable distributions from income. Out of the organizations that filed Form 990-PF in the year 2005, ______
 
-Which choice most effectively uses data from the graph to complete the assertion?
+Which choice most effectively uses data from the table to complete the assertion?
 A. those that filed Form 4720 because they did not meet the minimum charitable distribution requirement paid, on average, higher penalties than those organizations that filed Form 990 but also filed Form 4720 for the same reason.
 B. those that filed Form 4720 because they engaged in self-dealing paid, on average, lower penalties than those that filed Form 4720 because they did not meet the minimum charitable distribution requirement.
 C. those that filed Form 4720 because they engaged in self-dealing and those that filed Form 4720 because of their taxable expenditures collectively paid a smaller portion of the total penalty than those that filed Form 4720 because they did not meet the minimum charitable distribution requirement.
@@ -13322,7 +13322,7 @@ Change in Average Traffic Delay After End of Restriction
 
 In 2016, the city of Jakarta—one of the world’s largest metropolitan areas—revoked a rule that restricted the use of major roads in the city’s business district to only vehicles with three or more passengers during rush hours (7:00–10:00 a.m. and 4:30–7:00 p.m.). As researchers had expected, this move led to increased traffic delays during those times on the roads whose use had been limited, especially in the late rush hour period. Surprisingly, delays also worsened during other periods of time and on roads that hadn’t been subject to the rule; data most clearly reflect this effect in the period of ______
 
-Which choice most effectively uses data from the graph to complete the statement?
+Which choice most effectively uses data from the table to complete the statement?
 A. 10:00 a.m.–4:30 p.m. for previously unrestricted roads.
 B. 7:00–10:00 a.m. for both types of roads.
 C. 7:00–8:00 p.m. for both types of roads.
@@ -13343,7 +13343,7 @@ Volcanoes Active since 1800 and since 1960 in Two Countries
 
 A student is collecting data about countries with volcanoes that have been active in the time since 1800 and in the time since 1960. The student records that New Zealand has ______
 
-Which choice most effectively uses data from the graph to complete the statement?
+Which choice most effectively uses data from the table to complete the statement?
 A. fewer volcanoes that have been active since 1960 than El Salvador has.
 B. the same number of volcanoes that have been active since 1800 as El Salvador has.
 C. more volcanoes that have been active since 1960 than El Salvador has.
@@ -13470,7 +13470,7 @@ Potential Land Scarcity for Green Hydrogen Production in 2050 with 10% Solar or 
 
 Using hydrogen produced with renewable energy (green hydrogen) can help reduce a country’s industrial carbon emissions, but scaling to meet growing demand is contingent on having sufficient space for renewable energy infrastructure. Assuming a scenario in which 10% coverage of currently eligible land by such infrastructure is feasible, researchers calculated a scarcity factor (with values above 1 indicating insufficient land) for the United Kingdom, Nigeria, and Italy by comparing the amount of land required for electricity production adequate to the country’s projected 2050 demand for green hydrogen with the amount of available land. A student reviews the findings and suggests that in the given scenario, those countries could meet the demand with solar energy alone but not with wind alone.
 
-Which choice best describes the extent to which the student’s claim is supported by data from the graph?
+Which choice best describes the extent to which the student’s claim is supported by data from the table?
 A. The scarcity factors indicate that although Nigeria and Italy would have the capacity to use only solar energy but not only wind energy to meet green hydrogen demands, the United Kingdom would not have the capacity to meet demands using either solar or wind energy; therefore, the student’s claim is only supported for Nigeria and Italy.
 B. The scarcity factors imply that all three countries will produce more hydrogen per unit of land by using only solar energy than by using only wind energy, which suggests that the solar coverage scenario is more feasible than the wind coverage scenario; therefore, the student’s claim is fully supported.
 C. Nigeria has the lowest scarcity factor for wind among the three countries, suggesting that it will likely need to supplement the use of wind energy with the use of solar energy; therefore, the student’s claim is not supported for Nigeria but is for the United Kingdom and Italy.
@@ -13511,7 +13511,7 @@ Percentage of Women Serving in Upper and Lower Chambers of Parliament in Five Af
 
 The Inter-Parliamentary Union monitors the percentage of women elected to serve in national parliaments around the world in order to report on the gap between the number of men and women serving in politics. In Africa, the top five countries with the highest percentage of female politicians are Rwanda, South Africa, Senegal (which only has a lower chamber), Namibia, and Ethiopia. In some cases, the percentage of women serving in parliaments was found to be especially prominent; for instance, _________.
 
-Which choice most effectively uses data from the graph to complete the example?
+Which choice most effectively uses data from the table to complete the example?
 A. a relatively equal percentage of women served in the lower chambers of Rwanda, Senegal, Namibia, and Ethiopia.
 B. most of the members of both chambers of parliament in Ethiopia are women.
 C. approximately equal percentages of women served in the upper and lower chambers in South Africa.
@@ -13669,7 +13669,7 @@ Electric Car Sales by Manufacturer in 2018
 
 Electric cars are vehicles powered by electricity stored in onboard batteries and offer a clean and efficient alternative to traditional internal combustion engine vehicles. Electric vehicle sales are still a small percentage of total vehicle sales, but each of the five major electric car manufacturers posted strong numbers in 2018. For example, ______.
 
-Which choice most effectively uses data from the graph to complete the text?
+Which choice most effectively uses data from the table to complete the text?
 A. BYD Auto had more than 250,000 electric vehicle sales.
 B. Nissan had between 50,000 and 100,000 electric vehicle sales.
 C. Tesla had fewer than 200,000 electric vehicle sales.
@@ -13745,7 +13745,7 @@ Homeowner Insurance Property Damage Claims
 
 Considering all homeowner’s insurance property claims, the Insurance Information Institute assessed the leading causes for property damage claims over a three-year period. According to its report, the Institute determined that the percentage by which different factors caused claims largely fluctuated over the period studied.
 
-Which choice best describes data from the graph that support the Insurance Information Institute’s conclusion?
+Which choice best describes data from the table that support the Insurance Information Institute’s conclusion?
 A. The percentage contribution of water damage and freezing to homeowner’s insurance property claims changed every year.
 B. The percentage of homeowner’s insurance property claims caused by fire and lightning remained unchanged during the three-year period.
 C. The percentage of homeowner’s insurance property claims caused by wind and hail was highest in 2019.
