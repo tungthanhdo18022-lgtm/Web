@@ -232,7 +232,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-cross-text-connections.js",
-    "v": "6",
+    "v": "7",
     "added": "2026-10-29"
   },
   {
@@ -242,7 +242,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-command-of-evidence.js",
-    "v": "13",
+    "v": "14",
     "added": "2026-10-29"
   },
   {
