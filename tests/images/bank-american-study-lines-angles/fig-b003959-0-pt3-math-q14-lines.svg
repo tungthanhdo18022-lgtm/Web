@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" font-family="Liberation Serif, Georgia, serif" font-size="23.7">
-<line x1="40" y1="90" x2="520" y2="90" stroke="#161616" stroke-width="2"/>
-<line x1="40" y1="210" x2="520" y2="210" stroke="#161616" stroke-width="2"/>
-<line x1="120" y1="30" x2="380" y2="270" stroke="#161616" stroke-width="2"/>
-<text x="530" y="95">p</text><text x="530" y="215">q</text><text x="385" y="275">r</text>
-<text x="195" y="80">20&#176;</text><text x="330" y="200">x&#176;</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" font-family="Liberation Serif, Georgia, serif" font-size="23.7" viewBox="0 0 560 300"><path stroke="#161616" stroke-width="2" d="M40 90h480M40 210h480M120 30l260 240"/><text x="530" y="95">p</text><text x="530" y="215">q</text><text x="385" y="275">r</text><text x="195" y="80">20°</text><text x="330" y="200">x°</text></svg>

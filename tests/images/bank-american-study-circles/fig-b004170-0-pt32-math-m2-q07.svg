@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" viewBox="0 0 480 380" font-family="Arial, Helvetica, sans-serif">
-<rect width="480" height="380" fill="white"/>
-<circle cx="230" cy="230" r="85" fill="none" stroke="#000" stroke-width="1.5"/>
-<line x1="185" y1="17" x2="403" y2="328" stroke="#000" stroke-width="1.5"/>
-<line x1="185" y1="17" x2="230" y2="230" stroke="#000" stroke-width="1.5"/>
-<line x1="403" y1="328" x2="230" y2="230" stroke="#000" stroke-width="1.5"/>
-<circle cx="230" cy="230" r="4" fill="#000"/>
-<circle cx="300" cy="181" r="4" fill="#000"/>
-<text x="232" y="254" font-size="15" text-anchor="start" fill="#000">O</text>
-<text x="304" y="161" font-size="15" text-anchor="end" fill="#000">B</text>
-<text x="177" y="35" font-size="15" text-anchor="end" fill="#000">A</text>
-<text x="409" y="324" font-size="15" text-anchor="start" fill="#000">C</text>
-<text x="204" y="141" font-size="14" text-anchor="end" fill="#000">D</text>
-<text x="315" y="273" font-size="14" text-anchor="start" fill="#000">E</text>
-<text x="231" y="51" font-size="13" text-anchor="middle" fill="#000">30°</text>
-<text x="345" y="316" font-size="13" text-anchor="middle" fill="#000">50°</text>
-<text x="338" y="196" font-size="13" text-anchor="start" fill="#000" font-style="italic">DE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" font-family="Arial, Helvetica, sans-serif" viewBox="0 0 480 380"><path fill="#fff" d="M0 0h480v380H0z"/><circle cx="230" cy="230" r="85" fill="none" stroke="#000" stroke-width="1.5"/><path stroke="#000" stroke-width="1.5" d="m185 17 218 311M185 17l45 213m173 98-173-98"/><circle cx="230" cy="230" r="4"/><circle cx="300" cy="181" r="4"/><text x="232" y="254" font-size="15">O</text><text x="304" y="161" font-size="15" text-anchor="end">B</text><text x="177" y="35" font-size="15" text-anchor="end">A</text><text x="409" y="324" font-size="15">C</text><text x="204" y="141" font-size="14" text-anchor="end">D</text><text x="315" y="273" font-size="14">E</text><text x="231" y="51" font-size="13" text-anchor="middle">30°</text><text x="345" y="316" font-size="13" text-anchor="middle">50°</text><text x="338" y="196" font-size="13" font-style="italic">DE</text></svg>

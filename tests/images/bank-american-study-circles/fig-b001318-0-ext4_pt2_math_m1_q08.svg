@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
-  <circle cx="200" cy="200" r="150" fill="none" stroke="black" stroke-width="2"/>
-  <line x1="95" y1="95" x2="345" y2="215" stroke="black" stroke-width="1.5"/>
-  <line x1="95" y1="95" x2="215" y2="348" stroke="black" stroke-width="1.5"/>
-  <line x1="200" y1="200" x2="345" y2="215" stroke="black" stroke-width="1.5"/>
-  <line x1="200" y1="200" x2="215" y2="348" stroke="black" stroke-width="1.5"/>
-  <text x="78" y="88" font-family="serif" font-size="20" font-style="italic">R</text>
-  <text x="188" y="185" font-family="serif" font-size="20" font-style="italic">O</text>
-  <text x="352" y="222" font-family="serif" font-size="20" font-style="italic">D</text>
-  <text x="210" y="372" font-family="serif" font-size="20" font-style="italic">E</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400"><circle cx="200" cy="200" r="150" fill="none" stroke="#000" stroke-width="2"/><path stroke="#000" stroke-width="1.5" d="m95 95 250 120M95 95l120 253m-15-148 145 15m-145-15 15 148"/><text x="78" y="88" font-family="serif" font-size="20" font-style="italic">R</text><text x="188" y="185" font-family="serif" font-size="20" font-style="italic">O</text><text x="352" y="222" font-family="serif" font-size="20" font-style="italic">D</text><text x="210" y="372" font-family="serif" font-size="20" font-style="italic">E</text></svg>

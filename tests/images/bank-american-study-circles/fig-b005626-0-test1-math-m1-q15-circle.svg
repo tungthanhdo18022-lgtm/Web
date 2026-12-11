@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300">
-  <rect x="0" y="0" width="360" height="300" fill="#ffffff"/>
-  <title>Circle with sector AOB, angle 72 degrees (test1 Math Module 1 Q15)</title>
-  <circle cx="170" cy="150" r="110" fill="none" stroke="#000" stroke-width="2"/>
-  <line x1="170" y1="150" x2="238" y2="62" stroke="#000" stroke-width="1.5"/>
-  <line x1="170" y1="150" x2="270" y2="196" stroke="#000" stroke-width="1.5"/>
-  <circle cx="170" cy="150" r="3" fill="#000"/>
-  <text x="170" y="178" text-anchor="middle" font-family="serif" font-size="16">O</text>
-  <text x="246" y="56" font-family="serif" font-size="16">A</text>
-  <text x="278" y="200" font-family="serif" font-size="16">B</text>
-  <text x="214" y="142" font-family="serif" font-size="14">72°</text>
-  <path d="M 190.8 123.1 A 34 34 0 0 1 200.9 164.2" fill="none" stroke="#000" stroke-width="1"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300"><path fill="#fff" d="M0 0h360v300H0z"/><circle cx="170" cy="150" r="110" fill="none" stroke="#000" stroke-width="2"/><path stroke="#000" stroke-width="1.5" d="m170 150 68-88m-68 88 100 46"/><circle cx="170" cy="150" r="3"/><text x="170" y="178" font-family="serif" font-size="16" text-anchor="middle">O</text><text x="246" y="56" font-family="serif" font-size="16">A</text><text x="278" y="200" font-family="serif" font-size="16">B</text><text x="214" y="142" font-family="serif" font-size="14">72°</text><path fill="none" stroke="#000" d="M190.8 123.1a34 34 0 0 1 10.1 41.1"/></svg>
