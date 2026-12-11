@@ -242,8 +242,8 @@ function isStagedFree(id) { return !!STAGED_FREE_IDS[id]; }
       backfill: (figFrom || explFrom) ? { f: figFrom ? refOfCopy(figFrom) : null, e: explFrom ? refOfCopy(explFrom) : null } : null };
   }
 
-  /* Pool from the built index (groups already deduped at build time),
-     plus unlocked Premium questions merged in with the same rule. */
+  /* Pool from the built index (groups already deduped at build time).
+     Premium test files are left out. */
   function poolFromIndex(subject, sources) {
     var idx = L.indexData();
     var merges = {}, locked = { real: 0, curated: 0 };
@@ -283,22 +283,10 @@ function isStagedFree(id) { return !!STAGED_FREE_IDS[id]; }
       if (freeSet && !isStagedFree(f.id) && (item.level !== 'Easy' || !freeSet[stableKey(f.id, g[1], g[2])])) { locked[src] += 1; return; }
       merges[g[9]] = { item: item, copies: [{ t: f.id, mi: g[1], q: g[2], fp: g[3], skill: item.skill, skillRaw: !!g[7], level: item.level, fig: g[10], explMiss: !!g[11], bank: isBankFile(f.f) }] };
     });
-    L.all().forEach(function (e) {
-      var src = isCurated(e) ? 'curated' : 'real';
-      if (e.locked) { if (e.card.subject === subject) locked[src] += e.card.count || 0; return; }
-      if (!e.premium || !e.test) return; // free questions already in groups
-      if (sources.indexOf(src) < 0) return;
-      if (subject === 'math' && CFG.mathPoolIds && CFG.mathPoolIds.indexOf(e.id) === -1) return;
-      e.test.modules.forEach(function (m, mi) {
-        m.questions.forEach(function (q) {
-          if (q.subject !== subject) return;
-          var h = U.sha256hex(dedupeKey(q)).slice(0, 12);
-          var copy = { t: e.id, mi: mi, q: q.q, fp: q.fp, skill: q.skill || Tax.skillOf(q, subject) || '', skillRaw: !!q.skillRaw, level: q.difficulty || '', fig: hasFig(q.prompt) ? 1 : 0, explMiss: explMiss(q) ? 1 : 0, bank: false };
-          if (!merges[h]) merges[h] = { item: null, copies: [] };
-          merges[h].copies.push(copy);
-        });
-      });
-    });
+    /* Premium test files (tests/premium/*) are NOT part of the Question
+       Bank (owner's request 2026-12-11): their questions are neither added
+       to the pool nor counted as "more with Premium". They stay available
+       as full tests on their own pages. */
     var out = Object.keys(merges).map(function (h) {
       var mg = merges[h];
       if (mg.copies.length === 1 && mg.item) return mg.item;
@@ -316,6 +304,7 @@ function isStagedFree(id) { return !!STAGED_FREE_IDS[id]; }
     L.all().forEach(function (e) { entryById[e.id] = e; });
     L.all().forEach(function (e) {
       var src = isCurated(e) ? 'curated' : 'real';
+      if (e.premium) return; // Premium test files are not part of the Question Bank (see poolFromIndex)
       if (e.locked) { if (e.card.subject === subject) locked[src] += e.card.count || 0; return; }
       if (!e.test) return;
       if (sources.indexOf(src) < 0) return;
