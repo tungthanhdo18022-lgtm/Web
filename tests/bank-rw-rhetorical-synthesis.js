@@ -8940,13 +8940,15 @@ While researching a topic, a student has taken the following notes:
 The student wants to challenge the model used in Danielsdottir et al.’s study. Which choice most effectively uses information from the notes to accomplish this goal?
 A. Since it classifies plankton as exclusively phototrophic producers or phagotrophic consumers, the model used in Danielsdottir et al.’s study may misrepresent planktonic ecosystems, in which—as Stoecker et al. note—many plankton combine these functions.
 B. Danielsdottir et al.’s model disregards the respective roles of producers and consumers—organisms that, as Stoecker et al. emphasize, are essential to the trophic structure of the plankton food web.
-C. By restricting plankton functional types to phytoplankton and zooplankton, the model used in Danielsdottir et al.’s study of planktonic ecosystems overlooks the many mixotrophic species that combine phototrophic and phagotrophic functions.
-D. By restricting plankton functional types to phytoplankton and zooplankton, the model used in Danielsdottir et al.’s study of planktonic ecosystems overlooks the many mixotrophic species that combine phototrophic and phagotrophic modes of nutrition.
-Answer: C
+C. By restricting plankton functional types to phytoplankton and zooplankton, the model used in Danielsdottir et al.’s study of planktonic ecosystems overlooks the many mixotrophic species that exist.
+D. While NPZ models are standard in studies of planktonic ecosystems, they often ignore the complex ways that nutrients cycle through environments involving both phototrophic and phagotrophic species.
+Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to challenge the model used by Danielsdottir et al., an NPZ model. The notes say NPZ models sort plankton into phytoplankton (exclusively phototrophic) and zooplankton (exclusively phagotrophic), yet many plankton are mixotrophic and combine both functions. Choice A uses these notes to explain the flaw: a model built on exclusive producers and consumers may misrepresent ecosystems in which, as Stoecker et al. note, many plankton do both.
+
+Choice C only states that mixotrophic species are overlooked, without using the notes to show why the two-type split is a problem. Choice B misstates the model, which is built on producers and consumers rather than disregarding them. Choice D speaks about NPZ models in general rather than Danielsdottir et al.’s study, and its point about nutrient cycling is not in the notes.
 
 76.
 
@@ -12322,6 +12324,7 @@ While researching a topic, a student has taken the following notes:
 • The Bear Valley NWR is a 4,200-acre area in Oregon.
 • It was established to protect the endangered bald eagle.
 • The Ellicott Slough NWR is a 139-acre area in California.
+• It was established to protect the endangered Santa Cruz long-toed salamander.
 
 The student wants to emphasize a similarity between the two NWRs. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 A. The US has designated more than 500 areas NWRs, including the Bear Valley NWR in Oregon.
@@ -12332,7 +12335,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a similarity, and the notes say each refuge was established to protect an endangered species: the bald eagle at Bear Valley and the Santa Cruz long-toed salamander at Ellicott Slough. Choice D states this shared purpose. Choice A mentions only Bear Valley, choice B emphasizes a difference in size, and choice C mentions only Ellicott Slough.
 
 69.
 

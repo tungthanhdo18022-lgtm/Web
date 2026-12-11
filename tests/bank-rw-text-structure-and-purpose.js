@@ -6065,7 +6065,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence spells out the assumptions behind the researchers’ estimate: a conservative count of the compounds in the catalog and a doubled pace of discovery. These details are what the qualification “under these hypothetical conditions,” later in the same sentence, refers to, so they show that the 2050 date holds only if those assumptions are met.
+
+Choice A is wrong because the text never mentions superheavy elements. Choice C is wrong because the text does not discuss human inefficiency. Choice D is wrong because the sentence assumes a future doubling of the historical pace rather than comparing past and current rates.
 
 36.
 
