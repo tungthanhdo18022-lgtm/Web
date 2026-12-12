@@ -623,7 +623,7 @@ body:not(.is-exam) .shell .main-col { background-color: #f8f4ed; background-imag
 .dash-hero-ring { margin-left: auto; text-align: center; flex: none; position: relative; width: 88px; height: 88px; }
 .dash-hero-ring-c { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; }
 .dash-hero-ring-c b { font-size: 19px; color: var(--studio-ink); line-height: 1; }
-.dash-hero-ring-c span { font-size: 11px; color: var(--studio-muted); margin-top: 2px; }
+.dash-hero-ring-c span { font-size: 12px; color: var(--studio-muted); margin-top: 2px; }
 .dash { border-top: 1px solid var(--studio-line); padding-top: 14px; }
 .dash-head { display: flex; align-items: baseline; gap: 16px; }
 .dash-head h2 { font-size: 20px; letter-spacing: -.02em; }
@@ -658,4 +658,14 @@ body:not(.is-exam) .shell .main-col { background-color: #f8f4ed; background-imag
   .dash-cols { grid-template-columns: 1fr; }
   .dash-hero { flex-direction: column; align-items: flex-start; }
   .dash-hero-ring { margin-left: 0; }
+}
+
+/* Accessibility pass (2026-12-11): bigger tap targets on touch screens and
+   respect the "reduce motion" system setting. */
+@media (pointer: coarse) {
+  .icon-btn { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+  .studio-months button, .studio-year-pills button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
