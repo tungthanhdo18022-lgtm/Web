@@ -312,6 +312,7 @@ function isStagedFree(id) { return !!STAGED_FREE_IDS[id]; }
       e.test.modules.forEach(function (m, mi) {
         m.questions.forEach(function (q) {
           if (q.subject !== subject) return;
+          if (CFG.drillExclude && CFG.drillExclude.indexOf(e.id + '#' + mi + '#' + q.number) > -1) return;
           var key = dedupeKey(q);
           if (!byKey[key]) { byKey[key] = []; order.push(key); }
           byKey[key].push({ t: e.id, mi: mi, q: q.q, fp: q.fp, skill: q.skill || Tax.skillOf(q, subject) || '', skillRaw: !!q.skillRaw, level: q.difficulty || '', fig: hasFig(q.prompt) ? 1 : 0, explMiss: explMiss(q) ? 1 : 0, bank: isBankFile(e.file) });

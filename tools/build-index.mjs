@@ -17,6 +17,7 @@ const args = new Set(process.argv.slice(2));
 const win = loadSite();
 const CFG = win.APP_CONFIG || {};
 const CURATED_IDS = (CFG.topic && CFG.topic.curatedIds) || CFG.curatedIds || [];
+const DRILL_EXCLUDE = new Set((CFG.topic && CFG.topic.drillExclude) || []);
 const Tax = win.Taxonomy;
 const manifest = readManifest();
 
@@ -57,6 +58,7 @@ manifest.forEach((m, fi) => {
   test.modules.forEach((mod, mi) => mod.questions.forEach((q) => {
     const subject = q.subject;
     if (subject !== 'math' && subject !== 'rw') return;
+    if (DRILL_EXCLUDE.has(id + '#' + mi + '#' + q.number)) return;
     const h = sha(dedupeKey(q)).slice(0, 12);
     const copy = { fi, t: id, mi, q: q.q, fp: q.fp, subject, skill: q.skill || Tax.skillOf(q, subject) || '', skillRaw: !!q.skillRaw, level: q.difficulty || '', fig: hasFig(q.prompt) ? 1 : 0, explMiss: explMiss(q) ? 1 : 0, bank: isBank(m.file), curated };
     const key = subject + '|' + h;

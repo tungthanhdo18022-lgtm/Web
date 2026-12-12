@@ -132,7 +132,16 @@
         'bank-rw-vachuyende-words-in-context'
   ],
       // Optional whitelist of test ids feeding the Math pool (null = every test).
-      mathPoolIds: null
+      mathPoolIds: null,
+      // Questions kept in their tests but left out of the Question Bank drills
+      // (repeated variants). Format: '<test id>#<module index>#<question number>'.
+      drillExclude: [
+        // Right triangle r°, s°: "Which … must be the greatest?" — keep only bank-math-trigonometry #0#109 (2r > 11s)
+        'bank-math-trigonometry#0#111', 'bank-math-trigonometry#0#112',
+        'bank-math-trigonometry#0#117', 'bank-math-trigonometry#0#120',
+        'real-2026-10-asia-v1#3#15', 'real-2026-10-asia-v2#3#18',
+        'real-2026-10-asia-v5#3#15', 'real-2026-10-us-v1#3#19'
+      ]
     },
 
     // ---- Admin publishing -----------------------------------------------------
