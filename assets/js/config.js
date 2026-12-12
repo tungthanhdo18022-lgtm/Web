@@ -158,7 +158,11 @@
         'real-2026-09-us-v1#2#12', 'real-2026-10-asia-v2#2#8', 'real-2026-10-asia-v2#2#10',
         'real-2026-10-asia-v5#2#4', 'bank-math-linear-functions#0#74', 'bank-math-linear-functions#1#34',
         'bank-math-linear-functions#1#48', 'real-2026-03-asia-v3#2#3', 'real-2026-06-asia-v3#3#4',
-        'real-2026-10-asia-v1#3#17', 'real-2026-10-asia-v5#3#16', 'real-2026-10-us-v1#3#16'
+        'real-2026-10-asia-v1#3#17', 'real-2026-10-asia-v5#3#16', 'real-2026-10-us-v1#3#16',
+        // Groups 32, 33, 43, 60, 63 of the 3+ variants report (2026-12-12)
+        'bank-math-trigonometry#0#34', 'bank-math-trigonometry#0#35', 'bank-math-trigonometry#0#69',
+        'bank-math-trigonometry#0#70', 'bank-math-trigonometry#0#71', 'real-2026-10-asia-v1#3#12',
+        'september-2025#0#5', 'bank-math-linear-inequalities#0#110'
       ]
     },
 
