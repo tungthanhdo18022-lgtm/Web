@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="310" viewBox="0 0 390 310" font-family="Liberation Serif, Georgia, serif" font-size="13">
-<polygon points="70,230 70,50 300,230" fill="none" stroke="#161616" stroke-width="2"/>
-<line x1="170" y1="230" x2="170" y2="128" stroke="#161616" stroke-width="2"/>
-<polyline points="70,210 90,210 90,230" fill="none" stroke="#161616" stroke-width="1.5"/>
-<text x="64" y="38">B</text><text x="48" y="236">A</text>
-<text x="164" y="254">D</text><text x="310" y="236">C</text>
-<text x="180" y="132">E</text>
-<text x="195.0" y="292" text-anchor="middle">Note: Figure not drawn to scale.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="310" font-family="Liberation Serif, Georgia, serif" font-size="13" viewBox="0 0 390 310"><path fill="none" stroke="#161616" stroke-width="2" d="M70 230V50l230 180z"/><path stroke="#161616" stroke-width="2" d="M170 230V128"/><path fill="none" stroke="#161616" stroke-width="1.5" d="M70 210h20v20"/><text x="64" y="38">B</text><text x="48" y="236">A</text><text x="164" y="254">D</text><text x="310" y="236">C</text><text x="180" y="132">E</text><text x="195" y="292" text-anchor="middle">Note: Figure not drawn to scale.</text></svg>

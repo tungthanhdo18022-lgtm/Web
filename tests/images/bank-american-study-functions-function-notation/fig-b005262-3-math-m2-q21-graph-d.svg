@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="260" height="230" viewBox="0 0 260 230">
-<rect x="0" y="0" width="100%" height="100%" fill="white"/>
-<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="black"/></marker></defs>
-<line x1="40" y1="190" x2="245" y2="190" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="40" y1="190" x2="40" y2="15" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<text x="250" y="210" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end">Time (hours)</text>
-<text x="16" y="100" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" transform="rotate(-90 16 100)">Strength Rating</text>
-<line x1="50" y1="190" x2="225" y2="30" stroke="black" stroke-width="1.8"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="230" viewBox="0 0 260 230"><rect width="100%" height="100%" fill="#fff"/><defs><marker id="ar" markerHeight="8" markerWidth="8" orient="auto" refX="6" refY="3"><path d="m0 0 7 3-7 3Z"/></marker></defs><path stroke="#000" stroke-width="1.6" marker-end="url(#ar)" d="M40 190h205"/><path stroke="#000" stroke-width="1.6" marker-end="url(#ar)" d="M40 190V15"/><text x="250" y="210" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="end">Time (hours)</text><text x="16" y="100" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle" transform="rotate(-90 16 100)">Strength Rating</text><path stroke="#000" stroke-width="1.8" d="M50 190 225 30"/></svg>

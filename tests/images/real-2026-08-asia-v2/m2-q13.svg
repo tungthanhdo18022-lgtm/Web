@@ -1,11 +1,1 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='430' height='300' viewBox='0 0 430 300'><rect x='0' y='0' width='430' height='300' fill='white'/>
-<circle cx='205.0' cy='165.0' r='85' fill='none' stroke='#111' stroke-width='2'/>
-<circle cx='336.0' cy='188.1' r='48' fill='none' stroke='#111' stroke-width='2'/>
-<line x1='121.3' y1='150.2' x2='383.3' y2='196.5' stroke='#111' stroke-width='2'/>
-<circle cx='288.7' cy='179.8' r='3.5' fill='#111'/>
-<text x='205' y='68' font-family='Liberation Serif, Times New Roman, serif' font-size='16' text-anchor='middle' fill='#111' font-style='italic'>A</text>
-<text x='336.005' y='128.142' font-family='Liberation Serif, Times New Roman, serif' font-size='16' text-anchor='middle' fill='#111' font-style='italic'>B</text>
-<text x='109.275' y='148.21' font-family='Liberation Serif, Times New Roman, serif' font-size='16' text-anchor='middle' fill='#111' font-style='italic'>M</text>
-<text x='397.28499999999997' y='201.494' font-family='Liberation Serif, Times New Roman, serif' font-size='16' text-anchor='middle' fill='#111' font-style='italic'>N</text>
-<text x='276.725' y='163.79' font-family='Liberation Serif, Times New Roman, serif' font-size='16' text-anchor='middle' fill='#111' font-style='italic'>P</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="300" viewBox="0 0 430 300"><path fill="#fff" d="M0 0h430v300H0z"/><circle cx="205" cy="165" r="85" fill="none" stroke="#111" stroke-width="2"/><circle cx="336" cy="188.1" r="48" fill="none" stroke="#111" stroke-width="2"/><path stroke="#111" stroke-width="2" d="m121.3 150.2 262 46.3"/><circle cx="288.7" cy="179.8" r="3.5" fill="#111"/><text x="205" y="68" fill="#111" font-family="Liberation Serif, Times New Roman, serif" font-size="16" font-style="italic" text-anchor="middle">A</text><text x="336" y="128.14" fill="#111" font-family="Liberation Serif, Times New Roman, serif" font-size="16" font-style="italic" text-anchor="middle">B</text><text x="109.28" y="148.21" fill="#111" font-family="Liberation Serif, Times New Roman, serif" font-size="16" font-style="italic" text-anchor="middle">M</text><text x="397.28" y="201.49" fill="#111" font-family="Liberation Serif, Times New Roman, serif" font-size="16" font-style="italic" text-anchor="middle">N</text><text x="276.73" y="163.79" fill="#111" font-family="Liberation Serif, Times New Roman, serif" font-size="16" font-style="italic" text-anchor="middle">P</text></svg>

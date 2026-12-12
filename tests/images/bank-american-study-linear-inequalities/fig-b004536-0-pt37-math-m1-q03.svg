@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" font-family="Georgia, serif">
-<rect x="170.0" y="30" width="180.0" height="260" fill="#d8d8d8" stroke="none" stroke-width="1" />
-<line x1="170.0" y1="30" x2="170.0" y2="290" stroke="#000000" stroke-width="1.5" />
-<line x1="50" y1="238.0" x2="350" y2="238.0" stroke="#000000" stroke-width="1.2" />
-<line x1="110.0" y1="30" x2="110.0" y2="290" stroke="#000000" stroke-width="1.2" />
-<text x="98.0" y="254.0" font-size="12" text-anchor="middle" font-weight="normal">O</text>
-<text x="182.0" y="256.0" font-size="12" text-anchor="middle" font-weight="normal">1</text>
-<text x="98.0" y="190.0" font-size="12" text-anchor="middle" font-weight="normal">1</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" font-family="Georgia, serif" viewBox="0 0 400 320"><path fill="#d8d8d8" d="M170 30h180v260H170z"/><path stroke="#000" stroke-width="1.5" d="M170 30v260"/><path stroke="#000" stroke-width="1.2" d="M50 238h300M110 30v260"/><text x="98" y="254" font-size="12" text-anchor="middle">O</text><text x="182" y="256" font-size="12" text-anchor="middle">1</text><text x="98" y="190" font-size="12" text-anchor="middle">1</text></svg>

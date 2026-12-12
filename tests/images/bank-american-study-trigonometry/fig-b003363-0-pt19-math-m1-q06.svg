@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="290" viewBox="0 0 340 290" font-family="Georgia, serif">
-<polyline points="90,230 140,60 280,230 90,230" fill="none" stroke="#000000" stroke-width="1.8" />
-<path d="M90 230 L102 230 L105.39 218.49 L93.39 218.49 Z" fill="none" stroke="#000000" stroke-width="1.2" />
-<text x="74" y="248" font-size="13" text-anchor="middle" font-weight="normal">A</text>
-<text x="134" y="50" font-size="13" text-anchor="middle" font-weight="normal">B</text>
-<text x="292" y="248" font-size="13" text-anchor="middle" font-weight="normal">C</text>
-<text x="190" y="107" font-size="13" text-anchor="middle" font-weight="normal">8</text>
-<text x="238" y="222" font-size="12" text-anchor="middle" font-weight="normal">x°</text>
-<text x="185" y="262" font-size="11" text-anchor="middle" font-weight="normal">Note: Figure not drawn to scale.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="290" font-family="Georgia, serif" viewBox="0 0 340 290"><path fill="none" stroke="#000" stroke-width="1.8" d="m90 230 50-170 140 170H90"/><path fill="none" stroke="#000" stroke-width="1.2" d="M90 230h12l3.39-11.51h-12Z"/><text x="74" y="248" font-size="13" text-anchor="middle">A</text><text x="134" y="50" font-size="13" text-anchor="middle">B</text><text x="292" y="248" font-size="13" text-anchor="middle">C</text><text x="190" y="107" font-size="13" text-anchor="middle">8</text><text x="238" y="222" font-size="12" text-anchor="middle">x°</text><text x="185" y="262" font-size="11" text-anchor="middle">Note: Figure not drawn to scale.</text></svg>

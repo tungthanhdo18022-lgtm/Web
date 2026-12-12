@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" font-family="Liberation Serif, serif" fill="#111">
-<g stroke="#111" stroke-width="1.3" fill="none">
-<path d="M130 45 L45 130 L130 215 L215 130 Z"/>
-<line x1="45" y1="130" x2="215" y2="130"/>
-<path d="M122.9 52.1 L130 59.1 L137.1 52.1" stroke-width="1.1"/>
-<path d="M122.9 207.9 L130 200.9 L137.1 207.9" stroke-width="1.1"/>
-</g>
-<text x="64" y="92" font-size="12" font-style="italic">x</text>
-<text x="72" y="120" font-size="12">45°</text>
-<text x="70" y="146" font-size="12" font-style="italic">a°</text>
-<text x="192" y="180" font-size="12" font-style="italic">y</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" fill="#111" font-family="Liberation Serif, serif" viewBox="0 0 260 260"><g fill="none" stroke="#111" stroke-width="1.3"><path d="m130 45-85 85 85 85 85-85Zm-85 85h170"/><path stroke-width="1.1" d="m122.9 52.1 7.1 7 7.1-7m-14.2 155.8 7.1-7 7.1 7"/></g><text x="64" y="92" font-size="12" font-style="italic">x</text><text x="72" y="120" font-size="12">45°</text><text x="70" y="146" font-size="12" font-style="italic">a°</text><text x="192" y="180" font-size="12" font-style="italic">y</text></svg>

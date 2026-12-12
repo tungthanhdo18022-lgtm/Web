@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="280" viewBox="0 0 320 280" font-family="Georgia, serif">
-<polyline points="60,240 260,60" fill="none" stroke="#000000" stroke-width="1.8" />
-<polyline points="60,60 260,240" fill="none" stroke="#000000" stroke-width="1.8" />
-<text x="160" y="52" font-size="12" text-anchor="middle" font-weight="normal">(5x+5)°</text>
-<text x="160" y="258" font-size="12" text-anchor="middle" font-weight="normal">(7x-35)°</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="280" font-family="Georgia, serif" viewBox="0 0 320 280"><path fill="none" stroke="#000" stroke-width="1.8" d="M60 240 260 60M60 60l200 180"/><text x="160" y="52" font-size="12" text-anchor="middle">(5x+5)°</text><text x="160" y="258" font-size="12" text-anchor="middle">(7x-35)°</text></svg>

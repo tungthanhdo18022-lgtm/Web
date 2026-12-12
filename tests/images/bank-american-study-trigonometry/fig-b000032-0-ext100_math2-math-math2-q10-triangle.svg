@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" font-family="Arial, Helvetica, sans-serif">
-<polygon points="80,280 340,280 340,40" fill="none" stroke="#222" stroke-width="2"/>
-<circle cx="80" cy="280" r="5" fill="#222"/><circle cx="340" cy="280" r="5" fill="#222"/><circle cx="340" cy="40" r="5" fill="#222"/>
-<rect x="318" y="258" width="22" height="22" fill="none" stroke="#222" stroke-width="1"/>
-<text x="80" y="305" font-size="15" fill="#222" text-anchor="middle">A</text>
-<text x="360" y="285" font-size="15" fill="#222" text-anchor="middle">B</text>
-<text x="360" y="40" font-size="15" fill="#222" text-anchor="middle">C</text>
-<text x="185" y="155" font-size="14" fill="#555" transform="rotate(-64 185 155)">13 in.</text>
-<text x="362" y="165" font-size="14" fill="#555">12 in.</text>
-<text x="300" y="250" font-size="14" fill="#222">90°</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" font-family="Arial, Helvetica, sans-serif" viewBox="0 0 420 340"><path fill="none" stroke="#222" stroke-width="2" d="M80 280h260V40z"/><circle cx="80" cy="280" r="5" fill="#222"/><circle cx="340" cy="280" r="5" fill="#222"/><circle cx="340" cy="40" r="5" fill="#222"/><path fill="none" stroke="#222" d="M318 258h22v22h-22z"/><text x="80" y="305" fill="#222" font-size="15" text-anchor="middle">A</text><text x="360" y="285" fill="#222" font-size="15" text-anchor="middle">B</text><text x="360" y="40" fill="#222" font-size="15" text-anchor="middle">C</text><text x="185" y="155" fill="#555" font-size="14" transform="rotate(-64 185 155)">13 in.</text><text x="362" y="165" fill="#555" font-size="14">12 in.</text><text x="300" y="250" fill="#222" font-size="14">90°</text></svg>

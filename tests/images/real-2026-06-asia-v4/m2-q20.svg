@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="330" height="270" viewBox="0 0 330 270">
-<rect x="0" y="0" width="330" height="270" fill="#fff"/>
-<polygon points="60,215 275,215 275,45" fill="none" stroke="#000" stroke-width="2.5"/>
-<polyline points="253,215 253,193 275,193" fill="none" stroke="#000" stroke-width="1.8"/>
-<text x="44" y="221" font-family="Times New Roman, Times, serif" font-style="italic" font-size="20">S</text>
-<text x="285" y="221" font-family="Times New Roman, Times, serif" font-style="italic" font-size="20">R</text>
-<text x="285" y="51" font-family="Times New Roman, Times, serif" font-style="italic" font-size="20">Q</text>
-<text x="167.5" y="241" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle">22</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="270" viewBox="0 0 330 270"><path fill="#fff" d="M0 0h330v270H0z"/><path fill="none" stroke="#000" stroke-width="2.5" d="M60 215h215V45z"/><path fill="none" stroke="#000" stroke-width="1.8" d="M253 215v-22h22"/><text x="44" y="221" font-family="Times New Roman, Times, serif" font-size="20" font-style="italic">S</text><text x="285" y="221" font-family="Times New Roman, Times, serif" font-size="20" font-style="italic">R</text><text x="285" y="51" font-family="Times New Roman, Times, serif" font-size="20" font-style="italic">Q</text><text x="167.5" y="241" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle">22</text></svg>

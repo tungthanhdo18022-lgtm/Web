@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="310" viewBox="0 0 380 310" font-family="Georgia, serif">
-<polyline points="90,230 150,60 290,230 90,230" fill="none" stroke="#000000" stroke-width="1.8" />
-<text x="108" y="160" font-size="13" text-anchor="middle" font-weight="normal">a</text>
-<text x="252" y="160" font-size="13" text-anchor="middle" font-weight="normal">b</text>
-<text x="190" y="252" font-size="13" text-anchor="middle" font-weight="normal">c</text>
-<text x="190" y="282" font-size="11" text-anchor="middle" font-weight="normal">Note: Figure not drawn to scale.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="310" font-family="Georgia, serif" viewBox="0 0 380 310"><path fill="none" stroke="#000" stroke-width="1.8" d="m90 230 60-170 140 170H90"/><text x="108" y="160" font-size="13" text-anchor="middle">a</text><text x="252" y="160" font-size="13" text-anchor="middle">b</text><text x="190" y="252" font-size="13" text-anchor="middle">c</text><text x="190" y="282" font-size="11" text-anchor="middle">Note: Figure not drawn to scale.</text></svg>
