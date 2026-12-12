@@ -140,7 +140,25 @@
         'bank-math-trigonometry#0#111', 'bank-math-trigonometry#0#112',
         'bank-math-trigonometry#0#117', 'bank-math-trigonometry#0#120',
         'real-2026-10-asia-v1#3#15', 'real-2026-10-asia-v2#3#18',
-        'real-2026-10-asia-v5#3#15', 'real-2026-10-us-v1#3#19'
+        'real-2026-10-asia-v5#3#15', 'real-2026-10-us-v1#3#19',
+        // Variant families trimmed on 2026-12-12 (groups 3, 7, 8, 9, 12, 13, 16, 17, 18, 19, 20, 23, 24, 25, 28 of the variants report)
+        'bank-math-trigonometry#0#43', 'bank-math-trigonometry#0#46', 'bank-math-trigonometry#0#78',
+        'bank-math-trigonometry#0#79', 'bank-math-trigonometry#0#106', 'bank-math-trigonometry#0#118',
+        'real-2026-10-asia-v6#2#21', 'bank-math-trigonometry#0#58', 'bank-math-trigonometry#0#59',
+        'bank-math-trigonometry#0#89', 'bank-math-trigonometry#0#92', 'real-2026-03-asia-v1#2#12',
+        'bank-math-exponential-functions#0#61', 'bank-math-exponential-functions#1#65', 'bank-math-exponential-functions#1#66',
+        'bank-math-exponential-functions#0#91', 'bank-math-exponential-functions#0#95', 'bank-math-exponential-functions#0#96',
+        'bank-math-linear-functions#0#93', 'bank-math-linear-functions#1#57', 'bank-math-linear-functions#1#69',
+        'bank-math-linear-functions#1#102', 'bank-math-linear-inequalities#0#46', 'bank-math-linear-inequalities#0#49',
+        'bank-math-linear-inequalities#0#50', 'bank-math-lines-angles#0#43', 'real-2026-10-asia-v1#3#1',
+        'real-2026-10-asia-v2#3#4', 'bank-math-trigonometry#0#17', 'bank-math-trigonometry#0#18',
+        'bank-math-trigonometry#0#20', 'bank-math-trigonometry#0#23', 'real-2026-08-asia-v1#2#12',
+        'real-2026-08-asia-v2#3#9', 'real-2026-10-asia-v5#3#18', 'bank-math-circles#0#43',
+        'bank-math-circles#0#75', 'real-2026-08-asia-v2#3#15', 'real-2026-08-asia-v1#3#20',
+        'real-2026-09-us-v1#2#12', 'real-2026-10-asia-v2#2#8', 'real-2026-10-asia-v2#2#10',
+        'real-2026-10-asia-v5#2#4', 'bank-math-linear-functions#0#74', 'bank-math-linear-functions#1#34',
+        'bank-math-linear-functions#1#48', 'real-2026-03-asia-v3#2#3', 'real-2026-06-asia-v3#3#4',
+        'real-2026-10-asia-v1#3#17', 'real-2026-10-asia-v5#3#16', 'real-2026-10-us-v1#3#16'
       ]
     },
 
