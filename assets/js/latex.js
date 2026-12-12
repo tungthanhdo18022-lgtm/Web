@@ -304,7 +304,7 @@
   function imgTag(alt, w, src) {
     if (!/^(https?:|data:image\/|tests\/|assets\/|blob:|\.\/)/.test(src)) src = 'tests/images/' + src;
     var safeSrc = src.replace(/"/g, '%22');
-    return '<img class="q-fig" src="' + safeSrc + '" alt="' + alt + '"' + (w ? ' style="width:' + (+w) + 'px"' : '') + ' loading="lazy">';
+    return '<img class="q-fig" src="' + safeSrc + '" alt="' + alt + '"' + (w ? ' style="width:' + (+w) + 'px"' : '') + ' loading="lazy" decoding="async">';
   }
 
   function isTableLine(l) { return /^\s*\|.*\|\s*$/.test(l); }

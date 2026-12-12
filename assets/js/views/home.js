@@ -191,7 +191,7 @@
       root.innerHTML = '<section class="studio" id="practice"><header><h1>Practice Tests</h1></header>' +
         '<div class="studio-top-cards">' + countdownHtml() + global.Premium.cardHtml() + '</div>' +
         heroHtml() +
-        '<div class="studio-months">' + shown.map(g => '<button data-month="' + U.esc(g.key) + '" aria-pressed="' + (month === g.key) + '">' +
+        '<div class="studio-months" role="group" aria-label="Month and year">' + shown.map(g => '<button type="button" data-month="' + U.esc(g.key) + '" aria-pressed="' + (month === g.key) + '">' +
         U.esc(V.MONTHS[g.month-1] || g.label) + '</button>').join('') +
         '<div class="studio-year-pills" role="group" aria-label="Year">' +
         years.map(y => '<button type="button" data-year="' + y + '" aria-pressed="' + (year === y) + '">' + (+y || 'Other') + '</button>').join('') +

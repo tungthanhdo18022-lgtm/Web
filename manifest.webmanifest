@@ -1,0 +1,22 @@
+{
+  "name": "tunn.sat — Digital SAT practice",
+  "short_name": "tunn.sat",
+  "description": "Bluebook-style Digital SAT practice tests with Desmos, timing and instant scoring.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f4ed",
+  "theme_color": "#3B2C22",
+  "icons": [
+    {
+      "src": "assets/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
