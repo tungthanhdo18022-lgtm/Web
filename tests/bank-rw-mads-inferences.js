@@ -780,7 +780,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 33.
 
-![Graph for this question. Gene Tests: Growth of Laboratory Directory Laboratories [80,130,180,240,290,330,440,500,550,580,580,580,580,580,580,580,580,580] Diseases for which testing is available [30,90,140,200,260,320,420,520,650,800,950,1100,1250,1400,1600,1800,2000,2250]|260](tests/images/bank-rw-mads-inferences/fig-551.svg)
+![Graph for this question. Gene Tests: Growth of Laboratory Directory Laboratories (80,130,180,240,290,330,440,500,550,580,580,580,580,580,580,580,580,580) Diseases for which testing is available (30,90,140,200,260,320,420,520,650,800,950,1100,1250,1400,1600,1800,2000,2250)|260](tests/images/bank-rw-mads-inferences/fig-551.svg)
 
 Scientists had been working, often in the public eye, towards making genome testing a reality for decades. The Human Genome Project, whose goal was to map the complete sequence of human DNA, was begun in 1990 and took 13 years and \$2.7 billion to complete. Rapid scientific and technological advancements throughout the first decade of the 21st century transformed genome testing from a theoretical possibility into a very real option. Other contend that this type of knowledge can do more harm than good. Dr. Robert Green argued that the flaws were simply too deep when the undue stress that could be placed on the healthcare system as millions of relatively healthy patients insist on a barrage of tests that are, in the final analysis, unnecessary. For better or worse, or perhaps both, the Human Genome Project changed the world: it unlocked mysteries hidden deep within humankind. Whether it is the key to a disease-free future or a Pandora’s Box of trouble will be seen, but probably “not today.”
 
@@ -2198,7 +2198,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 92.
 
-![Graph for this question. Line graph. Title: Total Science Research Submissions by Topic, 2016-2019. Y-axis: Number of submissions (0-350). X-axis: Year (2016, 2017, 2018, 2019). Legend: cellular and molecular biology, physics and space science, medicine and health, animal science. Cell biology [200,300,288,288]; physics [100,96,96,102]; medicine [222,220,225,290]; animal science [50,50,50,90].|260](tests/images/bank-rw-mads-inferences/fig-1319.svg)
+![Graph for this question. Line graph. Title: Total Science Research Submissions by Topic, 2016-2019. Y-axis: Number of submissions (0-350). X-axis: Year (2016, 2017, 2018, 2019). Legend: cellular and molecular biology, physics and space science, medicine and health, animal science. Cell biology (200,300,288,288); physics (100,96,96,102); medicine (222,220,225,290); animal science (50,50,50,90).|260](tests/images/bank-rw-mads-inferences/fig-1319.svg)
 
 A student is researching the trends in the topics submitted to a national science fair for high school students. The graph shows the number of submissions by topic that were made each year. Based on the data in the graph, the student claims that <u>there were more medicine and health research topics submitted in 2019 than in any other year.</u>
 

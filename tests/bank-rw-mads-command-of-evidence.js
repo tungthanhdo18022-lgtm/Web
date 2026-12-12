@@ -324,7 +324,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 14.
 
-![Graph for this question. Average number of TVs tuning to news programming during the prime news time slot for CNN, Fox News and MSNBC CNN [1.35,1.0,1.0,1.05,1.8,1.1,0.85] Fox News [1.9,1.45,1.6,1.95,3.05,1.95,2.15] MSNBC [1.0,1.05,1.25,1.25,1.6,0.9,0.85]|260](tests/images/bank-rw-mads-command-of-evidence/fig-113.svg)
+![Graph for this question. Average number of TVs tuning to news programming during the prime news time slot for CNN, Fox News and MSNBC CNN (1.35,1.0,1.0,1.05,1.8,1.1,0.85) Fox News (1.9,1.45,1.6,1.95,3.05,1.95,2.15) MSNBC (1.0,1.05,1.25,1.25,1.6,0.9,0.85)|260](tests/images/bank-rw-mads-command-of-evidence/fig-113.svg)
 
 Cable TV is home to a set of television channels whose news broadcasts have become an important information source for many Americans. In 2022, both prime-time and daytime cable news audiences increased. Explore patterns and longitudinal data about cable news below. The prime news time is from 8 to 11pm. Average number of TVs tuning to news programming during the prime news time slot for CNN, Fox News and MSNBC.
 
@@ -990,7 +990,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 38.
 
-![Graph for this question. Shark attacks by year fatal attacks [4,5,4,2,10,9] non-fatal attacks [77,83,62,62,47,64]|260](tests/images/bank-rw-mads-command-of-evidence/fig-273.svg)
+![Graph for this question. Shark attacks by year fatal attacks (4,5,4,2,10,9) non-fatal attacks (77,83,62,62,47,64)|260](tests/images/bank-rw-mads-command-of-evidence/fig-273.svg)
 
 When people envision sharks, they often imagine deadly carnivores that attack people on sight. In reality, sharks tend to avoid encounters with humans unless provoked, and the actual number of deaths per year is typically below 10 for the entire world per year. Of course, it is incorrect to judge the number of dangerous encounters just by looking at deaths. For example, there were 9 deaths from shark attacks in 2021, ______
 
@@ -1564,7 +1564,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 60.
 
-![Graph for this question. Effect of Gratitude Speech on Fundraising Productivity Week 1 [30,30] Week 2 [80,42]|260](tests/images/bank-rw-mads-command-of-evidence/fig-542.svg)
+![Graph for this question. Effect of Gratitude Speech on Fundraising Productivity Week 1 (30,30) Week 2 (80,42)|260](tests/images/bank-rw-mads-command-of-evidence/fig-542.svg)
 
 Gratitude not only increases one’s own happiness but also, if one is a business executive, boosts the productivity of one’s subordinates. In a University of Pennsylvania experiment, the director of annual giving told one group of university fundraisers how grateful she was for their work. Another group of fundraisers did not receive this speech. During the following week, those who received the director’s speech of gratitude made 38 more fundraising calls than those in the control group did. It may, in fact, literally pay to be grateful.
 
@@ -1830,7 +1830,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 70.
 
-![Graph for this question. Fish Population in a Taiwanese Tide Pool, January 2001 to October 2001 Indo-Pacific sergeant [1,2,2.5,3.5,9,14,21,22,25,28] streaky rockskipper [4,3.5,3,2.5,2,1.5,1,1,1.5,2] barred flagtail [15,13,11,10,9.5,8.5,8,10,13,16]|260](tests/images/bank-rw-mads-command-of-evidence/fig-617.svg)
+![Graph for this question. Fish Population in a Taiwanese Tide Pool, January 2001 to October 2001 Indo-Pacific sergeant (1,2,2.5,3.5,9,14,21,22,25,28) streaky rockskipper (4,3.5,3,2.5,2,1.5,1,1,1.5,2) barred flagtail (15,13,11,10,9.5,8.5,8,10,13,16)|260](tests/images/bank-rw-mads-command-of-evidence/fig-617.svg)
 
 Lin-Tal Ho and colleagues monitored fish populations in a tide pool in Taiwan. They found that there could be significant within-species variations in the number of individuals in the tide pool over time; for example, the ______
 
@@ -2004,7 +2004,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 77.
 
-![Graph for this question. Home Heating Needs Met with Subsurface Thermal Pollution Current surface temperature [81,5,14] Maximum plausible surface temperature [14,8,78]|260](tests/images/bank-rw-mads-command-of-evidence/fig-645.svg)
+![Graph for this question. Home Heating Needs Met with Subsurface Thermal Pollution Current surface temperature (81,5,14) Maximum plausible surface temperature (14,8,78)|260](tests/images/bank-rw-mads-command-of-evidence/fig-645.svg)
 
 Urbanization, industrialization, and the warming climate create thermal pollution (excess heat) in the shallow subsurface soil. Susanne A. Benz and colleagues analyzed thousands of sites on three continents under one scenario in which surface temperature remains at the current level and under another in which the surface reaches the maximum plausible temperature. They then categorized each site according to the percentage of local home heating needs that could be met using this excess subsurface heat. The team concluded that if surface temperature approaches the maximum plausible level, the percentage of sites where thermal pollution could feasibly contribute to meeting home heating needs will increase.
 
@@ -2188,7 +2188,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 84.
 
-![Graph for this question. Cost per Genome Decoded Actual cost [100000000,95000000,70000000,50000000,30000000,20000000,10000000,5000000,1000000,300000,50000,20000,10000,6000] Moore’s Law [100000000,70000000,50000000,35000000,25000000,17000000,12000000,8500000,6000000,4200000,3000000,2100000,1500000,1000000]|260](tests/images/bank-rw-mads-command-of-evidence/fig-728.svg)
+![Graph for this question. Cost per Genome Decoded Actual cost (100000000,95000000,70000000,50000000,30000000,20000000,10000000,5000000,1000000,300000,50000,20000,10000,6000) Moore’s Law (100000000,70000000,50000000,35000000,25000000,17000000,12000000,8500000,6000000,4200000,3000000,2100000,1500000,1000000)|260](tests/images/bank-rw-mads-command-of-evidence/fig-728.svg)
 
 Since the Human Genome Project was completed in 2003, the National Human Genome Research Institute has monitored the cost of decoding a single human-sized genome. A famous law in computer science, known as “Moore’s Law,” says that the cost of processing a given quantity of information should decline by 50% every two years or so. As shown in the graph, ____________
 
@@ -2665,7 +2665,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 103.
 
-![Graph for this question. FEDERAL AGRICULTURAL SUBSIDIES IN THE UNITED STATES Conservation [2,2,2,2,2,2,2,2,2,2,2,2,2,2,2] Commodity [11,19,20,19,10,15,12,15,12,10,12,10,9,8,8] Crop Insurance [0,0,0,0,0,0,0,4,3,2,4,4,4,4,4] Disaster [0,1,1,1,1,1,1,3,0,0,0,0,0,0,0]|260](tests/images/bank-rw-mads-command-of-evidence/fig-893.svg)
+![Graph for this question. FEDERAL AGRICULTURAL SUBSIDIES IN THE UNITED STATES Conservation (2,2,2,2,2,2,2,2,2,2,2,2,2,2,2) Commodity (11,19,20,19,10,15,12,15,12,10,12,10,9,8,8) Crop Insurance (0,0,0,0,0,0,0,4,3,2,4,4,4,4,4) Disaster (0,1,1,1,1,1,1,3,0,0,0,0,0,0,0)|260](tests/images/bank-rw-mads-command-of-evidence/fig-893.svg)
 
 A recent General Accounting Office study found that the U.S. farm subsidy program, a multibillion-dollar system of direct payments to American farmers, uses administrators who are ill-trained and poorly monitored and gives away millions of taxpayer dollars to farmers who are actually ineligible for the program. It turns out that these programs are burdens of American society, not only from the money of taxpayers but also from insurance companies. Moreover, by coincidently subsidizing the rich farmers [the large farming corporations or companies], they actually make it much harder for the small family farmers to compete, not to mention the millions of impoverished third-world farmers who rely on farming for their livelihood.
 
@@ -2969,7 +2969,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 115.
 
-![Graph for this question. Results of Treatment to Control Browning of Empire Apples untreated [50,8] 1-MCP [47,52]|260](tests/images/bank-rw-mads-command-of-evidence/fig-968.svg)
+![Graph for this question. Results of Treatment to Control Browning of Empire Apples untreated (50,8) 1-MCP (47,52)|260](tests/images/bank-rw-mads-command-of-evidence/fig-968.svg)
 
 Marketed as SmartFresh, the chemical 1-MCP (1-methylcyclopropene) has been used by fruit growers since 2002 to preserve the crispness and lengthen the storage life of apples and other fruit, which often must travel long distances before being eaten by consumers. At the cost of about one cent per pound of apples, 1-MCP is a highly cost-effective treatment. However, it is not a panacea for fruit producers or sellers: there are some limitations associated with its use. For example, researchers have found that 1-MCP actually increases susceptibility to some pathologies in certain apple varieties. More specifically, Empire apples are prone to a condition that causes the flesh of the apple to turn brown. Traditionally, apple producers have dealt with this problem by leaving the apples in the open air for three weeks before storing them in a controlled atmosphere with tightly regulated temperature, humidity, and carbon dioxide. The flesh of untreated Empire apples that are first stored in the open air undergoes substantially less browning than the flesh of untreated Empire apples that are immediately put into storage in a controlled environment. However, when Empire apples are treated with 1-MCP, ______.
 
@@ -3021,7 +3021,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 117.
 
-![Graph for this question. Fish Population in a Taiwanese Tide Pool, January 2001 to October 2001 Indo-Pacific sergeant [1,3.5,20.5,27.5] streaky rockskipper [4,2,1,2] barred flagtail [15,10,7.5,15.5]|260](tests/images/bank-rw-mads-command-of-evidence/fig-998.svg)
+![Graph for this question. Fish Population in a Taiwanese Tide Pool, January 2001 to October 2001 Indo-Pacific sergeant (1,3.5,20.5,27.5) streaky rockskipper (4,2,1,2) barred flagtail (15,10,7.5,15.5)|260](tests/images/bank-rw-mads-command-of-evidence/fig-998.svg)
 
 Lin-Tal Ho and colleagues monitored fish populations ina tide pool in Taiwan. They found that there could be significant within-species variations in the number of individuals in the tide pool over time; for example, the ______
 
@@ -3244,7 +3244,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 125.
 
-![Graph for this question. Recall in Word List Test (Figures 1–2) HSAM group [0.78,0.72] ordinary memory group [0.68,0.68]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1090.svg)
+![Graph for this question. Recall in Word List Test (Figures 1–2) HSAM group (0.78,0.72) ordinary memory group (0.68,0.68)|260](tests/images/bank-rw-mads-command-of-evidence/fig-1090.svg)
 
 To test the hypothesis that false memory—when an event that is not true becomes a true memory after being told many times—affects people known as having highly superior autobiographical memory (HSAM) more than people with ordinary memory, Psychologist Lawrence Patihis of the University of California, Irvine, recruited a sample group of people all of approximately the same age and divided them into two subgroups: one with HSAM and one with ordinary memory. They showed the participants word lists and then removed the lists and tested the subject on words that had and hadn’t been included. Each list invoked a so-called critical lure – a word commonly associated with the words on the list, but that did not actually appear on the list. The result was surprising that __________
 
@@ -3382,7 +3382,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 130.
 
-![Graph for this question. History of Experimental Estimates of the Speed of Light Experimental estimates [2.998,2.999,2.9995,2.998,2.9979,2.9979,2.9979,2.9979]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1131.svg)
+![Graph for this question. History of Experimental Estimates of the Speed of Light Experimental estimates (2.998,2.999,2.9995,2.998,2.9979,2.9979,2.9979,2.9979)|260](tests/images/bank-rw-mads-command-of-evidence/fig-1131.svg)
 
 Now we have fixed the speed of light in a vacuum, c, at exactly 299,792,458 kilometers per second. But in the field of gravity, Nobel Laureate Paul Dirac raised the possibility that G, gravity, might vary over time. Was he right? Probably not. Observations of astronomical bodies under gravity do not show variation, and so far there is no sign that G varies in space. Similarly, there seems to be no credible evidence that the speed of light varies in space or time. The modern scientists reinforced this claim in another study by researching the History of Experimental Estimates of the Speed of Light, in which they attributed the variation in these values as __________
 
@@ -3456,7 +3456,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 133.
 
-![Graph for this question. Insect Rate of Capture at Different Concentrations of N. rafflesiana Fluid ants [100,100,100,100,100,90,50,20,10] flies [100,100,100,100,70,60,0,0,0]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1136.svg)
+![Graph for this question. Insect Rate of Capture at Different Concentrations of N. rafflesiana Fluid ants (100,100,100,100,100,90,50,20,10) flies (100,100,100,100,70,60,0,0,0)|260](tests/images/bank-rw-mads-command-of-evidence/fig-1136.svg)
 
 Nearly a century ago, scientists first noticed that the water in the traps of some pitcher plant species had unusually low surface tension. This means an insect that’s used to safely tiptoeing across puddles suddenly finds itself drowning inside a pitcher plant. But the reason for this extra-deadly water wasn’t clear. In 2007, Laurence Gaume and Yoel Forterre of France’s CNRS (French National Centre for Scientific Research) studied the liquid of the pitcher plant Nepenthes rafflesiana and found that it has so-called viscoelastic properties. This means “the power of gluing insects,” Gaume explains, and of forming watery filaments that cling to a struggling bug.
 
@@ -3585,7 +3585,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 138.
 
-![Graph for this question. Participants’ Responses to Three Review Conditions no anger (control) [6.8,2.2] high anger [6.0,1.9] low anger [6.9,2.1]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1182.svg)
+![Graph for this question. Participants’ Responses to Three Review Conditions no anger (control) (6.8,2.2) high anger (6.0,1.9) low anger (6.9,2.1)|260](tests/images/bank-rw-mads-command-of-evidence/fig-1182.svg)
 
 To understand how expressions of anger in reviews of products affect readers of those reviews, business scholar Dezhi Yin and colleagues measured study participants’ responses to three versions of the same negative review—a control review expressing no anger, a review expressing a high degree of anger, and a review expressing a low degree of anger. Reviewing the data, a student concludes that the mere presence of anger in a review may not negatively affect readers perceptions of the review, but a high degree of anger in a review does worsen readers’ perceptions of the review.
 
@@ -3779,7 +3779,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 146.
 
-![Graph for this question. Purchasing Drivers for Global Customers all respondents [62,57,45,40] respondents willing to pay more for sustainable goods [72,69,58,52]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1266.svg)
+![Graph for this question. Purchasing Drivers for Global Customers all respondents (62,57,45,40) respondents willing to pay more for sustainable goods (72,69,58,52)|260](tests/images/bank-rw-mads-command-of-evidence/fig-1266.svg)
 
 For decades the fashion industry has relied on “fast fashion,” a production model in which new clothing is made quickly and shipped continuously across the globe. The clothes are cheap, but they carry environmental costs. Fast fashion requires the use of harmful chemicals to produce large quantities of mostly synthetic textiles. For slow fashion to succeed, this situation needs to change. One company contributing to slow fashion is Circular System, which creates fibers from materials such as crop products that would otherwise be discarded. For apparel makers, embracing slow fashion promises not only to help the environment but also to meet customer demand. In a 2015 survey of purchasing drivers for global customers, ______
 
@@ -4525,7 +4525,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 177.
 
-![Graph for this question. Philippines [1,3,3,3] Mexico [2,5,2,3] Sri Lanka [0,0,1,3]|260](tests/images/bank-rw-mads-command-of-evidence/fig-1395.svg)
+![Graph for this question. Philippines (1,3,3,3) Mexico (2,5,2,3) Sri Lanka (0,0,1,3)|260](tests/images/bank-rw-mads-command-of-evidence/fig-1395.svg)
 
 A report from an international organization that monitors the numbers of women serving as judges and magistrates on various nations' highest courts, such as the Supreme Court of Justice in Mexico and the Supreme Court in the Philippines, found that the overall trend is toward more women serving on these courts in 2010 than in 1980. For example, none of the countries in the graph had more than 2 women in these positions in 1980, but ______
 
