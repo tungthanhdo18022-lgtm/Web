@@ -7,7 +7,7 @@
   'use strict';
 
   global.APP_CONFIG = {
-    version: '3.1.0',
+    version: '3.2.0',
     siteName: 'tunn.sat',
     tagline: 'Bluebook-style Digital SAT practice',
     siteUrl: 'https://tunnsat.site/',
