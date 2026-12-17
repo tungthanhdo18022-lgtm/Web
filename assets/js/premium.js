@@ -491,6 +491,7 @@
       return '<section class="pr-hero"><div class="pr-hero-eyebrow"><span class="pr-hero-star">☆</span>PREMIUM</div>' +
         '<h3>Unlock everything</h3>' +
         '<ul class="pr-hero-checks">' + checksHtml + '</ul>' +
+        '<p class="pr-hero-short">Question Bank, Advanced, Full &amp; Prediction Tests</p>' +
         priceHtml +
         '<button type="button" class="pr-hero-upgrade" data-premium-pay>Upgrade to Premium</button>' +
         '<div class="pr-hero-compare"><button type="button" class="link-btn" data-premium-code>Unlock with a code</button>' +
