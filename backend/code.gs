@@ -9,7 +9,7 @@
  * Script Properties:
  *   PRIVATE_KEY_JWK   site RSA private key (JSON from tools/premium/keygen.mjs). Never commit it.
  *   HOOK_TOKEN        secret in the SePay webhook URL (?hook=...). Created by the menu.
- *   PLANS             optional JSON, default {"1m":{"months":1,"price":69000},"3m":{"months":3,"price":189000}}
+ *   PLANS             optional JSON, default {"1m":{"months":1,"price":99000},"3m":{"months":3,"price":279000}}
  *   BANK_ACCOUNT, BANK_NAME   optional; returned to the page for the VietQR code
  *
  * Changing this file in the repo does nothing live: paste it into the Apps Script
@@ -248,7 +248,7 @@ function issueCodeForOrder(order) {
 function plansConfig() {
   var t = prop('PLANS');
   if (t) { try { return JSON.parse(t); } catch (x) { /* fall through */ } }
-  return { '1m': { months: 1, price: 69000 }, '3m': { months: 3, price: 189000 } };
+  return { '1m': { months: 1, price: 99000 }, '3m': { months: 3, price: 279000 } };
 }
 
 function createOrder(b) {
