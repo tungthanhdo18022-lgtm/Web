@@ -3752,13 +3752,9 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 156.
 
-The following text is adapted from Mother Jones's August 15, 1912 speech to
+The following text is adapted from Mother Jones's August 15, 1912 speech to coal miners picketing in Charlestown, West Virginia.
 
-coal miners picketing in Charlestown, West Virginia,
-
-The Governor will get until tomorrow night to get rid of his bloodhounds. We are not going to leave a slave class to the coming generation, and I want to say to you that the next generation will not
-
-<u>charge</u> us for what we've done; they will condemn us for what we have left undone.
+The Governor will get until tomorrow night to get rid of his bloodhounds. We are not going to leave a slave class to the coming generation, and I want to say to you that the next generation will not <u>charge</u> us for what we've done; they will condemn us for what we have left undone.
 
 As used in the text, what does the word “charge” most nearly mean?
 
