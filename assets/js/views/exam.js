@@ -364,7 +364,9 @@
       a.spent[dk] = (a.spent[dk] || 0) + dt;
       if (a.timed) {
         m.remaining = Math.max(0, m.remaining - dt);
-        if (m.remaining <= 300 && !(a.warned || {})[a.moduleIndex]) {
+        /* Warn only when the module is longer than 5 minutes and 5 minutes
+           are actually left (a 5-minute set must not start with a warning). */
+        if (m.remaining <= 300 && warnable(m) && !(a.warned || {})[a.moduleIndex]) {
           a.warned = a.warned || {}; a.warned[a.moduleIndex] = true; a.timerHidden = false;
           renderTop();
           showBanner('5 minutes remaining in this module.');
@@ -375,12 +377,13 @@
       if (sinceSave >= 5) save();
       if (a.timed && m.remaining <= 0) timeUp();
     }
+    function warnable(m) { return !(m.minutes && m.minutes * 60 <= 300); }
     function updateClock() {
       var el = root.querySelector('[data-clock]');
       if (!el) return;
       var m = mod();
       el.textContent = a.timerHidden ? '' : (a.timed ? U.fmtClock(m.remaining) : U.fmtClock(a.seconds));
-      el.classList.toggle('is-warn', a.timed && m.remaining <= 300);
+      el.classList.toggle('is-warn', a.timed && m.remaining <= 300 && warnable(m));
     }
     function showBanner(text) {
       var b = root.querySelector('[data-banner]');

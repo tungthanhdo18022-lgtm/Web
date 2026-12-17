@@ -52,8 +52,9 @@
     root.innerHTML = '<div class="help"><div class="page-head"><div class="eyebrow">Help</div><h1>How tunn.sat works</h1><p>A Bluebook-style practice room for the Digital SAT.</p></div>' +
       '<section><h2>Getting started</h2><ul>' +
       '<li>Sign in with Google or with an email and password. You must be signed in to start a test.</li>' +
-      '<li>Pick a <b>Practice Test</b> (real tests by month), a <b>Topic Test</b> (build a drill by skill), an <b>Elite Test</b> (very hard Math) or an <b>Advanced Test</b>.</li>' +
-      '<li>Your answers save automatically to your account. Leave at any time and press <b>Resume Exam</b> on this or any other device where you are signed in.</li>' +
+      '<li>Pick a test: <b>Practice Tests</b> (sections from each month\'s SAT), <b>Real Tests</b> (full-length tests by exam month), <b>Advanced Tests</b> (harder sets by chapter) or <b>Prediction Tests</b> (full tests for the next SAT).</li>' +
+      '<li>Or build your own drill in the <b>Question Bank</b>: pick the skills, difficulty and number of questions.</li>' +
+      '<li>Your answers save automatically to your account. Leave at any time and press <b>Resume</b> on this or any other device where you are signed in.</li>' +
       '<li>Practising 30 minutes in a day counts toward your streak.</li></ul></section>' +
       '<section><h2>Testing tools</h2><ul>' +
       '<li><b>Calculator</b> — the Desmos graphing and scientific calculators. Drag the window by its title bar and resize it from the bottom-right corner. It needs an internet connection.</li>' +
@@ -73,6 +74,8 @@
       '<section><h2>Scoring</h2>' +
       '<p>Each section is scored on a 200–800 scale (400–1600 for a full test). The estimate uses <b>Item Response Theory</b> (a 3-parameter model): a question\'s difficulty and its chance of a lucky guess change how much it counts, so two students with the same number right can get different estimates. The site then shows a likely range.</p>' +
       '<p>Questions without a difficulty label count as medium. Scores are estimates, not official College Board scores. Blank answers count as incorrect, and there is no penalty for guessing.</p></section>' +
+      /* The syntax guide is for the site owner only: students never see it. */
+      (!(global.Auth && global.Auth.isAdmin && global.Auth.isAdmin()) ? '</div>' :
       '<section><h2>Syntax guide (for the site owner)</h2>' +
       '<p>Each test is a file in <code>tests/</code> that calls <code>SATLibrary.register({ id, source: String.raw`…` })</code>. The id should equal the file name, and the text must not contain a backtick. Add the file to <code>tests/manifest.js</code> as <code>{ file: \'name.js\', v: \'1\', added: \'YYYY-MM-DD\' }</code>; bump <code>v</code> every time you change it.</p>' +
       '<pre><code>' + esc(SAMPLE) + '</code></pre>' +
@@ -89,6 +92,6 @@
       '<tr><td><code>Skill:</code></td><td>Optional. Without it the site classifies the question from its structure.</td></tr>' +
       '</tbody></table>' +
       '<h3>Premium</h3><p>Put <code>premium: yes</code> in the front matter, then run <code>node tools/premium/encrypt.mjs</code>. It writes the encrypted file to <code>tests/premium/</code> and updates the manifest. Run <code>node tools/premium/encrypt.mjs --check</code> before every deploy. Never upload a plaintext Premium test.</p>' +
-      '</section></div>';
+      '</section></div>');
   };
 })(window);

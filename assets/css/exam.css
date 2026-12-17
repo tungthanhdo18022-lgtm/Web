@@ -271,3 +271,13 @@ mark.hl[data-c="3"] { background: #FADCE8; }
 }
 /* Roman-numeral statements (I. / II. / III.): each on its own line. */
 .q-stmt { margin: 0 0 .8em !important; line-height: 1.9; }
+
+/* Readability pass (2026-12-17): the watermark stays (anti-copy) but is
+   lighter and about 4x sparser, so it no longer sits on every line of the
+   passage and choices. Passages are left-aligned like Bluebook (justified
+   text opened wide gaps between words). */
+.ex::after, .wm::after {
+  opacity: .05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='320'%3E%3Ctext x='150' y='175' transform='rotate(-28 230 160)' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='%233B2C22'%3Etunn.sat%3C/text%3E%3C/svg%3E");
+}
+.ex-left p { text-align: left; }
