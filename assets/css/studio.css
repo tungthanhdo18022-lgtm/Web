@@ -669,3 +669,7 @@ body:not(.is-exam) .shell .main-col { background-color: #f8f4ed; background-imag
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Payment done: unlocked status reads as success (green), not as a pending wait. */
+.pay-wait.pay-ok { justify-content: center; background: #EFF8F0; border: 1px solid #CFE7D6; color: #1F6B47; }
+.pay-wait.pay-ok .ico { width: 18px; height: 18px; flex: none; stroke-width: 2.6; }

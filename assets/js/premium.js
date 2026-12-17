@@ -676,20 +676,20 @@
                         (r.expires ? '<dt>Active until</dt><dd>' + U.fmtDate(r.expires) + '</dd>' : '') +
                         '<dt>Your code</dt><dd><code>' + U.esc(s.code) + '</code> <button type="button" class="link-btn" data-pay-copy="' + U.esc(s.code) + '">Copy</button></dd>' +
                       '</dl>' +
-                      '<p class="pay-wait" data-pay-unlock-status><span class="spinner"></span>Unlocking your Premium tests…</p>' +
+                      '<p class="pay-wait pay-ok" data-pay-unlock-status>' + U.icon('check') + 'Premium unlocked — all Premium tests are open.</p>' +
                       '<p class="muted small pay-done-note">Saved to your account. Sign in on a second device and Premium unlocks by itself (up to 2 devices).</p>' +
-                      '<button type="button" class="pay-hero-go" data-pay-start disabled>Unlocking Premium tests…</button>' +
+                      '<button type="button" class="pay-hero-go" data-pay-start>Start practicing →</button>' +
                       '<button type="button" class="pay-done-close" data-pay-close>Close</button></div>';
                     show('done');
+                    /* The license is active now, so the modal shows the unlocked
+                       state at once. Decrypting every Premium test needs one
+                       server call per test and can take minutes, so it runs in
+                       the background; only a real failure changes the message. */
                     unlockAll().then(function (n) {
                       if (!document.body.contains(root)) return;
+                      if (n > 0 || lockedCount() === 0) return;
                       var st = root.querySelector('[data-pay-unlock-status]');
-                      var go = root.querySelector('[data-pay-start]');
-                      var done = n > 0 || lockedCount() === 0;
-                      if (st) st.innerHTML = done
-                        ? '✓ ' + (n > 0 ? n + ' Premium test' + (n === 1 ? '' : 's') + ' unlocked.' : 'Premium tests unlocked.')
-                        : 'Unlocking hit an issue — your license is active; if tests still show locked, reopen the app.';
-                      if (go) { go.disabled = false; go.textContent = 'Start practicing →'; }
+                      if (st) { st.className = 'pay-wait'; st.textContent = 'Premium is active, but some tests are still locked on this device. If they stay locked, reopen the app.'; }
                     });
                   }).catch(function (x) { U.toast(x.message, 'warn'); });
                 } else if (s.status === 'expired') {
