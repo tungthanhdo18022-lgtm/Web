@@ -1800,9 +1800,7 @@ While researching a topic, a student has taken the following notes:
 • Geothermal power plants have an 80- to 100-year lifespan and require very little maintenance.
 
 Not all locations are suitable for geothermal power generation because it would be too labor-intensive to reach underground pockets of sufficient heat.
-• Although geothermal plants are often associated with a foul smell, modern filtration systems
-
-can reduce that effect.
+• Although geothermal plants are often associated with a foul smell, modern filtration systems can reduce that effect.
 
 The student wants to address a common concern for an audience familiar with geothermal energy.
 

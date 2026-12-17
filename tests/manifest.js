@@ -477,7 +477,7 @@ SATLibrary.manifest([
   },
   {
     "file": "real-2026-10-asia-v5.js",
-    "v": "8",
+    "v": "9",
     "added": "2026-11-06"
   },
   {
@@ -942,7 +942,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-mads-rhetorical-synthesis.js",
-    "v": "5",
+    "v": "6",
     "added": "2026-11-08"
   },
   {
@@ -957,7 +957,7 @@ SATLibrary.manifest([
   },
   {
     "file": "bank-rw-mads-words-in-context.js",
-    "v": "4",
+    "v": "5",
     "added": "2026-11-08"
   },
   {
