@@ -35,7 +35,7 @@
     { id: 'real', href: '#/real', icon: 'trophy', label: 'Real Tests' },
     { id: 'advanced', href: '#/advanced', icon: 'layers', label: 'Advanced Tests' },
     { id: 'prediction', href: '#/prediction', icon: 'sparkles', label: 'Prediction Tests' },
-    { id: 'topic', href: '#/topic', icon: 'book', label: 'Question Bank' },
+    { id: 'topic', href: '#/topic', icon: 'bank', label: 'Question Bank' },
     { id: 'results', href: '#/results', icon: 'chart', label: 'My Results' },
     { id: 'help', href: '#/help', icon: 'help', label: 'Help' }
   ];
@@ -63,9 +63,9 @@
     var check = U.icon('check'), lock = U.icon('lock');
     var rows = [
       ['2025 Practice Tests', true, true, ''],
-      ['Curated Questions bank', true, true, ''],
+      ['Curated Question Bank', true, true, ''],
       ['Real Tests (2023–Now)', true, true, ''],
-      ['Real Question Bank', false, true, '<span class="cmp-tag">12,000+ QUESTIONS</span>'],
+      ['Real Question Bank', false, true, '<span class="cmp-tag">7,000+ QUESTIONS</span>'],
       ['Advanced Tests', false, true, ''],
       ['2026 Practice Tests', false, true, ''],
       ['Monthly Prediction Tests', false, true, ''],
@@ -93,7 +93,7 @@
       '<span class="cmp-pill">PREMIUM</span>' +
       '<h2>Everything,<br>unlocked.</h2>' +
       '<ul class="cmp-checks">' +
-      '<li><span class="cmp-check">' + U.icon('check') + '</span><span>Real Question Bank<small>12,000+ questions</small></span></li>' +
+      '<li><span class="cmp-check">' + U.icon('check') + '</span><span>Real Question Bank<small>7,000+ questions</small></span></li>' +
       '<li><span class="cmp-check">' + U.icon('check') + '</span><span>Advanced Tests</span></li>' +
       '<li><span class="cmp-check">' + U.icon('check') + '</span><span>2026 Practice Tests</span></li>' +
       '<li><span class="cmp-check">' + U.icon('check') + '</span><span>Monthly Prediction Tests</span></li>' +
@@ -106,8 +106,8 @@
       '<span class="cmp-col">FREE<br><b>0₫</b><small>Included with every account</small></span>' +
       '<span class="cmp-col is-prem">PREMIUM <span class="cmp-tag is-light">FULL ACCESS</span><br>' + priceHtml + '</span></div>' +
       compareRows() + '</div>' +
-      '<div class="cmp-foot">' + (on ? '' : '<span class="cmp-plan">Your plan</span>') +
-      '<span class="cmp-foot-prem">' + (on ? '<span class="cmp-plan">Your plan</span> ' : '') +
+      '<div class="cmp-foot">' + (on ? '' : '<span class="cmp-plan">' + U.icon('check') + 'Your current plan: Free</span>') +
+      '<span class="cmp-foot-prem">' + (on ? '<span class="cmp-plan">' + U.icon('check') + 'Your current plan</span> ' : '') +
       '<button type="button" class="btn btn-primary cmp-upgrade" data-premium-pay>Upgrade to Premium ' + U.icon('right') + '</button></span></div></div></div>';
     document.body.appendChild(wrap);
     compareOpen = wrap;
@@ -445,7 +445,8 @@
       document.body.addEventListener('mouseover', prefetch);
       document.body.addEventListener('focusin', prefetch);
     })();
-    global.addEventListener('hashchange', route);
+    /* Leaving the page closes the Free vs Premium sheet too. */
+    global.addEventListener('hashchange', function () { closeCompare(); route(); });
     Promise.all([global.Auth.init(), global.SATLibrary.load()]).then(function () {
       global.Sync.init();                 // progress follows the account across devices (sync.js)
       return global.Premium.init();

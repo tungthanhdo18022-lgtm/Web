@@ -1,11 +1,6 @@
 /* Test list. Order does not matter (the site sorts by date). Bump v when a test changes. */
 SATLibrary.manifest([
   {
-    "file": "words-in-context-1.js",
-    "v": "1",
-    "added": "2026-10-22"
-  },
-  {
     "file": "premium/algebra-a1.js",
     "v": "8",
     "added": "2026-10-29"

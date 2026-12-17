@@ -14,8 +14,11 @@
     ['check', 'Instant explanations, detailed review & Redo Mistakes']
   ];
 
-  function featuresHtml() {
-    return '<ul class="feature-list">' + FEATURES.map(function (f) { return '<li>' + U.icon(f[0]) + '<span>' + f[1] + '</span></li>'; }).join('') + '</ul>' +
+  /* Calculator and formula sheet are Math-only tools: a Reading & Writing
+     test does not list them. */
+  function featuresHtml(subject) {
+    var list = subject === 'rw' ? FEATURES.filter(function (f) { return f[0] !== 'calc' && f[0] !== 'formula'; }) : FEATURES;
+    return '<ul class="feature-list">' + list.map(function (f) { return '<li>' + U.icon(f[0]) + '<span>' + f[1] + '</span></li>'; }).join('') + '</ul>' +
       '<p class="small muted" style="margin:12px 0 0">Your answers are saved automatically to your account. You can leave and resume later, on any device.</p>';
   }
 
@@ -37,7 +40,7 @@
       var e = L.get(params.id);
       if (!e) { root.innerHTML = '<div class="empty">' + U.icon('help') + '<p>Test not found.</p><a class="btn btn-ghost" href="#/">Back to tests</a></div>'; return; }
       var c = e.card, st = e.locked ? { state: 'locked' } : V.status(e);
-      var secLabel = { practice: 'Practice Test', topic: 'Topic Test', advanced: 'Advanced Test', challenge: 'Elite Test', prediction: 'Prediction Test' }[c.section] || 'Test';
+      var secLabel = { practice: 'Practice Test', real: 'Real Test', topic: 'Question Bank', advanced: 'Advanced Test', challenge: 'Advanced Test', prediction: 'Prediction Test' }[c.section] || 'Test';
       /* Section picker (Real / Prediction only): Full, RW-only or Math-only.
          The module list below follows the pick. */
       var isSectioned = (c.section === 'real' || c.section === 'prediction');
@@ -69,7 +72,7 @@
         '<h1>' + U.esc(V.testDisplayTitle(e)) + '</h1>' + (c.description ? '<p>' + U.esc(c.description) + '</p>' : '') +
         '<div class="intro-meta"><span class="pill">' + c.count + ' total</span>' + (c.mcq ? '<span class="pill">' + c.mcq + ' MCQ</span>' : '') + (c.spr ? '<span class="pill">' + c.spr + ' SPR</span>' : '') +
         '<span class="pill">' + Math.round(c.minutes) + ' min</span>' + (c.difficulty ? '<span class="pill">' + c.difficulty + '</span>' : '') + (c.premium ? '<span class="pill is-premium">' + U.icon(e.locked ? 'lock' : 'star') + 'Premium</span>' : '') + '</div>' +
-        (mods ? '<ul class="mod-list">' + mods + '</ul>' : '') + '<h3 style="font-size:15px">In the testing room</h3>' + featuresHtml() + '</section>' +
+        (mods ? '<ul class="mod-list">' + mods + '</ul>' : '') + '<h3 style="font-size:15px">In the testing room</h3>' + featuresHtml(isSectioned && selSection === 'full' ? '' : (isSectioned ? selSection : c.subject)) + '</section>' +
         '<aside class="card intro-start">' + action + '</aside></div>';
     }
     render();

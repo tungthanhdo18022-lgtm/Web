@@ -169,7 +169,12 @@
         var chip = ev.target.closest('.rt-chip');
         if (chip) {
           selMonth.tests.forEach(function (t) { if (t.id === chip.getAttribute('data-id')) selTest = t; });
-          selSection = null; renderPop(); return;
+          /* Full test is preselected so Start is ready at once; then bring
+             the options and Start button into view. */
+          selSection = 'full'; renderPop();
+          var det = popEl.querySelector('.rt-test');
+          if (det) { try { det.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (e2) { det.scrollIntoView(false); } }
+          return;
         }
         var opt = ev.target.closest('.rt-opt');
         if (opt) { selSection = opt.getAttribute('data-s'); renderPop(); return; }
@@ -226,7 +231,15 @@
     render();
     root.onclick = function (ev) {
       var card = ev.target.closest('.rt-card[data-month]');
-      if (card) { openMonth(card.getAttribute('data-month'), card); return; }
+      if (card) {
+        openMonth(card.getAttribute('data-month'), card);
+        /* On narrow screens the version list sits below all month cards:
+           scroll to it so the tap visibly does something. */
+        if (global.matchMedia && global.matchMedia('(max-width: 960px)').matches) {
+          try { popEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e3) { popEl.scrollIntoView(); }
+        }
+        return;
+      }
       if (popEl && !popEl.classList.contains('is-hidden') && !ev.target.closest('#rtPop')) closePop();
     };
     return { refresh: render };
@@ -269,10 +282,17 @@
       }
       const chapterArt = chapter + (subject === 'math' ? 0 : 4);
       const items = V.sortAdvanced(V.section('advanced')).filter(entry => matches(entry, chapter));
-      const links = items.map(entry =>
-        '<a class="studio-test" href="#/test/' + encodeURIComponent(entry.id) + '">' +
-        U.esc(entry.card.title) + '<span aria-hidden="true">→</span></a>'
-      ).join('');
+      const links = items.map(entry => {
+        const c = entry.card, st = entry.locked ? null : V.status(entry);
+        const bits = [c.count + ' questions', Math.round(c.minutes) + ' min'];
+        if (c.difficulty) bits.push(c.difficulty);
+        const tag = entry.locked ? '<span class="studio-test-tag is-locked">' + U.icon('lock') + 'Premium</span>' :
+          st.state === 'done' ? '<span class="studio-test-tag is-done">' + U.icon('check') + 'Done</span>' :
+          st.state === 'progress' ? '<span class="studio-test-tag">In progress</span>' : '';
+        return '<a class="studio-test" href="#/test/' + encodeURIComponent(entry.id) + '">' +
+          '<span class="studio-test-main"><b>' + U.esc(c.title) + '</b><small>' + U.esc(bits.join(' · ')) + '</small></span>' +
+          tag + '<span aria-hidden="true">→</span></a>';
+      }).join('');
       const empty = '<p>No chapter tests have been added yet.</p>' +
         (subject === 'rw' ? '<a class="studio-action" href="#/topic/chapter/' +
         encodeURIComponent(names[chapter]) + '">Practice this chapter in Question Bank →</a>' : '');
@@ -314,10 +334,19 @@
       root.innerHTML = '<div class="studio studio-prediction"><h1>Prediction Tests</h1><div class="rt-grid">' + (list.length ? list.map(function (e) {
         const n=num(e);
         const illustrated = n >= 1 && n <= 10;
+        /* Status line under the number: exam month, then Premium lock or
+           the student's progress, so cards are told apart at a glance. */
+        const st = e.locked ? null : V.status(e);
+        const when = /^\d{4}-\d{2}/.test(e.card.date || '') ? 'For ' + monthLabel(e.card.date) : '';
+        const state = e.locked ? U.icon('lock') + 'Premium' :
+          st.state === 'done' ? U.icon('check') + 'Done · ' + U.esc(V.estText(st.best)) :
+          st.state === 'progress' ? 'In progress · ' + st.answered + '/' + st.total : 'Not started';
+        const meta = '<em class="pred-meta">' + (when ? '<span>' + U.esc(when) + '</span>' : '') +
+          '<span class="pred-state' + (e.locked ? ' is-locked' : '') + '">' + state + '</span></em>';
         const cover = illustrated ?
-          '<strong>Prediction Test</strong><b>' + String(n).padStart(2, '0') + '</b>' +
+          '<strong>Prediction Test</strong><b>' + String(n).padStart(2, '0') + '</b>' + meta +
           '<img src="assets/img/studio/prediction-' + n + '.webp" alt=""><span aria-hidden="true">→</span>' :
-          '<strong>' + U.esc(e.card.title) + '</strong>';
+          '<strong>' + U.esc(e.card.title) + '</strong>' + meta;
         return '<button type="button" class="rt-card studio-cover" aria-label="' + U.esc(e.card.title) +
           '" data-id="' + U.esc(e.id) + '">' + cover + '</button>';
       }).join('') : '<div class="empty">' + U.icon('sparkles') + '<p>No Prediction tests yet.</p></div>') + '</div>' +
@@ -339,7 +368,9 @@
     }
     function renderChooser() {
       var c = chTest.card, meta = V.sectionMeta(c);
-      var h = '<h3>' + U.esc(c.title) + '</h3>' +
+      /* Same name as on the card ("Prediction Test 01", not "... 1"). */
+      var cn = num(chTest), title = cn ? 'Prediction Test ' + String(cn).padStart(2, '0') : c.title;
+      var h = '<h3>' + U.esc(title) + '</h3>' +
         '<div class="rt-pills" style="margin-top:10px"><span class="pill">' + c.minutes + ' min</span><span class="pill">' + c.count + ' total</span>' +
         (c.mcq ? '<span class="pill">' + c.mcq + ' MCQ</span>' : '') + (c.spr ? '<span class="pill">' + c.spr + ' SPR</span>' : '') + '</div>';
       if (chTest.locked) {

@@ -711,3 +711,58 @@ body:not(.is-exam) .shell .main-col { background-color: #f8f4ed; background-imag
 .qb-diff.is-empty { opacity: .45; cursor: not-allowed; background: transparent; }
 .qb-diff.is-empty .qb-check { visibility: hidden; }
 .qb-diff.is-empty .qb-source-count { font-weight: 500; }
+
+/* UI review fixes (2026-12-17) ------------------------------------------ */
+/* Year chips: an empty year reads as empty, not as disabled. */
+.studio-real .scroll-chip { border-color: var(--studio-line); color: var(--studio-ink); background: var(--studio-panel); }
+.studio-real .scroll-chip.zero { color: var(--studio-muted); }
+
+/* Prediction cards: exam month + status under the number. */
+.studio-prediction .studio-cover .pred-meta {
+  z-index: 1; display: flex; flex-direction: column; gap: 4px; margin-top: 8px;
+  font-style: normal; font-size: clamp(11px, 1vw, 13px); color: var(--studio-muted); text-align: left;
+}
+.studio-prediction .studio-cover .pred-meta span {
+  position: static; width: auto; height: auto; flex: none; display: inline-flex; align-items: center; gap: 4px;
+  border-radius: 0; background: none; place-items: initial;
+}
+.studio-prediction .studio-cover .pred-meta .pred-state { font-weight: 700; color: var(--studio-ink); }
+.studio-prediction .studio-cover .pred-meta .pred-state.is-locked { color: var(--studio-gold); }
+.studio-prediction .studio-cover .pred-meta .ico { width: 13px; height: 13px; }
+
+/* Advanced chapter rows: title + questions/minutes + Premium/Done tag. */
+.studio-chapter-tests .studio-test { gap: 10px; padding-top: 10px; padding-bottom: 10px; }
+.studio-chapter-tests .studio-test .studio-test-main {
+  width: auto; height: auto; flex: 1 1 auto; display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+  border-radius: 0; background: none; place-items: initial; min-width: 0;
+}
+.studio-test-main b { font-size: 15px; font-weight: 700; }
+.studio-test-main small { font-size: 12.5px; color: var(--studio-muted); font-weight: 500; }
+.studio-chapter-tests .studio-test .studio-test-tag {
+  width: auto; height: auto; flex: none; display: inline-flex; align-items: center; gap: 4px;
+  border-radius: 999px; padding: 3px 9px; font-size: 12px; font-weight: 700;
+  background: var(--studio-cream); color: var(--studio-ink);
+}
+.studio-test-tag.is-locked { color: var(--studio-gold); }
+.studio-test-tag .ico { width: 12px; height: 12px; }
+.studio-chapter-art { aspect-ratio: 6 / 1; }
+
+/* Advanced chapter covers on phones: shorter cards, art fills the lower half. */
+@media (max-width: 760px) {
+  .studio-books .studio-book.studio-cover { aspect-ratio: 1 / 1; padding-top: 12px; }
+  .studio-books .studio-book.studio-cover img { height: 70%; }
+  .studio-cover strong { font-size: 15px; }
+}
+
+/* Test intro: wider page, Start card stays in view while scrolling. */
+.intro { max-width: 1120px; grid-template-columns: minmax(0, 1fr) 340px; }
+.intro-start { position: sticky; top: 20px; }
+@media (max-width: 860px) { .intro { grid-template-columns: 1fr; } .intro-start { position: static; } }
+
+/* Free vs Premium: "Your current plan" is a caption, not a button. */
+.cmp .cmp-plan { background: none; padding: 0; color: var(--studio-muted); font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
+.cmp .cmp-plan .ico { width: 15px; height: 15px; }
+
+/* Sidebar: the Premium item (a button) matches the other links' weight. */
+button.side-link { font-weight: 600; }
+#rtPop { scroll-margin-top: 76px; }
