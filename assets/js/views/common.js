@@ -366,7 +366,10 @@
     var q = null;
     if (m) q = m.questions.filter(function (x) { return x.fp === r.fp; })[0];
     if (!q) t.modules.some(function (mm) { q = mm.questions.filter(function (x) { return x.fp === r.fp; })[0]; return !!q; });
-    if (!q && m) q = m.questions[r.q] || null;
+    /* Position is only a fallback for refs saved without a fingerprint. A ref
+       whose fingerprint matches nothing is stale: showing whatever now sits
+       at that position put questions of another skill into drills. */
+    if (!q && m && !r.fp) q = m.questions[r.q] || null;
     return q ? { entry: e, test: t, q: q } : null;
   };
 
