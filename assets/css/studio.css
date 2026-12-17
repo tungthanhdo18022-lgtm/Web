@@ -673,3 +673,41 @@ body:not(.is-exam) .shell .main-col { background-color: #f8f4ed; background-imag
 /* Payment done: unlocked status reads as success (green), not as a pending wait. */
 .pay-wait.pay-ok { justify-content: center; background: #EFF8F0; border: 1px solid #CFE7D6; color: #1F6B47; }
 .pay-wait.pay-ok .ico { width: 18px; height: 18px; flex: none; stroke-width: 2.6; }
+
+/* UI mockup (2026-12-17): slimmer home header, one gold button style,
+   clearer section buttons, empty difficulty cards disabled. */
+.pr-hero-short { display: none; }
+.studio-top-cards { display: flex !important; flex-direction: column; gap: 10px; }
+.studio-top-cards > section { min-height: 0; }
+.studio-top-cards .count-down, .studio-top-cards .pr-hero { padding: 12px 18px; flex-wrap: nowrap; }
+.studio-top-cards .pr-hero-checks, .studio-top-cards .pr-hero-price2 { display: none; }
+.studio-top-cards .pr-hero-short { display: block; margin: 0; font-size: 14px; color: var(--studio-muted); flex: 1; min-width: 0; }
+.studio-top-cards .pr-hero h3 { font-size: 17px; margin: 0; white-space: nowrap; }
+.studio-top-cards .pr-hero-price { margin: 0; white-space: nowrap; }
+.studio-top-cards .pr-hero-price b { font-size: 18px; }
+.studio-top-cards .pr-hero-upgrade { padding: 8px 16px; font-size: 14px; white-space: nowrap; margin: 0; }
+.studio-top-cards .pr-hero-compare { margin: 0; white-space: nowrap; font-size: 13px; }
+@media (max-width: 760px) {
+  .studio-top-cards .pr-hero { flex-wrap: wrap; }
+  .studio-top-cards .pr-hero-short { flex-basis: 100%; order: 3; }
+  .studio-top-cards .pr-hero-upgrade { order: 4; }
+  .studio-top-cards .pr-hero-compare { order: 5; }
+}
+
+/* One primary button style site-wide: gold foil, not green. */
+.btn-primary { background: var(--studio-foil); border: 1px solid var(--studio-gold-line); color: var(--studio-ink); }
+.btn-primary:hover:not(:disabled) { background: var(--studio-foil); filter: brightness(1.03); }
+
+/* Both subject cards use the same button. Locked = lock icon. */
+.studio-subject .studio-action, .studio-subject.reading .studio-action {
+  background: var(--studio-foil); border: 1px solid var(--studio-gold-line); color: var(--studio-ink);
+  display: inline-flex; align-items: center; gap: 6px; position: relative; z-index: 1;
+}
+.studio-subject .studio-action .ico { width: 16px; height: 16px; }
+.studio-subjects + * , .studio-subjects { margin-bottom: 8px; }
+.dash { margin-top: 24px; }
+
+/* Difficulty with no questions: greyed out, not selectable. */
+.qb-diff.is-empty { opacity: .45; cursor: not-allowed; background: transparent; }
+.qb-diff.is-empty .qb-check { visibility: hidden; }
+.qb-diff.is-empty .qb-source-count { font-weight: 500; }

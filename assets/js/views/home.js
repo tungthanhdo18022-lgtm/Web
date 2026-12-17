@@ -43,9 +43,8 @@
      name-consistency fix) + current module title, matching the preview. */
   function heroHtml() {
     var a = S.attempts().filter(function (x) { return x.status === 'active' && x.touched; })[0];
-    if (!a) return '<section class="dash-hero"><div class="dash-hero-main"><div class="dash-hero-eyebrow">Continue where you left off</div><h2>No test in progress yet</h2>' +
-      '<p class="dash-hero-meta">Pick a test from Real Tests, Advanced Tests or Prediction Tests to start.</p></div>' +
-      '<a class="dash-hero-resume" href="#/real">Browse Real Tests</a></section>';
+    /* No test in progress: show nothing, so the month's tests come first. */
+    if (!a) return '';
     var tot = 0, ans = 0;
     a.modules.forEach(function (m) { m.qrefs.forEach(function (r) { tot++; if (a.answers[r.key] != null && a.answers[r.key] !== '') ans++; }); });
     var pct = Math.round(ans / Math.max(1, tot) * 100);
@@ -153,7 +152,7 @@
       return '<article class="studio-subject ' + (rw ? 'reading' : 'math') + (resume ? ' resume' : '') + '"><div class="studio-subject-body"><h3>' +
         (rw ? 'Reading &amp; Writing' : 'Math') + '</h3><p>' + entry.card.count + ' questions</p>' +
         (resume ? '<progress value="' + status.answered + '" max="' + Math.max(1,status.total) + '"></progress><small>' + status.answered + ' of ' + status.total + ' answered</small>' : '') +
-        '<a class="studio-action" href="' + href + '">' + (entry.locked ? 'View access' : resume ? 'Resume' : 'Open section') + ' →</a></div></article>';
+        '<a class="studio-action' + (entry.locked ? ' is-locked' : '') + '" href="' + href + '">' + (entry.locked ? U.icon('lock') + 'Unlock' : resume ? 'Resume →' : 'Start →') + '</a></div></article>';
     }
     function dashboardHtml(st) {
       var recent = recentListHtml();

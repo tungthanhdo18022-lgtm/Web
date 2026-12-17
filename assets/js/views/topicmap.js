@@ -460,14 +460,15 @@ function isStagedFree(id) { return !!STAGED_FREE_IDS[id]; }
       }).join('');
 
       var diffCards = LEVELS.map(function (lv) {
-        var on = st.levels.indexOf(lv) > -1;
+        var empty = !diffCounts[lv];
+        var on = !empty && st.levels.indexOf(lv) > -1;
         var bars = lv === 'Easy' ? [1, 0, 0] : lv === 'Medium' ? [1, 1, 0] : [1, 1, 1];
         var sub = lv === 'Easy' ? 'Warm-up and basics' : lv === 'Medium' ? 'Test-day level' : 'Top-score challenge';
-        return '<button type="button" class="qb-diff' + (on ? ' is-on' : '') + '" data-level="' + lv + '" aria-pressed="' + on + '">' +
+        return '<button type="button" class="qb-diff' + (on ? ' is-on' : '') + (empty ? ' is-empty' : '') + '" data-level="' + lv + '" aria-pressed="' + on + '"' + (empty ? ' disabled' : '') + '>' +
           '<span class="qb-diff-top"><span class="qb-bars">' + bars.map(function (b) { return '<i class="' + (b ? 'is-on' : '') + '"></i>'; }).join('') + '</span>' +
           '<span class="qb-check' + (on ? ' is-on' : '') + '">' + (on ? '✓' : '') + '</span></span>' +
           '<b>' + lv + '</b><span class="qb-source-desc">' + sub + '</span>' +
-          '<span class="qb-source-count">' + diffCounts[lv] + ' questions</span></button>';
+          '<span class="qb-source-count">' + (empty ? 'No questions for this filter' : diffCounts[lv] + ' questions') + '</span></button>';
       }).join('');
 
       var lengthPills = LENGTHS.map(function (ln) {
