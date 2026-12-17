@@ -45,7 +45,7 @@ for (const f of walk(ROOT, (p) => /\.(json|js|mjs|txt|pem|key|gs|md)$/.test(p)))
 }
 
 // 2) scan tests/
-const files = walk(TESTS, (p) => p.endsWith('.js') && path.basename(p) !== 'manifest.js' && path.basename(p) !== 'index.js');
+const files = walk(TESTS, (p) => p.endsWith('.js') && path.basename(p) !== 'manifest.js' && path.basename(p) !== 'index.js' && path.basename(p) !== 'groups.js');
 const plain = [];
 for (const f of files) {
   const rel = path.relative(TESTS, f).split(path.sep).join('/');
