@@ -62,12 +62,12 @@ SATLibrary.manifest([
   },
   {
     "file": "premium/data-analysis-a.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
     "file": "premium/data-analysis-b.js",
-    "v": "7",
+    "v": "8",
     "added": "2026-10-29"
   },
   {
