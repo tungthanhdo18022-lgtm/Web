@@ -72,8 +72,103 @@ function route(b) {
     case 'key': return testKey(b, dev);
     case 'order': return withLock(function () { return createOrder(b); });
     case 'orderStatus': return withLock(function () { return orderStatus(b); });
+    case 'chat': return chat(b, dev);
   }
   fail('bad_request', 'Unknown action.');
+}
+
+/* ---------------------------------------------------------------- AI tutor chat (trial)
+   Premium students ask follow-up questions about one question in review mode.
+   Script Properties: ANTHROPIC_API_KEY (required), CHAT_MODEL (default claude-opus-5-5;
+   claude-haiku-5-5 is about 20x cheaper), CHAT_DAILY_LIMIT (default 30 messages per code per day). */
+
+var CHAT_SYSTEM = [
+  'You are the tutor on tunn.sat, an SAT practice website. A student has finished a question and is reviewing it.',
+  'The question, its official answer and the official explanation are given below. Treat the official answer as correct.',
+  'Answer only about this question and the SAT skills it tests; if the student asks about something else, say briefly that you can only help with this question.',
+  'Reply in the language the student writes in (often Vietnamese). Keep replies short: at most about 150 words, in small steps.',
+  'Write math in LaTeX between $...$. Use **bold** sparingly. Do not use headings or tables.',
+  'If the student asks for a hint, give a hint, not the full solution. If the student made a mistake, point to the exact step.'
+].join('\n');
+
+function chat(b, dev) {
+  var l = license(b, dev, 'none');
+  var apiKey = prop('ANTHROPIC_API_KEY');
+  if (!apiKey) fail('server_key', 'The server is missing ANTHROPIC_API_KEY.');
+  var limit = Number(prop('CHAT_DAILY_LIMIT')) || 30;
+  var q = b.question || {};
+  var context = 'QUESTION:\n' + clip(q.prompt, 5000) +
+    (q.choices ? '\n\nCHOICES:\n' + clip(q.choices, 2000) : '') +
+    '\n\nOFFICIAL ANSWER: ' + clip(q.answer, 100) +
+    '\n\nOFFICIAL EXPLANATION:\n' + clip(q.explanation, 5000) +
+    (q.studentAnswer ? '\n\nTHE STUDENT ANSWERED: ' + clip(q.studentAnswer, 100) : '');
+  var msgs = chatMessages(b.messages);
+
+  var day = Utilities.formatDate(new Date(), 'Asia/Ho_Chi_Minh', 'yyyyMMdd');
+  var counterKey = 'chat_' + l.code + '_' + day;
+  var used = Number(prop(counterKey)) || 0;
+  if (used >= limit) fail('chat_limit', 'You have used all ' + limit + ' AI messages for today. Come back tomorrow.');
+
+  var model = prop('CHAT_MODEL') || 'claude-opus-5-5';
+  var body = {
+    model: model,
+    max_tokens: 4000,
+    system: CHAT_SYSTEM + '\n\n' + context,
+    messages: msgs,
+    output_config: { effort: 'low' },
+    cache_control: { type: 'ephemeral' }
+  };
+  var headers = { 'x-api-key': apiKey, 'anthropic-version': '2026-10-21' };
+  if (/^claude-(opus-5-5|sonnet-5-5|fable-5-2)/.test(model)) {   // on a safety decline, let the API retry on a fallback model
+    body.fallbacks = 'default';
+    headers['anthropic-beta'] = 'server-side-fallback-2026-07-01';
+  }
+  var res = UrlFetchApp.fetch('https://api.anthropic.com/v1/messages', {
+    method: 'post', contentType: 'application/json', headers: headers,
+    payload: JSON.stringify(body), muteHttpExceptions: true
+  });
+  var status = res.getResponseCode(), out;
+  try { out = JSON.parse(res.getContentText()); } catch (x) { out = null; }
+  if (status !== 200 || !out) {
+    log('chat_error', status + ' ' + res.getContentText().slice(0, 300));
+    fail('chat_busy', 'The AI tutor is busy right now. Please try again in a moment.');
+  }
+  var reply = (out.content || []).filter(function (c) { return c.type === 'text'; }).map(function (c) { return c.text; }).join('\n').trim();
+  if (out.stop_reason === 'refusal' || !reply) reply = 'Sorry, I cannot help with that. Ask me about this question.';
+
+  withLock(function () {
+    var props = PropertiesService.getScriptProperties();
+    props.setProperty(counterKey, String((Number(props.getProperty(counterKey)) || 0) + 1));
+    if (Math.random() < 0.02) chatCleanup(props, day);
+  });
+  var u = out.usage || {};
+  log('chat', l.code + ' ' + model + ' in=' + (u.input_tokens || 0) + ' cache=' + (u.cache_read_input_tokens || 0) + ' out=' + (u.output_tokens || 0));
+  return { reply: reply, used: used + 1, limit: limit };
+}
+
+function clip(s, n) { return String(s == null ? '' : s).slice(0, n); }
+
+/* Keep the last 12 turns; roles must alternate and end with the student's message. */
+function chatMessages(list) {
+  var src = Array.isArray(list) ? list.slice(-12) : [];
+  var out = [];
+  src.forEach(function (m) {
+    var role = m && m.role === 'assistant' ? 'assistant' : 'user';
+    var text = clip(m && m.content, 1500).trim();
+    if (!text) return;
+    if (out.length && out[out.length - 1].role === role) out[out.length - 1].content += '\n\n' + text;
+    else out.push({ role: role, content: text });
+  });
+  while (out.length && out[0].role !== 'user') out.shift();
+  if (!out.length || out[out.length - 1].role !== 'user') fail('bad_request', 'Missing message.');
+  return out;
+}
+
+/* Delete chat counters from earlier days. */
+function chatCleanup(props, today) {
+  Object.keys(props.getProperties()).forEach(function (k) {
+    if (/^chat_/.test(k) && k.slice(-8) !== today) props.deleteProperty(k);
+  });
 }
 
 /* ---------------------------------------------------------------- codes */
