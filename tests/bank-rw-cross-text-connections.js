@@ -5,7 +5,7 @@ title: Cross-Text Connections — Real Tests
 section: topic
 subject: rw
 category: Cross-Text Connections
-description: Question bank — Real Tests: 160 Cross-Text Connections questions from Drive RW Real Tests.
+description: Question bank — Real Tests: 169 Cross-Text Connections questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -3499,4 +3499,196 @@ Difficulty: Hard
 Explanation: Choice D is correct. The underlined claim is that Polynesian peoples, not Europeans, probably first brought chickens to South America. Text 2 ends by agreeing that “the preponderance of evidence now favors a Polynesian origin,” so its author accepts the claim. But Text 2 also says Storey’s evidence was weakened, because her mutation “has occurred in breeds from around the world,” while Luzuriaga-Neira’s team found markers shared by South American and Polynesian breeds “that European breeds lack.” So the author would say the claim is persuasive but is better supported by Luzuriaga-Neira’s findings than by Storey’s.
 
 Choice A is wrong because Text 2 raises no problem with the claim’s timeline. Choice B is wrong because neither text discusses animals moving from South America to Polynesia. Choice C is wrong because Text 2 never says the claim assumes European chickens were genetically uniform; it says Storey’s mutation is found worldwide.
+
+
+161.
+
+Text 1
+
+A pale stripe on a moth’s wing can interrupt its outline when the moth rests on streaked bark. On a uniform surface the same stripe may make the insect conspicuous.
+
+Text 2
+
+We counted the time observers needed to find paper moths. Striped cutouts took longer to find on streaked paper than on plain paper. We have yet to test whether this difference persists with a moving moth.
+
+Which claim is consistent with both accounts?
+A. The paper trial establishes that living moths choose a background matching their wings.
+B. Observers take longer to find any object on plain paper than on streaked paper.
+C. Movement is essential for a stripe to conceal the outline of a moth.
+D. The effect of a stripe on how easily a stationary outline can be detected depends on the background.
+Answer: D
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Medium
+Explanation: Choice D is correct. Text 1 says a stripe hides a resting moth on streaked bark but makes it conspicuous on a uniform surface; Text 2 found striped cutouts harder to find on streaked paper. Both support D. Text 2 says movement hasn't been tested, so C isn't supported.
+
+
+162.
+
+Text 1
+
+A neighborhood oral-history project should keep the pauses in its recordings. When a baker takes a long breath before naming the shop that closed, the wait tells a listener something a transcript cannot.
+
+Text 2
+
+The public edition of an interview is usually easier to follow after long silences have been cut. People listening on a short commute may abandon a story that seems to have stopped.
+
+How would the writer of Text 1 most likely respond to the editing practice proposed in Text 2?
+A. By attributing short listening sessions entirely to the poor quality of published interviews.
+B. By pointing out that an edit meant to retain listeners can also remove part of what a speaker communicates.
+C. By agreeing that the baker’s particular pause should be cut because its meaning is unclear.
+D. By arguing that a written transcript preserves every meaningful feature of a pause.
+Answer: B
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Medium
+Explanation: Choice B is correct. Text 1 says a pause communicates something a transcript can't, so its writer would point out that cutting silences to keep listeners also removes part of what the speaker communicates.
+
+
+163.
+
+Text 1
+
+A box maker can match a lid to its box more closely by cutting both from the same long board. Once the board is split, the grain along the lid continues the pattern on the box.
+
+Text 2
+
+A continuous grain pattern is a clue to how some boxes were made. Yet stains can hide a break in the pattern, so a convincing match alone cannot prove that the pieces share a board.
+
+On which point do the authors agree?
+A. Cutting the pieces from one board can produce a grain pattern that continues from box to lid.
+B. Box makers use stain primarily to show which portion of a board became the lid.
+C. A visual match guarantees that a lid was made at the same time as its box.
+D. A stained lid gives stronger evidence of its origin than an unstained one does.
+Answer: A
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Medium
+Explanation: Choice A is correct. Text 1 says cutting both pieces from one board makes the grain continue; Text 2 agrees that a continuous grain is a clue to how boxes were made but warns that a match alone isn't proof. Both accept choice A.
+
+
+164.
+
+Text 1
+
+Norse settlers occupied part of Greenland from about 985 CE until the early 15th century, when they mysteriously abandoned the region. Many researchers cite increasingly lower temperatures to explain why the Norse fled. <u>The researchers reason that the Norse settlers arrived in the region while the climate was warm and were able to remain there until temperatures declined during the Little Ice Age, which occurred between the 14th and 19th centuries.</u>
+
+Text 2
+
+Jeffrey Salacup, Isla Castañeda, and colleagues analyzed sediment samples from a lake in Greenland close to the Norse settlement. This allowed them to reconstruct the area’s climate history. The researchers found no evidence of substantial temperature changes during the settlement period. They argue that instead the region experienced a persistent drought, which played a more important role in forcing the Norse out of the area than did increasingly lower temperatures.
+
+Based on the texts, how would the researchers discussed in Text 2 most likely respond to the underlined sentence in Text 1?
+A. They would observe that they found no support for large temperature variations during the time that the Norse occupied the Greenland settlement.
+B. They would dispute the cited length of the Little Ice Age.
+C. They would agree that temperatures dropped drastically in Greenland around 985 CE.
+D. They would present evidence challenging the idea that increasingly lower temperatures caused a drought in the Norse settlement in Greenland.
+Answer: A
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Hard
+Explanation: Choice A is correct. Text 1's researchers say the Norse stayed until temperatures declined. Text 2's researchers found no evidence of substantial temperature changes during the settlement period, so they would point that out.
+
+
+165.
+
+Text 1
+
+With a shell that measured 1.7 meters, the extinct mollusk <i>Parapuzosia seppenradensis</i> is the largest ammonite in the fossil record. Ever since fossilized remains of this large ammonite were first discovered in 1895, scientists have been perplexed by its size. After examining 154 ammonite fossils including <i>P. seppenradensis</i> fossils from Germany and <i>Parapuzosia leptophylla</i> (a smaller ammonite species) fossils from Austria, paleontologist Christina Ifrim, Wolfgang Stinnesbeck, and colleagues concluded that <i>P. seppenradensis</i> may have evolved from <i>P. leptophylla</i> and gradually increased in size as larger ammonites were better able to escape being preyed on by mosasaurs.
+
+Text 2
+
+Christina Ifrim and her team have expanded our understanding of the evolutionary history of ammonites in general, but their study has some gaps that will require additional research to fill. For instance, there’s evidence that mosasaurs preyed on ammonites, but there’s no direct evidence that they interacted specifically with <i>P. seppenradensis</i>.
+
+Based on the texts, how would the author of Text 2 most likely characterize the study conducted by Ifrim, Stinnesbeck, and colleagues in Text 1?
+A. It is useful for the field as a whole, but a portion of it might be unfounded.
+B. It is likely to become outdated quickly, but it features an impressive amount of data.
+C. It is relevant to the study of ammonites, but it overlooks the evolutionary history of mosasaurs.
+D. It is correct with regard to <i>P. seppenradensis</i>, but its claims about <i>P. leptophylla</i> are likely overstated.
+Answer: A
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Medium
+Explanation: Choice A is correct. Text 2's author says the study "expanded our understanding" of ammonites but has gaps, since there's no direct evidence mosasaurs preyed on <i>P. seppenradensis</i>. So the study is useful but part of it may be unfounded.
+
+
+166.
+
+Text 1
+
+In traditionally formatted novels, readers uncover meaning embedded in sentences and paragraphs. But in graphic novels, readers track the progression of a story or development of a character through panels of images arranged on the pages as well as through words. In many classrooms, novels with that format have been used as a way to entice reluctant readers to engage with the elements of storytelling.
+
+Text 2
+
+Although graphic novels are increasingly being used as an educational tool to reach unenthusiastic readers, many educators remain skeptical of their literary merit. Still other educators argue that when the graphic novel is posited as a bridge for students to engage with more traditional literature, the literary merit of the graphic novel as a distinct art form is overlooked.
+
+Based on the texts, both the author of Text 1 and the author of Text 2 would most likely agree with which statement?
+A. Educators increasingly are open to analyzing the graphic novel as a reputable genre of literature in their classrooms.
+B. Images in graphic novels allow for more subtle storytelling than is possible in texts with traditional formatting.
+C. Graphic novels necessarily serve as a bridge to help students comprehend and appreciate literary works that consist only of text.
+D. Some educators are using graphic novels as teaching tools to encourage certain readers.
+Answer: D
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Medium
+Explanation: Choice D is correct. Text 1 says graphic novels are used in classrooms to entice reluctant readers, and Text 2 says they are used to reach unenthusiastic readers. Both would agree with D.
+
+
+167.
+
+Text 1
+
+Pavo Pavo's 2016 song “Ran Ran Run" includes a specific musical pattern. That pattern consists of two alternating notes sung over and over with “wa” and “oh” sounds, resulting in a sequence of “Wa-oh-wa-oh." This pattern showed up in so many pop songs in the 2000s and 2010s that eventually it earned a nickname, “the millennial whoop." The whoop showed up so frequently that some musicians and critics argued it was being overused.
+
+Text 2
+
+The millennial whoop could be annoying. Not every pop song needs "Wa-oh-wa-ohs!” and it seemed as though nearly every pop song released between 2000 and 2017 had them. But the whoop could also be genuinely fun or even moving. Too many songwriters used it in too many pop songs for a time, but that doesn’t mean the whoop was never used well.
+
+Based on the texts, the author of Text 2 and the musicians and critics mentioned in Text 1 would most likely agree with which of the following statements?
+A. Most fans of Pavo Pavo disliked the millennial whoop.
+B. Most people wanted the millennial whoop to be used in other genres besides pop music.
+C. The millennial whoop helped increase sales of pop music in the early 2000s.
+D. The millennial whoop was seemingly inescapable in pop music for a time.
+Answer: D
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Medium
+Explanation: Choice D is correct. Text 1 says musicians and critics argued the whoop "was being overused," and Text 2 says it "seemed as though nearly every pop song" had one. Both would agree it was seemingly inescapable for a time.
+
+
+168.
+
+Two passages describe the same 19th-century migration. Passage 1 praises the settlers’ courage; Passage 2 emphasizes what displaced peoples lost. The author of Passage 2 would most likely regard Passage 1 as ______.
+
+Which choice most logically completes the text?
+A. incomplete in its perspective
+B. accurate but poorly written
+C. irrelevant to the debate
+D. based on fabricated documents
+Answer: A
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Medium
+Explanation: Choice A is correct. Passage 2 emphasizes what displaced peoples lost, which Passage 1's praise of the settlers leaves out, so its author would likely see Passage 1's perspective as incomplete.
+
+
+169.
+
+Text 1
+
+In separate studies, Marine Fernandez and colleagues and Xinhua He and colleagues examined whether plants transfer nutrients to one another using a common mycorrhizal network (CMN)—a lattice of fungal strands in the soil. Fernandez and colleagues excluded all pathways other than the CMN by using barriers to keep the plants’ root systems separate while allowing mycorrhizal strands through—an essential step He and colleagues’ study did not take.
+
+Text 2
+
+Fernandez and colleagues took the necessary precaution of separating the plants’ root systems (thereby excluding root-to-root transmission). However, any barrier used must allow the thread-like hyphae of a CMN to pass through, and this permeability would also allow liquids through. Thus, the researchers’ experimental design cannot ensure that any nutrient transfer observed can be attributed to a CMN and not to some other pathway.
+
+Based on the texts, the author of Text 1 and the author of Text 2 would most likely agree with which statement?
+A. A barrier that is impervious to both roots and fungal strands is necessary to examine nutrient transfer via a CMN.
+B. He and colleagues’ study did not find convincing evidence of nutrient transfer between individual plants.
+C. Excluding root-to-root transfer of nutrients between plants is sufficient to evaluate whether any observed nutrient transfer involved a CMN.
+D. It is impossible to determine whether a CMN is the mechanism for any observed nutrient transfer unless root-to-root transfer is precluded.
+Answer: D
+Domain: Craft and Structure
+Skill: Cross-Text Connections
+Difficulty: Hard
+Explanation: Choice D is correct. Text 1 says Fernandez's team took the "essential step" of separating root systems, and Text 2 calls it a "necessary precaution." Both agree that root-to-root transfer must be excluded to attribute transfer to a CMN (though Text 2 thinks even that isn't enough).
 `});

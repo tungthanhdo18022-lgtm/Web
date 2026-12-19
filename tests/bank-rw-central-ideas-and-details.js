@@ -5,7 +5,7 @@ title: Central Ideas and Details — Real Tests
 section: topic
 subject: rw
 category: Central Ideas and Details
-description: Question bank — Real Tests: 420 Central Ideas and Details questions from Drive RW Real Tests.
+description: Question bank — Real Tests: 450 Central Ideas and Details questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -6762,4 +6762,533 @@ Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
 Explanation: Choice D is correct. Day and night, “though enemies,” “in consent shake hands to torture me,” day “by toil” and night by keeping him sleepless, so the speaker complains that the two have joined against him. He does not praise sleepiness (Choice A), focus on how day and night are alike (Choice B), or vow to fight back (Choice C).
+
+
+49.
+
+The following text is from Yung Wing's 1909 memoir <i>My Life in China and America</i>.
+
+We landed in New York on the 12th of April, 1847, after a passage of ninety-eight days of unprecedented fair weather. The New York of 1847 was altogether a different city from the New York of 1909. It was a city of only 250,000 or 300,000 inhabitants; now it is a metropolis rivaling London in population, wealth and commerce. The whole of Manhattan is turned into a city of skyscrapers, churches and palatial residences.
+
+Based on the passage, how does Yung perceive New York to have changed between 1847 and 1909?
+A. The layout of the city's streets has become more organized.
+B. The architecture of the city has become more practical and less appealing.
+C. The city has become more developed and populated.
+D. The city's population has become much more diverse than London's.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice C is correct. Yung contrasts a city of 250,000–300,000 people with a "metropolis" full of skyscrapers, so New York became more developed and more populated. The text never discusses street layout, practicality, or diversity.
+
+
+50.
+
+The following text is from John Clare's 1835 poem "Summer Images."
+
+I love to walk the fields, they are to me
+A legacy no evil can destroy;
+They, like a spell, set every rapture free
+That cheer'd me when a boy.
+Play—pastime—all Time's blotting pen conceal'd,
+Comes like a new-born joy,
+To greet me in the field.
+
+Based on the text, what does walking in the fields do for the speaker?
+A. It helps him forget the troubles of past.
+B. It reminds him of friends he played with as a child.
+C. It revives the joys he felt as a boy.
+D. It makes him feel reconnected to humanity.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice C is correct. The speaker says the fields "set every rapture free / That cheer'd me when a boy" and greet him "like a new-born joy," so walking there revives his boyhood joys.
+
+
+51.
+
+Biologist Grace Herzel and colleagues conducted a study of how butterfly color and butterfly size relate to butterfly behavior, which wouldn't have been possible without data gathered by students and other amateur science enthusiasts in the community. Considering over three years' worth of data, the researchers found that orange butterflies were observed more often than any other butterflies, and that large butterflies were observed on orange flowers more often than any other butterflies were.
+
+Based on the text, what component was a necessary part of the study by Grace Herzel and colleagues?
+A. A greater emphasis on laboratory research than on research in natural settings
+B. Collaboration between professional scientists and members of the public
+C. The inclusion of a large variety of butterfly species
+D. The collection of data for at least three years
+Answer: B
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice B is correct. The study "wouldn't have been possible without data gathered by students and other amateur science enthusiasts," so collaboration between scientists and the public was necessary.
+
+
+52.
+
+One account of a radio station’s early years gives almost all the credit to the announcer whose voice listeners recognized. The scripts in the station archive tell a wider story. A switchboard operator gathered questions from callers, a librarian tracked down the answers, and a pianist timed the musical breaks so the announcer could check a difficult name. The broadcasts sounded like the work of one assured individual partly because other people had prepared them so carefully.
+
+What is the central idea?
+A. The station’s surviving scripts show that its best-known announcer rarely spoke on the air.
+B. The pianist had more influence over the content of broadcasts than any other employee.
+C. The impression of a single confident broadcaster depended on contributions that a familiar account largely overlooks.
+D. Callers continued to send questions because they knew which employee would answer each one.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice C is correct. The text contrasts one account that credits the announcer with archive evidence showing that an operator, librarian, and pianist helped make his broadcasts sound confident. So the impression of a single broadcaster depended on overlooked contributions.
+
+
+53.
+
+A language archive keeps two recordings of the same bedtime story. The second is technically cleaner, but the archive plays the first in its public exhibit. In it, the storyteller stops when a child interjects, answers the question, and changes the ending. That exchange illustrates what the exhibit calls “a story made by its listeners as well as its teller.”
+
+What reason does the passage give for the archive’s choice?
+A. The first recording captures an interaction central to the exhibit’s theme.
+B. The ending of the first recording is closer to a published version of the story.
+C. The first recording contains less background noise than the second.
+D. The second recording omits the storyteller’s voice altogether.
+Answer: A
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice A is correct. The archive plays the first recording because it shows the storyteller responding to a child, which illustrates the exhibit's idea of "a story made by its listeners as well as its teller."
+
+
+54.
+
+Mara opened the parcel to find the clock she had sent away still silent. She set it on the counter, made tea, and unfolded the repairer’s note. Only when she reached the line about a missing spring did she take out her pencil. On the back of the envelope she drew the little part from memory, down to the bent foot at its base.
+
+Which description of Mara is best supported by the passage?
+A. She approaches the disappointing return methodically and knows the clock’s workings well.
+B. She assumes the repairer packed the missing spring in the envelope.
+C. She is so surprised by the damage that she cannot bring herself to read the repairer’s explanation.
+D. She has decided that drawing the clock is more worthwhile than repairing it.
+Answer: A
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice A is correct. Mara calmly sets the clock down, makes tea, reads the note, and then draws the missing spring from memory "down to the bent foot at its base," showing a methodical approach and detailed knowledge of the clock.
+
+
+55.
+
+For an exhibition about everyday design, a curator chose a plain white teacup over an ornate one from the same factory. The ornate cup had won a prize, but its handle had been made by a separate studio. The handle on the white cup had been shaped by the factory’s own workers, whose decisions the exhibition sought to document.
+
+Why did the curator favor the white cup?
+A. The studio responsible for its handle supplied both cups.
+B. Its handle provides evidence of design choices made at the factory itself.
+C. It won a prize specifically for the shape of its handle.
+D. Its decoration was more typical of the exhibition’s other prizewinners.
+Answer: B
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice B is correct. The exhibition sought to document decisions of the factory's own workers, and only the white cup's handle was shaped by them. So its handle provides evidence of design choices made at the factory.
+
+
+56.
+
+Noor had never cared to attend the Saturday auction. This time she came early and chose a chair by the entrance. When her cousin asked whether she meant to bid on the blue cabinet, she shook her head. “Its maker said he would be here,” she said, taking a notebook out of her bag. “I want to know how he made the doors slide so quietly.”
+
+Why does Noor attend the auction?
+A. She hopes to ask a craftsperson about the construction of the cabinet.
+B. She has agreed to keep a written record of the prices paid.
+C. She wants to find out whether a cabinet she made has been sold.
+D. She expects her cousin to make a bid on her behalf.
+Answer: A
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice A is correct. Noor says the cabinet's maker will be there and she wants to know how he made the doors slide so quietly, so she hopes to ask him about its construction.
+
+
+57.
+
+A tool library and a repair café share a storefront. The library lends drills and saws for home projects. When a borrowed tool comes back damaged, café volunteers often restore it. In return, the library lends the café specialized equipment for its busiest sessions. Neither organization could offer quite the same service at its present budget without the other.
+
+Which statement best captures the central idea?
+A. The tool library would save money by ending its arrangement with the café.
+B. The repair café’s greatest expense is replacing tools that its volunteers damage.
+C. Two organizations extend what each can offer by sharing equipment and repair work.
+D. Drills and saws are the only tools worth lending to groups that repair things.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice C is correct. The library lends tools to the café and the café repairs the library's tools, so each can offer more than it could alone.
+
+
+58.
+
+At a rehearsal, the stage manager moved a ticking clock from a low stool to the top of a cabinet. She expected the actor at the back of the room to hear it more readily. Instead, the actor reported that the tick had been loudest on the stool. A sound technician noticed that the hollow stool vibrated with each tick.
+
+Which observation ran counter to the stage manager’s expectation?
+A. The sound technician could hear a tick that the actor had missed altogether.
+B. The clock ticked less often after it was lifted onto the cabinet.
+C. The actor heard the clock more clearly at the lower of the two positions.
+D. The actor heard a hollow stool vibrate even after the clock was removed.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice C is correct. The stage manager expected the clock to be heard better on the cabinet, but the actor heard it more clearly on the stool, the lower position.
+
+
+59.
+
+Every Friday, residents pushing strollers or using wheelchairs mark an online map when they meet a curb without a ramp. A maintenance crew checks the marked intersections and estimates the work each needs. When several requests concern the same route to a clinic, the crew can schedule repairs along the whole route in one trip.
+
+How do the residents’ reports help the crew?
+A. They allow volunteers to approve completed repairs on behalf of the city.
+B. They establish how many people enter the clinic each Friday.
+C. They reveal barriers that can be addressed together along a frequently reported route.
+D. They give exact construction costs before a worker visits an intersection.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice C is correct. The reports show the crew where barriers are, and when several concern the same route the crew can fix them together in one trip.
+
+
+60.
+
+At the ticket window, Eli put the coins back in his pocket. His cousin was already holding the tickets. In her other hand she carried the narrow red folder their aunt had given them. Eli had nearly forgotten why they were going until he saw the corner of the yellow letter inside it.
+
+Where does Eli see the letter?
+A. In the pocket where he put his coins.
+B. Between two tickets in his aunt’s hand.
+C. In the red folder his cousin is carrying.
+D. Under the glass of the ticket window.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice C is correct. The cousin carries the red folder from their aunt, and Eli sees the corner of the yellow letter "inside it," that is, inside the folder.
+
+
+61.
+
+Inez had promised to leave the orchard when the first basket was full. By noon four baskets stood beside the gate. <u>Each time she reached for her coat, another branch seemed to lower an apple into the crook of her arm.</u> The bus went by with Inez still among the trees.
+
+What does the underlined image convey about Inez?
+A. She keeps finding reasons to continue a task she meant to leave.
+B. She expects a passing driver to help pick apples from high branches.
+C. She is irritated that the orchard requires her to gather four full baskets.
+D. She cannot reach her coat because it is caught under a branch.
+Answer: A
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice A is correct. Inez keeps reaching for her coat but keeps picking apples, and she misses the bus, so the image shows her finding reasons to continue a task she meant to stop.
+
+
+62.
+
+The following text is from Hilda Eunice Burgos’s 2018 novel <i>Ana María Reyes Does Not Live in a Castle</i>. The narrator is in sixth grade.
+
+The next day I went to my piano lesson, as I did every Tuesday after school. My piano teacher, Doña Dulce Sánchez, lived two blocks from my school, in the opposite direction from my house.
+
+According to the text, where did the narrator’s piano teacher live?
+A. Near the center of town
+B. Three blocks from the narrator’s home
+C. Two blocks from the narrator’s school
+D. In the house next to the narrator’s home
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice C is correct. The text says Doña Dulce Sánchez "lived two blocks from my school."
+
+
+63.
+
+When used to examine paintings, nonvisible light, such as ultraviolet, can penetrate the painting’s visible surface and give art historians important insights into an artist’s process. For example, imaging the underlayers of Artemisia Gentileschi’s <i>Saint Catherine of Alexandria</i> (1618–20) revealed that Gentileschi originally painted her own face on the figure. Imaging can also provide insights into a painter’s choice of materials, showing, for example, whether a painter used titanium oxide pigment in a given work.
+
+According to the text, why are the images beneath the surface of a painting valuable to art historians?
+A. They can show how long a painting took to complete.
+B. They can indicate whether a painting is damaged.
+C. They can reveal aspects of an artist’s decision-making.
+D. They can be used to prove which artist painted a given work.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice C is correct. The text says imaging gives "insights into an artist's process," such as Gentileschi originally painting her own face and the choice of pigment, so it reveals aspects of an artist's decisions.
+
+
+64.
+
+President Richard Nixon is most famous for his participation in the 1970s Watergate political scandal, a convoluted tale of criminality and eroded ethics involving a constellation of associates such as Attorney General Richard Kleindienst and Secretary of State Henry Kissinger. But Nixon’s legacy is complex: he has been praised for his role in affirming the sovereignty of tribal nations, and he once made an attempt at reforming United States health care policy that is arguably a precursor to the Affordable Care Act, which became law during the Barack Obama administration.
+
+Which choice best states the main idea of the text?
+A. Richard Kleindienst and Henry Kissinger were significant figures in the presidency of Richard Nixon.
+B. Richard Nixon is commonly linked with an infamous historical event, but this overshadows some of his notable achievements.
+C. Some of Richard Nixon’s policies influenced the policies of later presidential administrations.
+D. Richard Nixon’s reputation is primarily due to the actions of his associates.
+Answer: B
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice B is correct. The text says Nixon is "most famous" for Watergate but that his legacy is complex, citing achievements in tribal sovereignty and health care policy. So the scandal overshadows some notable achievements.
+
+
+65.
+
+In a study by Mika R. Moran, Daniel A. Rodriguez, and colleagues, residents of Lima, Peru, and Fortaleza, Brazil, were surveyed about parks in their cities. Of the 663 respondents from Lima, 72.7% indicated that they use the city’s parks, and of the 938 respondents from Fortaleza, 35.7% indicated using city parks. Given that the percentage of Lima respondents who reported having access to other desired amenities near parks was much lower than that reported by Fortaleza respondents, the difference in park use can’t be explained by Lima residents having more access to desired nonpark amenities near parks.
+
+Which choice best describes the main idea of the text?
+A. The study’s findings suggest that an increase in the number of amenities near city parks would likely increase park use in Lima but not in Fortaleza.
+B. Although the study found that a greater proportion of residents use parks in Lima than in Fortaleza, that difference isn’t due to greater access to amenities near parks in Lima.
+C. Even though the study found that parks in Fortaleza are more likely to be close to other amenities than parks in Lima are, Lima has more amenities overall than Fortaleza does.
+D. The study’s finding that a greater proportion of residents use parks in Lima than in Fortaleza is partly due to the greater prevalence of parks in Lima.
+Answer: B
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice B is correct. The text reports that Lima residents used parks much more often but had less access to other amenities near parks, so the difference can't be explained by amenities, as B states.
+
+
+66.
+
+Engineers have designed underwater robots that help researchers learn about the ocean. Instead of using spinning propellers, which can break, these robots shoot out water to push themselves forward. This mechanism helps the robots move quickly and turn easily in tight underwater spaces.
+
+What is the main topic of the text?
+A. Propellers
+B. Engineers
+C. Underwater robots
+D. Ocean animals
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice C is correct. The whole text is about underwater robots: what they do and how they move.
+
+
+67.
+
+In the EarthEcho Water Challenge, volunteers collect samples from nearby waterways and test the water’s clarity and acidity levels. These simple tests reveal important information about water health. Poor clarity often indicates excess sediment or algae growth, while abnormal acidity levels can harm fish and other aquatic organisms. Scientists use this information to identify pollution problems and develop solutions to keep water resources clean.
+
+According to the text, what are volunteers testing in the water samples?
+A. Color and odor levels
+B. Bacteria and virus levels
+C. Temperature and oxygen levels
+D. Clarity and acidity levels
+Answer: D
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice D is correct. The text says volunteers "test the water's clarity and acidity levels."
+
+
+68.
+
+Spanning the 1920s to the 1980s, Mexican architect Luis Barragán’s prolific career evolved through distinct phases. After traveling to the United States and Europe in the early 1930s and immersing himself in an international architectural discourse, Barragán began incorporating principles derived from functionalism and modernism in his work, as seen in the Chávez Peón de Ochoa House, whose unadorned geometric forms contrast with the historically inspired architecture found in the Aguilar House, one of Barragán’s early projects in Guadalajara.
+
+Which choice best states the main idea of the text?
+A. Barragán’s early work shows an initial dedication to a modernist aesthetic that he later abandoned.
+B. A notable shift in Barragán’s design aesthetic reflects the influence of his time abroad.
+C. Barragán’s designs of the Chávez Peón de Ochoa House and the Aguilar House are considered paragons of a functionalist and modernist aesthetic.
+D. Barragán’s design of the Aguilar House is considered more experimental than his design for the Chávez Peón de Ochoa House.
+Answer: B
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice B is correct. The text describes Barragán's shift from historically inspired designs to functionalist, modernist ones after his travels abroad.
+
+
+69.
+
+Can marsh thistle plants grow on Mars? Can pea plants? You might think the answer to these questions is obviously no, but researchers at Wageningen University recently showed that many common plant species can thrive in soil designed to simulate Martian conditions, as long as water is supplied. In fact, some species actually did better in Martian soil than in Earth soil: 58 percent of marsh thistle plants grown in simulated Martian soil developed leaves, compared with 53 percent that did when planted in soil from their home planet.
+
+According to the text, what percentage of marsh thistle plants grown in Martian soil developed leaves?
+A. 100 percent
+B. 18 percent
+C. 5 percent
+D. 58 percent
+Answer: D
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice D is correct. The text says "58 percent of marsh thistle plants grown in simulated Martian soil developed leaves."
+
+
+70.
+
+The following text is from Ralph Waldo Emerson's 1841 essay “The Method of Nature.”
+
+The scholars are the priests of that thought which establishes the foundations of the earth. No matter what is their special work or profession, they stand for the spiritual interest of the world, and it is a common calamity if they neglect their post in a country where the material interest is so predominant as it is in America.
+
+Which choice best states the main idea of the text?
+A. The habit of intellectuals of privileging ideas over material things invariably leads to tragedy.
+B. Scholars have played an important role in society for a much longer time than have those people who are mainly concerned with financial gain.
+C. In a country whose citizens are largely preoccupied with tangible gains, it is crucial that some people work to foster and preserve ideas.
+D. It is important for Americans of all kinds to have at least some military experience if society is to function properly.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice C is correct. Emerson says scholars stand for "the spiritual interest of the world" and that it would be a calamity for them to neglect this in America, where material interest predominates.
+
+
+71.
+
+In Chiwere, an Indigenous language from the Midwest region of what is now the United States, hga means “white,” whereas hgahga means “white in spots.” This phenomenon, in which an element of a root word is repeated, sometimes with modification, within another word that is related to the root word, is called reduplication. In this case, the entire word hga gets repeated in hgahga. There are many examples of this type of reduplication in Chiwere.
+
+The text makes which point about Chiwere?
+A. It has a wide variety of reduplicated words and phrases that mean “white.”
+B. It is closely related to another language from the Midwest region of what is now the United States that also makes use of reduplication.
+C. It contains many instances of the type of reduplication seen in the words hga and hgahga.
+D. It is one of the only languages in the world that makes use of reduplication.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice C is correct. The text's final sentence says, "There are many examples of this type of reduplication in Chiwere," the type in which the whole word is repeated (hga → hgahga).
+
+
+72.
+
+The following text is adapted from Daniel Defoe's 1704 nonfiction book <i>The Storm</i>.
+
+If I judge right, ‘tis the duty of an historian to set everything in its own light, and to convey matter of fact upon its legitimate authority, and no other: I mean thus, (for I would be as explicit as | can) that where a story is vouched to him with sufficient authority, he ought to give the world the special testimonial of its proper voucher, or else he is not just to the story: and where it comes without such sufficient authority, he ought to say so; otherwise he is not just to himself.
+
+Which choice best states the main idea of the text?
+A. Historians should clearly indicate the extent to which each of their sources is trustworthy.
+B. The only figures that a historian should quote are those who are widely viewed as credible.
+C. Because historians cannot tell whose memories they should trust, they should avoid relying on eyewitness accounts of events.
+D. Historians rarely have access to all the information relevant to a particular event, so no single work of history should be taken as definitive.
+Answer: A
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Hard
+Explanation: Choice A is correct. Defoe says a historian should give a story's "proper voucher" when it has sufficient authority and say so when it doesn't, that is, historians should make clear how trustworthy each source is.
+
+
+73.
+
+The following text is from Edith Wharton's 1917 novel <i>Summer</i>. Eagle County is located in a region where summer weather can be quite cool.
+
+There had never been such a June in Eagle County.
+
+Usually it was a month of moods, with abrupt alternations of belated frost and mid-summer heat; this year, day followed day in a sequence of temperate beauty. Every morning a breeze blew steadily from the hills.
+
+Which choice best states the main idea of the text?
+A. Winters in Eagle County are very cold.
+B. Other counties are more enjoyable to visit than Eagle County is.
+C. Eagle County is experiencing a uniquely pleasant June
+D. Eagle County is home to many people.
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice C is correct. The text says there had "never been such a June" and describes day after day of "temperate beauty" instead of the usual moody weather.
+
+
+74.
+
+The following text is from Nathaniel Hawthorne's 1830 short story “Sir William Phips.”
+
+The knowledge, communicated by the historian and biographer, is analogous to that which we acquire of a country by the map,—minute, perhaps, and accurate, and available for all necessary purposes, but cold and naked, and wholly destitute of the mimic charm produced by landscape painting. These defects are partly remediable, and even without an absolute violation of literal truth, although by methods rightfully interdicted to professors of biographical exactness.
+
+Which choice best states the main idea of the text?
+A. Works of pure fiction can reveal more about the world than works that are strictly factual.
+B. Historians’ fidelity to the truth often results in work that is less engaging than it could be.
+C. Historians do not agree among themselves about the best methods of recording history.
+D. Paintings may be more beautiful than maps, but maps are more useful than paintings.
+Answer: B
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Hard
+Explanation: Choice B is correct. Hawthorne compares history and biography to an accurate but "cold and naked" map lacking the charm of a painting, suggesting historians' strict fidelity to fact makes their work less engaging.
+
+
+75.
+
+The following text is adapted from Kenneth Grahame's 1908 novel <i>The Wind in the Willows</i>. The Mole has been found by a friend after getting lost in the woods. It is beginning to snow.
+
+The Mole saw the wood that had been so dreadful to him in quite a changed aspect. Holes, hollows, pools, pitfalls, and other menaces to the wayfarer were vanishing fast, and a gleaming carpet was springing up everywhere, that looked too delicate to be trodden upon by rough feet.
+
+Which choice best states the main idea of the text?
+A. The Mole feels sad that his adventure in the woods is over.
+B. As the landscape gets covered in snow, it no longer seems threatening to the Mole.
+C. After being found by his friend, the Mole is embarrassed that he got lost.
+D. The Mole prefers warm and dry weather to cold and snowy weather.
+Answer: B
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice B is correct. The snow covers the "menaces to the wayfarer" with a "gleaming carpet," and the Mole sees the once-dreadful wood in "a changed aspect."
+
+
+76.
+
+Over 1,000 museums worldwide have shared digital images of artworks from their collections through the Google Arts & Culture project. For instance, the National Gallery of Modern Art in New Delhi, India, has shared hundreds of works, including <i>Queen on Tiger</i> by Jamini Roy and <i>Dressing Table</i> by Amrita Sher-Gil. An enormous number of digital images are already available, and more will be added as additional museums join the project.
+
+Which choice best states the main idea of the text?
+A. Museums are sharing digital images of artworks from their collections.
+B. Many artists have studied in New Delhi, India.
+C. Queen on Tiger is a work of art by Jamini Roy.
+D. Going to a museum is a popular activity for people who are visiting a new city.
+Answer: A
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice A is correct. The text is about museums sharing digital images of their artworks through Google Arts & Culture.
+
+
+77.
+
+Sometimes an animal will encounter another member of its own species that it doesn’t have any connection with. (For example, dolphins that aren’t in the same pod might meet.) When that happens, the animals have to make decisions. Will they fight for territory? Will they share resources? Will there be another outcome? In other words, the animals have to think carefully about possible risks and benefits.
+
+What is the main topic of the text?
+A. Animal species that are close to becoming extinct
+B. Animal species that do not have any predators
+C. A kind of meeting between animals of the same species
+D. Different environments that some animal species live in
+Answer: C
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice C is correct. The text describes what happens when two unrelated animals of the same species meet.
+
+
+78.
+
+Horses and barn owls can see in three dimensions (3D), which helps them perceive distance and depth. Octopuses and squid are thought to lack 3D vision. Many researchers once thought the same about cuttlefish, but Trevor Wardill and his team wanted to test whether this assumption was true. The team studied how cuttlefish wearing 3D glasses reacted to 3D images of shrimp (a favorite prey) projected on a tank wall. Cuttlefish changed their striking position to match the 3D images, suggesting that their vision is more like that of horses and barn owls than that of octopuses or squid.
+
+Which choice best states the main idea of the text?
+A. Cuttlefish eyes are much more complex than those of either horses or barn owls.
+B. The findings of Wardill’s team’s study suggest that like horses and barn owls, cuttlefish may also have 3D vision.
+C. Wardill’s team designed 3D glasses for cuttlefish.
+D. Before completing their study, Wardill’s team showed that horses have 3D vision, but barn owls may not.
+Answer: B
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Easy
+Explanation: Choice B is correct. The study found cuttlefish adjusted their strikes to 3D images, suggesting that like horses and barn owls, they may have 3D vision.
+
+
+79.
+
+The following text is from Henry Wadsworth Longfellow’s 1863 poem “Prelude; The Wayside Inn.” The speaker is describing a visitor to an inn. A hauberk is a shirt made of chain mail.
+
+He loved the twilight that surrounds
+The border-land of old romance;
+Where glitter hauberk, helm, and lance,
+And banner waves, and trumpet sounds,
+And ladies ride with hawk on wrist,
+And mighty warriors sweep along,
+Magnified by the purple mist,
+The dusk of centuries and of song.
+
+Which choice best states the main purpose of the text?
+A. To emphasize that the visitor looks like a person from a romantic story
+B. To present details of the imagery of the distant past that the visitor enjoys
+C. To characterize the visitor as old-fashioned in his beliefs and mannerisms
+D. To suggest that the visitor fits well with the context of the inn
+Answer: B
+Domain: Information and Ideas
+Skill: Central Ideas and Details
+Difficulty: Medium
+Explanation: Choice B is correct. The poem describes the imagery of "old romance" that the visitor loves: knights in armor, banners, trumpets, and ladies with hawks.
 `});

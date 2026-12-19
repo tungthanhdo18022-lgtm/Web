@@ -5,7 +5,7 @@ title: Rhetorical Synthesis — Real Tests
 section: topic
 subject: rw
 category: Rhetorical Synthesis
-description: Question bank — Real Tests: 977 Rhetorical Synthesis questions from Drive RW Real Tests.
+description: Question bank — Real Tests: 1022 Rhetorical Synthesis questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -19727,4 +19727,984 @@ Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
 Explanation: Choice C is correct. The audience already knows India Arie, so the sentence should introduce the album itself, and C does: Acoustic Soul is her first studio album and features the song “Promises.” Choice A focuses on the song and explains who Arie is, Choice B focuses on Workman’s cello playing, and Choice D describes Arie’s music in general rather than the album.
+
+
+102.
+
+While researching a topic, a student has taken the following notes:
+• The Purús River is 1,995 kilometers long.
+• It is in South America.
+• It ranks No. 22 among the longest rivers in the world.
+• The Ural River is 1,509 kilometers long.
+• It is in Europe.
+• It ranks No. 43 among the longest rivers in the world.
+
+The student wants to indicate where the Purús River is located. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. The Purús River is located in South America.
+B. The Purús River is 1,995 kilometers long.
+C. The Purús and Ural rivers are among the longest rivers in the world.
+D. The Ural River is ranked No. 43 among the longest rivers in the world.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice A is correct. The goal is to say where the Purús River is located, and choice A states that it is in South America.
+
+
+103.
+
+While researching a topic, a student has taken the following notes:
+• <i>Robinson Crusoe: Adventures on the Cursed Island</i> is a board game based on the writing of Daniel Defoe.
+• The game features characters and events from Defoe's novel <i>Robinson Crusoe</i>.
+• <i>The Hobbit: An Unexpected Journey</i> is a board game based on the writing of J.R.R. Tolkien.
+• The game features characters and events from Tolkien's novel <i>The Hobbit</i>.
+
+The student wants to emphasize a difference between the two games. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. <i>Robinson Crusoe: Adventures on the Cursed Island</i>, a board game based on the writing of Daniel Defoe, features characters and events from the novel <i>Robinson Crusoe</i>.
+B. Both the game <i>Robinson Crusoe: Adventures on the Cursed Island</i> and the game <i>The Hobbit: An Unexpected Journey</i> have themes inspired by works of fiction.
+C. The game <i>Robinson Crusoe: Adventures on the Cursed Island</i> is based on a work by Daniel Defoe, while the game <i>The Hobbit: An Unexpected Journey</i> is based on a work by J.R.R. Tolkien.
+D. Some board games feature characters and events from works of fiction; for example, <i>The Hobbit: An Unexpected Journey</i> is based on J.R.R. Tolkien's novel <i>The Hobbit</i>.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice C is correct. Choice C contrasts the two games by naming the different authors whose works they're based on. A and D describe one game, and B states a similarity.
+
+
+104.
+
+While researching a topic, a student has taken the following notes:
+• Maya Lin is a US artist known for her memorials and large-scale installation artworks.
+• She became famous in 1982 when she completed the Vietnam Veterans Memorial, which consists of two black 246-foot granite walls.
+• She completed <i>Avalanche</i> in 1998.
+• It is an installation composed of glass that fills an entire gallery wall.
+• She completed <i>Silver Upper White River</i> in 2015.
+• It is an installation composed of recycled silver that fills an entire gallery wall.
+
+Which choice most effectively uses information from the notes to emphasize a difference between <i>Avalanche</i> and <i>Silver Upper White River</i>?
+A. After completing the Vietnam Veterans Memorial, Maya Lin completed <i>Avalanche</i>, another large-scale work.
+B. Maya Lin is known for her memorials and installation art, such as <i>Avalanche</i> and <i>Silver Upper White River</i>.
+C. Maya Lin's <i>Avalanche</i> is composed of glass; <i>Silver Upper White River</i>, by contrast, is composed of recycled silver.
+D. The sprawling size of Maya Lin's Vietnam Veterans Memorial is echoed in <i>Avalanche</i>, a work made of glass that fills an entire gallery wall.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice C is correct. Choice C contrasts the materials of the two works (glass vs. recycled silver), using "by contrast."
+
+
+105.
+
+A student recorded these details about a listening trial.
+
+Forty volunteers each heard the same six announcements.
+
+Each announcement was played once with music and once without it.
+
+Volunteers wrote down the platform number they heard.
+
+They reported the correct number 91% of the time without music and 74% with it.
+
+Which sentence most directly reports a result of the trial?
+A. To record their responses, volunteers wrote down the platform numbers they thought they heard.
+B. Forty volunteers each listened to six different announcements in the trial.
+C. Playing each announcement twice made it possible to compare two listening conditions.
+D. Volunteers identified the platform number more accurately without background music than with it.
+Answer: D
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice D is correct. The question asks for a result. Choice D reports what the trial found (more accurate identification without music: 91% vs. 74%); the other choices describe the trial's procedure.
+
+
+106.
+
+These notes concern impressions on pottery fragments.
+
+• Type R impressions have a repeated notch every sixth tooth mark.
+• Type S impressions have evenly spaced tooth marks without a notch.
+• In a reconstruction, a chipped six-tooth wheel produced the Type R pattern.
+• A straight comb with intact teeth produced the Type S pattern.
+
+Which sentence uses the reconstruction to support a claim about how Type R was made?
+A. The intact comb produced a pattern, establishing that all the ancient potters had two tools.
+B. Both patterns contain tooth marks, so they must have been made with the same straight comb.
+C. A damaged wheel is a plausible tool for Type R because rolling one reproduced its regularly recurring notch.
+D. Type S lacks a notch, a difference one can observe without reconstructing either tool.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice C is correct. Choice C uses the reconstruction (a chipped wheel reproduced the recurring notch) to support a claim about how Type R was made. The other choices don't use the reconstruction to support a claim about Type R.
+
+
+107.
+
+These are a student’s notes on a collection of maps.
+
+• A folded map was found in a clock case at the Bell Street depot.
+• The depot is in North Harbor.
+• The map shows a rail line from North Harbor to Alder.
+• The county archive in Alder now keeps the map.
+
+Which sentence uses the notes to specify the place of discovery?
+A. The map turned up inside a clock case at North Harbor’s Bell Street depot.
+B. The clock case and the rail map are linked to the history of the same route.
+C. The county archive in Alder now keeps a map of the line to North Harbor.
+D. Two towns, North Harbor and Alder, appear on the folded map.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice A is correct. The goal is the place of discovery, and choice A gives it: inside a clock case at North Harbor's Bell Street depot.
+
+
+108.
+
+A student recorded these notes.
+
+• A counterweight is a mass attached to a mechanism.
+• In one theater, ropes connect counterweights to overhead scenery.
+• The weights move down when the scenery is raised.
+• Their downward pull offsets part of the weight of the scenery.
+
+Which sentence best explains what the counterweights do in this theater?
+A. As they descend, the counterweights help lift the scenery by offsetting part of its weight.
+B. The theater uses a mechanism that includes masses attached to ropes.
+C. Ropes connect the overhead scenery to other parts of the mechanism.
+D. Some scenery is stored above the stage, where the audience cannot see it.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice A is correct. The notes say the weights move down as scenery is raised and their pull offsets part of its weight, so A explains what they do.
+
+
+109.
+
+A student collected these notes on two editions of a city plan.
+
+• The 1930 edition used dots to show wells.
+• The 1950 edition used dots to show survey markers.
+• The 1950 edition used small open circles to show wells.
+• Both editions used a thin line for a footpath.
+
+Which sentence most clearly contrasts the meaning of the dots?
+A. Both city plans represented footpaths by drawing thin lines.
+B. In addition to dots, the second plan used small open circles.
+C. Wells and footpaths could be located by consulting either edition of the plan.
+D. A dot indicated a well in the 1930 plan, whereas in the 1950 plan it marked a survey point.
+Answer: D
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice D is correct. Choice D directly contrasts what a dot meant in each edition: a well in 1930 and a survey marker in 1950.
+
+
+110.
+
+A student gathered these notes for a gallery handout.
+
+• The Night Window is a set of prints of empty storefronts.
+• Sela Kim made the prints using two overlapping plates.
+• Kim is a printmaker who trained as a sign painter.
+• The gallery has displayed the series twice.
+
+Which sentence best introduces the artist to readers who already know the series?
+A. Sela Kim, the printmaker behind The Night Window, trained as a sign painter.
+B. Two plates overlap in each of the prints depicting empty storefronts.
+C. The Night Window depicts the fronts of stores after their occupants have left.
+D. Visitors have had two opportunities to see the series at the gallery.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice A is correct. Readers already know the series, so the sentence should introduce the artist. Choice A names Sela Kim as the printmaker of the series and adds her background as a sign painter.
+
+
+111.
+
+A student took notes on two ways of measuring the width of a canyon.
+
+• The echo method times a sound traveling to the far wall and back.
+• The light method times a flash traveling to the far wall and back.
+• The speed of sound is much lower than the speed of light.
+• Either method can be used from one side of the canyon.
+
+Which sentence emphasizes a feature that the methods share?
+A. Both methods let an observer on one side estimate the width by timing a signal’s round trip.
+B. One method uses light, a signal that travels far faster than sound.
+C. An echo is reflected sound, whereas a flash of light can be reflected without an audible echo.
+D. A flash returns much sooner than an echo from a wall at the same distance.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice A is correct. Choice A states what both methods share: an observer on one side times a signal's round trip. The other choices focus on differences.
+
+
+112.
+
+A student noted the following.
+
+• A designer argues that an unfamiliar map symbol is easier to learn if its outline suggests its meaning.
+• In a trial, people saw either a plain hexagon or a small anchor marking a ferry landing.
+• No legend was provided.
+• On the first attempt, 78% identified the anchor correctly and 31% identified the hexagon correctly.
+
+Which sentence connects the trial result to the designer’s argument?
+A. The greater success with the anchor is consistent with the idea that a suggestive outline can help readers interpret an unfamiliar symbol.
+B. The designer argued that map legends are unnecessary for every kind of symbol.
+C. Participants saw two ways of marking a ferry landing, one of which was a plain hexagon.
+D. The absence of a legend made the two symbols equally informative in the trial.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice A is correct. Choice A ties the result (78% vs. 31%) to the designer's argument that a suggestive outline makes a symbol easier to learn.
+
+
+113.
+
+A student gathered notes on two proposals for assigning garden plots.
+
+• Proposal L uses a lottery among all eligible applicants each spring.
+• Proposal S gives last year’s gardeners first choice before holding a lottery.
+• Neither plan allows a person to hold two plots.
+• Both proposals reserve some plots for a school.
+
+Which sentence identifies the difference that would matter to a returning gardener?
+A. Proposal L sets aside school plots before assigning plots to individuals.
+B. Under S, returning gardeners choose before the lottery, while under L they enter it with the other eligible applicants.
+C. Each proposal limits a gardener to one plot and sets some plots aside for a school.
+D. Proposal S, like proposal L, uses a lottery to assign at least some garden plots.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice B is correct. For a returning gardener, what matters is that S lets them choose before the lottery while L puts them in the lottery with everyone else, as choice B states.
+
+
+114.
+
+A student made the following notes about a canal.
+
+In the valley, the hand-cut canal era lasted from 1810 to 1870.
+
+Crews opened the Finch Canal in 1842.
+
+Its earth banks required frequent repairs.
+
+Later projects in the valley relied on steam-powered digging equipment.
+
+Which sentence places the opening of the Finch Canal in its historical setting?
+A. Digging equipment used on later projects differed from equipment available to some earlier crews.
+B. Crews often repaired the Finch Canal’s earth banks after it opened.
+C. The Finch Canal opened in 1842, during the valley’s era of hand-cut canals.
+D. The valley has had more than one canal, including the Finch Canal.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice C is correct. Choice C gives the opening date (1842) and places it in the hand-cut canal era (1810–1870).
+
+
+115.
+
+A student made notes for a short entry on theatrical props.
+
+A practical prop is a stage object that actually performs its ordinary function during a performance. An actor might turn on a working table lamp.
+
+An actor might pour tea from a kettle.
+
+Foam rocks can be made to look heavy.
+
+Which entry both defines a practical prop and supplies an example?
+A. A foam rock can look as convincing as a kettle, even when the two objects weigh very little.
+B. A practical prop performs its usual job onstage, as when an actor switches on a working table lamp.
+C. An actor pouring tea can make the action visible to people seated far from the stage.
+D. A stage might contain a lamp, a kettle, and several rocks made of foam.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice B is correct. Choice B defines a practical prop (it performs its usual job onstage) and gives an example (a working table lamp).
+
+
+116.
+
+While researching a topic, a student has taken the following notes:
+• A 2022 study analyzed geotagged social media posts to assess the effect of parks on happiness in 25 US cities.
+• The happiness benefit of a city’s parks was the numeric difference between the calculated happiness scores of posts made in parks and posts made elsewhere.
+• A benefit above 0 indicates a positive effect.
+• The park happiness benefit in San Francisco, California, was greater than 0.10.
+• The park happiness benefit in Washington, DC, was greater than 0 but less than 0.10.
+• The average happiness benefit of parks across all cities was 0.10.
+
+The student wants to make a generalization based on the study’s findings. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. San Francisco’s parks had a positive effect on happiness, but this was not true of Washington’s parks, which had a below-average effect.
+B. Though it can vary from city to city, the overall effect of parks on happiness is a positive one.
+C. By comparing the happiness scores of posts made in parks and posts made elsewhere, the study determined the effect of parks on happiness.
+D. Geotagged social media posts were analyzed for expressed happiness in both San Francisco and Washington.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice B is correct. A generalization should describe the overall finding: across cities, parks had a positive effect (average 0.10), even though it varied. Choice B does this.
+
+
+117.
+
+While researching a topic, a student has taken the following notes:
+• White House is an Ancestral Puebloan dwelling site located in northeastern Arizona.
+• The construction of White House began around 1070 CE, during the Pueblo II period (900–1150 CE).
+• Antelope House is an Ancestral Puebloan dwelling site located in northeastern Arizona.
+• The construction of Antelope House began around 1050 CE, during the Pueblo II period.
+• Each site contains remnants of the multistory adobe and stone dwellings built by the Ancestral Puebloan civilization.
+• The Ancestral Puebloan civilization (approximately 1200 BCE–1600 CE) was the forerunner of modern Pueblo tribal nations.
+
+The student wants to emphasize a historical similarity between White House and Antelope House. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Remnants of multistory adobe and stone buildings can be found in northeastern Arizona, where White House and Antelope House are located.
+B. The construction of Antelope House, like that of White House, began during the Pueblo II period, which lasted from 900–1150 CE.
+C. Both White House and Antelope House are uninhabited and can be found in northeastern Arizona.
+D. Inhabited from approximately 1200 BCE–1600 CE, White House and Antelope House were built by the Ancestral Puebloan civilization, the forerunner of modern Pueblo tribal nations.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice B is correct. The similarity is historical: both sites' construction began during the Pueblo II period, as choice B states.
+
+
+118.
+
+While researching a topic, a student has taken the following notes:
+• The Good Co-operative is a democratically run grocery store based in Poland. 1914: Webb and Webb’s degeneration thesis argued that democratic workplaces will either fail or be forced to adopt hierarchical governance to remain profitable. 2012: Diamantopoulos’s regeneration thesis argued that workplaces could regenerate (recover from degeneration by reintroducing democratic practices). 2022: Unterrainer et al. analyzed data from 73 democratic workplaces to track structural changes over time.
+• The Good Co-operative was among the 52.7% of the studied workplaces that resisted degeneration. 10.8% of the workplaces had regenerated, 27.0% showed partial signs of degeneration, and 9.5% had fully degenerated and never recovered.
+
+The student wants to use data to support Diamantopoulos’s thesis. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Though Webb and Webb’s degeneration thesis insisted on the inevitability of such an outcome, only 9.5% of democratic workplaces studied had fully degenerated and never recovered.
+B. Around 10.8% of democratic workplaces in the study successfully used democratic practices to recover from degeneration.
+C. An impressive 52.7% of democratic workplaces studied—including The Good Co-operative— resisted degeneration, lending credence to Diamantopoulos’s regeneration thesis.
+D. Signs of degeneration were seen in 27.0% of democratic workplaces studied, supporting Diamantopoulos’s assertion that degeneration could be reversed.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Hard
+Explanation: Choice B is correct. Diamantopoulos's thesis is that workplaces can regenerate. The 10.8% of workplaces that recovered from degeneration directly support it; resisting degeneration (C) or partial degeneration (D) doesn't show regeneration.
+
+
+119.
+
+While researching a topic, a student has taken the following notes:
+• The Amazon rainforest has four horizontal layers: the forest floor, the understory, the canopy, and the emergent layer.
+• Trees whose tops are in the canopy layer—the densest layer—average 30 meters in height.
+• Trees that can grow far above the canopy are called emergent species.
+• The pau-rosa tree is an emergent species.
+• It can reach a height of 50 meters or more.
+
+The student wants to specify how high the pau-rosa tree can reach. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. The pau-rosa tree can grow to a height of 50 meters or more.
+B. One emergent species that can grow far above the rainforest canopy is the pau-rosa tree.
+C. The pau-rosa tree is an emergent species in the rainforest and reaches an average height of 30 meters.
+D. Trees in the densest layer of the rainforest, such as the pau-rosa tree, can reach heights of 50 meters or more.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice A is correct. The goal is the height the pau-rosa tree can reach: 50 meters or more.
+
+
+120.
+
+While researching a topic, a student has taken the following notes:
+• Founded in 2014, SensArs is a neurotechnology company that develops neuroprostheses.
+• Neuroprostheses act as replacement brain functions to restore the user’s lost sensory, motor, or neural functions.
+• Founded in 2016, Q30 Innovations is a neurotechnology company that develops neuromodulation technologies.
+• Neuromodulation technologies use neural interfaces to stimulate nervous system structures and influence neural activity.
+• Founded in 2016, Kernel is a neurotechnology company that develops brain-computer interfaces (BCIs).
+• BCIs interpret and execute brain signals to allow users to control external software or hardware with their thoughts.
+
+The student wants to contrast the type of neurotechnology SensArs develops with the type of neurotechnology Q30 Innovations develops. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Founded in 2014, SensArs develops technology for acting as replacement brain functions, which, unlike Q30 Innovations and Kernel, is categorized as a neuromodulation technology.
+B. Neuroprostheses act as replacement brain functions to restore the user’s lost sensory, motor, or neural functions, whereas neuromodulation technologies allow users to control external software or hardware with their thoughts.
+C. Neuroprostheses restore sensory, motor, or neural functions, but they don’t influence neural activity as neuromodulation technologies do.
+D. Unlike Q30 Innovations, which develops neurotechnology, SensArs develops neuroprostheses.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Hard
+Explanation: Choice C is correct. Choice C contrasts the two technologies correctly: neuroprostheses restore lost functions, while neuromodulation technologies influence neural activity. B misdescribes neuromodulation, and A and D misclassify or don't explain the types.
+
+
+121.
+
+While researching a topic, a student has taken the following notes:
+• Landry’s Bicycles is an employee-owned bike store based in Massachusetts with an employee stock ownership plan (ESOP) structure.
+• An ESOP grants employees ownership by giving each employee shares of stock in the company.
+• ESOPs are an easier-to-implement form of employee ownership than co-ops, which typically require major restructuring.
+• Baltimore Bicycle Works is an employee-owned bike store based in Maryland with a cooperative structure.
+• A co-op grants employees ownership by giving each employee an equal vote in company governance.
+• Co-ops grant employees more direct and democratic control than ESOPs, which typically limit decision-making power to a smaller group.
+
+The student wants to compare the disadvantages of ESOPs and cooperatives. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. ESOPs can limit the employee governing power that cooperatives offer, but they do not require the restructuring that co-ops do.
+B. Co-ops are arguably more democratic than ESOPs, but unlike co-ops, ESOPs confer ownership through stock shares.
+C. Cooperatives, though they may require major restructuring, are employee owned, while ESOPs generally limit decision-making power to a small group.
+D. Whereas ESOPs can limit employee self-governance, cooperatives give each employee an equal vote.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Hard
+Explanation: Choice A is correct. The disadvantages are that ESOPs limit employees' governing power and co-ops require major restructuring. Choice A compares exactly these.
+
+
+122.
+
+While researching a topic, a student has taken the following notes:
+• Tobacco was used as commodity money in early colonial America.
+• In a commodity money economy, specific goods act as a common unit of monetary exchange that can be used to buy and sell other goods.
+• In a barter economy, goods are traded directly between parties without the use of money.
+• Economists Bruce Champ and Scott Freeman: bartering requires that “the person with whom you wish to trade must not only have what you want but also want what you have.
+• The inefficiency is apparent; a great deal of time is spent merely finding someone with whom to trade.” Champ and Freeman: when “individuals might come to accept one particular good in exchange for others even if they do not wish to consume that good... barter economies essentially become monetary economies.”
+
+The student wants to paraphrase a quotation from Champ and Freeman to explain the inefficiency of barter economies. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Champ and Freeman argue that inefficient barter economies can become monetary economies if a good becomes a unit of exchange.
+B. According to Champ and Freeman, the inefficiencies of barter economies become apparent when goods are traded between parties without the use of money.
+C. The precise alignment of desires that barter economies require, Champ and Freeman contend, makes them inefficient.
+D. In a barter economy, Champ and Freeman contend, goods are traded directly between parties without the use of money, leading to inefficiency.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice C is correct. Champ and Freeman explain that barter requires both people to want what the other has, which wastes time. Choice C paraphrases this "precise alignment of desires" as the cause of inefficiency.
+
+
+123.
+
+While researching a topic, a student has taken the following notes:
+• <i>With Hope</i> is a 2017 sculpture by Black American artist Glenn Ligon.
+• It consists of a white neon sign that spells out the title phrase.
+• <i>Harvest Moon</i> is a 2013 sculpture by British/Pakistani artist Shezad Dawood.
+• It consists of a yellow neon sign that forms an abstract moon shape.
+• Neon signs became popular with advertisers in the 1920s and began to decline in popularity in the 1960s.
+• Neon signs became popular with artists in the 1960s and continue to be popular today.
+
+The student wants to emphasize a difference between the two sculptures. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. While the sculptures share a common material, one spells out a phrase while the other is decidedly more abstract.
+B. Dawood’s sculpture was made in 2013 and Ligon’s in 2017, both well after the advertising heyday of neon signs had passed.
+C. Molded into an evocative phrase in <i>With Hope</i> (2017), an abstract form in <i>Harvest Moon</i> (2013), and an advertising tool in decades past, neon lighting has a number of different applications.
+D. Black American artist Glenn Ligon’s and British/Pakistani artist Shezad Dawood’s sculptures have employed neon signs in different ways, demonstrating the versatility of the popular material.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice A is correct. Both sculptures are neon signs, but one spells out a phrase and the other forms an abstract shape, the difference choice A emphasizes.
+
+
+124.
+
+While researching a topic, a student has taken the following notes:
+• Harbor seals can hold their breath underwater for about 30 minutes.
+• Harbor seals must come to the surface to breathe air.
+• Fin whales can hold their breath underwater for about 20 minutes.
+• Fin whales must come to the surface to breathe air.
+
+The student wants to contrast how long harbor seals and fin whales can hold their breath underwater. Which choice best uses information from the notes to do this?
+A. Both harbor seals and fin whales must come to the surface to breathe air, but they can also hold their breath underwater.
+B. Fin whales can hold their breath underwater for more than 30 minutes, much longer than harbor seals can hold their breath underwater.
+C. Harbor seals must come to the surface to breathe, but they can hold their breath underwater for about 20 minutes.
+D. Harbor seals can hold their breath underwater for about 30 minutes, but fin whales can only hold theirs for about 20 minutes.
+Answer: D
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice D is correct. Choice D contrasts the two breath-holding times accurately: about 30 minutes for harbor seals vs. about 20 for fin whales. B and C misstate the numbers.
+
+
+125.
+
+While researching a topic, a student has taken the following notes:
+• In a 2024 study, Tsubasa Sato and colleagues examined potential systems for supporting life in space.
+• The researchers created two self-sustaining ecosystems in sealed glass containers, which they called “Ecospheres.”
+• The Ecosphere 1 (ES1) design included plant seeds and moistened soil.
+• None of the ES1 plants survived to the end of the experiment.
+• The Ecosphere 2 (ES2) design replicated ES1’s but had an additional layer of groundwater beneath the soil.
+• Some of the ES2 plants survived to the end of the experiment.
+
+The student wants to present the study and its results. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. To examine potential systems for supporting life in space, Tsubasa Sato and colleagues created two self-sustaining ecosystems that they called Ecosphere 1 and Ecosphere 2.
+B. The study conducted by Tsubasa Sato and colleagues determined that the Ecosphere 1 design showed greater potential than that of Ecosphere 2 as a system for supporting life in space.
+C. Tsubasa Sato and colleagues’ study of self-sustaining ecosystems to support life in space showed that plants survived only in an Ecosphere design that included a layer of groundwater beneath the soil.
+D. Tsubasa Sato and colleagues found that some plants survived in the Ecosphere design that lacked groundwater beneath the soil, whereas none survived in the design that included a layer of groundwater.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice C is correct. Presenting the study and its results requires describing the setup and the outcome: plants survived only in the design with groundwater (ES2), as choice C says. D reverses the results.
+
+
+126.
+
+While researching a topic, a student has taken the following notes:
+• The most common type of 3D food printing (3DFP) technology is fused deposition modeling (FDM).
+• FDM printers extrude a substance through a heated nozzle to build objects layer by layer.
+• In 2014, the Barilla Group began developing an FDM printer that could print pasta dough in unique shapes.
+• In 2022, Barilla began selling fifteen varieties of 3D-printed pasta to consumers.
+• These varieties included butterflies, hearts, and sea urchins.
+
+The student wants to provide an example of a company that uses 3DFP technology. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Butterflies, hearts, and sea urchins are examples of pasta shapes that can be created using 3DFP technology.
+B. FDM printing is an example of the 3DFP technology available to companies.
+C. The Barilla Group began selling 3DFP printers to consumers in 2022.
+D. The Barilla Group uses FDM food-printing technology to create pasta in a variety of unique shapes.
+Answer: D
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice D is correct. Choice D names a company (the Barilla Group) and explains how it uses 3DFP (FDM printing to make pasta in unique shapes).
+
+
+127.
+
+While researching a topic, a student has taken the following notes:
+• Long House in southwestern Colorado is a former Ancestral Puebloan settlement.
+• It was constructed under a rock overhang on the side of a cliff and inhabited from approximately 1200-1280 CE.
+• Yellow Jacket Pueblo in southwestern Colorado is another former Ancestral Puebloan settlement.
+• It was constructed on a relatively flat plain and inhabited from approximately 1075- 1250 CE.
+• The Ancestral Puebloan civilization was the precursor of modern Pueblo tribal nations.
+
+The student wants to contrast Long House and Yellow Jacket Pueblo. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Long House was built underneath a rock overhang on the side of a cliff, whereas Yellow Jacket Pueblo was built on a relatively flat plain.
+B. Unlike Long House, Yellow Jacket Pueblo was constructed by the Ancestral Puebloan civilization, the precursor of modern Pueblo tribal nations.
+C. In contrast to Long House, Yellow Jacket Pueblo was built underneath a rock overhang on the side of a cliff.
+D. Although they were once occupied by the Ancestral Puebloan civilization, Long House and Yellow Jacket Pueblo are no longer inhabited.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice A is correct. Choice A contrasts where the two settlements were built (under a cliff overhang vs. on a flat plain). C reverses the facts.
+
+
+128.
+
+While researching a topic, a student has taken the following notes:
+• The Galápagos Islands are a group of islands that have many different species of birds.
+• One of these bird species is the Galápagos crake.
+• It can be found on the island of Santiago.
+• The Galápagos crake primarily eats insects and snails.
+
+The student wants to identify the island where the Galápagos crake can be found. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. One species of bird found in the Galápagos Islands primarily eats insects and snails.
+B. The Galápagos Islands have many different species of birds.
+C. The Galápagos crake can be found on the island of Santiago.
+D. The Galápagos crake is a bird that primarily eats insects and snails.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice C is correct. The goal is the island, and choice C names it: Santiago.
+
+
+129.
+
+While researching a topic, a student has taken the following notes:
+• The Carnegie Prize is an international art competition administered by the Carnegie Museum of Art in Pittsburgh, Pennsylvania.
+• Painter Augustus John of Wales won a Carnegie Prize gold medal in 1924.
+• John’s winning artwork was a painting entitled <i>Madame Suggia</i>.
+• Sculptor Richard Serra of the US won a Carnegie Prize gold medal in 1985.
+• Serra’s winning artwork was a sculpture entitled <i>Carnegie</i>.
+
+The student wants to emphasize a difference between John and Serra. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Carnegie Prize gold medals have been awarded to both painters and sculptors.
+B. John won a Carnegie Prize gold medal in 1924 for the painting <i>Madame Suggia</i>.
+C. John won a Carnegie Prize gold medal for a painting, while Serra won for a sculpture.
+D. Both John and Serra won Carnegie Prize gold medals for their artworks.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice C is correct. Choice C contrasts the two artists' winning works: a painting vs. a sculpture.
+
+
+130.
+
+While researching a topic, a student has taken the following notes:
+• Vexillology is the study of flags.
+• The flags of many countries include symbols like animals, plants, or landforms.
+• These symbols often represent an aspect of the region’s history, culture, or landscape.
+• The flag of Grenada includes a clove of nutmeg.
+• The flag of Andorra includes a cow.
+
+Which choice most effectively uses information from the given sentences to emphasize the range of symbols that can be featured on flags?
+A. Many countries, like Grenada, feature symbols of plants on their flags.
+B. From the clove of nutmeg on Grenada’s flag to the cow on Andorra’s flag, many designs found on flags around the world symbolize a country’s unique history, culture, or landscape.
+C. Many countries, including Grenada and Andorra, feature symbols on their flags, and the study of these designs is known as vexillology.
+D. A country’s flag—like Grenada’s or Andorra’s, for instance—can represent that country’s history, culture, or landscape.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice B is correct. Choice B shows the range of symbols by pairing very different examples, a clove of nutmeg (a plant) on Grenada's flag and a cow on Andorra's flag.
+
+
+131.
+
+While researching a topic, a student has taken the following notes:
+• Cryptocurrency transactions are recorded in public ledgers (blockchains) maintained by users of the system.
+• Updating a blockchain requires an algorithmic method for users to record and validate changes among themselves.
+• In the “proof of stake” method, users vote to approve transactions, earning votes in proportion to the amount of the cryptocurrency they entrust to the system.
+• This method is potentially vulnerable to collusion or other manipulation by those voting but is efficient and scales easily.
+• In the “proof of work” method, users compete to approve transactions by solving complex puzzles that demand large amounts of energy and computational resources.
+• This method is cumbersome and difficult to scale but is seen as more secure.
+
+The student wants to concede a disadvantage of proof of stake. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Although proof of stake requires users to entrust a portion of their cryptocurrency to the system, it is seen as more secure than proof of work.
+B. Proof of stake could be vulnerable to manipulation because it requires an algorithmic method to record and validate changes.
+C. Proof of stake is a less cumbersome validation method than proof of work, but the former could be vulnerable to collusion.
+D. While proof of stake is efficient and easily scalable, the resources required to approve transactions pose a marked disadvantage.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Hard
+Explanation: Choice C is correct. To concede a disadvantage of proof of stake, the sentence should mention its weakness: vulnerability to collusion. Choice C does this while noting its advantage over proof of work.
+
+
+132.
+
+While researching a topic, a student has taken the following notes:
+• In a 2021 study, researchers showed participants an unaltered image of a popular character or logo alongside two slightly altered versions.
+• Elmo is a cartoon creature with a round nose.
+• In the first alteration, the creature had an oblong-shaped nose.
+• In the second alteration, the creature did not have a nose.
+• Participants were asked to identify the correct version.
+• 72.9% of participants selected the unaltered image, and 27.1% selected an altered version.
+
+The student wants to emphasize how many participants selected an altered version of Elmo. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Participants were asked to identify the correct version of Elmo, who is a cartoon creature with a round nose.
+B. When participants were asked to identify the correct version of Elmo, 72.9% selected the unaltered image.
+C. When shown three versions of Elmo and asked to select the correct one, 27.1% of participants chose an altered version.
+D. A 2021 study showed participants an unaltered image of Elmo, who is a cartoon creature with a round nose, alongside two altered versions.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice C is correct. The goal is how many participants chose an altered version, and choice C gives that figure (27.1%).
+
+
+133.
+
+While researching a topic, a student has taken the following notes:
+• Urban natural areas are city spaces that feature elements of nature.
+• Green verges are urban natural areas defined as shrubby or grassy strips between city roads and sidewalks.
+• They can benefit cities by increasing the diversity of native vegetation.
+• Pocket parks are urban natural areas defined as small areas where trees and grasses are planted between city buildings.
+• They can benefit cities by increasing diversity among bird species.
+
+The student wants to emphasize a similarity between green verges and pocket parks. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. By increasing the diversity of native vegetation, green verges benefit cities.
+B. Pocket parks, which are small areas where trees and grasses are planted between city buildings, benefit cities by increasing diversity among bird species.
+C. Green verges and pocket parks can both be considered urban natural areas.
+D. Green verges increase the diversity of native vegetation, whereas pocket parks increase diversity among bird species.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice C is correct. The goal is a similarity, and choice C states one: both are urban natural areas. D states a difference.
+
+
+134.
+
+While researching a topic, a student has taken the following notes:
+• US molecular biologists Jonathan Gewirtzman and Wyatt Arnold conducted a comprehensive survey of microbes living inside trees to understand the diversity and composition of these microbial communities.
+• Gewirtzman and Arnold analyzed samples from 158 trees across 15 species.
+• The researchers found that an average tree contains about 1 trillion prokaryotic microbes.
+• The makeup of these microbial communities varied based on tree species and wood type.
+• This research could lead to new ways to protect trees from pathogens, potentially through the development of probiotics.
+
+The student wants to summarize the aim of the research study. Which choice most effectively uses information from the notes to accomplish this goal?
+A. By studying the microbes living inside 15 tree species, the researchers sought to understand the diversity and composition of these trees’ microbial communities.
+B. The researchers found that an average tree contains about 1 trillion prokaryotic microbes, which varied based on tree species and wood type.
+C. Using a previous survey of trees’ microbial communities, the researchers aimed to explore why the makeup of these communities varied based on tree species and wood type.
+D. The researchers conducted a comprehensive survey of microbes in trees to develop new probiotics for protecting trees from pathogens.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice A is correct. The aim was "to understand the diversity and composition of these microbial communities," which choice A summarizes. B gives results, and D misstates the aim.
+
+
+135.
+
+While researching a topic, a student has taken the following notes:
+• Circadian clocks are internal biological timing mechanisms that synchronize an organism’s physiological rhythms with daily dark and light cycles.
+• Before 1985, scientists hypothesized that only eukaryotes had evolved internal circadian clocks.
+• Prokaryotes: Primitive organisms with cells that lack a nucleus and membrane-bound organelle.
+• Because prokaryotes’ cells divide so rapidly, scientists concluded they had no need for an internal 24-hour biological clock.
+• In 1985, multiple research groups observed daily nitrogen fixation rhythms in certain species of prokaryotes, including unicellular cyanobacteria called <i>Synechococcus</i>.
+• <i>Synechococcus</i> became a model for studying circadian clocks in primitive organisms.
+
+The student wants to emphasize the significance of the 1985 findings. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Though a 1985 study found evidence of a circadian clock in <i>Synechococcus</i>, the study also found that some prokaryotes have cells that divide so rapidly they don’t need an internal clock.
+B. Challenging a previous hypothesis, observations of daily nitrogen fixation rhythms in cyanobacteria indicated that certain prokaryotes have circadian clocks.
+C. Contrary to the theory that only eukaryotic organisms have internal circadian clocks, nitrogen fixation rhythms in the multicellular <i>Synechococcus</i> indicate prokaryotes with membrane- bound organelles have the same mechanism.
+D. Scientists had hypothesized that only prokaryotes with cells that have a nucleus can synchronize their physiological rhythms with dark and light cycles, but in 1985, researchers observed this phenomenon in eukaryotic organisms.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Hard
+Explanation: Choice B is correct. The 1985 findings were significant because they challenged the hypothesis that only eukaryotes have circadian clocks by showing rhythms in certain prokaryotes, as B states. C and D misstate the facts.
+
+
+136.
+
+While researching a topic, a student has taken the following notes:
+• Sweat evaporates in hot conditions, cooling the surface of human skin.
+• Wet bulb temperature (WBT) is used to determine the lowest temperature skin can reach through evaporative cooling.
+• WBT is measured by wrapping wet muslin around a thermometer and monitoring the temperature readings as the water evaporates.
+• When the water saturation level (relative humidity) of the air is below 100%, WBT is lower than the air temperature.
+• When the relative humidity of the air reaches 100%, WBT is the same as the air temperature.
+• Evaporative cooling cannot occur when relative humidity is 100%.
+
+The student wants to explain the relationship between humidity, sweat, and the cooling of skin. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Wet bulb temperature (WBT) is used to determine the lowest temperature the surface of human skin can reach through the evaporation of sweat.
+B. When the water saturation level of the air reaches 100%, evaporative cooling of the muslin- wrapped thermometer—representing human skin—occurs.
+C. When the air's water saturation level is below 100%, evaporating sweat lowers the temperature of the skin's surface until it’s the same temperature as the air.
+D. In hot conditions, sweat evaporates and cools the skin's surface as long as the relative humidity is below 100%.
+Answer: D
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Hard
+Explanation: Choice D is correct. The goal connects humidity, sweat, and skin cooling: sweat cools skin by evaporating, which can happen only when relative humidity is below 100%. Choice D says this. B and C misstate the notes.
+
+
+137.
+
+While researching a topic, a student has taken the following notes:
+• Documentary TV programs in the slow TV genre consist of uninterrupted broadcasts of ordinary events in real time.
+• <i>MORA: Zeichner</i> is a German slow TV program.
+• The 45-minute-long program documented an artist making a pencil drawing during a train journey.
+• It first aired in 2016.
+• Slow TV has been called “the world's most boring television." American journalist Nathan Heller praises it, writing that “it affords a visceral kind of armchair tourism."
+
+The student wants to use a quotation to refute the claim that slow TV programs are boring. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. <i>MORA: Zeichner</i> can afford a “visceral kind of armchair tourism,” as Heller puts it.
+B. With broadcasts of ordinary events, like artists at work, occurring in real time, slow TV just might be “the world's most boring television."
+C. Far from boring, slow TV programs can provide a “visceral kind of armchair tourism,” as Heller puts it, whereby viewers can watch artists at work in real time.
+D. While some have praised slow TV for affording “a visceral kind of armchair tourism,” others have called it “the world's most boring television.”
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice C is correct. To refute the "boring" claim with a quotation, the sentence should use Heller's praise as a counterpoint. Choice C begins "Far from boring" and quotes Heller. D merely presents both views.
+
+
+138.
+
+While researching a topic, a student has taken the following notes:
+• The Shuwaikh Desalination Plant in Kuwait uses a multistage flash distillation (MSFD) process to produce fresh water from salt water.
+• MSFD desalination uses a series of heating/cooling stages that heat salt water and condense the resulting water vapor.
+• MSFD desalination uses approximately 14 kWh of energy to desalinate one cubic meter of salt water.
+• The Sur Desalination Plant in Oman uses a reverse osmosis (RO) process to produce fresh water from salt water.
+• RO desalination uses a semipermeable membrane that allows water molecules to pass through but not dissolved salt and other minerals.
+• RO desalination uses approximately 3 kWh of energy to desalinate one cubic meter of salt water.
+
+The student wants to explain a relative advantage of reverse osmosis desalination. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. RO desalination is much more energy efficient than MSFD desalination, using less than a quarter of the energy to desalinate one cubic meter of salt water.
+B. Because it uses RO desalination, the Shuwaikh Desalination Plant uses less energy to desalinate one cubic meter of salt water than the Sur Desalination Plant does.
+C. The RO desalination process uses only 14 kWh of energy to desalinate one cubic meter of salt water.
+D. RO desalination uses a semipermeable membrane to produce fresh water, while MSFD desalination uses a series of heating/cooling stages.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice A is correct. A relative advantage of RO is energy use: about 3 kWh per cubic meter vs. about 14 kWh for MSFD, less than a quarter. Choice A says this; B reverses the plants.
+
+
+139.
+
+While researching a topic, a student has taken the following notes:
+• Katrin Heer, Larissa Albrecht, and Elisabeth K.V. Kalko published a study in 2010.
+• In it, the researchers found that ingestion by bats had a neutral effect on the germination of <i>Ficus nymphaeifolia</i> plant seeds.
+• Miriam Garcia-Ruiz, Irma Ruan-Tejeda, and Martha S. Zuloaga-Aguilar published a study in 2018.
+• In it, the researchers found that ingestion by bats had a negative effect on the germination of <i>Stenocereus queretaroensis</i> plant seeds.
+• Mikaela Marques Pulzatto and M.S. Dainez Filho published a study in 2017.
+• In it, the researchers found that ingestion by bats had a positive effect on the germination of <i>Cecropia pachystachya</i> plant seeds.
+
+The student wants to make a generalization about the germination of seeds ingested by bats. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Over the years, researchers have studied the effect that seed germination has had on ingestion by bats.
+B. As was found in the 2010 study, ingestion by bats has a positive effect on the germination of plant seeds.
+C. Bat ingestion has consistently been found to have a positive effect on seed germination.
+D. Seed ingestion by bats can have varying effects on seed germination.
+Answer: D
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice D is correct. The three studies found neutral, negative, and positive effects, so a generalization is that bat ingestion can have varying effects on germination.
+
+
+140.
+
+While researching a topic, a student has taken the following notes:
+• A merchant vessel is any ship hired to carry cargo or passengers.
+• Common merchant vessels include bulk carriers, cruise liners, and oil tankers. A vessel's carrying capacity is also known as its deadweight tonnage (DWT).
+• In 2021, there were a total of 6,653 merchant vessels registered in China.
+• The combined DWT of these vessels was 107.6 million tons.
+
+The student wants to explain what a merchant vessel is and provide examples. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. The carrying capacity of bulk carriers, cruise liners, and oil tankers is measured in deadweight tonnage.
+B. A merchant vessel is any ship hired to carry cargo or passengers—like bulk carriers, cruise liners, and oil tankers.
+C. There were a total of 6,653 ships hired to carry cargo or passengers registered in China in 2021.
+D. In total, China's 6,653 merchant vessels had a carrying capacity of 107.6 million tons in 2021.
+Answer: B
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice B is correct. Choice B defines a merchant vessel and gives examples (bulk carriers, cruise liners, and oil tankers).
+
+
+141.
+
+While researching a topic, a student has taken the following notes:
+• The French Republican calendar was used in France from 1793 to 1805.
+• Each calendar week had ten days, two of which were called quintidi and decadi.
+• Each quintidi was given a unique name in honor of an animal.
+• Each decadi was given a unique name in honor of an agricultural tool.
+• Lapin, a quintidi in the month of Nivése, was named after the rabbit.
+• Arrosoir, a decadi in the month of Thermidor, was named after the watering can.
+
+The student wants to emphasize a difference between quintidi and decadi. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Each decadi was named after an agricultural tool; for example, a decadi during the month of Thermidor was named after the watering can.
+B. There were ten days in each week of the French Republican calendar, and two of these days were called quintidi and decadi.
+C. Each quintidi in the calendar honored an animal, such as the rabbit, whereas each decadi honored an agricultural tool, such as the watering can
+D. One quintidi during the month of Nivése was named after an animal, the rabbit.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice C is correct. Choice C contrasts the two days: each quintidi honored an animal (the rabbit), whereas each decadi honored an agricultural tool (the watering can).
+
+
+142.
+
+While researching a topic, a student has taken the following notes:
+• A nonnative species is considered invasive if it causes environmental or economic harm in an ecosystem.
+• Cogongrass is a species of grass native to East Africa.
+• It can also be found in the southeastern US.
+• There, it crowds out native plants.
+• It is considered an invasive species in the US.
+
+The student wants to indicate one or more regions where cogongrass is causing environmental or economic harm. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Cogongrass, a grass native to East Africa, is considered an invasive species.
+B. Cogongrass is considered invasive because it crowds out native plants, causing environmental harm.
+C. Cogongrass is native to the southeastern US, but elsewhere it causes environmental or economic harm.
+D. Cogongrass can be found in the southeastern US, where it crowds out native plants.
+Answer: D
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice D is correct. The goal is a region where cogongrass causes harm: the southeastern US, where it crowds out native plants. Choice C wrongly calls it native to the US.
+
+
+143.
+
+While researching a topic, a student has taken the following notes:
+• For centuries in Japan, it was common practice for farmers to cultivate terraced rice fields (tanada in Japanese).
+• Tanada were built by carving the steep hillsides into a series of large, flat steps, thus increasing arable land.
+• The Hata tanada in Shiga Prefecture, Japan, was developed during the Heian period.
+• The Heian period (794 CE-1185 CE) was characterized by economic stability and peace.
+• Active tanada cultivation has been in decline since the 1960s.
+
+The student wants to place the Hata rice field within its historical context. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. With some dating back to the Heian period, the historic rice terraces of Japan have been in decline since the 1960s.
+B. For centuries, Japanese farmers cultivated terraced rice fields, or tanada, like the one in Shiga Prefecture.
+C. The Hata tanada was built when farmers carved a series of large, flat steps into the steep hillsides of Shiga Prefecture.
+D. The Hata tanada was developed during the Heian period, a time of Japanese history characterized by economic stability and peace.
+Answer: D
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice D is correct. Choice D places the Hata tanada in its historical setting: it was developed during the Heian period, a time of economic stability and peace.
+
+
+144.
+
+While researching a topic, a student has taken the following notes:
+• The common cactus finch is a species of bird that can be found on the Galapagos Island of Rabida.
+• It has an average weight of 21 grams.
+• The lava heron is a species of bird that can be found on the Galapagos Island of Rabida.
+• It has an average weight of 210 grams.
+
+The student wants to emphasize a similarity between the common cactus finch and the lava heron. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. The Galapagos Island of Rabida is home to several bird species, one of which is the common cactus finch.
+B. On average, the common cactus finch weighs 21 grams, while the lava heron weighs 210 grams.
+C. The lava heron and the common cactus finch can both be found on the Galapagos Island of Rabida.
+D. The lava heron, which weighs 210 grams on average, can be found on the Galapagos Island of Rabida.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice C is correct. The goal is a similarity: both birds are found on the Galapagos Island of Rabida. B states a difference.
+
+
+145.
+
+While researching a topic, a student has taken the following notes:
+• India Arie is an African American singer and songwriter.
+• The media outlet NPR has described her music as having an “acoustic guitar-driven groove and lyrics celebrating self-confidence.”
+• Her acclaimed albums feature many talented musicians.
+• Ricky Quiñones played guitar on her second studio album, <i>Voyage to India</i> (2002).
+• Avery Johnson played bass on her first studio album, <i>Acoustic Soul</i> (2001).
+
+The student wants to emphasize a similarity between Ricky Quiñones and Avery Johnson. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Ricky Quiñones and Avery Johnson both lent their musical talents to albums by India Arie in the early 2000s.
+B. Ricky Quiñones played on India Arie’s second studio album, <i>Voyage to India</i>, which was released one year after her album <i>Acoustic Soul</i>.
+C. Although both musicians have played on India Arie albums, Ricky Quiñones played guitar, whereas Avery Johnson played bass.
+D. <i>Acoustic Soul</i> and <i>Voyage to India</i>, released in 2001 and 2002, respectively, are albums by singer and songwriter India Arie.
+Answer: A
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Easy
+Explanation: Choice A is correct. The similarity is that both musicians played on India Arie's albums in the early 2000s, as A states. C emphasizes a difference.
+
+
+146.
+
+While researching a topic, a student has taken the following notes:
+• Louis Ballard was a classical composer and citizen of the Quapaw Tribe.
+• He is one of the first composers to synthesize Western classical music with elements from various Native musical traditions.
+• Ballard’s <i>Cacéga Ayuwipi</i> (1970) for percussion quartet is written in a classical form.
+• It incorporates a Ute eagle-bone whistle, a traditional Native instrument.
+
+The student wants to provide an example of the way in which Ballard’s compositions blend Western classical music with elements of Native musical traditions. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. Ballard, who wrote <i>Cacéga Ayuwipi</i> for percussion quartet, is recognized as one of the first composers to blend elements of various Native American musical traditions with Western classical music.
+B. Blending elements of various Native musical traditions and Western classical music, Ballard composed <i>Cacéga Ayuwipi</i> for percussion quartet in 1970.
+C. Ballard blended elements of various Native musical traditions with Western classical music in many of his works, including <i>Cacéga Ayuwipi</i> (1970).
+D. Ballard’s composition <i>Cacéga Ayuwipi</i> is written in a classical form and incorporates a Ute eagle-bone whistle.
+Answer: D
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Medium
+Explanation: Choice D is correct. An example of Ballard's blending should name a specific way a piece does it: <i>Cacéga Ayuwipi</i> is in a classical form and uses a Ute eagle-bone whistle.
+
+
+147.
+
+While researching a topic, a student has taken the following notes:
+• In the Electoral College system that determines the outcome of US presidential elections, the winner of each state’s popular vote is awarded all of the state’s electoral votes (except for Maine and Nebraska).
+• The National Popular Vote Interstate Compact (NPVIC) is an agreement among states to instead award all their electoral votes to the winner of the national popular vote.
+• If states holding a majority of electoral college votes (270) adopt the NPVIC, the compact will take effect and adopters will award their votes accordingly.
+• As of April 2024, only 17 states (209 electoral votes) had adopted the NPVIC.
+• Illinois adopted the NPVIC in 2008.
+• Illinois has 19 electoral votes.
+
+The student wants to indicate how the awarding of Illinois’s electoral votes will change if the NPVIC takes effect. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A. If the NPVIC takes effect in Illinois, the state’s popular-vote winner will be awarded all of the state’s electoral votes.
+B. If states holding a majority of electoral college votes, including Illinois, adopt the NPVIC, the way those states award their electoral votes will change.
+C. The winner of the national popular vote, rather than Illinois’s popular vote, will be awarded all 19 of the state’s electoral votes if the NPVIC takes effect.
+D. In Illinois, which adopted the NPVIC in 2008, the winner of the state’s popular vote is awarded all 19 of Illinois’s electoral votes.
+Answer: C
+Domain: Expression of Ideas
+Skill: Rhetorical Synthesis
+Difficulty: Hard
+Explanation: Choice C is correct. Under the NPVIC, Illinois's 19 electoral votes would go to the national popular-vote winner instead of the state's popular-vote winner, as C states. A and D describe the current system.
 `});

@@ -5,7 +5,7 @@ title: Words in Context—Real Tests
 section: topic
 subject: rw
 category: Words in Context
-description: Question bank—Real Tests: 1087 Words in Context questions from Drive RW Real Tests.
+description: Question bank—Real Tests: 1148 Words in Context questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -16942,4 +16942,1057 @@ Difficulty: Hard
 Explanation: Choice B is correct. The speaker seeks “a now that can breed futures like bread in our children’s mouths,” so their dreams will not reflect the speaker’s own lost dreams. The comparison to bread that feeds children shows that the present is meant to nourish and help a better future grow, so “breed” means “nurture.”
 
 Choice A is wrong because “incite” means to stir up something, such as trouble or action, not to raise and sustain. Choice C is wrong because the speaker is concerned with nourishing a better future for children, not with increasing the number of futures. Choice D is wrong because “fabricate” suggests making something up or manufacturing it, which doesn’t match the image of feeding children.
+
+
+112.
+
+In part because they provide sustenance for clams and other invertebrates as well as for certain shorebirds and fish, dinoflagellates and other microphytobenthos (MPB)—microscopic sediment-dwelling organisms—are vital to the saltmarsh and estuary ecosystems they inhabit. Thus, there are direct ______ marine food webs when environmental stressors lead to decreased MPB biomass.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. analogies in
+B. repercussions for
+C. precursors to
+D. corroborations in
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. MPB feed many marine animals, so a drop in MPB would have direct consequences for marine food webs: "repercussions for" fits. "Analogies," "precursors," and "corroborations" don't describe effects of a decline.
+
+
+113.
+
+New and interesting research conducted by Suleiman A. Al-Sweedan and Moath Alhaj is inspired by their observation that though studies of the effect of high altitude on blood chemistry are ______, the effect on blood chemistry of living in locations below sea level, such as the California towns of Salton Sea Beach and Indio, has received comparatively little notice.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. preliminary
+B. sporadic
+C. equivocal
+D. copious
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice D is correct. The text contrasts high-altitude studies with below-sea-level effects that have "received comparatively little notice," so high-altitude studies must be plentiful: "copious." "Preliminary," "sporadic," and "equivocal" don't set up that contrast.
+
+
+114.
+
+In the architectural process called modular construction, a building is manufactured in modules under controlled conditions and then assembled at its intended location. ______ of this approach cite a faster return on investment and a greater potential for reuse and recycling.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. Epitomes
+B. Proponents
+C. Safeguards
+D. Components
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice B is correct. People who "cite" the advantages of modular construction are its supporters: "Proponents." Epitomes, safeguards, and components can't cite benefits.
+
+
+115.
+
+Several layers of fine sand in a cave might mark a single long flood or several brief floods. Because neither account conflicts with the observations already made, the physical evidence remains ______ on the question of how many floods occurred.
+
+Which word or phrase most precisely completes the passage?
+A. equivocal
+B. exhaustive
+C. redundant
+D. decisive
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice A is correct. Both accounts are consistent with the evidence, so the evidence doesn't settle the question: it is "equivocal" (open to more than one interpretation). "Decisive" means the opposite.
+
+
+116.
+
+The committee was willing to fund a rehearsal but not a full production. To ______ that distinction in the minutes, the secretary added the phrase “for a single afternoon of rehearsal only” to the description of the grant.
+
+Which word or phrase most precisely completes the passage?
+A. soften
+B. complicate
+C. overlook
+D. underscore
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice D is correct. The secretary added a phrase limiting the grant to rehearsal, which emphasizes the distinction: "underscore."
+
+
+117.
+
+A good aerial photograph and a good street directory are ______ aids to a historian: the photograph shows where a demolished courtyard stood, while the directory supplies the names of the people who lived around it.
+
+Which word or phrase most precisely completes the passage?
+A. interchangeable
+B. complementary
+C. incidental
+D. redundant
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. The photograph and directory supply different information that together help the historian, so they are "complementary."
+
+
+118.
+
+The ferry timetable lists eight departures after dark. Yet at the dock, travelers find a chain across the gate after the sixth. Until the operator revises either the schedule or its practice, the posted times will continue to ______ passengers who plan to take the last boat.
+
+Which word or phrase most precisely completes the passage?
+A. detain
+B. outnumber
+C. mislead
+D. reimburse
+Answer: C
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice C is correct. The timetable shows departures that don't actually happen, so the posted times will "mislead" passengers.
+
+
+119.
+
+For years the town band kept its handwritten scores in a locked cupboard. Once volunteers made digital copies freely available, the music began to ______ far beyond the town, turning up in concert programs on another continent.
+
+Which word or phrase most precisely completes the passage?
+A. falter
+B. circulate
+C. originate
+D. converge
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice B is correct. Once the scores were freely available, they spread far beyond the town: "circulate."
+
+
+120.
+
+Nico called the campsite a bargain. “A bargain it may be,” his sister answered, looking at the bare slope between their tent and the sea, “but it strikes me as rather exposed.” Before dark she moved the tent behind a rise that broke the wind.
+
+In this context, “exposed” most nearly means what?
+A. Uncovered by investigation
+B. Publicized
+C. Unprotected
+D. Revealed
+Answer: C
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice C is correct. The sister moves the tent behind a rise that blocks the wind, so "exposed" means unprotected.
+
+
+121.
+
+Two surveys of street trees appear to disagree sharply until one notices that the first counts each trunk and the second counts each planting site. A site can hold several trunks. Thus the apparent conflict can be ______ by attending to the surveys’ different units of observation.
+
+Which word or phrase most precisely completes the passage?
+A. intensified
+B. resolved
+C. anticipated
+D. replicated
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice B is correct. Once the different units (trunks vs. planting sites) are noticed, the apparent conflict disappears: it is "resolved."
+
+
+122.
+
+The curator doubted that the portrait had been painted in winter. A dated entry in the sitter’s journal, describing a July afternoon spent posing in precisely the clothing shown, did much to ______ that doubt.
+
+Which word or phrase most precisely completes the passage?
+A. dispel
+B. substantiate
+C. disguise
+D. overlook
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice B is correct. The journal places the posing in July, which supports the curator's doubt that the portrait was painted in winter. So the entry did much to "substantiate" (confirm) the doubt. "Dispel" would mean the evidence removed the doubt, the opposite of what it does.
+
+
+123.
+
+A crease across a paper model can be helpful when it marks an intended fold. An extra crease, however, may ______ the model by making a panel buckle when it should remain flat.
+
+Which word or phrase most precisely completes the passage?
+A. precede
+B. compromise
+C. duplicate
+D. reinforce
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. An extra crease makes a panel buckle when it should stay flat, so it weakens or damages the model: "compromise."
+
+
+124.
+
+A field guide may make the boundary between two dialects look abrupt. Recordings made in villages along the supposed boundary tell a more ______ story: one pronunciation changes gradually from west to east, while another shifts sharply two valleys farther on.
+
+Which word or phrase most precisely completes the passage?
+A. chronological
+B. uniform
+C. conclusive
+D. nuanced
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice D is correct. The recordings show one pronunciation changing gradually and another shifting sharply, a more complicated picture than an "abrupt" boundary: "nuanced."
+
+
+125.
+
+A printmaker wanted every impression in a series to have a different pattern of fine cracks. The brittleness of the coating, ordinarily a defect, therefore ______ her purpose.
+
+Which word or phrase most precisely completes the passage?
+A. served
+B. obscured
+C. preceded
+D. complicated
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice A is correct. The printmaker wanted different crack patterns, so the brittle coating helped her goal: it "served" her purpose.
+
+
+126.
+
+In a preliminary model of a commuter network, each station was represented by a dot, and all dots initially had the same size. The analyst then ______ each dot according to the station’s average passenger count, making busy interchanges stand out on the map.
+
+Which word or phrase most precisely completes the passage?
+A. dispersed
+B. scaled
+C. reconciled
+D. inferred
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. The analyst changed the size of each dot according to passenger counts: "scaled."
+
+
+127.
+
+An indexer had listed a diary entry about a winter flood under “weather.” For a reader tracing the history of a particular bridge, however, that heading was too ______. The indexer added entries for the river, the street, and the bridge itself.
+
+Which word or phrase most precisely completes the passage?
+A. contemporary
+B. general
+C. speculative
+D. technical
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice B is correct. "Weather" was too broad a heading for someone tracing a specific bridge, so the indexer added more specific entries: the heading was too "general."
+
+
+128.
+
+When restorers examined a mosaic floor, they found one blue tile whose dimensions and surface finish differed from those of its neighbors. Before replacing it, they wanted to ______ its origin: had the original artist set it there, or had someone repaired the floor decades later?
+
+Which word or phrase most precisely completes the passage?
+A. publicize
+B. conceal
+C. ascertain
+D. imitate
+Answer: C
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice C is correct. The restorers wanted to find out for certain who set the tile: "ascertain."
+
+
+129.
+
+“The carpenter drew a fine line around the panel. My aunt pronounced the result fine and insisted that no one touch the cabinet before her guests arrived.”
+
+What do the first and second uses of “fine” mean, respectively?
+A. Exact and difficult to detect
+B. Final and acceptable as payment
+C. Excellent and delicate
+D. Thin and excellent
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice D is correct. A "fine line" drawn around a panel is a thin line; the aunt pronouncing the result "fine" means she judged it excellent (and wanted no one to touch it).
+
+
+130.
+
+Because the same stretch of stream had been surveyed each spring for thirty years, the records provided an unusually ______ account of change. A single summer’s survey, however detailed, could not have shown whether the pools were gradually shifting downstream.
+
+Which word or phrase most precisely completes the passage?
+A. provisional
+B. uniform
+C. indirect
+D. sustained
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice D is correct. Thirty years of yearly surveys gave a long, continuous record, unlike a single summer's survey: "sustained."
+
+
+131.
+
+The Chao Phraya River delta system is located in Thailand, where the river drains into the Gulf of Thailand, and is shaped by ______ factors: for example, the geography of the coastline influences sedimentary deposition, which over time alters coastal geography.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. unyielding
+B. comprehensive
+C. interdependent
+D. tenuous
+Answer: C
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice C is correct. The example shows the coastline affecting deposition, which in turn changes the coastline, factors that depend on each other: "interdependent."
+
+
+132.
+
+Quantitative analysis of vast historical data sets and other tools of abstraction allow historians to examine broad phenomena, but such methods ______ the particularity of individual actors. By focusing on singular individuals and incidents in exhaustive detail, Emmanuel Le Roy Ladurie’s <i>Montaillou</i> and other microhistories aim to show how broader phenomena were experienced at a human level.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. preempt
+B. accentuate
+C. misconstrue
+D. efface
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice D is correct. Broad quantitative methods lose sight of individual actors, which microhistories try to restore: such methods "efface" (erase) their particularity.
+
+
+133.
+
+The following text is adapted from Virginia Woolf’s 1919 novel <i>Night and Day</i>.
+
+In times gone by, Mrs. Hilbery had known all the poets, all the novelists. These being now either dead or secluded in their infirm glory, she made her house a meeting-place for her own relations, to whom she would lament the passing of the great days of the nineteenth century, when every department of letters and art was represented in England by two or three illustrious names.
+
+As used in the text, what does the word “lament” most nearly mean?
+A. Enumerate
+B. Regret
+C. Predict
+D. Dispute
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice B is correct. Mrs. Hilbery mourns that the great days are gone, so "lament" means regret.
+
+
+134.
+
+Although fewer companies trade their stocks on the Ghana Stock Exchange in Accra, Ghana, than on the stock exchanges in London, Mumbai, or Tokyo, the Ghana Stock Exchange has the advantage of focusing on local companies and thus reflecting economic circumstances that are ______ Ghana. This sensitivity to unique, rapidly evolving local conditions benefits the companies and investors alike.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. unchanging in
+B. prohibitive in
+C. irrelevant to
+D. distinctive to
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice D is correct. The exchange reflects "unique, rapidly evolving local conditions," so the circumstances are "distinctive to" Ghana.
+
+
+135.
+
+The following text is from Charles Chesnutt’s 1905 novel <i>The Colonel’s Dream</i>. Mr. French and Mr. Kirby work together.
+
+Mr. French, the senior partner, who sat opposite Kirby, was an older man—a safe guess would have placed him somewhere in the debatable ground between forty and fifty; of a good height, as could be seen even from the seated figure, the upper part of which was held erect with the unconscious ease which one associates with military training.
+
+As used in the text, what does the word “placed” most nearly mean?
+A. Arranged
+B. Contracted
+C. Estimated
+D. Adapted
+Answer: C
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice C is correct. "A safe guess would have placed him ... between forty and fifty" means a guess would have estimated his age.
+
+
+136.
+
+The following text is adapted from the 1895 poem “Ojistoh” by Emily Pauline Johnson, a Kanienkahagen (Mohawk) writer also known as Tekahionwake.
+
+I am Ojistoh, I am she, the wife
+Of him whose name breathes bravery and life
+And courage to the tribe who calls him chief.
+I am Ojistoh, his white star, and he
+Is land, and lake, and sky—and soul to me.
+
+As used in the text, what does the word “breathes” most nearly mean?
+A. Imparts
+B. Renounces
+C. Assents
+D. Absorbs
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice A is correct. The chief's name gives (conveys) bravery, life, and courage to the tribe: "breathes" means imparts.
+
+
+137.
+
+Acclaimed film editor Thelma Schoonmaker has won multiple Academy Awards and received the British Film Institute Fellowship in 1997. When asked about what are called continuity errors in her films—for example, when the state of a glass on a table is inconsistent throughout a scene, as happens in 1982’s <i>The King of Comedy</i>—she contends that people dwelling on these errors are likely ______ how noticeable such details are to most viewers.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. oversimplifying
+B. disregarding
+C. misattributing
+D. overestimating
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice D is correct. Schoonmaker suggests that people focused on continuity errors think such details are more noticeable to most viewers than they really are: "overestimating."
+
+
+138.
+
+Writer Lydia Davis observed that while traditional literary forms, such as the poem, are easily ______ even as they evolve, there are interesting nontraditional works that use elements of multiple forms (e.g., fiction and essays) instead of adhering to a single established form. The late-period pieces of James Tate can arguably be described this way, since they straddle the line between prose and poetry.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. transmuted
+B. discarded
+C. emulated
+D. categorized
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice D is correct. Davis contrasts traditional forms with works that mix several forms instead of fitting a single one, so traditional forms are easily "categorized" (classified) even as they change.
+
+
+139.
+
+The following text is from Clarissa Scott Delany’s 1925 poem “Solace.”
+
+My window opens out into the trees
+And in that small space
+Of branches and of sky
+I see the seasons pass
+Behold the tender green
+Give way to darker heavier leaves.
+
+As used in the text, what does the word “space” most nearly mean?
+A. Area
+B. Painting
+C. Rocket
+D. Journey
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice A is correct. The "small space / Of branches and of sky" is the area seen through the window: "Area."
+
+
+140.
+
+The following text is adapted from Jhumpa Lahiri’s 2003 novel <i>The Namesake</i>. Ashima and her husband, Ashoke, are traveling from the United States to India.
+
+Ashoke puts his hand over hers as the plane begins to gather speed. And then Boston tilts away and they ascend effortlessly over a blackened Atlantic.
+
+As used in the text, what does the word “gather” most nearly mean?
+A. Favor
+B. Demand
+C. Doubt
+D. Gain
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice D is correct. The plane "gather[s] speed" as it takes off, so it gains speed.
+
+
+141.
+
+The following text is adapted from Kenneth Grahame’s 1908 novel <i>The Wind in the Willows</i>. The Mole is dazed after briefly meeting a stranger while traveling with a friend.
+
+[The] Mole stood still a moment, held in thought. As one wakened suddenly from a beautiful dream, who struggles to recall it, and can re-capture nothing but a dim sense of the beauty of it, the beauty! Till that, too, fades away in its turn.
+
+As used in the text, what does the word “suddenly” most nearly mean?
+A. Voluntarily
+B. Frequently
+C. Serenely
+D. Abruptly
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice D is correct. "Wakened suddenly from a beautiful dream" means awakened abruptly.
+
+
+142.
+
+Wooden furniture pieces will naturally expand and contract with seasonal humidity changes. Furniture makers ______ these shifts by using specific joinery techniques that allow for slight dimensional changes without causing the wood to crack, warp, or pull apart at connection points.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. accommodate
+B. preclude
+C. accelerate
+D. dismiss
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice A is correct. The joinery allows the wood to expand and contract without damage, so furniture makers "accommodate" (allow for) these shifts.
+
+
+143.
+
+Rather than treating fields ______, modern precision agriculture leverages data-driven insights to apply water, fertilizer, and pesticides at variable rates across fields. Information from advanced technologies like GPS-guided tractors, soil sensors, and drone imagery enables farmers to optimize resource application.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. reactively
+B. uniformly
+C. sequentially
+D. individually
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. Precision agriculture applies inputs "at variable rates across fields," in contrast to treating fields "uniformly" (all the same way).
+
+
+144.
+
+When constructing commercial buildings in areas that reach very high temperatures, it may seem reasonable to install the largest, strongest air-conditioning system available, but a system that is ______ its building size can end up delivering inefficient cooling at a needlessly high cost.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. overpowered for
+B. overwhelmed by
+C. overfamiliar with
+D. overexposed to
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice A is correct. A system that is too strong for the building's size is "overpowered for" it, which wastes money and cools inefficiently.
+
+
+145.
+
+Although the literary works of Anwei Skinsnes Law and Lee Tonouchi have universal appeal, they are also ______ the Hawaiian literary tradition in which both authors work and that stretches back to the traditional stories of the Kanaka Maoli, the Native Hawaiian people.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. subverted by
+B. incongruous with
+C. presaged by
+D. inextricable from
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice D is correct. The works have universal appeal but are also closely bound up with the Hawaiian literary tradition: "inextricable from."
+
+
+146.
+
+The following text is from William Carlos Williams’s 1925 creative nonfiction book <i>In the American Grain</i>. Williams is discussing how works by nineteenth-century US poet and fiction writer Edgar Allan Poe were received by American readers.
+
+Poe must suffer by his originality. Invent that which is new, even if it be made of <u>pine from your own yard,</u> and there’s none to know what you have done. It is because there’s no name. This is the cause of Poe’s lack of recognition. He was American. He was the astounding, inconceivable growth of his locality.
+
+As used in the text, what does the underlined figurative phrase most nearly mean?
+A. Elements of the culture in which you live
+B. Ideas you have never previously expressed
+C. Personal experiences that are challenging for others to grasp
+D. Inspiration you received from your personal reading
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice A is correct. Williams says Poe's originality grew out of his locality ("He was American ... growth of his locality"). "Pine from your own yard" stands for materials of one's own local culture.
+
+
+147.
+
+<i>A Burial at Ornans</i>, painted in the realist style by Gustave Courbet, depicts an ordinary provincial funeral in stark detail and emphasizes accuracy in its portrayal of the experiences of ordinary working people. This style largely ______ the conventions of the romantic style evident in many paintings by Gabriel François Doyen, which instead accentuated their subjects’ positive traits by, for example, placing them in staged settings with expensive looking decorations and presenting them with smooth, unblemished skin.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. extended
+B. rejected
+C. imitated
+D. epitomized
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. Courbet's realist style showed ordinary people accurately, while the romantic style idealized its subjects. So realism largely "rejected" those romantic conventions.
+
+
+148.
+
+Given the impossibility of fixing all security flaws simultaneously due to limited resources, computer security specialists must ______ vulnerabilities, giving immediate attention to the most dangerous weaknesses and turning to less critical issues later.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. recollect
+B. prioritize
+C. thwart
+D. overhaul
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice B is correct. The specialists deal with the most dangerous weaknesses first, so they "prioritize" vulnerabilities.
+
+
+149.
+
+Whatever the general attitude toward Andrew L. Stone’s 1943 film <i>Stormy Weather</i> and William Greaves’s 1968 film <i>Symbiopsychotaxiplasm, Take One</i> when they were initially released, both films now tend to be regarded quite ______. In 2018, for example, critics for the <i>New York Times</i> praised the former as “[an] anthology of great performances” and the latter as “a vital artifact of its time.”
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. strangely
+B. neutrally
+C. skeptically
+D. favorably
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice D is correct. The 2018 critics praised both films, so the films are now regarded "favorably."
+
+
+150.
+
+Any effort to raise the toll that drivers must pay to use the Throgs Neck Bridge, which spans the East River in New York State, should explain why a higher toll is necessary; no amount of justification, however, is likely to ______ some drivers who believe the current toll is too high.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. satisfy
+B. reward
+C. inform
+D. confuse
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice A is correct. Some drivers think the toll is already too high, so no justification is likely to "satisfy" them.
+
+
+151.
+
+In a garden, ______ the spread of unwelcome weeds such as stinging nettle can be difficult because weeds usually spread easily and quickly become unmanageable, making it hard to remove them completely.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. halting
+B. saving
+C. pretending
+D. retrieving
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice A is correct. Weeds spread easily and become unmanageable, so stopping their spread is difficult: "halting."
+
+
+152.
+
+The following text is adapted from John Matheus’s 1926 short story “Mr. Bradford Teaches Sunday School.” Mr. Bradford is driving through the countryside in Florida.
+
+The moss in the towering water oaks had become enlivened with a verdant sheen of silver and hung like festoons of carnival or like funeral decorations for the mourning of the dead. The pine green was resplendent. The bald cypresses spread themselves along the water courses while the willows wept as they always did.
+
+Mr. Bradford was conscious of this gorgeous display of nature.
+
+As used in the text, what does the word “display” most nearly mean?
+A. Spectacle
+B. Disguise
+C. Identity
+D. Pretentiousness
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice A is correct. Mr. Bradford notices the "gorgeous display of nature" described above, so "display" means spectacle.
+
+
+153.
+
+Evaluating the utility of using measurements of chlorophyll a (chl a)—a pigment present in cyanobacteria, dinoflagellates, and other phytoplankton—as ______ phytoplankton biomass, Claire H. Davies et al. concluded that although relative proportions of chl a are affected by factors such as low-light conditions, chl a remains an adequate proxy for phytoplankton biomass.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. a complement to
+B. a surrogate for
+C. a stipulation for
+D. an amalgam of
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice B is correct. Chl a is evaluated as a proxy, that is, a stand-in, for phytoplankton biomass: "a surrogate for."
+
+
+154.
+
+The influence of William Shakespeare's writings is clear in a vast range of subsequent literary works and is similarly ______ in many works in other media, from fine art (such as Richard Kindersley's sculpture <i>The Seven Ages of Man</i>) to popular music (such as the musician Elvis Costello's song "Miss Macbeth").
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. unusual
+B. subtle
+C. excessive
+D. apparent
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice D is correct. Shakespeare's influence "is clear" in literature and "similarly" evident in other media, as the examples show: "apparent."
+
+
+155.
+
+The following text is adapted from John Matheus's 1925 short story “Fog.”
+
+The fog extended its tentacles over city and river, gradually obliterating traces of familiar landscapes. At five-thirty the old Panhandle bridge, supported by massive sandstone pillars, stalwart, as when erected fifty years before to serve a generation now passed behind the portals of life, had become a spectral outline against the sky.
+
+As used in the text, what does the word “traces” most nearly mean?
+A. Copies
+B. Indications
+C. Rubble
+D. Mementos
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. The fog gradually hides "traces of familiar landscapes," meaning the signs or visible indications of them.
+
+
+156.
+
+______ though it seemed to many mathematicians, Ringel’s conjecture, posed in 1963, eventually yielded to the combined efforts of Richard Montgomery, Alexey Pokrovskiy, and Benny Sudakov, who presented a proof of it in 2020.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. Insuperable
+B. Irreproachable
+C. Ineluctable
+D. Unequivocal
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice A is correct. The conjecture "seemed" impossible to many mathematicians but was eventually proved: "Insuperable" (impossible to overcome).
+
+
+157.
+
+In their study of caterpillars in fragmented forests (formerly contiguous forests that have been broken into isolated patches by roads or other interruptions), James Mickley et al. stress that although fragmentation inevitably ______ alterations to local ecological processes, the changes will likely have a greater impact on <i>Parallelia bistriaris</i>, a specialist feeding on a limited number of plant species, than on a species like <i>Morrisonia confusa</i> that feeds on several.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. attenuates
+B. preempts
+C. subsumes
+D. engenders
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice D is correct. Fragmentation inevitably brings about changes to ecological processes: "engenders" (causes).
+
+
+158.
+
+“Which household cleaning product is most effective at removing stains?” One way to answer questions like this is to use the scientific method. This approach helps us ______ about topics like household cleaning products. First, we make a prediction. Then we collect and analyze data. Eventually, we can draw a conclusion based on the data we have gathered.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. forget
+B. laugh
+C. fight
+D. learn
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice D is correct. The scientific method helps us find answers, that is, "learn" about topics.
+
+
+159.
+
+Music researcher Matthias Mauch and team did a study of US popular music. They analyzed samples of “The First Time Ever I Saw Your Face” by Roberta Flack (1969), “Irreplaceable” by Beyoncé (2006), and thousands of other songs. The researchers ______ the way they did their study to how paleontologists do their studies. They said they asked the same kinds of questions paleontologists ask and said that looking at the history of pop music is similar to looking at a fossil record.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. compared
+B. taught
+C. sold
+D. awarded
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice A is correct. The researchers said their study was like paleontologists' studies, so they "compared" their method to paleontology.
+
+
+160.
+
+A unique habitat at the interface of surface water and groundwater within river corridors, a river's hyporheic zone (HZ) extends beyond its embankments: for a great river like the Ganges, the HZ might reach up to 400 meters from the channel. Because of its inaccessibility, scientists use ______ to measure the HZ—for example, by mapping aquatic organisms found in soil beyond a waterway’s banks.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. simulations
+B. parameters
+C. auxiliaries
+D. proxies
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice D is correct. Because the HZ is hard to reach, scientists measure it indirectly through stand-ins, such as mapping organisms beyond a river's banks: "proxies."
+
+
+161.
+
+Though research indicating that plants may preferentially absorb zinc and other essential elements (i.e., those necessary for plant growth) from soil over nonessential ones seems to suggest that zinc-contaminated soil may be especially ______ to decontamination by plants, Swantje Duthweiler and team found that plants tended to accumulate the nonessential element cadmium at higher rates than zinc; the presence of cadmium in such soils should thus be assessed before pursuing plant-based zinc decontamination.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. detrimental
+B. amenable
+C. unresponsive
+D. pertinent
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice B is correct. If plants preferentially absorb zinc, zinc-contaminated soil would seem especially suited to plant-based cleanup: "amenable" (responsive) to decontamination.
+
+
+162.
+
+Because of its salience, economists often treat the clustering of car manufacturing firms in Detroit, Michigan, as ______ industrial agglomeration generally, but Giulia Faggio et al. caution against this: while the existence of labor pools drives collocation in this specific industry, data show that in other industries—the vegetable oil manufacturing industry, for instance—firms may locate near one another for a variety of reasons.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. idiosyncratic within
+B. paradigmatic of
+C. attenuated by
+D. emphatic about
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Hard
+Explanation: Choice B is correct. Economists treat Detroit's car industry as a typical example of agglomeration in general, which Faggio et al. caution against: "paradigmatic of."
+
+
+163.
+
+Possessing an outstanding collection of public art, Chicago has everything from monumental sculptures like Pablo Picasso's <i>Chicago Picasso</i> at sites like Daley Plaza to innovative street art like Justus Roe's mural <i>Standing Wave</i> located on South State Street. The ______ public art on display in the city can thus satisfy any art lover.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. breadth of
+B. controversy over
+C. confusion about
+D. apathy toward
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice A is correct. Chicago's public art ranges from monumental sculptures to street murals, so the "breadth of" its art can satisfy any art lover.
+
+
+164.
+
+Because the data set contained many outliers, the analyst chose the median rather than the mean to obtain a ______ measure of central tendency.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. distorted
+B. robust
+C. volatile
+D. negligible
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. The median isn't distorted by outliers, so it gives a "robust" (reliable, resistant) measure of central tendency.
+
+
+165.
+
+While researching her essay, Mara discovered that two historians gave conflicting accounts of the same event. Rather than choosing one, she ______ the tension by presenting both interpretations side by side.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. suppressed
+B. obscured
+C. acknowledged
+D. ignored
+Answer: C
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice C is correct. By presenting both conflicting accounts, Mara recognized the tension rather than hiding it: she "acknowledged" it.
+
+
+166.
+
+The architect’s blueprint appeared deceptively simple, but each clean line concealed a ______ network of load-bearing supports that could be understood only through detailed study.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. intricate
+B. sparse
+C. redundant
+D. superficial
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice A is correct. The blueprint looked simple but hid a complex network that required detailed study: "intricate."
+
+
+167.
+
+Early in her career, the chemist published findings that seemed to contradict established theory. When further experiments confirmed her results, the scientific community was forced to ______ its prior assumptions.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. reinforce
+B. revisit
+C. codify
+D. dismiss
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice B is correct. Confirmed results that contradict established theory force scientists to reconsider their assumptions: "revisit."
+
+
+168.
+
+The painting’s surface is unusually ______: viewed from any angle, the light strikes the brushstrokes identically, giving the impression of a single luminous plane rather than textured depth.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. convex
+B. glossy
+C. uniform
+D. concave
+Answer: C
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice C is correct. The light strikes every part identically, giving the impression of a single flat plane, so the surface is "uniform."
+
+
+169.
+
+The two species occupy similar niches, and their populations fluctuate in ______ fashion: whenever one rises sharply, the other declines.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. independent
+B. inverse
+C. stationary
+D. parallel
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice B is correct. When one population rises, the other falls, so they fluctuate in "inverse" fashion.
+
+
+170.
+
+Several mammals, ______ the platypus, lay eggs rather than give birth to live young, a trait retained from their reptilian ancestors.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. such as
+B. so as
+C. as such
+D. thus
+Answer: A
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice A is correct. The platypus is an example of the mammals that lay eggs: "such as."
+
+
+171.
+
+The algorithm assigns a weight to each feature. If a feature is given a ______ weight, its influence on the final output is effectively eliminated.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. substantial
+B. variable
+C. negligible
+D. predominant
+Answer: C
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Easy
+Explanation: Choice C is correct. A weight that effectively eliminates a feature's influence is a tiny one: "negligible."
+
+
+172.
+
+The novel’s protagonist repeatedly returns to an abandoned train station, a setting that ______ her unresolved longing for a journey she never took.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. mocks
+B. mirrors
+C. prevents
+D. replaces
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. The abandoned station reflects her longing for a journey she never took: the setting "mirrors" her longing.
+
+
+173.
+
+Literary scholars often encourage those studying authors and their literary movements to understand how certain qualities of an author’s writings were perceived by his or her immediate audience. While most would not consider the works of Elizabeth Palmer Peabody to be especially controversial today, one should consider whether there are aspects of her work that may have been seen as ______ to some readers of her time.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. pretentious
+B. provocative
+C. irrelevant
+D. irrefutable
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. The text asks readers to consider how her work might have struck readers of her own time, even if it doesn't seem controversial now: "provocative."
+
+
+174.
+
+The Astana International Exchange in Nur-Sultan, Kazakhstan, is a dedicated exchange for investing in companies operating in Kazakhstan, ensuring those companies receive certain regulatory oversight. Knowing this can ______ potential investors’ worries about bureaucratic minutiae and thereby allow them to instead focus on identifying sound business opportunities.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. designate
+B. convey
+C. amplify
+D. assuage
+Answer: D
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice D is correct. Knowing there is regulatory oversight would ease investors' worries: "assuage."
+
+
+175.
+
+Mixing fantasy with realism, Mexican novelist Carlos Fuentes helped establish magical realism in the mid-1900s. Rudolfo Anaya introduced the style to US fiction in 1972 with <i>Bless Me, Ultima</i>, which influenced later Mexican American authors, in turn. Sandra Cisneros’s work, for example, is ______ Anaya’s use of fantastical scenarios drawn from Mexican folktales.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. precluded by
+B. indebted to
+C. concurrent with
+D. dismissive of
+Answer: B
+Domain: Craft and Structure
+Skill: Words in Context
+Difficulty: Medium
+Explanation: Choice B is correct. Anaya influenced later Mexican American authors, so Cisneros's work owes something to his use of folktales: "indebted to."
 `});

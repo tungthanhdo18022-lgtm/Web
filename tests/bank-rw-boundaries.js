@@ -5,7 +5,7 @@ title: Boundaries—Real Tests
 section: topic
 subject: rw
 category: Boundaries
-description: Question bank—Real Tests: 731 Boundaries questions from Drive RW Real Tests.
+description: Question bank—Real Tests: 785 Boundaries questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -11463,4 +11463,867 @@ Explanation: Choice A is correct. No punctuation is needed. “Eschew currency�
 
 Choice B sets “in favor of a direct trade system” off with commas as if it were nonessential, and its second comma separates “system” from its essential “that” clause. Choice C uses a semicolon, but what follows is not an independent clause. Choice D puts a comma inside the phrase “in favor of,” splitting it.
 
+
+53.
+
+On February 1, 2018, a Florida-based research team—Martha A. Scholl, Maoya Bassiouni, and Angel J. Torres-Sánchez—compiled climate data from several sites in Puerto Rico's Luquillo Mountains. At site CC1, the site with the highest elevation, the air temperature fluctuated slightly throughout the day, registering ______ and 16.8°C at 11:00 p.m.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. 15.6°C at 7:00 a.m. 18.4°C at 11:00 a.m.
+B. 15.6°C at 7:00 a.m. 18.4°C at 11:00 a.m.,
+C. 15.6°C, at 7:00 a.m. 18.4°C, at 11:00 a.m.
+D. 15.6°C at 7:00 a.m., 18.4°C at 11:00 a.m.,
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice D is correct. The blank lists items in a series (two readings plus "16.8°C at 11:00 p.m."), so each item must be followed by a comma: "15.6°C at 7:00 a.m., 18.4°C at 11:00 a.m.," No comma belongs between a temperature and its time.
+
+
+54.
+
+While the greater adjutant can be found in places like Chitwan National Park in Nepal and the Inner Gulf of Thailand, more than 80 percent of this endangered stork species is found in Assam, India. There, wildlife biologist Dr. Purnima Devi Barman is on the front lines of conservation efforts ______ through community involvement and scientific study, aim to bring adjutants back from near extinction.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. that,
+B. that;
+C. that—
+D. that:
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice A is correct. "That" begins a relative clause whose verb is "aim," and "through community involvement and scientific study" is a supplementary phrase. It must be set off with a pair of commas, so a comma follows "that."
+
+
+55.
+
+The color of sand is determined by the color of the material from which it was formed. Deposits of gray- and tan-hued quartz and feldspar give most sand its typical beige ______ of iron oxide and other organic matter help lend a unique red tint to the sands at Vermelha Beach in Brazil.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. color and, deposits
+B. color, deposits
+C. color: deposits
+D. color. Deposits
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice D is correct. Both parts are complete sentences ("Deposits ... give most sand its typical beige color" and "Deposits of iron oxide ... help lend a unique red tint"), so a period is needed between them. A comma alone creates a comma splice.
+
+
+56.
+
+The design team judged each entry not only by the originality of its ______ by how easily a first-time visitor could follow the proposed route.
+
+Which choice completes the text according to the conventions of Standard English?
+A. layout, but also,
+B. layout but, also
+C. layout; but also
+D. layout but also
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice D is correct. The construction "not only ... but also ..." takes no punctuation between its parts: "not only by the originality of its layout but also by how easily..."
+
+
+57.
+
+The front of the trial coin carried a portrait in ______ the reverse showed a tree cut into the metal.
+
+Which choice completes the text according to the conventions of Standard English?
+A. relief on
+B. relief;
+C. relief,
+D. relief
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice B is correct. Both parts are independent clauses ("The front ... carried a portrait in relief" and "the reverse showed a tree cut into the metal"), so a semicolon is needed. A comma would create a comma splice.
+
+
+58.
+
+The estuary has two channels. The eastern channel is deep even at low ______ its shallow floor, the western channel can be crossed on foot for part of the day.
+
+Which choice completes the text according to the conventions of Standard English?
+A. tide, because of
+B. tide. Because of
+C. tide. Because,
+D. tide because of
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice B is correct. "The eastern channel is deep even at low tide" is a complete sentence, and "Because of its shallow floor, the western channel can be crossed..." is another, so a period is needed after "tide." No comma follows "Because" in the second sentence.
+
+
+59.
+
+When an audience member whispers near the center of the empty dome, a listener across the room can hear the ______ travels along the curved wall.
+
+Which choice completes the text according to the conventions of Standard English?
+A. whisper; the sound that
+B. whisper the sound
+C. whisper. The sound
+D. whisper, the sound
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "When ... a listener across the room can hear the whisper" is a complete sentence, as is "The sound travels along the curved wall," so a period is needed.
+
+
+60.
+
+Three runners shared the lead for the first lap. The youngest runner, ______ took the inside lane on the second lap.
+
+Which choice completes the text according to the conventions of Standard English?
+A. Ava Chen,
+B. Ava Chen:
+C. Ava Chen;
+D. Ava Chen
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. "Ava Chen" is a nonessential appositive renaming "The youngest runner," so it is set off by a pair of commas: "The youngest runner, Ava Chen, took..."
+
+
+61.
+
+The floor of the gallery—unlike the walls, which had been painted several times since the gallery ______ still bore the original stencil pattern.
+
+Which choice completes the text according to the conventions of Standard English?
+A. opened;
+B. opened
+C. opened—
+D. opened,
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice C is correct. The phrase "unlike the walls, which had been painted ... since the gallery opened" opens with a dash, so it must close with a matching dash.
+
+
+62.
+
+The county tested three paving materials. The least expensive of the three, crushed ______ was also the quickest to spread.
+
+Which choice completes the text according to the conventions of Standard English?
+A. gravel,
+B. gravel;
+C. gravel:
+D. gravel
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. "Crushed gravel" is a nonessential appositive after "The least expensive of the three," so it needs a comma after it to match the comma before it.
+
+
+63.
+
+The observatory has preserved several records from its first winter, ______ them a logbook with a different sketch of a cloud on nearly every page.
+
+Which choice completes the text according to the conventions of Standard English?
+A. among are
+B. among,
+C. among
+D. among;
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "Among them a logbook with ..." is a phrase attached to the main clause after a comma; no punctuation belongs between "among" and "them."
+
+
+64.
+
+At the end of the footpath, a single feature—a low wall built from pale local ______ separates the flower beds from the meadow.
+
+Which choice completes the text according to the conventions of Standard English?
+A. stone—
+B. stone,
+C. stone;
+D. stone
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. The phrase "a low wall built from pale local stone" is set off by a dash before it, so it needs a matching dash after it.
+
+
+65.
+
+The mapmaker chose tracing cloth—a material valued for its resistance to tearing and its slight ______ copy the outline of the coast.
+
+Which choice completes the text according to the conventions of Standard English?
+A. transparency to
+B. transparency—to
+C. transparency, to
+D. transparency. To
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice B is correct. The description of tracing cloth begins with a dash after "cloth," so a matching dash must close it before "to copy the outline."
+
+
+66.
+
+The society published its first street index in 1910, giving residents a way to find an unfamiliar ______ that year, a visitor often had to ask a shopkeeper for directions.
+
+Which choice completes the text according to the conventions of Standard English?
+A. address before,
+B. address. Before
+C. address before
+D. address, before
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice B is correct. "The society published its first street index in 1910, giving residents a way to find an unfamiliar address" is a complete sentence; "Before that year, a visitor often had to ask..." is another, so a period is needed.
+
+
+67.
+
+The performer recorded the sounds of the empty gym at ______ those sounds with a piano line, she created the opening of her new piece.
+
+Which choice completes the text according to the conventions of Standard English?
+A. dawn blending
+B. dawn, blending
+C. dawn. Blending
+D. dawn; and blending,
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "The performer recorded the sounds of the empty gym at dawn" is a complete sentence, and "Blending those sounds with a piano line, she created..." is another, so a period is needed.
+
+
+68.
+
+The chamber ensemble needed a way to signal a change of tempo without interrupting the ______ looked up, met the pianist’s eye, and tipped her bow.
+
+Which choice completes the text according to the conventions of Standard English?
+A. phrase, the violinist
+B. phrase; the violinist who
+C. phrase. The violinist
+D. phrase the violinist
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "The chamber ensemble needed a way to signal a change of tempo without interrupting the phrase" is a complete sentence, as is "The violinist looked up, met..." A period is needed.
+
+
+69.
+
+The field crew labeled three boxes for the crossing: the first held ink, paper, and ______ the third held the team’s food.
+
+Which choice completes the text according to the conventions of Standard English?
+A. pencils; the second held spare instruments,
+B. pencils, the second held spare instruments,
+C. pencils, the second held spare instruments
+D. pencils; the second held spare instruments;
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice D is correct. Because the first item contains its own commas ("ink, paper, and pencils"), the three clauses in the list must be separated by semicolons: "...pencils; the second held spare instruments; the third held the team's food."
+
+
+70.
+
+The world’s many geothermal power plants leverage an array of ______ the Wairakei plant uses a flash steam system that transforms high-temperature geothermal fluid into steam; in Iceland, the Reykjanes plant’s dry steam system pumps superheated steam from a reservoir; and in the US, the Heber plant’s binary cycle system uses lower-temperature geothermal fluid in conjunction with a secondary fluid.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. technologies in New Zealand;
+B. technologies, in New Zealand,
+C. technologies: in New Zealand,
+D. technologies in New Zealand,
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice C is correct. "The world's many geothermal power plants leverage an array of technologies" is a complete clause introducing a list of examples, so a colon follows "technologies," and "in New Zealand" begins the first example.
+
+
+71.
+
+The Alpha Centaurid meteor shower’s brightness typically surpasses that of the Puppid-Velid meteor shower due to the interplay of three main factors—namely, the size and composition of the ______ velocity upon entering Earth’s mesosphere, with higher-velocity meteoroids releasing more energy; and atmospheric fluctuations, such as changes in air density.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. meteoroids, their
+B. meteoroids—their
+C. meteoroids. Their
+D. meteoroids; their
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice D is correct. The three factors are listed after "namely," and because the items contain commas, they are separated by semicolons: "...the size and composition of the meteoroids; their velocity ...; and atmospheric fluctuations..."
+
+
+72.
+
+<i>Straight Dosage and Sufficient Scent</i> is one of the hundreds of thousands of manuscripts that have survived from roughly the sixteenth century to the present ______ being passed down through private libraries in the city of Timbuktu, Mali. Many of these manuscripts can be found at the Attaher Mouaz Family Library.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. day; by
+B. day by
+C. day by,
+D. day. By
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice B is correct. "By being passed down through private libraries" is an essential phrase explaining how the manuscripts survived, so no punctuation separates it from "day."
+
+
+73.
+
+The <i>djeser</i>, which is written as a horizontal hieroglyph shaped like a bent arm holding a short stick, and the <i>heseb</i>, which is written as a hieroglyph that looks like an X, were ancient Egyptian units of ______ to record length and area, respectively, the <i>djeser</i> and <i>heseb</i> have since fallen out of use.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. measurement, used
+B. measurement. Used
+C. measurement used
+D. measurement and used
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice B is correct. "The djeser ... and the heseb ... were ancient Egyptian units of measurement" is a complete sentence. "Used to record length and area, respectively, the djeser and heseb have since fallen out of use" is another, so a period is needed.
+
+
+74.
+
+Native to Oahu, Hawaii, the Oahu tree snail is one of many species to have recently gone extinct in what some are calling “the sixth great mass extinction” in Earth’s history. Far from being caused by humans, though, the five prior such events—the Ordovician-Silurian (440 million years ago, or mya), the Devonian (365 mya), the Permian-Triassic (250 mya), the Triassic-Jurassic (201 mya), and the Cretaceous- Tertiary ______ all predate us.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. (65 mya)—
+B. (65 mya),
+C. (65 mya)
+D. (65 mya);
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice A is correct. The list of five events begins with a dash after "events," so it must end with a dash before "all predate us."
+
+
+75.
+
+Funnel-web spiders gather sensory information about their environment by detecting vibrations through the silk strands of their ______ their webs aren’t sticky, these arachnids depend on this information—along with speed and ambush tactics—to locate and catch nearby prey.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. webs. Because
+B. webs because
+C. webs and because
+D. webs, because
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. "Funnel-web spiders gather sensory information ... through the silk strands of their webs" is a complete sentence, and "Because their webs aren't sticky, these arachnids depend on..." is another, so a period is needed.
+
+
+76.
+
+For thousands of years, purple dye was derived from mollusks of the Muricidae ______ from the Mediterranean Sea and processed through an odorous and labor-intensive method dating back to the ancient Phoenicians, these sea snails were nearly driven to extinction by the desire for a color often associated with royalty and power.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. family, harvested
+B. family; which were harvested
+C. family, which were harvested
+D. family. Harvested
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice D is correct. "For thousands of years, purple dye was derived from mollusks of the Muricidae family" is a complete sentence. The next sentence begins with the modifier "Harvested from the Mediterranean Sea and processed..." describing "these sea snails," so a period is needed.
+
+
+77.
+
+In their 2003 study of Kenyan ruby deposits, the ______ discovered that rocks containing these gemstones have distinctive electrical resistance and radioactivity signatures.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. geologist Cédric Simonet and his colleagues
+B. geologist Cédric Simonet and his colleagues,
+C. geologist, Cédric Simonet, and his colleagues,
+D. geologist Cédric Simonet, and his colleagues
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. "Cédric Simonet" is an essential (restrictive) appositive identifying "the geologist," so no commas are used, and no comma separates the subject from the verb "discovered."
+
+
+78.
+
+Cuzco ______ the capital of the Inca Empire from 1438 to 1532 CE.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. was:
+B. was
+C. was,
+D. was;
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Easy
+Explanation: Choice B is correct. "Cuzco was the capital..." needs no punctuation between the subject-verb and its complement.
+
+
+79.
+
+According to US Census data, between 1910 and 1920, the population increased by 7 percent ______ 16 percent in North Carolina, and 11.1 percent in South Carolina.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. in Indiana,
+B. in Indiana
+C. in: Indiana,
+D. in Indiana;
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. The sentence lists three items ("7 percent in Indiana, 16 percent in North Carolina, and 11.1 percent in South Carolina"), so a comma follows "in Indiana."
+
+
+80.
+
+Epic poetry is a literary genre characterized by lengthy narratives that emphasize the heroic or divine. <i>The Odyssey</i>, an epic poem of Greek origin, dates back to the ______ the poem’s heroic narrative still captivates modern readers.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. 8th century BCE yet,
+B. 8th century BCE,
+C. 8th century BCE, yet
+D. 8th century BCE
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. Two independent clauses joined by the conjunction "yet" need a comma before "yet."
+
+
+81.
+
+In 2019, Slovak photographer Maria Svarbova’s work was seen by audiences across the ______ Switzerland to South Korea, her photos, which utilize vivid pastel colors, overexposed tones, and mirrorlike symmetry to evoke a Socialist-era aesthetic, captivated viewers and critics alike.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. world, from
+B. world from
+C. world and from
+D. world. From
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice D is correct. "In 2019, ... work was seen by audiences across the world" is a complete sentence; "From Switzerland to South Korea, her photos ... captivated viewers" is another, so a period is needed.
+
+
+82.
+
+Economic researchers studying market liberalization have documented varying outcomes across countries. The timing of this economic reform has proved crucial to its ______ countries with earlier liberalization tended to experience stronger long-term growth compared with those that delayed broadening their markets to encourage free trade.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. success; specifically,
+B. success, specifically
+C. success specifically,
+D. success, specifically,
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice A is correct. "The timing of this economic reform has proved crucial to its success" is a complete clause, followed by another clause that explains it, so a semicolon is needed; "specifically" is then followed by a comma.
+
+
+83.
+
+Miki Hayakawa’s still life painting <i>From My Window</i> (1935) suggests a harmonious relationship between the artist’s San Francisco home and its urban surroundings. The painting features a vase brimming with bright pink peonies in the ______ potted plants, arranged in a row, sitting on the windowsill just behind it; and, seeming to blend with the plants’ leaves, the colorful rooflines of buildings ascending in the background.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. foreground, several
+B. foreground. Several
+C. foreground; several
+D. foreground several
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice C is correct. The painting's features are listed in a series whose items contain commas, so they are separated by semicolons: "...in the foreground; several potted plants...; and..."
+
+
+84.
+
+If you had turned on the radio in the spring of 1966, chances are you would have heard the hit ______ “I Need Love” by Barbara Mason. The song spent six straight weeks on the Billboard Hot 100 chart that year.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. song,
+B. song:
+C. song;
+D. song
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice D is correct. "I Need Love" is an essential appositive identifying which song, so no punctuation separates it from "the hit song."
+
+
+85.
+
+Engineer Kaori Kuribayashi-Shigetomi’s method of fabricating three-dimensional (3D) cell-based microstructures is based on the paper-folding art of origami. First, cells are stretched across two-dimensional microplates connected by ______ being lifted from a constraining substrate, the plates, now subject to the contractile force of the cells, fold along their hinges to form the desired 3D shape.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. hinges upon
+B. hinges, which upon
+C. hinges. Upon
+D. hinges, upon
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "First, cells are stretched across two-dimensional microplates connected by hinges" is a complete sentence. "Upon being lifted ..., the plates ... fold along their hinges" is another, so a period is needed.
+
+
+86.
+
+In their 2019 study of butterfly diversity at Rupa Lake in Nepal, researcher Hari Adhikari and his colleagues counted eight Paris peacock ______ to the Papilionidae family, the Paris peacock (<i>Papilio paris</i>) is known to be rare.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. butterflies and belonging
+B. butterflies belonging
+C. butterflies. Belonging
+D. butterflies, belonging
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "...counted eight Paris peacock butterflies" is a complete sentence. "Belonging to the Papilionidae family, the Paris peacock ... is known to be rare" is another, so a period is needed.
+
+
+87.
+
+Though it was designated as mission ______ mission was actually the forty-sixth flight under NASA’s Space Shuttle Program.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. STS-45. The
+B. STS-45, and the
+C. STS-45, the
+D. STS-45 the
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "Though it was designated as mission STS-45" is a dependent clause, so a comma separates it from the main clause "the mission was actually the forty-sixth flight..."
+
+
+88.
+
+While conducting an interview for her book <i>Latina Authors and Their Muses</i>, editor Mayra Calvani asked Diana Rodriguez Wallach, author of the young adult novel <i>Adios to All the Drama</i>, what ______ Wallach’s response was <i>Water for Elephants</i> by Sara Gruen.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. her favorite book was.
+B. was her favorite book!
+C. was her favorite book?
+D. her favorite book was?
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice A is correct. The question is reported indirectly ("asked ... what her favorite book was"), so it uses statement word order and ends with a period, not a question mark.
+
+
+89.
+
+Hairy frogfish employ an extraordinary hunting technique known as aggressive mimicry, making them highly effective ______ with their long, waving algae-like appendages, they can remain camouflaged on the ocean floor for extended periods, luring small fish and crustaceans dangerously close before launching a lightning-fast attack from inches away.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. predators;
+B. predators
+C. predators,
+D. predators and
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. Two independent clauses ("Hairy frogfish employ ... making them highly effective predators" and "with their long ... appendages, they can remain camouflaged...") are joined by a semicolon.
+
+
+90.
+
+Located on the banks of the Passaic River was a thriving textile center that dominated US silk production in the nineteenth ______ an industrial powerhouse that processed Japanese raw silk using the soft waters of the local river and transformed it into fabrics that rivaled European imports.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. century. America’s “Silk City” of Paterson, New Jersey,
+B. century: America’s “Silk City” of Paterson, New Jersey—
+C. century—America’s “Silk City” of Paterson, New Jersey
+D. century; America’s “Silk City” of Paterson, New Jersey,
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice B is correct. The sentence's subject (the textile center) is identified after a colon: "America's 'Silk City' of Paterson, New Jersey." A dash then introduces the descriptive phrase "an industrial powerhouse that..."
+
+
+91.
+
+For her tapestry <i>Winter in the North</i>, Diné artist D.Y. Begay veered from the warm desert hues and abstracted forms that characterize many of her works to depict a cold northern landscape, saturated with grays and ______ Begay’s process involved creating composite reference photos to help capture the essence of an icy winter day.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. blues and
+B. blues
+C. blues.
+D. blues,
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "...depict a cold northern landscape, saturated with grays and blues" is a complete sentence; "Begay's process involved creating composite reference photos..." is another, so a period is needed.
+
+
+92.
+
+The caesura, which creates a pronounced pause in the middle of a line of poetry, is a feature of Beowulf and other Old English ______ to control the pace of recitation, this break functions as a metrical backbone in otherwise sparsely punctuated blocks of verse.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. verse used
+B. verse, used
+C. verse. Used
+D. verse and used
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "The caesura ... is a feature of Beowulf and other Old English verse" is a complete sentence. "Used to control the pace of recitation, this break functions as..." is another, so a period is needed.
+
+
+93.
+
+Punakha, the former capital of Bhutan, lies on the historic Trans Bhutan Trail. Since the trail’s 2022 restoration, Punakha and other formerly bustling towns have regained their vibrancy by offering trail visitors an education in Bhutanese culture and ______ undertaken by locals like tour guide Galay Tenzin.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. history; work
+B. history—work
+C. history work
+D. history work,
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice B is correct. The dash introduces "work undertaken by locals like tour guide Galay Tenzin," which explains how the towns offer this education.
+
+
+94.
+
+An estimated four billion American chestnut trees once populated the deciduous forests of eastern North America. These enormous trees were so plentiful as to be nearly ubiquitous; it was said that a squirrel could travel all the way from Massachusetts to Georgia via chestnut, never touching the ground. Regrettably, the trees’ density would prove to be their ______ in the early 1900s, the fungus <i>Cryphonectria parasitica</i> arrived on the continent, the chestnut blight that resulted spread like wildfire through the closely packed trees.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. downfall: when,
+B. downfall when
+C. downfall
+D. downfall:
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice A is correct. "Regrettably, the trees' density would prove to be their downfall" is a complete clause, and the colon introduces the explanation that follows. "In the early 1900s" is an interrupting phrase after "when," so it is set off by commas.
+
+
+95.
+
+The programming languages COBOL, developed by Grace Hopper in ______ developed by James Gosling in 1995, are all routinely translated into executable code by tools known as compilers.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. 1959; Pascal, developed by Niklaus Wirth in 1970; and Java,
+B. 1959; Pascal, developed by Niklaus Wirth in 1970, and Java,
+C. 1959, Pascal developed by Niklaus Wirth in 1970; and Java
+D. 1959, Pascal; developed by Niklaus Wirth in 1970; and Java,
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice A is correct. The list items contain commas ("COBOL, developed by ..."), so semicolons separate them: "...in 1959; Pascal, developed by Niklaus Wirth in 1970; and Java, developed by..."
+
+
+96.
+
+A bias toward studying Uganda, Tanzania, and South Africa over other African countries was one of the many shortcomings researcher Sonia Llorente-Culebras and her team ______ analyzing nearly 400 biodiversity studies from around the globe.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. discovered, while
+B. discovered. While
+C. discovered while
+D. discovered: while
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "While analyzing nearly 400 biodiversity studies" is essential to the clause ("the shortcomings ... the team discovered while analyzing"), so no punctuation is needed.
+
+
+97.
+
+The state of Montana had for many years been led exclusively by ______ that all changed on January 1, 2001, when the state's first woman governor, Judy Martz, took office.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. men, but
+B. men
+C. men but
+D. men,
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. Two independent clauses joined by "but" need a comma before "but."
+
+
+98.
+
+Sara Ruane is a biologist at Rutgers ______ conducts research on snakes.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. University. Where she
+B. University she
+C. University. She
+D. University, she
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Easy
+Explanation: Choice C is correct. "Sara Ruane is a biologist at Rutgers University" and "She conducts research on snakes" are complete sentences, so a period is needed.
+
+
+99.
+
+Over the years, dozens of architectural and archaeological sites important to Hawaiian history and culture, such as the Haena Archeological Complex and the Kaua'i Belt Road, have been added ______ the Hawai'i Register of Historic Places. After being reviewed by a board of experts that includes sociologist Alton Okinaka and architect Katie Stephens, additional sites are added to the registry each year.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. to,
+B. to
+C. to:
+D. to;
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Easy
+Explanation: Choice B is correct. "Added to the Hawai'i Register of Historic Places" needs no punctuation between the preposition and its object.
+
+
+100.
+
+Inspired by her Hopi/Navajo heritage, artist Iva Casuse Honwynum typically uses sumac—a textured and flexible ______ craft baskets that are both beautiful and innovative.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. material—to
+B. material. To
+C. material: to
+D. material; to
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. The dash before "a textured and flexible material" must be matched by a dash after it.
+
+
+101.
+
+A set of artfully constructed, botanically accurate wax sculptures of ______ created in 1917 for the New York State Museum in Albany by Henri Marchand and his son Paul, has long been praised by museum visitors.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. fungi, were
+B. fungi was
+C. fungi,
+D. fungi were
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Hard
+Explanation: Choice C is correct. The subject "A set of ... wax sculptures of fungi" is interrupted by the phrase "created in 1917 ... by Henri Marchand and his son Paul," which must be set off by a pair of commas before the verb "has long been praised."
+
+
+102.
+
+A 1909 publicity stunt was arranged to promote Billy Possum, a stuffed toy opossum competing with the teddy bear for customers. For the stunt, Broadway star Anna Held performed the song “I’ve Lost My Little Brown Bear” while walking a live opossum ______ the stage.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. across
+B. across;
+C. across:
+D. across,
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Easy
+Explanation: Choice A is correct. "Walking a live opossum across the stage" needs no punctuation between the preposition and its object.
+
+
+103.
+
+Included in Second Sight: the Paradox of Vision in Contemporary Art, a 2018 group exhibition at the Bowdoin College Museum of Art in Brunswick, Maine, was the work of artist Lorna Simpson, who is best known for her multimedia artworks that juxtapose images of African American women with text fragments. Her work challenges conventional notions of race, gender, history, and ______ she is credited with expanding the horizons of conceptual photographic art.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. memory and
+B. memory
+C. memory,
+D. memory, and
+Answer: D
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice D is correct. The list "race, gender, history, and memory" ends a clause, and "she is credited..." begins another, so a comma and "and" join the two clauses: "memory, and she..."
+
+
+104.
+
+In 2017, Claire North’s hard work paid ______ an audience of fantasy writers from around the world, North’s The Sudden Appearance of Hope received the World Fantasy Award, one of the most prestigious honors in fantasy literature, for Best Novel.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. off. Before
+B. off before
+C. off that before
+D. off, before
+Answer: A
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice A is correct. "In 2017, Claire North's hard work paid off" is a complete sentence; "Before an audience of fantasy writers ..., North's novel received the World Fantasy Award" is another, so a period is needed.
+
+
+105.
+
+Issues of <i>The Indianapolis Freeman</i>, a Black-owned newspaper based in Indianapolis, Indiana, are preserved in the Chronicling America database—a collection of millions of images scanned from US papers. This historical ______ regional newspapers from throughout the country (some dating as far back as the mid-eighteenth century), includes issues of <i>The Indianapolis Freeman</i> published between 1888 and 1926.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. collection features
+B. collection, featuring
+C. collection featured
+D. collection featured,
+Answer: B
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice B is correct. "Featuring regional newspapers ... (some dating ...)" is a nonessential phrase that must be set off by commas before the verb "includes": "This historical collection, featuring ..., includes..."
+
+
+106.
+
+A loose confederation of cities from eleven modern-day countries, the Hanseatic League was a powerful mercantile alliance that dominated northern European trade between the 13th and 17th centuries. Hanseatic League member ______ was serendipitously located on the Purfleet River in England, giving King’s Lynn’s merchants access to key maritime trade routes.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. city, King’s Lynn,
+B. city King’s Lynn,
+C. city King’s Lynn
+D. city, King’s Lynn
+Answer: C
+Domain: Standard English Conventions
+Skill: Boundaries
+Difficulty: Medium
+Explanation: Choice C is correct. "King's Lynn" is an essential appositive identifying which member city, so no commas surround it.
 `});

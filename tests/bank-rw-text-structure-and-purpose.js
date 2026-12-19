@@ -5,7 +5,7 @@ title: Text Structure and Purpose — Real Tests
 section: topic
 subject: rw
 category: Text Structure and Purpose
-description: Question bank — Real Tests: 514 Text Structure and Purpose questions from Drive RW Real Tests.
+description: Question bank — Real Tests: 545 Text Structure and Purpose questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -8231,4 +8231,511 @@ Skill: Text Structure and Purpose
 Difficulty: Easy
 Explanation: Choice D is correct. The text says Cruse’s book isolated him from almost all other civil rights thinkers because he “found ways to disagree with them all.” The underlined sentence helps explain this: he criticized even Black nationalists, though he “identified as a Black nationalist” himself. It proposes no direction for the movement (A), supports rather than disputes his reputation for disagreeing (B), and describes no controversy within the movement (C).
 
+
+16.
+
+In 2012 Göran E. Nilsson and colleagues published a study concluding that ocean acidification has a strong effect on the behavior of <i>Amphiprion percula</i>, a species of fish. <u>However, Nilsson and colleagues' study relied on a mean sample size of only about 14 fish.</u> In a 2022 review of various scientists' conclusions about the effects of ocean acidification on fish behavior, Timothy D. Clark and colleagues caution that relying on such a relatively small sample size can increase the potential for biased analysis. Such analysis, in turn, can contribute to reports of exaggerated effects.
+
+Which choice best describes the function of the underlined sentence in the text?
+A. It emphasizes a detail about where Nilsson and colleagues conducted their 2012 study.
+B. It states the conclusion reached by Nilsson and colleagues in their 2012 study.
+C. It lists several traits of <i>Amphiprion percula</i> discovered by Nilsson and colleagues while conducting their 2012 study.
+D. It presents a criticism of the results reported by Nilsson and colleagues in their 2012 study.
+Answer: D
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice D is correct. The underlined sentence points out a weakness (a small sample size) in Nilsson's study, and the rest of the text explains why small samples can produce biased, exaggerated results. So it presents a criticism of the study's results.
+
+
+17.
+
+Known for the albums <i>In a Silent Way</i> and <i>Milestones</i>, jazz trumpeter Miles Davis collaborated several times with pianist Gil Evans. Their 1958 adaptation of George Gershwin's opera <i>Porgy and Bess</i> bears little resemblance to the 1935 original. <u>Davis and Evans felt no desire to please listeners expecting an exact duplication of the original.</u> They omitted parts, such as the aria "I Got Plenty of Nuthin'," and sometimes made only brief gestures toward Gershwin's melodies. But Davis and Evans's willingness to recompose Gershwin's work led to one of the most enduring albums in Davis's catalog.
+
+Which choice best describes the function of the underlined sentence in the text as a whole?
+A. It establishes a relationship between two musicians.
+B. It explains how one musician's work influenced another's.
+C. It describes an attitude that influenced the artistic decisions of two musicians.
+D. It shows why two musicians benefited from ignoring certain conventions.
+Answer: C
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice C is correct. The underlined sentence explains Davis and Evans's attitude (no desire to duplicate the original), and the next sentences give the decisions that followed from it (omitting parts, only brief gestures toward the melodies).
+
+
+18.
+
+The following text is from Louise Erdrich's 1986 novel <i>The Beet Queen</i>. The narrator discusses her relationship with her young niece, Dot. Celestine, the narrator's sister-in-law, is Dot's mother.
+
+Dot and I had a mental connection, I was sure of it. I understood things about the baby that her mother could not accept.
+
+<u>For instance, she was never meant to be a baby.</u>
+
+Dot was as impatient with babyhood as I. She tried at once to grow out of it. Celestine never saw that, because she, and only she, took pleasure in Dot's helpless softness. Only Celestine was saddened by her daughter's fierce progress. Day by day, Dot grew stronger.
+
+Which choice best describes the function of the underlined sentence in the text as a whole?
+A. It describes a tendency that the narrator criticizes in the next paragraph.
+B. It provides an example to illustrate a point that the narrator makes in the previous paragraph.
+C. It speculates about how the narrator's personality will evolve with time.
+D. It sketches an event that occurred when the narrator was young.
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice B is correct. The first paragraph claims the narrator understood things about Dot that her mother didn't; the underlined sentence gives an example of one such thing (Dot "was never meant to be a baby").
+
+
+19.
+
+A cubic meter of loose snow can contain a great deal of air. On one visit to an upland meadow, a surveyor melted a measured column of snow and obtained water only a tenth as deep as the column. <u>A thirty-centimeter layer on that meadow would thus have contributed roughly the same depth of water as a three-centimeter rainstorm.</u>
+
+Why does the author include the underlined comparison?
+A. To establish that every thirty-centimeter snowfall contains the same amount of water.
+B. To express the surveyor’s measurement in terms of a more familiar weather event.
+C. To challenge the surveyor’s method of selecting the meadow.
+D. To explain why rain accumulated on top of the snow instead of soaking into it.
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice B is correct. The comparison converts the measurement (30 cm of snow giving one-tenth as much water) into a familiar event, a 3-centimeter rainstorm. It isn't a general rule (A) and doesn't challenge the method (C).
+
+
+20.
+
+The South Room of a neighborhood library lends sheet music to anyone with a card. Its collection grew from a pianist’s donation of forty scores. Across town, the newer East Room lends sewing patterns, beginning with an equally modest gift from a tailor. Each collection now fills a wall, although volunteers still file the materials by hand.
+
+How is the passage organized?
+A. It describes the decline of one collection and credits another institution with rescuing it.
+B. It proposes two systems for filing materials and evaluates the labor each requires.
+C. It recounts how two lending collections began and closes with an observation that applies to both.
+D. It traces a single donation through two libraries and explains why the libraries disagreed about it.
+Answer: C
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice C is correct. The passage describes how each collection began (a pianist's scores, a tailor's patterns) and ends with an observation true of both (each fills a wall and is still filed by hand).
+
+
+21.
+
+In a print shop, a sheet can tell the story of an error more clearly than the finished book can. <u>On one proof, the word “harbor” appears twice, and a penciled loop instructs the printer to remove its second appearance.</u> By the time the book reaches a reader, both the error and the instruction have disappeared.
+
+What role does the underlined sentence play?
+A. It questions whether the word in the proof was ever duplicated.
+B. It gives a concrete instance of the evidence preserved by an intermediate sheet.
+C. It proposes a new method of preventing errors in published books.
+D. It explains why readers usually prefer a proof to a finished book.
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice B is correct. The first sentence says a proof sheet can preserve the story of an error; the underlined sentence gives a specific example (the doubled "harbor" and the penciled loop).
+
+
+22.
+
+A team estimating the age of a boardwalk counted annual rings on the exposed ends of its planks. Most counts clustered near sixty. <u>A plank cut from the center of an old tree, however, can contain sixty rings on the day the plank is laid.</u> The team therefore searched for dated receipts from local sawmills.
+
+What does the underlined sentence contribute to the passage?
+A. It identifies the particular year the sawmills supplied the boardwalk’s planks.
+B. It presents evidence that most of the planks were cut from the same tree.
+C. It explains why the team initially preferred invoices to physical evidence.
+D. It identifies a reason the ring counts alone cannot establish the date of construction.
+Answer: D
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice D is correct. Counting about sixty rings seems to date the boardwalk, but the underlined sentence notes that a plank can already have sixty rings when it is laid. That's why ring counts alone can't date the construction, so the team looked for receipts.
+
+
+23.
+
+A row of identical clay tiles stands outside the geology building. Each spring, a class weighs the tiles and photographs their surfaces. At first the differences from one year to the next were too slight to see. The first class graduated long ago, but its measurements now allow current students to distinguish a slow loss of material from the much larger variations caused by rain on weighing day.
+
+What is the main purpose of the passage?
+A. To determine which year’s rainfall caused the greatest loss of material.
+B. To argue that photographs of tiles are always more reliable than measurements of mass.
+C. To explain why the first class abandoned its attempt to measure changes in the tiles.
+D. To show how a continuing class project made gradual change measurable.
+Answer: D
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice D is correct. The passage explains how measurements started by the first class, continued every year, now let students detect a slow loss of material, that is, how the ongoing project made gradual change measurable.
+
+
+24.
+
+Traces of an old shoreline are difficult to date from their elevation alone: a former shore may sit high above the sea because the land rose after the water receded. Shells embedded in a beach ridge offer a different clue. If they were deposited while alive, their age is evidence of when the water reached the ridge. But shells moved there from an older deposit would make the ridge appear older than it is.
+
+Which description best captures the structure of the passage?
+A. It traces a method from its early failures to a revised version that removes all uncertainty.
+B. It presents two explanations for a rising sea and rejects both on the basis of the same observation.
+C. It identifies a problem with one indicator, introduces another, and specifies a condition that limits the second indicator’s usefulness.
+D. It describes how a beach ridge forms and uses that account to calculate a particular ridge’s age.
+Answer: C
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice C is correct. The passage says elevation alone is unreliable (a problem with one indicator), introduces shells as another clue, and then notes that shells moved from older deposits would mislead (a condition limiting that clue).
+
+
+25.
+
+Old harbor maps show a long wall running from the quay to the fish market. Historians generally read it as a barrier that divided two neighborhoods. <u>A ledger of stall rents, however, lists doors and windows rented out along both sides of the wall.</u> A researcher suggests the structure may also have drawn shoppers from the two districts together.
+
+What function does the underlined sentence serve?
+A. It explains why early mapmakers chose to draw the fish market in an unusual place.
+B. It reports the conclusion the researcher held before seeing the ledger.
+C. It supplies evidence that invites a broader interpretation of the wall’s role.
+D. It establishes that no part of the structure ever served as a barrier.
+Answer: C
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice C is correct. Historians saw the wall as a barrier, but the ledger shows doors and windows rented on both sides, which supports the researcher's broader idea that the wall also drew shoppers together.
+
+
+26.
+
+When people talk about maps for walkers, they often count every staircase as an obstacle. <u>At Larch Square, though, a broad flight of steps doubles as the neighborhood’s most popular place to sit.</u> A map designed to show where people linger might give that staircase a prominent symbol.
+
+How does the underlined sentence advance the discussion?
+A. It establishes that most neighborhood staircases attract large groups.
+B. It explains why symbols for sitting places should be removed from walking maps.
+C. It gives an example in which the same feature serves a purpose that an obstacle label would miss.
+D. It objects to the claim that a staircase can be difficult to climb.
+Answer: C
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice C is correct. The passage says maps treat staircases as obstacles; the underlined sentence gives an example (Larch Square) where a staircase serves as a popular place to sit, a use an obstacle label would miss.
+
+
+27.
+
+A translator comparing two editions can ask software to flag every word that differs. The resulting list may be impressively long and perfectly accurate. Yet one substitution may reverse a promise while a hundred others merely modernize spellings. Conversely, the same words in a different order can change who makes the promise and escape a comparison based only on word counts. To assess an edition’s significance, the translator must still read the altered passages.
+
+What is the main purpose of the passage?
+A. To establish that changes in spelling usually matter more than changes in word order.
+B. To describe how a translator can assign a numerical value to every possible shift in meaning.
+C. To argue that manual comparison is the fastest way to count words in two editions.
+D. To explain why a precise inventory of word differences is insufficient for judging what changed in meaning.
+Answer: D
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice D is correct. The passage shows that a complete list of word differences can miss what matters (one change can reverse a promise; reordering can change meaning without a word count changing), so the translator must still read the passages.
+
+
+28.
+
+The following text is from Dara McAnulty’s 2020 memoir <i>Diary of a Young Naturalist</i>. The author is in a forest at the base of Slieve Donard, the highest peak of the Mourne Mountains in Northern Ireland, with his siblings, Lorcan and Bláthnaid.
+
+I’m standing on the foothills of Slieve Donard, mother of the Mournes, towering above the other peaks that clamour around like children at her heels, desperate to learn how she grew so tall. The Glen River is gushing and drowns out the sound of Lorcan and Bláthnaid climbing trees. I sit and watch the white water swells, tinged with earthy brown. I feel like a speck of dust among this expanse of forest shadowed by mountain.
+
+Which choice best describes how the reference to “a speck of dust” functions in the text as a whole?
+A. It reveals that the author is watching his siblings play far away from his spot.
+B. It conveys that the massiveness of the surroundings makes the author feel especially small.
+C. It indicates that the author is focused on tiny details rather than huge features of the landscape.
+D. It suggests that the size of Slieve Donard makes the foothills seem unimportant.
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice B is correct. Surrounded by a towering mountain and a vast forest, the author says he feels "like a speck of dust," conveying how small he feels.
+
+
+29.
+
+With its combination of country and pop influences, “9 to 5” is typical of Dolly Parton’s recordings in the late 1970s and first half of the 1980s. Through songs bridging these two genres, she achieved her greatest commercial successes. A decade earlier, however, Dolly had first established herself as a songwriter steeped in the traditional folk music of the Blue Ridge Mountains, where she was born and raised. The influence of the ballads of this region can be heard in the word choice and subject matter of the lyrics to “Little Bird,” one of her best songs from this period.
+
+Which choice best describes the overall structure of the text?
+A. It praises “9 to 5,” then notes how remarkably similar that song is to a song that Dolly recorded earlier in her career.
+B. It discusses a particular period in Dolly’s recording career, then considers the music in an earlier period of her career.
+C. It explores Dolly’s lifelong interest in folk music, then debates whether pop music influenced “Little Bird.”
+D. It enthusiastically recommends Dolly’s earliest recordings, then expresses disappointment with her later recordings.
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice B is correct. The text first discusses Dolly's late-1970s to mid-1980s recordings ("9 to 5" and similar songs), then turns to the folk-influenced music of a decade earlier ("Little Bird").
+
+
+30.
+
+Scientists monitor ecosystem-wide plant health by tracking gross primary productivity (GPP)—the rate of carbon dioxide absorption by plants—through carbon flux data obtained on-site from flux towers. But as flux-tower networks have limited coverage, alternate proxies for GPP obtained remotely from satellite sensors, including solar-induced chlorophyll fluorescence (SIF) emitted by plants during photosynthesis, are being investigated. The GPP-SIF relationship, which is mediated by light availability and other factors, isn’t completely understood, but studies suggest that SIF typically correlates well with flux-tower data.
+
+Which choice best states the main purpose of the text?
+A. To explain why light availability and other factors influencing the relationship between GPP and SIF may compromise the reliability of GPP data obtained from flux towers
+B. To discuss a method for indirectly measuring GPP with remote-sensor technology that may compensate for a limitation associated with a standard method
+C. To identify the systemic errors associated with flux-tower estimates of GPP that prompted scientists to investigate alternate methods for gathering carbon flux data
+D. To evaluate the potential of two types of scientific instruments typically used for tracking GPP to also reliably measure SIF
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice B is correct. The text explains that flux towers have limited coverage and presents satellite-based SIF as an indirect, remote way to estimate GPP that may make up for that limitation.
+
+
+31.
+
+With examples ranging from Dean’s Blue Hole in the Bahamas to Watling’s Blue Hole near San Salvador Island, blue holes are large underwater sinkholes: pits filled with dark blue water that contrasts with lighter blue shallower waters surrounding them. The formation of blue holes typically involves several natural processes, including the dissolution of limestone or other soluble rocks. Currently, the deepest blue hole on record is the Taam Ja’ Blue Hole in Chetumal Bay, Mexico, which is reported by Laura Carrillo and colleagues as extending at least 420 meters below sea level.
+
+Which choice best describes the overall structure of the text?
+A. It defines a kind of sinkhole, describes its typical appearance and formation, and provides information about the deepest known sinkhole.
+B. It compares a deep sinkhole to a shallower one, details the processes by which both sinkholes formed, and emphasizes the remarkable depth of the deeper sinkhole.
+C. It describes the appearance of a particular type of sinkhole, compares the formations of two sinkholes of that type, and then names the researchers who discovered the deepest known sinkhole of that type.
+D. It explains how a particular sinkhole formed, evaluates that sinkhole’s unusual
+Answer: A
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice A is correct. The text defines blue holes, describes their appearance and formation, and then gives the deepest one on record (Taam Ja').
+
+
+32.
+
+Lonne Elder III’s critically acclaimed play <i>Ceremonies in Dark Old Men</i> was produced in 1969 by the groundbreaking Negro Ensemble Company (NEC). NEC cofounder Douglas Turner Ward, who worked as an actor, director, and playwright, had met actor and producer Robert Hooks while they were performing in a 1960 touring production of Lorraine Hansberry’s play <i>A Raisin in the Sun</i>. Together, they envisioned a theater company that would nurture and showcase the work of Black theater professionals. <u>Since NEC’s founding in 1967, its workshops and performances have given Black playwrights, including Elder, a forum for their compelling stories.</u>
+
+Which choice best describes the function of the underlined sentence in the text as a whole?
+A. It explains the circumstances that led to the formation of the theater company discussed in the text.
+B. It provides additional information about a person mentioned in the text.
+C. It illustrates the widespread influence of a play discussed earlier in the text.
+D. It emphasizes the ongoing significance of the theater company discussed in the text.
+Answer: D
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice D is correct. After describing how the NEC was founded, the underlined sentence stresses the company's lasting importance as a forum for Black playwrights since 1967.
+
+
+33.
+
+Climate strongly influences glacial mass change, but there are examples of glaciers growing or shrinking in ways inconsistent with prevailing climatic factors. In a recent study of Greenland’s Midgaard Glacier, Flora Huiban and her colleagues showed that an important contributor to glacial dynamics is ice flow piracy, in which complex topography redirects a glacier’s ice flow into another glacier’s catchment basin, thereby changing each glacier’s mass and ice supply independent of climate. This process, which takes decades to unfold, is poorly represented in many models of glacial change.
+
+Which choice best states the main purpose of the text?
+A. To discuss how a shortcoming in some models of climate change led to inaccurate predictions about changes in glaciers’ mass
+B. To present research into why a specific glacier has shown less mass change than would be expected on the basis of climate factors
+C. To explain a phenomenon that can contribute to changes in glaciers’ mass that are not attributable to the influence of climate
+D. To show that in certain locations, topography likely plays as important a role in glacial mass change as climate does
+Answer: C
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice C is correct. The text explains ice flow piracy, a process that changes glaciers' mass independent of climate, and notes that models represent it poorly. Its purpose is to explain this phenomenon, not to focus on one glacier's anomaly (B) or claim equal importance with climate (D).
+
+
+34.
+
+The first mammals to exist lived in the Triassic Period (252 to 201 million years ago). This is also when the first dinosaurs existed. Like the dinosaurs, most mammals died out at the end of the Cretaceous Period (145 to 66 million years ago). This was most likely because an asteroid hit Earth. But some survived. The mammals that survived were small, <u>about the size of rats.</u> They could easily hide. They also ate many different foods. Their teeth show that they likely ate whatever they found. Researchers think these qualities helped these mammals adapt.
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+A. It indicates what most early dinosaurs sounded like.
+B. It explains how long ago the Cretaceous Period was.
+C. It describes the size of the mammals that survived after others went extinct.
+D. It asks a question about the kinds of habitats that mammals have today.
+Answer: C
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Easy
+Explanation: Choice C is correct. The underlined portion tells how big the surviving mammals were (about the size of rats).
+
+
+35.
+
+A study by Mohamed Alburaki, Maria Bouga, and colleagues suggests that overall, US honey bee populations exhibit low genetic diversity. Working with a large sample of honey bee specimens collected from most US states, the researchers determined that there are just three maternal evolutionary lineages in the populations: the North Mediterranean lineage, the West Mediterranean lineage, and the African lineage. They found that of the specimens from Virginia, 87% descended from the North Mediterranean lineage<u>—a finding in keeping with that for the lineage in many of the other states studied.</u>
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+A. It indicates that a result described earlier in the sentence reflects a widespread trend.
+B. It summarizes the central conclusions of the study that is discussed in the text.
+C. It acknowledges that the results of the study discussed in the text are not entirely consistent with the researchers’ hypothesis.
+D. It expands on the claim made earlier in the sentence by providing specific data.
+Answer: A
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice A is correct. The underlined portion notes that Virginia's 87% North Mediterranean result matches findings in many other states, indicating that it reflects a widespread trend.
+
+
+36.
+
+The Museum of Modern Art (MOMA) in New York City has an exhibition of video games that includes <i>Pac-Man</i> from 1980, which museum visitors can play on site, and <i>Dwarf Fortress</i> from 2006, which visitors can see only in a video presentation. <u>MOMA claims the video presentations are only for games that would be impractical to display in a playable form,</u> but video games are an inherently interactive medium, a feature that is grossly absent in a video-only presentation.
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+A. It provides MOMA’s rationale for a decision that the author critiques.
+B. It introduces a fact about video games that the author thinks MOMA did not appropriately consider when choosing which video games to exhibit.
+C. It details a criticism of MOMA that the author defends against in the remainder of the sentence.
+D. It presents a misconception about video games that the author believes is evident in MOMA’s choice about which video games to exhibit.
+Answer: A
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice A is correct. The underlined portion gives MOMA's reason for showing some games only as videos, and the rest of the sentence criticizes that choice (video games are inherently interactive).
+
+
+37.
+
+According to survey data, 58% of online grocery shoppers regularly experience a preferred item being out of stock. In a 2022 study, Dong Hoang and Els Breugelmans demonstrated that a consumer’s previous purchase of a product is a strong indicator that the consumer would accept that product in place of an out-of-stock product in the same category. This pattern held true for both product categories in which purchase decisions depend mainly on objective criteria like price (e.g., ketchup) and those in which decisions depend mainly on more subjective criteria like preferred spice level (e.g., pizza).
+
+Which choice best describes the overall structure of the text?
+A. It offers context about an issue affecting consumers, discusses research showing how past consumer actions prompt occurrences of that issue, and then outlines evidence produced by that research.
+B. It mentions a challenge faced by a subset of consumers, introduces a key finding from a study of consumer behavior related to that challenge, and then indicates the broad applicability of that finding.
+C. It makes a claim about the prevalence of a phenomenon associated with online retail, describes a study of repercussions of that phenomenon for consumers, and then notes the significance of the study’s results.
+D. It reports on a trend increasingly observed in online retail, recounts a conclusion made by two researchers investigating that trend, and then presents information that illustrates how the researchers reached that conclusion.
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice B is correct. The text mentions a problem for online shoppers (out-of-stock items), gives Hoang and Breugelmans's finding about substitutes, and then says the finding held for both objective and subjective product categories, showing its broad applicability.
+
+
+38.
+
+Microwave heating, a thermal technology used to preserve food on an industrial scale, is generally considered to be an improvement over more conventional thermal preservation methods. Scientists in Latin America have contributed to a better understanding of this technology, with researchers from Brazil demonstrating its effectiveness in preserving mango peels. As research continues, scientists hope to make advancements in hybrid systems combining multiple food preservation technologies, which would be advantageous over using microwave heating alone, given that <u>it often heats food unevenly.</u>
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+A. It identifies a flaw of microwave heating technologies.
+B. It explains why conventional thermal processing methods are popular in commercial applications.
+C. It suggests an advantage that microwave heating has over conventional thermal processing methods.
+D. It introduces microwave heating as a food processing technology.
+Answer: A
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice A is correct. The underlined portion says microwave heating "often heats food unevenly," a drawback that explains why hybrid systems would be better.
+
+
+39.
+
+<i>The Thirteen-Gun Salute</i>, first published in 1989, is a novel in Patrick O’Brian’s Aubrey/Maturin series, which includes twenty books plus an unfinished fragment of a twenty-first. <u>Some critics have found fault with the abrupt endings of <i>The Thirteen-Gun Salute</i> and other books in the series, saying that they do not finish conclusively but arbitrarily stop.</u> But other critics argue that the books should not be thought of as discrete texts with traditional beginnings and endings but as a single incredibly long work, similar to other multivolume stories, such as Anthony Powell’s A Dance to the Music of Time.
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+A. It argues that the unusual structure that O’Brian uses for <i>The Thirteen-Gun Salute</i> makes it one of his least entertaining books.
+B. It describes a characteristic of the Aubrey/Maturin novels and summarizes a negative assessment of it.
+C. It presents a reason most critics think the Aubrey/Maturin series should not have the literary renown of similar works like A Dance to the Music of Time.
+D. It explains why many critics find the Aubrey/Maturin novels to be entertaining despite flaws in the novels’ structures.
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice B is correct. The underlined sentence describes the novels' abrupt endings (a characteristic) and reports some critics' negative view of them.
+
+
+40.
+
+Though John Crowley, author of <i>Four Freedoms</i>, is perhaps not as well known as the most commercially successful American writers of the past fifty years, his work has had several influential champions, including the poet James Merrill and the literary critic Harold Bloom. In his afterword to Crowley’s book <i>Little, Big</i>, <u>Bloom praises how the novel adroitly blends what playwright Friedrich Schiller termed the naive and sentimental modes</u>—while Schiller thought works could be classified as either naive (seeking to describe reality) or sentimental (seeking to develop ideas), <i>Little, Big</i> fuses both modes of writing.
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+A. It contrasts the opinions of two critics.
+B. It gives a reason why a critic appreciates a certain book.
+C. It helps clarify the distinction between two categories.
+D. It compares the work of a writer with that of a poet who admired him.
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice B is correct. The underlined portion explains why Bloom praises <i>Little, Big</i>: it skillfully blends the naive and sentimental modes.
+
+
+41.
+
+The following text is from Yung Wing’s 1909 memoir <i>My Life in China and America</i>. Yung Wing was the first person from China to graduate from a US university.
+
+<u>Little did I realize when in 1845 I wrote, while in the Morrison School, a composition on “An Imaginary Voyage to New York and up the Hudson,” that I was to see New York in reality.</u> This incident leads me to the reflection that sometimes our imagination foreshadows what lies uppermost in our minds and brings possibilities within the sphere of realities.
+
+Which choice best describes the function of the underlined sentence in the text as a whole?
+A. It describes an event in Yung’s life that exemplifies a phenomenon.
+B. It illustrates the sense of adventure that Yung developed as a child.
+C. It explains the origin of Yung’s interest in writing.
+D. It indicates Yung’s unwillingness to distinguish between reality and fantasy as a child.
+Answer: A
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice A is correct. Yung's childhood composition about a voyage to New York, which later came true, is an example of the phenomenon he describes next: imagination foreshadowing reality.
+
+
+42.
+
+The following text is adapted from Anthony Trollope’s 1855 novel <i>The Warden</i>. The narrator is describing a rectory, the residence of a clergyperson.
+
+Let us observe the well-furnished breakfast-parlour at Plumstead Episcopi, and the comfortable air of all the belongings of the rectory. Comfortable they certainly were, but neither gorgeous nor even grand; indeed, considering the money that had been spent there, the eye and taste might have been better served; there was an air of heaviness about the rooms which might have been avoided without any sacrifice of propriety; colours might have been better chosen and lights more perfectly diffused; <u>but perhaps in doing so the thorough clerical aspect of the whole might have been somewhat marred.</u>
+
+Which choice best states the function of the underlined portion in the text as a whole?
+A. It offers a potential explanation for the furnishing choices the narrator critiques.
+B. It concedes that there is a lack of attention to the impression the rectory makes on people.
+C. It underscores the narrator’s view that the furnishings are overly grand for a clergyperson.
+D. It indicates how the unrefined belongings in the rectory could be improved.
+Answer: A
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice A is correct. The narrator criticizes the heavy, poorly chosen furnishings, then suggests a possible reason for them: improving them might have spoiled the rectory's "thorough clerical aspect."
+
+
+43.
+
+Power transformers rely on oil-soaked paper to insulate their parts. Conventional insulation paper holds the oil in a tangled, three-dimensional web of tiny pockets; if voltage is high enough, the oil will experience electrical breakdown, switching from an insulator to a conductor, and the failure can spread through this web. To counter this, Meiling Wu and colleagues recently built a denser material that confines the oil to isolated, nanometer-wide channels between tightly aligned fibers. A breakdown must now cross those fibers, which remain insulative at much higher voltages than oil does.
+
+Which choice best describes the overall structure of the text?
+A. It describes the traditional design of a material and a drawback of it, introduces an alternative design for that material, and then explains why the new design mitigates the traditional design’s drawback.
+B. It introduces the customary application of a material and an impediment to that application, surveys several approaches to eliminating that impediment, and then recommends one of those approaches.
+C. It presents the conventional design of a material and an advantage of that design, introduces a potential improvement to that design, and then explains why the potential improvement is superior.
+D. It explains the standard approach to constructing a material and notes a weakness of that approach, introduces a new method of constructing that material, and then weighs the trade- offs of the new method.
+Answer: A
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice A is correct. The text describes conventional insulation paper and its drawback (breakdown spreading through a web of oil pockets), introduces a denser material with isolated channels, and explains why it resists the spread of breakdown.
+
+
+44.
+
+The synthesis of novel superheavy elements, such as livermorium (Lv), has led theorists to consider the feasibility of synthesizing all possible chemical compounds. In 2022, Guillermo Restrepo calculated the historical rates at which newly discovered compounds have entered the scientific literature, expanding the “chemical space.” <u>Using a conservative estimate of the number of viable compounds and assuming a doubling of the historical pace of discovery,</u> Restrepo found that under these hypothetical conditions, all potential compounds could be synthesized and documented by 2050.
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+A. It emphasizes the point implicitly made earlier in the text that human inefficiency is the primary constraint on the expansion of the chemical space.
+B. It introduces information that helps explain why the synthesis of superheavy elements has rapidly expanded the chemical space.
+C. It makes a comparison between the past and current rates at which new chemical compounds have entered the scientific literature.
+D. It provides details about the qualification later in the sentence regarding the prospect of cataloging the full range of possible chemical compounds.
+Answer: D
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice D is correct. The underlined portion spells out the assumptions behind "under these hypothetical conditions," the qualification attached to Restrepo's 2050 estimate.
+
+
+45.
+
+Beaver dams along stream corridors create wetland areas that store carbon in their sediments, though the quantity can vary widely across regions. In one study, Bettina Schaefli and colleagues found that sediment in a beaver wetland in Europe stored about a tenth as much carbon per unit area as sediment in comparable areas in North America. <u>The researchers attributed this finding partly to less carbon flowing into the European wetland and partly to their fine-grained sampling method likely capturing carbon-poor patches that coarser methods would miss.</u> Though comparatively low, the European figure still represents significant carbon storage.
+
+Which choice best describes the function of the underlined sentence in the text as a whole?
+A. It recommends that a particular sampling method be used in future studies of beaver wetland sediments.
+B. It offers possible explanations for the difference in carbon storage reported in the previous sentence.
+C. It provides support for the claim about carbon storage that is presented in the sentence that follows.
+D. It presents an issue in wetland research that the study discussed in the text was designed to address.
+Answer: B
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Medium
+Explanation: Choice B is correct. The underlined sentence gives two reasons for the European wetland's lower carbon storage reported just before: less carbon flowing in and a finer sampling method.
+
+
+46.
+
+<i>Ulva</i> is among the macroalgae that have become more abundant in recent decades. Alfonso Corzo and colleagues found that macroalgae have a negative impact on benthic (bottom-dwelling) microalgae. Alice F. Besterman and Michael L. Pace found no evidence of such an effect in their survey of wetlands in Tom’s Cove and other coastal sites in Virginia, however. <u>Noting that compared with some coastal ecosystems, the sites they studied have low nutrient content</u>, they nonetheless concluded that their results are likely applicable to other coastal ecosystems.
+
+Which choice best describes the function of the underlined portion in the text as a whole?
+A. It acknowledges a potential limitation of Besterman and Pace’s finding that the researchers concluded likely did not reduce the finding’s generalizability.
+B. It discusses a shortcoming in Besterman and Pace’s research design that may have compromised the accuracy of their measurements.
+C. It establishes an aspect of Besterman and Pace’s study that accounts for its failure to reproduce Corzo and colleagues’ finding.
+D. It illustrates the nuance Besterman and Pace’s study has contributed to scientists’ understanding of a natural phenomenon.
+Answer: A
+Domain: Craft and Structure
+Skill: Text Structure and Purpose
+Difficulty: Hard
+Explanation: Choice A is correct. The underlined portion notes that the sites had relatively low nutrient content, a possible limitation, yet the researchers still concluded their results likely apply to other coastal ecosystems.
 `});

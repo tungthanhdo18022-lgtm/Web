@@ -5,7 +5,7 @@ title: Command of Evidence — Real Tests
 section: topic
 subject: rw
 category: Command of Evidence
-description: Question bank — Real Tests: 840 Command of Evidence questions from Drive RW Real Tests.
+description: Question bank — Real Tests: 895 Command of Evidence questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -15940,4 +15940,1111 @@ Difficulty: Hard
 Explanation: Choice C is correct. With a 15-year cell life, plants with recycled cells were 18.8% cheaper per kilowatt-hour (4.05 versus 4.99 cents). When the cell life was cut by two-thirds, cells had to be replaced three times as often, and the gap grew to 31.3%. Choice C explains why: if new materials cost more than recycled ones, every extra replacement adds more cost for new-cell plants than for recycled-cell plants, so the difference between them grows.
 
 Choice A says recycling more often doesn’t change the LCOE for recycled-cell plants, but it gives no reason for new-cell costs to rise faster. Choice B explains why costs rise for recycled cells, which would narrow the gap, not widen it. Choice D blames higher operating costs, but nothing indicates these differ between the two types of plants, so they can’t explain why the gap widens.
+
+
+137.
+
+Caterpillar Diet Breadth in Forest Fragments in Connecticut
+| Species | Diet breadth |
+| --- | --- |
+| <i>Parallelia bistriaris</i> | 0.00 |
+| <i>Catocala ilia</i> | 23.55 |
+| <i>Morrisonia latex</i> | 187.88 |
+| <i>Iridopsis ephyraria</i> | 237.93 |
+| <i>Lambdina fiscellaria</i> | 328.85 |
+
+Researchers studied the effects of forest fragmentation in Connecticut on interactions between plant and butterfly species, particularly at the caterpillar stage. They hypothesized that lower diet breadth (less food variety) would make a caterpillar more vulnerable in a fragmented landscape. If the hypothesis is correct, then according to the table, ______
+
+Which choice most effectively uses data from the table to complete the statement?
+A. <i>Morrisonia latex</i> is likely less sensitive to forest fragmentation than <i>Iridopsis ephyraria</i> is.
+B. the diet breadth of a species is primarily influenced by whether that species' habitat is a forest fragment or an intact forest.
+C. <i>Parallelia bistriaris</i> is likely more sensitive to forest fragmentation than <i>Lambdina fiscellaria</i> is.
+D. it is more beneficial for a species living in certain forest fragments to have a diet breadth of 0.00 than it is to have a diet breadth of 328.85.
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice C is correct. Lower diet breadth means greater vulnerability. <i>Parallelia bistriaris</i> (0.00) has a much lower diet breadth than <i>Lambdina fiscellaria</i> (328.85), so it should be more sensitive to fragmentation. Choice A reverses the relationship, and B and D aren't shown by the table.
+
+
+138.
+
+<i>The Underdogs</i> is a 1915 novel by Mariano Azuela, originally written in Spanish. In the novel, Azuela depicts a traveling group of soldiers as having a renewed sense of agency and authority as they set off on a new stage of their journey: ______
+
+Which quotation from a translation of <i>The Underdogs</i> most effectively illustrates the claim?
+A. "The voices of officers, as they gave orders, and soldiers, marching at ease, were clearly audible."
+B. "In Zacatecas and Aguascalientes, in the little country towns and the neighboring communities, haciendas and ranches were deserted."
+C. "All day long [the soldiers] rode through the canyon, up and down the steep, round hills, dirty and bald as a man's head, hill after hill in endless succession. At last, late in the afternoon, they descried several stone church towers in the heart of a bluish ridge, and, beyond, the white road with its curling spirals of dust and its gray telegraph poles."
+D. "The men threw out their chests as if to breathe the widening horizon, the immensity of the sky, the blue from the mountains and the fresh air, redolent with the various odors of the sierra. They spurred their horses to a gallop as if in that mad race they laid claims of possession to the earth."
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice D is correct. The quotation in D shows the soldiers throwing out their chests, breathing in the horizon, and galloping as if to "lay claims of possession to the earth," which shows a renewed sense of agency and authority. The other quotations just describe sounds, deserted places, or scenery.
+
+
+139.
+
+Veronica L. Bura, Akito Y. Kawahara, and Jayne E. Yack investigated the evolution and function of sound production in silk moth and hawk moth caterpillars. They found that during harmless simulated attacks on isolated caterpillars, 33% of the tested species produced sound, which ranged from clicks in <i>Manduca pellenea</i> to chirps in <i>Schausiella santarosensis</i>. Although some insects use sound to communicate with members of the same species, the researchers claim that the caterpillar sounds recorded in their study are directed primarily at predators.
+
+Which finding, if true, would most directly support Bura and colleagues' claim?
+A. Caterpillar clicks were emitted in a frequency detectable by birds that prey on caterpillars, but caterpillar chirps were not.
+B. Each caterpillar species tended to produce one sound during simulated attacks, although individuals occasionally made a variety of other sounds during simulated attacks as well.
+C. In most cases, the sound that a caterpillar species produced during simulated attacks was not produced by other caterpillar species during simulated attacks.
+D. None of the species that emitted sounds did so before the simulated attacks, and nearly all stopped emitting sounds within ten seconds after the attacks.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice D is correct. If sounds were aimed at predators, they would occur in response to attacks. Finding that no species made sounds before the simulated attacks and that nearly all stopped soon after directly links the sounds to the attacks. The other findings don't connect the sounds to predators specifically.
+
+
+140.
+
+One reading series invited three writers who lived in Harbor County: a playwright, a poet, and a novelist. An earlier series in the same hall could have included the playwright but would have excluded the other two, even if they had lived in the county at the time.
+
+Which finding about the earlier series would best support that claim?
+A. It accepted writers from any county and advertised in the county newspaper.
+B. It accepted only authors of plays, and neither the poet nor the novelist had written one.
+C. It was held in a smaller room of the same hall and had fewer seats.
+D. Its best-attended event was a reading by a playwright who lived outside the county.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. The claim is that the earlier series could have included the playwright but not the poet or novelist, even if they lived in the county. A rule accepting only authors of plays (which the poet and novelist hadn't written) explains exactly that.
+
+
+141.
+
+In an original poem about closing a tailor’s shop, the speaker gradually lets the familiar sounds of work stand in for the presence of a person who is gone.
+
+Which pair of lines would most directly illustrate that description?
+A. “We need a longer counter by the door / before the autumn orders start to come.”
+B. “At half past six the last bus turned the block; / I took my coat and waited for the next.”
+C. “The west wall held the bolts of winter wool; / the east was silk, arranged from dark to pale.”
+D. “Your chair is bare. Across the room the shears / still finish off your sentences in clicks.”
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice D is correct. In D, the chair is "bare" (the person is gone), while the shears "finish off your sentences in clicks," so the sounds of work stand in for the missing person. The other lines don't involve sound replacing a person.
+
+
+142.
+
+Document Scanner Performance
+| Scanner | Speed (pages/min) | Typical error (mm) |
+| --- | --- | --- |
+| Alder | 20 | 0.7 |
+| Cedar | 16 | 0.4 |
+| Fir | 18 | 0.6 |
+| Pine | 12 | 0.2 |
+
+A technician has selected the scanner with the smallest typical error among those that process at least 15 pages per minute.
+
+Which choice uses the table to identify the scanner and justify the choice?
+A. Cedar qualifies at 16 pages per minute and has a smaller error than either of the faster qualifying scanners.
+B. Alder qualifies because greater speed always coincides with smaller error in the table.
+C. Fir qualifies at 18 pages per minute and has a smaller error than Cedar.
+D. Pine qualifies because it has the smallest error in the table, regardless of speed.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice A is correct. Scanners processing at least 15 pages per minute are Alder (20), Fir (18), and Cedar (16). Of these, Cedar has the smallest error (0.4 mm), smaller than Alder's (0.7) and Fir's (0.6). Pine is too slow.
+
+
+143.
+
+Mean Mass Gain after Soaking
+| Soak time (min) | Red clay | Gray clay |
+| --- | --- | --- |
+| 10 | 7% | 5% |
+| 20 | 12% | 9% |
+| 30 | 11% | 13% |
+
+A student proposed that longer soak times always produced a greater mean increase in the mass of the clay samples. The student compared only samples of the same clay.
+
+Which pair of observations provides a counterexample?
+A. Gray clay gained 5% after 10 minutes and 9% after 20 minutes.
+B. Red clay gained 12% after 20 minutes but only 11% after 30 minutes.
+C. Red clay and gray clay gained different percentages after 10 minutes.
+D. The greatest gain recorded for gray clay occurred after 30 minutes.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. A counterexample needs a longer soak of the same clay with a smaller gain: red clay gained 12% at 20 minutes but only 11% at 30 minutes.
+
+
+144.
+
+In an original story, two siblings inherit a boat. A reader argues that Lin, who calls it a nuisance, is already imagining a future in which she keeps it.
+
+Which line from the story would best support that reading?
+A. “Lin handed over the rusted key and let Joel open the shed.”
+B. “While telling Joel what a burden the boat would be, Lin measured the transom for the name she had picked.”
+C. “The hull had been blue once, although Joel could find no two boards that were now the same shade.”
+D. “Lin asked the harbor master for a list of dealers who bought boats in any condition.”
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. In B, Lin calls the boat a burden while measuring the transom for a name she has picked, which shows she is already imagining keeping it.
+
+
+145.
+
+![Graph|520](tests/images/bank-rw-command-of-evidence/dec26-r74.svg)
+
+A technician tested two protective sleeves for a sensor at three cabinet temperatures. The maker of sleeve P claimed that its sleeve kept the reading closer to a reference value than sleeve Q did at every temperature. Lower error means a closer reading.
+
+Which statement best evaluates the claim using the chart?
+A. The claim held only at 30°C, when P’s error was greater than Q’s.
+B. P had lower error at 10°C and 20°C, but Q had lower error at 30°C.
+C. The two sleeves had identical errors at 10°C and again at 30°C.
+D. P had lower error at all three temperatures because its error decreased between 10°C and 20°C.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. From the chart, P's error was lower at 10°C (2.2 vs. 3) and 20°C (1.2 vs. 2.1), but Q's was lower at 30°C (1.6 vs. 2.8). So the claim "at every temperature" fails at 30°C.
+
+
+146.
+
+A critic claims that the choreographer of <i>Landing</i> did more than place hand gestures from signed conversations beside ordinary stage movement. The choreography, the critic argues, transferred a feature of those gestures into the organization of the dancers’ larger movements.
+
+Which comment from a reviewer most directly supports the critic’s claim?
+A. “The way a signer marks two positions in space and returns to them becomes the pattern of the dancers’ journeys across the floor.”
+B. “The hand movements were clearest when a dancer stood still under the center light.”
+C. “A conversation in the foyer introduced many visitors to the performers before the work began.”
+D. “Some of the gestures in the first scene reappeared without alteration in the program photographs.”
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice A is correct. The critic says a feature of the signed gestures was transferred into the dancers' larger movements. Choice A describes exactly that: the signer's pattern of marking positions in space becomes the pattern of the dancers' paths across the floor.
+
+
+147.
+
+Microphone Specifications
+| Model | Mass (g) | Cable length (m) |
+| --- | --- | --- |
+| Iris | 168 | 5 |
+| Lark | 180 | 6 |
+| Nova | 193 | 8 |
+| Piper | 152 | 3 |
+
+A technician needs the microphone that weighs less than 180 grams and has the longest cable among the microphones meeting that weight limit.
+
+Which selection satisfies both requirements?
+A. Lark, which has a 6-meter cable and weighs 180 grams.
+B. Piper, which weighs 152 grams and has a 3-meter cable.
+C. Nova, which has the longest cable listed, at 8 meters.
+D. Iris, which weighs 168 grams and has a 5-meter cable.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Easy
+Explanation: Choice D is correct. Microphones under 180 grams are Iris (168 g) and Piper (152 g). Iris has the longer cable (5 m vs. 3 m). Lark weighs exactly 180 g, and Nova is too heavy.
+
+
+148.
+
+Researchers suspect that a beetle turns toward a patch of wet soil because of the odor above it. In an initial trial the wet patch was also darker than the dry surroundings, so either smell or sight could explain the beetle’s approach.
+
+Which follow-up result would most directly support the odor explanation?
+A. When both patches were wet and equally dark, roughly half the beetles approached each patch.
+B. With the two patches hidden behind identical screens, beetles favored the screen through which air from the wet patch flowed.
+C. Beetles favored a dark wet patch over a pale dry patch in a second, larger arena.
+D. Beetles generally moved faster in bright light than under dim light.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice B is correct. Hidden behind identical screens, the patches can't be distinguished by sight, so beetles choosing the screen with air from the wet patch must be responding to odor.
+
+
+149.
+
+Items Received and Returned to Use
+| Workshop | Received | Returned to use |
+| --- | --- | --- |
+| East | 50 | 45 |
+| North | 56 | 42 |
+| South | 80 | 48 |
+| West | 100 | 64 |
+
+A report orders four repair workshops from highest to lowest by the share of the items they received that they returned to use.
+
+Where does North rank by that measure?
+A. Below every other workshop because it repaired the fewest items.
+B. Tied with West and below East.
+C. Above East but below South and West.
+D. Below East but above West and South.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice D is correct. Shares returned to use: East 45/50 = 90%, North 42/56 = 75%, West 64/100 = 64%, South 48/80 = 60%. North ranks below East and above West and South.
+
+
+150.
+
+Visits to Three Reading Rooms in One Day
+| Room | Visits | Mean visit (min) |
+| --- | --- | --- |
+| Ash | 90 | 30 |
+| Birch | 120 | 20 |
+| Elm | 75 | 24 |
+
+A reading-room supervisor noticed that the room with the most daily visitors did not have the most hours of use. The supervisor multiplied visits by mean visit length to compare total time.
+
+Which statement accurately illustrates the observation?
+A. Elm had 75 visits totaling 50 hours, which put it ahead of Ash.
+B. Ash had fewer visits than Elm but the same total hours as Birch.
+C. Birch had 120 visits totaling 40 hours, while Ash had 90 totaling 45 hours.
+D. Birch had both the most visits and the most total hours because 120 exceeds 90.
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice C is correct. Total time: Birch 120 × 20 = 2,400 minutes (40 hours) and Ash 90 × 30 = 2,700 minutes (45 hours). Birch had the most visits but fewer hours than Ash, which illustrates the observation.
+
+
+151.
+
+A student says the speaker in an original poem changes her mind about a city siren after hearing it from her brother’s boat.
+
+Which pair of lines gives the best evidence of that change?
+A. “The harbor bell rang twice behind the sheds; / the siren started somewhere on our left.”
+B. “I knew the color of the station door / before I learned the name above its frame.”
+C. “From bed I called it noise. Out past the pier / I called that same long note the way back home.”
+D. “My brother kept one hand upon the wheel / and watched the gulls that waited at the dock.”
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice C is correct. In C, the speaker called the siren "noise" from bed but, out past the pier, called the same note "the way back home," which shows her changing her mind after hearing it from the boat.
+
+
+152.
+
+Mean Daily Boardings by Stop
+| Stop | Weekday | Weekend |
+| --- | --- | --- |
+| Ridge | 180 | 120 |
+| Cove | 330 | 220 |
+| Mill | 410 | 160 |
+
+A planner expects a stop with more weekday boardings to have more weekend boardings as well. Two stops in the table reverse that ranking.
+
+Which comparison identifies the reversal and reports the supporting figures accurately?
+A. Ridge has fewer weekday boardings than Mill, but the two tie on weekends.
+B. Mill exceeds Cove on weekdays, 410 to 330, but trails it on weekends, 160 to 220.
+C. Mill exceeds Cove on both weekdays and weekends, by 80 and 60 boardings respectively.
+D. Ridge trails Cove on weekdays, 180 to 330, but exceeds it on weekends, 120 to 220.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. Mill has more weekday boardings than Cove (410 vs. 330) but fewer weekend boardings (160 vs. 220), which reverses the expected ranking. D misreports the weekend comparison (120 is less than 220).
+
+
+153.
+
+![Graph|520](tests/images/bank-rw-command-of-evidence/dec26-r127.svg)
+
+In three trials a researcher measured water lost from identical dishes over six hours. A mesh cover allowed air through but shaded one dish in each pair. Starting volumes were equal.
+
+Which conclusion is supported across all three trials?
+A. In these trials, less water was lost under the mesh, although some water was lost from every covered dish.
+B. The uncovered dishes lost the same volume in every trial.
+C. A covered dish lost more water than its uncovered partner whenever the uncovered loss exceeded 8 milliliters.
+D. The mesh prevented all measurable water loss in two trials.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice A is correct. The chart shows the covered dish lost less water in every trial (5 vs. 8, 6 vs. 10, 4 vs. 7 mL), yet each covered dish still lost some water.
+
+
+154.
+
+![Graph|520](tests/images/bank-rw-command-of-evidence/dec26-r134.svg)
+
+A café owner claimed that a change in the price of reusable cups increased the share of drinks served in them at every branch. The chart shows the share before and after the price change.
+
+Which observation most directly challenges the word “every” in the owner’s claim?
+A. At Arcade, the share rose by 12 percentage points.
+B. At Station, the share fell from 42% to 38%.
+C. Before the change, Garden had a lower share than Station.
+D. After the change, Arcade and Garden both had shares above 40%.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. The claim says the share increased at every branch, but at Station the share fell from 42% to 38%, which directly contradicts "every."
+
+
+155.
+
+In a fictional diary, an apprentice sign painter claims to welcome a supervisor’s corrections. A reader argues that the apprentice inwardly resents them.
+
+Which diary entry offers the strongest evidence for the reader’s interpretation?
+A. “He showed me how a second coat could cover a slip, and I tried it on a scrap of wood.”
+B. “He had been painting shop names since before I could read them, as I told a customer this morning.”
+C. “When he could not find his narrow brush, I looked beneath the counter and handed it to him.”
+D. “I thanked him for the straighter line. When he went out, I turned the board around so I would not have to look at it.”
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice D is correct. In D the apprentice thanks the supervisor but then turns the board so he won't have to look at the corrected line, which suggests hidden resentment.
+
+
+156.
+
+An editor argues that a local cartoonist’s habit of recycling old drawings reflected thrift, not a lack of invention. According to the editor, the cartoonist could imagine many ways to draw a scene but disliked throwing away good paper.
+
+Which finding would provide the strongest support for the editor’s explanation?
+A. A printer trimmed the margins of a drawing to make it fit a narrow column.
+B. A sketchbook shows five distinct designs for one scene, each drawn in an unused corner of a discarded poster.
+C. Several readers praised a scene without knowing that it had appeared before.
+D. A receipt shows the cartoonist once bought a box of expensive ink.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice B is correct. Five different designs for one scene show the cartoonist could imagine many versions, and drawing them in unused corners of a discarded poster shows thrift with paper. Both parts of the editor's explanation are supported.
+
+
+157.
+
+Dissolved Nutrient Concentrations in Throughfall by Precipitation Event
+| Event number | Total event precipitation (mm) | Collection site | Dissolved organic carbon (DOC, in mg/L) | Total dissolved nitrogen (TDN, in mg/L) |
+| --- | --- | --- | --- | --- |
+| 2 | 10.41 | TF-B | 50.47 | 0.6 |
+| 2 | 10.41 | TF-A | 19.37 | 1.06 |
+| 8 | 17.71 | TF-E | 18.09 | 0.6 |
+| 14 | 18.54 | TF-B | 21.37 | 0.84 |
+| 18 | 34.39 | TF-B | 5.44 | 0.19 |
+
+Foliage alters rainwater’s chemistry (which, independent of foliage interactions, is not constant across rainfall events) by conferring enrichment with nutrients (e.g., iron and magnesium), though <u>contributions vary by species.</u> Researchers examining this effect in throughfall (rainwater that falls through tree canopies) assessed samples from several collection sites of varying species mixes in a temperate deciduous forest during discrete precipitation events, measuring concentrations of two essential dissolved nutrients, organic carbon and nitrogen.
+
+Which choice best describes data from the table that suggest that the phenomenon mentioned in the underlined portion of the text may have contributed to some differences in the samples’ chemical compositions?
+A. Across the collection sites, DOC concentrations in throughfall ranged from 5.44 mg/L to 50.47 mg/L, while TDN concentrations ranged only from 0.19 mg/L to 1.06 mg/L.
+B. Concentrations of DOC and TDN in throughfall collected during precipitation event 2 at site TF- B are inconsistent with those in throughfall collected during the same event at site TF-A.
+C. Concentrations of DOC and TDN in throughfall collected during precipitation event 14 at site TF-B differ from those in throughfall collected at the same site during event 18.
+D. No two precipitation events showed the same difference between DOC concentration and TDN concentration in throughfall.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice B is correct. Contributions vary by tree species, and the collection sites had different species mixes. Within the same event (event 2), sites TF-B and TF-A had very different DOC and TDN values, so the difference can't be due to the rain itself and may reflect the species. Comparing different events (C) mixes in variation in the rainwater itself.
+
+
+158.
+
+Alberto Carmagnini and other researchers probed the evolutionary history of size variation in canids (wolves, foxes, dogs, and their close relatives). The researchers found that small domestic dogs (e.g., Pomeranians) as well as small wild canids (e.g., foxes) tend to have a particular variant, known as the C allele, of the gene <i>IGF1</i>, a growth-related gene found in all mammals. Large canids (e.g., grey wolves, German shepherds), however, tend to have a different variant, known as the T allele, of <i>IGF1</i>. The researchers concluded that the T allele is the more recent of the two alleles to emerge.
+
+Which finding, if true, would most directly support the researchers’ conclusion?
+A. The C allele but not the T allele is found in both bears and ferrets, which share a relatively recent common ancestor with canids.
+B. Domestic dogs are descended from populations of wild canids in which the C allele was more prevalent than the T allele.
+C. Many domestic dogs and wild canids are heterozygous with regard to <i>IGF1</i>, meaning that they carry both the C and T alleles.
+D. The T allele is more common among wild canids native to cold regions, whereas the C allele is more common among wild canids native to warm regions.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice A is correct. If the C allele is also found in bears and ferrets, relatives that share an ancestor with canids, the C allele is likely ancestral, which supports the conclusion that the T allele emerged more recently.
+
+
+159.
+
+Home Video Game Systems of the 1970s and 1980s
+| System | Manufacturer | System type | Approximate number of units sold worldwide |
+| --- | --- | --- | --- |
+| ColecoVision | Coleco | console | 2,000,000 |
+| MSX | ASCII Corp. | computer | 4,000,000 |
+| Atari 2600 | Atari | console | 18,450,000 |
+| ZX Spectrum | Sinclair | computer | 2,300,000 |
+
+A student is writing a research paper on the global rise of the home video game industry during the 1970s and 1980s. The student wants to know the approximate number of units sold worldwide of the MSX, manufactured by ASCII Corp. The student finds that the number sold was approximately ______
+
+Which choice most effectively uses data from the table to complete the statement?
+A. 18,450,000 units.
+B. 2,300,000 units.
+C. 4,000,000 units.
+D. 2,000,000 units.
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Easy
+Explanation: Choice C is correct. The table lists the MSX (ASCII Corp.) as selling about 4,000,000 units.
+
+
+160.
+
+<i>Uncle Vanya: Scenes from Country Life in Four Acts</i> is an 1898 play by Anton Chekhov, originally written in Russian. In the play, Professor Serebrakoff and his wife Helena have come to stay at their country estate, which Vanya manages with the help of Sonia, the professor’s daughter from a previous marriage. Chekhov portrays the professor as being unable to adjust to living at the country estate, as is evident when ______
+
+Which quotation from a translation of Uncle Vanya most effectively illustrates the claim?
+A. Vanya says to Professor Serebrakoff, “You write on art without knowing anything about it. Those books of yours, which I used to admire, are not worth one copper kopeck. You are a hoax!”
+B. Professor Serebrakoff says to Helena, “I am used to my library and the lecture hall and to the esteem and admiration of my colleagues. Now I suddenly find myself plunged into this wilderness [the estate], condemned to see the same stupid people from morning till night and listen to their futile conversations.”
+C. Professor Serebrakoff says, “I am a book-worm and a scholar, and am unfamiliar with practical affairs. I cannot, I find, dispense with the help of well-informed people.”
+D. Professor Serebrakoff says to Helena, “Ever since I have been old I have been hateful to myself, and I am sure, hateful to you all as well.”
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. In B the professor complains that he is used to his library and colleagues and now finds himself "plunged into this wilderness," directly showing he can't adjust to the estate.
+
+
+161.
+
+A student is writing a research paper on the history of irrigation in the United States, situating the development of Bass Lake (created in Madera County, California, in 1910) in a larger historical context. The student claims that California’s climate renders irrigation an essential component of agriculture in some parts of the state but not in others.
+
+Which quotation from a study of California agriculture best supports the student’s claim?
+A. “While the low humidity of Southern California’s desert areas makes irrigation a requirement if agriculture is to be a success there, the relatively high humidity in the northern parts of the state makes such practices less necessary.”
+B. “The irrigation system developed by the Hohokam people in the 7th century CE in what is now Arizona was simple but applied hydraulic engineering design features that are in use today throughout California.”
+C. “The usefulness of irrigation infrastructure in California today cannot be overstated, since it is the most common means of conveying water for agricultural purposes.”
+D. “Sprinkler irrigation systems are a method of irrigating that requires machinery to spray water in all directions. These systems can presently be found in use throughout California.”
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice A is correct. Quotation A says irrigation is required in Southern California's dry desert areas but less necessary in the more humid north, which supports the claim that climate makes irrigation essential in some parts of the state but not others.
+
+
+162.
+
+Volcanoes in Ecuador
+| Name of volcano | Year of last eruption | Volcano type |
+| --- | --- | --- |
+| Pululahua | 290 CE | caldera |
+| Chachimbiro | 3740 BCE | stratovolcano |
+| Pinta | 1928 CE | shield |
+| Cayambe | 1786 CE | compound |
+
+A student who is researching volcanoes in Ecuador notes that the country is home to different types of volcanoes. For example, ______
+
+Which choice most effectively uses information from the table to complete the example?
+A. Pululahua is a caldera volcano, and Pinta is a stratovolcano.
+B. Cayambe is a compound volcano, and Pululahua is a shield volcano.
+C. Chachimbiro is a caldera volcano, and Cayambe is a stratovolcano.
+D. Pinta is a shield volcano, and Chachimbiro is a stratovolcano.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice D is correct. The table lists Pinta as a shield volcano and Chachimbiro as a stratovolcano, two different types. Each other choice misreports a volcano's type.
+
+
+163.
+
+Prices per Pound of Nuts in the United States from 2016/17 Season to 2019/20 Season (Season Average Grower Price)
+| Nut | 2016/17 | 2017/18 | 2018/19 | 2019/20 |
+| --- | --- | --- | --- | --- |
+| hazelnuts | \$1.35 | \$1.15 | \$0.90 | \$0.96 |
+| almonds | \$2.39 | \$2.53 | \$2.50 | \$2.45 |
+| pistachios | \$1.68 | \$1.69 | \$2.65 | \$2.81 |
+| pecans | \$2.59 | \$2.33 | \$1.75 | \$1.84 |
+
+The US Department of Agriculture’s <i>Fruit and Tree Nuts Outlook</i> is a document that covers a variety of subjects, from the increasing availability of fresh fruit to the effect of stinkbug damage on pear crops. A student studying agricultural economics is consulting a table in the document that shows the prices for which several types of nuts have been sold by growers in the United States over four growing seasons from 2016 to 2020. The student wishes to know which of four varieties of nuts sold for the lowest price in the 2016/2017 season. According to the table, the lowest-priced nuts were ______
+
+Which choice most effectively uses data from the table to complete the statement?
+A. pistachios.
+B. hazelnuts.
+C. almonds.
+D. pecans.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Easy
+Explanation: Choice B is correct. In 2016/17, hazelnuts sold for \$1.35 per pound, lower than almonds (\$2.39), pistachios (\$1.68), and pecans (\$2.59).
+
+
+164.
+
+![Graph|520](tests/images/bank-rw-command-of-evidence/dec26-r245.svg)
+
+To understand the extent of deforestation in the Chorotega region of Costa Rica, Juan Pablo Arroyo-Mora and colleagues used historical aerial photography and remote sensing data to track changes in the annual mean size of forest patches across different land use capability classes (categories that indicate possible uses of forest land). Due to the Chorotega region’s climate, various types of forested areas were converted to cattle pasture as rising international meat prices drove a cattle ranching boom in the 1960s and 1970s. By 1986, mean forest patch sizes had dropped considerably. In that year, they were between ______
+
+Which choice most effectively uses data from the graph to complete the assertion?
+A. 125 and 150 hectares.
+B. 0 and 50 hectares.
+C. 200 and 250 hectares.
+D. 100 and 125 hectares.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. On the graph, all three classes are between about 20 and 36 hectares in 1986, so mean patch sizes were between 0 and 50 hectares.
+
+
+165.
+
+Psychologists Gregory Bryant, Dorsa Amir, and colleagues investigated cross-cultural perceptions of spontaneous (real) laughter and volitional (fake or forced) laughter. Study participants from 21 societies, including those in China and Samoa, listened to randomized recordings of 18 spontaneous laughs taken from natural conversations between pairs of women and 18 volitional laughs produced separately by 18 different women in response to an instruction to laugh. Analysis of the participants’ evaluations of the laughs prompted the team to conclude that the ability to distinguish between spontaneous and volitional laughter appears to be universal across cultures.
+
+Which potential finding from the team’s study, if true, would most directly support the team’s conclusion?
+A. An assessment of the effect of demographic variables on judgments of laughter type in China, Samoa, and the other societies in the study revealed that participants’ evaluations were correlated with the economic conditions of the societies in which participants live.
+B. Acoustic features of spontaneous laughter, such as pitch and intensity, have measurable variations both within and across societies.
+C. A variety of people from China and Samoa evaluated the recordings in the study, and no significant differences in listeners’ judgments of laughter types were found.
+D. The overall rate of correct judgments by participants was 64%, substantially better than chance, and spontaneous and volitional laughs were recognized at similar rates in China, Samoa, and the other societies in the study.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice D is correct. A universal ability should show up as accurate judgments everywhere. An overall rate well above chance, with similar recognition rates across China, Samoa, and the other societies, directly supports that conclusion.
+
+
+166.
+
+Percent Change in Average Global Market Prices by Commodity in Two Agricultural Trade-Reform Scenarios
+| Commodity | Percent change in TFA scenario | Percent change in tariff-removal scenario |
+| --- | --- | --- |
+| Coarse grains (excluding rice, wheat, and maize) | −1.35 | +0.81 |
+| Milk products | −1.48 | −0.30 |
+| Oilseeds | −1.67 | +1.26 |
+| Sugar | −0.74 | +0.37 |
+
+Ratified in 2017 by two-thirds of World Trade Organization member nations, the Trade Facilitation Agreement (TFA) is a trade-reform measure that aims to reduce slow cargo import inspections and other costly aspects of international trade. In a 2021 report, economist Jason Beckman modeled global market prices of several agricultural commodities under both the TFA and an alternative trade-reform scenario: removal of agricultural tariffs (taxes on imports that generally increase prices on imported goods). After reviewing data from the report, a student concludes that, overall, consumers of the commodities listed in the table would likely benefit more from the TFA than they would from tariff removal.
+
+Which choice most effectively uses data from the table to support the student’s claim?
+A. Under the tariff-removal scenario, the average prices of milk products, coarse grains, and oilseeds would decrease by more than 1%, while the average price of sugar would decrease by less than 1%.
+B. Under the TFA scenario, the average price of sugar would decrease by a smaller amount than any of the other three commodities’ prices would, whereas its average price would increase under the tariff-removal scenario.
+C. Under the tariff-removal scenario, the average price of milk products would increase, but the average prices of coarse grains and sugar would decrease.
+D. Under the TFA scenario, the average prices of all four commodities would decrease, whereas under the tariff-removal scenario, only the average price of milk products would decrease.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice D is correct. Lower prices benefit consumers. Under the TFA, all four prices would fall, but under tariff removal only milk products would fall (the others rise). This most directly supports the claim.
+
+
+167.
+
+Biologist Rosanna Alegado believes that we might learn how multicellular organisms developed from single-celled ones if we understand why the single-celled organism <i>Salpingoeca rosetta</i>, the oldest living relative of animals, sometimes forms colonies of cells. Alegado and colleagues reviewed data from many studies of how <i>S. rosetta</i> responds when exposed to another type of single-celled organism, bacteria, including Tristan Barbeyron’s work with <i>Zobellia galactonovorans</i> bacteria and Iftikhar Ahmed’s work with <i>Algoriphagus boritolerans</i> bacteria. Alegado and colleagues concluded that both <i>Z. galactonovorans</i> and <i>A. boritolerans</i> might have played a role in the development of multicellular organisms.
+
+Which finding, if true, would most directly support Alegado and colleagues’ conclusion?
+A. <i>S. rosetta</i> tended to form colonies when exposed to <i>Z. galactonovorans</i> but not when exposed to <i>A. boritolerans</i>.
+B. <i>S. rosetta</i> tended to form colonies when exposed to <i>A. boritolerans</i> but not when exposed to <i>Z. galactonovorans</i>.
+C. <i>S. rosetta</i> tended to form colonies when exposed to <i>Z. galactonovorans</i> and when exposed to <i>A. boritolerans</i>.
+D. Although several studies involving other bacteria species found that <i>S. rosetta</i> tended to form colonies after bacteria exposure, only the studies using <i>Z. galactonovorans</i> and <i>A. boritolerans</i> tested whether the amount of bacteria exposure affected the rate of colony formation.
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice C is correct. The conclusion is that both bacteria might have played a role in the development of multicellularity, so it is best supported if <i>S. rosetta</i> formed colonies when exposed to each of them.
+
+
+168.
+
+Vegetation has two primary mechanisms by which it reduces air pollution: deposition (absorption of pollutants) and, the more effective, dispersion (dilution of pollutants by ventilation). Accordingly, establishment of green space to reduce major air pollutants such as coarse particulate matter in urban areas receives considerable attention. Research by Zander S. Venter et al. comprised data from air-quality monitoring stations in Germany, the US state of California, and thousands of other global locations over a ten-year span, coupled with aerial imagery of those locations from the same period. The researchers ultimately recommended that reducing anthropogenic emissions remain the primary focus of urban air-quality improvement efforts.
+
+Which finding from the study, if true, would most directly account for the recommendation by Venter et al.?
+A. The association between green space and coarse particulate matter levels is moderately negative overall but becomes slightly negative and sometimes positive when consideration is limited to busy streets with tree cover heavy enough to hinder ventilation.
+B. The association between levels of coarse particulate matter and green space is strongly negative for locations containing or in close proximity to major cities but becomes insignificant for more rural locations.
+C. Ambient levels of coarse particulate matter are comparable across locations with comparable local infrastructure (e.g., typical building shape) but vary considerably depending on the predominant type of vegetation present.
+D. There is a predictable relationship between a location’s typical climate conditions and the efficacy of green spaces in that location, but anomalous local weather events have an outsized effect on deposition and dispersion of coarse particulate matter.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice A is correct. If green space reduces coarse particulate matter only modestly overall, and has little or even a negative effect where heavy tree cover blocks ventilation on busy streets, then cutting emissions should remain the primary focus.
+
+
+169.
+
+Minimum and Maximum Depths of Stony Coral Species in Caribbean and Indo-Pacific Waters
+| Species | Minimum depth (meters) | Maximum depth (meters) |
+| --- | --- | --- |
+| <i>Agaricia tenuifolia</i> | 1 | 15 |
+| <i>Meandrina danae</i> | 5 | 80 |
+| <i>Agaricia fragilis</i> | 10 | 102 |
+| <i>Montipora digitata</i> | 0 | 5 |
+
+Scleractinian corals, also known as stony corals due to their hard skeletons, live in all the world's oceans. While researching four stony coral species, a marine biologist wanted to determine the depths at which those species are found. Consulting the table, she noted that the greatest maximum depth for any of these species is ______
+
+Which choice most effectively uses data from the table to complete the statement?
+A. 102 meters.
+B. 15 meters.
+C. 80 meters.
+D. 120 meters.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Easy
+Explanation: Choice A is correct. The largest maximum depth in the table is 102 meters, for <i>Agaricia fragilis</i>.
+
+
+170.
+
+Digital images of some works of art by Ghada Jamal and Hung Liu are available online in a collection from the National Museum of Women in the Arts in Washington, DC. The original works of art presented in those images are part of the full collection at the museum. People can access the digital images online at any time, but <u>it isn’t always possible to experience the originals at the museum.</u>
+
+Which statement, if true, would most directly support the underlined claim?
+A. The National Museum of Women in the Arts doesn’t have all the original works of art from its full collection on display all the time.
+B. The National Museum of Women in the Arts only recently made some of the works of art from its full collection available online.
+C. The National Museum of Women in the Arts has fewer works of art in its full collection than some other museums do.
+D. The National Museum of Women in the Arts has more works of art by Ghada Jamal than by Hung Liu in its full collection.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice A is correct. If the museum doesn't always display every work in its collection, then visitors can't always see the originals, which directly supports the claim.
+
+
+171.
+
+<i>Life Among the Paiutes</i> is an 1882 autobiographical narrative by Sarah Winnemucca Hopkins. In the work, Winnemucca explicitly indicates when and how she is shifting the focus of the narrative, as when she writes, ______
+
+Which quotation from <i>Life Among the Paiutes</i> most effectively illustrates the claim?
+A. “But how can I describe the scene that followed? Some of you, dear readers, can imagine.”
+B. “I will now stop writing about myself and family and tribe customs, and tell about the wars, and the causes of the wars. I will jump over about six years.”
+C. “We left Stockton and went on farther to a place called San Joaquin River. It took us only one day to go there. We only crossed that river at that time.”
+D. “Oh, dear readers, these soldiers had gone only sixty miles away to Muddy Lake, where my people were then living and fishing.”
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Easy
+Explanation: Choice B is correct. In B, Winnemucca says she will "stop writing about myself ... and tell about the wars," explicitly announcing a shift in focus.
+
+
+172.
+
+Millions of Metric Tons of Copper Mined in 1995 and 2020
+| Country | 1995 | 2020 |
+| --- | --- | --- |
+| Canada | 0.73 | 0.59 |
+| Indonesia | 0.44 | 0.51 |
+| Kazakhstan | 0.26 | 0.55 |
+| Chile | 2.49 | 5.73 |
+
+A student is researching changes in copper mining from 1995 to 2020. The student learns that most copper-mining countries mined more in 2020 than in 1995, but some did not. For example, one country that produced less copper through mining in 2020 than in 1995 is ______
+
+Which choice most effectively uses data from the table to complete the example?
+A. Kazakhstan.
+B. Canada.
+C. Chile.
+D. Indonesia.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Easy
+Explanation: Choice B is correct. Canada mined 0.73 million metric tons in 1995 but only 0.59 in 2020, less than before. The other three countries mined more in 2020.
+
+
+173.
+
+<i>The Clouds</i> is a 423 BCE play by Aristophanes, originally written in ancient Greek. At the time, professional intellectuals called sophists taught paying customers a variety of subjects and sometimes engaged in what would now be described as research. Aristophanes satirizes sophists’ practices and views as foolish, as seen when the character ______.
+
+Which choice most effectively uses a quotation from a translation of <i>The Clouds</i> to illustrate the claim?
+A. Strepsiades, after taking lessons from a sophist, says to his son, “Approach, that you may know more; and I will tell you a thing, by learning which you will be a man. But see that you do not teach this to any one.”
+B. Socrates, a sophist, says to a potential customer, “I wish to briefly learn from you if you are possessed of a good memory.”
+C. Strepsiades encourages his son to learn to be a sophist, saying, “If you have any concern for your father’s patrimony, become one of them.”
+D. Socrates, a sophist, explains why he studies astronomy while sitting in a basket hanging a few feet off the ground, saying, “I should not have rightly discovered things celestial if I had not suspended the intellect, and mixed the thought in a subtle form with its kindred air.”
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice D is correct. In D, Socrates says he studies the heavens while hanging in a basket so that he can "suspend the intellect," an absurd practice that satirizes sophists as foolish.
+
+
+174.
+
+Central Vermont’s Orange County is among the most rural counties in the United States: the US Census Bureau classified it as 97.2% rural in 2010. Researchers have struggled to recruit residents of counties like Orange for inclusion in studies. Noting this problem, Melissa Valerio and colleagues tested two recruitment techniques in rural counties: purposive sampling, in which researchers contact many potential participants who have the characteristics desired for a given study, and snowball sampling, in which researchers recruit a few people with the desired characteristics and ask them to recruit additional participants. Valerio and colleagues concluded that the latter approach may be superior.
+
+Which finding, if true, would most directly support Valerio and colleagues’ conclusion?
+A. Snowball sampling yielded significantly more participants than would be expected if researchers contacted people without regard to those people’s characteristics.
+B. Snowball sampling yielded significantly more participants with the desired characteristics than purposive sampling did.
+C. Participants recruited through snowball sampling were more likely to have taken part in previous studies than were participants recruited through purposive sampling.
+D. Most participants recruited through snowball sampling had different characteristics than the initial participants who recruited them.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. Valerio and colleagues concluded snowball sampling may be superior. Finding that it recruited significantly more participants with the desired characteristics than purposive sampling directly supports this.
+
+
+175.
+
+Rafael Núñez and colleagues studied how members of the Yupno, an Indigenous group in Papua New Guinea, conceptualize time in both spoken language and gestures. The researchers recorded Yupno speakers explaining certain temporal words and phrases, such as abjuk, a present-oriented expression that translates to “now,” and coded each speaker's manual gestures. Previous research has found a tendency in many cultures to make temporal distinctions along imagined linear axes: for instance, English speakers often refer to the front/back axis to describe events in time. Some researchers believe this tendency is universal, but Núñez and colleagues claim this is not the case.
+
+Which finding, if true, would most directly support Núñez and colleagues’ claim?
+A. Some Yupno grammatical structures used when talking about time are also used in English.
+B. Future-oriented gestures used by Yupno speakers do not, on average, point in the opposite linear direction of past-oriented gestures.
+C. Yupno speakers were observed making temporal gestures both indoors and outdoors, though with greater frequency when indoors.
+D. Yupno speakers typically use their left hand to make temporal gestures regardless of whether the gestures are past oriented or future oriented.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice B is correct. If past- and future-oriented gestures don't point in opposite directions along a line, the Yupno don't use a linear time axis, which challenges the claim that this tendency is universal.
+
+
+176.
+
+Examples of Hoards Found in Ireland and Northern Ireland
+| Hoard name | Date of contents | Year of discovery | Description |
+| --- | --- | --- | --- |
+| Coleraine Hoard | 5th century CE | 1854 | silver pieces |
+| Derrynaflan Hoard | 10th century CE | 1980 | silver and bronze pieces |
+| Dooyork Hoard | 3rd century BCE–2nd century CE | 2001 | gold, bronze, and beads |
+
+Deposits of valuable objects, called hoards, have been unearthed in many different parts of Ireland and Northern Ireland. Technological advancements in the twenty-first century have made it easier to locate hoards, but plenty of hoards were found earlier. For example, ______.
+
+Which choice most effectively uses data from the table to complete the statement?
+A. the Derrynaflan Hoard was found in 1854.
+B. the Coleraine Hoard, Derrynaflan Hoard, and Dooyork Hoard have all been found since 1854.
+C. the Coleraine Hoard and Derrynaflan Hoard were both found before 2000.
+D. Derrynaflan Hoard and Dooyork Hoard were both discovered in the 1900s.
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice C is correct. The claim is that many hoards were found before twenty-first-century technology. The Coleraine (1854) and Derrynaflan (1980) hoards were both found before 2000.
+
+
+177.
+
+Mean Body Mass of Birds Known to Perform Broken-Wing Display
+| Bird | Mean body mass (grams) |
+| --- | --- |
+| pied-billed grebe | 409 |
+| common ringed plover | 60 |
+| common snipe | 126 |
+
+One antipredator defense that the grey-headed lapwing uses to protect its nest and young chicks is called “broken-wing display”; this form of deceptive defense involves an adult bird pretending to be injured and unable to fly in order to distract an approaching predator. Broken-wing display has been documented in 285 bird species from 13 different avian orders. A student predicts that bird species with mean body masses greater than 150 grams do not use deceptive defenses because larger birds tend to be more effective than smaller birds at using aggressive defenses to protect nests from predators, making deceptive defenses unnecessary.
+
+Which choice most effectively uses data from the table that weaken the student’s prediction?
+A. The common ringed plover uses broken-wing display, but the pied-billed grebe does not.
+B. The common snipe and the common ringed plover both have a mean body mass under 150 grams and use broken-wing display.
+C. The common snipe uses broken-wing display even though it is larger than the common ringed plover.
+D. The pied-billed grebe has a mean body mass of 409 grams and is known to perform broken- wing display.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice D is correct. The student predicts birds heavier than 150 grams don't use deceptive defenses. The pied-billed grebe (409 grams) performs broken-wing display, which weakens that prediction.
+
+
+178.
+
+<i>The Age of Innocence</i> is a 1920 novel by Edith Wharton set in New York City in the 1870s. In the novel, Newland Archer attends an opera. The narrator describes the New York society to which Archer belongs as preferring familiarity over novelty:
+
+Which quotation from <i>The Age of Innocence</i> best illustrates the claim?
+A. “But, in the first place, New York was a metropolis, and perfectly aware that in metropolises it was ‘not the thing’ to arrive early at the opera.”
+B. “Thinking over a pleasure to come often gave [Newland] a subtler satisfaction than its realisation.”
+C. “Though there was already talk...of a new Opera House which should compete in costliness and splendour with those of the great European capitals, the world of fashion was still content to reassemble every winter in the shabby red and gold boxes of the sociable old Academy [of Music in New York].”
+D. “‘M’ama...non m’ama...’ the prima donna sang, and ‘M’ama!’, with a final burst of love triumphant, as she pressed the dishevelled daisy to her lips.”
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice C is correct. Quotation C shows New York society content to keep meeting in the "shabby" old Academy even while a new, splendid opera house was discussed, a preference for the familiar over the new.
+
+
+179.
+
+Community art is a collaborative process that involves residents working together, frequently with professional artists, to complete a project. <u>These projects often greatly benefit the local economy, drawing residents and visitors to shop at businesses in the community.</u> An example of such an initiative is the 606 Trail in Chicago, Illinois—an elevated park and trail showcasing various community public art projects—which has the added benefit of addressing local issues.
+
+Which quotation from a town mayor would best support the underlined claim?
+A. “I learned a lot from collaborating on a community mural for our town. We had several professional artists teach us new painting techniques.”
+B. “Since community art efforts installed a new sculpture garden in our town, we have seen an increase in visitors, and our hotels, stores, and restaurants are reporting higher revenues from tourism.”
+C. “I think the new mural painted in our town looks beautiful. I hope it will help with addressing local issues.”
+D. “The new sculptures installed by the community were relatively inexpensive to create and had some initial financial benefits, but the costs of the supplies and labor needed to keep the sculptures looking new are adding up and threatening to offset any financial gains for the town.”
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. The claim is that community art benefits the local economy by drawing visitors to local businesses. Quotation B reports more visitors and higher revenues at hotels, stores, and restaurants after a sculpture garden was installed.
+
+
+180.
+
+![Graph|520](tests/images/bank-rw-command-of-evidence/dec26-r352.svg)
+
+To measure whether countries in free trade agreements (FTAs)—agreements among nations to reduce tariffs, duties, and other trade barriers—experience changes in total agricultural exports, economist Kayode Ajewole and colleagues calculated average export growth rates for several countries over the five years before and the five years after entering an FTA with the United States. The graph shows the results for three countries in the study. Consulting the graph, a student claims that joining an FTA increases the rate of growth of a country’s total agricultural exports.
+
+Which choice best describes data from the graph that weaken the student’s claim?
+A. Over the five years after El Salvador joined CAFTA-DR, agricultural exports from El Salvador grew at a rate of about 21.8 percent, which is higher than the rate over the five years before El Salvador joined the agreement.
+B. Although agricultural exports from Mexico decreased over the five years before NAFTA, a reversal in this trend was observed over the five years after Mexico joined NAFTA.
+C. Although agricultural exports from Canada grew over the five years after Canada joined NAFTA, their growth rate was even higher in the five years before NAFTA.
+D. All the countries shown had positive growth in agricultural exports over the five years after joining their respective FTAs, but their rates of export growth varied.
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice C is correct. Canada's agricultural exports grew about 4.7% per year before NAFTA but only about 3% after, so joining an FTA didn't increase its growth rate.
+
+
+181.
+
+Average Hours Worked per Person per Year in 1950 and 2017
+| Country | 1950 | 2017 | Change in hours | Percent change in hours |
+| --- | --- | --- | --- | --- |
+| Israel | 1,966 | 1,921 | −45 | −2% |
+| Colombia | 2,323 | 1,998 | −325 | −14% |
+| Germany | 2,427 | 1,354 | −1,074 | −44% |
+| Canada | 2,209 | 1,696 | −513 | −23% |
+
+Calculations may be inexact due to rounding.
+
+A student in an economics course is examining the decline since 1950 in average hours worked per person per year in various nations due to both increased productivity and the adoption of policies that limit working hours. The first task in this investigation is to determine how the decline in Colombia compares to that in other countries. The student finds that ______.
+
+Which choice most effectively uses data from the table to complete the student’s conclusion?
+A. though the decline in number of hours worked in Colombia was greater than that in Germany and Israel, it was less than that in Canada.
+B. the percent decrease in hours worked was greater in Colombia than it was in Germany, Canada, or Israel.
+C. while the number of hours worked rose in Colombia between 1950 and 2017, it declined in Germany, Canada, and Israel.
+D. though the decline in number of hours worked in Colombia was less than that in Germany and Canada, it was greater than that in Israel.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice D is correct. Colombia's decline (325 hours) was smaller than Germany's (1,074) and Canada's (513) but larger than Israel's (45).
+
+
+182.
+
+<i>The Age of Innocence</i> is a 1920 novel by Edith Wharton set in the 1870s in the northeastern United States. In the novel, Newland Archer and May Welland have just been married. They are spending a summer with May's relatives in Newport, Rhode Island. May is puzzled by Newland’s lack of enthusiasm for Newport: ______
+
+Which quotation from <i>The Age of Innocence</i> best illustrates the claim?
+A. “May herself could not understand [Newland’s] obscure reluctance to fall in with so reasonable and pleasant a way of spending the summer.”
+B. “It surprised [Newland] that life should be going on in the old way when his own reactions to it had so completely changed.”
+C. “[May] represented peace, stability, comradeship, and the steadying sense of an unescapable duty.”
+D. “[Newland] had the feeling of unexplained excitement with which, on half-holidays at school, he used to start off into the unknown.”
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice A is correct. Quotation A directly states that May "could not understand" Newland's reluctance to spend the summer in Newport.
+
+
+183.
+
+Effect of Neighboring Species by Type on Target Species
+| Neighboring species | Neighboring species type | Target species | Effect value |
+| --- | --- | --- | --- |
+| Virginia spring beauty | native | star chickweed | 0.8674 |
+| musk thistle | invasive | Peruvian lily | −0.3897 |
+| leafy spurge | invasive | purple locoweed | −0.8428 |
+| Leavenworth’s tickseed | native | pitted stripeseed | 0.3343 |
+
+Researchers Carolina Laura Morales and Anna Traveset gathered data about flowering plants growing alongside each other in various locations. In each case, the researchers identified a native plant as a “target species” and a nearby native or invasive plant as a “neighboring species.” The researchers then calculated a value to show how the neighboring species affected pollinator visits to the target species. A positive effect value indicates that the neighboring species had a helpful effect on the target species. A negative effect value indicates that the neighboring species had a harmful effect. The researchers concluded that the invasive neighboring species tended to have a harmful effect on pollinator visits to target species.
+
+Which choice best describes data from the table that support the researchers’ conclusion?
+A. Only one invasive species in the table has a positive effect value.
+B. Only one invasive species in the table has a negative effect value.
+C. Both invasive species in the table have negative effect values.
+D. Both invasive species in the table have positive effect values.
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Easy
+Explanation: Choice C is correct. The two invasive neighbors (musk thistle and leafy spurge) both have negative effect values, which supports the conclusion that invasive neighbors tend to be harmful.
+
+
+184.
+
+![Graph|440](tests/images/bank-rw-command-of-evidence/dec26-r369.svg)
+
+Rural electric cooperatives (RECs), such as the Lea Electric Cooperative based in Lovington, New Mexico, provide power to areas underserved by traditional utilities and can promote economic activity across related local industries. A 2023 nationwide industry report estimated the value RECs add to local economies. The report identified three types of impact: value added within the electric transmission and distribution industry (direct impact), value added to other industries within the same supply chain (indirect impact), and value added through local spending by employees working for RECs or in related industries (induced impact). Data from both 2019 and 2022 show that ______
+
+Which choice most effectively uses data from the graph to complete the statement?
+A. induced impacts on economic activity from RECs are less substantial than either direct or indirect impacts are.
+B. the direct and induced economic impacts of RECs are likely to grow at similar rates while indirect impacts are likely to remain stable.
+C. the value of the direct economic impacts of RECs is more comparable to the value of induced impacts than to that of indirect impacts.
+D. induced economic impacts from RECs are less predictable than either direct or indirect impacts are.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice A is correct. In both 2019 and 2022, induced impacts (about 11 and 13 billion dollars) were smaller than direct (about 32 and 39) and indirect (about 26 and 32) impacts.
+
+
+185.
+
+Impact of Four Key Industries on Oklahoma Economy in 2017
+| Industry | Approximate total contribution by industry | Number of people employed by industry | Average contribution per employee by industry |
+| --- | --- | --- | --- |
+| Administration/waste | \$5,830,600,000 | 96,964 | \$60,132 |
+| Wholesale trade | \$10,723,400,000 | 58,346 | \$183,790 |
+| Tribal economic activity | \$7,312,400,000 | 51,674 | \$141,510 |
+| Construction | \$6,797,300,000 | 77,247 | \$87,994 |
+
+The Chickasaw Nation, the Quapaw Tribe, and the more than thirty other tribes in Oklahoma operate numerous businesses and generate billions of dollars in revenue. An economics student is researching the tribes’ collective activity as a single industry. The student wants to compare the average amount that industry contributed per employee to Oklahoma's economy with the average amount contributed per employee by three other industries. Looking at the table, the student finds that tribal economic activity contributed over \$141,000 per employee, on average, ranking it ______
+
+Which choice most effectively uses data from the table to complete the comparison?
+A. below all three of the other industries listed in the table.
+B. below wholesale trade but above both construction and administration/waste.
+C. above either administration/waste or construction and nearly equal to wholesale trade.
+D. above all three of the other industries listed in the table.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. Tribal economic activity's \$141,510 per employee is below wholesale trade (\$183,790) but above construction (\$87,994) and administration/waste (\$60,132).
+
+
+186.
+
+Pyramids in Egypt and the Americas
+| Pyramid | Country | Height (meters) | Age (years before present) |
+| --- | --- | --- | --- |
+| The Pyramid of Userkaf | Egypt | 49 | 4,400 to 4,500 |
+| The Pyramid of Amenemhet I | Egypt | 55 | 3,800 to 4,000 |
+| El Castillo | Belize | 40 | 1,100 to 1,400 |
+| The Pyramid of the Sun | Mexico | 71.2 | 2,100 |
+
+For a school project, a student wishes to study a pyramid that is in a country other than Egypt and is taller than 50 meters. After consulting the table, the student selects ______
+
+Which choice most effectively uses data from the table to complete the text?
+A. the Pyramid of the Sun.
+B. El Castillo.
+C. the Pyramid of Userkaf.
+D. the Pyramid of Amenemhet I.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Easy
+Explanation: Choice A is correct. The only non-Egyptian pyramid taller than 50 meters is the Pyramid of the Sun in Mexico (71.2 m). El Castillo is only 40 m.
+
+
+187.
+
+Monthly Temperatures and Wing Centroid Sizes of Fruit Fly Specimens
+| Month | Average high (°F) | Average low (°F) | Average male wing centroid size (mm) | Average female wing centroid size (mm) |
+| --- | --- | --- | --- | --- |
+| July | 87 | 62 | 2.02 | 2.31 |
+| May | 73 | 50 | 1.98 | 2.27 |
+| September | 80 | 54 | 1.98 | 2.27 |
+| October | 67 | 44 | 1.98 | 2.29 |
+
+<i>Drosophila</i> (fruit flies) have generation times of 10-12 days, so seasonal changes in exposure to ultraviolet light and other environmental conditions can drive seasonal fluctuations in chromosome rearrangements in species such as <i>D. robusta</i> and <i>D. mediopunctata</i>. <i>Drosophila</i> body size (for which wing centroid size serves as a proxy measure) correlates with reproductive fitness. Banu Sebnem Onder and Cansu Fidan Aksoy measured the wing sizes of members of a <i>D. melanogaster</i> population in Yesiléz, Turkey, that were collected monthly between May and October over three years. Their research suggests that <i>Drosophila</i> collected in relatively cooler months should tend to have lower reproductive fitness, as is illustrated by the finding ______
+
+Which choice most effectively uses data from the table to complete the assertion?
+A. the average male wing centroid size was consistently smaller than the average female wing centroid size in all four months in the table.
+B. the average male wing centroid size was smaller in May than in July.
+C. the average female wing centroid size was 2.02 mm in July but was 2.29 mm in October.
+D. the average monthly low temperature was lower in May than in September.
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice B is correct. Cooler months should have smaller wings (lower fitness). May (average high 73°F) is cooler than July (87°F), and the average male wing size was smaller in May (1.98 mm) than in July (2.02 mm). C misreports the female sizes.
+
+
+188.
+
+<i>Memoirs of Elleanor Eldridge</i> is an 1838 historical account by Elleanor Eldridge and Frances Harriet Whipple Green. In the book, the authors assert that all people naturally have an emotional attachment to where they live, writing, ______
+
+Which quotation from Memoirs of Elleanor Eldridge most effectively illustrates the claim?
+A. “It should not be considered essential to the interest and value of a biography, that its subject be of exalted rank, or illustrious name.”
+B. “Home is home, to the lowly as well as the great; and no rank, or color, destroys its sacred character, its power over the mind, and the affections.”
+C. “Let us, dear reader, remember the punishment of idle curiosity, as taught in the true and affecting history [named] ‘Blue Beard;' and, striving to be content with the facts in the case, seek not to lift the veil, which the sensibility of true love, and feminine delicacy, have alike conspired to draw.”
+D. “Blessed are the slumbers of the innocent! They are kindlier than balm, and they refresh and gladden the spirit of childhood, like ministerings from a better world.”
+Answer: B
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice B is correct. Quotation B says home has power over the mind and affections of "the lowly as well as the great," regardless of rank or color, which illustrates a universal attachment to where one lives.
+
+
+189.
+
+Certain species, such as Mexican tetras (<i>Astyanax mexicanus</i>), lack functional eyes or ocular organs altogether and rely on other mechanisms for navigation. Xiaoying Chen and colleagues investigated such mechanisms in the Chinese red-headed centipede (<i>Scolopendra subspinipes mutilans</i>), which has no organs with photoreceptors (light-detecting cells) but can sense and avoid sunlight. The researchers placed individual specimens in a clear container (container 1) connected to a container covered in black tape (container 2) and then exposed the containers to simulated sunlight. They observed a rapid increase in the temperature of the centipedes’ antennae with the onset of exposure, followed by the centipedes' escape to container 2. Based on their observations, the researchers concluded that thermal receptors in the antennae are likely responsible for light detection in the centipedes.
+
+Which additional finding from Chen and colleagues’ study, if true, would best support the researchers’ conclusion?
+A. Chinese red-headed centipedes are more proficient at detecting light than other centipede species are.
+B. When body segments other than the centipedes’ antennae were monitored, the temperature of these body segments were found to increase in the presence of sunlight.
+C. The centipedes showed the same tendency to move to container 2 when simulated sunlight was accompanied by artificially reduced temperatures.
+D. When their antennae were covered with a reflective material, the centipedes remained exposed in container 1 for longer durations.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice D is correct. If covering the antennae with reflective material (blocking heating) kept centipedes in the lit container longer, that would show the antennae's heat sensing is responsible for detecting light.
+
+
+190.
+
+Studies of Cougar Population Density
+| Study authors | Location | Methods | Minimum density | Maximum density | Density range |
+| --- | --- | --- | --- | --- | --- |
+| Lindsey N. Rich et al. | Belize, Bolivia, Argentina | regular camera trapping | 0.30 | 6.50 | 6.20 |
+| Gregory A. Davidson et al. | Oregon (United States) | scat-detecting dogs | 2.31 | 5.50 | 3.19 |
+| Sean M. Murphy et al. | New Mexico (United States) | clustered camera trapping, GPS tracking of collars | 0.84 | 1.65 | 0.81 |
+| K. M. Proffitt et al. | Montana (United States) | biopsy darting, snow backtracking, counting remains | 3.20 | 5.60 | 2.40 |
+
+Density figures and ranges are given in cougars per 100 square kilometers.
+
+Researchers have used several different methods to determine the population density of cougars (<i>Puma concolor</i>). A student claims that the use of scat-detecting dogs produces the most precise results, with the smallest difference between minimum and maximum densities.
+
+Which choice best describes data from the table that weaken the student’s claim?
+A. Lindsey N. Rich et al. reported a density range of 6.20 individuals per 100 square kilometers despite the use of regular camera trapping.
+B. Gregory A. Davidson et al. reported a maximum density of 5.50 individuals per 100 square kilometers, which differed from that reported by some studies that used other methods.
+C. Sean M. Murphy et al. reported a density range that was substantially smaller than that reported by Lindsey N. Rich et al.
+D. Gregory A. Davidson et al. reported a density range greater than that reported by some studies that used other methods.
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice D is correct. The scat-detecting dog study's range was 3.19, but other studies had smaller ranges (Murphy 0.81, Proffitt 2.40), which contradicts the claim that dogs give the smallest range.
+
+
+191.
+
+Correlation between Model-Predicted and Participant-Reported Enjoyment Ratings, by Painting Style
+
+![Graph|420](tests/images/bank-rw-command-of-evidence/dec26-r443.svg)
+
+Neuroaesthetist Kiyohito Iigaya and colleagues developed a computational model to predict how much a person will enjoy a particular work of art on a scale from 1 (not at all) to 4 (very much) and then recruited participants to use the same scale to rate several sets of paintings in various styles. The team calculated the correlation between the ratings predicted by the model and those reported by the participants, with higher correlations indicating that predicted ratings were closer to reported ratings. Assuming participants P3 and P7 gave equal ratings to the impressionist paintings, the graph indicates that the model predicted ______.
+
+Which choice most effectively uses data from the graph to complete the statement?
+A. P3’s and P7’s ratings for impressionist paintings would differ from one another.
+B. P3 would derive more aesthetic pleasure from impressionist paintings than from cubist paintings.
+C. P3 would derive less aesthetic pleasure from impressionist paintings than from cubist paintings.
+D. P3’s and P7’s ratings for impressionist paintings would equal one another.
+Answer: A
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice A is correct. The model's predictions correlate with P3's ratings (0.42) much better than with P7's (0.29). If P3 and P7 reported equal ratings, the model's predicted ratings for the two must have differed.
+
+
+192.
+
+“The Monster" is an 1898 story by Stephen Crane. In the story, the character of Jim, a young boy, is playing in his yard while his father mows the lawn; while playing, Jim accidentally damages a peony (a flower). Crane emphasizes Jim’s energy and his distracted absorption in his play by writing, ______
+
+Which quotation from “The Monster” most effectively illustrates the claim?
+A. “Finally went to the peony and tried to stand it on its pins, resuscitated, but the spine of it was hurt, and it could only hang limply from his hand.”
+B. “[W]hen swung around the curve at the flower-bed, a wheel of his cart destroyed a peony.”
+C. “[Jim’s father] was shaving this lawn as if it were a priest’s chin.”
+D. “Little Jim was, for the time, engine Number 36, and he was making the run between Syracuse and Rochester. He was fourteen minutes behind time, and the throttle was wide open.”
+Answer: D
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Medium
+Explanation: Choice D is correct. Quotation D shows Jim imagining himself as a train engine running late "with the throttle wide open," which conveys his energy and absorption in his play.
+
+
+193.
+
+![Graph|520](tests/images/bank-rw-command-of-evidence/dec26-r452.svg)
+
+While US public charities, like Shriners Hospitals for Children, must file Form 990 yearly with the IRS, private foundations, such as the Ford Foundation, must file a different form, 990-PF. In addition, foundations that engage in certain prohibited activities must also file Form 4720 and pay penalty taxes on the money involved. Prohibited activities for private foundations include “self-dealing” (conducting activities that benefit foundation insiders), making taxable expenditures such as outlays for lobbying, and failing to cross a required threshold in making charitable distributions from income.
+
+The data in the graph best support which conclusion about organizations that filed Form 4720 in 2005?
+A. Those that engaged in self-dealing and those that had taxable expenditures collectively paid a greater portion of the total penalty than those that failed to meet the minimum charitable distribution requirement did.
+B. Those that failed to meet the minimum charitable distribution requirement must have paid higher penalties, on average, than those organizations that filed Form 990 but also filed Form 4720 for the same reason did.
+C. Those that engaged in self-dealing must have paid higher penalties, on average, than those that failed to meet the minimum charitable distribution requirement did.
+D. Those that failed to meet the minimum charitable distribution requirement filed a majority of the forms but did not pay a majority of the penalties.
+Answer: C
+Domain: Information and Ideas
+Skill: Command of Evidence
+Difficulty: Hard
+Explanation: Choice C is correct. Self-dealing filers submitted 9% of the forms but paid 40% of the penalties, while those failing the distribution requirement submitted 88% of the forms but paid 55%. So self-dealers paid much more on average.
 `});

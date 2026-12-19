@@ -5,7 +5,7 @@ title: Form, Structure, and Sense—Real Tests
 section: topic
 subject: rw
 category: Form, Structure, and Sense
-description: Question bank—Real Tests: 967 Form, Structure, and Sense questions from Drive RW Real Tests.
+description: Question bank—Real Tests: 1025 Form, Structure, and Sense questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -14885,4 +14885,948 @@ Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
 Explanation: Choice B is correct. The toy was introduced in 1911, and the next sentence uses the past tense (“wrote,” “was”), so the past “faced” is needed. Choices A and C are present, and Choice D is future.
+
+
+84.
+
+An upcoming exhibition will showcase Vincent van Gogh's drawing <i>Churchyard in Winter</i>, which Van Gogh ______ in the city of Nuenen nearly 150 years ago.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. completed
+B. is completing
+C. will complete
+D. has been completing
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice A is correct. "Nearly 150 years ago" calls for the simple past tense: "completed."
+
+
+85.
+
+Published in 1949, Gwendolyn Brooks's poem "Maxie Allen," consisting of terse lines infused with vivid images and pointed colloquial expressions, ______ Brooks's talent for creating nuanced verbal portraits in just a few deft phrases.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. have illustrated
+B. illustrates
+C. illustrate
+D. are illustrating
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice B is correct. The subject is the singular "poem" (the phrase "consisting of terse lines..." is a modifier), so the singular verb "illustrates" is needed.
+
+
+86.
+
+The objects stored in the lower drawers include a compass, two sighting instruments, and several ______ filled with measurements taken along the coast.
+
+Which choice completes the text according to the conventions of Standard English?
+A. notebook
+B. notebooks’
+C. notebooks
+D. notebook’s
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice C is correct. The sentence needs a plural noun with no possessive ("several notebooks filled with measurements").
+
+
+87.
+
+The coastal survey recorded several traces of human activity along the dunes, among ______ a footpath visible only under low evening light.
+
+Which choice completes the text according to the conventions of Standard English?
+A. them
+B. them;
+C. them,
+D. them were
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice A is correct. "Among them a footpath visible only under low evening light" is a phrase that completes the sentence; no punctuation is needed after "them," and adding a verb ("were") would leave the sentence ungrammatical.
+
+
+88.
+
+Carrying water samples through knee-deep snow, ______ before the last ferry left.
+
+Which choice completes the text according to the conventions of Standard English?
+A. there was little time for the volunteers to reach the dock
+B. the dock was reached by the volunteers
+C. the ferry schedule worried the volunteers
+D. the volunteers reached the dock
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice D is correct. The introductory phrase "Carrying water samples through knee-deep snow" must be followed by the people doing the carrying: "the volunteers."
+
+
+89.
+
+The audio guide invites visitors to locate the river on a map, follow its bends with a finger, and ______ where the old bridge crossed it.
+
+Which choice completes the text according to the conventions of Standard English?
+A. identification of
+B. identifying
+C. identified
+D. identify
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice D is correct. The series is "locate ..., follow ..., and identify ...": the third item must match the base-form verbs.
+
+
+90.
+
+Having sorted the fragments by thickness and matched their broken edges, ______ the bowl’s original dimensions.
+
+Which choice completes the text according to the conventions of Standard English?
+A. there was enough information for reconstructing
+B. the outline of the rim revealed
+C. the arrangement of pieces revealed
+D. the conservators could reconstruct
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice D is correct. The introductory phrase "Having sorted the fragments ... and matched their broken edges" must be followed by the people who did it: "the conservators."
+
+
+91.
+
+Unlike the paper in the first batch, the sheets made from the second mixture ______ their shape even after several hours in the damp room.
+
+Which choice completes the text according to the conventions of Standard English?
+A. retains
+B. has retained
+C. is retaining
+D. retain
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice D is correct. The subject is the plural "sheets," so the plural verb "retain" is needed.
+
+
+92.
+
+Working with small gears, ______ whether the teeth meet evenly.
+
+Which choice completes the text according to the conventions of Standard English?
+A. a lens helps the watchmaker check
+B. it is possible for the watchmaker to check
+C. the position of the lens reveals
+D. the watchmaker uses a lens to check
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice D is correct. The introductory phrase "Working with small gears" must be followed by the person working: "the watchmaker."
+
+
+93.
+
+Perched on a narrow shelf above the inlet, ______ for sailors approaching from the east.
+
+Which choice completes the text according to the conventions of Standard English?
+A. the eastern approach offers a view
+B. sailors use the lighthouse as a landmark
+C. there is a landmark that sailors recognize
+D. the lighthouse serves as a landmark
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice D is correct. "Perched on a narrow shelf above the inlet" describes the lighthouse, so the main clause must begin with "the lighthouse."
+
+
+94.
+
+The kiln cools unevenly after the fire is put out, its thick stone floor ______ heat long after the air inside has cooled.
+
+Which choice completes the text according to the conventions of Standard English?
+A. has retained
+B. will retain
+C. retaining
+D. retains
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice C is correct. "Its thick stone floor retaining heat ..." is an absolute phrase added after a comma; a finite verb would create a comma splice.
+
+
+95.
+
+Thin strips of veneer, including one no wider than a matchstick, ______ across the surface of the repaired cabinet in a fan pattern.
+
+Which choice completes the text according to the conventions of Standard English?
+A. has extended
+B. is extending
+C. extends
+D. extend
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice D is correct. The subject is the plural "strips" (the phrase "including one no wider than a matchstick" doesn't change that), so the plural verb "extend" is needed.
+
+
+96.
+
+When the exhibition opened yesterday, one of the two rooms ______ almost bare, although both had been crowded with tools the night before.
+
+Which choice completes the text according to the conventions of Standard English?
+A. was
+B. are
+C. have been
+D. were
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice A is correct. The subject is "one," which is singular, and the past tense matches "yesterday": "was."
+
+
+97.
+
+While ______ a footbridge for a drawing class, the students noticed that its reflection completed a circle beneath the arch.
+
+Which choice completes the text according to the conventions of Standard English?
+A. sketching
+B. sketched
+C. sketches
+D. to sketch
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice A is correct. "While sketching a footbridge" correctly modifies "the students," who were sketching.
+
+
+98.
+
+The only clock in the rehearsal rooms that chimes on the quarter hour ______ on the landing between two flights of stairs.
+
+Which choice completes the text according to the conventions of Standard English?
+A. hangs
+B. were hanging
+C. hang
+D. have hung
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice A is correct. The subject is the singular "clock" (the clause "that chimes on the quarter hour" modifies it), so the singular present-tense "hangs" is needed.
+
+
+99.
+
+Last winter, the survey team found smooth pebbles far above today’s shoreline, ______ that water once reached a higher level.
+
+Which choice completes the text according to the conventions of Standard English?
+A. they suggest
+B. has suggested
+C. suggesting
+D. suggest
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice C is correct. "Suggesting that water once reached a higher level" is a participial phrase describing the discovery; a finite verb after the comma would create a comma splice.
+
+
+100.
+
+After comparing each of the unsigned postcards with a dated sample, ______ that four of the cards were written by the same hand.
+
+Which choice completes the text according to the conventions of Standard English?
+A. the archivist concluded
+B. the postcards persuaded the archivist
+C. a conclusion reached by the archivist was
+D. the handwriting suggested to the archivist
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice A is correct. The person who compared the postcards (the archivist) must follow the introductory phrase "After comparing ...".
+
+
+101.
+
+A notch at the top of the easel allows the painter ______ the canvas without moving the easel’s feet.
+
+Which choice completes the text according to the conventions of Standard English?
+A. to tilt
+B. tilted
+C. tilts
+D. has tilted
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice A is correct. "Allows" takes the infinitive: "allows the painter to tilt the canvas."
+
+
+102.
+
+Established in 1935, the Rural Electrification Administration (REA) installed electrical systems in rural areas of the US. Historians believe that the REA ______ a part in the nation’s recovery from the Great Depression.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. playing
+B. played
+C. to play
+D. having played
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice B is correct. The sentence needs a finite past-tense verb for the subject "the REA": "played."
+
+
+103.
+
+<i>Youki and a Cat</i> is a painting by Léonard Tsuguharu Foujita, a French Japanese artist. Foujita created ______ in 1923.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. those
+B. it
+C. these
+D. them
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice B is correct. The pronoun refers to the singular painting <i>Youki and a Cat</i>, so "it" is correct.
+
+
+104.
+
+The epic poem <i>The Legend of Keret</i>, originally composed in Ugaritic, ______ written in the 14th century BCE.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. has been
+B. is
+C. was
+D. is being
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice C is correct. The poem was written in the 14th century BCE, a completed past event, so the simple past "was" is needed.
+
+
+105.
+
+At the Royal Academy of Dramatic Art in London, England, students can learn the world-famous Meisner technique. This technique emphasizes reacting naturally to one’s environment in a scene and ______ actors to focus less on their own movement and speech.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. are encouraging
+B. encourages
+C. have encouraged
+D. encourage
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice B is correct. The verb must agree with the singular subject "This technique" and be parallel with "emphasizes": "encourages."
+
+
+106.
+
+Trade with other societies was vital to the Egyptian Empire, which reigned in northeast Africa from around 1570 BCE to 1069 BCE. Its people profited by selling grain, gold, and linen, items that ______ greatly in demand.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. is
+B. was
+C. has been
+D. were
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice D is correct. The relative pronoun "that" refers to the plural "items" (grain, gold, and linen), and the context is past: "were."
+
+
+107.
+
+After the auction in 2011, some attendees were still shocked that Qi Baishi’s 1946 painting <i>Eagle Standing on Pine Tree</i> ______ for \$65.5 million that day.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. selling
+B. had sold
+C. sells
+D. to sell
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice B is correct. The sale happened before the attendees' shock, so the past perfect "had sold" is needed.
+
+
+108.
+
+Archived within the storied libraries of Timbuktu, a West African city prominent during the Mali Empire, is <i>Assemblies of Hariri</i>, one of the city’s hundreds of thousands of historical manuscripts, each of which ______ researchers insight into Timbuktu’s tenure as a center of trade and education.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. are offering
+B. offering
+C. offers
+D. offer
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice C is correct. The verb's subject is "each" (in "each of which"), which is singular: "offers."
+
+
+109.
+
+Some places that were once part of the Spanish Empire, such as Taiwan, reveal few traces of a past connection to Spain, linguistic or otherwise. In contrast, Chile broke free from the Spanish Empire in the nineteenth century yet still bears its imperial history in its language, Spanish ______ spoken by most current residents of Chile.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. is being
+B. being
+C. will be
+D. is
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Hard
+Explanation: Choice B is correct. "Spanish being spoken by most current residents of Chile" is an absolute phrase added after a comma. A finite verb ("is," "will be") would create a comma splice.
+
+
+110.
+
+Taking a deconstructionist approach to analyzing Tomas Rivera’s novel <i>And the Earth Did Not Devour Him</i> would lead a critic to focus on the linguistic structures inherent in the novel. On the other hand, a Frankfurt School analysis ______ on social dynamics and representations of class structures might yield a radically different interpretation of Rivera’s novel.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. focusing
+B. would focus
+C. focuses
+D. would be focusing
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice A is correct. "Focusing on social dynamics and representations of class structures" is a participial phrase modifying "analysis," whose main verb is "might yield."
+
+
+111.
+
+The parks of Baltimore, Maryland, seem to be making people happier. In 2022, a team of researchers ______ to find connections between the physical location in which a social media post was created and the content of that post analyzed geotagged social media posts from various sites in Baltimore. The team found that posts from the city’s parks contained more words associated with happiness than did the other posts.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. hoping
+B. was hoping
+C. hoped
+D. were hoping
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice A is correct. "Hoping to find connections ..." is a participial phrase describing the team; the sentence's main verb is "analyzed."
+
+
+112.
+
+The Andromedid meteor shower, which typically occurs between September 25 and December 6 each year, ______ on or around November 9, takes its name not from its parent body—comet 3D/Biela —but from Andromeda, the constellation closest to the shower’s origin point.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. will peak
+B. peaking
+C. is peaking
+D. peaks
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice B is correct. The main verb is "takes"; "peaking on or around November 9" is a participial phrase like the clause "which typically occurs..." that comes before it.
+
+
+113.
+
+In a 2024 study, Mouncef Sedrati et al. concluded that fossilized footprints excavated from a beach in Morocco date to between 83,000 and 98,000 years ago. The reliability of the dates that Sedrati et al. have posited, which were obtained through processes that determined when buried mineral grains surrounding the footprints were last exposed to sunlight, ______ in part upon the researchers’ exclusion of mineral grains that lacked adequate sun exposure before burial.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. having depended
+B. depends
+C. depending
+D. depend
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice B is correct. The subject is the singular "reliability," so the singular verb "depends" is needed.
+
+
+114.
+
+Reena Esmail’s classical composition “Blaze” incorporates a raag, a melodic framework used in Hindustani classical music, called Raag Vibhas. Often, interplay between the raag’s designated vadi and samvadi (the first- and second-most important notes, respectively) and its prescribed melodic sequences ______ a heavy mood.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. evokes
+B. evoking
+C. have evoked
+D. evoke
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Hard
+Explanation: Choice A is correct. The subject is the singular "interplay" (the phrase "between the raag's designated vadi and samvadi ... and its prescribed melodic sequences" modifies it), so the singular "evokes" is needed.
+
+
+115.
+
+The allocation of a new country dialing prefix (+370) to route incoming international calls ______ among the infrastructural changes necessitated by Lithuania’s 1991 split from the Soviet Union.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. was
+B. were
+C. have been
+D. are
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice A is correct. The subject is the singular "allocation," and the event is in the past: "was."
+
+
+116.
+
+It is widely known that New York City’s Museum of Modern Art (MoMA) ______ a vast collection of oil paintings, including Joan Miró’s <i>Still Life—Glove and Newspaper</i> and Max Weber’s <i>The Geranium</i>.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. housing
+B. houses
+C. to house
+D. to have housed
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice B is correct. The clause "that ... MoMA ______ a vast collection" needs a finite present-tense verb: "houses."
+
+
+117.
+
+Computer scientist Eva Zangerle has found distinct changes in song lyrics over time. Published in <i>Scientific Reports</i> in 2023, Zangerle’s analysis of over 12,000 English language songs across five musical genres ______ that lyrics have become more personal and emotionally charged over the past forty years.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. to show
+B. show
+C. showing
+D. shows
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice D is correct. The subject is the singular "analysis," so the singular verb "shows" is needed.
+
+
+118.
+
+A group of University of Ghana faculty known for advocating an approach to African Studies centered on cultural and linguistic studies, ______ from faculty such as J.H. Kwabena Nketia, St. Clair Drake, and others who envisioned a more expansive, interdisciplinary approach that included history, politics, and economics. The latter approach would win out, serving as the basis for the university’s new Institute of African Studies.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. the Shinnie Committee’s opposition came
+B. the Shinnie Committee met opposition
+C. there was opposition to the Shinnie Committee
+D. opposition to the Shinnie Committee came
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Hard
+Explanation: Choice B is correct. The introductory phrase "A group of University of Ghana faculty known for advocating ..." describes the Shinnie Committee, so the committee must be the subject that follows: "the Shinnie Committee met opposition."
+
+
+119.
+
+Olga Albizu’s 1967 painting <i>Radiante</i> is a striking and thought-provoking work of art. Fittingly, curator E. Carmen Ramos decided ______ it in a 2013 exhibition at the Smithsonian American Art Museum.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. include
+B. to include
+C. including
+D. included
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice B is correct. "Decided" is followed by an infinitive: "decided to include it."
+
+
+120.
+
+Contemporary board game designers have found unprecedented opportunities through crowdfunding platforms. This direct-to-consumer model allows independent creators to develop complex or niche game concepts that might not otherwise receive traditional publishing support because creative freedom in conventional board game publishing houses ______ frequently sacrificed for mass-market appeal and commercial profit margins.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. is
+B. are
+C. being
+D. were
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice A is correct. The subject of the clause is the singular "creative freedom," and the context is present: "is."
+
+
+121.
+
+The complex interplay of vegetation created when chaparral shrublands intersect with other ecological communities, forming transitional areas known as ecotones, ______ fascinating opportunities for researchers to examine how soil pH, texture, and water-holding capacity determine these community boundaries.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. present
+B. have presented
+C. presents
+D. presenting
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Hard
+Explanation: Choice C is correct. The subject is the singular "interplay" (the long modifiers don't change that), so the singular "presents" is needed.
+
+
+122.
+
+Researchers analyzed six preserved pieces of tree resin found at the Huseby Klev archaeological site in Sweden. Likely chewed by Mesolithic humans to produce an adhesive, the resin samples contained dental impressions made by human teeth during the Mesolithic era. Each of the ______ distinctive characteristics enabled the researchers to determine that the resin was chewed by unique individuals: three children between the ages of five and eleven and three adolescents under twenty years of age.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. samples tooth marks’
+B. samples’ tooth mark’s
+C. sample’s tooth marks
+D. samples’ tooth marks’
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Hard
+Explanation: Choice D is correct. "Each of the samples'" refers to the tooth marks of several samples (plural possessive), and the "distinctive characteristics" belong to the tooth marks (plural possessive): "samples' tooth marks'."
+
+
+123.
+
+On December 6, 2012, the <i>Navajo Times</i> ______ a profile of Casamero Lake Chapter (Tsétah To ‘Alk’oli), which is one of the 110 chapters of the Navajo Nation (Naabeeho Binahasdzo). The article was later included in a book series called <i>Exploring the Navajo Nation Chapter by Chapter</i>.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. publishes
+B. will publish
+C. published
+D. is publishing
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice C is correct. The article appeared on December 6, 2012, a completed past event: "published."
+
+
+124.
+
+The melodica is a wind instrument with similarities to a harmonica or accordion. Typically having between 32 and 37 keys, ______ when air blown through it vibrates an individual reed for each key.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. the sound of the instrument is produced
+B. the production of sound in the instrument occurs
+C. the instrument produces sound
+D. sound is produced in the instrument
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice C is correct. "Typically having between 32 and 37 keys" describes the instrument, so "the instrument" must follow the comma.
+
+
+125.
+
+As an object-oriented computer programming language, Groovy is used by coders like Black Girls Code founder Kimberly Bryant ______ programs by manipulating “objects” (that is, specifically defined variables or combinations of variables) into interacting with each other. Conversely, Small Basic, used in software development and educational instruction, is not an object-oriented language.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. created
+B. to create
+C. create
+D. is creating
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice B is correct. "Used by coders ... to create programs" uses an infinitive of purpose after "used."
+
+
+126.
+
+While we came to see the famous artworks inside the Tokyo National Museum in Japan, it was the building itself that dazzled us the most. The building, we later learned, ______ by Le Corbusier.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. was designed
+B. are designed
+C. have been designed
+D. were designed
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice A is correct. The subject is the singular "building," and the past passive "was designed" fits.
+
+
+127.
+
+The 1958 poem “<i>The Ghost’s Leavetaking</i>” by American author Sylvia Plath ______ the first use of the word “dreamscape.”
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. contains
+B. to contain
+C. having contained
+D. containing
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice A is correct. The subject "poem" needs a finite present-tense verb: "contains."
+
+
+128.
+
+In 2024, the organization Portals.org, whose public sculptures connect cities through livestreams, partnered with a space media company to add real-time orbital views of Earth to Portals installations in Dublin, Vilnius, and Lublin. Viewers experience the “overview effect,” a cognitive and emotional phenomenon astronauts report when seeing Earth as whole without national boundaries. A powerful complement to the Portals’ city-to-city connections, ______
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. those who experience this orbital perspective can see humanity's essential unity.
+B. those who experience it are enabled by this orbital perspective to see humanity's essential unity.
+C. humanity's essential unity can be seen by those who experience this orbital perspective
+D. this orbital perspective enables those who experience it to see humanity's essential unity.
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Hard
+Explanation: Choice D is correct. The introductory phrase "A powerful complement to the Portals' city-to-city connections" describes the orbital perspective, so "this orbital perspective" must come right after the comma.
+
+
+129.
+
+Winchell and her colleagues conducted a series of studies exploring how anole species adapt to urban environments: The Puerto Rican crested anole proved ideal for their research because this species thrives both in forested areas and in heavily developed cities across Puerto Rico, ______ Winchell's team to compare urban and forest populations living in relatively close proximity.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. allowed
+B. allows
+C. allowing
+D. this allowed
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice C is correct. "Allowing Winchell's team to compare..." is a participial phrase describing the result of the species thriving in both settings; a finite verb after the comma would create a comma splice.
+
+
+130.
+
+Elected as the state's superintendent of education by Louisiana's voters in 1872, William G. Brown ______ one of the nearly two thousand African Americans who held public office during the decade following the Civil War.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. were
+B. was
+C. have been
+D. are
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice B is correct. The subject is the singular "William G. Brown," and the event is in the past: "was."
+
+
+131.
+
+Editorial writers at the newspaper ______ by a strict style guide, and even senior columnists must submit drafts for a desk check before any piece can be printed.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. are bound
+B. are binding
+C. bind
+D. have bound
+Answer: A
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice A is correct. The writers are governed by the style guide, so the passive "are bound" is needed.
+
+
+132.
+
+The orchestra, along with its guest soloists, ______ scheduled to rehearse in the main hall before the evening performance.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. are
+B. have been
+C. is
+D. were
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice C is correct. The subject is the singular "orchestra" ("along with its guest soloists" doesn't make it plural), so "is" is needed.
+
+
+133.
+
+The team completed the prototype three weeks ahead of schedule, which the manager called ______ everyone’s careful planning.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. a testament
+B. a testaments to
+C. a testament to
+D. testaments
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice C is correct. The idiom is "a testament to": the early completion was a testament to everyone's careful planning.
+
+
+134.
+
+The museum’s new wing, ______ in a sweeping curve of glass, was designed to contrast with the heavy stone of the original building.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. is curving
+B. curves
+C. curve
+D. curved
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice D is correct. "Curved in a sweeping curve of glass" is a participial phrase describing the new wing; the sentence's main verb is "was designed."
+
+
+135.
+
+Each ticket grants one entry; group organizers may purchase ______ tickets in advance at a discount.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. addition
+B. additional
+C. additionally
+D. adds
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice B is correct. The adjective "additional" modifies the noun "tickets."
+
+
+136.
+
+The experiment required precise temperature control, so the researchers monitored the chamber ______ for three consecutive days.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. careful
+B. carefully
+C. care
+D. cared
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice B is correct. The adverb "carefully" modifies the verb "monitored."
+
+
+137.
+
+Dr. Lin’s findings, published after a decade of fieldwork, ______ the first comprehensive map of the region’s migratory routes.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. becomes
+B. become
+C. becoming
+D. to become
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice B is correct. The subject is the plural "findings," so the plural verb "become" is needed.
+
+
+138.
+
+<i>The Aeneid</i> is an epic poem that dates back to the 1st century BCE. ______ epic exists in many languages today but was originally composed in Latin.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. These
+B. Those
+C. This
+D. All
+Answer: C
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice C is correct. The singular noun "epic" needs the singular determiner "This," which refers to <i>The Aeneid</i> just mentioned.
+
+
+139.
+
+The Farm Credit Administration (FCA), established in 1933, helped US farmers with financing. Historians believe that the ______ recovery from the Great Depression.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. FCA’s contributed to the nations
+B. FCA contributed to the nation’s
+C. FCA’s contributed to the nation’s
+D. FCA contributed to the nations
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice B is correct. "The FCA" is the subject (no possessive), and the recovery belongs to the nation (singular possessive): "the nation's recovery."
+
+
+140.
+
+Despite differences in history, language, and geography, the geopolitical entities that constitute the South Pacific regions of Micronesia, Melanesia, and Polynesia share one feature: ______ an island or a group of islands. For example, the Torres Strait Islands in Melanesia is a territory that is part of Australia and consists of almost 300 islands lying in the strait between Australia and New Guinea.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. all of them are
+B. each of them is
+C. all of them is
+D. each of them are
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Medium
+Explanation: Choice B is correct. "Each" is singular, so it takes the singular "is": "each of them is an island or a group of islands."
+
+
+141.
+
+A group of late twentieth-century Nigerian artists based in Nsukka that included Uche Okeke and Obiora Udechukwu, ______ a form of Igbo art called <i>uli</i>.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. the works of the Nsukka School artists were known for integrating
+B. the Nsukka School artists’ works were known for integrating
+C. what the Nsukka School artists were known for was integrating into their works
+D. the Nsukka School artists were known for integrating into their works
+Answer: D
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Hard
+Explanation: Choice D is correct. The introductory phrase "A group of ... Nigerian artists based in Nsukka ..." must be followed by the artists themselves: "the Nsukka School artists were known for integrating..."
+
+
+142.
+
+When, on January 1, 2001, Judy Martz ______ serving as the governor of Montana, she became the state’s first female chief executive.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?
+A. begins
+B. began
+C. has begun
+D. will begin
+Answer: B
+Domain: Standard English Conventions
+Skill: Form, Structure, and Sense
+Difficulty: Easy
+Explanation: Choice B is correct. January 1, 2001 is in the past and matches "became": "began."
 `});

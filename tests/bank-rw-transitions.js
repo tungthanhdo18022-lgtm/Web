@@ -5,7 +5,7 @@ title: Transitions—Real Tests
 section: topic
 subject: rw
 category: Transitions
-description: Question bank—Real Tests: 750 Transitions questions from Drive RW Real Tests.
+description: Question bank—Real Tests: 800 Transitions questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -11584,4 +11584,822 @@ Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
 Explanation: Choice A is correct. The text describes B. pumilio’s reference organism as a holotype, the exact specimen first described. G. inflata’s reference organism is a neotype, which “is not the exact specimen originally described.” “By contrast” signals this difference. “Moreover” adds a similar point, “Admittedly” concedes a point, and “For instance” introduces an example, none of which fits two contrasting types.
+
+
+80.
+
+As part of a study, participants were asked to list animals they thought of as "charismatic," which was defined as "attractive, fascinating, or appealing." Researchers compiled the responses into a single list and found that the elephant and the crocodile both landed in the top twenty. ______ no animal outranked the tiger.
+
+Which choice completes the text with the most logical transition?
+A. In other words,
+B. Still,
+C. For example,
+D. As a result,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice B is correct. The elephant and crocodile made the top twenty, but the tiger still outranked every animal. "Still" signals this contrast with what came before (despite these popular animals, none outranked the tiger).
+
+
+81.
+
+In 1819, French mathematician Sophie Germain began to develop a proof of Fermat's last theorem—a famous math problem first postulated in 1637 and, before Germain's era, only validated for a few specific cases—for an entire subset of exponents. ______ though Germain wasn't able to fully prove the theorem, her approach was the first to posit a generalized proof, which advanced algebraic number theory and helped pave the way for the eventual full proof of the theorem in 1995.
+
+Which choice completes the text with the most logical transition?
+A. To that end,
+B. Even so,
+C. Hence,
+D. Ultimately,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice D is correct. The sentence gives the final result of Germain's work after describing how she began it, so "Ultimately" fits.
+
+
+82.
+
+Many English adjectives share a linguistic origin with their associated nouns, like the adjective "monetary" and the noun "money," both of which come from the Latin "monetarius." ______ some adjectives do not share an origin with their associated nouns. For example, the adjective "canine" ultimately comes from the Latin "canis," while its associated noun, "dog," comes from the Old English "docga."
+
+Which choice completes the text with the most logical transition?
+A. Subsequently,
+B. Specifically,
+C. For this reason,
+D. Nevertheless,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. The previous sentence says many adjectives share an origin with their nouns; this sentence gives the contrasting fact that some don't. "Nevertheless" signals that contrast.
+
+
+83.
+
+Rina gave each envelope a number before opening it so the contents could later be matched to the sender. ______ she opened the envelopes and laid the sheets in numbered rows.
+
+Which transition most logically connects the ideas in the text?
+A. For instance,
+B. Otherwise,
+C. Nevertheless,
+D. Next,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. Rina first numbered the envelopes, then opened them: "Next" shows this sequence.
+
+
+84.
+
+On the valley floor the surveyors could drive stakes directly into deep soil. Along the rim, ______ a thin layer of soil covered solid rock, so the crew anchored its markers in drilled holes.
+
+Which transition most logically connects the ideas in the text?
+A. in contrast,
+B. in consequence,
+C. similarly,
+D. for instance,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice A is correct. The valley floor had deep soil, but the rim had only a thin layer over rock: "in contrast" signals the difference.
+
+
+85.
+
+Lea replaced the numbered seats at a workshop with a single curved bench. ______ she made it possible for a group of five to sit together without moving any furniture.
+
+Which transition most logically connects the ideas in the text?
+A. Previously,
+B. For comparison,
+C. In doing so,
+D. In spite of this,
+Answer: C
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice C is correct. Replacing the seats with a bench is the action by which Lea made group seating possible: "In doing so" connects the action to its result.
+
+
+86.
+
+The journal uses a double-anonymous review process. ______ neither the authors nor the reviewers are told the others’ names during evaluation.
+
+Which transition most logically connects the ideas in the text?
+A. At the same time, however,
+B. Subsequently,
+C. On the contrary,
+D. In other words,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. The second sentence restates what "double-anonymous" means: "In other words."
+
+
+87.
+
+To exhibit a long scroll without unrolling it completely, a curator wound its ends around two rollers. ______ she made it possible to change the visible scene while keeping most of the paper supported.
+
+Which transition most logically connects the ideas in the text?
+A. On the contrary,
+B. By doing so,
+C. As an alternative,
+D. For instance,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice B is correct. Winding the ends around rollers is how the curator made scene changes possible: "By doing so."
+
+
+88.
+
+A photographer can keep a moving cyclist sharp by following the rider with the camera. The stationary buildings behind the rider, ______ often appear as streaks across the image.
+
+Which transition most logically connects the ideas in the text?
+A. for instance,
+B. likewise,
+C. in other words,
+D. by contrast,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. The cyclist stays sharp, but the buildings appear as streaks: "by contrast" marks the difference.
+
+
+89.
+
+A bookbinder backed the brittle sheet with thin paper. The backing shared the strain whenever the page was turned. That redistribution of force, ______ reduced the risk of a new tear.
+
+Which transition most logically connects the ideas in the text?
+A. for example,
+B. in turn,
+C. on the contrary,
+D. by comparison,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice B is correct. The redistribution of force was a result of the backing, and it in turn reduced the risk of a tear: "in turn" shows this chain of effects.
+
+
+90.
+
+In a shadow play, an actor draws a paper figure closer to the lamp while keeping the lamp and screen fixed. ______ the shadow cast by the figure grows larger on the screen.
+
+Which transition most logically connects the ideas in the text?
+A. By contrast,
+B. As the figure moves,
+C. As an alternative,
+D. Before that movement begins,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice B is correct. The sentence describes what happens while the figure is drawn closer: "As the figure moves" connects the movement to the growing shadow.
+
+
+91.
+
+Seen from the street, the gold lettering on the theater seems to glow from within. ______ the letters contain no bulbs. Lamps concealed in the cornice above them light their polished faces.
+
+Which transition most logically connects the ideas in the text?
+A. In fact,
+B. For the same reason,
+C. Subsequently,
+D. As a result,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice A is correct. The letters seem to glow from within, but actually they contain no bulbs: "In fact" introduces the surprising truth.
+
+
+92.
+
+A railway museum lets visitors turn the handle on a stationary handcar. ______ the car is bolted to the floor for safety, so turning the handle moves the wheels without moving the car across the room.
+
+Which transition most logically connects the ideas in the text?
+A. For the opposite reason,
+B. By comparison,
+C. Earlier,
+D. Of course,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice D is correct. "Of course" introduces an obvious, expected point that explains the handle doesn't move the car.
+
+
+93.
+
+To make a map of the channel, Arun first marked the shoreline at low tide. He spent the next hour measuring depths offshore. ______ he transferred both sets of measurements to the same sheet of tracing paper.
+
+Which transition most logically connects the ideas in the text?
+A. Likewise,
+B. Finally,
+C. For instance,
+D. On the contrary,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice B is correct. Transferring both measurements to one sheet is the last step after marking the shoreline and measuring depths: "Finally."
+
+
+94.
+
+The survey documented a shift in the town’s working hours after the new ferry began running. ______ it recorded a change in where commuters bought breakfast, a result that had little to do with the duration of the workday.
+
+Which transition most logically connects the ideas in the text?
+A. In addition,
+B. In other words,
+C. For instance,
+D. For that reason alone,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice A is correct. The survey recorded a second, separate finding (where commuters bought breakfast) beyond the change in working hours: "In addition."
+
+
+95.
+
+Archivists found a thumb-sized drawing inside the back cover of an old road atlas. ______ in the narrow space between the binding cloth and the cardboard, someone had sketched the missing bridge.
+
+Which transition most logically connects the ideas in the text?
+A. Conversely,
+B. Previously,
+C. There,
+D. In return,
+Answer: C
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice C is correct. "There" refers back to the place just mentioned (inside the back cover) and specifies where the bridge was sketched.
+
+
+96.
+
+The antenna had been placed behind a steel panel that weakened incoming radio signals. ______ the first set of measurements understated the strength of the signal outside the building.
+
+Which transition most logically connects the ideas in the text?
+A. Consequently,
+B. Meanwhile, in a separate experiment,
+C. For instance,
+D. By contrast,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice A is correct. The steel panel weakened the signals, so as a result the measurements understated the signal: "Consequently."
+
+
+97.
+
+The machinist could judge tiny differences in width by touch. ______ when a gauge registered two brass strips as the same width, she correctly identified the wider one, as a more sensitive instrument later confirmed.
+
+Which transition most logically connects the ideas in the text?
+A. Nevertheless,
+B. For example,
+C. In the meantime,
+D. By contrast,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice B is correct. The gauge example illustrates the machinist's ability to judge differences by touch: "For example."
+
+
+98.
+
+During the Rhaetian, an age spanning 201.4 to 208.5 million years ago, Earth underwent many significant geologic and evolutionary changes. ______ it experienced not only the formation of the Andes in South America but also the rise of archosaurs as a dominant species.
+
+Which choice completes the text with the most logical transition?
+A. In addition,
+B. In particular,
+C. By comparison,
+D. Likewise,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice B is correct. The second sentence gives specific examples of the "many significant ... changes" mentioned before: "In particular."
+
+
+99.
+
+In a given rock formation, Hettangian rock from 201 million years ago might directly abut Eifelian rock from 393.3 million years ago, with millions of years of material missing in between. ______ time did not stand still during these intervening years; the unaccounted-for sedimentary material was likely removed from the stratigraphic record via erosion and weathering.
+
+Which choice completes the text with the most logical transition?
+A. As a result,
+B. In particular,
+C. Of course,
+D. On the contrary,
+Answer: C
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Hard
+Explanation: Choice C is correct. The missing rock might suggest that nothing happened during those years; "Of course" introduces the obvious point that time did pass and the material was removed by erosion.
+
+
+100.
+
+The Hornbostel-Sachs system classifies musical instruments by how they produce sound. For example, an instrument that is popular in China called the guqin produces sound primarily through the vibration of its strings. ______ under the Hornbostel-Sachs system, the guqin is a chordophone.
+
+Which choice completes the text with the most logical transition?
+A. Furthermore,
+B. Similarly,
+C. Instead,
+D. Thus,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. The guqin makes sound through vibrating strings, so it follows that it is classified as a chordophone: "Thus."
+
+
+101.
+
+At Storm King Art Center, an outdoor sculpture park in New York, Forrest Myers’s <i>Mantis</i> is exposed to rain, snow, heat, and humidity. ______ it remains in good condition due to its material: Myers’s sculpture is made of corrosion-resistant steel.
+
+Which choice completes the text with the most logical transition?
+A. In addition,
+B. As a result,
+C. That said,
+D. On the contrary,
+Answer: C
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice C is correct. Exposure to harsh weather would suggest damage, yet the sculpture stays in good condition: "That said" introduces this qualification.
+
+
+102.
+
+Every US state has an associated state soil, which is typically selected by a group of experts, then passed through the state legislature to receive its official designation. For example, Kentucky’s Crider soil was formally designated in 1990, and Maine’s Chesuncook soil in 1999. ______ years pass between a soil’s selection and official designation, as the legislative process can be notoriously slow.
+
+Which choice completes the text with the most logical transition?
+A. In many cases,
+B. Similarly,
+C. Indeed,
+D. Therefore,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice A is correct. The sentence describes something that frequently (but not always) happens: "In many cases" years pass between selection and designation.
+
+
+103.
+
+The Johor Sultanate, a sea power on the Malay Peninsula that reached its height around 1600 CE, is considered a thalassocracy—a geopolitical entity whose hegemony resulted from control of the sea rather than of land. Historians classify thalassocracies as distinct from tellurocracies, or land-based powers. ______ the Spanish Empire (1500s–1900s CE) is known for both land and sea supremacy.
+
+Which choice completes the text with the most logical transition?
+A. Of course, the distinction is not always so neat:
+B. Likewise, thalassocracies are sea-based powers:
+C. In other words, empires are classified according to their source of power:
+D. For example, tellurocracies have long overpowered their rivals:
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Hard
+Explanation: Choice A is correct. The text sets up a neat distinction between sea and land powers, then gives the Spanish Empire as a case with both. "Of course, the distinction is not always so neat:" introduces that exception.
+
+
+104.
+
+During many historic New York City parades, including the 1936 ticker-tape parade for US Olympic gold medalist Jesse Owens, the ribbonlike swirls descending on the scene were paper spools from “tickers,” telegraph machines that were used to transmit stock prices. ______ the tickers had long since been retired by the time of the parade for the New York Rangers in 1994. Then, shredded standard paper enriched the celebration.
+
+Which choice completes the text with the most logical transition?
+A. Of course,
+B. As a result,
+C. For example,
+D. In addition,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice A is correct. "Of course" signals the expected fact that tickers had been retired long before 1994, which explains why shredded paper was used instead.
+
+
+105.
+
+Japanese conceptual artist On Kawara focused his artistic career on recording the passage of time in simple ways. For example, <i>MAR.24,1974</i> is one of over three thousand paintings by Kawara on which he recorded the date in bold white strokes on a monochrome background. ______ <i>I Got Up at 8.18 A. M., Jun 22 1977</i> is one of a series of postcards—this one of New York City’s Greenwich Village—that Kawara titled after the postcard’s message, which informed a friend of when Kawara got up that day.
+
+Which choice completes the text with the most logical transition?
+A. In fact,
+B. First of all,
+C. Similarly,
+D. Regardless,
+Answer: C
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice C is correct. The second work also records ordinary time (when Kawara got up) in a simple way, like the date paintings: "Similarly."
+
+
+106.
+
+In 2005, notoriously shy American singer-songwriter Ray LaMontagne saw his life change with the success of his hit single “Trouble.” That year, he performed more than thirty live sets, including at O2 Shepherd’s Bush Empire in London, England, and the Berklee Performance Center in Boston, United States; ______ he’d performed fewer than a dozen times in 2004.
+
+Which choice completes the text with the most logical transition?
+A. often,
+B. on the other hand,
+C. similarly,
+D. additionally,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice B is correct. More than thirty sets in 2005 is contrasted with fewer than a dozen in 2004: "on the other hand."
+
+
+107.
+
+Weather scientists use specialized balloons to gather important information about the atmosphere. ______ they fill a large latex balloon with hydrogen or helium gas. Then, they launch the balloon into the atmosphere. As it travels, they monitor the balloon’s path to collect temperature, humidity, and pressure readings at different altitudes.
+
+Which choice completes the text with the most logical transition?
+A. However,
+B. Similarly,
+C. Yesterday,
+D. First,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. Filling the balloon is the first step, followed by "Then": "First."
+
+
+108.
+
+The ancient Persians eventually united under a great king named Cyrus, who ruled their vast empire. ______ they had lived as separate independent tribes with their own local leaders and customs.
+
+Which choice completes the text with the most logical transition?
+A. Therefore,
+B. Similarly,
+C. Additionally,
+D. Previously,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. Before uniting under Cyrus, the Persians lived as separate tribes: "Previously."
+
+
+109.
+
+In 1965, Morrie Turner's comic strip <i>Wee Pals</i> became the first strip by a Black cartoonist to be syndicated, appearing in newspapers around the country. ______ Aaron McGruder (<i>The Boondocks</i>), Stephen Bentley (<i>Herb and Jamaal</i>), and many more Black cartoonists achieved syndication as well.
+
+Which choice completes the text with the most logical transition?
+A. In other words,
+B. Subsequently,
+C. Earlier,
+D. Instead,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice B is correct. The other cartoonists achieved syndication after Turner did in 1965: "Subsequently."
+
+
+110.
+
+The moon Elara orbits Jupiter in the same direction that the planet rotates. ______ Elara’s orbit is described as prograde. Mneme, another of Jupiter’s moons, orbits in the opposite direction, so its orbit is described with the opposite term: retrograde.
+
+Which choice completes the text with the most logical transition?
+A. In reality,
+B. Nevertheless,
+C. Next,
+D. Hence,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. Elara orbits in the same direction as Jupiter rotates, so its orbit is therefore called prograde: "Hence."
+
+
+111.
+
+Roller hockey, a form of hockey that uses wheeled skates, was not a medal sport at the 1992 Barcelona Summer Olympic Games. ______ roller hockey was featured at the Games as a demonstration sport. Demonstration sports have been featured at past Olympics to showcase lesser-known or regionally significant sports.
+
+Which choice completes the text with the most logical transition?
+A. Rather,
+B. Additionally,
+C. For example,
+D. Thus,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice A is correct. Roller hockey wasn't a medal sport; instead, it was a demonstration sport: "Rather."
+
+
+112.
+
+As a federalist, Virginia lawyer and politician Alexander White favored the US Constitution’s provisions for a strong centralized government and supported the document’s ratification; ______ essays he published in the Winchester <i>Virginia Gazette</i> in January 1788 under the pseudonym “An Independent Freeholder” disparaged the arguments of the anti-federalists, who opposed the Constitution’s adoption.
+
+Which choice completes the text with the most logical transition?
+A. fittingly,
+B. in other words,
+C. nevertheless,
+D. by comparison,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice A is correct. Publishing essays attacking the anti-federalists fits White's support for the Constitution: "fittingly."
+
+
+113.
+
+Space scientist Stefanie Milam is excited about the potential of the new James Webb Space Telescope (JWST). Unlike its predecessor, the Hubble Telescope, the JWST is primarily an infrared telescope. Most light from distant galaxies is infrared; ______ the JWST can provide Milam and her team much more information about these galaxies than the Hubble could.
+
+Which choice completes the text with the most logical transition?
+A. hence,
+B. for instance,
+C. in contrast,
+D. alternatively,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice A is correct. Because most light from distant galaxies is infrared, it follows that an infrared telescope can provide more information: "hence."
+
+
+114.
+
+Nickel is one of a variety of potentially useful trace elements contained in the chemical-rich brine that remains after seawater is purified through desalination. However, routine extraction of nickel and other such elements from brine is not yet technologically or economically feasible. ______ most trace elements have only been extracted from seawater on an experimental basis.
+
+Which choice completes the text with the most logical transition?
+A. In doing so,
+B. Similarly,
+C. To date,
+D. Finally,
+Answer: C
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice C is correct. Routine extraction isn't yet feasible, so up to now trace elements have only been extracted experimentally: "To date."
+
+
+115.
+
+In 2022, researchers at the University of Southern Denmark analyzing underwater hearing in human subjects used calibrated hydrophones, anechoic chambers, and other sophisticated acoustic tools to precisely measure how the ear perceives sound at different head positions. ______ similarly specialized diving equipment, such as neoprene hoods and oxygen tanks, was eschewed in favor of a simple pair of goggles.
+
+Which choice completes the text with the most logical transition?
+A. Therefore,
+B. For example,
+C. In addition,
+D. However,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice D is correct. Sophisticated acoustic tools were used, but specialized diving gear was avoided in favor of simple goggles: "However" marks this contrast.
+
+
+116.
+
+The La Venta archaeological site is located in our home state of Tabasco, Mexico. ______ a 24-ton stone statue of a human head was left behind by the ancient Olmec civilization. In the nearby state of Veracruz was another stone statue that weighs 13 tons.
+
+Which choice completes the text with the most logical transition?
+A. In other words,
+B. Here,
+C. Similarly,
+D. Therefore,
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice B is correct. "Here" refers back to the La Venta site just mentioned, where the statue was left.
+
+
+117.
+
+When the first railroads were built in Australia in the 1800s, a variety of track sizes (gauges) were used across the continent, resulting in what historians call the “railway gauge muddle.” The Victorian Goldfields Railway line in Victoria used broad tracks. ______ the Ginger Factory Railway line in Queensland used narrow gauge tracks.
+
+Which choice completes the text with the most logical transition?
+A. In fact,
+B. Likewise,
+C. For example,
+D. Meanwhile,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice D is correct. The Queensland line with narrow tracks existed at the same time as Victoria's broad-gauge line, illustrating the "muddle": "Meanwhile."
+
+
+118.
+
+In the West African country of Togo, the percentage of the population living in cities rose from 40.1% to 42.8% between 2015 and 2020. ______ urbanization rates climbed across West Africa as a whole, rising 3.2 percentage points in that five-year period.
+
+Which choice completes the text with the most logical transition?
+A. Eventually,
+B. In other words,
+C. Concurrently,
+D. For example,
+Answer: C
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice C is correct. Urbanization in Togo rose during the same years that it rose across West Africa: "Concurrently."
+
+
+119.
+
+In contrast to first-past-the-post electoral processes, the proportional representation system by which Switzerland's National Council is elected begins with citizens casting their votes not for specific candidates but for political parties. ______ once the votes have been tabulated, each party is awarded a number of seats proportional to the number of votes it received.
+
+Which choice completes the text with the most logical transition?
+A. In other words,
+B. Conversely,
+C. However,
+D. Then,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. Tabulating the votes and awarding seats is the next step after citizens vote: "Then."
+
+
+120.
+
+When ordering the branches of the Yukon River system by Hack's method, one begins with the riverway's lowest point, the Yukon River.
+
+______ when using Strahler’s method, one begins at the top of the river system, with the Alatna River and other tributaries fed by the riverway’s source, Alaska's Llewellyn Glacier.
+
+Which choice completes the text with the most logical transition?
+A. Alternatively,
+B. In other words,
+C. Indeed,
+D. Specifically,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice A is correct. Hack's method begins at the lowest point; Strahler's method offers a different approach, beginning at the top: "Alternatively."
+
+
+121.
+
+Cornelia Konrads is a German sculptor who creates art that seems to be part of its surroundings. Her sculpture entitled <i>knotty stilts</i> is built on the wall of a university building in the United States. ______ appearing as two support beams knotted together against the wall, it is cleverly placed into its environment, serving as an example of Konrads’s approach.
+
+Which choice completes the text with the most logical transition?
+A. There,
+B. However,
+C. For instance,
+D. Later,
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice A is correct. "There" refers back to the wall of the university building where the sculpture is built.
+
+
+122.
+
+Stargazers who looked up at the right time (and with the right protective equipment) on March 6, 1905, were able to enjoy the beautiful totality of an annular solar eclipse. ______ Spectators had just seven minutes, fifty-eight seconds to watch the dramatic moment when the moon almost entirely blocks the sun.
+
+Which choice completes the text with the most logical transition?
+A. In fact, such phenomena are fairly common.
+B. The phenomenon was brief, though.
+C. Eventually, the event concluded as expected.
+D. However, this wasn’t all they saw.
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Hard
+Explanation: Choice B is correct. The next sentence says spectators had just under eight minutes to watch, which explains that the phenomenon was brief. "The phenomenon was brief, though." sets this up.
+
+
+123.
+
+Physicists hailed the 2012 detection of the Higgs boson as confirming the account of particle mass laid out in the Standard Model of particle physics (SM), ______ other theories, including causal dynamical triangulation, have been developed to resolve that deficit.
+
+Which choice completes the text with the most logical transition?
+A. so although the SM elegantly presents three fundamental forces,
+B. and given the praise the SM received at that time,
+C. but since the lack of a quantum theory of gravity doesn’t negate the SM’s usefulness,
+D. yet because the SM fails to address the lack of a quantum theory of gravity,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Hard
+Explanation: Choice D is correct. The SM was confirmed but doesn't address a quantum theory of gravity, which is the "deficit" other theories try to resolve. Choice D sets up this contrast and the reason for the other theories.
+
+
+124.
+
+A work of literature can be analyzed in a number of ways. ______ Zora Neale Hurston’s novel <i>Their Eyes Were Watching God</i> could be analyzed using a gender studies approach that focuses on its gender dynamics. Or one could use a New Critical approach, paying attention to the formal elements at play in Hurston's work.
+
+Which choice completes the text with the most logical transition?
+A. Formerly,
+B. By contrast,
+C. Conversely,
+D. For instance,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice D is correct. The gender studies approach to Hurston's novel is an example of the many ways to analyze literature: "For instance."
+
+
+125.
+
+Elvis Presley’s iconic jumpsuit White Pinwheel featured rhinestones arranged in pinwheel patterns. Historians note that adornments such as these added between twenty-five and fifty pounds to each of Elvis's stage outfits. ______ the fabric used to make the outfits was light and flexible, enabling freedom of motion.
+
+Which choice completes the text with the most logical transition?
+A. For instance,
+B. There,
+C. That is,
+D. On the other hand,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice D is correct. The adornments added a lot of weight, but the fabric was light and flexible: "On the other hand" contrasts these.
+
+
+126.
+
+The company reported record earnings; ______, most analysts had expected a modest decline after the tariff changes.
+
+Which choice completes the text with the most logical transition?
+A. therefore
+B. however
+C. moreover
+D. accordingly
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice B is correct. Record earnings contrast with the expected decline: "however."
+
+
+127.
+
+The recipe calls for flour, eggs, milk, ______ a pinch of salt.
+
+Which choice completes the text with the most logical and precise word or phrase?
+A. but
+B. and
+C. or
+D. yet
+Answer: B
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice B is correct. The last item of a list is joined with "and": "flour, eggs, milk, and a pinch of salt."
+
+
+128.
+
+The city council approved the budget; several members, ______, expressed reservations about the timeline.
+
+Which choice completes the text with the most logical transition?
+A. however
+B. therefore
+C. in addition
+D. for example
+Answer: A
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Easy
+Explanation: Choice A is correct. The members approved the budget but still had reservations: "however."
+
+
+129.
+
+In her 1925 essay collection <i>The Common Reader</i>, Virginia Woolf featured “Modern Fiction," in which she urged novelists to abandon the conventions of realist storytelling. ______ several of its other essays pay warm tribute to novelists such as Jane Austen, Charlotte and Emily Bronté, and George Eliot—writers working in the realist tradition that her argument seemed to leave behind.
+
+Which choice completes the text with the most logical transition?
+A. As a result, the collection came to be read as a wholesale verdict against earlier fiction:
+B. However, the collection reserves its sharpest criticism for Woolf’s own contemporaries:
+C. Indeed, the collection as a whole suggests that realist novelists are not figures worthy of serious attention:
+D. In actuality, the collection does not break with the past nearly as severely as its centerpiece suggests:
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Hard
+Explanation: Choice D is correct. The first sentence presents the essay that urges a break with realism, but the collection also praises realist writers. "In actuality, the collection does not break with the past nearly as severely as its centerpiece suggests:" introduces this contrast.
+
+
+130.
+
+Ecologists, such as Danny Rojas, use the trophic pyramid to illustrate the transfer of energy via food in an ecosystem. At the pyramid’s base are primary producers, like plants, that provide food to herbivores, like goats, at the second trophic level; these animals, ______ provide food to omnivores and carnivores, like hyenas, at the third level; and so on, up the food chain.
+
+Which choice completes the text with the most logical transition?
+A. for instance,
+B. alternatively,
+C. nevertheless,
+D. in turn,
+Answer: D
+Domain: Expression of Ideas
+Skill: Transitions
+Difficulty: Medium
+Explanation: Choice D is correct. The herbivores receive food from producers and, in their turn, provide food to the next level: "in turn."
 `});

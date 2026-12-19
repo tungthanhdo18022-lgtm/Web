@@ -5,7 +5,7 @@ title: Inferences—Real Tests
 section: topic
 subject: rw
 category: Inferences
-description: Question bank—Real Tests: 522 Inferences questions from Drive RW Real Tests.
+description: Question bank—Real Tests: 569 Inferences questions from Drive RW Real Tests.
 ---
 
 ## Reading and Writing
@@ -8073,4 +8073,760 @@ Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
 Explanation: Choice B is correct. A chicken cries out only when another chicken is present. In the second condition another chicken is visible, so the subject would cry out. In the first condition, a chicken that cannot recognize itself would mistake its reflection for another chicken and also cry out. So without self-recognition, the subject would likely cry out in both conditions. Choice A ignores that another chicken is visible in the second condition, Choice C wrongly has the subject stay silent in that condition, and Choice D concerns something the study did not test.
+
+
+5.
+
+High-speed rail systems—in which trains can move at great speeds—are expanding in many countries because high-speed rail can reduce the number of automobiles on the road and ultimately conserve energy. In the United States, for instance, 735 kilometers of high-speed rail lines are in operation as of 2023, and 1,789 kilometers are under construction.
+
+Based on the text, why might the United States be expanding its high-speed rail system?
+A. The current high-speed rail systems in the United States are getting older and need improvements.
+B. High-speed rail systems in the United States are currently viewed more favorably than they have been in the past.
+C. Residents of the United States demand that high-speed rail be expanded despite the cost of doing so.
+D. High-speed rail systems are a more energy-efficient choice for residents of the United States than automobile use is.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Easy
+Explanation: Choice D is correct. The text says high-speed rail reduces the number of cars and conserves energy, which explains why the US would expand it. The other choices aren't supported by the text.
+
+
+6.
+
+The state of Alaska has classified the larch sawfly as an invasive species that could outcompete some of the state's native species. But researchers Alejandro Camacho and Jason McLachlan have pointed out that Earth's climate is changing in ways that challenge such classifications. Climate changes may cause animals to leave their current ranges and establish new ones. Climate changes may also create good habitats in areas where a species couldn't live previously. These observations suggest that ______
+
+Which choice most logically completes the text?
+A. even if Earth's climate doesn't change in the way scientists predict, the larch sawfly will likely establish itself in Alaska.
+B. Alaska may come to find that categorizing the larch sawfly as invasive no longer reflects environmental reality.
+C. Alaska was previously home to some larch sawflies but they were outcompeted by invading species.
+D. it's useful at present for Alaska to distinguish between invasive and native species in some instances but not in the case of the larch sawfly.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice B is correct. The text says climate change may move species' ranges and create new habitats, which "challenge such classifications." So Alaska may find that calling the larch sawfly "invasive" no longer fits reality.
+
+
+7.
+
+To study whether short labels speed decisions, a researcher showed one group a simple choice between two short labels and a second group a choice among six long labels. The first group responded sooner. The researcher wants to test whether the shorter wording itself accounts for the difference.
+
+Which change would best advance that goal?
+A. Remove the labels from both tasks and keep the original number of choices in each task.
+B. Compare the fastest member of the first group with the slowest member of the second.
+C. Give the group with longer labels still more choices on its next trial.
+D. Give both groups the same number of choices while varying the length of the labels.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. The groups differed in both label length and number of choices, so either could explain the result. Keeping the number of choices the same while varying only label length isolates the effect of the wording.
+
+
+8.
+
+Students learned two sets of map symbols and later took a memory test. Set A was taught with gestures and Set B without them. A fire drill interrupted the teaching of B but not A. Students recalled A more accurately. If a researcher attributes the entire difference to gestures, the interruption could cause the researcher to ______.
+
+Which choice best completes the reasoning?
+A. rule out a benefit of gestures simply because the same students learned both sets
+B. infer that neither set could be learned unless the lesson was interrupted
+C. underestimate the benefit of gestures, since the drill increased the time devoted to that set
+D. overestimate the benefit of gestures, since the drill may have reduced recall of the set taught without them
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. The drill interrupted only the lesson without gestures, which could itself lower recall of Set B. Attributing the whole difference to gestures would then overestimate their benefit.
+
+
+9.
+
+Two kinds of reeds grow together along a pond. In a greenhouse trial, reed P formed seeds only after at least six weeks of shallow flooding, but reed Q formed seeds after as little as two weeks. The plants otherwise experienced the same conditions. In a year when the pond’s edge was shallowly flooded for four weeks, a botanist found seeds of Q there but none of P. The greenhouse results suggest that ______.
+
+Which explanation fits the observations most directly?
+A. the duration of flooding may have been sufficient for Q to set seed but too short for P
+B. Q produced seeds by shortening the time that the pond remained flooded
+C. holding water at a shallow depth prevented both reeds from producing seeds outdoors
+D. reed Q must always receive less water than reed P receives in the same pond
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice A is correct. In the greenhouse, P needed at least six weeks of flooding and Q only two. Four weeks of flooding was therefore enough for Q but not for P, which explains finding only Q's seeds.
+
+
+10.
+
+A box of nineteenth-century menus offered cheap coffee in every month but listed fresh pears only in September. A second box, from a merchant who supplied the restaurant, records coffee purchases each month and pear deliveries only in late summer. Assuming the records are complete, the pattern on the menus most likely reflects ______.
+
+Which completion is best supported?
+A. a decision to rename a single item at different times of year
+B. a stronger year-round demand for pears than for coffee
+C. an increase in the price of coffee whenever pears arrived
+D. a difference in when the restaurant could obtain the two items
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice D is correct. The merchant delivered coffee every month but pears only in late summer, so the menus most likely reflect when the restaurant could obtain each item.
+
+
+11.
+
+A team testing a timetable program generated routes with the same number of stops. On some routes the stops were evenly spaced. On others they clustered near one end. Still others placed almost all stops near the middle. Real routes were reserved for a later trial. The team wanted to know whether the program could adapt when the spacing changed and the number of stops did not.
+
+Which statement best describes a deliberate feature of the test routes?
+A. They placed all stops near the middle so that spacing would not affect results.
+B. They reproduced the exact spacing of the real routes reserved for the later trial.
+C. They varied the arrangement of stops while holding the stop count constant.
+D. They varied the number of stops to identify the longest route the program could handle.
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice C is correct. The routes all had the same number of stops but different spacing (even, clustered at one end, in the middle), matching the goal of testing spacing changes with a constant stop count.
+
+
+12.
+
+Early maps identify a building beside the river as a “mill.” Historians took that label to mean that grain was ground there. Letters from the owner describe bolts of cloth arriving unfinished and leaving the building softer and denser. A historian who accepts the letters as accurate should ______.
+
+Which choice most logically finishes the argument?
+A. assume the letters must concern a later building across the river
+B. reconsider which process the term “mill” designated at this particular site
+C. conclude that every mill shown on the early maps processed cloth
+D. treat the maps as proof that the cloth was woven from grain fibers
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice B is correct. The letters describe cloth being processed (made softer and denser) in the building, which suggests the "mill" was not a grain mill. So the historian should reconsider what "mill" meant at this site.
+
+
+13.
+
+During a festival, an exhibit moved its free admission hour from noon to three. Reservations rose at three and fell at noon, while the total number of daily visitors stayed about the same. A planner concluded that the change mostly shifted visits people would have made anyway. That interpretation assumes that ______.
+
+Which assumption matters most to the planner’s conclusion?
+A. all visitors to the festival followed exactly the same route through the exhibits
+B. the exhibit’s daily limit was smaller than the number of people who wanted to attend for free
+C. there were fewer employees at the exhibit at three than there had been at noon
+D. many of the people arriving at three were able and willing to visit at noon under the previous schedule
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. The planner says the change shifted visits "people would have made anyway." That assumes those arriving at three would have come at noon under the old schedule.
+
+
+14.
+
+To study changes in household lighting, a historian counted lamps in old sales catalogs. The number of models doubled over one decade. A newly found set of factory ledgers, however, shows that nearly all the new model names referred to minor variations of two lamps, and that total sales stayed level. The historian can still use the catalogs as evidence for an expansion in ______.
+
+Which choice most precisely completes the text?
+A. household purchases, since each new catalog name represents a separate purchase
+B. the number of factories, since each model required a separate production site
+C. the variety of models marketed, while treating growth in the number of lamps bought as a separate claim
+D. light produced per lamp, since minor variations usually increase a lamp’s output
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice C is correct. The ledgers show that the extra model names were minor variations and that sales stayed level, so the catalogs can only support a claim about more models being marketed, not about more lamps being bought.
+
+
+15.
+
+A researcher wanted to learn whether small pools in a model river changed shape in the same way as pools in a real river after a rise in flow. The river team measured pool depth before and after a flood. The model team measured the widths of its pools at both times and measured their depths only after flow rose.
+
+Which missing measurement most directly prevents a comparison of changes in pool depth?
+A. Depths in the model before its flow was increased.
+B. Widths of the real pools after the flood.
+C. Distances from the model pools to the nearest real pool.
+D. The number of model pools wider than the widest real pool after the flood.
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice A is correct. To compare changes in depth, the model needs depths both before and after the flow increase. The model team measured depth only after, so the missing measurement is the model's depth before.
+
+
+16.
+
+Visitors to a market could choose between two identical stalls selling the same fruit at the same price. At noon, the east stall drew the longer line. By late afternoon the longer line was at the west stall. The shade cast by a neighboring building had also moved from east to west. Before claiming that shoppers preferred either vendor, a researcher should therefore ______.
+
+Which ending follows most logically from the observations?
+A. assume that the west vendor sold a different variety after noon
+B. examine whether shoppers chose a waiting place partly for its shade
+C. add both lines together and treat the total as the number of shoppers in the shade
+D. compare the vendors’ prices only during the hours when both lines were empty
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice B is correct. The longer line moved from east to west along with the shade, so shoppers may have chosen where to wait partly for the shade, not for the vendor. The researcher should check this before claiming a preference.
+
+
+17.
+
+In an experiment, two groups listened to the same recorded lecture. Group A heard occasional bell tones and Group B heard none. Group A later remembered more. The organizers discovered that A had received a printed outline before the lecture, whereas B had not. If the outline itself improved recall, the difference between the groups would ______.
+
+Which ending most logically follows?
+A. reveal how many bell tones are needed when everyone receives an outline
+B. establish that bell tones interfere with readers’ use of an outline
+C. exaggerate any advantage due to the bell tones alone
+D. understate the total difference in recall that the researchers actually observed
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice C is correct. Group A had both bell tones and an outline. If the outline improved recall, part of A's advantage came from the outline, so attributing the whole difference to the bells would exaggerate their effect.
+
+
+18.
+
+Listeners scored short melodies for familiarity and for how easy they were to hum. To see whether melodic range influenced humming scores, a researcher compared two clips. The narrow-range clip earned a higher humming score, but it was also familiar to nearly every listener. The wide-range clip was new to most listeners. Before attributing the score difference to range, the researcher should ______.
+
+Which completion best accounts for the design of the comparison?
+A. assume that a familiar clip must have a narrower range than an unfamiliar one
+B. remove the familiarity ratings and analyze the same humming scores again
+C. compare clips that differ in range but are similarly familiar to the listeners
+D. ask a new group to hear only the narrow-range clip
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice C is correct. The narrow-range clip was also far more familiar, so familiarity, not range, could explain its higher score. Comparing clips that differ in range but are equally familiar removes that confound.
+
+
+19.
+
+In a lake core, layers laid down each spring are pale and those deposited in autumn are dark. A pale layer and the dark layer directly above it usually form one year’s record. In one section, a wedge of coarse gravel cuts through three successive pairs. Above the wedge, intact pairs resume. The gravel could not have cut across a pair until both layers of that pair existed.
+
+What can be inferred about the arrival of the gravel?
+A. It came after the deposition of all three pairs that it cuts.
+B. It must have been deposited during the autumn represented by the lowest pair.
+C. It arrived separately in each of the six seasons represented by those layers.
+D. It caused the first pale layer in the core to form.
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice A is correct. The gravel couldn't cut across a pair until both of that pair's layers existed. Because it cuts through all three pairs, it arrived after all three were deposited.
+
+
+20.
+
+Research such as the 2014 study of fish by Irene K. Voellmy and colleagues has shown that noise from human activity, like traffic on a busy highway, has significant effects on animals, and many governments require studies of the potential noise effects on wildlife before approving highway construction projects. A report on one such study proposed many more actions to mitigate the effects on birds in the area than it did to mitigate the effects on fish in the area. Despite the lack of focus on measures specifically for fish, conservationists were satisfied that the proposed mitigations were sufficient to protect all the wildlife in the area because ______
+
+Which choice most logically completes the text?
+A. the effects of noise on birds have been less extensively documented than the effects on fish have.
+B. the measures intended to protect birds can sometimes have adverse effects on fish.
+C. the severity of the effects of noise on different species of birds can differ significantly.
+D. the measures aimed at protecting birds will likely also minimize most of the effects on fish.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. Conservationists thought the plan protected all wildlife despite few fish-specific measures. That makes sense if the measures for birds will also reduce most of the effects on fish.
+
+
+21.
+
+Antonia Olivia Dolan and colleagues conducted a study of the differences between musicians and nonmusicians in their preferred volume, in decibels (dB), for listening to various audio recordings including acoustic folk music, orchestral music, and nature sounds. The musicians, who reported much greater lifetime noise exposure than the nonmusicians did, tended to listen to the recordings at higher volumes than the nonmusicians did. The musicians and the nonmusicians had clinically comparable hearing, however, suggesting that while a musician’s preferred volume for playing a favorite recording might be 84.8 dB and a nonmusician’s might be 61.5 dB, this difference ______
+
+Which choice most logically completes the text?
+A. cannot be explained as resulting from the musician’s relatively greater musical expertise.
+B. does not arise from the musician having a clinically significant reduction in hearing ability as a result of lifetime noise exposure.
+C. shows that both the musician and the nonmusician have lower hearing ability than would be expected of clinically typical individuals with typical levels of lifetime noise exposure.
+D. indicates that the musician is unlikely to listen to a nonfavorite recording at a higher volume than the nonmusician would.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice B is correct. The musicians and nonmusicians had clinically comparable hearing, so the musicians' preference for louder volumes can't be explained by hearing loss from their greater noise exposure.
+
+
+22.
+
+Ian Gilligan et al. claim that during the Ice Age, humans at Ziyang Man in East Asia made fitted clothing by boring holes in pieces of hide and fur with a sharpened bone tool called an awl and then threading cord through the holes to bind the pieces together. Eventually, as evidenced by artifacts at Sabanikha in Siberia, someone perforated the end of a bone awl to make an eye (hole) to hold the cord, thereby creating a sewing needle with which both steps could be performed in a single motion. This sped up the process of making clothing and, by freeing them from the need to push cord through holes manually, allowed artisans to make smaller holes and thus finer seams.
+
+Based on the text, what can be concluded about clothing made during the Ice Age?
+A. Clothing made with awls at sites like Ziyang Man likely had coarser seams than clothing made with needles at sites like Sabanikha did.
+B. Clothing made with awls at sites like Ziyang Man could likely be made more quickly than clothing made with needles at sites like Sabanikha.
+C. Clothing made with awls at sites like Ziyang Man likely had finer seams than clothing made with needles at sites like Sabanikha did.
+D. Clothing made at sites like Ziyang Man was likely made with needles, while clothing made at sites like Sabanikha was likely made with awls.
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice A is correct. The needle let artisans make smaller holes and "thus finer seams." So clothing made with awls (as at Ziyang Man) likely had coarser seams than clothing made with needles (as at Sabanikha).
+
+
+23.
+
+The following text is from George Eliot’s 1857 short story “The Sad Fortunes of the Rev. Amos Barton.” In the text, the narrator addresses the reader directly.
+
+The Rev. Amos Barton, whose sad fortunes I have undertaken to relate, was, you perceive, in no respect an ideal or exceptional character; and perhaps I am doing a bold thing to bespeak your sympathy on behalf of a man who was so very far from remarkable,—a man whose virtues were not heroic, and who had no undetected crime within his breast; who had not the slightest mystery hanging about him, but was palpably and unmistakably commonplace; who was not even in love, but had had that complaint favourably many years ago.
+
+Based on the text, what does the narrator most strongly suggest about the reader?
+A. The reader may find Amos Barton unlikable as a character, given that his faults outweigh his virtues.
+B. The reader likely doubts that Amos Barton is a subject worthy of the narrator’s attention, given his lack of distinguishing qualities.
+C. The reader probably has much in common with Amos Barton but is unlikely to recognize the similarities.
+D. The reader is likely apathetic toward Amos Barton but will grow to respect him as the story continues.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice B is correct. The narrator admits it may be "a bold thing" to ask for sympathy for a man "so very far from remarkable," which suggests the reader may doubt that such a commonplace man is worth the narrator's attention.
+
+
+24.
+
+Early methods for cataloging bioluminescent marine species used a binary approach that classified species as either bioluminescent or not. But observing the trait in marine life is challenging, so researchers developed a more nuanced six-point scale that reflects the level of confidence in evidence of bioluminescence. For example, the swordtip squid scored 6 (confirmed bioluminescence) due to corroborated data, while the oilfish scored 1 (uncertain bioluminescence) for conflicting evidence. With this method, the researchers produced the most detailed catalog of marine bioluminescence to date.
+
+Based on the text, with which statement would the researchers discussed in the text most likely agree?
+A. Further research on marine bioluminescence is less urgent because of the detailed nature of the new classification method.
+B. Bioluminescence in marine species is more common than previously thought.
+C. Binary classification systems are insufficiently precise for describing what is known about bioluminescence in marine life.
+D. In the vast majority of cases, marine species have been misclassified under binary classification systems because of ambiguous observations of bioluminescence.
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice C is correct. The researchers replaced the binary approach with a six-point scale to reflect different levels of confidence, so they would agree the binary system was too imprecise.
+
+
+25.
+
+In a 2018 study, Wee-Lee Tan and Yen-Nee Goh found that Malaysian consumers who reported more positive attitudes toward environmentally sustainable residences also reported greater intentions to purchase such properties. Subsequently, another team of researchers surveyed the attitudes of members of various demographic groups in Greece about a new piece of furniture that is environmentally sustainable. Finding that suburban residents had the most positive attitude toward the piece of furniture, the researchers, citing the results of Tan and Goh’s study, concluded that suburban residents are more likely than other groups to purchase the piece of furniture, suggesting that the researchers may have assumed that ______
+
+Which choice most logically completes the text?
+A. regardless of consumers’ demographic characteristics, consumers’ attitudes toward goods are strongly influenced by their perceptions of the environmental sustainability of those goods.
+B. suburban residents in Greece and suburban residents in Malaysia are similar in their attitudes toward environmentally sustainable goods.
+C. the perception that goods are environmentally sustainable and the resulting increase in purchase intention are independent of those goods’ actual environmental sustainability.
+D. the relationship between attitude and purchase intention for environmentally sustainable goods is not substantially affected by the type of good being purchased.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. Tan and Goh studied housing, but the second team applied their attitude–purchase link to furniture. That only makes sense if the researchers assumed the relationship holds regardless of the type of good.
+
+
+26.
+
+Countries whose electricity grids are heavily dependent on renewable energy—New Zealand, for instance, obtains over 85% of its energy from such sources—often struggle to meet consumer demand during peak hours (times of the day when electricity use is very high). Concerns about electrical supply limitations have led some nations to utilize demand-response systems (DRS) that motivate consumers to change habits through lower electricity prices during off-peak hours. These efforts reflect an assumption that ______
+
+Which choice most logically completes the text?
+A. the use of DRS will guarantee that the supply of electricity remains sufficient.
+B. the success of DRS will prompt other nations to develop renewable energy sources.
+C. patterns of electricity use are shaped in part by consumer discretion.
+D. increased reliance on renewable energy will be possible in the future.
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice C is correct. Offering lower prices to change consumers' habits assumes that consumers can choose when they use electricity, that is, usage patterns depend partly on consumer discretion.
+
+
+27.
+
+Right-handedness is overwhelmingly prevalent in humans. Among studies of laterality in nonhuman primates, Jane Goodall’s 1963 study of wild chimpanzees reported no tendency toward right-handedness, while Rebecca M. Harrison and Pia Nystrom’s 2001 study of captive bonobos did. However, the latter study included only 19 individuals, and a meta-analysis of primate-laterality studies demonstrated that a minimum sample size of 176 individuals is required to be confident that a finding of population-level handedness is not mere statistical noise. The claim of right-handedness in the 2001 study should therefore be treated skeptically given that ______
+
+Which choice most logically completes the text?
+A. the sample size on which the claim is based is far below the threshold identified in the meta- analysis.
+B. the study that did not find right-handedness in chimpanzees was also based on an insufficient population size.
+C. the apparent difference between the two studies’ results may be partly attributable to the 1963 study using a different standard to determine handedness than the 2001 study did.
+D. right-handedness does not occur frequently enough among bonobos to reliably appear in a sample of only 19 individuals.
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice A is correct. The meta-analysis says at least 176 individuals are needed, but the 2001 study had only 19. So its claim should be treated skeptically because its sample is far below that threshold.
+
+
+28.
+
+Urea, a nitrogenous compound, is a fertilizer commonly used in rice cultivation. However, it begins breaking down when applied to soil, releasing much of the nitrogen as ammonia gas (NH3) before it can be used by plants. Ana Gabriela Perez-Castillo and her team tested whether slowing the release of NH3 by coating urea with the chemical NBPT before application would improve nitrogen absorption and crop productivity of rice plants in Costa Rica. They found that while absorption improved by almost 5%, rice yield wasn’t significantly improved—a finding they attributed to tropical soil conditions.
+
+Which statement about NBPT is most strongly supported by the text?
+A. The use of NBPT-coated urea can slightly increase the ability of rice plants to absorb nitrogen in tropical soil and is likely to greatly increase that ability in more temperate growing conditions.
+B. Although the use of NBPT-coated urea can help rice plants in tropical soil absorb more nitrogen, that increase isn’t necessarily associated with an increase in rice plants’ productivity.
+C. Treating soil with both urea and NBPT isn’t as beneficial for rice cultivation as it is for the cultivation of other crops in tropical climates.
+D. Although adding NBPT to urea can slow the release of NH3, other approaches to reducing nitrogen loss have resulted in greater improvements in rice plant productivity.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice B is correct. NBPT-coated urea increased nitrogen absorption by almost 5%, but yield didn't improve significantly, so more absorption didn't necessarily mean more productivity.
+
+
+29.
+
+Evan MacLean and colleagues evaluated behavioral and genetic data from over 14,000 dogs, representing more than 100 breeds, and found that genetic variations track to differing extents with behavioral variations between the breeds. This was the case for the behavioral categories of separation problems and energy but was especially pronounced for trainability, which can be seen when a dog demonstrates willingness to attend to its owner. In another study, researchers found that the bullmastiff and the Yorkshire terrier breeds exhibit very different levels of trainability. When considered in light of the study by MacLean and colleagues, this finding suggests that ______
+
+Which choice most logically completes the text?
+A. there may be a substantial dissimilarity between bullmastiffs and Yorkshire terriers in the genes associated with trainability.
+B. individual bullmastiffs may display higher levels of trainability than individual Yorkshire terriers do.
+C. there may be a greater tendency toward trainability in bullmastiffs and Yorkshire terriers than in some other dog breeds.
+D. bullmastiffs and Yorkshire terriers are more likely to share genes associated with trainability than to share genes associated with separation problems or energy.
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice A is correct. MacLean found that trainability tracks especially strongly with genetic differences between breeds. So the very different trainability of bullmastiffs and Yorkshire terriers suggests the breeds may differ substantially in the genes associated with trainability.
+
+
+30.
+
+Djuna Barnes's 1936 novel <i>Nightwood</i> is regularly described as autobiographical. This description has some merit—there are many parallels between the experiences of the novel's character of Nora Flood and those of Barnes—but it can also be misleading in its implication that Barnes is concerned with fidelity to the truth. <i>Nightwood</i> is a complex interweaving of interpretations, deliberate alterations, and pure invention; readers should therefore be wary of concluding that ______.
+
+Which choice most logically completes the text?
+A. all events and characters depicted in <i>Nightwood</i> have real-world analogues.
+B. <i>Nightwood</i> contains any material that could illuminate aspects of Barnes’s life or perspective.
+C. Barnes was conscious of drawing on any of her actual experiences when writing <i>Nightwood</i>.
+D. Barnes intended <i>Nightwood</i> to be understood as fiction.
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice A is correct. Because <i>Nightwood</i> mixes interpretation, alteration, and "pure invention," readers should be wary of assuming that every event and character has a real-world counterpart.
+
+
+31.
+
+Like many other fruit-eating birds on the Hawaiian island of Oahu, the white-rumped shama helps forest plants spread by dropping seeds from the plants’ fruits in different spots (a process called seed dispersal). Ecologists have found that fruit-eating birds disperse some seeds from native plants at risk of extinction in the wild, such as the lapalapa tree. However, the birds disperse a higher number of seeds from parasol leaf trees and other non-native plants with large populations, likely because there are so many more of those plants for them to choose from. Therefore, it isn’t surprising that ______
+
+Which choice most logically completes the text?
+A. the lapalapa tree and the parasol leaf tree are the plant species most in danger of going extinct in the wild.
+B. on Oahu, the rate of population increase is higher for non-native plants than it is for vulnerable native forest plants, like lapalapa trees.
+C. on Oahu, native plants, such as the lapalapa tree, are already growing in most of the spots where white-rumped shamas would be likely to drop plant seeds on Oahu.
+D. parasol leaf trees and other non-native forest plants only recently began to outnumber native forest plants in the wild.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice B is correct. Birds spread more seeds of non-native plants with large populations than of vulnerable native plants, so it follows that non-native plants on Oahu are increasing faster than vulnerable natives like the lapalapa tree.
+
+
+32.
+
+In a study of the effects of music tempo (as measured in beats per minute, or bpm) during exercise, participants rode a bicycle for 30 minutes while listening to Tina Turner’s “I Can’t Stand the Rain” (88 bpm) continuously. Researchers anticipated that when participants performed the same activity the following day while listening to Jimi Hendrix’s “Fire” (172 bpm), they would ride more quickly. Participants’ performance on the second day, however, may have been negatively affected by tiredness from the first day. Thus, ______
+
+Which choice most logically completes the text?
+A. participants demonstrated a preference for one song over the other.
+B. participants’ prior familiarity with the songs may have contributed to differences in performance over the two days.
+C. the results from the second day may lead to an underestimation of the effect of the faster song.
+D. the researchers were unable to accurately measure how quickly participants rode on the second day.
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice C is correct. The faster song was played on the second day, when tiredness may have slowed participants. So any speed gain from the faster song may be hidden, leading to an underestimate of its effect.
+
+
+33.
+
+Studying animals in a laboratory allows variables to be systematically controlled, but removing animals from their wild habitats can affect their behavior and biology in unforeseen ways. Given this, biologists Rebecca M. Calisi-Rodríguez and George E. Bentley examined research on tucos and white-throated sparrows to see whether results from studies in the wild were consistent with the results of studies in the laboratory. Therefore, data showing that tucos tend to be most active during the daytime in the wild would be irrelevant to Calisi-Rodríguez and Bentley’s investigation if ______
+
+Which choice most logically completes the text?
+A. such data have been collected for white-throated sparrows in laboratory settings but not in the wild.
+B. white-throated sparrows have low levels of corticosterone hormones outside of the breeding season in the wild.
+C. they are more likely to become active at night in the lab.
+D. this behavior pattern has not been studied in the lab.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. The researchers compared wild and lab results for the same behavior. Wild data on tucos' daytime activity would be irrelevant if there were no lab data on that behavior to compare with.
+
+
+34.
+
+Arturo Casadevall et al. have confirmed that twenty mushroom species (including <i>Coprinellus micaceus</i> and species from the genus Cantharellus) maintain subambient temperatures in both their fruited bodies and their mycelium (the root-like hyphae from which the fruited bodies grow), though the benefits of this hypothermic behavior are unclear. Noting that relative coldness was more pronounced in fruiting than in nonfruiting sites of the mycelium—a difference that persisted even after fruited bodies were detached—the researchers speculate that thermoregulation in the mycelium may influence reproductive success.
+
+Which statement about the mycelium of the twenty mushroom species is best supported by the text?
+A. The mycelium generally maintains temperatures lower than those of the fruited bodies even when considering temperature variations between fruiting and nonfruiting sites.
+B. Variation in thermoregulation across the mycelium may occur independent of the presence or absence of fruited bodies.
+C. The correlation between higher mycelium temperature and greater fruit productivity indicates that successful reproduction may be dependent on thermoregulation in the mycelium.
+D. Temperatures in the fruiting areas of the mycelium are lower than in the nonfruiting areas due to differences in the depth and spread of the mycelium within soil or other organic matter.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice B is correct. The coldness difference between fruiting and nonfruiting sites "persisted even after fruited bodies were detached," so variation in thermoregulation across the mycelium may occur independent of the fruited bodies.
+
+
+35.
+
+Most searches for better battery and catalyst materials rely on algorithms that simulate and then test one crystal after another. A recently developed generative computer model instead first simulates crystals that should be both thermodynamically stable and chemically novel, then sends for verification only those it judges most promising. In a test, the model’s suggestions passed energy-stability checks more than twice as often as suggestions produced by earlier algorithms, leading its designers to predict faster progress in energy storage, catalysis, and carbon-capture technology.
+
+Based on the text, which choice best describes an advantage of the generative model over earlier algorithms?
+A. It vets candidate crystals before putting them through the testing process, increasing the rate at which candidates pass.
+B. It begins by simulating crystals that should be viable, leading to twice as many crystals being sent for testing.
+C. It prioritizes the simulation of chemically novel crystals, measurably expediting progress in energy storage and other applications.
+D. It sends for testing only those candidate crystals it judges likely to pass, resulting in the majority of candidates passing the tests.
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice A is correct. The model first simulates candidates and sends only the most promising for verification, and its suggestions passed stability checks more than twice as often. So it vets candidates before testing, which raises the pass rate. B, C, and D add claims the text doesn't make (more crystals sent, measured progress, a majority passing).
+
+
+36.
+
+Exclusively inhabiting tropical countries such as Gabon, wild chimpanzees lack adaptations to seasonal variations in ultraviolet B (UVB) irradiance from sunlight; since UVB exposure enables vertebrates to synthesize vitamin D, this raises questions about how chimpanzees in mid-latitude zoos are affected by the lower and more variable UVB irradiance in those locations. In a study of zoo chimpanzees in France and other mid-latitude countries, Sophie Moittié and colleagues found not only that chimpanzees’ vitamin D levels correlate with UVB irradiance but also that vitamin D levels show no evidence of plateauing as UVB irradiance reaches its highest local levels, suggesting that ______
+
+Which choice most logically completes the text?
+A. adaptations to seasonal variations in UVB irradiance may be emerging in zoo chimpanzees in France and other mid-latitude countries.
+B. averaged across seasons, vitamin D levels in zoo chimpanzees in mid-latitude countries such as France tend to be comparable to those in wild chimpanzees in tropical countries such as Gabon.
+C. providing supplemental vitamin D to chimpanzees in zoos in France and other mid-latitude countries would likely not be beneficial.
+D. zoo chimpanzees in France and other mid-latitude countries tend to synthesize less vitamin D than they are inherently capable of synthesizing.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. Vitamin D levels kept rising with UVB and never leveled off, even at the highest local UVB levels. That suggests the zoo chimpanzees weren't getting enough UVB to synthesize as much vitamin D as they could.
+
+
+37.
+
+The great egret and the small dark heron are long-legged birds that live in wetlands, like the Everglades in Florida. Laura D’Acunto and colleagues wanted to know how these birds choose an area in which to live. They looked at features of the birds’ habitats, such as the geographic location of the area and how deep the water is during breeding season. They found that although only great egrets prefer areas with deep water during breeding season, both great egrets and small dark herons prefer areas that have standing water for more than 60 days per year. The researchers therefore concluded that neither species is very drawn to areas where ______
+
+Which choice most logically completes the text?
+A. there is relatively deep water during the breeding season.
+B. species with breeding seasons longer than 60 days are likely to be present.
+C. there are any features that attract the other species.
+D. there is standing water for far fewer than 60 days per year.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. Both species prefer areas with standing water for more than 60 days per year, so neither is drawn to areas with standing water for far fewer than 60 days. Deep water attracts great egrets, so A is wrong.
+
+
+38.
+
+Scientists have long investigated the genetic mechanisms that allowed modern humans (<i>Homo sapiens</i>) to develop sophisticated speech, while other hominids—including Neanderthals, who also possessed the vocal anatomy needed for speech and whose lineage diverged from that of modern humans about 600,000 years ago— did not. In a 2025 study, Yoko Tajima, César D.M. Vargas, and colleagues studied a variant of the NOVA1 gene that arose in modern humans between 250,000 and 500,000 years ago. The researchers used gene-editing technology to introduce this variant into mice. Relative to their unmodified counterparts, the modified mice had the same vocal anatomy but exhibited more complex vocal patterns. These findings suggest that ______
+
+Which choice most logically completes the text?
+A. the NOVA1 gene variant likely emerged in modern humans as a necessary consequence of humans having already developed the anatomical features that enable speech.
+B. the development of sophisticated speech in modern humans may have been facilitated by a specific genetic mutation in the NOVA1 gene that influenced vocalization abilities independently of vocal anatomy.
+C. the development of the NOVA1 gene variant likely occurred within a cascade of evolutionary changes in vocalization ability that ultimately culminated in the sophisticated speech found in modern humans.
+D. the NOVA1 genetic mutation, by directly enabling more complex vocal patterns in humans, may have been more important to the development of sophisticated speech than were the anatomical features that both the first modern humans and Neanderthals possessed.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice B is correct. The modified mice had the same vocal anatomy as unmodified mice but more complex vocal patterns. So the NOVA1 variant may have aided speech by affecting vocalization independently of anatomy.
+
+
+39.
+
+Mountain chickadees (<i>Poecile gambeli</i>) survive winters by retrieving thousands of seeds cached across their range. Studying how cognitive ability relates to lifespan, researchers observed wild <i>P. gambeli</i> performing two survival-relevant tasks. In a spatial-memory test, individuals had to recall and revisit the location of a feeder; then, the feeder location was changed to test their ability to replace obsolete knowledge with current information (reversal learning).
+
+Overall, a positive correlation was observed between strong spatial memory and both reversal-learning performance and lifespan, while no such relationship was observed between reversal-learning performance and lifespan. Taken together, these findings suggest that <i>P. gambeli</i> ______
+
+Which choice most logically completes the text?
+A. utilize reversal learning to adapt to gradual seasonal transitions but rely on spatial memory when resource availability is unexpectedly interrupted.
+B. depend on their capacity for reversal learning in order to memorize cached seed locations that are widely dispersed across landscapes that are subject to frequent change.
+C. derive a greater survival benefit from the ability to retain memories of resource locations than from the ability to adapt to significant changes in their environments.
+D. activate the same cognitive abilities when they adjust to substantial shifts in their environments and when they recall the locations of resources essential to winter survival.
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice C is correct. Spatial memory correlated with lifespan, but reversal learning did not. So the birds gain more survival benefit from remembering resource locations than from adapting to environmental changes.
+
+
+40.
+
+There are over 150 species of the cactus genus <i>Mammillaria</i> throughout the Americas, but their survival can be threatened by high precipitation and dense vegetation that blocks sunlight. Researchers have located species from the genus in almost every state in Mexico, with several of them, like <i>M. cielensis</i>, restricted to only one state. The fact that the genus has not been observed in parts of the Sierra Madre Occidental mountain range has been attributed to a lack of appropriate habitat, but much of the landscape in this area is notoriously difficult to explore, which suggests that ______.
+
+Which choice most logically completes the text?
+A. the dense vegetation and high annual precipitation levels in parts of the Sierra Madre Occidental mountain range impede the ability of <i>Mammillaria</i> species to survive.
+B. the current methods of collecting and tracking <i>Mammillaria</i> species throughout Mexico may cause an overestimation of the number of species in this genus.
+C. future collection efforts may uncover the presence of <i>Mammillaria</i> species in parts of the Sierra Madre Occidental mountain range.
+D. <i>M. cielensis</i> may have been overlooked in parts of the Sierra Madre Occidental mountain range because of its similarity to another species.
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice C is correct. The absence of the genus in parts of the Sierra Madre Occidental may simply reflect how hard the area is to explore, so future collecting there may find <i>Mammillaria</i> species.
+
+
+41.
+
+Over 600 languages are spoken in New York City in addition to English—one can find Buginese spoken in the neighborhood of Elmhurst, or Ilocano in Woodside. Most speakers of Chinese languages reside in the neighborhood of Flushing (part of New York City’s borough of Queens), where the dominant Chinese language is Mandarin, and in Chinatown, in the borough of Manhattan, where the dominant Chinese languages are Cantonese and Fuzhounese. Mandarin is widely spoken in north China, while Cantonese and Fuzhounese are widely spoken in south China. It can therefore be inferred that ______.
+
+Which choice most logically completes the text?
+A. people who emigrate from north China tend to settle in Flushing, while people who emigrate from south China tend to settle in Chinatown.
+B. taken together, there are more Cantonese and Fuzhounese speakers among Chinese immigrants in New York than there are Mandarin speakers.
+C. Chinese immigrants who emigrated to New York City many years ago are more likely to speak several Chinese languages than are more recent Chinese immigrants.
+D. Chinese immigrants regularly change their residences between Queens and Manhattan after they emigrate, rather than staying in one borough.
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice A is correct. Flushing is dominated by Mandarin (spoken in north China), and Chinatown by Cantonese and Fuzhounese (spoken in south China), which suggests that immigrants from north China tend to settle in Flushing and those from south China in Chinatown.
+
+
+42.
+
+At Pickles Reef (Florida Keys), coral colonies experiencing degradation—a problem facing reefs globally—have been enhanced with transplanted fragments of elkhorn (a stony coral). This is a useful restoration approach but is challenging at scale since it involves cultivating and individually moving young stony coral pieces. In 2025, Samapti Kundu and her team announced a new approach: coating reef substrates with a simple-to-apply substance, made with inexpensive and abundant core components (e.g., gelatin), that can mimic a signal that draws coral larvae to settle in healthy reefs. When tested in conditions simulating real ocean environments, the substance enhanced settlement by up to twentyfold. These attributes suggest that the substance ______.
+
+Which choice most logically completes the text?
+A. should be most beneficial for restoring reefs that predominantly consist of elkhorn coral colonies.
+B. offers a means of reef restoration that likely allows much broader implementation than the approach used at Pickles Reef does.
+C. is likely to require more costly components to ensure its stability when used for coral colonies as degraded as those at Pickles Reef.
+D. should be able to simulate healthy reef signals even more closely when it is applied in natural ocean conditions.
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice B is correct. The substance is simple to apply, made of cheap, abundant components, and boosts larval settlement, unlike moving coral fragments one by one. So it likely allows much broader use than the Pickles Reef approach.
+
+
+43.
+
+Several moth species—including <i>Callionima parce</i>, a species native to the Americas—emit ultrasonic pulses that can function as acoustic aposematic signaling (warning of noxiousness) to the eastern red bat (<i>Lasiurus borealis</i>) and other insectivorous bats, which learn to recognize the ultrasonic signals and avoid preying on the unpalatable moths. Investigating the acoustic properties of defensive ultrasonic pulses in a community of moths in Ecuador, Akito Y. Kawahara et al. found that sphingid moths that do not produce noxious compounds emit ultrasonic pulses that closely resemble the acoustic aposematic signals of noxious moths in the dalcerid family. The researchers therefore concluded that ______.
+
+Which choice most logically completes the text?
+A. the sphingid and the dalcerid moths likely exhibit a form of protective mimicry in which two or more unpalatable species develop nearly identical signals to repel predators.
+B. in both noxious and palatable moths, acoustic aposematic signaling may be more prevalent than previous studies of defenses against bat predation had suggested.
+C. acoustic mimicry is an ineffective defense strategy because bats such as the eastern red bat are able to discriminate between the ultrasonic pulses of an unpalatable species and those of a palatable mimic.
+D. the sphingid moths likely exemplify a phenomenon in which palatable species gain protection from predators by resembling or mimicking unpalatable or otherwise well-defended species.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. Palatable sphingid moths emit signals that closely resemble those of noxious dalcerid moths, so the sphingids likely gain protection by mimicking a well-defended species (Batesian mimicry). A wrongly calls both species unpalatable.
+
+
+44.
+
+The British Bronze Age began when sophisticated metalworking was introduced to the British Isles around 2500 BCE, and it lasted until around 700 BCE. Collections of Bronze Age metal items (called hoards) have been found all over Britain, and while most of the objects found in these hoards are weapons or tools, some are purely decorative. Hoards such as the Marston St. Lawrence hoard included bronze weapons and jewelry, but a few included objects made of gold, such as the Heathery Burn Cave hoard, which contained gold jewelry, among other objects. As ancient metalsmiths in Britain gained knowledge from working metals like bronze, they were able to apply those skills to work other metals as well, but it's not surprising that few hoards contained gold because ______
+
+Which choice most logically completes the text?
+A. gold was much rarer and more difficult to obtain than bronze.
+B. gold was more valued for its beauty than bronze was.
+C. some hoards were found as a result of artifacts being dug up by accident.
+D. not all jewelry from the Bronze Age was made of gold.
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice A is correct. If gold was much rarer and harder to obtain than bronze, it isn't surprising that few hoards contained gold even though metalsmiths could work it.
+
+
+45.
+
+Critics dismissed the novel as sentimental, yet its restrained prose and ambiguous ending invite readers to interrogate their own emotional assumptions rather than surrender to them. The passage suggests the critics’ assessment was ______.
+
+Which choice most logically completes the text?
+A. vindicated by later scholarship
+B. insufficiently attentive to the text’s form
+C. the consensus among contemporary writers
+D. based on a plot summary they found dull
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice B is correct. The critics called the novel sentimental, but its restrained prose and ambiguous ending work against sentimentality, so their assessment overlooked the text's form.
+
+
+46.
+
+In one passage, the narrator insists the village has ”nothing worth remembering,” yet the following pages describe its smells, sounds, and faces with unmistakable tenderness. This contrast primarily serves to ______.
+
+Which choice most logically completes the text?
+A. reveal that the narrator’s stated indifference is unreliable
+B. suggest the narrator has mistaken memory
+C. prove that the village has declined
+D. introduce a conflict with a second narrator
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice A is correct. The narrator claims the village has nothing worth remembering, yet describes it tenderly, which reveals that the stated indifference can't be trusted.
+
+
+47.
+
+She wanted the essay to read as a single, sustained argument; the reviewer, however, felt that the abrupt section headings fractured that continuity. The headings were therefore ______.
+
+Which choice most logically completes the text?
+A. strengthening the intended effect
+B. neutral to the intended effect
+C. undermining the intended effect
+D. unrelated to the intended effect
+Answer: C
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Easy
+Explanation: Choice C is correct. The writer wanted continuity, and the headings fractured it, so they undermined the intended effect.
+
+
+48.
+
+A graph shows the average temperature of two cities over twelve months. City A’s line stays within a narrow band, while City B’s line swings widely. Based on this pattern, City B most likely ______.
+
+Which choice most logically completes the text?
+A. is located near a large body of water
+B. is located in a continental interior
+C. has higher average rainfall
+D. experiences longer days year-round
+Answer: B
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice B is correct. A narrow temperature range is typical near large bodies of water, while wide swings are typical of continental interiors, so City B is most likely in a continental interior.
+
+
+49.
+
+A survey found that 60 percent of library visitors borrowed fiction, and the passage concludes that ”most residents prefer fiction.” This conclusion is questionable primarily because ______.
+
+Which choice most logically completes the text?
+A. the sample may represent only library visitors, not all residents
+B. fiction and nonfiction are both printed materials
+C. 60 percent is a round number
+D. the library had too many books
+Answer: A
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Medium
+Explanation: Choice A is correct. The survey only measured library visitors, who may not represent all residents, so the conclusion about "most residents" is questionable.
+
+
+50.
+
+Many contemporary Indigenous painters practice a specifically Indigenous mode of abstraction; for example, Dyani White Hawk assembles compositions out of motifs common in the beadwork and other traditional arts of her tribe. In contrast, the prominent Indigenous practitioners of abstract painting during the mid-twentieth century, such as the Kiowa artist T.C. Cannon, typically aligned their compositional strategies with Abstract Expressionism —a school of painting dominated by European American artists—instead of with traditionally nonrepresentational forms of Indigenous art. Thus, in the case of Cannon’s generation, the identification of an abstract painting as Indigenous art tends to ______
+
+Which choice most logically completes the text?
+A. place a greater emphasis on the artist’s biography than on the aesthetic merit of the painting.
+B. deny the extent to which cultural identity influences an artist’s work.
+C. obscure the Indigenous origins of certain motifs associated with Abstract Expressionism.
+D. depend not on stylistic details but instead on an awareness of the artist’s identity.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. Cannon's generation used compositional strategies of Abstract Expressionism rather than Indigenous art forms, so calling one of their paintings Indigenous depends on knowing the artist's identity, not on its style.
+
+
+51.
+
+A soil’s microbial community (the microbial taxa present in their relative abundances) is known to affect plants’ cyclical processes. Noah Fierer and colleagues hypothesized that microbial communities could also affect plants’ flavor chemistry, including volatiles and secondary metabolites like glucosinolates. Recognizing that soil pH varies by location in the wild and could influence plants’ chemistry, Fierer et al. introduced distinct microbial communities to individually potted mustard plants (<i>Brassica juncea</i>) growing in a controlled environment, then measured the plants’ glucosinolates, like butenyl and allyl (the most prominent), that create the spicy and bitter flavors in mustard. This method thus enabled the researchers to ______
+
+Which choice most logically completes the text?
+A. disentangle the influence of microbial communities on soil pH from their influence on glucosinolate content in the plants.
+B. re-create the conditions of studies conducted in the wild that found links between soil microbial communities and levels of butenyl in mustard plants.
+C. demonstrate that differences in plants’ flavor chemistry result from differences in the level of glucosinolates regardless of the soil pH.
+D. distinguish variations in glucosinolates due to differences in microbial communities from those that in a natural setting may be due to differences in soil pH.
+Answer: D
+Domain: Information and Ideas
+Skill: Inferences
+Difficulty: Hard
+Explanation: Choice D is correct. Because soil pH varies in the wild and could affect plant chemistry, growing potted plants in a controlled environment lets the researchers separate effects of the microbial communities from those due to soil pH.
 `});
