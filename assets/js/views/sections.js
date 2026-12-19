@@ -252,6 +252,11 @@
     };
     let subject = 'math';
     let chapter = null;
+    let skill = null;      // question-type tab inside a chapter (null = All)
+    let opened = null;     // groups expanded on the All tab
+    const SKILL_ORDER = ['Central Ideas and Details', 'Command of Evidence', 'Inferences',
+      'Words in Context', 'Text Structure and Purpose', 'Cross-Text Connections',
+      'Rhetorical Synthesis', 'Transitions', 'Boundaries', 'Form, Structure, and Sense'];
     const normalize = value => String(value || '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z]/g, '');
     function matches(entry, index) {
       if (subject === 'math') {
@@ -285,16 +290,31 @@
       }
       const chapterArt = chapter + (subject === 'math' ? 0 : 4);
       const items = V.sortAdvanced(V.section('advanced')).filter(entry => matches(entry, chapter));
-      const links = items.map(entry => {
-        const c = entry.card, st = entry.locked ? null : V.status(entry);
-        const bits = [c.count + ' questions', Math.round(c.minutes) + ' min'];
-        if (c.difficulty) bits.push(c.difficulty);
-        const tag = entry.locked ? '<span class="studio-test-tag is-locked">' + U.icon('lock') + 'Premium</span>' :
-          st.state === 'done' ? '<span class="studio-test-tag is-done">' + U.icon('check') + 'Done</span>' :
-          st.state === 'progress' ? '<span class="studio-test-tag">In progress</span>' : '';
-        return '<a class="studio-test" href="#/test/' + encodeURIComponent(entry.id) + '">' +
-          '<span class="studio-test-main"><b>' + U.esc(c.title) + '</b><small>' + U.esc(bits.join(' · ')) + '</small></span>' +
-          tag + '<span aria-hidden="true">→</span></a>';
+      const groups = groupSets(items);
+      if (skill && !groups.some(g => g.name === skill)) skill = null;
+      const shown = skill ? groups.filter(g => g.name === skill) : groups;
+      /* All tab: open the group with a test in progress, else the first one. */
+      if (!opened) {
+        const busy = groups.filter(g => g.sets.some(s => s.st === 'progress'))[0];
+        opened = new Set(groups.length ? [(busy || groups[0]).name] : []);
+      }
+      const tabsHtml = groups.length > 1
+        ? '<nav class="adv-tabs" aria-label="Question types">' + [{ name: null, label: 'All' }].concat(groups.map(g => ({ name: g.name, label: g.name, n: g.sets.length }))).map(t =>
+            '<button type="button" class="adv-tab" data-skill="' + U.esc(t.name || '') + '" aria-pressed="' + (t.name === skill) + '">' +
+            U.esc(t.label) + (t.n ? '<em>' + t.n + '</em>' : '') + '</button>').join('') + '</nav>'
+        : '';
+      const anyLocked = items.some(e => e.locked);
+      const legend = groups.length ? '<div class="adv-legend"><span><i class="is-done"></i>Done</span><span><i class="is-progress"></i>In progress</span><span><i></i>Not started</span>' +
+        (anyLocked ? '<span>' + U.icon('lock') + 'Premium</span>' : '') + '</div>' : '';
+      const body = shown.map(g => {
+        const done = g.sets.filter(s => s.st === 'done').length;
+        const avg = Math.round(g.sets.reduce((n, s) => n + s.entry.card.count, 0) / g.sets.length);
+        const head = '<span class="adv-g-t">' + (groups.length > 1 ? '<b>' + U.esc(g.name) + '</b>' : '') + '<small>' + g.sets.length + ' set' + (g.sets.length === 1 ? '' : 's') + ' · ~' + avg + ' questions each</small></span>' +
+          '<span class="adv-g-bar" aria-hidden="true"><span style="width:' + Math.round(done / g.sets.length * 100) + '%"></span></span>' +
+          '<span class="adv-g-n">' + done + '/' + g.sets.length + '</span>';
+        const tiles = '<div class="adv-tiles">' + g.sets.map(tile).join('') + '</div>';
+        if (skill || groups.length === 1) return '<section class="adv-g is-solo"><div class="adv-g-head">' + head + '</div>' + tiles + '</section>';
+        return '<details class="adv-g" data-group="' + U.esc(g.name) + '"' + (opened.has(g.name) ? ' open' : '') + '><summary class="adv-g-head"><span class="adv-g-caret" aria-hidden="true">›</span>' + head + '</summary>' + tiles + '</details>';
       }).join('');
       const empty = '<p>No chapter tests have been added yet.</p>' +
         (subject === 'rw' ? '<a class="studio-action" href="#/topic/chapter/' +
@@ -303,7 +323,37 @@
         '<button type="button" data-chapters-back>Advanced Tests</button> / ' + subjectName +
         '</div><h1 tabindex="-1">' + U.esc(names[chapter]) + '</h1>' +
         '<img class="studio-chapter-art" src="assets/img/studio/chapter-' + chapterArt + '.webp" alt="">' +
-        (links ? '<div class="studio-chapter-tests">' + links + '</div>' : empty) + '</section>';
+        (groups.length ? tabsHtml + legend + '<div class="adv-groups">' + body + '</div>' : empty) + '</section>';
+      root.querySelectorAll('details.adv-g').forEach(d => d.addEventListener('toggle', () => {
+        if (d.open) opened.add(d.dataset.group); else opened.delete(d.dataset.group);
+      }));
+    }
+    /* Sets are grouped by title without the trailing set letter:
+       "Inferences C" -> "Inferences", "Algebra A1" -> "Algebra". */
+    function groupSets(items) {
+      const map = new Map();
+      items.forEach(entry => {
+        const m = /^(.*?)\s+([A-Z]\d*)$/.exec(entry.card.title);
+        const name = m ? m[1] : entry.card.title;
+        const st = entry.locked ? 'locked' : V.status(entry).state;
+        if (!map.has(name)) map.set(name, { name: name, sets: [] });
+        map.get(name).sets.push({ entry: entry, letter: m ? m[2] : '', st: st });
+      });
+      const list = Array.from(map.values());
+      list.sort((a, b) => rank(a.name) - rank(b.name));
+      return list;
+    }
+    function rank(name) {
+      const i = SKILL_ORDER.indexOf(name);
+      return i < 0 ? 99 : i;
+    }
+    function tile(s) {
+      const c = s.entry.card;
+      const mark = s.st === 'done' ? '<i class="adv-t-mark">' + U.icon('check') + '</i>' :
+        s.st === 'locked' ? '<i class="adv-t-mark is-lock">' + U.icon('lock') + '</i>' :
+        s.st === 'progress' ? '<i class="adv-t-mark is-progress"></i>' : '';
+      return '<a class="adv-t is-' + s.st + '" href="#/test/' + encodeURIComponent(s.entry.id) + '" title="' + U.esc(c.title) + '" aria-label="' + U.esc(c.title + ', ' + c.count + ' questions' + (s.st === 'done' ? ', done' : s.st === 'progress' ? ', in progress' : s.st === 'locked' ? ', Premium' : '')) + '">' +
+        '<b>' + U.esc(s.letter || c.title) + '</b><small>' + c.count + ' Qs · ' + Math.round(c.minutes) + 'm</small>' + mark + '</a>';
     }
     root.onclick = function (event) {
       const button = event.target.closest('button');
@@ -312,8 +362,15 @@
         subject = button.dataset.subject;
         render();
         root.querySelector('[aria-pressed="true"]').focus();
+      } else if (button.hasAttribute('data-skill')) {
+        skill = button.dataset.skill || null;
+        render();
+        const pressed = root.querySelector('.adv-tab[aria-pressed="true"]');
+        if (pressed) pressed.focus();
       } else if (button.hasAttribute('data-chapter')) {
         chapter = Number(button.dataset.chapter);
+        skill = null;
+        opened = null;
         render();
         root.querySelector('h1').focus();
       } else if (button.hasAttribute('data-chapters-back')) {
