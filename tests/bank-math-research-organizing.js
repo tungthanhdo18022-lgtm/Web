@@ -5,7 +5,7 @@ title: Research Organizing — Real Tests
 section: topic
 subject: math
 category: Research Organizing
-description: Question bank — Real Tests: 34 Research Organizing questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 36 Research Organizing questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -520,4 +520,39 @@ Randomly assigning the bears to the two groups makes the groups similar before t
 Choice B still leaves the groups different before the study, so the earlier diets remain a confounding factor.
 
 
+35.
+
+Four different research groups each surveyed a random sample of students from a certain high school to estimate the percentage of students at the school who speak a second language. The table shows the resulting estimates and their associated margins of error.
+
+| Group | Percentage of students who speak a second language | Margin of error |
+| --- | --- | --- |
+| 1 | $42\%$ | $13\%$ |
+| 2 | $44\%$ | $12\%$ |
+| 3 | $44\%$ | $8\%$ |
+| 4 | $47\%$ | $15\%$ |
+
+Assuming the margins of error were calculated in the same way, which group had the largest sample size?
+A. Group 4
+B. Group 3
+C. Group 2
+D. Group 1
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Research Organizing
+Difficulty: Medium
+Explanation: Choice B is correct. For estimates calculated the same way, a larger sample gives a smaller margin of error. Group 3 has the smallest margin of error ($8\%$), so it had the largest sample.
+
+
+36.
+
+A random sample gives an estimate of $62\%$ for the share of residents who favor a park renovation. The reported margin of error is 3.5 percentage points. Which interval is obtained by applying that margin to the estimate?
+A. $60.25\%$ to $63.75\%$
+B. $58.5\%$ to $65.5\%$
+C. $55\%$ to $69\%$
+D. $59.83\%$ to $64.17\%$
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Research Organizing
+Difficulty: Easy
+Explanation: Choice B is correct. $62 − 3.5 = 58.5$ and $62 + 3.5 = 65.5$, so the interval is $58.5\%$ to $65.5\%$.
 `});

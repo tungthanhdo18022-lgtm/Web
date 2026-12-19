@@ -5,7 +5,7 @@ title: Linear Inequalities — Real Tests
 section: topic
 subject: math
 category: Linear Inequalities
-description: Question bank — Real Tests: 135 Linear Inequalities questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 149 Linear Inequalities questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -2346,4 +2346,216 @@ Difficulty: Medium
 Explanation: Choice D is correct. If $n$ tickets are sold, the profit is $50n - 600 - 17n = 33n - 600$. Set $33n - 600 \ge 2{,}600$: $33n \ge 3{,}200$, so $n \ge 96.97$ (about). Since $n$ must be a whole number, the minimum is 97.
 
 
+7.
+
+A company’s daily cost is given by $C = 12n + 40$, where $n$ is the number of units produced. If the budget for one day is 300, what is the greatest possible number of units that can be produced?
+Answer: 21
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Medium
+Explanation: The correct answer is 21. The cost must satisfy $12n + 40 \le 300$, so $12n \le 260$ and $n \le 21.\overline{6}$. The greatest whole number of units is 21.
+
+
+8.
+
+An arborist studying forestland in Illinois estimates that there are at least 50 and no more than 60 hickory trees per acre in a certain forest. Which of the following best represents the arborist’s estimate of the number of hickory trees, $x$, that are in a 3-acre section of this forest?
+A. $180 \le x \le 360$
+B. $150 \le x \le 180$
+C. $53 \le x \le 63$
+D. $50 \le x \le 60$
+Answer: B
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Medium
+Explanation: Choice B is correct. For 3 acres there are at least $3(50) = 150$ and at most $3(60) = 180$ trees, so $150 \le x \le 180$.
+
+
+9.
+
+A geologist estimates that the volume of a boulder is greater than 13.3 cubic feet but less than 16.3 cubic feet. The geologist also estimates that the boulder weighs 160 pounds per cubic foot of volume. Which inequality represents this situation, where $x$ represents the estimated total weight, in pounds, of the boulder?
+A. $160 − 16.3 < x < 160 − 13.3$
+B. $160 + 13.3 < x < 160 + 16.3$
+C. $160(13.3) < x < 160(16.3)$
+D. $\frac{160}{16.3} < x < \frac{160}{13.3}$
+Answer: C
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Medium
+Explanation: Choice C is correct. Weight = 160 times volume. Multiplying each part of $13.3 < V < 16.3$ by 160 gives $160(13.3) < x < 160(16.3)$.
+
+
+10.
+
+In the $xy$-plane, which of the following does NOT contain any points that are part of the solution set to $3x − 9y > 27$?
+A. The region where $x < 0$ and $y > 0$
+B. The region where $x < 0$ and $y < 0$
+C. The region where $x > 0$ and $y > 0$
+D. The $x$-axis
+Answer: A
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Hard
+Explanation: Choice A is correct. The inequality is equivalent to $x − 3y > 9$. If $x < 0$ and $y > 0$, then $x − 3y < 0$, so it can never be greater than 9. Each of the other regions contains solutions (for example, $(12, 0)$ is on the $x$-axis, $(30, 1)$ has $x, y > 0$, and $(−1, −4)$ has $x, y < 0$).
+
+
+11.
+
+$$y < 8x + 2$$
+
+For which of the following tables are all the values of $x$ and their corresponding values of $y$ solutions to the given inequality?
+A. | $x$ | $y$ |
+| --- | --- |
+| 2 | 21 |
+| 4 | 37 |
+| 6 | 53 |
+B. | $x$ | $y$ |
+| --- | --- |
+| 2 | 15 |
+| 4 | 31 |
+| 6 | 47 |
+C. | $x$ | $y$ |
+| --- | --- |
+| 2 | 18 |
+| 4 | 34 |
+| 6 | 50 |
+D. | $x$ | $y$ |
+| --- | --- |
+| 2 | 15 |
+| 4 | 37 |
+| 6 | 47 |
+Answer: B
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Medium
+Explanation: Choice B is correct. Find the boundary values: at $x = 2$, $8x + 2 = 18$; at $x = 4$, 34; at $x = 6$, 50. Each $y$ must be less than these. Only table B (15, 31, 47) works for all three.
+
+
+12.
+
+A car travels at a speed of at least 35 miles per hour but no more than 45 miles per hour for a certain part of a trip. Which inequality represents this situation, where $x$ is the speed of the car, in miles per hour, on this part of the trip?
+A. $x \ge 35$
+B. $x \ge 45$
+C. $35 \le x \le 45$
+D. $x \le 80$
+Answer: C
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Easy
+Explanation: Choice C is correct. "At least 35" means $x \ge 35$ and "no more than 45" means $x \le 45$: $35 \le x \le 45$.
+
+
+13.
+
+![Figure|264](tests/images/bank-math-linear-inequalities/dec26-m165-0.svg)
+
+The shaded region shown represents all the solutions to which inequality?
+A. $y > −4.2$
+B. $y < −4.2$
+C. $x > −4.2$
+D. $x < −4.2$
+Answer: C
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Easy
+Explanation: Choice C is correct. The boundary is the dashed vertical line $x = −4.2$, and the shading is to its right, so $x > −4.2$.
+
+
+14.
+
+During a portion of a flight, a small airplane’s cruising speed varied between 150 miles per hour and 170 miles per hour. Which inequality best represents this situation, where $s$ is the cruising speed, in miles per hour, during this portion of the flight?
+A. $s \le 20$
+B. $s \le 150$
+C. $s \le 170$
+D. $150 \le s \le 170$
+Answer: D
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Easy
+Explanation: Choice D is correct. The speed was between 150 and 170 inclusive: $150 \le s \le 170$.
+
+
+15.
+
+![Figure|434](tests/images/bank-math-linear-inequalities/dec26-m218-0.svg)
+
+Which labeled point satisfies both $y \ge x − 2$ and $y \le 6 − x$?
+A. $Q$
+B. $P$
+C. $R$
+D. $S$
+Answer: B
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Medium
+Explanation: Choice B is correct. Check $P(3, 2)$: $2 \ge 3 − 2$ ✓ and $2 \le 6 − 3$ ✓. $Q(1, 6)$ fails $6 \le 5$, $R(5, 2)$ fails $2 \le 1$, and $S(2, −1)$ fails $−1 \ge 0$.
+
+
+16.
+
+A printer can operate for up to 144 minutes in a session. Its workload is represented by $3s + 8l \le$ 144, where $s$ and $l$ count small and large posters. What does the coefficient 8 represent?
+A. Each small poster requires 8 minutes of printer time.
+B. A session can include at most 8 posters of either size.
+C. The printer must finish at least 8 large posters per session.
+D. Each large poster requires 8 minutes of printer time.
+Answer: D
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Easy
+Explanation: Choice D is correct. $8l$ is the time for $l$ large posters, so each large poster takes 8 minutes.
+
+
+17.
+
+An organizer needs 119 blank passes and already has 14. Additional passes are sold only in packs of 9. What is the fewest number of packs the organizer must buy?
+Answer: 12
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Easy
+Explanation: The correct answer is 12. $119 − 14 = 105$ more passes are needed. $\frac{105}{9} \approx 11.7$, so 12 packs are required.
+
+
+18.
+
+Four glass panels have positive masses totaling 46 kilograms. Two of the panels weigh 11 kilograms and 14 kilograms. Which interval describes all possible masses $m$, in kilograms, of one of the two remaining panels?
+A. $0 \le m \le 21$
+B. $0 < m < 25$
+C. $0 < m < 21$
+D. $11 < m < 14$
+Answer: C
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Hard
+Explanation: Choice C is correct. The other two panels total $46 − 11 − 14 = 21$ kilograms. Each has positive mass, so either one is more than 0 and less than 21: $0 < m < 21$.
+
+
+19.
+
+For which values of $x$ is there at least one real number $y$ satisfying both $y \ge x + 5$ and $y < 17 −$ $2x$?
+A. $x > 4$
+B. $x < 12$
+C. $x < 4$
+D. $x \le 4$
+Answer: C
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Hard
+Explanation: Choice C is correct. Such a $y$ exists exactly when $x + 5 < 17 − 2x$, that is, $3x < 12$, or $x < 4$.
+
+
+20.
+
+![Figure|248](tests/images/bank-math-linear-inequalities/dec26-m289-0.svg)
+
+Note: Figure not drawn to scale.
+
+The graph shows a shaded region bounded by a vertical line and a horizontal line, where $s = −9$ and $t = 16$. The shaded region in the graph represents all solutions to which system of inequalities?
+A. $x \le −9$<br>$y \le 16$
+B. $x \le −9$<br>$y \ge 16$
+C. $x \le 16$<br>$y \ge −9$
+D. $x \ge 16$<br>$y \le −9$
+Answer: B
+Domain: Algebra
+Skill: Linear Inequalities
+Difficulty: Medium
+Explanation: Choice B is correct. The shaded region is to the left of the vertical line $x = s = −9$ and above the horizontal line $y = t = 16$: $x \le −9$ and $y \ge 16$.
 `});

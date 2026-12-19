@@ -5,7 +5,7 @@ title: Exponential Functions — Real Tests
 section: topic
 subject: math
 category: Exponential Functions
-description: Question bank — Real Tests: 218 Exponential Functions questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 236 Exponential Functions questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -3363,4 +3363,289 @@ Difficulty: Medium
 Explanation: Choice B is correct. Compute each value: $f(-4) = 22(2)^{-1} = 11$, $f(0) = 22(2)^0 = 22$, $f(4) = 22(2)^1 = 44$, and $f(8) = 22(2)^2 = 88$. Only table B matches all four.
 
 
+93.
+
+The scatterplot shows the relationship between two variables, $x$ and $y$.
+
+![Figure|276](tests/images/bank-math-exponential-functions/dec26-m55-0.svg)
+
+Which of the following is the most appropriate exponential model for the data shown?
+A. $y = 0.05(0.11)^{x/10}$
+B. $y = 0.05(1.01)^{x/10}$
+C. $y = 0.05(1.13)^{x/10}$
+D. $y = 0.05(3.49)^{x/10}$
+Answer: D
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Hard
+Explanation: Choice D is correct. The data increase rapidly, so the base is greater than 1. At $x = 70$, $y \approx 300$, so $0.05b^7 \approx 300$, giving $b^7 \approx 6{,}000$ and $b \approx 3.5$. Only $y = 0.05(3.49)^{x/10}$ fits; bases 1.01 and 1.13 grow far too slowly, and 0.11 decays.
+
+
+94.
+
+$$f(x) = 8{,}000(0.70)^{x}$$
+
+A conservation scientist implemented a program to reduce a certain invasive insect population in an area. The given function estimates this insect species’ population $x$ years after 2008, where $x \le 8$. Which of the following is the best interpretation of 8,000 in this context?
+A. The estimated initial insect population for this species and area in 2008
+B. The estimated insect population for this species and area 8 years after 2008
+C. The estimated percent decrease in the insect population for this species and area each year after 2008
+D. The estimated percent decrease in the insect population for this species and area every 8 years after 2008
+Answer: A
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Easy
+Explanation: Choice A is correct. In $f(x) = 8{,}000(0.70)^x$, $f(0) = 8{,}000$, so 8,000 is the estimated insect population when $x = 0$, that is, in 2008.
+
+
+95.
+
+An investment account was opened with an initial value of $\$870$. The value of the account doubled every 10 years. Which equation represents the value of the account $M(t)$, in dollars, $t$ years after the account was opened?
+A. $M(t) = 870\left(\frac{1}{2}\right)^{t/10}$
+B. $M(t) = 870\left(\frac{1}{10}\right)^{t/2}$
+C. $M(t) = 870(2)^{t/10}$
+D. $M(t) = 870(10)^{t/2}$
+Answer: C
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Medium
+Explanation: Choice C is correct. The initial value is 870 and the value is multiplied by 2 once every 10 years, which happens $\frac{t}{10}$ times in $t$ years. So $M(t) = 870(2)^{t/10}$.
+
+
+96.
+
+| $x$ | $f(x)$ |
+| --- | --- |
+| 0 | 12 |
+| 1 | 0 |
+| 2 | $−156$ |
+
+For the function $f$, the table shows three values of $x$ and their corresponding values of $f(x)$. Which equation could define $f$?
+A. $f(x) = −13^{x} + 12$
+B. $f(x) = −13^{x} + 13$
+C. $f(x) = 13^{x} + 13$
+D. $f(x) = 13^{x} − 8$
+Answer: B
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Medium
+Explanation: Choice B is correct. Check $f(0) = 12$: choice B gives $−13^0 + 13 = −1 + 13 = 12$. Also $f(1) = −13 + 13 = 0$ and $f(2) = −169 + 13 = −156$. All three values match only choice B.
+
+
+97.
+
+The number of bacteria in a growth medium is expected to increase by $150\%$ every 2 hours during a period of observation. The number of bacteria in the growth medium was estimated to be 6,000 when the period of observation began. Which function $P$ gives the expected number of bacteria in this growth medium $t$ hours after the period of observation began?
+A. $P(t) = 6{,}000(1.50)^{t/2}$
+B. $P(t) = 6{,}000(1.50)^{2t}$
+C. $P(t) = 6{,}000(2.50)^{t/2}$
+D. $P(t) = 6{,}000(2.50)^{2t}$
+Answer: C
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Medium
+Explanation: Choice C is correct. An increase of $150\%$ multiplies the amount by $1 + 1.50 = 2.50$. This happens every 2 hours, that is, $\frac{t}{2}$ times in $t$ hours: $P(t) = 6{,}000(2.50)^{t/2}$.
+
+
+98.
+
+$$y = 9^{(x−1)} − 2$$
+
+For which of the following tables are all the values of $x$ and their corresponding values of $y$ solutions to the given equation?
+A. | $x$ | $y$ |
+| --- | --- |
+| 0 | 7 |
+| 1 | 79 |
+| 2 | 727 |
+B. | $x$ | $y$ |
+| --- | --- |
+| 0 | $−\frac{17}{9}$ |
+| 1 | $−1$ |
+| 2 | 7 |
+C. | $x$ | $y$ |
+| --- | --- |
+| 0 | $\frac{19}{9}$ |
+| 1 | 3 |
+| 2 | 11 |
+D. | $x$ | $y$ |
+| --- | --- |
+| 0 | 11 |
+| 1 | 83 |
+| 2 | 731 |
+Answer: B
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Medium
+Explanation: Choice B is correct. Substitute: $x = 0$ gives $9^{−1} − 2 = −\frac{17}{9}$; $x = 1$ gives $9^0 − 2 = −1$; $x = 2$ gives $9 − 2 = 7$. This is table B.
+
+
+99.
+
+$$y = 289^{(2x+2)}$$
+
+The graph of the given equation in the $xy$-plane has a $y$-intercept of $(r, s)$. Which of the following equivalent equations displays the value of $s$ as a constant, a coefficient, or the base?
+A. $y = \frac{1}{17}(17)^{(4x+5)}$
+B. $y = \frac{1}{289}(289)^{(2x+3)}$
+C. $y = 17^{(4x+4)}$
+D. $y = 83{,}521^{(x+1)}$
+Answer: D
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Hard
+Explanation: Choice D is correct. The $y$-intercept occurs at $x = 0$: $s = 289^{2} = 83{,}521$. Rewrite $289^{(2x+2)} = (289^2)^{(x+1)} = 83{,}521^{(x+1)}$, which shows $s$ as the base.
+
+
+100.
+
+The function $f(t) = 224\left(1 + \frac{4}{100}\right)^{t − 2}$ gives the estimated number of elk in a certain area $t$ years after the start of a study, where $2 \le t \le 10$. According to this function, what was the estimated number of elk in this area 2 years after the start of the study?
+Answer: 224
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Easy
+Explanation: The correct answer is 224. $f(2) = 224(1.04)^{0} = 224$.
+
+
+101.
+
+$$P(t) = 270(1.04)^{\left(\frac{3}{2}\right)t}$$
+
+The function $P$ models the population, in thousands, of a certain city $t$ years after 2002. According to the model, the population is predicted to increase by $4\%$ every $n$ months. What is the value of $n$?
+A. 8
+B. 12
+C. 18
+D. 36
+Answer: A
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Hard
+Explanation: Choice A is correct. The population is multiplied by 1.04 each time $\frac{3}{2}t$ increases by 1, that is, every $\frac{2}{3}$ year. $\frac{2}{3}$ of 12 months is 8 months.
+
+
+102.
+
+The function $f$ is defined by $f(x) = 2(a^{x}) − b$, where $a$ and $b$ are positive constants. In the $xy$-plane, the graph of $y = f(x)$ has a $y$-intercept at $(0, −22)$. What is the value of $b$?
+A. 20
+B. 22
+C. 23
+D. 24
+Answer: D
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Medium
+Explanation: Choice D is correct. $f(0) = 2(a^0) − b = 2 − b$. Since the $y$-intercept is $(0, −22)$, $2 − b = −22$ and $b = 24$.
+
+
+103.
+
+The terms of a positive sequence are given by $A(n) = 80(1.25)^{n/3}$. By what percentage does the term at position 12 exceed the term at position 6?
+A. $156.25\%$
+B. $50\%$
+C. $56.25\%$
+D. $25\%$
+Answer: C
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Hard
+Explanation: Choice C is correct. $\frac{A(12)}{A(6)} = (1.25)^{(12 − 6)/3} = 1.25^2 = 1.5625$, so the term at position 12 is $56.25\%$ greater.
+
+
+104.
+
+A positive sequence satisfies $A(n) = Cb^{n/4}$, where $C$ and $b$ are positive constants. The term at position 20 is 1.44 times the term at position 12. By what percentage does a term increase when its position increases by 4?
+A. $20\%$
+B. $10\%$
+C. $22\%$
+D. $44\%$
+Answer: A
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Hard
+Explanation: Choice A is correct. $\frac{A(20)}{A(12)} = b^{(20 − 12)/4} = b^2 = 1.44$, so $b = 1.2$. Each increase of 4 in position multiplies the term by $b^{4/4} = 1.2$, an increase of $20\%$.
+
+
+105.
+
+| $x$ | $g(x)$ |
+| --- | --- |
+| $−1$ | 24 |
+| 0 | 12 |
+| 1 | 6 |
+| 2 | 3 |
+
+Which function gives all four outputs in the table?
+A. $g(x) = 12(2)^{x}$
+B. $g(x) = 12(0.5)^{x}$
+C. $g(x) = 12 − 6x$
+D. $g(x) = 6(0.5)^{x}$
+Answer: B
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Medium
+Explanation: Choice B is correct. $g(0) = 12$, and each output is half the previous one, so $g(x) = 12(0.5)^x$. Check: $12(0.5)^{−1} = 24$.
+
+
+106.
+
+A greenhouse starts with 320 liters of water in a reservoir. With no refills, $V(d) = 320(0.85)^{d}$ models the amount left after $d$ days. Which interpretation of the point (2, 231.2) on the graph is correct?
+A. Two days after the start, the model predicts that 231.2 liters remain.
+B. The reservoir loses 231.2 liters in each two-day interval.
+C. During the second day alone, 231.2 liters of water are used.
+D. A total of 231.2 liters have been used by the end of two days.
+Answer: A
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Easy
+Explanation: Choice A is correct. The point $(2, 231.2)$ means $V(2) = 231.2$: two days after the start, the model predicts 231.2 liters remain.
+
+
+107.
+
+An exponential model for the number of squirrels in a certain area estimates that there were 300 squirrels in the area in the year 2003, and that at the end of each 4-year period for the next 20 years, the number of squirrels in the area was $130\%$ more than the number at the end of the previous 4-year period. Which of the following equations represents this model, where $N$ is the estimated number of squirrels in this area $t$ years after 2003, and $0 \le t \le 20$?
+A. $N = 300(2.30)^{4t}$
+B. $N = 300(1.30)^{4t}$
+C. $N = 300(1.30)^{t/4}$
+D. $N = 300(2.30)^{t/4}$
+Answer: D
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Hard
+Explanation: Choice D is correct. "130% more" means the number is multiplied by $1 + 1.30 = 2.30$ every 4 years, that is, $\frac{t}{4}$ times in $t$ years: $N = 300(2.30)^{t/4}$.
+
+
+108.
+
+A computer program models the total mass of the population of a certain type of algae after the algae was placed in an environment where it has no natural predators. According to the model, the estimated total mass of this population of algae at the end of every 6-hour period is $122\%$ greater than the estimated total mass of this population of algae at the end of the previous 6-hour period, and the estimated total mass of this population of algae is 570.25 grams after 18 hours. Which equation best represents this model, where $A$ is the estimated total mass, in grams, of the population of algae after $x$ hours, and $x < 50$?
+A. $A = 31.68(1.22)^{x/6}$
+B. $A = 31.68(2.22)^{x/6}$
+C. $A = 52.12(2.22)^{x/6}$
+D. $A = 314.04(1.22)^{x/6}$
+Answer: C
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Hard
+Explanation: Choice C is correct. "122% greater" multiplies the mass by 2.22 every 6 hours, so $A = a(2.22)^{x/6}$. After 18 hours: $a(2.22)^3 = 570.25$, so $a = \frac{570.25}{10.941} \approx 52.12$.
+
+
+109.
+
+The function $f$ is defined by $f(x) = a^{x} + b$, where $a$ and $b$ are constants. In the $xy$-plane, the graph of $y = f(x)$ has an $x$-intercept at (2, 0) and a $y$-intercept at $(0, −48)$. What is the value of $b$?
+Answer: -49
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Hard
+Explanation: The correct answer is -49. $f(0) = a^0 + b = 1 + b = −48$, so $b = −49$. (Then $f(2) = a^2 − 49 = 0$ gives $a = 7$.)
+
+
+110.
+
+$$f(x) = 2{,}000(1.007)^{3x}$$
+
+The given function $f$ models the balance of a bank account, in dollars, $x$ years after it is opened. Which statement is the best interpretation of $(1.007)^{3x}$?
+A. Every 4 months, the balance increases by about $\$7$.
+B. At the end of every 4-month interval, the balance increases by about $0.7\%$ of the balance at the beginning of the 4-month interval.
+C. Every 3 years, the balance increases by about $\$7$.
+D. At the end of every 3-year interval, the balance increases by about $0.7\%$ of the balance at the beginning of the 3-year interval.
+Answer: B
+Domain: Advanced Math
+Skill: Exponential Functions
+Difficulty: Hard
+Explanation: Choice B is correct. $(1.007)^{3x}$ means the balance is multiplied by 1.007 three times per year, that is, every 4 months, an increase of $0.7\%$ of the balance at the start of each 4-month interval.
 `});

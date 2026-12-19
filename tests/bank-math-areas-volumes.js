@@ -5,7 +5,7 @@ title: Areas & Volumes — Real Tests
 section: topic
 subject: math
 category: Areas & Volumes
-description: Question bank — Real Tests: 120 Areas & Volumes questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 136 Areas & Volumes questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -1829,4 +1829,210 @@ Difficulty: Medium
 Explanation: Choice C is correct. A rectangular prism with base 19 by 6 and height $x$ has surface area $2(19)x + 2(6)x + 2(19)(6)$. The terms $2(19)x$ and $2(6)x$ are the four side faces, and $2(19)(6)$ is the top and bottom. So $(19)(6)$ is the area of the base.
 
 
+7.
+
+A right circular cylinder has radius 3 and height 5. What is its volume in terms of $\pi$?
+A. $15\pi$
+B. $30\pi$
+C. $45\pi$
+D. $90\pi$
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: Choice C is correct. $V = \pi r^2 h = \pi(3)^2(5) = 45\pi$.
+
+
+8.
+
+A rectangle has a perimeter of 54, and its length is 3 more than its width. What is the area of the rectangle?
+Answer: 180
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Medium
+Explanation: The correct answer is 180. Let the width be $w$. Then $2w + 2(w + 3) = 54$, so $4w + 6 = 54$ and $w = 12$. The length is 15, and the area is $12 \cdot 15 = 180$.
+
+
+9.
+
+A rectangular poster has an area of 280 square inches. A copy of the poster is made in which the length and width of the original poster are each increased by $50\%$. What is the area of the copy, in square inches?
+Answer: 630
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Medium
+Explanation: The correct answer is 630. Increasing each dimension by $50\%$ multiplies each by 1.5, so the area is multiplied by $1.5^2 = 2.25$: $280(2.25) = 630$.
+
+
+10.
+
+![Figure|459](tests/images/bank-math-areas-volumes/dec26-m53-0.svg)
+
+Note: Figure not drawn to scale.
+
+The figure shows the lengths, in centimeters, of two sides of a right triangle. What is the area, in square centimeters, of this triangle?
+A. 13
+B. 21
+C. 34
+D. 42
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: Choice C is correct. The legs of the right triangle are 4 and 17, so the area is $\frac{1}{2}(4)(17) = 34$.
+
+
+11.
+
+What is the area, in square inches, of a rectangle with a length of 6 inches and a width of 7 inches?
+A. 13
+B. 19
+C. 42
+D. 84
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: Choice C is correct. Area $= 6 \times 7 = 42$ square inches.
+
+
+12.
+
+A cube has a volume of 262,144 cubic units. What is the surface area, in square units, of the cube?
+Answer: 24576
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Medium
+Explanation: The correct answer is 24576. The edge length is $\sqrt[3]{262{,}144} = 64$. The surface area is $6(64^2) = 6(4{,}096) = 24{,}576$.
+
+
+13.
+
+A sphere has a diameter of 12 feet. What is the volume, in cubic feet, of this sphere?
+A. $2{,}304\pi$
+B. $288\pi$
+C. $144\pi$
+D. $12\pi$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: Choice B is correct. The radius is 6, so $V = \frac{4}{3}\pi(6)^3 = \frac{4}{3}\pi(216) = 288\pi$.
+
+
+14.
+
+Rectangle P has an area of 69 square inches. If a rectangle with an area of 30 square inches is removed from rectangle P, what is the area, in square inches, of the resulting figure?
+A. 39
+B. 76
+C. 82
+D. 99
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: Choice A is correct. $69 − 30 = 39$ square inches.
+
+
+15.
+
+Rectangle X has a length of 16 millimeters (mm) and a width of 7.5 mm. Right triangle Y has a base of 20 mm. The area of rectangle X is 3 times the area of right triangle Y. What is the height, in mm, of right triangle Y?
+A. 2
+B. 4
+C. 6
+D. 12
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Medium
+Explanation: Choice B is correct. Area of X $= 16(7.5) = 120$. So the area of Y is $\frac{120}{3} = 40$: $\frac{1}{2}(20)h = 40$, so $h = 4$.
+
+
+16.
+
+The length of the edge of the base of a right square prism is 6 units. The volume of the prism is 2,880 cubic units. What is the height, in units, of the prism?
+A. $4\sqrt{30}$
+B. 36
+C. $24\sqrt{5}$
+D. 80
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: Choice D is correct. $V = 6^2 h = 36h = 2{,}880$, so $h = 80$.
+
+
+17.
+
+A square floor tile has side length $1.6u$ centimeters. A stone border of uniform width $u$ centimeters is added outside all four sides. Which expression gives the area of the tile and border together, in square centimeters?
+A. $(1.6u)^{2} + 4u^{2}$
+B. $(3.6u)^{2}$
+C. $(2.6u)^{2}$
+D. $4(3.6u)$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Medium
+Explanation: Choice B is correct. The border adds $u$ on each side, so the side of the whole square is $1.6u + 2u = 3.6u$ and the area is $(3.6u)^2$.
+
+
+18.
+
+A right prism has a square base, a height of 18 centimeters, and a volume of 1,458 cubic centimeters. What is the side length of the base, in centimeters?
+Answer: 9
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: The correct answer is 9. $s^2(18) = 1{,}458$, so $s^2 = 81$ and $s = 9$.
+
+
+19.
+
+A square display panel has side length $2.5w$ meters and area 225 square meters. If $w$ is positive, what is its value?
+A. 15
+B. 36
+C. 6
+D. 90
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: Choice C is correct. $(2.5w)^2 = 225$, so $2.5w = 15$ and $w = 6$.
+
+
+20.
+
+The width of a rectangle is 9 centimeters. The length of the rectangle is 50 centimeters longer than the width. What is the area, in square centimeters, of this rectangle?
+A. 531
+B. 68
+C. 18
+D. 9
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Easy
+Explanation: Choice A is correct. The length is $9 + 50 = 59$, so the area is $9 \times 59 = 531$.
+
+
+21.
+
+Square A has side lengths that are 196 times the side lengths of square B. The area of square A is $k$ times the area of square B. What is the value of $k$?
+Answer: 38416
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Medium
+Explanation: The correct answer is 38416. Areas scale by the square of the side ratio: $k = 196^2 = 38{,}416$.
+
+
+22.
+
+A right square pyramid has a total surface area of 40,320 square inches, and the combined surface area of the four lateral faces of this pyramid is 20,720 square inches. What is the height, in inches, of this pyramid?
+A. 24
+B. 70
+C. 74
+D. 140
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Areas & Volumes
+Difficulty: Hard
+Explanation: Choice A is correct. Base area $= 40{,}320 − 20{,}720 = 19{,}600$, so the base side is 140. Each lateral face has area $\frac{20{,}720}{4} = 5{,}180 = \frac{1}{2}(140)\ell$, so the slant height is $\ell = 74$. The height is $\sqrt{74^2 − 70^2} = \sqrt{576} = 24$.
 `});

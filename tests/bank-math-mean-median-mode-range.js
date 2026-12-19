@@ -5,7 +5,7 @@ title: Mean, Median, Mode & Range — Real Tests
 section: topic
 subject: math
 category: Mean, Median, Mode & Range
-description: Question bank — Real Tests: 87 Mean, Median, Mode & Range questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 100 Mean, Median, Mode & Range questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -1644,4 +1644,216 @@ Difficulty: Easy
 Explanation: The correct answer is 6. In the histogram, the bar for 51 to 53 in has a frequency of 2 and the bar for 53 to 55 in has a frequency of 4, so $2 + 4 = 6$.
 
 
+88.
+
+The data set 8, 12, 15, 22, 25 has a median of which value?
+A. 11
+B. 13
+C. 15
+D. 17
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Easy
+Explanation: Choice C is correct. The values are already in order, so the median is the middle (third) value, 15.
+
+
+89.
+
+The mean of 7 numbers is 15. If one number, which equals 21, is removed, what is the mean of the remaining 6 numbers?
+Answer: 14
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Medium
+Explanation: The correct answer is 14. The sum of the 7 numbers is $7(15) = 105$. After removing 21, the sum is 84, so the new mean is $\frac{84}{6} = 14$.
+
+
+90.
+
+The bar graph shows the number of visitors at a store each day the store was open for business during a certain week.
+
+![Figure|341](tests/images/bank-math-mean-median-mode-range/dec26-m74-0.svg)
+
+During this week, how many days did the store have between 90 and 140 visitors?
+Answer: 2
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Easy
+Explanation: The correct answer is 2. Only Sunday (about 93) and Saturday (about 134) had between 90 and 140 visitors, so the answer is 2.
+
+
+91.
+
+Distribution of the Number of
+
+![Figure|308](tests/images/bank-math-mean-median-mode-range/dec26-m94-0.svg)
+
+Based on the histogram, the greatest possible number of teams that could have had more than 197 home runs is what percent of all the teams?
+A. $6\%$
+B. $17\%$
+C. $20\%$
+D. $24\%$
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Hard
+Explanation: Choice C is correct. Teams with more than 197 home runs can only be in the 180–220 bar (5 teams) and the 220–260 bar (1 team). At most $5 + 1 = 6$ teams, which is $\frac{6}{30} = 20\%$ of the teams.
+
+
+92.
+
+![Figure|287](tests/images/bank-math-mean-median-mode-range/dec26-m125-0.svg)
+
+The histogram shows the distribution of 20 lengths, in feet, in a data set. The first bar represents the lengths that are less than 50 feet, the second bar represents the lengths that are at least 50 feet but less than 100 feet, and so on. Which of the following could be the maximum length, in feet, in this data set?
+A. 89
+B. 139
+C. 189
+D. 239
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Medium
+Explanation: Choice D is correct. The last bar covers lengths from 200 up to (but not including) 250 feet and has a nonzero height, so the maximum length is in that interval. Only 239 is between 200 and 250.
+
+
+93.
+
+4, 8, 7, 2, 4, 6, 6
+
+The given list shows the 7 values in a data set. Which of the following data sets has the same range as the given list?
+A. 3, 8, 7, 1, 4, 6, 5
+B. 5, 8, 7, 3, 4, 6, 7
+C. 14, 18, 17, 12, 14, 16, 16
+D. 40, 80, 70, 20, 40, 60, 60
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Easy
+Explanation: Choice C is correct. The given range is $8 − 2 = 6$. Data set C has range $18 − 12 = 6$. (It is the given list with 10 added to each value, which doesn't change the range.)
+
+
+94.
+
+![Figure|356](tests/images/bank-math-mean-median-mode-range/dec26-m230-0.svg)
+
+The box plot summarizes the lengths, in centimeters, of a set of ribbons. What is the interquartile range, in centimeters?
+A. 28
+B. 13
+C. 7
+D. 31
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Easy
+Explanation: Choice B is correct. The box runs from $Q_1 = 24$ to $Q_3 = 37$, so the interquartile range is $37 − 24 = 13$.
+
+
+95.
+
+![Figure|419](tests/images/bank-math-mean-median-mode-range/dec26-m233-0.svg)
+
+The box plots summarize two sets of delivery times, in minutes. By how many minutes does the median for Route B exceed the median for Route A?
+A. 3
+B. 5
+C. 7
+D. 10
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Easy
+Explanation: Choice C is correct. The median for Route A is 18 and for Route B is 25, so the difference is $25 − 18 = 7$.
+
+
+96.
+
+One shelf contains books with thicknesses of 9, 10, 14, 16, and 22 millimeters. The 14-millimeter book is moved. How does the median thickness of the remaining books compare with the original median?
+A. It is 4 millimeters lower.
+B. It is unchanged.
+C. It is 1 millimeter higher.
+D. It is 1 millimeter lower.
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Medium
+Explanation: Choice D is correct. Original median: 14. Without the 14-mm book, the values are 9, 10, 16, 22, with median $\frac{10 + 16}{2} = 13$. The median is 1 millimeter lower.
+
+
+97.
+
+Four recorded waiting times, in minutes, are 4, 7, 13, and 17. Which fifth waiting time would leave the median unchanged?
+A. 13
+B. 10
+C. 7
+D. 6
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Medium
+Explanation: Choice B is correct. The current median is $\frac{7 + 13}{2} = 10$. With a fifth value of 10, the ordered list is 4, 7, 10, 13, 17, whose median is still 10.
+
+
+98.
+
+A zoologist observed the nests of wood ducks in an area. Each year, the zoologist recorded the number of eggs in each of the first 35 nests that were observed and created a frequency table for the data set. Which of the following frequency tables represents the data set with the smallest standard deviation?
+A. | Number of eggs | Frequency |
+| --- | --- |
+| 10 | 8 |
+| 11 | 7 |
+| 12 | 5 |
+| 13 | 7 |
+| 14 | 8 |
+B. | Number of eggs | Frequency |
+| --- | --- |
+| 10 | 7 |
+| 11 | 7 |
+| 12 | 7 |
+| 13 | 7 |
+| 14 | 7 |
+C. | Number of eggs | Frequency |
+| --- | --- |
+| 10 | 2 |
+| 11 | 8 |
+| 12 | 15 |
+| 13 | 8 |
+| 14 | 2 |
+D. | Number of eggs | Frequency |
+| --- | --- |
+| 10 | 0 |
+| 11 | 5 |
+| 12 | 25 |
+| 13 | 5 |
+| 14 | 0 |
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Medium
+Explanation: Choice D is correct. All four data sets are symmetric about 12. Standard deviation is smallest when the values are most concentrated near the mean. Table D has 25 of the 35 values at 12 and none at 10 or 14, so it has the smallest standard deviation.
+
+
+99.
+
+Data set A: 4, 6, 8, 9, 9 Data set B: 4, 6, 8, 18 Which of the following statements best compares the means of data set A and data set B?
+A. The mean of data set A is less than the mean of data set B.
+B. The mean of data set A is greater than the mean of data set B.
+C. The means of the two data sets are equal.
+D. There is not enough information to compare the means.
+Answer: A
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Easy
+Explanation: Choice A is correct. Mean of A $= \frac{36}{5} = 7.2$ and mean of B $= \frac{36}{4} = 9$, so the mean of A is less.
+
+
+100.
+
+A biologist recorded the number of eggs in each of 7 partridge nests. These 7 values make up data set A. Data set A consists of the 6 values shown and one additional value, $k$, where $k$ is an integer constant.
+
+13, 14, 15, 17, 19, 21
+
+The median of data set A is equal to the mean of data set A. What is one possible value of $k$?
+Answer: 6 | 20
+Domain: Problem-Solving and Data Analysis
+Skill: Mean, Median, Mode & Range
+Difficulty: Hard
+Explanation: The correct answer is 6. The sum is $99 + k$, so the mean is $\frac{99 + k}{7}$. If $k \le 15$, the median is 15: $99 + k = 105$, so $k = 6$. If $k \ge 17$, the median is 17: $99 + k = 119$, so $k = 20$. (If $15 < k < 17$, the median is $k$, giving $k = 16.5$, not an integer.) Either 6 or 20 is correct.
 `});

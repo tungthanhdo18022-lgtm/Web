@@ -5,7 +5,7 @@ title: Polynomials — Real Tests
 section: topic
 subject: math
 category: Polynomials
-description: Question bank — Real Tests: 102 Polynomials questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 117 Polynomials questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -1548,4 +1548,204 @@ So $a + b + c = -900 + 720 - 72 = -252$.
 (Shortcut: $a + b + c = 6 \cdot$ the expression's value at $x = 1$, which is $6(-12 \cdot 4 + 6 \cdot 1) = 6(-42) = -252$.) Choice C, $-42$, is the value at $x = 1$ without multiplying by 6.
 
 
+5.
+
+Which expression is a factor of $24y^{3} + 40py^{2} + 21y + 35p$?
+A. $5y + 3p$
+B. $3y + 5$
+C. $8y^{2} + 7p$
+D. $8y^{2} + 7$
+Answer: D
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Hard
+Explanation: Choice D is correct. Group the terms: $24y^3 + 40py^2 + 21y + 35p = 8y^2(3y + 5p) + 7(3y + 5p) = (8y^2 + 7)(3y + 5p)$. So $8y^2 + 7$ is a factor.
+
+
+6.
+
+Which expression is equivalent to $(x^{3} + 9x^{2} − 3x) + 2(x^{2} + 5)$?
+A. $x^{3} + 11x^{2} − 3x + 10$
+B. $x^{3} + 9x^{2} − 3x + 10$
+C. $x^{3} + 5x^{2} − 3x + 10$
+D. $x^{3} + 2x^{2} − 3x + 10$
+Answer: A
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Easy
+Explanation: Choice A is correct. $(x^3 + 9x^2 − 3x) + 2x^2 + 10 = x^3 + 11x^2 − 3x + 10$.
+
+
+7.
+
+Which expression is a factor of $42x^{4} + 35x^{3} − 6x^{2} − 5x$?
+A. $6x − 5$
+B. $6x + 1$
+C. $7x^{2} − 1$
+D. $7x^{2} + 1$
+Answer: C
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Hard
+Explanation: Choice C is correct. Factor: $42x^4 + 35x^3 − 6x^2 − 5x = x(42x^3 + 35x^2 − 6x − 5) = x[7x^2(6x + 5) − (6x + 5)] = x(6x + 5)(7x^2 − 1)$. So $7x^2 − 1$ is a factor.
+
+
+8.
+
+Which expression is equivalent to $36x^{2} − \frac{1}{81}$?
+A. $(6x + \frac{1}{9}) (6x + \frac{1}{9})$
+B. $(6x − \frac{1}{9}) (6x + \frac{1}{9})$
+C. $(9x + \frac{1}{6}) (9x + \frac{1}{6})$
+D. $(9x − \frac{1}{6}) (9x + \frac{1}{6})$
+Answer: B
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Medium
+Explanation: Choice B is correct. This is a difference of squares: $36x^2 − \frac{1}{81} = (6x)^2 − \left(\frac{1}{9}\right)^2 = \left(6x − \frac{1}{9}\right)\left(6x + \frac{1}{9}\right)$.
+
+
+9.
+
+The function $g$ is defined by $g(x) = x(x − 2)(x + 6)^{2}$. The value of $g(7 − w)$ is 0, where $w$ is a constant. What is the sum of all possible values of $w$?
+Answer: 25
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Hard
+Explanation: The correct answer is 25. $g(x) = 0$ when $x = 0$, $x = 2$, or $x = −6$. So $7 − w$ is 0, 2, or $−6$, giving $w = 7$, 5, or 13. The sum is $7 + 5 + 13 = 25$.
+
+
+10.
+
+Which expression is equivalent to $5x^{5} − 6x^{4} + 8x^{3}$?
+A. $x^{4}(5x − 6)$
+B. $x^{3}(5x^{2} − 6x + 8)$
+C. $8x^{3}(5x^{2} − 6x + 1)$
+D. $6x^{5}(−6x^{4} + 8x^{3} + 1)$
+Answer: B
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Easy
+Explanation: Choice B is correct. Factor out $x^3$: $x^3(5x^2 − 6x + 8)$.
+
+
+11.
+
+Which expression is equivalent to $(x^{2} + 11)^{2} + (x − 5)(x + 5)$?
+A. $x^{4} + 23x^{2} − 14$
+B. $x^{4} + 23x^{2} + 96$
+C. $x^{4} + 12x^{2} + 121$
+D. $x^{4} + x^{2} + 146$
+Answer: B
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Medium
+Explanation: Choice B is correct. $(x^2 + 11)^2 = x^4 + 22x^2 + 121$ and $(x − 5)(x + 5) = x^2 − 25$. The sum is $x^4 + 23x^2 + 96$.
+
+
+12.
+
+On the interval $−2 \le t \le 2$, a function has values $w(t) = (t^{2} − 4)(t + 5)$. Which number is outside the set of possible values of $w(t)$ on this interval?
+A. $−20$
+B. 6
+C. $−12$
+D. 0
+Answer: B
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Hard
+Explanation: Choice B is correct. On $−2 \le t \le 2$, $t^2 − 4 \le 0$ and $t + 5 > 0$, so $w(t) \le 0$ for every $t$ in the interval. A positive value such as 6 is impossible. (For example, $w(0) = −20$ and $w(2) = 0$, and $−12$ is reached between them.)
+
+
+13.
+
+If $(3x − 5)(x + 4) = ax^{2} + bx + c$ for all $x$, what is the value of $a − b + c$?
+Answer: -24
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Medium
+Explanation: The correct answer is -24. $(3x − 5)(x + 4) = 3x^2 + 7x − 20$, so $a = 3$, $b = 7$, $c = −20$, and $a − b + c = 3 − 7 − 20 = −24$.
+
+
+14.
+
+Which of the following is a factor of $4b^{2}(a + 2) − 25(a + 2)^{3}$?
+A. $2b − 5a + 10$
+B. $4b − 25a − 50$
+C. $2b − 5a − 10$
+D. $2b − 5a − 2$
+Answer: C
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Hard
+Explanation: Choice C is correct. Factor out $(a + 2)$: $(a + 2)[4b^2 − 25(a + 2)^2]$. The bracket is a difference of squares: $[2b − 5(a + 2)][2b + 5(a + 2)] = (2b − 5a − 10)(2b + 5a + 10)$.
+
+
+15.
+
+Which expression is NOT a factor of $1{,}120x^{4} − 43{,}750$?
+A. $4x^{2} + 25$
+B. $2x^{2} − 5$
+C. $2x + 5$
+D. 70
+Answer: B
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Hard
+Explanation: Choice B is correct. $1{,}120x^4 − 43{,}750 = 70(16x^4 − 625) = 70(4x^2 − 25)(4x^2 + 25) = 70(2x − 5)(2x + 5)(4x^2 + 25)$. So $2x^2 − 5$ is not a factor.
+
+
+16.
+
+$$\begin{gathered} f(x) = 11x^{10} + 2x^{8} \\[4pt] g(x) = −13x^{7} + 7x^{5} \end{gathered}$$
+
+The polynomial $p(x)$ is defined as the product of the given polynomials, $f(x)$ and $g(x)$. What is the coefficient of $x^{15}$ in $p(x)$?
+A. 15
+B. 51
+C. 77
+D. 103
+Answer: B
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Hard
+Explanation: Choice B is correct. The $x^{15}$ terms come from $11x^{10} \cdot 7x^5 = 77x^{15}$ and $2x^8 \cdot (−13x^7) = −26x^{15}$. The coefficient is $77 − 26 = 51$.
+
+
+17.
+
+$$f(x) = x^{3}(x^{2} + 4)(x − 6) + p$$
+
+In the given equation, $p$ is a constant. The graph of $y = f(x)$ in the $xy$-plane passes through the point $(0, c)$, where $c$ is a constant, and $f(6) = 8$. What is the value of $c$?
+Answer: 8
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Hard
+Explanation: The correct answer is 8. $f(6) = 6^3(40)(0) + p = p$, so $p = 8$. Then $c = f(0) = 0 + p = 8$.
+
+
+18.
+
+Which expression is equivalent to $2p − (5p^{2} − 9p + 8)$?
+A. $−10p^{2} + 18p − 16$
+B. $−3p^{2} − 9p + 8$
+C. $−5p^{2} − 7p + 8$
+D. $−5p^{2} + 11p − 8$
+Answer: D
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Easy
+Explanation: Choice D is correct. $2p − 5p^2 + 9p − 8 = −5p^2 + 11p − 8$.
+
+
+19.
+
+The expression $3x^{2} + bx − 40$, where $b$ is a constant, can be rewritten as $(hx + k)(x + r)$, where $h$, $k$, and $r$ are integer constants. Which of the following statements must be true?
+A. $h$ is a factor of $b$.
+B. $h$ is a factor of 40.
+C. $k$ is a factor of $b$.
+D. $k$ is a factor of 40.
+Answer: D
+Domain: Advanced Math
+Skill: Polynomials
+Difficulty: Hard
+Explanation: Choice D is correct. $(hx + k)(x + r) = hx^2 + (hr + k)x + kr$. Matching the constant term, $kr = −40$, so $k$ must be a factor of 40.
 `});

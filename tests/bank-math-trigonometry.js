@@ -5,7 +5,7 @@ title: Trigonometry — Real Tests
 section: topic
 subject: math
 category: Trigonometry
-description: Question bank — Real Tests: 123 Trigonometry questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 135 Trigonometry questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -2050,4 +2050,186 @@ $\tan Q = \frac{\text{opposite}}{\text{adjacent}} = \frac{20}{21}$.
 Choice A is $\tan R$ (the ratio flipped), and choice D is $\sin Q$.
 
 
+123.
+
+In a right triangle, the side opposite angle $\theta$ has length 5 and the hypotenuse has length 13. What is $\sin \theta$?
+A. $\frac{5}{13}$
+B. $\frac{12}{13}$
+C. $\frac{13}{5}$
+D. $\frac{12}{5}$
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Easy
+Explanation: Choice A is correct. $\sin \theta = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{5}{13}$.
+
+
+124.
+
+![Figure|268](tests/images/bank-math-trigonometry/dec26-m54-0.svg)
+
+Note: Figure not drawn to scale.
+
+In the triangle shown, what is the value of $\tan x^{\circ}$?
+A. $\frac{1}{28}$
+B. $\frac{19}{28}$
+C. $\frac{28}{9}$
+D. $\frac{37}{9}$
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Easy
+Explanation: Choice C is correct. For angle $x^{\circ}$, the opposite leg is 28 and the adjacent leg is 9, so $\tan x^{\circ} = \frac{28}{9}$.
+
+
+125.
+
+For angle $A$, the value of $\tan A = \frac{\sqrt{3}}{3}$. Which of the following could be the measure of angle $A$, in radians?
+
+I. $\frac{37\pi}{6}$
+
+II. $\frac{29\pi}{6}$
+
+III. $−\frac{53\pi}{6}$
+A. I only
+B. I and II only
+C. I and III only
+D. I, II, and III
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Hard
+Explanation: Choice C is correct. $\tan A = \frac{\sqrt{3}}{3}$ when $A = \frac{\pi}{6} + k\pi$ for an integer $k$. I: $\frac{37\pi}{6} = \frac{\pi}{6} + 6\pi$ ✓. II: $\frac{29\pi}{6} = \frac{5\pi}{6} + 4\pi$, and $\tan \frac{5\pi}{6} = −\frac{\sqrt{3}}{3}$ ✗. III: $−\frac{53\pi}{6} = \frac{\pi}{6} − 9\pi$ ✓. So I and III only.
+
+
+126.
+
+In triangle $JKL$, $\cos(K) = \frac{48}{52}$ and angle $J$ is a right angle. What is the value of $\cos(L)$?
+Answer: 5/13 | .3846 | 0.385 | .3847
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Medium
+Explanation: The correct answer is 5/13. Angle $J$ is the right angle, so $\cos K = \frac{JK}{KL} = \frac{48}{52} = \frac{12}{13}$. Take $JK = 12$ and $KL = 13$; then $JL = \sqrt{13^2 − 12^2} = 5$. So $\cos L = \frac{JL}{KL} = \frac{5}{13}$.
+
+
+127.
+
+In triangle $RST$, $RS = ST$ and the length of $\overline{RT}$ is 76 units. If $\tan T = \frac{9}{38}$, what is the area, in square units, of triangle $RST$?
+A. 722
+B. 684
+C. 342
+D. 171
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Hard
+Explanation: Choice C is correct. Since $RS = ST$, the altitude from $S$ bisects $\overline{RT}$ into two segments of 38. Then $\tan T = \frac{h}{38} = \frac{9}{38}$, so $h = 9$. Area $= \frac{1}{2}(76)(9) = 342$.
+
+
+128.
+
+Triangle $ABC$ is similar to triangle $DEF$, where angle $A$ corresponds to angle $D$ and angles $C$ and $F$ are right angles. The length of $\overline{AB}$ is 2.8 times the length of $\overline{DE}$. If $\tan A = \frac{20}{21}$, what is the value of $\sin D$?
+Answer: 20/29 | .6896 | .6897
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Hard
+Explanation: The correct answer is 20/29. Similar triangles have equal corresponding angles, so $\sin D = \sin A$. With $\tan A = \frac{20}{21}$, the legs are 20 and 21 and the hypotenuse is $\sqrt{20^2 + 21^2} = 29$, so $\sin A = \frac{20}{29}$. (The scale factor 2.8 doesn't matter.)
+
+
+129.
+
+![Figure|287](tests/images/bank-math-trigonometry/dec26-m217-0.svg)
+
+Note: Figure not drawn to scale.
+
+Triangle $ABC$ is right at $B$. Side $BC$ measures 18 units and angle $A$ has measure $\theta$. Which expression gives the length of $AB$?
+A. $\frac{18}{\sin\theta}$
+B. $\frac{18}{\tan\theta}$
+C. $18 \tan \theta$
+D. $18 \cos \theta$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Medium
+Explanation: Choice B is correct. In right triangle $ABC$, $\tan\theta = \frac{BC}{AB} = \frac{18}{AB}$, so $AB = \frac{18}{\tan\theta}$.
+
+
+130.
+
+A small central angle measures $\frac{\pi}{48}$ radians. A second angle measures 12 times as much. What is the cosine of the second angle?
+A. 1
+B. $\frac{1}{2}$
+C. $\frac{\sqrt{2}}{2}$
+D. $\frac{\sqrt{3}}{2}$
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Medium
+Explanation: Choice C is correct. $12 \cdot \frac{\pi}{48} = \frac{\pi}{4}$, and $\cos\frac{\pi}{4} = \frac{\sqrt{2}}{2}$.
+
+
+131.
+
+For two acute angles $X$ and $Y$, the measure of angle $Y$ is $47^{\circ}$ and $\frac{\sin X}{\cos Y} = 1$. What is the measure, in degrees, of angle $X$?
+A. 92
+B. 47
+C. 45
+D. 43
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Medium
+Explanation: Choice D is correct. $\sin X = \cos Y = \cos 47^{\circ}$. For acute angles, $\sin X = \cos(90^{\circ} − X)$, so $90 − X = 47$ and $X = 43$.
+
+
+132.
+
+Which measure, in radians, is equivalent to $(47 \cdot 180)^{\circ}$?
+A. $47\pi$
+B. $\pi + 47$
+C. $−\frac{\pi}{47}$
+D. $\pi − 47$
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Medium
+Explanation: Choice A is correct. $180^{\circ} = \pi$ radians, so $47 \cdot 180^{\circ} = 47\pi$ radians.
+
+
+133.
+
+![Figure|255](tests/images/bank-math-trigonometry/dec26-m309-0.svg)
+
+Note: Figure not drawn to scale.
+
+The expression $k \cdot \cos x^{\circ}$ represents the area of triangle $ABC$ shown. What is the value of $k$?
+Answer: 52
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Hard
+Explanation: The correct answer is 52. In right triangle $ABC$ (right angle at $A$), $AB = 4$ and hypotenuse $BC = 26$. Then $AC = 26\cos x^{\circ}$, so the area is $\frac{1}{2}(4)(26\cos x^{\circ}) = 52\cos x^{\circ}$. So $k = 52$.
+
+
+134.
+
+For two acute angles, $\angle Q$ and $\angle R$, $\cos(Q) = \sin(R)$. The measures, in degrees, of $\angle Q$ and $\angle R$ are $x + 39$ and $4x + 6$, respectively. What is the value of $x$?
+A. 51
+B. 27
+C. 11
+D. 9
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Medium
+Explanation: Choice D is correct. For acute angles, $\cos Q = \sin R$ means $Q + R = 90$: $(x + 39) + (4x + 6) = 90$, so $5x = 45$ and $x = 9$.
+
+
+135.
+
+In right triangle $XYZ$, angle $Z$ is a right angle. The length of $ZX$ is 120 units, and $\sin(X) = \frac{9}{41}$. What is the perimeter, in units, of triangle $XYZ$?
+Answer: 270
+Domain: Geometry and Trigonometry
+Skill: Trigonometry
+Difficulty: Hard
+Explanation: The correct answer is 270. $\sin X = \frac{YZ}{XY} = \frac{9}{41}$, so the sides are $9k$, $41k$, and $ZX = \sqrt{41^2 − 9^2}\,k = 40k$. With $40k = 120$, $k = 3$, and the perimeter is $(9 + 40 + 41)(3) = 270$.
 `});

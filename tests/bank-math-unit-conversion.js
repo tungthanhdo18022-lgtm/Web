@@ -5,7 +5,7 @@ title: Unit Conversion — Real Tests
 section: topic
 subject: math
 category: Unit Conversion
-description: Question bank — Real Tests: 46 Unit Conversion questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 52 Unit Conversion questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -585,4 +585,74 @@ Difficulty: Medium
 Explanation: Choice B is correct. Distance is speed times time: $(2.998 \times 10^8)(0.1152) = 34{,}536{,}960$ meters. Divide by 1,000 to get kilometers: $34{,}536.96 \approx 34{,}537$ kilometers.
 
 
+47.
+
+A controlled evaporation process is set up so that the volume of water in an evaporating dish decreases at a constant rate of 29 cubic centimeters per minute for the duration of an experiment. Which of the following is closest to this rate in cubic feet per hour? (Use 1 centimeter $= 0.033$ feet.)
+A. 0.063
+B. 3.780
+C. 57.851
+D. 3,471.074
+Answer: A
+Domain: Problem-Solving and Data Analysis
+Skill: Unit Conversion
+Difficulty: Hard
+Explanation: Choice A is correct. $1 \text{ cm}^3 = (0.033)^3 \text{ ft}^3$ and 1 hour $= 60$ minutes, so the rate is $29(0.033)^3(60) \approx 0.0625$, which is closest to 0.063 cubic feet per hour.
+
+
+48.
+
+In the ancient Roman measurement system, a leuga was a unit of length that was equal to 7,500 pedes. In this measurement system, how many pedes were equivalent to 4.6 leugas?
+Answer: 34500
+Domain: Problem-Solving and Data Analysis
+Skill: Unit Conversion
+Difficulty: Easy
+Explanation: The correct answer is 34500. $4.6 \times 7{,}500 = 34{,}500$ pedes.
+
+
+49.
+
+The area of a rectangular region is increasing at a rate of 330 square feet per hour. Which of the following is closest to this rate in square meters per minute? (Use 1 meter $= 3.28$ feet.)
+A. 0.51
+B. 1.68
+C. 18.04
+D. 30.67
+Answer: A
+Domain: Problem-Solving and Data Analysis
+Skill: Unit Conversion
+Difficulty: Hard
+Explanation: Choice A is correct. $1 \text{ m}^2 = 3.28^2 \text{ ft}^2 = 10.7584 \text{ ft}^2$. So $\frac{330}{10.7584} \approx 30.67$ square meters per hour, and $\frac{30.67}{60} \approx 0.51$ square meters per minute.
+
+
+50.
+
+During a physics experiment, the speed of an object was determined to be 172.0 inches per second. (12 inches $= 1$ foot.) What is this speed in feet per second?
+Answer: 43/3 | 14.33
+Domain: Problem-Solving and Data Analysis
+Skill: Unit Conversion
+Difficulty: Easy
+Explanation: The correct answer is 43/3. $\frac{172.0}{12} \approx 14.33$ feet per second.
+
+
+51.
+
+A certain hybrid car uses 34 gallons of gasoline to travel 1,700 miles. (Use 1 mile $= 1.6$ kilometers.) At this rate, how many kilometers does the car travel using 34 gallons of gasoline?
+A. 272
+B. 2,720
+C. 27,200
+D. 272,000
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Unit Conversion
+Difficulty: Easy
+Explanation: Choice B is correct. $1{,}700 \times 1.6 = 2{,}720$ kilometers.
+
+
+52.
+
+An object weighs 29 stones. (Use 1 stone $= 14$ pounds and 1 kilogram $= 2.2$ pounds.) What is the weight of the object, in kilograms?
+Answer: 2030/11 | 184.5 | 184.54 | 184.55
+Domain: Problem-Solving and Data Analysis
+Skill: Unit Conversion
+Difficulty: Medium
+Explanation: The correct answer is 2030/11. $29 \times 14 = 406$ pounds, and $\frac{406}{2.2} = \frac{2{,}030}{11} \approx 184.55$ kilograms.
 `});

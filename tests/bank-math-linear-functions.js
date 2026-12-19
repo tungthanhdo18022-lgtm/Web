@@ -5,7 +5,7 @@ title: Linear Functions — Real Tests
 section: topic
 subject: math
 category: Linear Functions
-description: Question bank — Real Tests: 351 Linear Functions questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 395 Linear Functions questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -5426,4 +5426,642 @@ Difficulty: Easy
 Explanation: Choice B is correct. In the graph, the line passes through $(0, 0)$ and $(4, 240)$, so the slope is $\frac{240}{4} = 60$ dumplings per minute.
 
 
+21.
+
+A line passes through (2, 5) and (6, 13). What is its slope?
+A. 1
+B. 2
+C. 3
+D. 4
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice B is correct. Slope $= \frac{13 − 5}{6 − 2} = \frac{8}{4} = 2$.
+
+
+22.
+
+A line has slope 3 and passes through (0, 4). What is the value of $y$ when $x = 2$?
+A. 6
+B. 8
+C. 10
+D. 12
+Answer: C
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice C is correct. The line is $y = 3x + 4$. When $x = 2$, $y = 3(2) + 4 = 10$.
+
+
+23.
+
+The equation $d = 16w + 100$ gives the total amount of money $d$, in dollars, that Janna plans to save $w$ weeks after she starts to save. What is the total amount of money, in dollars, she plans to save in 10 weeks?
+A. 210
+B. 260
+C. 310
+D. 360
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice B is correct. Substitute $w = 10$: $d = 16(10) + 100 = 260$.
+
+
+24.
+
+The function $f(x) = −40x + 380$ gives the predicted height above the ground $f(x)$, in feet, of a model airplane $x$ minutes after it begins to descend. What is the predicted height above the ground, in feet, of the model airplane 4 minutes after it begins to descend?
+A. 160
+B. 220
+C. 340
+D. 540
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice B is correct. $f(4) = −40(4) + 380 = 220$.
+
+
+25.
+
+During a trip, Bill drove his car for 25.0 miles and then began driving at a constant speed of 70.0 miles per hour. After 2 hours of driving at this speed, what is the total distance, in miles, Bill has traveled during this trip?
+Answer: 165
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: The correct answer is 165. Distance $= 25.0 + 70.0(2) = 165$ miles.
+
+
+26.
+
+| $x$ | $f(x)$ |
+| --- | --- |
+| 1 | $−18$ |
+| 5 | $−54$ |
+| 10 | $−99$ |
+
+For the linear function $f$, the table shows three values of $x$ and their corresponding values of $f(x)$. Which equation defines $f$?
+A. $f(x) = −9(9x − 1)$
+B. $f(x) = −9(9x − 2)$
+C. $f(x) = −9(x + 1)$
+D. $f(x) = −9(x − 2)$
+Answer: C
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice C is correct. From the table, the slope is $\frac{−54 − (−18)}{5 − 1} = −9$, so $f(x) = −9x + b$. Using $f(1) = −18$: $b = −9$. So $f(x) = −9x − 9 = −9(x + 1)$.
+
+
+27.
+
+$$w(t) = 300 − 4t$$
+
+The function $w$ models the volume of liquid, in milliliters, in a container $t$ seconds after it begins draining from a hole at the bottom. According to the model, what is the predicted volume, in milliliters, draining from the container each second?
+A. 300
+B. 296
+C. 75
+D. 4
+Answer: D
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice D is correct. The slope $−4$ means the volume decreases by 4 milliliters each second.
+
+
+28.
+
+$$f(x) = 23$$
+
+The linear function $f$ is defined as shown. What is the common value of $f(0)$, $f(1)$, and $f(2)$?
+Answer: 23
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: The correct answer is 23. $f$ is a constant function, so $f(0) = f(1) = f(2) = 23$.
+
+
+29.
+
+![Figure|104](tests/images/bank-math-linear-functions/dec26-m42-0.svg)
+
+Note: Figure not drawn to scale.
+
+The linear function $V(x) = 7.1x + 650$ gives the volume, in milliliters, of solution in the container shown, where $x$ is the height, in centimeters (cm), of the solution in the container and $x \ge 7.6$. If the height of the solution in the container increases from 8.6 cm to 9.6 cm, by how many milliliters will the volume of the solution in the container increase?
+Answer: 7.1
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: The correct answer is 7.1. In $V(x) = 7.1x + 650$, the slope 7.1 is the increase in volume for each 1 cm increase in height. Going from 8.6 cm to 9.6 cm is a 1 cm increase, so the volume increases by 7.1 milliliters.
+
+
+30.
+
+![Figure|318](tests/images/bank-math-linear-functions/dec26-m49-0.svg)
+
+The graph of the linear function $f$ is shown, where $y = f(x)$. What is the slope of the graph of $f$?
+A. 6
+B. $\frac{2}{3}$
+C. $−\frac{2}{3}$
+D. $−6$
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice B is correct. The line passes through $(0, −6)$ and $(3, −4)$, so the slope is $\frac{−4 − (−6)}{3 − 0} = \frac{2}{3}$.
+
+
+31.
+
+At an amusement park, visitors wait in line for a certain ride. People in this line get on the ride at a rate of 14 people per minute. At the end of a certain day, 270 people are in line for the ride when the line closes. If these 270 people will get on the ride and no additional people are allowed to get in line, which function $p$ models the number of people who remain in line $t$ minutes after it closes?
+A. $p(t) = −14t + 270$
+B. $p(t) = 14t + 270$
+C. $p(t) = 14t − 270$
+D. $p(t) = 284t$
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice A is correct. The line starts with 270 people and decreases by 14 people each minute, so $p(t) = 270 − 14t = −14t + 270$.
+
+
+32.
+
+In the $xy$-plane, line $k$ is defined by $x + 8y = 0$. Line $j$ is perpendicular to line $k$, and the $y$-intercept of line $j$ is $(0, −4)$. Which equation defines line $j$?
+A. $8x − y = −16$
+B. $x + 8y = −4$
+C. $8x − y = 4$
+D. $x − 8y = 16$
+Answer: C
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Hard
+Explanation: Choice C is correct. Line $k$ is $y = −\frac{1}{8}x$, with slope $−\frac{1}{8}$. A perpendicular line has slope 8, so line $j$ is $y = 8x − 4$, which is equivalent to $8x − y = 4$.
+
+
+33.
+
+The initial area of a composite figure was 260 square units. Pieces are added to the figure such that the area of the figure increases by 6 square units for each piece added. What is the area, in square units, of the figure after 10 pieces are added?
+A. 60
+B. 200
+C. 260
+D. 320
+Answer: D
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice D is correct. $260 + 6(10) = 320$ square units.
+
+
+34.
+
+For the linear function $f$, $f(−6) = −9$, and the slope of the graph of $y = f(x)$ in the $xy$-plane is 2. Which equation defines $f$?
+A. $f(x) = 2x + 3$
+B. $f(x) = 2x − 6$
+C. $f(x) = 2x − 9$
+D. $f(x) = 2x − 15$
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice A is correct. $f(x) = 2x + b$. Since $f(−6) = −9$: $−12 + b = −9$, so $b = 3$ and $f(x) = 2x + 3$.
+
+
+35.
+
+Scientists collected fallen acorns that each housed a colony of the ant species P. ohioensis and analyzed each colony’s structure. For any of these colonies, if the colony has $x$ worker ants, the equation $y = 0.67x + 2.6$, where $20 \le x \le 110$, gives the predicted number of larvae, $y$, in the colony. If one of these colonies has 54 worker ants, which of the following is closest to the predicted number of larvae in the colony?
+A. 39
+B. 57
+C. 77
+D. 177
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice A is correct. $y = 0.67(54) + 2.6 = 36.18 + 2.6 = 38.78$, which is closest to 39.
+
+
+36.
+
+$$f(x) = 2x + b$$
+
+For the linear function $f$, $b$ is a constant and $f(0) = 13$. What is the value of $b$?
+Answer: 13
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: The correct answer is 13. $f(0) = 2(0) + b = b$, so $b = 13$.
+
+
+37.
+
+As part of a science experiment on evaporation, Ella measured the height of water in a glass over a period of time. The function $f(x) = 34 − 0.16x$ gives the estimated height, in centimeters (cm), of the water in the glass $x$ days after the start of the experiment. Which of the following is the best interpretation of 34 in this context?
+A. The estimated height, in cm, of the water at the start of the experiment
+B. The estimated height, in cm, of the water at the end of the experiment
+C. The estimated change in the height, in cm, of the water each day
+D. The estimated number of days for all the water to evaporate
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice A is correct. $f(0) = 34$, so 34 is the estimated height of the water, in cm, at the start of the experiment ($x = 0$).
+
+
+38.
+
+A figure is composed of a rectangle with an area of 108 square centimeters (cm$^{2}$). Small squares of area 4 cm$^{2}$ are removed from the figure one by one. What is the area of the resulting figure, in cm$^{2}$, after 3 small squares are removed?
+A. 12
+B. 96
+C. 104
+D. 120
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice B is correct. $108 − 3(4) = 96$ square centimeters.
+
+
+39.
+
+![Figure|287](tests/images/bank-math-linear-functions/dec26-m128-0.svg)
+
+Line $r$ is shown in the $xy$-plane. Line $s$ (not shown) passes through the point (0, 0) and does not intersect line $r$. Which equation defines line $s$?
+A. $y = 8.2x − 8.2$
+B. $y = x$
+C. $y = −x$
+D. $y = −8.2x + 8.2$
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice B is correct. Lines that do not intersect are parallel. Line $r$ passes through about $(0, −8.2)$ and $(8.2, 0)$, so its slope is 1. A line through the origin with slope 1 is $y = x$.
+
+
+40.
+
+Line $p$ in the xy-plane is defined by $y = x + \frac{3}{11}$ and passes through the points $(a, 0)$ and $(0, b)$, where $a$ and $b$ are constants. What is the value of $a$?
+Answer: -3/11 | -.2727 | -.2728
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: The correct answer is -3/11. The line passes through $(a, 0)$, so $0 = a + \frac{3}{11}$ and $a = −\frac{3}{11}$.
+
+
+41.
+
+The function $h$ is defined by $h(x) = −\frac{1}{5}(x − 40)$. What is the $x$-intercept of the graph of $y = h(x) + 8$ in the $xy$-plane?
+A. (0, 0)
+B. $(\frac{32}{5}, 0)$
+C. (40, 0)
+D. (80, 0)
+Answer: D
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice D is correct. $h(x) + 8 = −\frac{1}{5}(x − 40) + 8$. Setting this equal to 0: $\frac{1}{5}(x − 40) = 8$, so $x − 40 = 40$ and $x = 80$. The $x$-intercept is $(80, 0)$.
+
+
+42.
+
+In the $xy$-plane, line $s$ passes through the point (0, 0) and is parallel to the line represented by the equation $y = 25x + 5$. If line $s$ also passes through the point $(9, d)$, what is the value of $d$?
+Answer: 225
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: The correct answer is 225. Parallel lines have equal slopes, so line $s$ is $y = 25x$. Then $d = 25(9) = 225$.
+
+
+43.
+
+An equation of the line in the xy-plane that contains the points $(0, −5)$ and $(−6, 0)$ is $Ax + By = 4$, where $A$ and $B$ are constants. What is the value of $B$?
+A. $−\frac{3}{2}$
+B. $−\frac{5}{4}$
+C. $−\frac{4}{5}$
+D. $−\frac{2}{3}$
+Answer: C
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Hard
+Explanation: Choice C is correct. Substitute $(0, −5)$: $−5B = 4$, so $B = −\frac{4}{5}$. (Check with $(−6, 0)$: $−6A = 4$, $A = −\frac{2}{3}$.)
+
+
+44.
+
+For the linear function $f$, $f(3) = 19$ and $f(9) = 1$. Which equation defines $f$?
+A. $f(x) = −\frac{1}{3}x + 20$
+B. $f(x) = \frac{1}{3}x − 2$
+C. $f(x) = −3x + 22$
+D. $f(x) = −3x + 28$
+Answer: D
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice D is correct. Slope $= \frac{1 − 19}{9 − 3} = −3$. Then $19 = −3(3) + b$, so $b = 28$ and $f(x) = −3x + 28$.
+
+
+45.
+
+In the $xy$-plane, the graph of $y = f(x)$ is a line that passes through (0, 21) and has a slope of 5. Which equation defines $f$?
+A. $f(x) = 21x$
+B. $f(x) = 21x + 5$
+C. $f(x) = 5x$
+D. $f(x) = 5x + 21$
+Answer: D
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice D is correct. Slope 5 and $y$-intercept 21: $f(x) = 5x + 21$.
+
+
+46.
+
+| Number of cars | Maximum number of passengers and crew |
+| --- | --- |
+| 3 | 174 |
+| 5 | 284 |
+| 10 | 559 |
+
+The table shows the linear relationship between the number of cars, $c$, on a commuter train and the maximum number of passengers and crew, $p$, that the train can carry. Which equation represents the linear relationship between $c$ and $p$?
+A. $55c − p = −9$
+B. $55c − p = 9$
+C. $55p − c = −9$
+D. $55p − c = 9$
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice A is correct. Slope $= \frac{284 − 174}{5 − 3} = 55$, so $p = 55c + b$. Using $(3, 174)$: $174 = 165 + b$, $b = 9$. So $p = 55c + 9$, which is $55c − p = −9$.
+
+
+47.
+
+| $x$ | $g(x)$ |
+| --- | --- |
+| $−27$ | 3 |
+| $−9$ | 0 |
+| 21 | 5 |
+
+The table shows three values of $x$ and their corresponding values of $g(x)$, where $g(x) = \frac{f(x)}{x + 3}$ and $f$ is a linear function. What is the $y$-intercept of the graph of $y = f(x)$ in the $xy$-plane?
+A. (0, 36)
+B. (0, 12)
+C. (0, 4)
+D. $(0, −9)$
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Hard
+Explanation: Choice A is correct. $f(x) = (x + 3)g(x)$: $f(−27) = −24(3) = −72$, $f(−9) = −6(0) = 0$, $f(21) = 24(5) = 120$. The slope is $\frac{0 − (−72)}{−9 − (−27)} = 4$, so $f(x) = 4(x + 9) = 4x + 36$. The $y$-intercept is $(0, 36)$.
+
+
+48.
+
+In the coordinate plane, the equation $14x + 7y = −28$ defines a line. What is its slope?
+Answer: -2
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: The correct answer is -2. Solve for $y$: $7y = −14x − 28$, so $y = −2x − 4$. The slope is $−2$.
+
+
+49.
+
+A recording studio charges 36 dollars for a session of up to 2 hours, plus 11 dollars for each additional hour. A technician fee of $d$ dollars is added once. What is the total charge for a session that lasts $h$ whole hours, where $h \ge 2$?
+A. $36 + 11(h − 2) + d$
+B. $(36 + 11 + d)(h − 2)$
+C. $36(h − 2) + 11 + d$
+D. $36 + 11h + d$
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice A is correct. The first 2 hours cost 36 dollars, the remaining $h − 2$ hours cost 11 dollars each, and the fee $d$ is added once: $36 + 11(h − 2) + d$.
+
+
+50.
+
+Line $p$ in the $xy$-plane contains the points (11, 0) and (11, 11). Which equation defines line $p$?
+A. $x = 0$
+B. $x = 11$
+C. $y = 0$
+D. $y = 11$
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice B is correct. Both points have $x = 11$, so the line is vertical: $x = 11$.
+
+
+51.
+
+![Figure|434](tests/images/bank-math-linear-functions/dec26-m266-0.svg)
+
+The line passes through the points $(0, −4)$ and (2, 0). The line shown can be represented by the equation $ax + by = 32$, where $a$ and $b$ are constants. Which of the following is true about $a$ and $b$?
+A. $a < 0$ and $b < 0$
+B. $a < 0$ and $b > 0$
+C. $a > 0$ and $b < 0$
+D. $a > 0$ and $b > 0$
+Answer: C
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice C is correct. The slope is $\frac{0 − (−4)}{2 − 0} = 2$, so $y = 2x − 4$, or $2x − y = 4$. Multiplying by 8 gives $16x − 8y = 32$, so $a = 16 > 0$ and $b = −8 < 0$.
+
+
+52.
+
+![Figure|434](tests/images/bank-math-linear-functions/dec26-m272-0.svg)
+
+The function $f$ models the resistivity of copper, in nanoohm$\cdot$meters, as a function of the temperature $x$, in kelvins, of the copper. The graph of $y = f(x)$ is shown. The line passes through the points $(200, \frac{39}{4}), (300, \frac{63}{4})$, and $(500, \frac{111}{4})$. According to the model, which of the following statements about the estimated resistivity of copper is true?
+A. It increases at a rate of $\frac{3}{5}$ nanoohm$\cdot$meters per 100 kelvins.
+B. It increases at a rate of 6 nanoohm$\cdot$meters per 100 kelvins.
+C. At 300 kelvins, it is 30 nanoohm$\cdot$meters.
+D. From 200 kelvins to 500 kelvins, it decreases 18 nanoohm$\cdot$meters.
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice B is correct. Slope $= \frac{\frac{63}{4} − \frac{39}{4}}{300 − 200} = \frac{6}{100}$, so the resistivity increases 6 nanoohm·meters per 100 kelvins.
+
+
+53.
+
+One gallon of paint will cover 160 square feet of a surface. A room has a total wall area of $w$ square feet. Which equation represents the total amount of paint $P$, in gallons, needed to paint the walls of the room twice?
+A. $P = \frac{w}{80}$
+B. $P = 320w$
+C. $P = 160w$
+D. $P = \frac{w}{160}$
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice A is correct. Painting twice covers $2w$ square feet, which needs $\frac{2w}{160} = \frac{w}{80}$ gallons.
+
+
+54.
+
+For the linear function $g$, $g(3) = 8$ and $g(x + 1) − g(x) = 5$. Which equation defines $g$?
+A. $g(x) = 3x + 5$
+B. $g(x) = 3x + 8$
+C. $g(x) = 5x − 15$
+D. $g(x) = 5x − 7$
+Answer: D
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice D is correct. $g(x + 1) − g(x) = 5$ means the slope is 5. Then $g(3) = 15 + b = 8$, so $b = −7$: $g(x) = 5x − 7$.
+
+
+55.
+
+The amount of water $y$, in gallons, in a reservoir $x$ minutes after the reservoir begins to drain using a pump is given by the equation $y = 4{,}500 − 9x$. If the equation is graphed in the $xy$-plane, which of the following is the best interpretation of the $x$-intercept?
+A. The reservoir drains at a rate of 9 gallons per minute.
+B. There are 500 gallons of water in the reservoir before it begins to drain.
+C. There are 4,500 gallons of water in the reservoir before it begins to drain.
+D. The water will completely drain from the reservoir 500 minutes after the reservoir begins to drain.
+Answer: D
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice D is correct. At the $x$-intercept, $y = 0$: $4{,}500 − 9x = 0$, so $x = 500$. The reservoir is empty 500 minutes after it starts draining.
+
+
+56.
+
+For groups of 9 or more people, a tour guide charges $\$15$ for the first person in the group and $\$11$ for each additional person. Which function $g$ gives the total charge, in dollars, for a tour with a group of $n$ people, where $n \ge 9$?
+A. $g(n) = 11n + 15$
+B. $g(n) = 11n + 4$
+C. $g(n) = 26n$
+D. $g(n) = 26n − 15$
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice B is correct. The first person costs 15 and the other $n − 1$ people cost 11 each: $g(n) = 15 + 11(n − 1) = 11n + 4$.
+
+
+57.
+
+![Figure|263](tests/images/bank-math-linear-functions/dec26-m303-0.svg)
+
+The graph shows the linear relationship between $x$ and $y$. Which table gives three values of $x$ and their corresponding values of $y$ for this relationship?
+A. | $x$ | $y$ |
+| --- | --- |
+| $−1$ | $−2$ |
+| 0 | 0 |
+| 1 | 8 |
+B. | $x$ | $y$ |
+| --- | --- |
+| $−1$ | $−2$ |
+| 0 | 3 |
+| 1 | 8 |
+C. | $x$ | $y$ |
+| --- | --- |
+| $−1$ | 8 |
+| 0 | 0 |
+| 1 | $−2$ |
+D. | $x$ | $y$ |
+| --- | --- |
+| $−1$ | 8 |
+| 0 | 3 |
+| 1 | $−2$ |
+Answer: B
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice B is correct. The line passes through $(0, 3)$ with slope 5, so $y = 5x + 3$. At $x = −1, 0, 1$ the values are $−2$, 3, and 8, which is table B.
+
+
+58.
+
+![Figure|208](tests/images/bank-math-linear-functions/dec26-m305-0.svg)
+
+Line $j$ is shown in the $xy$-plane. Line $k$ (not shown) is parallel to line $j$. What is the slope of line $k$?
+Answer: 2
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: The correct answer is 2. Line $j$ passes through $(−2, −3)$ and $(1, 3)$, so its slope is $\frac{3 − (−3)}{1 − (−2)} = 2$. Parallel lines have equal slopes, so the slope of line $k$ is 2.
+
+
+59.
+
+| $x$ | $t(x)$ |
+| --- | --- |
+| 29 | 15 |
+| 32 | $\frac{33}{2}$ |
+| 51 | 26 |
+
+For the linear function $t$, the table shows three values of $x$ and their corresponding values of $t(x)$. Function $v$ is defined by $v(x) = t(x) − 4$. What is the $x$-intercept of the graph of $y = v(x)$ in the $xy$-plane?
+A. $(−1, 0)$
+B. (3, 0)
+C. (7, 0)
+D. (8, 0)
+Answer: C
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Hard
+Explanation: Choice C is correct. Slope of $t$: $\frac{\frac{33}{2} − 15}{32 − 29} = \frac{1}{2}$, so $t(x) = \frac{1}{2}(x − 29) + 15$. Then $v(x) = \frac{1}{2}(x − 29) + 11 = 0$ gives $x − 29 = −22$, so $x = 7$.
+
+
+60.
+
+Before liftoff, one of a space shuttle’s solid rocket boosters contained 467,000 kilograms (kg) of propellant. Exactly 13 seconds after liftoff, 402,013 kg of this propellant remained. On average, how much propellant, in kg, did this solid rocket booster burn each second after liftoff?
+Answer: 4999
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: The correct answer is 4999. $\frac{467{,}000 − 402{,}013}{13} = \frac{64{,}987}{13} = 4{,}999$ kg per second.
+
+
+61.
+
+The linear function $h$ is defined by $h(x) = \frac{9}{8}x + r$, where $r$ is a constant and $h(−8) = −\frac{80}{9}$. What is the value of $r$?
+A. $−\frac{161}{9}$
+B. $−10$
+C. $\frac{1}{9}$
+D. 2
+Answer: C
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Medium
+Explanation: Choice C is correct. $h(−8) = \frac{9}{8}(−8) + r = −9 + r = −\frac{80}{9}$, so $r = 9 − \frac{80}{9} = \frac{1}{9}$.
+
+
+62.
+
+A linear model estimates the population of a city from 1993 to 2017. The model estimates the population was 54 thousand in 1993, 225 thousand in 2013, and $x$ thousand in 2017. To the nearest whole number, what is the value of $x$?
+Answer: 259
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Hard
+Explanation: The correct answer is 259. The rate is $\frac{225 − 54}{2013 − 1993} = 8.55$ thousand per year. For 2017: $225 + 4(8.55) = 259.2$, which rounds to 259.
+
+
+63.
+
+$$y = 61x + 22$$
+
+The equation models the volume, in milliliters, of liquid in a beaker $x$ minutes after the start of an experiment. According to the model, what is the predicted volume, in milliliters, of liquid in the beaker at the start of the experiment?
+A. 22
+B. 39
+C. 44
+D. 83
+Answer: A
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice A is correct. At the start, $x = 0$: $y = 61(0) + 22 = 22$.
+
+
+64.
+
+What is the slope of a line that is parallel to the graph of $y = \frac{5}{8}x + 10$ in the $xy$-plane?
+A. $−\frac{8}{5}$
+B. $−\frac{5}{8}$
+C. $\frac{5}{8}$
+D. $\frac{8}{5}$
+Answer: C
+Domain: Algebra
+Skill: Linear Functions
+Difficulty: Easy
+Explanation: Choice C is correct. Parallel lines have equal slopes: $\frac{5}{8}$.
 `});

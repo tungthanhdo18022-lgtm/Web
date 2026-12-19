@@ -5,7 +5,7 @@ title: Scatterplots — Real Tests
 section: topic
 subject: math
 category: Scatterplots
-description: Question bank — Real Tests: 96 Scatterplots questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 99 Scatterplots questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -1530,4 +1530,59 @@ Skill: Scatterplots
 Difficulty: Medium
 Explanation: Choice A is correct. All the choices except D have vertex $(4.46, 0.24)$, which matches the low, flat part of the data near $x = 0$ to 5. Choice D's vertex is at $x = -4.46$. Test a far point: the data reach 3 at $x = 27$, which is $27 - 4.46 = 22.54$ units from the vertex. For choice A: $0.005(22.54)^2 + 0.24 \approx 2.78$, close to 3. Choice B gives about 25.6 there, and choice C is even larger.
 
+
+97.
+
+The scatterplot shows the relationship between two variables, $x$ and $y$.
+
+![Figure|295](tests/images/bank-math-scatterplots/dec26-m81-0.svg)
+
+Which of the following equations is the most appropriate linear model for the data shown?
+A. $y = 0.8 + 9.2x$
+B. $y = 0.8 − 9.2x$
+C. $y = 9.2 + 0.8x$
+D. $y = 9.2 − 0.8x$
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Scatterplots
+Difficulty: Medium
+Explanation: Choice D is correct. The data decrease, so the slope is negative, which rules out A and C. The line starts near $y = 9$ when $x = 0$ and falls about 0.8 per unit, so $y = 9.2 − 0.8x$ fits. ($y = 0.8 − 9.2x$ would fall far too steeply.)
+
+
+98.
+
+![Figure|283](tests/images/bank-math-scatterplots/dec26-m100-0.svg)
+
+The scatterplot shows the relationship between two variables, $x$ and $y$, for the 7 data points in data set W. A line of best fit for data set W is also shown. This line can be represented by an equation in the form $y = s + tx$, where $s$ and $t$ are constants. Data set V consists of all the data points in data set W as well as the point (14, 9). A line of best fit for data set V can be represented by the equation $y = r + px$, where $r$ and $p$ are constants. Assuming the lines of best fit are calculated the same way, which of the following statements must be true?
+
+I. $t > p$
+
+II. $s > r$
+A. I only
+B. II only
+C. I and II
+D. Neither I nor II
+Answer: A
+Domain: Problem-Solving and Data Analysis
+Skill: Scatterplots
+Difficulty: Hard
+Explanation: Choice A is correct. At $x = 14$ the line for data set W is well above $y = 9$, so adding $(14, 9)$ pulls the right end of the best-fit line down. The new line is less steep, so $t > p$ (I is true). Pulling the right end down raises the left end, so the $y$-intercept increases: $r > s$, and II is false.
+
+
+99.
+
+The scatterplot shows the relationship between two variables, $x$ and $y$.
+
+![Figure|294](tests/images/bank-math-scatterplots/dec26-m131-0.svg)
+
+According to the trend shown by the data, which of the following is closest to the $x$-value that corresponds to a predicted $y$-value of 4?
+A. 0.6
+B. 0.8
+C. 3.0
+D. 5.8
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Scatterplots
+Difficulty: Medium
+Explanation: Choice D is correct. The data follow an increasing linear trend that reaches $y = 4$ at roughly $x = 5.8$ (between the points near $(5, 3.5)$ and $(6, 4)$). The other choices are far too small.
 `});

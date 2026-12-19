@@ -5,7 +5,7 @@ title: Linear System of Equations — Real Tests
 section: topic
 subject: math
 category: Linear System of Equations
-description: Question bank — Real Tests: 171 Linear System of Equations questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 187 Linear System of Equations questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -2720,4 +2720,236 @@ Difficulty: Medium
 Explanation: The correct answer is 27. Subtract the first equation from the second: $(6x - y) - (x + 6y) = 25 - (-2)$, so $5x - 7y = 27$.
 
 
+68.
+
+If $x + y = 10$ and $x − y = 4$, what is the value of $xy$?
+A. 12
+B. 18
+C. 21
+D. 24
+Answer: C
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Easy
+Explanation: Choice C is correct. Adding the equations gives $2x = 14$, so $x = 7$ and $y = 3$. Then $xy = 21$.
+
+
+69.
+
+$$\begin{gathered} x + 5 = 12 \\[4pt] (x + 5)^{2} = y \end{gathered}$$
+
+Which ordered pair $(x, y)$ is a solution to the given system of equations?
+A. (7, 144)
+B. (7, 7)
+C. (7, 12)
+D. (7, 60)
+Answer: A
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Easy
+Explanation: Choice A is correct. From the first equation, $x = 7$. Then $y = (x + 5)^2 = 12^2 = 144$.
+
+
+70.
+
+$$\begin{gathered} ax + by = 96 \\[4pt] 2ax + 8y = 60 \end{gathered}$$
+
+In the given system of equations, $a$ and $b$ are constants. The graphs of these equations in the $xy$-plane intersect at the point $(x, 6)$. What is the value of $b$?
+A. 4
+B. 6
+C. 8
+D. 15
+Answer: D
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Hard
+Explanation: Choice D is correct. At the intersection $y = 6$. The second equation gives $2ax + 48 = 60$, so $ax = 6$. The first equation becomes $6 + 6b = 96$, so $b = 15$.
+
+
+71.
+
+$$\begin{gathered} x + 7 = 13 \\[4pt] y = 2x + 30 \end{gathered}$$
+
+What is the solution $(x, y)$ to the given system of equations?
+A. (20, 70)
+B. (13, 30)
+C. (6, 42)
+D. (6, 36)
+Answer: C
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Easy
+Explanation: Choice C is correct. From $x + 7 = 13$, $x = 6$. Then $y = 2(6) + 30 = 42$.
+
+
+72.
+
+$$\begin{gathered} 3x + \frac{5}{4}y = 11 \\[4pt] 6x + \frac{9}{4}y = 21 \end{gathered}$$
+
+The solution to the given system of equations is $(x, y)$. What is the value of $12x + \frac{19}{4}y$?
+Answer: 43
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Hard
+Explanation: The correct answer is 43. Find $a$ and $b$ so that $a(3x + \frac{5}{4}y) + b(6x + \frac{9}{4}y) = 12x + \frac{19}{4}y$: $3a + 6b = 12$ and $5a + 9b = 19$, giving $a = 2$ and $b = 1$. So the value is $2(11) + 1(21) = 43$.
+
+
+73.
+
+Equation A: $y = 8x$
+
+Equation B: $y = −6x + 14$
+
+When the system of equations consisting of equation A and equation B is graphed in the $xy$-plane, which statement is true about the point (1, 8)?
+A. The point (1, 8) satisfies only equation A.
+B. The point (1, 8) satisfies only equation B.
+C. The point (1, 8) satisfies both equations in the system.
+D. The point (1, 8) satisfies neither equation in the system.
+Answer: C
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Easy
+Explanation: Choice C is correct. Equation A: $8(1) = 8$ ✓. Equation B: $−6(1) + 14 = 8$ ✓. The point satisfies both equations.
+
+
+74.
+
+$$\begin{gathered} 6x − 2y = 5 \\[4pt] 3x + y = 7 \end{gathered}$$
+
+The solution to the given system of equations is $(x, y)$. What is the value of $x + y$?
+Answer: 23/6 | 3.833 | 3.834
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Medium
+Explanation: The correct answer is 23/6. Multiply the second equation by 2: $6x + 2y = 14$. Adding to $6x − 2y = 5$ gives $12x = 19$, so $x = \frac{19}{12}$. Then $y = 7 − 3\left(\frac{19}{12}\right) = \frac{9}{4}$, and $x + y = \frac{19}{12} + \frac{27}{12} = \frac{23}{6}$.
+
+
+75.
+
+![Figure|263](tests/images/bank-math-linear-system-of-equations/dec26-m157-0.svg)
+
+The graph of a system of linear equations is shown. What is the solution $(x, y)$ to the system?
+A. $(0, −6)$
+B. $(0, −2)$
+C. $(−4, −2)$
+D. $(−4, 0)$
+Answer: C
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Easy
+Explanation: Choice C is correct. The lines intersect at $(−4, −2)$, which is the solution to the system.
+
+
+76.
+
+$$\begin{gathered} 3x + 7y = 1 \\[4pt] 2x + 5y = 1 \end{gathered}$$
+
+What is the solution $(x, y)$ to the given system of equations?
+A. $(−9, 4)$
+B. $(−2, 1)$
+C. $(5, −2)$
+D. $(12, −5)$
+Answer: B
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Easy
+Explanation: Choice B is correct. Multiply the first equation by 2 and the second by 3: $6x + 14y = 2$ and $6x + 15y = 3$. Subtracting gives $y = 1$, and then $3x + 7 = 1$, so $x = −2$.
+
+
+77.
+
+Which system of equations has no solution?
+A. $7x + 6y = 42$<br>$y = −\frac{7}{6}x + 6$
+B. $7x + 6y = 42$<br>$y = \frac{7}{6}x + 6$
+C. $6x + 7y = 42$<br>$y = −\frac{7}{6}x + 6$
+D. $6x + 7y = 42$<br>$y = \frac{7}{6}x + 6$
+Answer: A
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Medium
+Explanation: Choice A is correct. Rewrite $7x + 6y = 42$ as $y = −\frac{7}{6}x + 7$. In choice A the other line is $y = −\frac{7}{6}x + 6$: same slope, different intercept. Parallel lines never meet, so the system has no solution.
+
+
+78.
+
+$$\begin{gathered} (x − 2) − 4(y + 7) = 117 \\[4pt] (x − 2) + 4(y + 7) = 442 \end{gathered}$$
+
+The solution to the given system of equations is $(x, y)$. What is the value of $6(x − 2)$?
+Answer: 1677
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Medium
+Explanation: The correct answer is 1677. Add the equations: $2(x − 2) = 559$, so $x − 2 = 279.5$ and $6(x − 2) = 1{,}677$.
+
+
+79.
+
+$$\begin{gathered} \frac{7}{8}y − \frac{5}{8}x = \frac{4}{7} − \frac{7}{8}y \\[4pt] \frac{5}{4}x + \frac{7}{4} = py + \frac{15}{4} \end{gathered}$$
+
+In the given system of equations, $p$ is a constant. If the system has no solution, what is the value of $p$?
+Answer: 7/2 | 3.5
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Hard
+Explanation: The correct answer is 7/2. First equation: $\frac{7}{4}y − \frac{5}{8}x = \frac{4}{7}$, or $−\frac{5}{4}x + \frac{7}{2}y = \frac{8}{7}$. Second: $−\frac{5}{4}x + py = −2$. With equal $x$-coefficients, the system has no solution when the $y$-coefficients are equal and the constants differ: $p = \frac{7}{2}$.
+
+
+80.
+
+The line $2x − 3y = 7$ is graphed. Which of the following equations defines a line that intersects it in exactly one point? I. $4x − 6y = 15$ II. $4x + 6y = 14$
+A. Neither I nor II
+B. Both I and II
+C. I only
+D. II only
+Answer: D
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Medium
+Explanation: Choice D is correct. $2x − 3y = 7$ has slope $\frac{2}{3}$. Line I ($4x − 6y = 15$) also has slope $\frac{2}{3}$ but is a different line, so it is parallel and never meets it. Line II ($4x + 6y = 14$) has slope $−\frac{2}{3}$, so it meets the line in exactly one point.
+
+
+81.
+
+A game manufacturer produces $x$ cubes, each with 5 faces painted, and $y$ triangular pyramids, each with 3 faces painted. The combined total number of faces that are painted on the cubes and triangular pyramids is 128. The game manufacturer produces $k$ more pyramids than cubes, where $k$ is a positive integer constant. Which system of equations represents this situation?
+A. $3x + 5y = 128$<br>$x = y − k$
+B. $3x + 5y = 128$<br>$y = x − k$
+C. $5x + 3y = 128$<br>$x = y − k$
+D. $5x + 3y = 128$<br>$y = x − k$
+Answer: C
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Medium
+Explanation: Choice C is correct. Cubes give $5x$ painted faces and pyramids give $3y$: $5x + 3y = 128$. There are $k$ more pyramids than cubes: $y = x + k$, or $x = y − k$.
+
+
+82.
+
+$$\begin{gathered} 5x + 5y = 200 \\[4pt] x + y = 6x \end{gathered}$$
+
+If the solution to the given system of equations is $(x, y)$, which of the following equations is true?
+A. $6x = 5$
+B. $6x = 40$
+C. $6x = 195$
+D. $6x = 200$
+Answer: B
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Medium
+Explanation: Choice B is correct. From the second equation, $x + y = 6x$. Substitute into the first: $5(x + y) = 5(6x) = 30x = 200$, so $6x = 40$.
+
+
+83.
+
+$$y = \frac{5}{9}x + 7$$
+
+One of two equations in a system of linear equations is given. The system has infinitely many solutions. What is the slope of the graph of the second equation?
+A. $−\frac{9}{5}$
+B. $−\frac{5}{9}$
+C. $\frac{5}{9}$
+D. $\frac{9}{5}$
+Answer: C
+Domain: Algebra
+Skill: Linear System of Equations
+Difficulty: Easy
+Explanation: Choice C is correct. Infinitely many solutions means both equations describe the same line, so the second equation also has slope $\frac{5}{9}$.
 `});

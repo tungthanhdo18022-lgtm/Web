@@ -5,7 +5,7 @@ title: Triangles — Real Tests
 section: topic
 subject: math
 category: Triangles
-description: Question bank — Real Tests: 146 Triangles questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 163 Triangles questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -2372,4 +2372,244 @@ Difficulty: Easy
 Explanation: Choice B is correct. The two acute angles of a right triangle add to $90^\circ$: $90 - 56 = 34$.
 
 
+4.
+
+Triangle $PQR$ is similar to triangle $XYZ$ such that $P$, $Q$, and $R$ correspond to $X$, $Y$, and $Z$, respectively. The length of side $PQ$ is 20, and the length of side $QR$ is 16. The length of each side of triangle $XYZ$ is 2 times the length of its corresponding side in triangle $PQR$. What is the length of side $YZ$?
+A. 8
+B. 10
+C. 32
+D. 40
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Easy
+Explanation: Choice C is correct. Side $YZ$ corresponds to side $QR$, so $YZ = 2(16) = 32$.
+
+
+5.
+
+In triangle $ABC$, the measures of angles $A$ and $B$ are each $x^{\circ}$. If the measure of angle $C$ is $22^{\circ}$, what is the value of $x$?
+Answer: 79
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Easy
+Explanation: The correct answer is 79. The angles of a triangle sum to $180^{\circ}$: $x + x + 22 = 180$, so $2x = 158$ and $x = 79$.
+
+
+6.
+
+Triangle $TUV$ is similar to triangle $XYZ$ such that $T$ and $U$ correspond to $X$ and $Y$, respectively. Each side of triangle $TUV$ is $\frac{1}{4}$ the length of the corresponding side of triangle $XYZ$. The measure of angle $V$ is $60^{\circ}$. What is the measure, in degrees, of angle $Z$?
+Answer: 60
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Easy
+Explanation: The correct answer is 60. Corresponding angles of similar triangles are congruent. Angle $Z$ corresponds to angle $V$, so it measures $60^{\circ}$.
+
+
+7.
+
+Quadrilaterals $PQRS$ and $WXYZ$ are similar, where $P$, $Q$, and $R$ correspond to $W$, $X$, and $Y$, respectively. The measure of $\angle S$ is $110^{\circ}$, $PS = 35$, and $WZ = 7$. What is the measure of $\angle Z$?
+A. $5^{\circ}$
+B. $22^{\circ}$
+C. $70^{\circ}$
+D. $110^{\circ}$
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Easy
+Explanation: Choice D is correct. Corresponding angles of similar figures are congruent. $\angle Z$ corresponds to $\angle S$, so its measure is $110^{\circ}$. (The side lengths don't affect the angles.)
+
+
+8.
+
+![Figure|286](tests/images/bank-math-triangles/dec26-m107-0.svg)
+
+Note: Figure not drawn to scale.
+
+In the triangle shown, the measure of angle $B$ is $90^{\circ}$. What is the value of $x$?
+A. 13
+B. 26
+C. 77
+D. 180
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Easy
+Explanation: Choice C is correct. The angles of the triangle sum to $180^{\circ}$: $x + 90 + 13 = 180$, so $x = 77$.
+
+
+9.
+
+In $\triangle RST$, the measure of $\angle R$ is $63^{\circ}$. Which of the following could be the measure, in degrees, of $\angle S$?
+A. 116
+B. 118
+C. 126
+D. 180
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Medium
+Explanation: Choice A is correct. $\angle S + \angle T = 180 − 63 = 117$, and $\angle T > 0$, so $\angle S < 117$. Only 116 is possible.
+
+
+10.
+
+![Figure|280](tests/images/bank-math-triangles/dec26-m202-0.svg)
+
+Note: Figure not drawn to scale.
+
+In the figure shown, $\overline{WZ}$ and $\overline{XY}$ intersect at point $Q$. $YQ = 63$, $WQ = 70$, $WX = 60$, and $XQ = 120$. What is the length of $YZ$?
+Answer: 54
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Hard
+Explanation: The correct answer is 54. Angles $W$ and $Y$ are both $a^{\circ}$, and the vertical angles at $Q$ are equal, so $\triangle WQX \sim \triangle YQZ$ with $W \leftrightarrow Y$ and $X \leftrightarrow Z$. The scale factor is $\frac{YQ}{WQ} = \frac{63}{70} = 0.9$, so $YZ = 0.9(WX) = 0.9(60) = 54$.
+
+
+11.
+
+An equilateral triangular sign has an altitude of $15\sqrt{3}$ inches. What is the perimeter of the sign, in inches?
+Answer: 90
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Medium
+Explanation: The correct answer is 90. In an equilateral triangle with side $s$, the altitude is $\frac{\sqrt{3}}{2}s$. So $\frac{\sqrt{3}}{2}s = 15\sqrt{3}$ gives $s = 30$, and the perimeter is $3(30) = 90$.
+
+
+12.
+
+![Figure|290](tests/images/bank-math-triangles/dec26-m209-0.svg)
+
+Note: Figure not drawn to scale.
+
+In triangle $JKL$, segment $MN$ is parallel to side $KL$. Angle $JNM$ is $64^{\circ}$, and angle $J$ is $38^{\circ}$. What is the measure of angle $JKL$?
+A. $116^{\circ}$
+B. $78^{\circ}$
+C. $38^{\circ}$
+D. $64^{\circ}$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Medium
+Explanation: Choice B is correct. Since $\overline{MN} \parallel \overline{KL}$, $\angle JKL = \angle JMN$. In triangle $JMN$, $\angle JMN = 180^{\circ} − 64^{\circ} − 38^{\circ} = 78^{\circ}$.
+
+
+13.
+
+A right triangle has legs of 10 centimeters and 14 centimeters. Which expression gives the hypotenuse in centimeters?
+A. $4\sqrt{6}$
+B. $2\sqrt{6}$
+C. 24
+D. $2\sqrt{74}$
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Medium
+Explanation: Choice D is correct. $\sqrt{10^2 + 14^2} = \sqrt{296} = \sqrt{4 \cdot 74} = 2\sqrt{74}$.
+
+
+14.
+
+![Figure|317](tests/images/bank-math-triangles/dec26-m232-0.svg)
+
+Note: Figure not drawn to scale.
+
+Triangle $WUV$ has $WU = WV$. Point $D$ on base $UV$ satisfies $UD$ : $DV = 3$ : 5. From $D$, perpendiculars meet $UW$ at $E$ and $VW$ at $F$. If $UE = 9$, what is $VF$?
+A. 15
+B. 24
+C. $\frac{27}{5}$
+D. 12
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Hard
+Explanation: Choice A is correct. Since $WU = WV$, $\angle U = \angle V$. Right triangles $DEU$ and $DFV$ are similar (each has a right angle and equal base angles), so $\frac{UE}{VF} = \frac{UD}{VD} = \frac{3}{5}$. Then $VF = \frac{5}{3}(9) = 15$.
+
+
+15.
+
+![Figure|298](tests/images/bank-math-triangles/dec26-m234-0.svg)
+
+Note: Figure not drawn to scale.
+
+An isosceles triangle has base 30 and height 20. A square rests on the base, with its two upper vertices on the sloping sides of the triangle. What is the side length of the square?
+A. 12
+B. $\frac{50}{3}$
+C. 15
+D. 10
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Hard
+Explanation: Choice A is correct. Let the side of the square be $s$. At height $s$ the triangle's width shrinks proportionally: $30\left(1 − \frac{s}{20}\right)$. This width equals $s$: $30 − 1.5s = s$, so $s = 12$.
+
+
+16.
+
+An exterior angle of a triangle measures $131^{\circ}$. One interior angle not adjacent to this exterior angle measures $48^{\circ}$. What is the measure of the other interior angle not adjacent to it?
+A. $79^{\circ}$
+B. $83^{\circ}$
+C. $49^{\circ}$
+D. $97^{\circ}$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Easy
+Explanation: Choice B is correct. An exterior angle equals the sum of the two remote interior angles: $131 − 48 = 83$.
+
+
+17.
+
+In triangle $RST$, the measure of angle $R$ is $23^{\circ}$. Which statement provides sufficient information to prove that triangle $RST$ is isosceles?
+A. The measure of angle $S$ is $23^{\circ}$.
+B. The measure of angle $S$ is $46^{\circ}$.
+C. The measure of angle $S$ is $67^{\circ}$.
+D. The measure of angle $S$ is $157^{\circ}$.
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Medium
+Explanation: Choice A is correct. If $\angle S = 23^{\circ} = \angle R$, the triangle has two congruent angles, so it is isosceles. The other choices give three different angle measures (or an impossible triangle).
+
+
+18.
+
+Triangles $JKL$ and $PQR$ are congruent, where $J$ corresponds to $P$, and $K$ corresponds to $Q$. The measure of angle $J$ is $65^{\circ}$, the measure of angle $K$ is $20^{\circ}$, and the measure of angle $L$ is $95^{\circ}$. What is the measure, in degrees, of angle $P$?
+Answer: 65
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Easy
+Explanation: The correct answer is 65. Angle $P$ corresponds to angle $J$, so it measures $65^{\circ}$.
+
+
+19.
+
+An equilateral triangle has a height of $29\sqrt{3}$ units. What is the length, in units, of one side of this triangle?
+A. $58\sqrt{3}$
+B. 58
+C. $29\sqrt{3}$
+D. 29
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Medium
+Explanation: Choice B is correct. The height of an equilateral triangle with side $s$ is $\frac{\sqrt{3}}{2}s$. So $\frac{\sqrt{3}}{2}s = 29\sqrt{3}$ and $s = 58$.
+
+
+20.
+
+Triangles $ABC$ and $XYZ$ are similar, where $A$ corresponds to $X$, and $B$ corresponds to $Y$. Each side of triangle $ABC$ has $\frac{1}{2}$ the length of its corresponding side in triangle $XYZ$. The measure of angle $X$ is $22^{\circ}$ and $AB = 8$. Which of the following statements must be true?
+
+I. $XY = 4$
+
+II. The measure of angle $A$ is $11^{\circ}$.
+A. I only
+B. II only
+C. I and II
+D. Neither I nor II
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Triangles
+Difficulty: Medium
+Explanation: Choice D is correct. $XY$ corresponds to $AB$ and is twice as long: $XY = 16$, so I is false. Corresponding angles are equal, so $\angle A = \angle X = 22^{\circ}$; II is false.
 `});

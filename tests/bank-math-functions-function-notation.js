@@ -5,7 +5,7 @@ title: Functions & Function Notation — Real Tests
 section: topic
 subject: math
 category: Functions & Function Notation
-description: Question bank — Real Tests: 157 Functions & Function Notation questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 169 Functions & Function Notation questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -2241,4 +2241,192 @@ Difficulty: Medium
 Explanation: Choice C is correct. The point has $x = 0$, so it is $(0, p(0))$. $p(0) = \frac{1}{18}(36)(0 - 7) = 2 \cdot (-7) = -14$, so the point is $(0, -14)$.
 
 
+52.
+
+For $f(x) = 2x + 3$ and $g(x) = x^{2}$, what is the value of $f(g(2))$?
+A. 7
+B. 11
+C. 19
+D. 22
+Answer: B
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Easy
+Explanation: Choice B is correct. $g(2) = 2^2 = 4$, and $f(4) = 2(4) + 3 = 11$.
+
+
+53.
+
+The function $f$ is defined by $f(x) = 4x$. What is the value of $f(x)$ when $x = 9$?
+Answer: 36
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Easy
+Explanation: The correct answer is 36. $f(9) = 4(9) = 36$.
+
+
+54.
+
+| $x$ | $−8$ | 0 | 7 |
+| --- | --- | --- | --- |
+| $f(x)$ | $−\frac{1}{10}$ | $−\frac{1}{2}$ | $\frac{1}{5}$ |
+
+For a rational function $f$, the table shows three values of $x$ and their corresponding values of $f(x)$. Which of the following could be the graph of $y = f(x)$?
+A. ![Graph|250](tests/images/bank-math-functions-function-notation/dec26-m58-0.svg)
+B. ![Graph|250](tests/images/bank-math-functions-function-notation/dec26-m58-1.svg)
+C. ![Graph|250](tests/images/bank-math-functions-function-notation/dec26-m58-2.svg)
+D. ![Graph|250](tests/images/bank-math-functions-function-notation/dec26-m58-3.svg)
+Answer: D
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Hard
+Explanation: Choice D is correct. The graph must pass through $\left(−8, −\frac{1}{10}\right)$, $\left(0, −\frac{1}{2}\right)$, and $\left(7, \frac{1}{5}\right)$. Only graph D is below the $x$-axis at $x = −8$ and $x = 0$ (with $y$-intercept about $−0.5$) and above the $x$-axis at $x = 7$.
+
+
+55.
+
+![Figure|282](tests/images/bank-math-functions-function-notation/dec26-m123-0.svg)
+
+The graph of the function $C$ shows the estimated number of chirps a common true katydid makes per minute as a function of the temperature $x$, in degrees Fahrenheit ($^{\circ}$F), where $y = C(x)$. According to the graph, what is the estimated number of chirps, to the nearest whole number, a common true katydid makes per minute when the temperature is $66^{\circ}$F?
+Answer: 37
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Medium
+Explanation: The correct answer is 37. On the graph, the point with $x = 66$ is just below the 37 gridline, so the estimated number of chirps is 37.
+
+
+56.
+
+The function $f$ is defined by $f(x) = 12x^{2} − 34x − 168$. What is the value of $f(0)$?
+A. $−168$
+B. $−34$
+C. 0
+D. 12
+Answer: A
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Easy
+Explanation: Choice A is correct. $f(0) = 12(0)^2 − 34(0) − 168 = −168$.
+
+
+57.
+
+The graph of $y = g(x)$ passes through $(−4, 7)$ and $(2, −1)$. What is $g(−4) + g(2)$?
+A. $−8$
+B. 6
+C. $−2$
+D. 8
+Answer: B
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Easy
+Explanation: Choice B is correct. $g(−4) = 7$ and $g(2) = −1$, so $g(−4) + g(2) = 6$.
+
+
+58.
+
+The graph of $y = f(x)$ contains the point $(−2, 5)$. The function $h$ is defined by $h(x) = f(x) + 3$. Which point must lie on the graph of $h$?
+A. $(−2, 8)$
+B. (1, 5)
+C. $(−2, 2)$
+D. $(−5, 5)$
+Answer: A
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Easy
+Explanation: Choice A is correct. $h(−2) = f(−2) + 3 = 5 + 3 = 8$, so $(−2, 8)$ is on the graph of $h$.
+
+
+59.
+
+A scoring rule is $H(t) = 3|t − 4| + 2$. What score does the rule assign to $t = −3$?
+A. $−19$
+B. 5
+C. 19
+D. 23
+Answer: D
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Easy
+Explanation: Choice D is correct. $H(−3) = 3|−7| + 2 = 21 + 2 = 23$.
+
+
+60.
+
+For the graph of $y = \frac{4x − 20}{x + 7}$, which ordered pair is its $x$-intercept?
+A. (5, 0)
+B. $(−7, 0)$
+C. (0, 5)
+D. $(0, −\frac{20}{7})$
+Answer: A
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Medium
+Explanation: Choice A is correct. The $x$-intercept is where $y = 0$: $4x − 20 = 0$, so $x = 5$ (and $x + 7 \ne 0$ there). The intercept is $(5, 0)$.
+
+
+61.
+
+The function $g$ is defined by $g(x) = |2x − 9| + |x|$. What is the value of $g(−10)$?
+A. $−39$
+B. $−21$
+C. 21
+D. 39
+Answer: D
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Medium
+Explanation: Choice D is correct. $g(−10) = |−20 − 9| + |−10| = 29 + 10 = 39$.
+
+
+62.
+
+| $x$ | $j(x)$ |
+| --- | --- |
+| 1 | 2 |
+| 2 | 4 |
+| 3 | 8 |
+
+The table shows three values of $x$ and their corresponding values of $j(x)$ for exponential function $j$. When the graph of $y = j(x)$ in the $xy$-plane is shifted up 9 units, the resulting graph is defined by function $h$. Which table gives three values of $x$ and their corresponding values of $h(x)$?
+A. | $x$ | $h(x)$ |
+| --- | --- |
+| 1 | 18 |
+| 2 | 36 |
+| 3 | 72 |
+B. | $x$ | $h(x)$ |
+| --- | --- |
+| 1 | 11 |
+| 2 | 13 |
+| 3 | 17 |
+C. | $x$ | $h(x)$ |
+| --- | --- |
+| 9 | 2 |
+| 18 | 4 |
+| 27 | 8 |
+D. | $x$ | $h(x)$ |
+| --- | --- |
+| 10 | 2 |
+| 11 | 4 |
+| 12 | 8 |
+Answer: B
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Medium
+Explanation: Choice B is correct. Shifting up 9 adds 9 to each output: $h(x) = j(x) + 9$ gives 11, 13, 17 for $x = 1, 2, 3$.
+
+
+63.
+
+$$\begin{gathered} y = 11|x − 5| − 2 \\[4pt] y = 11x + b \end{gathered}$$
+
+In the given system of equations, $b$ is a constant. The graphs of the equations in the given system intersect at infinitely many points in the $xy$-plane. What is the value of $b$?
+A. $−57$
+B. $−53$
+C. $−2$
+D. 53
+Answer: A
+Domain: Advanced Math
+Skill: Functions & Function Notation
+Difficulty: Hard
+Explanation: Choice A is correct. For $x \ge 5$, $y = 11(x − 5) − 2 = 11x − 57$. The line $y = 11x + b$ coincides with this half of the graph (infinitely many points) only if $b = −57$.
 `});

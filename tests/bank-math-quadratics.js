@@ -5,7 +5,7 @@ title: Quadratics — Real Tests
 section: topic
 subject: math
 category: Quadratics
-description: Question bank — Real Tests: 263 Quadratics questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 295 Quadratics questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -3835,4 +3835,460 @@ Choice A: $-6$ and $-4$ give product 24. Choice B: $-7$ and $-3$ give 21. Choice
 Choice D: product $-21$ would need one positive and one negative integer with sum $-10$: the factor pairs of $-21$ are $(-21, 1)$, $(21, -1)$, $(-7, 3)$, $(7, -3)$, with sums $-20$, $20$, $-4$, $4$. None works, so $k$ cannot be $-21$.
 
 
+66.
+
+The function $f$ is defined by $f(x) = x^{2} − 6x + 4$. What is the minimum value of $f$?
+A. $−5$
+B. $−9$
+C. 4
+D. 3
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: Choice A is correct. The vertex is at $x = -\frac{-6}{2(1)} = 3$, and $f(3) = 9 − 18 + 4 = −5$. Since the parabola opens up, the minimum value is $−5$.
+
+
+67.
+
+The equation $x^{2} − 7x + 12 = 0$ has two solutions. What is the difference between the larger and the smaller solution?
+A. 0
+B. 1
+C. 2
+D. 3
+Answer: B
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: Choice B is correct. Factor: $(x − 3)(x − 4) = 0$, so the solutions are 3 and 4. Their difference is $4 − 3 = 1$.
+
+
+68.
+
+$$y = (x − 11)(x + 9)$$
+
+Which table gives four values of $x$ and the corresponding values of $y$ for the given quadratic equation?
+A. | $x$ | $−1$ | 0 | 1 | 2 |
+| --- | --- | --- | --- | --- |
+| $y$ | $−96$ | $−99$ | $−100$ | $−99$ |
+B. | $x$ | $−1$ | 0 | 1 | 2 |
+| --- | --- | --- | --- | --- |
+| $y$ | $−110$ | $−99$ | $−88$ | $−77$ |
+C. | $x$ | $−1$ | 0 | 1 | 2 |
+| --- | --- | --- | --- | --- |
+| $y$ | 9 | 20 | 31 | 42 |
+D. | $x$ | $−1$ | 0 | 1 | 2 |
+| --- | --- | --- | --- | --- |
+| $y$ | 21 | 9 | $−1$ | $−9$ |
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: Choice A is correct. When $x = 0$, $y = (−11)(9) = −99$, and when $x = −1$, $y = (−12)(8) = −96$. Only choice A has these values (also $x = 1$: $(−10)(10) = −100$; $x = 2$: $(−9)(11) = −99$).
+
+
+69.
+
+The base of a parallelogram has a length of $x$ meters, and the height of the parallelogram is $x − 10$ meters. The parallelogram has an area of 336 square meters. What is the value of $x$?
+A. 12
+B. 14
+C. 24
+D. 28
+Answer: C
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: Choice C is correct. Area $= x(x − 10) = 336$, so $x^2 − 10x − 336 = 0$, which factors as $(x − 24)(x + 14) = 0$. Since $x > 0$, $x = 24$.
+
+
+70.
+
+A chemist performed an experiment using a set of beakers that can each be modeled by a right circular cylinder with a height of 67 millimeters. The equation $y = 67\pi x^{2}$ gives the volume $y$, in cubic millimeters, of the right circular cylinder that models a beaker in this set, where $x$ is the radius, in millimeters, of the base of the cylinder. Which graph best represents this equation in the $xy$-plane?
+A. ![Graph|251](tests/images/bank-math-quadratics/dec26-m56-0.svg)
+B. ![Graph|252](tests/images/bank-math-quadratics/dec26-m56-1.svg)
+C. ![Graph|252](tests/images/bank-math-quadratics/dec26-m56-2.svg)
+D. ![Graph|252](tests/images/bank-math-quadratics/dec26-m56-3.svg)
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: Choice A is correct. $y = 67\pi x^2$ is 0 at $x = 0$ and increases for $x > 0$. When $x = 5$, $y = 67\pi(25) \approx 5{,}262$, so the graph reaches 5,000 just before $x = 5$. That matches graph A; graph B reaches 5,000 too late, and C and D decrease.
+
+
+71.
+
+If $(x − 11)^{2} = 25$, what is one possible value of $x + 14$?
+Answer: 20 | 30
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: The correct answer is 20. $x − 11 = 5$ or $x − 11 = −5$, so $x = 16$ or $x = 6$. Then $x + 14 = 30$ or $x + 14 = 20$. Either answer is correct.
+
+
+72.
+
+$$\begin{gathered} y = 5x + 12 \\[4pt] \frac{1}{10}y = \left(x + \frac{12}{5}\right)^{2} \end{gathered}$$
+
+A solution to the given system of equations is $(x, y)$, where $y > 0$. What is the value of $x$?
+Answer: -19/10 | -1.9
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: The correct answer is -19/10. Note that $x + \frac{12}{5} = \frac{5x + 12}{5} = \frac{y}{5}$. Substituting gives $\frac{y}{10} = \frac{y^2}{25}$, so $y(2y − 5) = 0$. Since $y > 0$, $y = \frac{5}{2}$. Then $5x + 12 = \frac{5}{2}$, so $x = −\frac{19}{10}$.
+
+
+73.
+
+![Figure|274](tests/images/bank-math-quadratics/dec26-m68-0.svg)
+
+The graph of the quadratic function $f$ is shown, where $y = f(x)$. Which of the following is true?
+A. $f(0) = 0$
+B. $f(0) = 7$
+C. $f(5) = 0$
+D. $f(5) = 7$
+Answer: B
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: Choice B is correct. The graph crosses the $y$-axis at $(0, 7)$, so $f(0) = 7$.
+
+
+74.
+
+![Figure|295](tests/images/bank-math-quadratics/dec26-m70-0.svg)
+
+What is the $x$-intercept of the graph shown?
+A. $(−4, 0)$
+B. $(−7, 0)$
+C. (4, 0)
+D. (7, 0)
+Answer: D
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: Choice D is correct. The graph touches the $x$-axis only at $x = 7$, so the $x$-intercept is $(7, 0)$.
+
+
+75.
+
+The function $r$ is defined by $r(t) = −3t^{4} + 8t^{2} − 16$. For what positive value of $t$ does $r(t) = −67$?
+A. $\sqrt{\frac{17}{3}}$
+B. $\frac{\sqrt{17}}{3}$
+C. $\frac{17}{3}$
+D. $\frac{289}{9}$
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: Choice A is correct. Set $−3t^4 + 8t^2 − 16 = −67$, so $3t^4 − 8t^2 − 51 = 0$. This factors as $(3t^2 − 17)(t^2 + 3) = 0$. Since $t^2 + 3 > 0$, $t^2 = \frac{17}{3}$ and the positive value is $t = \sqrt{\frac{17}{3}}$.
+
+
+76.
+
+$$(x + 2)(x + 5) = n$$
+
+In the given equation, $n$ is a positive constant. The solutions to the equation can be written as $\frac{k + \sqrt{201}}{2}$ and $\frac{k − \sqrt{201}}{2}$, where $k$ is a constant. What is the value of $k$?
+A. 48
+B. 7
+C. $−7$
+D. $−48$
+Answer: C
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: Choice C is correct. Rewrite as $x^2 + 7x + (10 − n) = 0$. By the quadratic formula, $x = \frac{−7 \pm \sqrt{49 − 4(10 − n)}}{2}$. Comparing with $\frac{k \pm \sqrt{201}}{2}$ gives $k = −7$.
+
+
+77.
+
+A quadratic function gives the estimated length of daylight $d(t)$, in hours, in a certain city $t$ months after March 1, where $0 \le t \le 7$. According to the function, the estimated length of daylight is 12.63 hours 6 months after March 1 and the maximum estimated length of daylight is 13.88 hours 3.5 months after March 1. Based on this function, what is the estimated length of daylight, in hours, on March 1?
+Answer: 11.43
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: The correct answer is 11.43. A parabola is symmetric about its vertex at $t = 3.5$, so $d(1) = d(6) = 12.63$. Write $d(t) = a(t − 3.5)^2 + 13.88$; then $a(2.5)^2 = 12.63 − 13.88$, so $a = −0.2$. On March 1, $t = 0$: $d(0) = −0.2(12.25) + 13.88 = 11.43$.
+
+
+78.
+
+In the $xy$-plane, a parabola has vertex $(3, −15)$ and intersects the $x$-axis at two points. If the equation of the parabola is written in the form $y = ax^{2} + bx + c$, where $a$, $b$, and $c$ are constants, which of the following could be the value of $a + b + c$?
+A. $−19$
+B. $−18$
+C. $−15$
+D. $−14$
+Answer: D
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: Choice D is correct. The vertex form is $y = a(x − 3)^2 − 15$. The parabola crosses the $x$-axis twice, so it opens up and $a > 0$. Also $a + b + c$ is the value of $y$ at $x = 1$: $4a − 15$, which must be greater than $−15$. Only $−14$ works (with $a = \frac{1}{4}$).
+
+
+79.
+
+$$x^{2} − 12x + 36 = 0$$
+
+What are all possible solutions to the given equation?
+A. 6
+B. 0
+C. $−6$
+D. $−6$ and 6
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: Choice A is correct. $x^2 − 12x + 36 = (x − 6)^2 = 0$, so the only solution is $x = 6$.
+
+
+80.
+
+$$\begin{gathered} y = 4k \\[4pt] y = 12x^{2} − 72x \end{gathered}$$
+
+In the given system of equations, $k$ is a constant. The system has exactly one solution. What is the value of $k$?
+A. 12
+B. 3
+C. $−27$
+D. $−108$
+Answer: C
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: Choice C is correct. The line $y = 4k$ is horizontal, so it meets the parabola exactly once only at the vertex. The vertex is at $x = \frac{72}{2(12)} = 3$, where $y = 12(9) − 72(3) = −108$. So $4k = −108$ and $k = −27$.
+
+
+81.
+
+$$y = 9x^{2} − 54x + 45$$
+
+The given equation represents a parabola in the xy-plane. Which of the following equations that represent the same parabola displays the x-intercepts as constants or coefficients?
+A. $y = 9(x − 1)(x − 5)$
+B. $y = 9(x − 3)^{2} − 36$
+C. $y = 9x(x − 6) + 45$
+D. $y = 9(x^{2} − 6x) + 45$
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: Choice A is correct. $9x^2 − 54x + 45 = 9(x^2 − 6x + 5) = 9(x − 1)(x − 5)$, which shows the $x$-intercepts 1 and 5 as constants.
+
+
+82.
+
+A ball is kicked from a platform. The equation $h = −4.9t^{2} + 9t + 16$ represents this situation, where $h$ is the height, in meters, of the ball above the ground $t$ seconds after it is kicked. Which statement is the best interpretation of 16 in this context?
+A. The height, in meters, of the ball above the ground when it is kicked
+B. The maximum height, in meters, of the ball above the ground after it is kicked
+C. The speed, in meters per second, of the ball when it is kicked
+D. The time, in seconds, the ball is in the air after it is kicked
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: Choice A is correct. At $t = 0$ (when the ball is kicked), $h = 16$. So 16 is the ball's initial height above the ground.
+
+
+83.
+
+$$x^{2} − 5x + 2 = 0$$
+
+What is one of the solutions to the given equation?
+A. $\frac{5 + \sqrt{17}}{2}$
+B. $\frac{5 + \sqrt{33}}{2}$
+C. $\frac{−5 + \sqrt{17}}{2}$
+D. $\frac{−5 + \sqrt{33}}{2}$
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: Choice A is correct. Quadratic formula: $x = \frac{5 \pm \sqrt{25 − 8}}{2} = \frac{5 \pm \sqrt{17}}{2}$.
+
+
+84.
+
+$$\frac{1}{4}(a − x) = −\frac{1}{4}(a − x)(9x + 7)$$
+
+In the given equation, $a$ is a positive constant. What is the negative solution to the equation?
+Answer: -8/9 | -.8888 | -.8889
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: The correct answer is -8/9. Move everything to one side: $\frac{1}{4}(a − x)[1 + (9x + 7)] = 0$, so $\frac{1}{4}(a − x)(9x + 8) = 0$. The solutions are $x = a$ (positive) and $x = −\frac{8}{9}$.
+
+
+85.
+
+A toy car is rolled along an elevated track. A quadratic equation models the car’s height above the ground $y$, in inches, $x$ seconds after it started rolling. The model shows that after 1 second the car was at a height of 11 inches and after 5 seconds the car was at its minimum height of 3 inches. Which of the following could be the graph of this model?
+A. ![Graph|248](tests/images/bank-math-quadratics/dec26-m164-0.svg)
+B. ![Graph|248](tests/images/bank-math-quadratics/dec26-m164-1.svg)
+C. ![Graph|248](tests/images/bank-math-quadratics/dec26-m164-2.svg)
+D. ![Graph|248](tests/images/bank-math-quadratics/dec26-m164-3.svg)
+Answer: C
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: Choice C is correct. The vertex (minimum) is at $(5, 3)$, so $y = a(x − 5)^2 + 3$. At $x = 1$, $y = 11$: $16a + 3 = 11$, so $a = \frac{1}{2}$. The graph must have its vertex at $(5, 3)$ and pass through $(1, 11)$, which is graph C. (Graph B passes through $(0, 11)$ instead.)
+
+
+86.
+
+![Figure|434](tests/images/bank-math-quadratics/dec26-m206-0.svg)
+
+A team measured the height $h$ of a moving marker at times $t$ from 0 to 6. Which model best matches the plotted data over this interval?
+A. $h = 90 − 2t$
+B. $h = 90 − 2t^{2}$
+C. $h = 45 − t^{2}$
+D. $h = 90 + 2t^{2}$
+Answer: B
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: Choice B is correct. Check the points: $90 − 2(1)^2 = 88$, $90 − 2(2)^2 = 82$, $90 − 2(3)^2 = 72$, $90 − 2(6)^2 = 18$, all matching the plot. The linear model $90 − 2t$ decreases too slowly, and the others don't start at 90 or increase.
+
+
+87.
+
+The two roots of $x^{2} + px − 12 = 0$ are $r$ and $s$. The numbers $r − 3$ and $s − 3$ are the roots of $x^{2} + 2x$ $− 15 = 0$. What is $p$?
+Answer: -4
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: The correct answer is -4. $x^2 + 2x − 15 = (x + 5)(x − 3)$, so $r − 3$ and $s − 3$ are $−5$ and 3. Then $r$ and $s$ are $−2$ and 6. Their sum is 4, and for $x^2 + px − 12$ the sum of the roots is $−p$, so $p = −4$. (Check: $(−2)(6) = −12$.)
+
+
+88.
+
+The line $y = mx$ meets the parabola $y = 2x^{2} + 18$ at two distinct points. If $m$ is a negative integer, what is the greatest possible value of $m$?
+Answer: -13
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: The correct answer is -13. Set $mx = 2x^2 + 18$: $2x^2 − mx + 18 = 0$. Two distinct points require the discriminant to be positive: $m^2 − 144 > 0$, so $|m| > 12$. The greatest negative integer with $m < −12$ is $−13$.
+
+
+89.
+
+Let $f(x) = 2x^{2} + 20x + 57$. At which input $x$ does the function $g(x) = f(2x − 1)$ reach its minimum?
+A. $−2$
+B. 2
+C. $−5$
+D. $−3$
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: Choice A is correct. $f(x) = 2(x + 5)^2 + 7$ is smallest when $x = −5$. So $g(x) = f(2x − 1)$ is smallest when $2x − 1 = −5$, that is, $x = −2$.
+
+
+90.
+
+The parabola $y = x^{2} − 2x + 7$ and the line $y = 4x − 2$ meet at exactly one point. What is the $y$-coordinate of that point?
+A. 7
+B. 14
+C. 3
+D. 10
+Answer: D
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: Choice D is correct. $x^2 − 2x + 7 = 4x − 2$ gives $x^2 − 6x + 9 = 0$, so $x = 3$. Then $y = 4(3) − 2 = 10$.
+
+
+91.
+
+Let $f(x) = 3x^{2} − 24x + 53$ and $g(x) = f(x − 2) + 4$. What is the minimum value of $g$?
+A. 13
+B. 9
+C. 4
+D. 5
+Answer: B
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: Choice B is correct. $f(x) = 3(x − 4)^2 + 5$ has minimum 5. Shifting horizontally doesn't change the minimum, and adding 4 raises it: the minimum of $g$ is 9.
+
+
+92.
+
+The equation $3x^{2} + px + 12 = 0$ has no real solutions. If $p$ is an integer, what is its greatest possible value?
+Answer: 11
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: The correct answer is 11. No real solutions requires the discriminant to be negative: $p^2 − 4(3)(12) < 0$, so $p^2 < 144$ and $−12 < p < 12$. The greatest integer is 11.
+
+
+93.
+
+![Figure|434](tests/images/bank-math-quadratics/dec26-m246-0.svg)
+
+The graph shows approximate measurements of area $A$ against scale factor $s$. Which model best describes the data over the displayed range?
+A. $A = 2s$
+B. $A = 8s$
+C. $A = 2s^{2}$
+D. $A = s^{2} + 20$
+Answer: C
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: Choice C is correct. $2s^2$ gives 2, 8, 18, 32, 50, 72 for $s = 1$ to 6, matching the points.
+
+
+94.
+
+$$\begin{gathered} y = 2x^{2} − 12x + 20 \\[4pt] y + 3 = 0 \end{gathered}$$
+
+How many solutions are there to the given system of equations?
+A. There is exactly 1 solution.
+B. There are exactly 2 solutions.
+C. There are exactly 3 solutions.
+D. There are no solutions.
+Answer: D
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Medium
+Explanation: Choice D is correct. $y = −3$, so $2x^2 − 12x + 20 = −3$, or $2x^2 − 12x + 23 = 0$. The discriminant is $144 − 184 < 0$, so there are no solutions. (The parabola's minimum is $y = 2$, above $y = −3$.)
+
+
+95.
+
+| $x$ | $g(x)$ |
+| --- | --- |
+| 0 | $−2$ |
+| $−1$ | $−7$ |
+| $−2$ | $−2$ |
+
+For the quadratic function $g$, the table shows three values of $x$ and their corresponding values of $g(x)$. Function $g$ is defined by $g(x) = 5x^{2} + bx + c$, where $b$ and $c$ are constants. What is the value of $bc$?
+Answer: -20
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Hard
+Explanation: The correct answer is -20. $g(0) = c = −2$. $g(−1) = 5 − b − 2 = −7$, so $b = 10$. (Check: $g(−2) = 20 − 20 − 2 = −2$.) Then $bc = 10(−2) = −20$.
+
+
+96.
+
+$$x^{2} = 64$$
+
+Which value is a solution to the given equation?
+A. 8
+B. 10
+C. 16
+D. 128
+Answer: A
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: Choice A is correct. $x^2 = 64$ gives $x = 8$ or $x = −8$; 8 is a choice.
+
+
+97.
+
+Which quadratic equation has exactly one distinct real solution?
+A. $x^{2} + 12 = 0$
+B. $x^{2} − 12 = −1$
+C. $(x + 12)^{2} = 0$
+D. $(x − 12)^{2} = −1$
+Answer: C
+Domain: Advanced Math
+Skill: Quadratics
+Difficulty: Easy
+Explanation: Choice C is correct. $(x + 12)^2 = 0$ has the single solution $x = −12$. A and D have no real solutions, and B has two.
 `});

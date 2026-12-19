@@ -5,7 +5,7 @@ title: Percent/Ratio & Proportion — Real Tests
 section: topic
 subject: math
 category: Percent/Ratio & Proportion
-description: Question bank — Real Tests: 139 Percent/Ratio & Proportion questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 166 Percent/Ratio & Proportion questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -1825,4 +1825,332 @@ Difficulty: Medium
 Explanation: Choice D is correct. Object X's speed is $\frac{9b}{c}$ cm per second. Object Y is $a$ times as fast, so its speed is $\frac{9ab}{c}$. In $6c$ seconds, Y travels $\frac{9ab}{c} \cdot 6c = 54ab$ centimeters.
 
 
+46.
+
+A town has 500 residents and its population grows at 8 percent per year. Which is closest to the population after 3 years?
+A. 540
+B. 580
+C. 630
+D. 680
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: Choice C is correct. Growth of 8 percent per year multiplies by 1.08 each year: $500(1.08)^3 \approx 629.9$, which is closest to 630.
+
+
+47.
+
+If 20 percent of a number is 48, what is the number?
+A. 96
+B. 192
+C. 240
+D. 288
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: Choice C is correct. If $0.20n = 48$, then $n = \frac{48}{0.20} = 240$.
+
+
+48.
+
+The price of an item increases by 25 percent and then decreases by 20 percent. The final price, compared with the original price, is ______.
+A. 5 percent less
+B. the same
+C. 5 percent more
+D. 10 percent more
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: Choice B is correct. The final price is $1.25 \times 0.80 = 1.00$ times the original price, so it is the same as the original price.
+
+
+49.
+
+When a positive number is increased by 40 percent, the result is 217. What is the original number?
+Answer: 155
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: The correct answer is 155. If the original number is $n$, then $1.40n = 217$, so $n = \frac{217}{1.40} = 155$.
+
+
+50.
+
+For a particular tree species, it is recommended to plant a maximum of 101 trees per acre. Based on this recommendation, what is the maximum number of trees of this species that can be planted on 2 acres?
+A. 303
+B. 202
+C. 103
+D. 99
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: Choice B is correct. $101 \times 2 = 202$ trees.
+
+
+51.
+
+The ratio of the base to the height of a triangle is 1 to 7. The base of the triangle is 168 centimeters. What is the height, in centimeters, of the triangle?
+Answer: 1176
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: The correct answer is 1176. The height is 7 times the base: $7(168) = 1{,}176$ centimeters.
+
+
+52.
+
+The ratio 17 to $x$ is equivalent to the ratio 255 to $y$. Which expression represents $y$ in terms of $x$?
+A. $\frac{1}{15}x$
+B. $15x$
+C. $\frac{1}{17}x$
+D. $17x$
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: Choice B is correct. $\frac{17}{x} = \frac{255}{y}$, so $17y = 255x$ and $y = 15x$.
+
+
+53.
+
+The concentration of calcium, in milligrams per liter (mg/L), is found for three samples of water: bottled, tap, and mineral. The concentration of calcium in the sample of bottled water is $54\%$ of the concentration of calcium in the sample of tap water and $18\%$ of the concentration of calcium in the sample of mineral water. If the concentration of calcium in the sample of tap water is 31 mg/L, what is the concentration of calcium, in mg/L, in the sample of mineral water?
+Answer: 93
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Hard
+Explanation: The correct answer is 93. Bottled water: $0.54(31) = 16.74$ mg/L. This is $18\%$ of the mineral water concentration $m$: $0.18m = 16.74$, so $m = 93$.
+
+
+54.
+
+An object travels at a constant speed of 6 centimeters per second. At this speed, what is the time, in seconds, that it would take for the object to travel 66 centimeters?
+A. 11
+B. 60
+C. 72
+D. 726
+Answer: A
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: Choice A is correct. Time $= \frac{66}{6} = 11$ seconds.
+
+
+55.
+
+In a group, $40\%$ of the items are rectangular. Of all the rectangular items, $35\%$ are blue. What percentage of the items in the group are rectangular and blue?
+Answer: 14
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: The correct answer is 14. $0.40 \times 0.35 = 0.14$, so $14\%$ of the items are rectangular and blue.
+
+
+56.
+
+A customer spent $\$10$ to purchase apples at $\$2$ per pound. How many pounds of apples did the customer purchase?
+Answer: 5
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: The correct answer is 5. $\frac{10}{2} = 5$ pounds.
+
+
+57.
+
+A store has $p$ jigsaw puzzles in its inventory. The number of jigsaw puzzles in the store’s inventory that contain nature scenes is represented by the expression $0.49p$. What percentage of the jigsaw puzzles in the store’s inventory contain nature scenes?
+A. $0.49\%$
+B. $4.9\%$
+C. $49\%$
+D. $490\%$
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: Choice C is correct. $0.49p$ is $49\%$ of $p$.
+
+
+58.
+
+A certain white birch tree increased in height by $226\%$ over a 10-year period. If this birch tree was $x$ feet tall at the start of this period and $kx$ feet tall at the end of this period, what is the value of $k$?
+Answer: 3.26 | 163/50
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: The correct answer is 3.26. An increase of $226\%$ multiplies the height by $1 + 2.26 = 3.26$, so $k = 3.26$.
+
+
+59.
+
+The price of an item increased by $p\%$ from $\$18$ to $\$21$. What is the value of $p$?
+Answer: 50/3 | 16.66 | 16.67
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: The correct answer is 50/3. The increase is $21 − 18 = 3$, which is $\frac{3}{18} = \frac{1}{6} \approx 16.67\%$ of 18. So $p = \frac{50}{3}$.
+
+
+60.
+
+During peak rainfall season, a scientist collected 510 samples of soil for a study on plant growth. 51 of these samples had a neutral pH. What percentage of the collected samples had a neutral pH?
+A. $510\%$
+B. $100\%$
+C. $51\%$
+D. $10\%$
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: Choice D is correct. $\frac{51}{510} = 0.10 = 10\%$.
+
+
+61.
+
+A researcher surveyed undergraduate students, graduate students, and postdoctoral students. The number of undergraduate students surveyed was $7{,}150\%$ of the number of postdoctoral students surveyed and the number of graduate students surveyed was $28\%$ of the number of undergraduate students surveyed. If there were 4,004 graduate students surveyed, what was the sum of the number of undergraduate students and postdoctoral students surveyed?
+Answer: 14500
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Hard
+Explanation: The correct answer is 14500. Graduate students $= 0.28U = 4{,}004$, so $U = 14{,}300$ undergraduates. Also $U = 71.50P$, so $P = \frac{14{,}300}{71.5} = 200$. The sum is $14{,}300 + 200 = 14{,}500$.
+
+
+62.
+
+The positive number $a$ is $2{,}241\%$ of the sum of the positive numbers $b$ and $c$, and $b$ is $83\%$ of $c$. What percent of $b$ is $a$?
+A. $23.24\%$
+B. $49.41\%$
+C. $2{,}324\%$
+D. $4{,}941\%$
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Hard
+Explanation: Choice D is correct. $c = \frac{b}{0.83}$, so $b + c = b\left(1 + \frac{1}{0.83}\right) \approx 2.2048b$. Then $a = 22.41(2.2048b) \approx 49.41b$, which is $4{,}941\%$ of $b$.
+
+
+63.
+
+A certain bird species can fly at an average speed of 16 meters per second when in continuous flight. At this rate, how many meters would this bird species fly in 4 seconds?
+A. 64
+B. 20
+C. 16
+D. 12
+Answer: A
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: Choice A is correct. $16 \times 4 = 64$ meters.
+
+
+64.
+
+The number of zebras in a population in 2018 was 1.27 times the number of zebras in this population in 2014. If the number of zebras in this population in 2014 is $p\%$ of the number of zebras in this population in 2018, what is the value of $p$, to the nearest whole number?
+Answer: 79
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Hard
+Explanation: The correct answer is 79. If 2014 is $z$, then 2018 is $1.27z$. So 2014 is $\frac{z}{1.27z} \approx 0.787$, or about $79\%$ of 2018.
+
+
+65.
+
+At a museum, $40\%$ of all tickets are sold online and the rest at the door. Of the online tickets, $18\%$ are for evening entry. Of the door tickets, $7\%$ are for evening entry. What percentage of all tickets are for evening entry? Enter the number without the percent sign.
+Answer: 11.4 | 57/5
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: The correct answer is 11.4. $0.40(0.18) + 0.60(0.07) = 0.072 + 0.042 = 0.114$, which is $11.4\%$.
+
+
+66.
+
+Two wetlands were surveyed for nesting pairs. Marsh A had 2,880 pairs at a density of 48 pairs per square kilometer. Marsh B had 2,700 pairs at 75 pairs per square kilometer. The area of Marsh A was how many times the area of Marsh B?
+A. $\frac{161}{5}$
+B. $\frac{251}{6}$
+C. $\frac{3}{5}$
+D. $\frac{5}{3}$
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: Choice D is correct. Area of A $= \frac{2{,}880}{48} = 60$ km² and area of B $= \frac{2{,}700}{75} = 36$ km². So A is $\frac{60}{36} = \frac{5}{3}$ times the area of B.
+
+
+67.
+
+In a shipment, $35\%$ of the baskets are woven from willow. The other 260 baskets are woven from reed. How many willow baskets are in the shipment?
+A. 400
+B. 91
+C. 169
+D. 140
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: Choice D is correct. Reed baskets are $100\% − 35\% = 65\%$ of the total: $0.65T = 260$, so $T = 400$. Willow: $400 − 260 = 140$.
+
+
+68.
+
+A researcher investigated two species of mites: a predator and its prey. At the start of a week, there was an equal number of the two species. At the end of the week, the number of prey had increased by $1900\%$ of the number of prey at the start of the week, and the number of predators had increased by $460\%$ of the number of predators at the start of the week. The number of predators at the end of the week was $p\%$ less than the number of prey at the end of the week. What is the value of $p$?
+Answer: 72
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Hard
+Explanation: The correct answer is 72. Let each species start with $n$. Prey: $n + 19n = 20n$. Predators: $n + 4.6n = 5.6n$. Then $\frac{5.6n}{20n} = 0.28$, so predators are $28\%$ of prey, which is $72\%$ less.
+
+
+69.
+
+A bag contains 1,625 marbles. Each marble in the bag is either large or small and is either red or blue. In this bag, $64\%$ of all marbles are large, $40\%$ of the large marbles are red, and $80\%$ of the small marbles are red. How many red marbles are in the bag?
+Answer: 884
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Medium
+Explanation: The correct answer is 884. Large: $0.64(1{,}625) = 1{,}040$, with $0.40(1{,}040) = 416$ red. Small: $1{,}625 − 1{,}040 = 585$, with $0.80(585) = 468$ red. Total red: $416 + 468 = 884$.
+
+
+70.
+
+There are 104 dots in a triangular region. The number of dots per square unit of the region’s area is 4. What is the area, in square units, of the region?
+A. 0.25
+B. 0.40
+C. 26
+D. 416
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Easy
+Explanation: Choice C is correct. Area $= \frac{104 \text{ dots}}{4 \text{ dots per square unit}} = 26$.
+
+
+71.
+
+On average, a certain tree grows 75 centimeters every $m$ months. At this rate, which expression represents the number of centimeters, on average, the tree grows every $k$ years?
+A. $\frac{25m}{4k}$
+B. $\frac{25k}{4m}$
+C. $\frac{900m}{k}$
+D. $\frac{900k}{m}$
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Hard
+Explanation: Choice D is correct. The rate is $\frac{75}{m}$ cm per month, and $k$ years is $12k$ months: $\frac{75}{m}(12k) = \frac{900k}{m}$.
+
+
+72.
+
+The ratio of beech trees to maple trees in one area of a forest is $x$ to $y$. If the number of maple trees in this area of the forest is 410, which expression represents the total number of maple trees and beech trees in this area of the forest?
+A. $\frac{410y}{x}$
+B. $\frac{410x}{y}$
+C. $\frac{410(x + y)}{x}$
+D. $\frac{410(x + y)}{y}$
+Answer: D
+Domain: Problem-Solving and Data Analysis
+Skill: Percent/Ratio & Proportion
+Difficulty: Hard
+Explanation: Choice D is correct. The number of beech trees is $\frac{x}{y}(410)$. The total is $410 + \frac{410x}{y} = \frac{410(x + y)}{y}$.
 `});

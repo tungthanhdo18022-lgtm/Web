@@ -5,7 +5,7 @@ title: Circles — Real Tests
 section: topic
 subject: math
 category: Circles
-description: Question bank — Real Tests: 85 Circles questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 94 Circles questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -1235,4 +1235,124 @@ Difficulty: Medium
 Explanation: Choice D is correct. The center is the midpoint: $\left(\frac{3 + 15}{2}, \frac{6 + 16}{2}\right) = (9, 11)$. The radius squared is the squared distance from the center to $(3, 6)$: $(9 - 3)^2 + (11 - 6)^2 = 36 + 25 = 61$. So $(x - 9)^2 + (y - 11)^2 = 61$. Choice B uses the diameter squared, 244.
 
 
+86.
+
+What is the center of the circle $x^{2} + y^{2} − 4x + 6y − 12 = 0$?
+A. $(2, −3)$
+B. $(−2, 3)$
+C. $(4, −6)$
+D. $(−4, 6)$
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Choice A is correct. Complete the square: $(x^2 − 4x + 4) + (y^2 + 6y + 9) = 12 + 4 + 9$, so $(x − 2)^2 + (y + 3)^2 = 25$. The center is $(2, −3)$.
+
+
+87.
+
+A sector of a circle has radius 6 and a central angle of 60 degrees. What is its area?
+A. $3\pi$
+B. $6\pi$
+C. $12\pi$
+D. $36\pi$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Choice B is correct. Sector area $= \frac{60}{360} \cdot \pi(6)^2 = \frac{1}{6} \cdot 36\pi = 6\pi$.
+
+
+88.
+
+A circle has a circumference of $97\pi$ centimeters. What is the diameter, in centimeters, of the circle?
+Answer: 97
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: The correct answer is 97. $C = \pi d$, so $d = \frac{97\pi}{\pi} = 97$ centimeters.
+
+
+89.
+
+In the $xy$-plane, the points (28, 0) and (46, 0) are the endpoints of a diameter of a circle. Which equation represents this circle?
+A. $(x − 37)^{2} + y^{2} = 9^{2}$
+B. $(x − 37)^{2} + y^{2} = 18^{2}$
+C. $(x − 37)^{2} + y^{2} = 28^{2}$
+D. $(x − 37)^{2} + y^{2} = 46^{2}$
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Choice A is correct. The center is the midpoint of the diameter: $\left(\frac{28 + 46}{2}, 0\right) = (37, 0)$. The diameter is $46 − 28 = 18$, so the radius is 9. The equation is $(x − 37)^2 + y^2 = 9^2$.
+
+
+90.
+
+A circle in the $xy$-plane has its center at (15, 17) and has a radius of $9k$. Which equation represents this circle?
+A. $(x − 15)^{2} + (y − 17)^{2} = 81k$
+B. $(x − 15)^{2} + (y − 17)^{2} = 81k^{2}$
+C. $(x − 15)^{2} + (y − 17)^{2} = 9k$
+D. $(x − 15)^{2} + (y − 17)^{2} = 9k^{2}$
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Easy
+Explanation: Choice B is correct. The radius is $9k$, so $r^2 = (9k)^2 = 81k^2$: $(x − 15)^2 + (y − 17)^2 = 81k^2$.
+
+
+91.
+
+![Figure|306](tests/images/bank-math-circles/dec26-m79-0.svg)
+
+Note: Figure not drawn to scale.
+
+In the figure shown, point $O$ is the center of the circle and segment $AB$ is tangent to the circle at point $A$. The value of $x$ is 23. What is the value of $y$?
+A. 90
+B. 67
+C. 46
+D. 23
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Choice B is correct. A tangent line is perpendicular to the radius at the point of tangency, so $\angle OAB = 90^{\circ}$. In triangle $OAB$, $y = 180 − 90 − 23 = 67$.
+
+
+92.
+
+Points $P$ and $Q$ lie on a circle and $\overline{PQ}$ is a diameter of the circle. The length of arc $PQ$ is $48\pi$ centimeters. What is the length, in centimeters, of $PQ$?
+Answer: 96
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: The correct answer is 96. A diameter cuts the circle into two semicircles, so arc $PQ$ is half the circumference: $\frac{1}{2}\pi d = 48\pi$, so $d = PQ = 96$.
+
+
+93.
+
+A circle in the xy-plane intersects the line $y = x$ at exactly one point. Which equation, where $w$ is a positive constant, could define this circle?
+A. $(x − 22)^{2} + (y − 22)^{2} = w$
+B. $(x + 22)^{2} + (y + 22)^{2} = w$
+C. $x^{2} + (y − 22)^{2} = w$
+D. $x^{2} + y^{2} = w$
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Hard
+Explanation: Choice C is correct. The centers in A, B, and D lie on the line $y = x$, so any such circle crosses $y = x$ at two points. Choice C has center $(0, 22)$, which is $\frac{22}{\sqrt{2}}$ from the line; with $w = \left(\frac{22}{\sqrt{2}}\right)^2 = 242$, the circle is tangent to $y = x$, meeting it at exactly one point.
+
+
+94.
+
+A circle has equation $x^{2} + 8x + y^{2} − 6y = 24$. What is the length of its diameter?
+A. 7
+B. 49
+C. 10
+D. 14
+Answer: D
+Domain: Geometry and Trigonometry
+Skill: Circles
+Difficulty: Medium
+Explanation: Choice D is correct. Complete the square: $(x + 4)^2 + (y − 3)^2 = 24 + 16 + 9 = 49$. The radius is 7, so the diameter is 14.
 `});

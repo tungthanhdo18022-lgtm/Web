@@ -5,7 +5,7 @@ title: Linear Equations — Real Tests
 section: topic
 subject: math
 category: Linear Equations
-description: Question bank — Real Tests: 261 Linear Equations questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 281 Linear Equations questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -3607,4 +3607,286 @@ Explanation: The correct answer is 141. Set $b = 101{,}263.27$ and subtract $101
 Multiply by 10: $-11.3(t - 120) = -237.3$, so $t - 120 = \frac{237.3}{11.3} = 21$ and $t = 141$.
 
 
+65.
+
+If $3(x − 2) = 2x + 5$, what is the value of $x$?
+A. 5
+B. 8
+C. 11
+D. 14
+Answer: C
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice C is correct. Distribute: $3x − 6 = 2x + 5$. Subtract $2x$ and add 6 to both sides: $x = 11$.
+
+
+66.
+
+If $7x = 3$, what is the value of $28x$?
+A. $\frac{12}{7}$
+B. 4
+C. 12
+D. 84
+Answer: C
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice C is correct. $28x = 4(7x) = 4(3) = 12$.
+
+
+67.
+
+If $\frac{x}{4} = 6$, what is the value of $\frac{4}{x}$?
+A. $\frac{1}{24}$
+B. $\frac{1}{6}$
+C. 6
+D. 24
+Answer: B
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice B is correct. From $\frac{x}{4} = 6$, $x = 24$, so $\frac{4}{x} = \frac{4}{24} = \frac{1}{6}$. (Equivalently, $\frac{4}{x}$ is the reciprocal of $\frac{x}{4}$.)
+
+
+68.
+
+If $3x + 24 = 15$, what is the value of $x + 8$?
+A. 29
+B. 15
+C. 5
+D. 3
+Answer: C
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice C is correct. $3x + 24 = 3(x + 8) = 15$, so $x + 8 = 5$.
+
+
+69.
+
+$$5x = 35$$
+
+What value of $x$ is the solution to the given equation?
+Answer: 7
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: The correct answer is 7. $x = \frac{35}{5} = 7$.
+
+
+70.
+
+A point is plotted on the $x$-axis of the $xy$-plane at (25, 0). The point is then moved 5 units to the right a certain number of times until it is at (40, 0). How many times is the point moved to the right?
+A. 3
+B. 8
+C. 15
+D. 40
+Answer: A
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice A is correct. The point moves $40 − 25 = 15$ units, which is $\frac{15}{5} = 3$ moves.
+
+
+71.
+
+$$\frac{2}{5}x + \frac{2}{7}y = 5$$
+
+Which table gives three values of $x$ and their corresponding values of $y$ for the given equation?
+A. | $x$ | $y$ |
+| --- | --- |
+| 1 | $\frac{161}{10}$ |
+| 2 | $\frac{147}{10}$ |
+| 4 | $\frac{119}{10}$ |
+B. | $x$ | $y$ |
+| --- | --- |
+| 1 | $\frac{98}{5}$ |
+| 2 | $\frac{91}{5}$ |
+| 4 | $\frac{77}{5}$ |
+C. | $x$ | $y$ |
+| --- | --- |
+| 1 | $\frac{48}{5}$ |
+| 2 | $\frac{46}{5}$ |
+| 4 | $\frac{42}{5}$ |
+D. | $x$ | $y$ |
+| --- | --- |
+| 1 | $\frac{151}{35}$ |
+| 2 | $\frac{137}{35}$ |
+| 4 | $\frac{109}{35}$ |
+Answer: A
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Hard
+Explanation: Choice A is correct. Solve for $y$: $\frac{2}{7}y = 5 − \frac{2}{5}x$, so $y = \frac{35}{2} − \frac{7}{5}x$. When $x = 1$, $y = 17.5 − 1.4 = 16.1 = \frac{161}{10}$; when $x = 2$, $y = \frac{147}{10}$; when $x = 4$, $y = \frac{119}{10}$. This is table A.
+
+
+72.
+
+$$3(kx + 11) = \frac{39}{14}x + 57$$
+
+In the given equation, $k$ is a constant. The equation has no solution. What is the value of $k$?
+Answer: 13/14 | .9285 | .9286 | 0.928 | 0.929
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Hard
+Explanation: The correct answer is 13/14. Distribute: $3kx + 33 = \frac{39}{14}x + 57$. A linear equation has no solution when the $x$-coefficients are equal and the constants differ. Since $33 \ne 57$, set $3k = \frac{39}{14}$, so $k = \frac{13}{14}$.
+
+
+73.
+
+An agricultural scientist needs to collect at least 200 soil samples in a certain area for a study on soil quality. If the scientist has already collected 157 soil samples, what is the minimum number of additional soil samples the scientist needs to collect for the study?
+A. 23
+B. 43
+C. 137
+D. 357
+Answer: B
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice B is correct. $200 − 157 = 43$ more samples.
+
+
+74.
+
+What value of $p$ is the solution to the equation $2p + 32 = 64$?
+A. 16
+B. 30
+C. 48
+D. 64
+Answer: A
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice A is correct. $2p = 64 − 32 = 32$, so $p = 16$.
+
+
+75.
+
+A gym charges its members a onetime $\$35$ enrollment fee and a membership fee of $\$17$ per month. If there are no charges other than the enrollment fee and the membership fee, after how many months will a member have been charged a total of $\$239$ at the gym?
+Answer: 12
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: The correct answer is 12. $35 + 17m = 239$, so $17m = 204$ and $m = 12$ months.
+
+
+76.
+
+$$−72x = −72x$$
+
+How many solutions does the given equation have?
+A. Exactly one
+B. Exactly two
+C. Infinitely many
+D. Zero
+Answer: C
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice C is correct. Both sides are identical, so every value of $x$ is a solution: infinitely many.
+
+
+77.
+
+The function $f$ is defined by $f(x) = \frac{9}{7}x + \frac{8}{7}$. For what value of $x$ does $f(x) = 5$?
+Answer: 3
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Medium
+Explanation: The correct answer is 3. $\frac{9}{7}x + \frac{8}{7} = 5$. Multiply by 7: $9x + 8 = 35$, so $x = 3$.
+
+
+78.
+
+$$7(2x − 3) = 63$$
+
+Which equation has the same solution as the given equation?
+A. $2x − 3 = 9$
+B. $2x − 3 = 56$
+C. $2x − 21 = 63$
+D. $2x − 21 = 70$
+Answer: A
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice A is correct. Divide both sides by 7: $2x − 3 = 9$.
+
+
+79.
+
+A technician joins a rod of length $a$ meters to a rod of length $b$ meters, overlapping their ends by 0.4 meter. The joined rod is 6.2 meters long. Which equation represents this measurement?
+A. $a − b − 0.4 = 6.2$
+B. $a + b + 0.4 = 6.2$
+C. $0.4(a + b) = 6.2$
+D. $a + b − 0.4 = 6.2$
+Answer: D
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Medium
+Explanation: Choice D is correct. The overlap is counted in both rods, so the joined length is $a + b − 0.4 = 6.2$.
+
+
+80.
+
+For a real number $b$, $\frac{3b − 2}{5} + \frac{3b − 2}{2} = 21$. What is the value of $3b − 2$?
+Answer: 30
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Medium
+Explanation: The correct answer is 30. Let $u = 3b − 2$: $\frac{u}{5} + \frac{u}{2} = \frac{7u}{10} = 21$, so $u = 30$.
+
+
+81.
+
+If $5 + \frac{2(11 − x)}{9} = 3(11 − x) + 5$, what is the value of $11 + x$?
+Answer: 22
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Medium
+Explanation: The correct answer is 22. Let $u = 11 − x$: $5 + \frac{2u}{9} = 3u + 5$, so $\frac{2u}{9} = 3u$, which gives $u = 0$. So $x = 11$ and $11 + x = 22$.
+
+
+82.
+
+Each 3.0-ounce serving of cheddar cheese and each 1.2-ounce serving of tuna provides about 1 microgram of vitamin B12. If a total of 3.5 micrograms of vitamin B12 are consumed from eating $x$ ounces of cheese and $y$ ounces of tuna, which equation best represents this situation?
+A. $0.83x + 0.33y = 3.5$
+B. $3.0x + 1.2y = 3.5$
+C. $1.2x + 3.0y = 3.5$
+D. $0.33x + 0.83y = 3.5$
+Answer: D
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Hard
+Explanation: Choice D is correct. Cheese gives 1 microgram per 3.0 ounces, or $\frac{1}{3.0} \approx 0.33$ microgram per ounce; tuna gives $\frac{1}{1.2} \approx 0.83$ microgram per ounce. So $0.33x + 0.83y = 3.5$.
+
+
+83.
+
+Carlos bought 3 shirts that were each the same price. He used a coupon for $\$12$ off the entire purchase. The cost for the entire purchase after using the coupon was $\$48$. What was the original price for 1 shirt?
+A. $\$12$
+B. $\$16$
+C. $\$20$
+D. $\$28$
+Answer: C
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Easy
+Explanation: Choice C is correct. $3p − 12 = 48$, so $3p = 60$ and $p = 20$.
+
+
+84.
+
+$$\frac{24x + 14}{7} = \frac{k}{14}x + n$$
+
+In the given equation, $k$ and $n$ are constants. The equation has infinitely many solutions. What is the value of $kn$?
+A. 48
+B. 96
+C. 336
+D. 672
+Answer: B
+Domain: Algebra
+Skill: Linear Equations
+Difficulty: Hard
+Explanation: Choice B is correct. $\frac{24x + 14}{7} = \frac{24}{7}x + 2$. Infinitely many solutions means $\frac{k}{14} = \frac{24}{7}$ and $n = 2$, so $k = 48$ and $kn = 96$.
 `});

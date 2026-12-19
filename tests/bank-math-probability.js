@@ -5,7 +5,7 @@ title: Probability — Real Tests
 section: topic
 subject: math
 category: Probability
-description: Question bank — Real Tests: 28 Probability questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 33 Probability questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -502,4 +502,73 @@ Explanation: The correct answer is .6514. Students in grade 10 or 11: $352 + 325
 Of these, the number on campus is $285 + 156 = 441$. The probability is $\frac{441}{677} \approx 0.65140$. The fraction is too long for the answer box, so enter .6514.
 
 
+29.
+
+A bag contains 4 red and 6 blue tiles. One tile is drawn at random. What is $P(\text{red})$?
+A. $\frac{1}{5}$
+B. $\frac{2}{5}$
+C. $\frac{3}{5}$
+D. $\frac{2}{3}$
+Answer: B
+Domain: Problem-Solving and Data Analysis
+Skill: Probability
+Difficulty: Easy
+Explanation: Choice B is correct. There are $4 + 6 = 10$ tiles and 4 are red, so $P(\text{red}) = \frac{4}{10} = \frac{2}{5}$.
+
+
+30.
+
+| Texture | Granitic | Andesitic | Basaltic |
+| --- | --- | --- | --- |
+| Coarse-grained | 38 | 22 | 42 |
+| Fine-grained | 14 | 16 | 31 |
+
+The table shows the distribution of the 163 igneous rocks in a certain earth science laboratory by mineral composition and texture. What fraction of the laboratory’s granitic rocks are coarse-grained?
+A. $\frac{38}{52}$
+B. $\frac{38}{102}$
+C. $\frac{38}{163}$
+D. $\frac{102}{163}$
+Answer: A
+Domain: Problem-Solving and Data Analysis
+Skill: Probability
+Difficulty: Easy
+Explanation: Choice A is correct. There are $38 + 14 = 52$ granitic rocks, and 38 are coarse-grained, so the fraction is $\frac{38}{52}$.
+
+
+31.
+
+A grove has 6 rows of birch trees and 5 rows of maple trees. Each row of birch trees has 8 trees 20 feet or taller and 6 trees shorter than 20 feet. Each row of maple trees has 9 trees 20 feet or taller and 7 trees shorter than 20 feet. A tree from one of these rows will be selected at random. What is the probability of selecting a maple tree, given that the tree is 20 feet or taller?
+A. $\frac{9}{164}$
+B. $\frac{3}{10}$
+C. $\frac{15}{31}$
+D. $\frac{9}{17}$
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Probability
+Difficulty: Hard
+Explanation: Choice C is correct. Trees 20 feet or taller: birch $6 \times 8 = 48$ and maple $5 \times 9 = 45$, total 93. $P(\text{maple} \mid \text{tall}) = \frac{45}{93} = \frac{15}{31}$.
+
+
+32.
+
+There are 20 marbles in a bag: 6 pink marbles, 5 yellow marbles, and 9 teal marbles. If one of these marbles is selected at random, what is the probability of selecting a pink marble? (Express your answer as a decimal or fraction.)
+Answer: 3/10 | .3
+Domain: Problem-Solving and Data Analysis
+Skill: Probability
+Difficulty: Easy
+Explanation: The correct answer is 3/10. $P(\text{pink}) = \frac{6}{20} = \frac{3}{10}$.
+
+
+33.
+
+A sleep study consisted of 67 participants, of which 59 participants each had an average of more than 120 minutes of rapid eye movement (REM) sleep per night. If a participant from this sleep study is selected at random, what is the probability of selecting a participant that had an average of more than 120 minutes of REM sleep per night?
+A. $\frac{59}{100}$
+B. $\frac{67}{100}$
+C. $\frac{59}{67}$
+D. $\frac{67}{59}$
+Answer: C
+Domain: Problem-Solving and Data Analysis
+Skill: Probability
+Difficulty: Easy
+Explanation: Choice C is correct. $\frac{59}{67}$ of the participants had more than 120 minutes of REM sleep.
 `});

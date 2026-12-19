@@ -5,7 +5,7 @@ title: Expressions — Real Tests
 section: topic
 subject: math
 category: Expressions
-description: Question bank — Real Tests: 60 Expressions questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 74 Expressions questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -879,4 +879,200 @@ Difficulty: Easy
 Explanation: Choice D is correct. Expand: $a = x^2 + 66x$, $b = x^2 + 33x$, $c = x^2 - 33x$. Then $a - b + c = x^2 + 66x - x^2 - 33x + x^2 - 33x = x^2$.
 
 
+61.
+
+Which expression is equivalent to $10x^{2} + 4 + 3x^{2}$?
+A. $13x^{4} + 4$
+B. $13x^{2} + 4$
+C. $17x^{4}$
+D. $17x^{2}$
+Answer: B
+Domain: Algebra
+Skill: Expressions
+Difficulty: Easy
+Explanation: Choice B is correct. Combine like terms: $10x^2 + 3x^2 + 4 = 13x^2 + 4$.
+
+
+62.
+
+$$(9y + 8) − (2y + 6)$$
+
+The given expression is equivalent to $by + c$, where $b$ and $c$ are constants. What is the value of $b$?
+Answer: 7
+Domain: Algebra
+Skill: Expressions
+Difficulty: Easy
+Explanation: The correct answer is 7. $(9y + 8) − (2y + 6) = 7y + 2$, so $b = 7$.
+
+
+63.
+
+$$b − 95 = \frac{x}{y}$$
+
+The given equation relates the positive numbers $b$, $x$, and $y$. Which equation correctly expresses $x$ in terms of $b$ and $y$?
+A. $x = \frac{by − 95}{y}$
+B. $x = \frac{b − 95}{y}$
+C. $x = by − 95$
+D. $x = by − 95y$
+Answer: D
+Domain: Algebra
+Skill: Expressions
+Difficulty: Medium
+Explanation: Choice D is correct. Multiply both sides by $y$: $y(b − 95) = x$, so $x = by − 95y$.
+
+
+64.
+
+Which expression is equivalent to $9(x^{2} + 7)$?
+A. $9x^{2} + 2$
+B. $9x^{2} + 7$
+C. $9x^{2} + 16$
+D. $9x^{2} + 63$
+Answer: D
+Domain: Algebra
+Skill: Expressions
+Difficulty: Easy
+Explanation: Choice D is correct. Distribute: $9(x^2 + 7) = 9x^2 + 63$.
+
+
+65.
+
+Which expression is equivalent to $10x^{2} + 320$?
+A. $10(32x^{2})$
+B. $320(10x^{2})$
+C. $10(x^{2} + 32)$
+D. $320(10x^{2} + 1)$
+Answer: C
+Domain: Algebra
+Skill: Expressions
+Difficulty: Easy
+Explanation: Choice C is correct. Factor out 10: $10x^2 + 320 = 10(x^2 + 32)$.
+
+
+66.
+
+$$y = \frac{8z}{x + 9}$$
+
+The given equation relates the positive numbers $x$, $y$, and $z$. Which equation correctly expresses $z$ in terms of $x$ and $y$?
+A. $z = \frac{xy}{8}$
+B. $z = \frac{x + 9}{8y}$
+C. $z = \frac{8y}{x + 9}$
+D. $z = \frac{(x + 9)y}{8}$
+Answer: D
+Domain: Algebra
+Skill: Expressions
+Difficulty: Medium
+Explanation: Choice D is correct. Multiply both sides by $x + 9$: $y(x + 9) = 8z$. Divide by 8: $z = \frac{(x + 9)y}{8}$.
+
+
+67.
+
+$$\frac{1}{R} = \frac{1}{p} + \frac{1}{q} + \frac{1}{s} + \frac{1}{39}$$
+
+A parallel electric circuit contains four resistors with resistances of $p$ ohms, $q$ ohms, $s$ ohms, and 39 ohms. The given equation relates the resistance $R$, in ohms, of the circuit, to the resistances of the four individual resistors it contains. Which equation correctly expresses $R$ in terms of $p$, $q$, and $s$?
+A. $R = \frac{39pqs}{p + q + s + 39}$
+B. $R = \frac{39pqs}{39qs + 39ps + 39pq + pqs}$
+C. $R = \frac{39qs + 39ps + 39pq + pqs}{39pqs}$
+D. $R = p + q + s + 39$
+Answer: B
+Domain: Algebra
+Skill: Expressions
+Difficulty: Hard
+Explanation: Choice B is correct. Combine the right side over the common denominator $39pqs$: $\frac{1}{R} = \frac{39qs + 39ps + 39pq + pqs}{39pqs}$. Taking reciprocals, $R = \frac{39pqs}{39qs + 39ps + 39pq + pqs}$.
+
+
+68.
+
+$$j − 9k = 11$$
+
+The given equation relates the distinct positive numbers $j$ and $k$. Which equation correctly expresses $j$ in terms of $k$?
+A. $j = 11 − 9k$
+B. $j = 11 + 9k$
+C. $j = \frac{11}{9k}$
+D. $j = \frac{9k}{11}$
+Answer: B
+Domain: Algebra
+Skill: Expressions
+Difficulty: Easy
+Explanation: Choice B is correct. Add $9k$ to both sides: $j = 11 + 9k$.
+
+
+69.
+
+A truck entered a highway at mile marker 21 and drove at an approximately constant speed for several hours. The equation $y − 21 = px$ relates the truck’s approximate mile marker location $y$, approximate speed $p$, in miles per hour, and time $x$, in hours, on the highway. Which equation correctly expresses the truck’s approximate mile marker location in terms of its approximate speed and time on the highway?
+A. $y = \frac{px}{21}$
+B. $y = 21px$
+C. $y = px + 21$
+D. $y = 21x + p$
+Answer: C
+Domain: Algebra
+Skill: Expressions
+Difficulty: Easy
+Explanation: Choice C is correct. Add 21 to both sides: $y = px + 21$.
+
+
+70.
+
+The quantities $k$, $p$, and $w$ satisfy $k = \frac{3p^{2} − 2w}{7}$. Which equation expresses $w$ in terms of $k$ and $p$?
+A. $w = \frac{3p^{2} − 7k}{2}$
+B. $w = 3p^{2} − 14k$
+C. $w = \frac{7k − 3p^{2}}{2}$
+D. $w = \frac{3p^{2} − 2k}{7}$
+Answer: A
+Domain: Algebra
+Skill: Expressions
+Difficulty: Medium
+Explanation: Choice A is correct. Multiply by 7: $7k = 3p^2 − 2w$. Then $2w = 3p^2 − 7k$, so $w = \frac{3p^2 − 7k}{2}$.
+
+
+71.
+
+Which monomial is equivalent to $6a(−4a^{2})$ for all real values of $a$?
+A. $2a^{3}$
+B. $−24a^{2}$
+C. $−10a^{2}$
+D. $−24a^{3}$
+Answer: D
+Domain: Algebra
+Skill: Expressions
+Difficulty: Easy
+Explanation: Choice D is correct. $6a(−4a^2) = −24a^3$.
+
+
+72.
+
+Positive numbers $x$ and $y$ satisfy $x < y$. If $5xy + 4xt − 9yt = 0$, which expression must equal $t$?
+A. $\frac{5xy}{9y − 4x}$
+B. $\frac{5xy}{4x − 9y}$
+C. $\frac{9y − 4x}{5xy}$
+D. $\frac{5xy}{9y + 4x}$
+Answer: A
+Domain: Algebra
+Skill: Expressions
+Difficulty: Hard
+Explanation: Choice A is correct. Move the $t$ terms to one side: $5xy = 9yt − 4xt = t(9y − 4x)$. So $t = \frac{5xy}{9y − 4x}$ (and $9y − 4x > 0$ since $x < y$).
+
+
+73.
+
+Which expression is equivalent to $\frac{y + 6}{x − 4} + \frac{y(x − 4)}{x^{2}y − 4xy}$?
+A. $\frac{xy + y + 2}{x^{3}y − 8x^{2}y + 16xy}$
+B. $\frac{xy + 5y + 6}{x^{2}y − 4xy + x − 4}$
+C. $\frac{xy^{2} + 7xy − 4y}{x^{2}y − 4xy}$
+D. $\frac{xy^{2} + 7xy − 4y}{x^{3}y − 8x^{2}y + 16xy}$
+Answer: C
+Domain: Algebra
+Skill: Expressions
+Difficulty: Hard
+Explanation: Choice C is correct. The second fraction simplifies: $\frac{y(x − 4)}{xy(x − 4)} = \frac{1}{x}$. Then $\frac{y + 6}{x − 4} + \frac{1}{x} = \frac{x(y + 6) + (x − 4)}{x(x − 4)} = \frac{xy + 7x − 4}{x^2 − 4x}$. Multiplying the numerator and denominator by $y$ gives $\frac{xy^2 + 7xy − 4y}{x^2y − 4xy}$.
+
+
+74.
+
+The expression $\frac{35x + 106}{x(x + 53)}$ is equivalent to $\frac{p}{x} + \frac{w}{x + 53}$, where $p$ and $w$ are constants. What is the value of $w$?
+Answer: 33
+Domain: Algebra
+Skill: Expressions
+Difficulty: Hard
+Explanation: The correct answer is 33. $\frac{p}{x} + \frac{w}{x + 53} = \frac{p(x + 53) + wx}{x(x + 53)} = \frac{(p + w)x + 53p}{x(x + 53)}$. So $53p = 106$, $p = 2$, and $p + w = 35$, so $w = 33$.
 `});

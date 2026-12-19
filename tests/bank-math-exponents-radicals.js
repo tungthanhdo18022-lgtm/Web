@@ -5,7 +5,7 @@ title: Exponents & Radicals — Real Tests
 section: topic
 subject: math
 category: Exponents & Radicals
-description: Question bank — Real Tests: 54 Exponents & Radicals questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 61 Exponents & Radicals questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -867,4 +867,88 @@ Difficulty: Easy
 Explanation: Choice C is correct. Square both sides: $28 = \frac{1}{x}$, so $x = \frac{1}{28}$. Choice D squares 28 by mistake.
 
 
+55.
+
+If $x =\sqrt[2n]{6x^{n} + 27}$, where $n$ is a positive integer constant, what is the value of $x^{n}$?
+Answer: 9
+Domain: Advanced Math
+Skill: Exponents & Radicals
+Difficulty: Hard
+Explanation: The correct answer is 9. Raise both sides to the power $2n$: $x^{2n} = 6x^n + 27$. Let $u = x^n$: $u^2 − 6u − 27 = 0$, so $(u − 9)(u + 3) = 0$. Since $x = \sqrt[2n]{\ldots} \ge 0$, $u = x^n \ge 0$, so $x^n = 9$.
+
+
+56.
+
+$$\sqrt{(x + 7)^{2}} = x + 7$$
+
+What is the least value of $x$ that is a solution to the given equation?
+A. $−8$
+B. $−7$
+C. 0
+D. 7
+Answer: B
+Domain: Advanced Math
+Skill: Exponents & Radicals
+Difficulty: Hard
+Explanation: Choice B is correct. $\sqrt{(x + 7)^2} = |x + 7|$, and $|x + 7| = x + 7$ exactly when $x + 7 \ge 0$, that is, $x \ge −7$. The least value is $−7$.
+
+
+57.
+
+If the expression$\sqrt[4]{p^{t}} \cdot \sqrt{p^{7}}$ is equivalent to$\sqrt[4]{p^{9}}$ for all positive values of $p$, what is the value of $t$?
+Answer: -5
+Domain: Advanced Math
+Skill: Exponents & Radicals
+Difficulty: Hard
+Explanation: The correct answer is -5. $\sqrt[4]{p^t} \cdot \sqrt{p^7} = p^{t/4} \cdot p^{7/2} = p^{\frac{t + 14}{4}}$, and $\sqrt[4]{p^9} = p^{9/4}$. So $t + 14 = 9$ and $t = −5$.
+
+
+58.
+
+$$\sqrt{x^{2} + 83x − 78} = \sqrt{x + 5}$$
+
+What is the solution to the given equation?
+Answer: 1
+Domain: Advanced Math
+Skill: Exponents & Radicals
+Difficulty: Medium
+Explanation: The correct answer is 1. Square both sides: $x^2 + 83x − 78 = x + 5$, so $x^2 + 82x − 83 = 0$ and $(x + 83)(x − 1) = 0$. Check: $x = −83$ makes $x + 5$ negative, so it is extraneous. The solution is $x = 1$.
+
+
+59.
+
+What is the sum of all real solutions of $|2x − 5| = x + 1$?
+Answer: 22/3 | 7.333 | 7.334
+Domain: Advanced Math
+Skill: Exponents & Radicals
+Difficulty: Hard
+Explanation: The correct answer is 22/3. $2x − 5 = x + 1$ gives $x = 6$; $2x − 5 = −(x + 1)$ gives $x = \frac{4}{3}$. Both make $x + 1 \ge 0$, so both are solutions. Their sum is $6 + \frac{4}{3} = \frac{22}{3}$.
+
+
+60.
+
+If $|12 − 2x| = 48$, which of the following is a value of $6 − x$?
+A. 0
+B. 6
+C. 24
+D. 36
+Answer: C
+Domain: Advanced Math
+Skill: Exponents & Radicals
+Difficulty: Medium
+Explanation: Choice C is correct. $|12 − 2x| = |2(6 − x)| = 48$, so $|6 − x| = 24$, and $6 − x = 24$ or $−24$. Only 24 is a choice.
+
+
+61.
+
+Which expression is equivalent to $\frac{1}{9y^{8}}$, where $y > 1$?
+A. $9y^{−8}$
+B. $(9y)^{−8}$
+C. $\frac{9}{y^{−8}}$
+D. $\frac{y^{−8}}{9}$
+Answer: D
+Domain: Advanced Math
+Skill: Exponents & Radicals
+Difficulty: Medium
+Explanation: Choice D is correct. $\frac{1}{9y^8} = \frac{1}{9} \cdot \frac{1}{y^8} = \frac{1}{9} \cdot y^{−8} = \frac{y^{−8}}{9}$.
 `});

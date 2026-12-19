@@ -5,7 +5,7 @@ title: Lines & Angles — Real Tests
 section: topic
 subject: math
 category: Lines & Angles
-description: Question bank — Real Tests: 44 Lines & Angles questions from Drive Input/Math/Real tests.
+description: Question bank — Real Tests: 48 Lines & Angles questions from Drive Input/Math/Real tests.
 ---
 
 ## Math
@@ -751,4 +751,70 @@ Difficulty: Medium
 Explanation: The correct answer is 12.8. The angle $b$ (above $m$, right of $t$) corresponds to the angle above $n$, right of $t$, which forms a straight line with $a$. So $a + b = 180$: $(5x + 68) + (\frac{1}{2}x + 41.6) = 180$, so $5.5x + 109.6 = 180$, $5.5x = 70.4$ and $x = 12.8$.
 
 
+45.
+
+![Figure|240](tests/images/bank-math-lines-angles/dec26-m124-0.svg)
+
+Note: Figure not drawn to scale.
+
+In the figure, line $s$ is parallel to line $t$, and line $v$ intersects both lines. What is the value of $n$?
+A. 314
+B. 268
+C. 134
+D. 44
+Answer: C
+Domain: Geometry and Trigonometry
+Skill: Lines & Angles
+Difficulty: Easy
+Explanation: Choice C is correct. The angle marked $n^{\circ}$ and the $134^{\circ}$ angle are vertical angles formed by lines $v$ and $s$, so $n = 134$.
+
+
+46.
+
+![Figure|265](tests/images/bank-math-lines-angles/dec26-m137-0.svg)
+
+Note: Figure not drawn to scale.
+
+In the figure, lines $q$ and $s$ are parallel, and lines $r$ and $p$ intersect at a point. If $y = 54$ and $z = 37$, what is the value of $x$?
+A. 37
+B. 89
+C. 91
+D. 143
+Answer: B
+Domain: Geometry and Trigonometry
+Skill: Lines & Angles
+Difficulty: Medium
+Explanation: Choice B is correct. Using the parallel lines, the angles marked $y^{\circ}$ and $z^{\circ}$ combine with $x^{\circ}$ in a triangle formed by lines $r$, $p$, and $q$. So $x + 54 + 37 = 180$ and $x = 89$.
+
+
+47.
+
+![Figure|355](tests/images/bank-math-lines-angles/dec26-m212-0.svg)
+
+Note: Figure not drawn to scale.
+
+The two marked angles form a straight angle. What is the value of $u$?
+A. 22
+B. 18
+C. 23
+D. 44
+Answer: A
+Domain: Geometry and Trigonometry
+Skill: Lines & Angles
+Difficulty: Easy
+Explanation: Choice A is correct. Angles forming a straight angle sum to $180^{\circ}$: $(5u − 3) + (3u + 7) = 180$, so $8u + 4 = 180$ and $u = 22$.
+
+
+48.
+
+![Figure|326](tests/images/bank-math-lines-angles/dec26-m240-0.svg)
+
+Note: Figure not drawn to scale.
+
+The two horizontal lines are parallel. Using the marked angle of $118^{\circ}$, find $x$, the degree measure of the angle indicated at the upper intersection.
+Answer: 62
+Domain: Geometry and Trigonometry
+Skill: Lines & Angles
+Difficulty: Medium
+Explanation: The correct answer is 62. With the two horizontal lines parallel, the $118^{\circ}$ angle and the angle marked $x^{\circ}$ are same-side interior angles, so they are supplementary: $x = 180 − 118 = 62$.
 `});
