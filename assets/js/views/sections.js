@@ -255,9 +255,12 @@
     const normalize = value => String(value || '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z]/g, '');
     function matches(entry, index) {
       if (subject === 'math') {
+        /* Category / main domain first: titles such as "Data Analysis A"
+           do not start with their chapter name. */
         return entry.card.subject !== 'rw' &&
           (ADV_GROUPS[index + 1].test(entry.card.title) ||
-           normalize(entry.card.title).startsWith(normalize(titles.math[index])));
+           [entry.card.title, entry.card.category, entry.card.mainDomain].some(value =>
+             normalize(value).startsWith(normalize(titles.math[index]))));
       }
       return [entry.card.title, entry.card.mainDomain, entry.card.category].some(value =>
         normalize(value).startsWith(normalize(titles.rw[index]))
