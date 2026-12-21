@@ -308,9 +308,14 @@
       } catch (e) { return null; }
     }
 
+    /* tests/manifest.js is a JS literal ({ file: 'x.js', v: '3' }), not
+       JSON — accept unquoted keys and either quote style. An unreadable
+       manifest yields null (never an "empty" fingerprint), so a parse
+       miss can never look like a new deploy. */
     function dataFingerprintOfManifest(text) {
-      var out = [], re = /"file"\s*:\s*"([^"]+)"\s*,\s*"v"\s*:\s*"([^"]+)"/g, m;
+      var out = [], re = /\bfile["']?\s*:\s*["']([^"']+)["']\s*,\s*["']?v["']?\s*:\s*["']([^"']+)["']/g, m;
       while ((m = re.exec(text))) out.push(m[1] + '=' + m[2]);
+      if (!out.length) return null;
       out.sort();
       return hash(out.join(','));
     }
@@ -343,6 +348,13 @@
         /* The user may have entered an exam during the toast window —
            never cut into an exam; defer until they leave it. */
         if (isInExam()) { reloading = false; pending = true; return; }
+        /* Loop guard: never auto-reload more than once per 10 minutes in
+           this tab, whatever the beacons say. */
+        try {
+          var last = +sessionStorage.getItem('au_reload_at') || 0;
+          if (Date.now() - last < 10 * 60 * 1000) { reloading = false; return; }
+          sessionStorage.setItem('au_reload_at', String(Date.now()));
+        } catch (e) { /* storage blocked: reload anyway */ }
         location.reload();
       }, RELOAD_DELAY_MS);
     }
