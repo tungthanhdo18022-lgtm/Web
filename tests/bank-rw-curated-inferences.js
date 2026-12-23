@@ -2391,7 +2391,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Abstraction hides details so engineers can focus. “However” signals a downside: relying on it too much can mean engineers lose track of how the system really works and miss problems hidden in those details.
+
+Choices A and B describe benefits, which do not fit “however.” Choice D is too extreme (“solely”).
 
 135.
 
@@ -2406,7 +2408,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In foil only the torso counts, while in épée the whole body counts. Different target areas mean fencers must use different strategies for each weapon.
+
+Choices A, B, and D (popularity, injuries, protective gear) are not connected to the difference in target areas.
 
 136.
 
@@ -2421,7 +2425,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Auden’s poetry shifted from daring to more introspective, or inward-looking. A natural explanation is that changes in his life and experiences shaped his writing.
+
+Choices A, C, and D give negative reasons that the text does not support.
 
 137.
 
@@ -2436,7 +2442,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. ESE is “multidisciplinary,” and its professionals work with many fields and groups. This teamwork leads to a comprehensive, integrated approach to environmental problems.
+
+Choice A contradicts the teamwork. Choices B and D contradict ESE’s goal of sustainability.
 
 138.
 
@@ -2451,7 +2459,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The treaty “imposed harsh penalties on Germany.” Harsh penalties would likely cause economic hardship and resentment in Germany.
+
+Choice A is the opposite of what penalties aim to do. Choice B ignores the harshness. Choice D is not supported.
 
 139.
 
@@ -2466,7 +2476,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Although Henry is remembered mainly for his marriages, “his reign had a lasting impact” on religion and politics. So historians argue his influence goes beyond his personal life.
+
+Choice A focuses only on his marriages. Choices B and C contradict the “lasting impact.”
 
 140.
 
@@ -2481,7 +2493,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Researchers are working on the problems of intermittency and storage. Solving these would make the energy system more reliable, sustainable, and efficient.
+
+Choices A, B, and C are extreme goals that the text does not mention.
 
 141.
 
@@ -2496,7 +2510,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Critics say a lack of competition leads to inefficient production. Over time, this could cause stagnation and little innovation.
+
+Choices A and D are benefits, which do not fit the criticism. Choice C is about income inequality, which is not discussed.
 
 142.
 
@@ -2511,7 +2527,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Confucius’s ideas about morality, social relationships, and government shaped Chinese society. A lasting impact on East Asian culture and governments fits this.
+
+Choices A, B, and D are about Western science, democracy, or global trade, which the text does not connect to Confucius.
 
 143.
 
@@ -2526,7 +2544,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Pauling promoted vitamin C “despite facing criticism from the scientific community.” This would likely lower his credibility among other scientists.
+
+Choice A is not supported. Choice C is unrelated. Choice D concerns the public, but the text focuses on criticism from scientists.
 
 144.
 
@@ -2542,7 +2562,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes a “self-reinforcing cycle”: melting exposes darker surfaces, which absorb more heat. To keep the cycle going, that heat must lead to more melting.
+
+Choices A and B are true but do not complete the cycle. Choice C contradicts the idea of a self-reinforcing cycle.
 
 145.
 
@@ -2558,7 +2580,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists ways farmers use acid whey: adding it to feed and converting it into fuel. Both are uses that solve the disposal problem.
+
+Choice A is about making yogurt at home, not using acid whey. Choice C is about sweet whey. Choice D only repeats the feed idea.
 
 146.
 
@@ -2574,7 +2598,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both explanations describe bacteria moving between soil and leaves, by rain or by wind. Either way, some bacteria in leaves and roots may come from the same source.
+
+Choices A and B are not discussed. Choice C fits only the wind explanation, not both.
 
 147.
 
@@ -2590,7 +2616,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Rail is competitive because it has short lead times. But as rail approaches its capacity, long lead times appear. Adding more trains would increase capacity and prevent those delays.
+
+Choice A is about long-haul routes. Choices C and D would make rail slower, which defeats the purpose.
 
 148.
 
@@ -2606,7 +2634,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Whitten called his 1970s method “one gesture,” which was a departure from the many gestures in his 1960s work. Historians call it “removing gesture.” Both views agree that the 1960s work has far more gestures.
+
+Choice A is about all tools, which neither side claims. Choices C and D are not supported.
 
 149.
 
@@ -2622,7 +2652,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The dating depends on the diagram showing the father as alive. This works only if the diagram shows the family as it was when the text was written.
+
+Choices A, B, and D do not affect the reasoning about the date.
 
 150.
 
@@ -2638,7 +2670,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The plan is to give the magazine away to boost circulation. If stores refuse to carry a free magazine, fewer people could get it, and circulation might fall instead.
+
+Choices A, B, and D do not show a problem with making it free.
 
 151.
 
@@ -2654,7 +2688,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If temple impacts are especially dangerous because the bone there is thin, then protecting that area would greatly reduce serious injuries.
+
+Choice A suggests many injured riders had no helmet, which weakens the claim. Choices B and C do not explain why protecting the temples matters so much.
 
 152.
 
@@ -2670,7 +2706,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A 1960s survey found no extra cancer, but if mesothelioma takes decades to develop, the cancers would not have appeared yet. So the survey does not weaken the claim.
+
+Choices A, B, and C do not explain why the survey found nothing.
 
 153.
 
@@ -2686,7 +2724,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Women’s low pay comes from being concentrated in low-paid “pink-collar” jobs, and they keep entering those fields. To close the pay gap, more women would need to enter other occupations.
+
+Choice A is weakened by the text, which says unions have not helped much. Choices B and C are not supported by the reasoning.
 
 154.
 
@@ -2702,7 +2742,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The resistance wears off as plants mature, so weed killer could harm them later. This is not a problem for plants that, near maturity, shade out weeds so no weed killer is needed.
+
+Choice A would need protection for a long time. Choices B and D do not address when protection ends.
 
 155.
 
@@ -2718,7 +2760,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the biggest flaw is focusing on “Who’s winning?” and “especially, the obsession with opinion polls.” Reducing poll coverage directly addresses this.
+
+Choices A and B do not target TV coverage. Choice D addresses voters, not television.
 
 156.
 
@@ -2734,7 +2778,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. These conservatives want limited government in business. The “paradox” is that in private morality they call for more government control.
+
+Choices A and B are not about government’s role. Choice D would not be a paradox.
 
 157.
 
@@ -2750,7 +2796,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Any position offends some group, and publishers need goodwill to sell books. So they will avoid strong positions, making textbooks increasingly neutral and bland.
+
+Choices A, C, and D are not the logical result for publishers described in the text.
 
 158.
 
@@ -2766,7 +2814,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Winter wheat yields will be lower. Planting spring wheat is more profitable only if higher prices for winter wheat will not make up for the smaller harvest.
+
+Choices B, C, and D do not explain why lower winter wheat yields make spring wheat more profitable.
 
 159.
 
@@ -2782,7 +2832,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The tax system is called progressive, but loopholes let high-income people pay a lower effective rate than lower-income people. So its progressive nature is “more illusory than real.”
+
+Choices A, B, and C go beyond what the reasoning supports.
 
 160.
 
@@ -2798,7 +2850,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If doctors once recommended swimming to children with asthma, then many swimmers may have had asthma before they swam competitively. So chlorine may not be the cause.
+
+Choices A, B, and C do not offer another explanation for the high rate among swimmers.
 
 161.
 
@@ -2814,7 +2868,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To avoid controls that go too far, one must show that each controlled substance actually causes harm.
+
+Choices A, C, and D do not address whether the controls are excessive.
 
 162.
 
@@ -2830,7 +2886,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Women want to see makeup on women who look like them. They are also tired of supermodels who promote unrealistic beauty standards.
+
+Choices A, B, and D give other complaints that do not match the idea of seeing realistic women.
 
 163.
 
@@ -2846,7 +2904,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. With insurance, depositors choose banks only by interest rates, so banks offer high rates. High rates strain banks’ finances. So deposit insurance will lead to many weaker banks.
+
+Choices A and C are not supported. Choice D contradicts the claim that depositors ignore financial strength.
 
 164.
 
@@ -2862,7 +2922,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Generic products sell for less but have no marketing costs. Profits can be similar if the generic market is large and the costs are low enough to make up for the lower prices.
+
+Choice B describes name brands, not generics. Choices C and D do not explain how lower prices are offset.
 
 165.
 
@@ -2878,7 +2940,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Extra daylight in the evening would bring more customers if many people avoid the stores after dark.
+
+Choices B, C, and D do not explain why later sunsets would increase sales.
 
 166.
 
@@ -2894,7 +2958,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Even if Woodco cuts its emissions, three new plywood plants would add new pollution. So respiratory ailments are unlikely to decline.
+
+Choices A, B, and C do not explain why the illness rate would stay high.
 
 167.
 
@@ -2910,7 +2976,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If more Utranians buy cars, the country will use more of its own oil. Even with new fields, exports might not rise.
+
+Choices A and C do not affect the amount available for export. Choice D would support higher exports.
 
 168.
 
@@ -2926,7 +2994,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Distance makes it hard to see fine details and closely spaced colors. So from far away, the stripes and spots blur together and blend into the background.
+
+Choice A contradicts the text. Choice B is not the point. Choice D is about groups of fish, which the text does not discuss.
 
 169.
 
@@ -2942,7 +3012,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Exploding satellites would create many small particles. These could form a “blanket of reflections” that would interfere with observations even more.
+
+Choices A, B, and C do not show why the proposal is a bad idea.
 
 170.
 
@@ -2958,7 +3030,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Even without the labeling law, farmers who do not use the hormone can label their milk as hormone-free. Customers who avoid the hormone would then choose that milk.
+
+Choices A and B do not explain lost customers. Choice D is weaker; publicity alone does not tell buyers which milk to avoid.
 
 171.
 
@@ -2974,7 +3048,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Einstein’s model ignores quantum effects, but quantum effects matter at singularities. So we cannot be sure the singularities are really the start and end of space-time.
+
+Choice A contradicts the point. Choice C goes too far. Choice D contradicts the text.
 
 172.
 
@@ -2990,7 +3066,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If astigmatism stretched people in El Greco’s eyes, it would also stretch his paintings in his eyes. So paintings with normal proportions would have looked right to him; elongated figures would have looked doubly stretched. The astigmatism theory therefore cannot explain his style.
+
+Choices A, B, and D do not address why the astigmatism explanation fails.
 
 173.
 
@@ -3006,7 +3084,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lunchtime shows draw people away from crowded restaurants, and evening shows keep people for supper. Both aim to use the restaurants at the best level throughout the day.
+
+Choices A, B, and C are not connected to both purposes.
 
 174.
 
@@ -3022,7 +3102,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Using a publisher gives away most profits, while self-publishing is riskier but usually more profitable in the long run. If developers can afford the higher up-front costs, they should consider self-publishing to maximize long-term profit.
+
+Choice A contradicts the point that publishers keep most profits. Choice B is not supported. Choice D is too strong (“always”); the text says “in most cases.”
 
 175.
 
@@ -3038,7 +3120,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Original managers chose to continue the project, so ending it would admit their earlier decision was wrong. New managers have no such decision to defend, so they find it easier to end the project.
+
+Choices A, B, and C do not explain why a new manager would be more willing to end the project.
 
 176.
 
@@ -3054,7 +3138,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says established companies defend what they have and underestimate others’ innovations. A slide rule maker that responded to calculators by making better slide rules is a clear example: it defended its old product and ignored the new technology.
+
+Choices A, B, and D do not show a company defending its position against an innovation.
 
 177.
 
@@ -3070,7 +3156,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The “logically prior” question comes before asking how easy a computer is to use. Buyers first need to know whether they have enough good uses for a computer to justify buying one.
+
+Choices A, B, and C are all questions about user-friendliness itself, so they are not prior to it.
 
 178.
 
@@ -3086,7 +3174,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Black-furred wolves are more common where distemper outbreaks happen, and they are more likely to be immune. Together, this suggests the gene for black fur may be linked to immunity.
+
+Choice A contradicts the findings. Choice C compares to other species, which were not studied. Choice D is about life span, which is not discussed.
 
 179.
 
@@ -3102,7 +3192,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Greater risk requires a higher reward. Unsecured loans are riskier for lenders than loans backed by collateral, so they carry higher interest rates. This illustrates the principle.
+
+Choice A is about investors not worrying. Choice C is about inflation. Choice D shows a single rate for all borrowers, which ignores risk.
 
 180.
 
@@ -3118,7 +3210,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because neither Rouch nor the camera is intrusive, people are not pushed into answering. Their reactions therefore seem natural, not coaxed.
+
+Choices A, B, and C do not follow from the filmmaker being non-intrusive.
 
 181.
 
@@ -3134,7 +3228,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says goldfish have spread “with problematic results.” If tired owners release them into lakes, they can disrupt the ecosystems there.
+
+Choices A, B, and C do not describe a problem.
 
 182.
 
@@ -3150,7 +3246,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text gives examples of companies that repurpose plastic bottles. Walmart “has also joined the movement,” so its jeans must also turn recycled plastic bottles into fibers.
+
+Choices A, B, and D do not involve recycling plastic bottles, so Walmart would not be joining the movement.
 
 183.
 
@@ -3166,7 +3264,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Buyers of premium products want something special and exclusive. Mass marketing and lower prices would destroy that feeling of exclusivity, which drives continued sales.
+
+Choices A, C, and D do not explain why mass marketing would hurt these products.
 
 184.
 
@@ -3182,7 +3282,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says that because the disease is so rare, few companies invest in research. This suggests there are too few patients to make developing a cure profitable.
+
+Choice A is a judgment the text does not make. Choice B is not discussed. Choice D is not supported; the patient’s case did not even involve ATP7A.
 
 185.
 
@@ -3198,7 +3300,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Reservoirs store extra water during floods. This keeps water off the streets and reduces flood damage in cities.
+
+Choice A is too extreme. Choice B is not discussed. Choice D is wrong because storing water does not affect climate change.
 
 186.
 
@@ -3214,7 +3318,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mining near the Grand Canyon is banned, but uranium, which is abundant there, is now listed as important. Conservationists fear these lands may soon be opened for uranium mining.
+
+Choice A is about distant ecosystems. Choice B assumes mining is already happening there. Choice C refers to current mining, which the ban prevents.
 
 187.
 
@@ -3230,7 +3336,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers note that stripes do not protect zebras from lions. So the stripes probably developed for some other reason.
+
+Choice A is too general. Choice B is not supported. Choice D is not discussed.
 
 188.
 
@@ -3246,7 +3354,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The species was named in 2020 based on its features and molecular analysis. This means biologists must have found living specimens.
+
+Choices C and D contradict the fact that the species was named and described. Choice A is not supported.
 
 189.
 
@@ -3262,7 +3372,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The piñata’s points stand for sins, and the stick stands for love, which can shatter it. So breaking the piñata symbolizes love defeating sin, a moral victory.
+
+Choice A is not supported. Choice C reverses the symbols; the piñata represents sins, not virtues. Choice D is about design, not meaning.
 
 190.
 
@@ -3278,7 +3390,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Stetson still makes hats like the ten-gallon design, and they remain popular. This shows that the hat is not just an old fashion curiosity.
+
+Choice B is false; the hat holds only a few quarts. Choices C and D are not supported.
 
 191.
 
@@ -3294,7 +3408,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Healthy cells shred DNA “to recycle it.” So during life, shredded DNA is reused as material for the cell’s living functions.
+
+Choice A is the opposite; shredding makes DNA harder to study. Choice B contradicts the text; shredding continues after death. Choice D is not mentioned.
 
 192.
 
@@ -3310,7 +3426,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The test checks whether a judge can tell an AI from a human in conversation. So it measures how well AI can imitate human intelligence.
+
+Choices A, C, and D (ethics, computing power, emotions) are not what the test measures.
 
 193.
 
@@ -3326,7 +3444,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Our vocabulary for smells is “fragmentary and highly inconsistent.” As a result, people struggle to describe smells in a way researchers can understand, which causes a problem for research.
+
+Choices A, C, and D do not follow from the lack of words for smells.
 
 194.
 
@@ -3342,7 +3462,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Water has been found, but Mars is usually too cold for liquid water to stay stable. This suggests that liquid water may exist only briefly or in special places.
+
+Choice B is too big a jump. Choice C is not supported. Choice D is too extreme.
 
 195.
 
@@ -3358,7 +3480,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Sitcoms use many of the same tropes as New Comedy, and literary scholars know New Comedy well. So scholars would likely notice the similarities.
+
+Choice A is a prediction that the text does not support. Choice C is unlikely, since audiences rarely see New Comedy plays. Choice D is not supported.
 
 196.
 
@@ -3374,7 +3498,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Low responders to exercise had high blood sugar. So researchers predicted that lowering blood sugar would improve their response to aerobic training.
+
+Choices A, B, and D are not connected to the study’s focus on response to training.
 
 197.
 
@@ -3390,7 +3516,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The blank names a “deleterious,” or harmful, effect of spraying water. Making vegetables spoil faster is a harmful effect.
+
+Choices A and D explain why stores spray produce, not the harm. Choice C is about boiling, which is unrelated.
 
 198.
 
@@ -3406,7 +3534,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Despite its proximity to the Sun” sets up a surprise. The surprise is that Mercury may be cold enough to have permanent ice near its poles.
+
+Choices A, B, and C are facts about Mercury that do not contrast with being close to the Sun.
 
 199.
 
@@ -3422,7 +3552,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Whatever happens at a singularity has no effect outside the event horizon. So astronomers can ignore it and confidently use the standard laws of physics.
+
+Choices B, C, and D are about studying black holes, which contradicts the idea of safely ignoring them.
 
 200.
 
@@ -3440,7 +3572,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator says the Commodore “thinks he breathes it first; but not so,” and that common people lead their leaders while “the leaders little suspect it.” So leaders are mistaken about how much power they really have.
+
+Choices A and B are not suggested. Choice C is not discussed.
 
 201.
 
@@ -3456,7 +3590,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In marsh interiors, crab burrowing helps plants return. At marsh edges, it speeds erosion and marsh loss. So crabs can increase or decrease marsh plants depending on where they are.
+
+Choices A and D focus on panne size, which the text does not discuss. Choice C is about where crabs concentrate, which is not mentioned.
 
 202.
 
@@ -3472,7 +3608,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The exhibition let visitors take free items home, and Gonzalez-Torres’s work was made of candies. So visitors were expected to take some candies.
+
+Choices A, B, and D ignore the main idea that visitors take the artwork home.
 
 203.
 
@@ -3488,7 +3626,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Coca-Cola’s translation mistake happened because it did not understand the local language and culture. This shows the importance of researching a market before advertising there.
+
+Choices A and D are too extreme. Choice C is not supported.
 
 204.
 
@@ -3504,7 +3644,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Businesses see interruptions as bad, but the study found they can increase belonging and job satisfaction. So the benefits may balance out the negative effects.
+
+Choice B goes too far. Choice C is not supported. Choice D contradicts the findings.
 
 205.
 
@@ -3520,7 +3662,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Donors who first thought about a person or event that helped them gave 92% more. The researchers say this changed the donors’ emotional state. So charities should have donors think about something positive before asking.
+
+Choice A is a different prompt (the impact of a donation), not the one tested. Choice B is not supported. Choice C is about wealth, which the study did not test.
 
 206.
 
@@ -3536,7 +3680,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Eco saw his library as “a collection of the knowledge he still wished to acquire.” This matches learning he wanted but had not yet accessed.
+
+Choice A suggests he might need it, not that he wanted it. Choice C focuses on display. Choice D contradicts his desire to learn.
 
 207.
 
@@ -3552,7 +3698,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Half of people said a different peanut butter preference would be a “deal-breaker.” This suggests many people hold strong opinions about it.
+
+Choice B is not supported. Choice C is not discussed. Choice D is too extreme; it treats an opinion as fact.
 
 208.
 
@@ -3568,7 +3716,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. One theory says an all-encompassing magma ocean formed a basalt crust. But the oldest region has feldspar, which comes from lava higher in silica than basalt. This suggests the magma ocean did not cover everything.
+
+Choice A says parts had no crust, which is not supported. Choice C is too narrow. Choice D is about timing, which is not discussed.
 
 209.
 
@@ -3584,7 +3734,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Before this find, there were no known nesting sites in northern South America. So this site is farther north than any other known nesting site there.
+
+Choices A, B, and C are not supported by the text.
 
 210.
 
@@ -3600,7 +3752,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Grimes wanted to honor past Black poets. Reviewers called the book a beautiful and powerful tribute, which shows she succeeded using the golden shovel method.
+
+Choice A contradicts the praise. Choices C and D are not supported.
 
 211.
 
@@ -3616,7 +3770,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Lucas worries about funding bias. Without reviews to check for it, research could be biased, leading to wrong conclusions and bad advice.
+
+Choices B, C, and D are not the main risk the text describes.
 
 212.
 
@@ -3632,7 +3788,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Disco is ridiculed as superficial, yet its love songs deal with subjects “hardly unique to disco,” and it also addresses deeper concerns. So it has been unfairly dismissed for themes found in other genres too.
+
+Choice A is wrong because scholars have studied it. Choice B is not supported. Choice D is not stated.
 
 213.
 
@@ -3648,7 +3806,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In swarms, many locusts crowd together. Brushing their hind legs, which imitates being touched by other locusts, triggered the change. So increased contact with other locusts causes swarming.
+
+Choice B describes the conditions, not the direct cause. Choices C and D are not supported.
 
 214.
 
@@ -3664,7 +3824,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. River and cave fish are still one species, but their sounds and meanings are drifting apart. The researchers say these differences could grow until the fish stop interbreeding. This suggests the species may be splitting into separate populations.
+
+Choice A compares how much each group relies on sound, which the text does not discuss. Choice C contradicts the text, which says all members “can emit the same sounds.” Choice D contradicts the text, which says there is “little genetic difference.”
 
 215.
 
@@ -3680,7 +3842,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Roundabouts have far fewer collision points than traffic lights (8 versus 32). Unlike traffic circles, they also have angled entries that reduce head-on crashes and do not allow high speeds. So roundabouts are safer than both.
+
+Choice A wrongly names traffic circles as safest. Choice B wrongly ranks traffic lights above traffic circles. Choice D contradicts the evidence about collision points.
 
 216.
 
@@ -3696,7 +3860,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The appendix produces gut bacteria that help the intestinal immune system. So scientists now think it may help fight infections in that part of the body.
+
+Choice A contradicts the finding. Choices B and C are not discussed.
 
 217.
 
@@ -3712,7 +3878,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A crust formed only from a cooling basalt magma ocean would not have much silica. Finding high silica means other geological events must also have shaped the crust.
+
+Choice A compares data sources, which is not the point. Choice B compares Mars with other planets. Choice C is about Earth, which is not discussed.
 
 218.
 
@@ -3728,7 +3896,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Physicists knew uroscopy was unreliable but used it anyway, because patients demanded it and would otherwise go to fake doctors. This shows that even trained doctors could not convince people that uroscopy was inaccurate.
+
+Choice A contradicts the text. Choice C is too extreme. Choice D is too broad.
 
 219.
 
@@ -3744,7 +3914,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Nestlings preferred their own local dialect, and song preference affects mate choice. So when they grow up, they will likely choose mates from local populations.
+
+Choice A brings in other species, which were not tested. Choice C is about food, which is not discussed. Choice D contradicts the link between song preference and mate selection.
 
 220.
 
@@ -3760,7 +3932,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Switching to rods for low light takes up to 20 minutes, unless an eye has been receiving less light. A covered eye stays ready for darkness, while the open eye handles bright light. By switching the patch, sailors could adjust quickly between well-lit and dark areas.
+
+Choices A and D mix up the roles of cones and rods. Choice B describes using two eyes at once, not quick adjustment.
 
 221.
 
@@ -3776,7 +3950,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The riddles have hidden logic beneath humor and satire, and they make sense once readers figure them out. This suggests Victorian readers enjoyed riddles with hidden meanings.
+
+Choice A contradicts the point that the riddles have logic. Choice B is not supported. Choice D contradicts the idea that the riddles were carefully built.
 
 222.
 
@@ -3792,7 +3968,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. New Mexico’s isolation kept its Spanish from changing the way other dialects did. So its uniqueness shows how much geographical isolation can affect a language’s development.
+
+Choice A talks about a language protecting itself, which is not the point. Choice B is too broad. Choice D is about understanding between dialects, which is not discussed.
 
 223.
 
@@ -3808,7 +3986,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Some historians say food paintings show everyday Dutch eating. But lemons, which were expensive imports, appear three times as often as dairy, which was common. If paintings showed ordinary meals, dairy would appear more. So the paintings may not be realistic records of eating habits.
+
+Choice A is a fact the text supports, not something the finding doubts. Choice B compares Dutch painters to others, which is not discussed. Choice D is what the finding supports, not what it doubts.
 
 224.
 
@@ -3824,7 +4004,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The map’s ink contains titanium dioxide, which was first used in ink in the early 1900s. So the map could not have been made in the mid-1400s.
+
+Choice A goes too far; the test only shows the map is not old, not what Europeans knew. Choice C contradicts the findings. Choice D contradicts the clear conclusion.
 
 225.
 
@@ -3840,7 +4022,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Only about 6% of what the HST images is in the solar system. The researchers want a new telescope just for the solar system, which implies the HST will keep focusing mostly on objects outside it.
+
+Choice B is too extreme. Choices C and D are not supported.
 
 226.
 
@@ -3856,7 +4040,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The plant lives on dry ridges where few animals live on the surface. Underground traps likely let it catch more prey than surface traps would.
+
+Choice A is not supported. Choice C is about moisture, not prey. Choice D is not suggested.
 
 227.
 
@@ -3872,7 +4058,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Gage recovered physically and could walk, but his planning ability and personality changed sharply. This suggests the left side of the brain affects emotional control but not physical movement.
+
+Choice A is wrong because his work suffered. Choice B is wrong because he recovered physically. Choice D is wrong because his planning (decision-making) was affected.
 
 228.
 
@@ -3888,7 +4076,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Richard III was first portrayed by the winner, but later evidence changed how historians see him. So history can be rewritten to fit the evidence better.
+
+Choice B makes a judgment the text does not make. Choice C is not supported. Choice D is too general.
 
 229.
 
@@ -3904,7 +4094,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says deforestation releases carbon and also disrupts processes like transpiration, which cools the environment. So deforestation affects climate regulation beyond just carbon levels.
+
+Choices B, C, and D minimize the effects the text describes.
 
 230.
 
@@ -3920,7 +4112,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. California has higher income and far more electric vehicles, while Mississippi has lower income and far fewer. This suggests that higher income is linked to more electric vehicle ownership.
+
+Choices A and C contradict the income data. Choice D is not supported.
 
 231.
 
@@ -3936,7 +4130,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Education builds long-lasting skills and growth, while tax cuts are short-term and may not even lead to spending. So the researchers argue that investing in education produces more sustainable growth.
+
+Choice A treats the two as equal. Choice B contradicts the argument. Choice D introduces other sectors.
 
 232.
 
@@ -3952,7 +4148,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text warns that building and maintaining alternative energy can harm the environment. So these impacts should be considered when choosing how to develop such technologies.
+
+Choices A, C, and D are extreme conclusions that the text does not support.
 
 233.
 
@@ -3968,7 +4166,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Spending differs widely within each region, and a wealthy country like the United States spends less than small Costa Rica. So the differences cannot be explained by region or wealth alone.
+
+Choice A is about development, which is not discussed. Choice B is contradicted by the examples. Choice D is not supported.
 
 234.
 
@@ -3984,7 +4184,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Scots loved their Christmas traditions, but celebrating on religious days could bring penalties. A logical result is that they kept the festivities but moved them to a different date.
+
+Choice A contradicts their attachment to tradition. Choice B is not supported. Choice C is too broad.
 
 235.
 
@@ -4000,7 +4202,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Penn agrees anecdotal evidence cannot replace quantitative research, but says it can be a starting point for testing hypotheses. So it is useful in the early stages of research.
+
+Choices A and D are too extreme. Choice B contradicts Penn’s concession.
 
 236.
 
@@ -4016,7 +4220,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Whitehead says writers should both show and tell. So his own novels likely use a mix of both, in the way he thinks is right.
+
+Choices B, C, and D emphasize one technique over the other, which contradicts his view.
 
 237.
 
@@ -4032,7 +4238,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The ruins include many temples and a large religious sanctuary. This shows religion was an important part of life in Hattusa.
+
+Choice A is about rulers, which is not discussed. Choice C is not supported. Choice D is too extreme.
 
 238.
 
@@ -4048,6 +4256,8 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Most animals’ neurons slow down in the cold, but the snow fly’s neurons still control self-amputation. This suggests its brain adapted to cold differently than most animals’ brains did.
+
+Choices B and C are not supported. Choice D contradicts the text; the snow fly does not rely on antifreeze.
 
 `});

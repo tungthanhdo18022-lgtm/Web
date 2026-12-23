@@ -37,7 +37,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to compare heights. This choice gives both heights (213 and 216 feet) and notes that the Pyramid of the Sun is slightly taller.
+
+Choice A gives locations, not heights. Choice B mentions only one pyramid. Choice D gives only one height.
 
 2.
 
@@ -65,7 +67,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to show that the prairie shrank and why. This choice says most of the 150 million acres was turned into farmland as agriculture expanded.
+
+Choices A, C, and D focus on cemetery prairies and do not explain the cause of the reduction.
 
 3.
 
@@ -91,7 +95,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a similarity. This choice says both novels are epic, with their page counts.
+
+Choices A and B emphasize differences. Choice C focuses on the difference in settings.
 
 4.
 
@@ -115,7 +121,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to introduce Kodama and what her sculptures are made of. This choice names her sculptures and explains that they are made of ferrofluid, defining what ferrofluid is.
+
+Choice B focuses on her method, not the material. Choice C names ferrofluid but does not explain what it is. Choice D does not mention Kodama.
 
 5.
 
@@ -141,7 +149,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The audience already knows Banque Misr, so it does not need background on the bank. This choice simply introduces Khan’s sculpture by name and what it reproduces.
+
+Choices B and C repeat facts about the bank that the audience already knows. Choice A does not name the sculpture or the bank.
 
 6.
 
@@ -167,7 +177,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the results of their work together. This choice gives the discovery about CRISPR-Cas9 and the Nobel Prize.
+
+Choices A and D describe their fields, not results. Choice B gives a date of meeting but not their discovery.
 
 7.
 
@@ -193,7 +205,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a similarity among the research for an audience that already knows the salt. This choice points out what all the studies had in common: they focused on platinum ions to explain the color.
+
+Choice A repeats background the audience already knows. Choices B and D emphasize differences between the studies.
 
 8.
 
@@ -219,7 +233,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to compare the opening dates and lengths for an audience that already knows the system. This choice gives both lines’ dates and lengths, without extra background.
+
+Choice A gives information about only one line. Choice C adds background the audience already knows. Choice D does not compare the lines.
 
 9.
 
@@ -245,7 +261,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a difference between the concertos. This choice contrasts them: one is for viola (1774), the other for flute (1780).
+
+Choice A compares instruments, not concertos. Choice B emphasizes a similarity. Choice C lists them without contrasting them.
 
 10.
 
@@ -271,7 +289,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to show journalism’s role in the declaration of war. This choice says sensationalist journalism persuaded Americans to favor war, which was then declared.
+
+Choices B and C do not mention the war. Choice D does not mention journalism.
 
 11.
 
@@ -297,7 +317,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is the study’s significance. This choice says its surprising results overturned the old belief that insects migrate randomly.
+
+Choices A and B describe the study without its results. Choice C is too vague.
 
 12.
 
@@ -323,7 +345,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the study’s aim. This choice states what the researchers wanted to find out: whether bees order numbers left to right, as humans do.
+
+Choice A describes a method. Choice C states a general claim. Choice D gives the result, not the aim.
 
 13.
 
@@ -347,7 +371,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is the reason some reefs changed. This choice says net calcification decreased in some reefs because ocean pH dropped.
+
+Choice A gives a general rule, not tied to the reefs. Choice B gives the change but not the reason. Choice C lists facts without connecting them as cause and effect.
 
 14.
 
@@ -368,7 +394,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is the significance of Evans’s research. This choice says her discovery was vital to wider acceptance of pasteurization and fewer brucellosis cases.
+
+Choices A, B, and C describe her findings or recommendations but not their impact.
 
 15.
 
@@ -389,7 +417,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to contrast the superconductivity of mercury wire and cuprates. This choice compares their temperatures (4 versus 30 kelvin) and explains why cuprates are called high-temperature superconductors.
+
+Choice B does not give mercury wire’s temperature. Choice C makes a general statement. Choice D compares the dates of discovery, not superconductivity.
 
 16.
 
@@ -410,7 +440,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to explain the cause of a destructive event. This choice names the 1985 event, its cause (a piece of the polar vortex breaking off), and the damage it caused.
+
+Choice A is general and names no specific event. Choice B gives the damage but not the cause. Choice D is vague about both cause and damage.
 
 17.
 
@@ -432,7 +464,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to compare elevations. This choice gives both passes’ maximum elevations side by side.
+
+Choice A gives locations only. Choices B and D mention only one pass’s elevation.
 
 18.
 
@@ -453,7 +487,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a similarity between the two uses of color. This choice shows that in both cases animals use the same bright colors, such as red or yellow.
+
+Choices B, C, and D emphasize that the two goals are different or explain what determines the difference.
 
 19.
 
@@ -474,7 +510,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience does not know thalidomide, so it must be explained. This choice describes it as a morning sickness drug, gives the amendment’s requirement, and shows the amendment came from the drug’s harmful effects.
+
+Choice A does not mention thalidomide. Choice B does not explain what thalidomide is. Choice D does not explain the amendment’s significance.
 
 20.
 
@@ -495,7 +533,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to explain how the school prepared jurists. This choice describes its methods: years of Roman law study through lectures and case analyses.
+
+Choice B is about teachers. Choices C and D say the school trained jurists but not how.
 
 21.
 
@@ -515,7 +555,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to state why InSight went to Mars. This choice says it was sent to measure seismic activity.
+
+Choices A and C focus on when a marsquake was observed. Choice D gives Viking 2’s purpose, not InSight’s.
 
 22.
 
@@ -536,7 +578,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is the hall’s history for an audience that knows the club. This choice gives the key dates: built as a church in 1876, then bought and renamed by the club in 1923.
+
+Choice A explains the club, which the audience already knows. Choices B and C do not give the hall’s history in order.
 
 23.
 
@@ -557,7 +601,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The audience already knows Galicia, so the sentence should focus on Anderson’s photographs. This choice describes what they show without explaining Galicia.
+
+Choices A and D explain Galicia, which the audience already knows. Choice C focuses on Anderson’s interest, not her photographs.
 
 24.
 
@@ -578,7 +624,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to highlight a dispute. This choice presents both sides: sailors use te lapa to navigate, but Feinberg doubts it is useful for that.
+
+Choice A describes what is unknown, not a dispute. Choice B gives only one side. Choice D gives Feinberg’s view without the other side and explains te lapa, which the audience already knows.
 
 25.
 
@@ -599,7 +647,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a similarity. This choice says both operas are lengthy, with their running times.
+
+Choices A, C, and D emphasize differences in subject or composer.
 
 26.
 
@@ -620,7 +670,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to introduce Adams and his role in Smoke Signals to a new audience. This choice says who he is, what role he played, and what the film is about.
+
+Choice A does not explain the film. Choice B does not mention Adams. Choice C does not say who he is or what role he played.
 
 27.
 
@@ -641,7 +693,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is how high geosynchronous satellites are compared with low and medium orbits. This choice gives the altitude and says it is higher than both.
+
+Choice A compares only to low orbit and focuses on numbers. Choice B focuses on counts. Choice C compares orbital periods, not heights.
 
 28.
 
@@ -662,7 +716,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the sighting’s significance. This choice explains that after near extinction, the rare sighting suggests the population may be growing.
+
+Choices A, C, and D give facts but do not say why the sighting matters.
 
 29.
 
@@ -684,7 +740,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to emphasize the divers’ abilities. This choice gives two impressive skills: diving to 30 meters and holding their breath for over three minutes.
+
+Choice A describes who they are. Choice B lists dangers. Choice C focuses on their income.
 
 30.
 
@@ -704,7 +762,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience does not know Gansworth. This choice describes the book and introduces him as a Haudenosaunee author, explaining his background.
+
+Choices A and B do not explain who Gansworth is. Choice D does not describe the book.
 
 31.
 
@@ -725,7 +785,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is how Apu changed. This choice shows the change from a child in the first film to an adult with a family in the third.
+
+Choices B and C do not describe Apu’s change. Choice D does not connect the change to the films.
 
 32.
 
@@ -746,7 +808,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the role of infrastructure in reaching a goal. This choice names highways and visitor centers and links them to the increase in visitors.
+
+Choice B states the goal only. Choice C does not show the result. Choice D gives the result but not the infrastructure.
 
 33.
 
@@ -767,7 +831,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to present the study and its method. This choice gives the aim (mimicking firefly flashes) and the method (using an elliptic burster model).
+
+Choices A and D give results. Choice B does not mention the method.
 
 34.
 
@@ -788,7 +854,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to show the population increase and why it happened. This choice says the population multiplied after the mines were abandoned, because burros have no predators.
+
+Choice A describes their effects. Choice B shows the increase but not the reason. Choice C is background.
 
 35.
 
@@ -809,7 +877,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is an advantage of backstitch. This choice says that going back over previous stitches makes repairs stronger and more flexible than the weak running stitch.
+
+Choice A says they differ but not which is better. Choice B presents them as equal. Choice D does not mention backstitch.
 
 36.
 
@@ -831,7 +901,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the study’s aim. This choice states what the researchers wanted to do: assess biodiversity on Mt. Everest.
+
+Choice B describes the method. Choice C is background. Choice D gives a result.
 
 37.
 
@@ -852,7 +924,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a similarity between fictional works based on a real place. This choice uses “Both” to show that the movie and the novel used Byrd Station the same way.
+
+Choice B has no fictional works. Choice C mentions only one work. Choice D uses “however,” which wrongly suggests a contrast.
 
 38.
 
@@ -874,7 +948,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is an advantage of the game’s format. This choice says combining text and images made it successful, since other games had only text.
+
+Choices A and D describe the format without its advantage. Choice C describes gameplay.
 
 39.
 
@@ -896,7 +972,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience already knows what feed pushing is. This choice gives the benefit of robots, pushing feed all day so cows produce more milk, without repeating background.
+
+Choice D explains feed pushing, which the audience already knows. Choices A and B do not mention robots.
 
 40.
 
@@ -917,7 +995,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a difference between the books. This choice contrasts them: one is a 2007 novel and the other a 2020 non-fiction book.
+
+Choices A and C emphasize similarities. Choice D lists the books without a difference.
 
 41.
 
@@ -937,7 +1017,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the physical demands. This choice gives the extreme 52 miles a day on little food and sleep.
+
+Choice B understates the demand. Choice C is about time, not physical demands. Choice D is about spiritual effort, which is not in the notes in this way.
 
 42.
 
@@ -958,7 +1040,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a generalization about early sponsors. The notes show Catherine de Medici (Italian) and Louis XIV (French) supporting ballet, so French and Italian royals were major backers.
+
+Choice A is about one person and exaggerates. Choice B is about ballet moves. Choice D is about dancers, not sponsors.
 
 43.
 
@@ -979,7 +1063,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Frankfurt says free will means acting by second-order desires. If an animal probably has only first-order desires, it cannot have free will by his definition.
+
+Choice A would support animals having free will. Choice B reverses the types of desire. Choice D contradicts Frankfurt’s theory.
 
 44.
 
@@ -999,7 +1085,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Effective Altruism targets solvable problems where money can do the most good, like disease or health issues. Removing lead paint from schools in a poor city is a solvable, high-impact health cause.
+
+Choice A is not a solvable, measurable problem. Choice B does little good for people in need. Choice C is personal education, not a charitable cause.
 
 45.
 
@@ -1018,7 +1106,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The audience knows IQ, so the sentence should explain AQ by contrast. This choice says AQ focuses on grit in facing adversity rather than intelligence.
+
+Choices A, C, and D make claims about importance that the notes do not support.
 
 46.
 
@@ -1038,7 +1128,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Hunley was missing until 2000. This explains why there was little 20th-century information about it.
+
+Choice A contradicts the notes; it was in good condition. Choice B ignores that it was missing. Choice D does not explain the lack of information.
 
 47.
 
@@ -1058,7 +1150,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to compare antibiotics. The two studies tested the same gene deletion with different antibiotics, so comparing their results would show which antibiotic works better.
+
+Choice A compares a protein and a process, not antibiotics. Choice C compares bacteria. Choice D is about history.
 
 48.
 
@@ -1078,7 +1172,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Many people would assume flying squirrels fly. This choice corrects that: they glide.
+
+Choice A states a fact without correcting a misconception. Choice C adds hunting, which is not in the notes. Choice D contradicts the notes.
 
 49.
 
@@ -1100,7 +1196,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Female trees absorb pollen and can reduce allergy symptoms. So people with pollen allergies would benefit.
+
+Choice A is wrong because female trees produce nuts. Choice C is about leaves, which all trees have. Choice D is not supported.
 
 50.
 
@@ -1120,7 +1218,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a low-tech practice. Companion planting just means planting helpful crops close together, which is low-tech.
+
+Choices A and C involve factory manufacturing or gene editing, which are high-tech. Choice D is about biofuels, not sustainable farming.
 
 51.
 
@@ -1140,7 +1240,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is the time period. This choice states that he traveled during the 1300s.
+
+Choices A, B, and C do not mention the time period.
 
 52.
 
@@ -1161,7 +1263,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Fewer than 100 Rice’s whales are believed to be alive. So chances to see one are rare.
+
+Choice B is about the name. Choice C contradicts the notes; it is found in the Gulf of Mexico. Choice D is about a threat, not why it is hard to observe.
 
 53.
 
@@ -1181,7 +1285,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is specific steps to prevent hearing loss. This choice gives two: avoid putting objects in the ear (blockage) and cover ears at loud concerts (noise).
+
+Choices A and C describe causes, not steps. Choice D is too general.
 
 54.
 
@@ -1201,7 +1307,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The friend is worried, so the most reassuring fact is that there are many treatment options.
+
+Choices A, B, and C describe causes or symptoms, which might make the friend more worried.
 
 55.
 
@@ -1221,7 +1329,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The notes say sinuous springs are more common than coil springs. So typical furniture likely has sinuous springs.
+
+Choice A contradicts the notes. Choice B describes coil springs, which are less common. Choice D is not supported.
 
 56.
 
@@ -1241,7 +1351,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A constructive strategy should build on what has worked. NASA successfully changed an asteroid’s orbit, so researchers should build on that success.
+
+Choice A is extreme. Choice C is extreme and not supported. Choice D dismisses the concern.
 
 57.
 
@@ -1261,7 +1373,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal uses specialized terms. This choice uses “consanguineous” and “affinal” to show what digitized records can help determine.
+
+Choices A, B, and C do not use the specialized terms from the notes.
 
 58.
 
@@ -1281,7 +1395,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a reason offshore farms are better than land-based ones. Higher wind speeds offshore give a clear advantage.
+
+Choice A gives a reason that applies to both types. Choices C and D favor land-based farms.
 
 59.
 
@@ -1301,7 +1417,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A utilitarian approves if the benefits outweigh the costs; a deontologist disapproves of breaking rules like lying. A politician who lies but then does good fits both.
+
+Choices B, C, and D do not clearly show a rule being broken for a good result.
 
 60.
 
@@ -1321,7 +1439,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to highlight the opposing leaders. This choice names both: Meade for the Union and Lee for the Confederacy.
+
+Choice A names Lincoln, who did not command the battle. Choices B and C do not name both leaders.
 
 61.
 
@@ -1341,7 +1461,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Works become public domain about 70 years after the author dies, and private works usually need permission. A new book by a living private author is therefore not in the public domain.
+
+Choice A contradicts the note that government works are usually public domain. Choice C names a work that is in the public domain. Choice D wrongly says paying royalties puts a film in the public domain.
 
 62.
 
@@ -1362,7 +1484,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The audience does not know Frost, so the sentence should introduce him generally. This choice says he is a famous modern poet whose work questions assumptions, which encourages critical thinking.
+
+Choice A describes one poem without introducing Frost. Choice C is about many poets. Choice D does not mention Frost.
 
 63.
 
@@ -1384,7 +1508,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The misconception is that piranhas eat only animals. This choice corrects it: some piranhas eat only plants.
+
+Choice B is about nests. Choice C still describes eating animals. Choice D is confusing and not supported.
 
 64.
 
@@ -1406,7 +1532,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The notes say Porcelain Doll pumpkins taste good for pie and Casperita pumpkins are edible. So both can be eaten.
+
+Choice A is too general. Choice B claims they are delicacies, which the notes do not say. Choice D names only one variety and exaggerates.
 
 65.
 
@@ -1427,7 +1555,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience does not know Dayton, so it needs general information. This choice says where Dayton is and what it is known for: many inventions in various fields.
+
+Choices A and B focus on single inventions or people. Choice D makes an unsupported claim.
 
 66.
 
@@ -1447,7 +1577,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A “one-stop shop” for health should cover several benefits. This choice names its nutrition (carbohydrates and proteins) and its help to garden plants.
+
+Choice B mixes up the ideas. Choice C is not supported. Choice D gives only one reason.
 
 67.
 
@@ -1471,7 +1603,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Gold was discovered in 1896, and the boundary dispute was settled in 1903. The gold likely made the land valuable to both countries, which would cause a conflict over it.
+
+Choice A is not supported; the sale was in 1867, long before the dispute. Choice C mentions the Bering Strait and fur traders, which the notes do not connect to Canada. Choice D is about Native Alaskans, not the US–Canada conflict.
 
 68.
 
@@ -1496,7 +1630,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In 2020, many people worked from home during quarantine, and remote workers have less than half the work-related expenses. Lower expenses would let people save more, which explains the higher savings rate.
+
+Choice B would reduce savings, not increase them. Choice C is about the later drop, not the 2020 rise. Choice D is not supported.
 
 69.
 
@@ -1518,7 +1654,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the vaqueros’ significance to the cattle industry. This choice says they ran successful ranches for about three hundred years and that later settlers adopted their ways.
+
+Choice A focuses on the end of their era. Choice C makes an unsupported claim about a monopoly. Choice D focuses on English-speaking settlers.
 
 70.
 
@@ -1543,7 +1681,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a summary of bells’ significance. This choice covers the main ideas: bells are ancient, make music, mark important moments, and serve practical purposes.
+
+Choice A is too narrow. Choice B is not supported. Choice C describes how bells work, not why they matter.
 
 71.
 
@@ -1565,7 +1705,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the attempts to stop the sale. This choice gives two specific attempts: the protest song in The London Gazette and Queen Victoria’s effort.
+
+Choice B is vague. Choices C and D focus on Jumbo’s death.
 
 72.
 
@@ -1586,7 +1728,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to show that shared symbols have explainable causes. This choice lists the causes from the notes: migration, amalgamation, assimilation, and common human experiences.
+
+Choice A gives only one cause. Choice C mentions technology, which is not in the notes. Choice D is about borrowing beliefs.
 
 73.
 
@@ -1608,7 +1752,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To be an antique, an item must be over 100 years old and must not be repaired more than 50 percent or have its essential character changed. This choice includes both conditions.
+
+Choice A leaves out the repair rule. Choice C ignores age. Choice D says “original condition,” which is stricter than the 50 percent rule.
 
 74.
 
@@ -1631,7 +1777,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to show that algae is a sustainable human food. This choice says it is already used in food, is widely found, and is rich in protein.
+
+Choice A relies on what fish eat. Choice B confuses algae with mold. Choice C gives only one reason.
 
 75.
 
@@ -1655,7 +1803,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The notes say the novel is partly based on Alcott’s life and that her writing supported her family. This choice summarizes both connections.
+
+Choice B is about teaching. Choice C goes too far; the notes do not say marriage was the only difference. Choice D misuses “transcendental” and gets the marriage fact backward.
 
 76.
 
@@ -1677,7 +1827,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Before 1765, settlers focused on survival, and from 1765 to 1850 writers focused on politics. This choice explains that writing served practical needs rather than art, so a distinct literature did not form.
+
+Choices B and C focus on single figures or groups. Choice D is not supported.
 
 77.
 
@@ -1696,7 +1848,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The notes say acerola has extremely high vitamin C. This is the most likely reason it is a valuable cash crop.
+
+Choices B, C, and D are not supported by the notes.
 
 78.
 
@@ -1716,7 +1870,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The notes list three threats: pesticides, climate change, and habitat loss. This choice gives a response to each.
+
+Choice A is a weak measure. Choice B addresses effects, not causes. Choice C is too vague.
 
 79.
 
@@ -1739,7 +1895,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The notes say lift stops if the angle of attack is about 15 degrees, and faster air speed increases lift. A skilled pilot must manage both to stay in the air.
+
+Choice A contradicts this. Choice B is not supported. Choice D is not stated.
 
 80.
 
@@ -1765,7 +1923,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The notes show research saying to limit beef, to eliminate red meat, or that some beef is healthy, and the 2019 study found little harm. These conflicting results leave consumers without a clear answer.
+
+Choice A ignores the conflicting studies. Choices B and D are about grading and cooking, not health research.
 
 81.
 
@@ -1790,7 +1950,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The notes describe leaving everything behind, being betrayed by ship captains, and going to a country with an unfamiliar language and trade. This choice summarizes all of these hardships.
+
+Choice A exaggerates (torture and killing are not mentioned). Choice B is not supported. Choice D adds losses not in the notes.
 
 82.
 
@@ -1815,7 +1977,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A study found that wild blueberry powder improved brain function in older adults with cognitive issues. Doctors could therefore suggest adding wild blueberries to these patients’ diets.
+
+Choices B, C, and D are not connected to the findings.
 
 83.
 
@@ -1842,7 +2006,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. English has sounds that the Roman alphabet cannot represent, so one letter can stand for many sounds. This makes written English harder for learners.
+
+Choice B confuses letter history with difficulty. Choice C contradicts the point. Choice D is not supported.
 
 84.
 
@@ -1865,7 +2031,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The irony is that health-conscious people choose vegan butter, but it is high in saturated fat. So they may replace one unhealthy fat with another.
+
+Choices A and C are not ironic. Choice D is not about health.
 
 85.
 
@@ -1886,7 +2054,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is the cause of most allergies. This choice explains it: a substance combines with an antibody in a sensitive person, releasing histamine and causing swelling.
+
+Choice A confuses allergens with their effects. Choice B compares cats and people. Choice C confuses allergens with symptoms.
 
 86.
 
@@ -1909,7 +2079,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to show that GMO and non-GMO crops cannot coexist. This choice uses the 2013 finding that over a quarter of wild alfalfa has been cross-pollinated with GMO plants.
+
+Choice A is not in the notes. Choices B and C are speculative.
 
 87.
 
@@ -1934,7 +2106,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the seriousness of the spread. This choice combines two serious problems from the notes: damage to gardens and crops, and a risk of leprosy to people.
+
+Choice A exaggerates. Choice B is wrong; only humans and armadillos can carry leprosy. Choice D focuses on laws, which the notes do not mention.
 
 88.
 
@@ -1956,7 +2130,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A nonbiased view presents both sides. This choice says no verifiable evidence exists but also reports that natives say it is real.
+
+Choice A leans toward disbelief. Choices B and C lean toward belief (“many have seen it,” “mounting evidence”).
 
 89.
 
@@ -1976,7 +2152,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is how engineers could make hospitals quieter. This choice uses the notes about acoustical tiles absorbing vibrations and applies it to patient rooms.
+
+Choices A and D are about music venues. Choice B is not supported.
 
 90.
 
@@ -1997,7 +2175,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the diversity of acids. This choice shows contrasts: organic or inorganic, manufactured or natural, in food or explosives.
+
+Choice A is false. Choice C is about health. Choice D does not show diversity.
 
 91.
 
@@ -2021,7 +2201,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is aluminum’s unique features. This choice covers its shapeability, light weight, abundance, and health risks.
+
+Choice A is incomplete and leaves out the health risk. Choices C and D give opinions not in the notes.
 
 92.
 
@@ -2043,7 +2225,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is how common abbreviations are. This choice shows they appear from ancient monuments to modern text messages and in almost every field.
+
+Choice A is narrower. Choice C is about origins. Choice D adds verbal communication, which is not in the notes.
 
 93.
 
@@ -2065,7 +2249,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The counterargument should admit the differences but show what unified the culture. This choice lists shared features: metalwork, long-distance exchange, archery, and social stratification.
+
+Choice A wrongly says customs were the same everywhere. Choice B relies only on size and time. Choice C supports the critics.
 
 94.
 
@@ -2086,7 +2272,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the insight from the observations. This choice says astronomers found a possible reason why some black holes shine so brightly.
+
+Choices A, B, and D misstate the findings about particles and the speed of light.
 
 95.
 
@@ -2107,7 +2295,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. An invasive species is brought to a new place and spreads out of control. This choice shows the toads were brought from South America in 1935 and grew to over 200 million with no predators or control.
+
+Choice A confuses the reason they were brought. Choices C and D do not show clearly how they were introduced.
 
 96.
 
@@ -2128,7 +2318,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is how hippos are adapted to water. This choice lists several adaptations: eye membranes, closing nostrils, and webbed feet.
+
+Choice B focuses on one need. Choice C gives one adaptation. Choice D is less complete.
 
 97.
 
@@ -2149,7 +2341,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the female’s role in hyena society. This choice says clans are matriarchal and kept together by alliances with females.
+
+Choices B, C, and D focus on size or life span instead of the female’s role.
 
 98.
 
@@ -2170,7 +2364,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to explain the difference clearly. This choice contrasts a flare (a fast burst of radiation) with a prominence (a long-lasting plasma arc attached to the Sun).
+
+Choice A does not use “unlike” and gives less detail. Choice B gives only a visual detail. Choice D makes a claim about prominences not in the notes.
 
 99.
 
@@ -2191,7 +2387,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The audience has never heard the phrase, so it needs the meaning. This choice defines it as a distracting clue that does not relate to the solution and links it to the smelly herring.
+
+Choices A, B, and C give history but not the modern meaning clearly.
 
 100.
 
@@ -2212,7 +2410,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to show oarfish are not dangerous. This choice admits their large size but explains they have no teeth and filter feed.
+
+Choice A does not address danger. Choice B gives the depth wrong (meters, not feet) and gives no reason. Choice D is about legends.
 
 101.
 
@@ -2233,7 +2433,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience already knows what geodes are. This choice gives the specific facts about the Pulpi geode: its size, crystals, age, and where and when it was found.
+
+Choice A explains what a geode is. Choice B is unclear. Choice D wrongly says Gasquez found it.
 
 102.
 
@@ -2254,7 +2456,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to present the topic and its theory. This choice names Gardner, the idea of multiple intelligences, and the teaching recommendation.
+
+Choice A does not mention the theory. Choice C misstates who must engage the intelligences. Choice D gives the wrong year.
 
 103.
 
@@ -2275,7 +2479,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience already knows the corvid family. This choice skips the list of species and emphasizes intelligence: many neurons, tool-making, and mirror recognition.
+
+Choices A and D repeat basic family facts. Choice B gives only one example.
 
 104.
 
@@ -2296,7 +2502,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is how fast the ice is melting. This choice gives the rate (267 billion metric tons a year since 2000) and its effect.
+
+Choice A gives no rate. Choice B wrongly dates the rate from 1850. Choice D describes effects, not speed.
 
 105.
 
@@ -2318,7 +2526,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is how Egypt advocated for human rights. This choice gives women’s rights and workers’ ability to strike.
+
+Choices A and B do not relate to rights. Choice C is about peace treaties, which concern war, not citizens’ rights.
 
 106.
 
@@ -2339,7 +2549,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience knows the breed, so the sentence should focus on the difference. This choice contrasts the two types: American Dobermans are sleek family pets, while European ones are heavier, muscular working dogs.
+
+Choice A focuses on their shared origin. Choice B is vague. Choice D gives less complete contrast and repeats background about the names.
 
 107.
 
@@ -2362,7 +2574,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The paper already introduced da Vinci, so the sentence should add details about the painting. This choice gives its expression, material, dates, and subject.
+
+Choice B repeats general information. Choice C adds a guess not in the notes. Choice D shifts to his notebooks.
 
 108.
 
@@ -2383,7 +2597,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is Creaseman’s accomplishments. This choice says he did the first underwater excavation of a pyramid and used special techniques.
+
+Choices B and C mention the work but not what made it a first. Choice D is vague about what he achieved.
 
 109.
 
@@ -2404,7 +2620,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a generalization about the study’s conclusions. This choice states the main finding: minority groups were unequally affected by pandemic measures.
+
+Choice A is about safety, not the study’s conclusion. Choice C describes the method. Choice D lists struggles without saying who was affected more.
 
 110.
 
@@ -2425,7 +2643,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the difficulties climate change causes people. This choice shows the land being submerged and residents who cannot afford to move from flooded homes.
+
+Choices A and D focus on land and sea levels, not people’s struggles. Choice B misstates the cause of the sinking.
 
 111.
 
@@ -2447,7 +2667,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is why Yunus won the prize. This choice says he set up microloans and a bank that helped underprivileged people gain economic and social benefits, matching the award’s reason.
+
+Choice A focuses on the famine and his country. Choice C does not mention the benefits for the underprivileged. Choice D focuses on his career change.
 
 112.
 
@@ -2468,7 +2690,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience does not know the code, so the sentence should explain how names work. This choice explains the two-part name (genus and species), its Latin basis, and that it is used worldwide.
+
+Choice A gets the order wrong. Choice B wrongly says Linnaeus heads the code. Choice D is about cultivars and adds unsupported claims.
 
 113.
 
@@ -2488,7 +2712,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the painting’s present condition. This choice says where it is now and that some colors have darkened since 1886.
+
+Choices A, B, and D describe the style, not its present condition.
 
 114.
 
@@ -2511,7 +2737,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to show the tragedy. This choice gives the deadly result: at least 2,000 people killed.
+
+Choice A mentions destruction but not the death toll. Choices B and D focus on what people did not know.
 
 115.
 
@@ -2533,7 +2761,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a similarity. This choice says both are filter feeders that eat plankton and small foods.
+
+Choice B gives sizes but emphasizes their numbers more than a similarity. Choice C stresses differences. Choice D is false; blue whales live in all oceans.
 
 116.
 
@@ -2555,7 +2785,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The audience knows Nancy Drew, so it can be used as an example. This choice explains the process: many ghostwriters wrote under the same pen name, Carolyn Keene.
+
+Choices A and B do not describe the process. Choice C wrongly treats Carolyn Keene as a real author and gets the numbers wrong.
 
 117.
 
@@ -2576,7 +2808,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the damage. This choice says marine life can eat microplastics, causing delayed growth and abnormal behavior.
+
+Choice A gives the increase, not damage. Choice B describes their size. Choice D names chemicals but not their effects.
 
 118.
 
@@ -2597,7 +2831,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The question is why cheddar is often orange. This choice explains that natural cheddar is white, that it is colored with annatto, and that this copies the historical orange color from cows’ diet.
+
+Choice A does not explain today’s coloring. Choice B is wrong; age does not change the color. Choice C is incomplete.
 
 119.
 
@@ -2619,7 +2855,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to stress a concern about false information. This choice states that false content is extremely common and explains why that is worrying: the average person spends four hours a day on social media, so people are heavily exposed to it.
+
+Choice A claims false content increased after the election, which the notes do not say. Choice C states as fact that Marcos used false content to win, which the notes do not support. Choice D presents the election effect as more certain than the notes, which say only that it “may have swayed” some votes.
 
 120.
 
@@ -2639,7 +2877,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the Malahai’s significance. This choice explains where and when it was worn and its uses for protection from weather and as a protective helmet.
+
+Choice B focuses on the ban. Choice C is less complete; it leaves out time and place. Choice D is not supported.
 
 121.
 
@@ -2661,7 +2901,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is tapirs’ ecological value. This choice explains that they spread seeds and help reseed degraded forests.
+
+Choices B, C, and D focus on threats or descriptions rather than their value to the ecosystem.
 
 122.
 
@@ -2682,7 +2924,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the trial’s aim. This choice states what was investigated: the effects of the supplements on health.
+
+Choice A describes the method. Choice C gives a result. Choice D describes the study’s conclusion.
 
 123.
 
@@ -2704,7 +2948,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tonal music depends on key centers. This choice states the difference directly: 12-tone music does not.
+
+Choice A is about popularity. Choices B and C are general and do not describe Schoenberg’s music specifically.
 
 124.
 
@@ -2726,7 +2972,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the survey’s aim. This choice states what the group wanted to find out: where residents wanted the artifacts kept.
+
+Choice A describes who was surveyed. Choice B gives a result. Choice D gives background.
 
 125.
 
@@ -2747,7 +2995,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a difference between the two. This choice contrasts them directly: work songs were sung by groups, while field hollers were solo or call-and-response.
+
+Choices A and B describe only field hollers. Choice D describes only work songs.
 
 126.
 
@@ -2769,7 +3019,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the study’s aim. This choice says the study was designed to find which treatment led to the lowest pain rating.
+
+Choices B and D describe the method. Choice C is about what the school published, not the study’s purpose.
 
 127.
 
@@ -2790,7 +3042,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is elements of the style. This choice names one: combining elements from different time periods in a humorous way.
+
+Choice A gives an example but no elements. Choice B describes an earlier idea. Choice D gives a motive, not a feature.
 
 128.
 
@@ -2812,7 +3066,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to explain how weeds dominate and give an example. This choice explains the natural enemies idea and uses the Klamath weed as an example.
+
+Choice A has no example. Choice B defines weeds instead. Choice C gives an example without explaining how it dominated.
 
 129.
 
@@ -2834,7 +3090,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the problems in determining age. This choice names two difficulties: wear and tear on older bones and bones growing at different rates.
+
+Choice B gives a solution. Choices C and D describe methods, not problems.
 
 130.
 
@@ -2856,7 +3114,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is the design study’s aim. This choice states it: keeping the system working while reducing objections to its appearance.
+
+Choice A describes an obstacle. Choice B says who requested the study. Choice C describes the complaint.
 
 131.
 
@@ -2878,7 +3138,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is why these plants became carnivores. This choice gives the reason: they live in poor soil and need other sources of nutrients.
+
+Choices A, B, and D give facts about study, extinction, or trapping methods, not the reason.
 
 132.
 
@@ -2899,7 +3161,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The audience does not know the book or author. This choice names the author, the genre, and the book’s main concerns.
+
+Choices A, C, and D give details about its reception or genre without introducing the book clearly.
 
 133.
 
@@ -2920,7 +3184,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is what was new. This choice names two new things: recently invented diving helmets and the first use of the buddy system.
+
+Choice B lists recovered items. Choice C is general. Choice D gets the date wrong; 1782 was when the ship sank.
 
 134.
 
@@ -2940,7 +3206,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a similarity between the two fields. This choice states it: both study the use of nanoparticles.
+
+Choices B and C describe only nanoneuroscience. Choice D describes only nanotechnology.
 
 135.
 
@@ -2962,7 +3230,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The audience does not know Fisher, so a general introduction is best. This choice says who she was and what she was known for.
+
+Choices A, C, and D focus on single books or jobs without a general introduction.
 
 136.
 
@@ -2983,7 +3253,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a difference. This choice contrasts where they live: sponges in the ocean, hydras in fresh water.
+
+Choice A describes only hydras. Choices B and D describe similarities.
 
 137.
 
@@ -3005,7 +3277,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to introduce Zwillich and her prize-winning symphony to new readers. This choice says who she is (an American composer) and describes how she wrote the Pulitzer Prize-winning piece.
+
+Choice A is about her other symphonies. Choices B and C do not describe the prize-winning work.
 
 138.
 
@@ -3025,7 +3299,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the significance of his methods. This choice says his methods led to a deeper understanding of inequality and mobility.
+
+Choices A and B describe his influence and awards, not his methods. Choice D introduces him.
 
 139.
 
@@ -3046,7 +3322,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is how evidence was found. This choice explains that imprints of weaves on clay pots suggest baskets were used.
+
+Choice A gives a fact, not evidence. Choice B is confusing. Choice D explains why evidence is hard to find.
 
 140.
 
@@ -3068,7 +3346,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a similarity. This choice says both descend from archosaurs, the crown group of reptiles.
+
+Choices A and B describe only one animal. Choice D focuses on crocodile relatives and timing.
 
 141.
 
@@ -3090,7 +3370,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is what makes the park unique. This choice names two unusual features: no parking lot and no large rides.
+
+Choices A, C, and D give general facts, not unique features.
 
 142.
 
@@ -3112,7 +3394,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is how the device works. This choice explains it: pictures on a spinning cylinder are projected onto a screen with mirrors.
+
+Choices A, C, and D describe its history or presentation, not how it works.
 
 143.
 
@@ -3133,7 +3417,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is why understanding stimuli and responses matters. This choice says it is crucial for several fields of psychology.
+
+Choices A and B describe methods. Choice C is too general.
 
 144.
 
@@ -3155,7 +3441,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the reason for an alternate model. This choice explains that general relativity alone cannot predict what happened in the high-energy Planck epoch.
+
+Choices B and D define singularities. Choice C describes the alternate model but not why it is needed.
 
 145.
 
@@ -3177,7 +3465,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The audience does not know the Bauhaus. This choice introduces it: a German art school combining art and function that greatly influenced design.
+
+Choices A, C, and D focus on single details instead of a general introduction.
 
 146.
 
@@ -3198,7 +3488,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to compare their contributions. This choice names a specific contribution for each: da Vinci’s anatomical sketches that combined art and science, and Michelangelo’s Sistine Chapel work.
+
+Choice A oversimplifies da Vinci as only scientific. Choices C and D are less directly tied to specific contributions in the notes.
 
 147.
 
@@ -3219,7 +3511,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the painting’s significance. This choice says it was at the center of the legal battle and sold for $135 million.
+
+Choices A, C, and D focus on Altmann and the court case, not the painting.
 
 148.
 
@@ -3238,7 +3532,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Readers already know Priestley, so the sentence should focus on his accomplishments. This choice names his book and his recognition of oxygen without extra background.
+
+Choices A and B add background such as his birth year. Choice D wrongly says the book was written in 1733.
 
 149.
 
@@ -3257,7 +3553,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a summary of importance. This choice gives both key points: diverse wildlife and influence on the North Pacific climate.
+
+Choices A, B, and C leave out the climate impact.
 
 150.
 
@@ -3277,7 +3575,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is the diversity of life. This choice lists the many animals in the park.
+
+Choices A and B do not mention wildlife. Choice C mixes in hikers and scenery, which distracts from the focus on life.
 
 151.
 
@@ -3298,7 +3598,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is Roberts’s technique. This choice names it directly: she used high-speed cameras to capture cheetahs moving in the wild.
+
+Choices A and D mention observation but not the cameras. Choice C gives her finding, not her technique.
 
 152.
 
@@ -3318,7 +3620,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the material. This choice states that the Inuit used animal skins and fur for clothing and boots.
+
+Choices A, B, and D do not name the material.
 
 153.
 
@@ -3339,7 +3643,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is the study’s purpose. This choice says the researchers aimed to understand how climate change affects monarch migration.
+
+Choice B describes the method. Choice C gives a finding. Choice D is vague.
 
 154.
 
@@ -3360,7 +3666,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A summary should include what Bellini found. This choice gives the key result: distinct murals of daily life in a newly found residential area.
+
+Choice A describes the method only. Choice B is too general. Choice D says he was interested in murals but not that he found them.
 
 155.
 
@@ -3382,7 +3690,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is whether the design works with modern technology. This choice says Renata showed that, with modifications and current technology, it could hover briefly.
+
+Choices A and C describe its failure in the 16th century. Choice D does not address modern feasibility.
 
 156.
 
@@ -3403,7 +3713,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is to compare sizes. This choice gives both areas and says which is larger.
+
+Choice A mentions only the Sahara. Choices C and D compare locations, not sizes.
 
 157.
 
@@ -3423,7 +3735,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is an interesting discovery. This choice explains what made the reef unusual: living coral of a different species was growing on an ancient dead reef.
+
+Choices A, B, and D leave out that the living coral was a different species, which is the surprising part.
 
 158.
 
@@ -3442,7 +3756,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the different sources. This choice names fossil fuels and biofuels as sources and correctly says renewables reduce pollution.
+
+Choices A, C, and D wrongly call renewable energy a source of air pollution.
 
 159.
 
@@ -3463,7 +3779,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is technological achievement. This choice points to the aqueducts and Archimedes screws used to water the gardens.
+
+Choices A, B, and D give facts about beauty, purpose, or location, not technology.
 
 160.
 
@@ -3482,7 +3800,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is to compare the two paintings. The notes say both use light and shadow: Renoir’s cascading light and shadow, and Monet’s heavy shadows against bright flowers. This choice states that shared feature.
+
+Choices A and B compare the painters or the movement in general. Choice C wrongly says both use “cascading” light, which the notes say only about Renoir.
 
 161.
 
@@ -3501,7 +3821,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to present Prostratin and its potential. This choice says what it is, where it comes from, and what lab studies show it can do.
+
+Choice A is vague. Choice B wrongly calls it a protein and overstates its effect. Choice D does not name it.
 
 162.
 
@@ -3523,7 +3845,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the relative percentages. This choice points out that although Canberra is larger, Wellington is a bigger share of its country’s population.
+
+Choices A and B give only population numbers. Choice D gives percentages but does not compare them.
 
 163.
 
@@ -3543,7 +3867,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to show hardiness. Surviving extreme temperatures, pH levels, and solvents shows the bacteria are very tough.
+
+Choices A, B, and D give other features that do not show toughness as strongly.
 
 164.
 
@@ -3562,7 +3888,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is the scale of casualties. This choice calls it the deadliest war in American history and gives the numbers.
+
+Choice B gives numbers but not the comparison. Choices A and C do not mention deaths.
 
 165.
 
@@ -3584,7 +3912,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a similarity between the two methods. This choice says neither involves ambushing from a hidden position.
+
+Choices A and D compare cheetahs to other cats. Choice C lists the methods without a similarity.
 
 166.
 
@@ -3603,7 +3933,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is how marmots respond to climate change. This choice says they adjust their hibernation period to temperature and snow depth.
+
+Choice A focuses on vulnerability. Choice C focuses on researchers. Choice D does not clearly describe it as a response.
 
 167.
 
@@ -3624,7 +3956,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the study’s central focus. This choice says it aimed to find the main causes of coral bleaching.
+
+Choice A describes methods. Choice B is background. Choice D gives the conclusion.
 
 168.
 
@@ -3644,7 +3978,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The audience does not know Lupi, so the work should be described clearly. This choice explains what the piece shows, how it was made, and what it combines.
+
+Choices A, B, and C give less detail about what the piece does.
 
 169.
 
@@ -3665,7 +4001,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a definition and an example. This choice defines “lumisculpt” and gives “Aurora” as an example.
+
+Choice A has no definition. Choice C has no definition. Choice D has neither.
 
 170.
 
@@ -3686,7 +4024,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is what was groundbreaking. Being the first Native American prima ballerina was a historic first.
+
+Choices A, B, and C describe her achievements but not a first.
 
 171.
 
@@ -3706,7 +4046,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the novel and its significance in Murakami’s work. This choice describes the novel and calls it one of his most esteemed works.
+
+Choices A, B, and D do not explain its importance among his works.
 
 172.
 
@@ -3726,7 +4068,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the study’s conclusion. This choice identifies the study and states its finding: sparrows prefer moderate urbanization.
+
+Choice A is less specific about the study. Choice C describes the method. Choice D gives background.
 
 173.
 
@@ -3747,7 +4091,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the purpose of Soto’s research. This choice says she aimed to understand how rising temperatures affect coral health.
+
+Choice A is about background. Choices B and D give findings.
 
 174.
 
@@ -3767,7 +4113,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the timeline. This choice gives both dates in order: elected in 2013 and proposing the bill four years later.
+
+Choices A, B, and D give only one date or none.
 
 175.
 
@@ -3787,7 +4135,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the study’s method. This choice explains it: a survey of 200 farms looking at three techniques.
+
+Choice A is a claim. Choice B describes the researcher. Choice D gives a result.
 
 176.
 
@@ -3809,7 +4159,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to present the theory to readers who do not know the Silk Road. This choice names the theory and explains what it says.
+
+Choices A, B, and D do not present the theory.
 
 177.
 
@@ -3830,7 +4182,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a common focus. This choice says both restaurants specialize in traditional Japanese seafood.
+
+Choice A gives a timeline. Choice B contrasts their dishes. Choice D focuses on dates.
 
 178.
 
@@ -3851,7 +4205,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is Dupont’s findings. This choice says she uncovered hidden sketches using Lidar.
+
+Choices A, B, and D mention the study but not what she found.
 
 179.
 
@@ -3873,7 +4229,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is both the efforts and the timing. This choice names what each woman founded and gives the year, 1995.
+
+Choices A, B, and D leave out the timing.
 
 180.
 
@@ -3892,7 +4250,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the significance of the 1989 announcement. This choice links the agreement to preventing most harmful algal blooms.
+
+Choices A and D describe the lake. Choice C is vague about what the agreement achieved.
 
 181.
 
@@ -3913,7 +4273,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is an advantage of drones. This choice says they can reach narrow and shallow areas that large vessels cannot.
+
+Choice A does not state an advantage. Choice B describes a limit of large vessels. Choice D notes a difference, not an advantage.
 
 182.
 
@@ -3933,7 +4295,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the impressive length. This choice gives the length and says it is the world’s longest railway.
+
+Choices A, C, and D do not give the length.
 
 183.
 
@@ -3954,7 +4318,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The audience already knows MoMA, so the sentence should introduce the book. This choice gives the title, author, and topic.
+
+Choices B and C explain MoMA, which the audience already knows. Choice D focuses on one artist.
 
 184.
 
@@ -3974,7 +4340,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to contrast each activist’s main objective. This choice uses “respectively” to show that Paul focused on the amendment and Burns on protests.
+
+Choice B does not separate their roles. Choices C and D are similar but begin by stressing their shared goal, so the contrast is less sharp.
 
 185.
 
@@ -3994,7 +4362,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the unique feature and why it matters. This choice explains that self-illumination lets OLED screens show perfect blacks and higher contrast.
+
+Choice A names the feature but not its benefit. Choice B reverses cause and effect. Choice D is too general.
 
 186.
 
@@ -4015,7 +4385,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the role of modern technology. This choice says satellite imaging let the team assess deforestation’s impact.
+
+Choices A, B, and D do not mention the technology.
 
 187.
 
@@ -4036,7 +4408,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a difference in origin. This choice contrasts how two types formed: stellar black holes from collapsing stars, primordial ones after the Big Bang.
+
+Choices A, B, and D do not compare origins.
 
 188.
 
@@ -4055,7 +4429,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is his contributions to computer science. This choice names two: the Turing machine and the Turing Test.
+
+Choices B and C give only one. Choice D is about code-breaking.
 
 189.
 
@@ -4074,7 +4450,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the distinct characteristics. This choice gives its waltz-like rhythm, emotional lyrics, and mixed influences.
+
+Choices A, C, and D give fewer characteristics or focus on composers.
 
 190.
 
@@ -4093,7 +4471,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is significance. This choice shows the field’s wide use across several industries.
+
+Choices A, B, and D are narrower descriptions.
 
 191.
 
@@ -4112,7 +4492,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the film’s impact. This choice gives its huge earnings and the Academy Award nomination for its song.
+
+Choices A, C, and D describe the film, not its impact.
 
 192.
 
@@ -4131,7 +4513,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is an advantage over traditional meat. This choice names environmental benefits: lower emissions and less water.
+
+Choices A, B, and D do not state an advantage.
 
 193.
 
@@ -4150,7 +4534,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is Musk’s role in both areas. This choice mentions both Tesla and SpaceX.
+
+Choices A, C, and D mention only one area.
 
 194.
 
@@ -4169,7 +4555,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a benefit. This choice names one: better energy efficiency through real-time monitoring.
+
+Choice A defines IoT. Choices B and C focus on challenges.
 
 195.
 
@@ -4188,7 +4576,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the potential impact. This choice says organs have been successfully implanted and could revolutionize medical treatments.
+
+Choices A, B, and D describe progress without stressing the impact on treatment.
 
 196.
 
