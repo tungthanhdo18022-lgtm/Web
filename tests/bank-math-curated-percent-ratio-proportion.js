@@ -378,7 +378,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. For the same $w$, $h$ is proportional to $\frac{1}{r^2}$. If Field B takes 4 times as long, then $r^2$ for Field B is $\frac{1}{4}$ of Field A’s. Taking the square root, Field B’s radius is $\frac{1}{2}$ of Field A’s.
+
+Choice B forgets the square root. Choice D squares instead.
 
 
 
@@ -390,7 +392,7 @@ Answer: 4/9
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{4}{9}$. The masses are equal, so $12t^2 l_1 = 12\left(\frac{3}{2}t\right)^2 l_2 = 12 \cdot \frac{9}{4}t^2 l_2$. Then $l_1 = \frac{9}{4}l_2$, so $\frac{l_2}{l_1} = \frac{4}{9}$ (thicker to thinner).
 
 
 
@@ -402,7 +404,7 @@ Answer: 0.81
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 0.81. With equal mass, $B$ is proportional to $\frac{1}{h^2}$. Taller: $\frac{m}{h^2}$. Shorter: $\frac{m}{0.81h^2}$. The ratio is $\frac{m/h^2}{m/(0.81h^2)} = 0.81$.
 
 
 
@@ -417,7 +419,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $k = \frac{42}{7} = 6$. When $x = 9$, $y = 6 \times 9 = 54$.
+
+Choice A adds 7. Choice C uses $k = 7$.
 
 
 
@@ -432,7 +436,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. By the dozen, one cupcake costs $\frac{21}{12} = 1.75$ dollars. The difference is $2.75 - 1.75 = 1.00$.
+
+Choice C is the dozen unit price itself.
 
 
 
@@ -447,7 +453,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Rover gained $46 - 20 = 26$ kg. That is 30% more than Spot’s gain, so $1.3g = 26$ and $g = 20$. Spot now weighs $20 + 20 = 40$ kg.
+
+Choice A divides Rover’s total weight by 1.3. Choice D multiplies by 1.3.
 
 
 
@@ -462,7 +470,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. New length: $20 \times 1.1 = 22$. New width: $20 \times 0.9 = 18$. Area: $22 \times 18 = 396$ square meters.
+
+Choice C assumes the changes cancel. Choice D increases both sides.
 
 
 
@@ -477,7 +487,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Old area: $50 \times 40 = 2{,}000$. New: $40 \times 48 = 1{,}920$. Decrease: $\frac{80}{2{,}000} = 4\%$.
+
+Choice A assumes the changes cancel. In fact, $0.8 \times 1.2 = 0.96$.
 
 
 
@@ -492,7 +504,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Earnings per item: $\frac{1{,}500}{40} = 37.50$. For 180 items: $37.50 \times 180 = 6{,}750$ dollars.
+
+The other choices do not use the same rate.
 
 
 
@@ -507,7 +521,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. He saves $100\% - 67\% = 33\%$. $0.33 \times 1{,}500 = 495$ dollars.
+
+Choice B is the living expenses.
 
 
 
@@ -522,7 +538,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Not wearing colors: $100\% - 48\% = 52\%$. $0.52 \times 650 = 338$.
+
+Choice A is the number wearing colors.
 
 
 
@@ -537,7 +555,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. 30% less than 200 is $200 \times 0.7 = 140$ amu.
+
+Choice A is 30% of 200.
 
 
 
@@ -552,7 +572,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Thursday is 125% of Wednesday: $1.25w = 40$, so $w = 32$.
+
+Choice C adds 25% to 40. Choice A subtracts 25 from 40.
 
 
 
@@ -567,7 +589,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. 40% off \\$600 gives a sale price of \\$360. Then $\frac{252}{360} = 0.7$, so she paid 70% of the sale price: an extra 30% off.
+
+Choice D finds the total discount from \\$600, not the extra discount on the sale price.
 
 
 
@@ -582,7 +606,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Mass = density $\times$ volume $= 2.7 \times 8 = 21.6$ grams.
+
+Choice A divides instead of multiplying.
 
 
 
@@ -597,7 +623,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{7}{200} \times 35{,}000 = 7 \times 175 = 1{,}225$ widgets.
+
+The other choices do not keep the 7 out of 200 rate.
 
 
 
@@ -612,7 +640,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. After 10 raises of 5% of her starting salary $S$, she earns $S + 10(0.05S) = 1.5S = 72{,}000$. So $S = 48{,}000$.
+
+Choice C uses compound growth, but the raise is always 5% of the starting salary.
 
 
 
@@ -627,7 +657,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. In all, $240 + 144 = 384$ of $300 + 240 = 540$ students passed. $\frac{384}{540} \approx 0.711$, or about 71%.
+
+Choice B averages 80% and 60%, which ignores the different class sizes.
 
 
 
@@ -652,7 +684,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Clothing is 3% of income: $0.03I = 1{,}920$, so $I = 64{,}000$. Rent is 26%: $0.26 \times 64{,}000 = 16{,}640$, about 17 thousand dollars.
+
+Choice D is the total income.
 
 
 
@@ -667,7 +701,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. If boys are $\frac{3}{7}$, girls are $\frac{4}{7}$. So $\frac{4}{7}T = 1{,}200$ and $T = 2{,}100$. Boys: $2{,}100 - 1{,}200 = 900$.
+
+Choice B treats 3 to 7 as boys to girls.
 
 
 
@@ -682,7 +718,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $\frac{L}{13} = 1.618$, so $L = 13 \times 1.618 \approx 21$ feet.
+
+Choice A divides 13 by 1.618.
 
 
 
@@ -697,7 +735,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. She has $100\% - 16\% = 84\%$ left. At 16% per hour, that lasts $\frac{84}{16} = 5.25$ hours.
+
+Choice B is the total time for a full tank.
 
 
 
@@ -712,7 +752,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Carbon monoxide fell $\frac{197 - 89}{197} = \frac{108}{197} \approx 54.8\%$. Sulfur dioxide fell $\frac{16}{31} \approx 51.6\%$. Carbon monoxide had the larger percent decrease.
+
+Choices B and D use the percent remaining instead of the percent decrease. Choice C reverses the two.
 
 
 
@@ -727,7 +769,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The U.S. share is $\frac{1{,}312{,}960}{4{,}594{,}539} \approx 28.6\%$. Outside the U.S.: $100 - 28.6 = 71.4\%$.
+
+Choice B is the U.S. share.
 
 
 
@@ -738,7 +782,7 @@ Answer: 11.1
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 11.1. $0.084T = 935.8$ million, so $T \approx 11{,}140$ million, which is about 11.1 billion dollars.
 
 
 
@@ -761,7 +805,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Each year the number is multiplied by $\frac{20{,}000}{16{,}000} = 1.25$ (also $\frac{25{,}000}{20{,}000} = 1.25$). That is a 25% increase each year.
+
+Choice A and others do not match the yearly ratio.
 
 
 
@@ -779,7 +825,7 @@ Answer: 7
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 7. $\frac{4{,}590}{4{,}290} \approx 1.07$, $\frac{4{,}912}{4{,}590} \approx 1.07$, and $\frac{5{,}255}{4{,}912} \approx 1.07$. So the population grows about 7% per year.
 
 
 
@@ -797,7 +843,7 @@ Answer: 8
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 8. $\frac{43{,}200}{40{,}000} = 1.08$ and $\frac{46{,}656}{43{,}200} = 1.08$. The account grows 8% per year.
 
 
 
@@ -820,7 +866,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. There are 5 dramas for adults out of 35 productions: $\frac{5}{35} = \frac{1}{7}$.
+
+Choice D divides by the adult total, 13. Choice B uses the wrong total.
 
 
 
@@ -842,7 +890,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Find Candidate B’s share in each group: $\frac{383}{638} \approx 60\%$, $\frac{684}{1{,}340} \approx 51\%$, $\frac{1{,}200}{3{,}001} \approx 40\%$, and $\frac{737}{1{,}341} \approx 55\%$. The 18–29 group has the highest share.
+
+Choice C has the most votes for B overall, but not the highest percent within its group.
 
 
 
@@ -855,7 +905,7 @@ Answer: 1/3
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{1}{3}$. Read the two bars on the graph. The 2012 sales are one third of the 2015 sales, so the fraction is $\frac{1}{3}$.
 
 
 
@@ -868,7 +918,7 @@ Answer: 3/8
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{3}{8}$. Read the January and April values from the graph. January’s sales are 3 parts for every 8 parts in April, so the fraction is $\frac{3}{8}$.
 
 
 
@@ -885,7 +935,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. From the chart, about 6 commuters used Pay Per Ride and about 22 used the Unlimited Day Pass. Together that is 28 of 100, or 28%.
+
+Choice A is only the day passes. Choice D is the monthly pass alone.
 
 
 
@@ -908,7 +960,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. 15% of 260 is $0.15 \times 260 = 39$. Males taking chemistry number 39.
+
+Choices A, B, and D are 52, 50, and 45, which are not 15% of 260.
 
 
 
@@ -934,7 +988,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Recreation & Culture: $\frac{0.65}{0.85} \approx 0.76$. Health: $\frac{6.48}{8.56} \approx 0.76$. Public Protection: about 0.96. Public Assistance: about 1.04. Other: about 0.85. Health is closest.
+
+Choice D is next closest but still differs by about 0.08.
 
 
 
@@ -959,7 +1015,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. On Saturn, weight is $\frac{159.6}{150} = 1.064$ times Earth weight. For 175 pounds: $175 \times 1.064 = 186.2$ pounds.
+
+Choice A does not scale the weight correctly. Choice D uses Jupiter.
 
 
 
@@ -984,7 +1042,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The factor is $\frac{236}{100} = 2.36$. A 150-pound person would weigh $150 \times 2.36 = 354$ pounds, which matches Jupiter (354.6).
+
+The other planets have much smaller factors.
 
 
 
@@ -1006,7 +1066,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Tom improved by 1 minute out of 9: $\frac{1}{9} \approx 11.1\%$. Everett improved by 2 minutes out of 12: $\frac{2}{12} \approx 16.7\%$.
+
+Choices B and D divide by the new times instead of the original times.
 
 
 
@@ -1030,7 +1092,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Cost per square foot: Harrison $\frac{350}{900} \approx 0.389$, Wingspread $\frac{400}{1{,}100} \approx 0.364$, Howell $\frac{450}{1{,}400} \approx 0.321$, Bennett $\frac{500}{1{,}500} \approx 0.333$ (thousand dollars). Howell is lowest.
+
+Choice D is close, but Howell is still lower.
 
 
 
@@ -1050,7 +1114,7 @@ Answer: 3
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 3. A full tank covers $36 \times 18 = 648$ miles. Three tanks cover 1,944 miles, which is not enough, but four tanks cover 2,592 miles, which is enough. He starts with one full tank, so he refills 3 times.
 
 
 
@@ -1061,7 +1125,7 @@ Answer: 450
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 450. Males are 40% of the penguins: $0.4T = 300$, so $T = 750$. Females: $750 - 300 = 450$.
 
 
 
@@ -1076,7 +1140,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{12}{700} \times 210{,}000 = 12 \times 300 = 3{,}600$.
+
+Choice A is off by a factor of 10.
 
 
 
@@ -1091,7 +1157,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. After a 20% markdown: $30 \times 0.8 = 24$. After a 30% markup: $24 \times 1.3 = 31.20$. The increase from \\$30 is $\frac{1.20}{30} = 4\%$.
+
+Choice D just subtracts 20 from 30.
 
 
 
@@ -1102,7 +1170,7 @@ Answer: 160
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 160. $k = \frac{128}{16} = 8$. A 25% increase makes $x = 20$, so $y = 8 \times 20 = 160$.
 
 
 
@@ -1114,7 +1182,7 @@ Answer: 9/16
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{9}{16}$. Taller: $\frac{m}{h^2}$. Shorter: $\frac{m}{\frac{9}{16}h^2} = \frac{16m}{9h^2}$. The ratio of taller to shorter is $\frac{1}{16/9} = \frac{9}{16}$.
 
 
 
@@ -1132,7 +1200,7 @@ Answer: 4
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 4. On Monday, 3 miles in the park was $\frac{3}{4}$ of her run, so she ran 4 miles that day. The total is 10, so on Tuesday she ran 6 miles. With 2 on the street, she ran $6 - 2 = 4$ miles in the park.
 
 
 `});

@@ -26,7 +26,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $g(x) = 0$ where the graph meets the $x$-axis. The graph crosses the axis at one point and touches it (without crossing) at another, so there are 2 distinct values of $x$.
+
+Choice C counts the touching point twice. A cubic can have up to 3 zeros, but here two of them are the same.
 
 
 
@@ -43,7 +45,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The graph crosses the $x$-axis at $x = -1$ and $x = 4$ and touches it (bounces off) at $x = 1$. A bounce means a squared factor: $(x - 1)^2$. So $y = \frac{1}{4}(x + 1)(x - 1)^2(x - 4)$.
+
+Choice B puts the bounce at $x = -1$. Choices A and C are cubics with zeros in the wrong places.
 
 
 
@@ -60,7 +64,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Combine like terms: $6a^2 - 2a^2 = 4a^2$, $-5a - a = -6a$, and $1 - 4 = -3$. Result: $4a^2 - 6a - 3$.
+
+Choice B forgets the $-a$. Choices C and D add $6a^2 + 2a^2$.
 
 
 
@@ -77,7 +83,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Factor out $7b$: $70b - 7b^2 = 7b(10 - b)$.
+
+Choice A expands to $10b - 7b^2$. Choice C expands to $70b - 70b^2$.
 
 
 
@@ -92,7 +100,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. These are like terms, so add the coefficients and keep the exponent: $15x^5 + 7x^5 = 22x^5$.
+
+Choices B and D add the exponents, which only happens when multiplying.
 
 
 
@@ -106,7 +116,7 @@ Answer: 17
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 17. Factor out $3x$: $3x(x^2 - 21x + 68)$. Then $x^2 - 21x + 68 = (x - 4)(x - 17)$. The factors of the form $x - k$ have $k = 4$ or $k = 17$, so the greatest is 17.
 
 
 
@@ -117,7 +127,7 @@ Answer: 58
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 58. With $a = -2$: $a = -2$, $a^2 = 4$, $a^3 = -8$, $a^4 = 16$, $a^5 = -32$. So $-2 + 4 - (-8) + 16 - (-32) = -2 + 4 + 8 + 16 + 32 = 58$.
 
 
 
@@ -136,7 +146,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $g(x) = 0$ where the graph meets the $x$-axis. The graph crosses the $x$-axis at three different points. (Also, $g(x) = x(ax^2 + bx - c)$, so $x = 0$ is always one of them.)
+
+The other choices miss some of the crossings shown.
 
 
 
@@ -153,7 +165,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Add like terms: $7x^2 + 3x^2 = 10x^2$, $-4x - x = -5x$, and $8 + 7 = 15$.
+
+Choice A uses $-3x$. Choices C and D add the exponents.
 
 
 
@@ -169,7 +183,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. FOIL: $20x^2 - 40x + 15x - 30 = 20x^2 - 25x - 30$.
+
+Choice B leaves out the middle terms. Choice D adds $-40x$ and $-15x$.
 
 
 
@@ -185,7 +201,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. First $(3x + 1)(2x + 1) = 6x^2 + 5x + 1$. Then multiply by 5: $30x^2 + 25x + 5$.
+
+Choice C leaves out the middle term.
 
 
 
@@ -201,7 +219,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{1}{2}(2x + 4) = x + 2$. Then $(x + 2)(x + 1) = x^2 + 3x + 2$.
+
+Choice D multiplies by $\frac{1}{2}$ twice. Choice A leaves out the middle term.
 
 
 
@@ -219,7 +239,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Factor out $(2x + 1)$: $(7x + 3)(2x + 1)$, so I is true. Expand: $14x^2 + 7x + 6x + 3 = 14x^2 + 13x + 3$, so II is also true.
+
+Both forms are equivalent to the original.
 
 
 
@@ -235,7 +257,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. This is a perfect square trinomial: $(2a^2)^2 + 2(2a^2)(5b^2) + (5b^2)^2 = (2a^2 + 5b^2)^2$.
+
+Choice C would give $16a^4 + \dots$. Choices A and B use the wrong powers.
 
 
 
@@ -250,7 +274,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Factor: $(3x - 6)^3 = 27(x - 2)^3$. Expand $(x - 2)^3 = x^3 - 6x^2 + 12x - 8$. Multiply by 27: $27x^3 - 162x^2 + 324x - 216$.
+
+Choice A cubes each term separately. Choice D has the wrong signs.
 
 
 
@@ -262,7 +288,7 @@ Answer: 32
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 32. Expand: $8x^2 + 12x + 20x + 5 = 8x^2 + 32x + 5$. So $b = 32$.
 
 
 
@@ -274,7 +300,7 @@ Answer: 3
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 3. The left side is a perfect square: $(x^2 - 9)^2 = 0$. So $x^2 = 9$, and the positive solution is $x = 3$.
 
 
 
@@ -286,7 +312,7 @@ Answer: 7
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 7. Factor by grouping: $x^2(x - 7) + 3(x - 7) = (x^2 + 3)(x - 7)$. Since $x^2 + 3$ is never 0, the only real solution is $x = 7$.
 
 
 
@@ -298,7 +324,7 @@ Answer: 1
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1. Expand and add 6: $6x^8 - 12x^4 + 6 = 0$. Divide by 6: $(x^4 - 1)^2 = 0$, so $x^4 = 1$. With $x > 0$, $x = 1$.
 
 
 
@@ -313,7 +339,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. This is a difference of squares: $64w^6 = (8w^3)^2$ and $v^6 = (v^3)^2$. So $64w^6 - v^6 = (8w^3 - v^3)(8w^3 + v^3)$.
+
+Choice A is a square of a difference, which has a middle term. Choices B and C do not expand to the original.
 
 
 
@@ -325,7 +353,7 @@ Answer: 17
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 17. Distribute the $-5$: $7x^2 + 2x - 4 - 5x^2 + 15x - 10$. The $x$-terms give $2x + 15x = 17x$, so $b = 17$.
 
 
 
@@ -337,7 +365,7 @@ Answer: 25
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 25. If $y - 5$ is a factor, the polynomial equals 0 when $y = 5$: $15x - 15x + 25 - c = 0$. So $c = 25$.
 
 
 
@@ -349,7 +377,7 @@ Answer: 6
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 6. Expand and move everything to one side: $x^3 + 2x^2 - 48x = 0$. Factor: $x(x + 8)(x - 6) = 0$. The solutions are $-8$, 0, and 6, so the largest, $c$, is 6.
 
 
 
@@ -371,7 +399,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The table shows $f(1) = 0$. If $f(a) = 0$, then $x - a$ is a factor. So $x - 1$ is a factor.
+
+Choice D would need $f(2) = 0$, but $f(2) = 2$.
 
 
 
@@ -393,7 +423,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The table shows $f(-3) = 0$, so $x - (-3) = x + 3$ is a factor.
+
+Choice A has the wrong sign. Choice B would need $f(2) = 0$.
 
 
 
@@ -415,7 +447,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The table shows $f(6) = 0$, so $x - 6$ is a factor.
+
+$f(4)$, $f(2)$, and $f(1)$ are not shown to be 0.
 
 
 
@@ -430,7 +464,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. By the remainder theorem, the remainder is $p(1) = 4 - 2 + 9 = 11$.
+
+Choice D uses $+2$ instead of $-2$.
 
 
 
@@ -445,7 +481,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The remainder is $p(-3) = 9(9) + 5(-3) - 2 = 81 - 15 - 2 = 64$.
+
+Choice C gets the sign of the $5x$ term wrong.
 
 
 
@@ -460,7 +498,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. By the remainder theorem, the remainder when dividing by $x - 2$ is $p(2) = 4$.
+
+From $p(-3) = 0$, the factor is $x + 3$, not $x - 3$. Choices B and D are not supported.
 
 
 
@@ -471,7 +511,7 @@ Answer: 28
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 28. Multiply back: $(4x - 6)(2x - 2) = 8x^2 - 20x + 12$. The original has $+40$, so the remainder is $R = 40 - 12 = 28$.
 
 
 
@@ -486,7 +526,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The remainder is $p(3) = 9 - 21 + 12 = 0$. (Indeed, $x^2 - 7x + 12 = (x - 3)(x - 4)$.)
+
+Choices B, C, and D come from arithmetic errors.
 
 
 
@@ -501,7 +543,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. By the remainder theorem, dividing by $x - 4$ leaves remainder $p(4) = -1$.
+
+We only know one value of $p$, so we cannot say any of the factors in A, B, or C.
 
 
 
@@ -516,7 +560,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Multiply both sides by $ax - 6$: $30x^2 - 26x - 19 = (6x + 2)(ax - 6) - 7$. The $x^2$ terms give $6a = 30$, so $a = 5$. Check: $(6x + 2)(5x - 6) - 7 = 30x^2 - 26x - 19$. Also $x \ne \frac{6}{5}$ matches $5x - 6 \ne 0$.
+
+Choice B has the wrong sign. Choices C and D use other coefficients.
 
 
 
@@ -531,7 +577,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply out: $(2x + b)(4x + 3) + 12 = 8x^2 + (6 + 4b)x + 3b + 12$. Match the $x$-term: $6 + 4b = -22$, so $b = -7$. Check the constant: $3(-7) + 12 = -9$. Correct.
+
+The other values do not give $-22x$.
 
 
 
@@ -542,7 +590,7 @@ Answer: 112
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 112. Multiply back: $(7x + 4)(x - 6) = 7x^2 - 38x - 24$. The original has $+88$, so $R = 88 - (-24) = 112$.
 
 
 
@@ -553,7 +601,7 @@ Answer: 74
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 74. Multiply back: $(5x + 8)(2x - 10) = 10x^2 - 34x - 80$. The original has $-6$, so $R = -6 - (-80) = 74$.
 
 
 
@@ -568,7 +616,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Expand: $abx^2 + (5a + 4b)x + 20$. So $ab = 6$ and $c = 5a + 4b$. With $a + b = 5$, the pair is 2 and 3. If $a = 2, b = 3$: $c = 10 + 12 = 22$. If $a = 3, b = 2$: $c = 15 + 8 = 23$.
+
+Choice A lists $a$ and $b$, not $c$.
 
 
 
@@ -583,7 +633,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Expand: $x^2 + (a + b)x + ab$. So $ab = -7$ and $c = a + b$. Integer pairs: $(1, -7)$ gives $c = -6$; $(-1, 7)$ gives $c = 6$.
+
+Choices A and B list factors of $-7$, not sums. Choice D uses $\pm 8$.
 
 
 
@@ -598,7 +650,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Expand the right side: $x^2 + 6x + 9 + 11 = x^2 + 6x + 20$. The constant term of $(x + a)(x + b)$ is $ab$, so $ab = 20$.
+
+Choice A uses only the 11. Choice B adds 3 and 11.
 
 
 
@@ -613,7 +667,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Expand: $3ax^2 + (3b + 2a)x + 2b$. There is no $x$-term on the right, so $3b + 2a = 0$, which means $b = -\frac{2a}{3}$. Since $a$ and $b$ are nonzero, they have opposite signs, so $ab$ is negative.
+
+Either $a$ or $b$ could be the negative one, so Choices A and B need not be true. The sign of $a + b$ depends on which is larger.
 
 
 
@@ -630,7 +686,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Set $x^3 + 15x = cx^2$: $x(x^2 - cx + 15) = 0$. One solution is $x = 0$. For two more different real solutions, the quadratic needs a positive discriminant: $c^2 - 60 > 0$. Only $c = 8$ works ($64 > 60$).
+
+For $c = -5$ or $c = 3$, $c^2 < 60$, so there is only one solution.
 
 
 
@@ -643,7 +701,7 @@ Answer: 236
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 236. $y = (-4)^3 + 300 = -64 + 300 = 236$.
 
 
 
@@ -660,7 +718,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $f(x) = k$ has 4 solutions when the horizontal line $y = k$ crosses the graph 4 times. The graph’s low points are at $y = -\frac{9}{4}$ and its middle high point is at $y = 0$, so $k$ must be between $-\frac{9}{4}$ and 0. Only $-1$ works.
+
+$k = 0$ gives 3 solutions. $k = 1$ or 3 gives 2 solutions.
 
 
 
@@ -675,7 +735,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $(-1, 0)$ is on the graph, so $f(-1) = 0$: $-2 + 1 - k + 4 = 0$, so $3 - k = 0$ and $k = 3$.
+
+The other values do not make $f(-1) = 0$.
 
 
 
@@ -690,7 +752,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. An $x$-intercept at $a$ means a factor $x - a$. So the factors are $(x + 2)$, $(x + 1)$, and $(x - 2)$.
+
+Choices A, B, and D have intercepts at the wrong places, such as $x = 1$.
 
 
 
@@ -710,7 +774,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. I: The graph rises for $x \ge 1$, so f is increasing there. III: $f(x) - 6 = 2x^3 - 4x^2 + 2x = 2x(x - 1)^2$, which is at least 0 when $x \ge 0$. So $f(x) \ge 6$.
+
+II is false: the graph crosses the $x$-axis only once (to the left of 0), so $f(x) = 0$ has one real solution.
 
 
 
@@ -721,7 +787,7 @@ Answer: 2
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 2. $(1, 0)$ is on the graph: $1 + 3 + k - 6 = 0$, so $k = 2$.
 
 
 
@@ -736,7 +802,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $(x - 8)(x + 2) + 6$ leaves a remainder of 6 when divided by $x - 8$ (plug in $x = 8$: $0 + 6 = 6$). So it is not divisible.
+
+A: $(x - 8)(x^4 + 17)$. C: $x(x - 5)(x - 8)$. D: $y(x - 8)(x + 8)$. All of these have the factor $x - 8$.
 
 
 
@@ -751,7 +819,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $f(-2) = 0$: $-8 + 8 - 2k + 2 = 0$, so $2 - 2k = 0$ and $k = 1$.
+
+The $y$-intercept is 2 for any $k$, so it does not help find $k$.
 
 
 
@@ -766,7 +836,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $f(g(x)) = 14(10x - 5) - 7 = 140x - 77$. At $x = \frac{1}{2}$, this is $70 - 77 = -7 \ne 0$, so it is not divisible by $2x - 1$.
+
+$f(x) = 7(2x - 1)$ and $g(x) = 5(2x - 1)$, so $f$, $fg$, and $f + g$ all have the factor $2x - 1$.
 
 
 
@@ -781,7 +853,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$. With $a = 2x$, $b = 5$: $8x^3 + 3(4x^2)(5) + 3(2x)(25) + 125 = 8x^3 + 60x^2 + 150x + 125$.
+
+Choice A cubes each term separately. Choice C uses the wrong middle coefficients.
 
 
 
@@ -797,7 +871,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Distribute the minus: $6x^2 + 2x - 3 - 10x^2 + 2x - 5 = -4x^2 + 4x - 8$.
+
+Choice A forgets to change the signs of $-2x$ and 5. Choice D changes only one sign.
 
 
 
@@ -812,7 +888,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. By the remainder theorem, dividing by $x - (-2) = x + 2$ leaves remainder $p(-2) = 6$.
+
+Choice B uses $x - 2$. Choices C and D swap the numbers.
 
 
 
@@ -824,7 +902,7 @@ Answer: 4
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 4. Group: $x^2(x - 4) + 9(x - 4) = (x^2 + 9)(x - 4)$. Since $x^2 + 9$ is never 0, the only real solution is $x = 4$.
 
 
 `});

@@ -22,7 +22,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Only 1 of the 18 cards shows 6, so 17 cards do not. The probability is $\frac{17}{18}$.
+
+Choice A is the probability of drawing the 6. Choices B and C confuse the number 6 with a count of cards.
 
 
 
@@ -39,7 +41,7 @@ Answer: 3/5 | 0.6
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{3}{5}$ (or 0.6). There are 120 new textbooks out of 200: $\frac{120}{200} = \frac{3}{5} = 0.6$.
 
 
 
@@ -55,7 +57,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $D = \frac{2r}{2r + b}$. Divide the top and bottom by $r + b$: the top becomes $2P$. The bottom is $\frac{2r + b}{r + b} = \frac{r + (r + b)}{r + b} = P + 1$. So $D = \frac{2P}{P + 1}$.
+
+Choice B ignores that the total also grows. Choice D doubles $P$ in the bottom too.
 
 
 
@@ -76,7 +80,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The question is only about tickets that were detected as illegal: 50 in all. Of those, 12 were actually legal. $\frac{12}{50} = 0.24$, or 24%.
+
+Choice A uses 38 out of 20,000 and Choice B uses 50 out of 20,000; both use the wrong total. Choice D is the share that really were illegal.
 
 
 
@@ -97,7 +103,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Let $F$ and $M$ be the numbers of females and males who don’t play. Then $2F + 3M = 110$ (play) and $F + M = 45$ (don’t play). From the second, $F = 45 - M$, so $90 - 2M + 3M = 110$ and $M = 20$. Then $F = 25$, and 50 females play.
+
+The probability is $\frac{50}{110} \approx 0.45$. Choice D is the male share, $\frac{60}{110}$.
 
 
 
@@ -121,7 +129,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. There are 1,212 Midwest juniors. The total is $8{,}221 + 5{,}243 + 4{,}723 + 4{,}916 = 23{,}103$. $\frac{1{,}212}{23{,}103} \approx 0.05$.
+
+Choice D uses only the Midwest total, which is a different question.
 
 
 
@@ -140,7 +150,7 @@ Answer: 0.13
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 0.13. There are 44 customers aged 35–49 who bought after the concert, out of 342 total. $\frac{44}{342} \approx 0.13$.
 
 
 
@@ -162,7 +172,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Only students who passed count: $82 + 33 = 115$. Of these, 33 did not attend. The probability is $\frac{33}{115}$.
+
+Choice B divides by everyone who did not attend. Choice C divides by those who attended and passed.
 
 
 `});

@@ -24,7 +24,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The line of best fit goes down from left to right, so the slope is negative. It crosses the $y$-axis at a positive value, near 13. So $y = 13 - 0.7x$ fits.
+
+Choices B and D have a positive slope. Choice A has a negative $y$-intercept.
 
 
 
@@ -41,7 +43,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The line goes up from left to right, so the slope is positive. It crosses the $y$-axis above the origin, so the $y$-intercept is positive. That gives $y = 1.5 + 2.7x$.
+
+Choices A and C have a negative slope. Choice B has a negative $y$-intercept.
 
 
 
@@ -60,7 +64,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The lowest point on the line graph is at February, so February had the fewest visitors.
+
+The other months have higher points on the graph.
 
 
 
@@ -75,7 +81,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. A strong negative association means the points fall from left to right and stay close to a line. Graph B shows that pattern.
+
+The other graphs show a positive association, a weak pattern, or no clear pattern.
 
 
 
@@ -92,7 +100,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Find 6,500 cars on the vertical axis, move across to the line of best fit, and read down. The line reaches 6,500 at about 2010.
+
+Choices A and B are too early, and Choice D is too late.
 
 
 
@@ -109,7 +119,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The line of best fit falls about 30°F over the 30 days of September. That is about 1°F per day.
+
+Choices B and C are too steep for this line. Choice D is closer to the total drop over many days.
 
 
 
@@ -126,7 +138,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The points move downward from the start to the end of the month, so the temperature generally decreased.
+
+There is no rise in the middle of the month and the values are not steady.
 
 
 
@@ -143,7 +157,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The points rise from left to right. A line drawn through them passes about 4 minutes at an 80-minute interval.
+
+Choices A and B are too low for points near 80 minutes. Choice D is too high.
 
 
 
@@ -160,7 +176,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. A point is above $y = x$ when the after-2000 value is greater than the before-2000 value. From the graph, only space heating uses more energy in newer homes. Appliances, air conditioning, water heating, and the total are all lower after 2000.
+
+So only 1 point is above the line.
 
 
 
@@ -177,7 +195,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The $x$-intercept is where $y = 0$: $196 - 18x = 0$, so $x \approx 10.9$. So at prices above about \\$10, the model predicts almost no sales.
+
+Choice C describes the $y$-intercept. Choice A describes a price of \\$0.
 
 
 
@@ -190,11 +210,13 @@ A. \$55
 B. \$60
 C. \$65
 D. \$205
-Answer: B
+Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The line gives the price per bathroom: $y = 90 - 9(3.5) = 58.5$ dollars. The home has 3.5 bathrooms, so one night costs $58.5 \times 3.5 = 204.75$, about \\$205.
+
+Choices A, B, and C are near the price per bathroom, not the price of the whole home.
 
 
 
@@ -211,7 +233,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The $y$-variable is the price per bathroom, and the slope is $-9$. So each extra bathroom lowers the average price per bathroom by \\$9.
+
+Choices A and C describe the total rental price, which is not what $y$ measures. Choice D halves the slope.
 
 
 
@@ -228,7 +252,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The person who lives farthest away has the longest commute, which is the point farthest to the right. Read its value on the hours-worked axis: about 9 hours.
+
+Choices A and C are the values of other points.
 
 
 
@@ -245,7 +271,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. 71 is the $y$-intercept: the predicted price (in thousands) when the square footage is 0. So even a very small house is likely to cost at least about \\$71,000.
+
+Choices A and C mix up the slope and intercept. Choice B claims the model gives the cheapest house, which it does not.
 
 
 
@@ -264,7 +292,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The oldest sprinter is the point farthest to the right. Read its time on the vertical axis: about 9.96 seconds.
+
+The other times belong to younger sprinters.
 
 
 
@@ -283,7 +313,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $x = 4.5$: $y = 75 - 10(4.5) = 75 - 45 = 30$.
+
+Choice A is $10x$. Choices B and D are other values read from the graph, not from the line.
 
 
 
@@ -302,7 +334,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. A hammer had more returns than predicted when its point lies above the line of best fit. Counting the points above the line gives 12.
+
+Choice D counts every hammer. Choices A and B miss some of the points above the line.
 
 
 `});

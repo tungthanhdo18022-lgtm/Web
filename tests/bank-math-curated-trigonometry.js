@@ -24,7 +24,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The flagpole, the ground, and Martin’s line of sight form a right triangle. The height is opposite the $70^\circ$ angle, and the 10 meters is the adjacent side. So $\tan 70^\circ = \frac{h}{10}$, and $h = 10 \tan 70^\circ \approx 10(2.75) \approx 27$ meters.
+
+Choice B uses $\sin 70^\circ$, and Choice A uses $\cos 70^\circ$. Choice D is the line of sight (the hypotenuse), not the height.
 
 
 
@@ -39,7 +41,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The longest side, $CA = 70$, is the hypotenuse, so the right angle is at B. $\cos A = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{AB}{CA} = \frac{42}{70} = \frac{3}{5}$. D matches A, so $\cos D = \frac{3}{5}$.
+
+Choice C is $\sin A$. Choice D is $\tan C$.
 
 
 
@@ -50,7 +54,7 @@ Answer: 40/41 | .9756
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{40}{41}$. The right angle is at B, so A and C are complementary and $\sin C = \cos A$. If the opposite side is 9 and the hypotenuse is 41, the adjacent side is $\sqrt{41^2 - 9^2} = 40$. So $\sin C = \frac{40}{41}$.
 
 
 
@@ -65,7 +69,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $AC = 325$ is the hypotenuse, so the right angle is at B. $\cos A = \frac{AB}{AC} = \frac{165}{325} = \frac{33}{65}$. L matches A, so $\cos L = \frac{33}{65}$.
+
+Choice C is $\sin A$. Choice D is the reciprocal of $\cos A$.
 
 
 
@@ -82,7 +88,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. In similar triangles, matching angles are equal. R matches U, so $\cos R = \cos U = \frac{93}{485}$.
+
+Choice B is the sine of the angle. Choices C and D are reciprocals.
 
 
 
@@ -93,7 +101,7 @@ Answer: 81
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 81. Multiply by $\frac{180}{\pi}$: $\frac{9\pi}{20} \cdot \frac{180}{\pi} = 9 \times 9 = 81$ degrees.
 
 
 
@@ -104,7 +112,7 @@ Answer: 147
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 147. Multiply by $\frac{180}{\pi}$: $\frac{49\pi}{60} \cdot \frac{180}{\pi} = 49 \times 3 = 147$ degrees.
 
 
 
@@ -123,7 +131,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The right angle is at X. For angle Z, the opposite side is $XY = 7$ and the adjacent side is $XZ = 8$. So $\tan Z = \frac{7}{8}$.
+
+Choice D is $\tan Y$. Choices A and B use a wrong hypotenuse.
 
 
 
@@ -144,7 +154,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The two acute angles of a right triangle are complementary. The sine of one angle equals the cosine of the other, so $\cos b = \sin a = x$.
+
+Choices B, C, and D do not follow from this rule.
 
 
 
@@ -157,7 +169,7 @@ Answer: 84/13
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{84}{13}$. The right angle is at A, so $BC$ is the hypotenuse. $\sin C = \frac{AB}{BC} = \frac{13}{85}$. Then $AC = \sqrt{85^2 - 13^2} = \sqrt{7{,}056} = 84$. $\tan B = \frac{AC}{AB} = \frac{84}{13}$.
 
 
 
@@ -176,7 +188,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The angles $m$ and $n$ are the two acute angles of a right triangle, so they are complementary. So $\sin m = \cos n = 0.8$.
+
+Choice C is $\sin n$. Choice A is $1 - 0.8$.
 
 
 
@@ -195,7 +209,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The right angle is at S, and angle R is $75^\circ$, so angle T is $15^\circ$. Since R and T are complementary, $\sin 75^\circ = \sin R = \cos T$.
+
+Choice D is $\sin 90^\circ = 1$. Choice B is $\cos 75^\circ$. Choice C is $\sin 15^\circ$.
 
 
 
@@ -210,7 +226,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. If $\sin a^\circ = \cos b^\circ$ for acute angles, then $a + b = 90$. So $(k + 6) + (3k + 4) = 90$, $4k = 80$, and $k = 20$.
+
+Choice D sets each angle to 45 without solving. Choices A and B come from setting $a = b$ or other errors.
 
 
 
@@ -229,7 +247,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. In triangle ABD, the right angle is at D, and $BD = 10$. Angle A is $20^\circ$, so angle ABD is $70^\circ$. From B, AD is the opposite side and BD is the adjacent side: $AD = 10 \tan 70^\circ$.
+
+Choice C would only be right if 10 were the side next to the $20^\circ$ angle, but 10 is BD, not AD. Choice B uses the $50^\circ$ angle from the other triangle. Choice D uses sine instead of tangent.
 
 
 
@@ -248,7 +268,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Since ABC is right at B and BD is an altitude, angle ABD equals angle C, which is $x^\circ$. In triangle ABD, $\tan x^\circ = \frac{AD}{BD}$, so $BD = \frac{1}{\tan x^\circ}AD$.
+
+In triangle BDC, $BD = \tan(x^\circ)DC$, so Choice D is upside down. Choices A and C do not match these ratios.
 
 
 
@@ -263,7 +285,7 @@ Answer: 30
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 30. In the rectangle, $AD = BC = 6\sqrt{3}$ and $CD = AB = 6$. In right triangle ACD, $\tan(\angle CAD) = \frac{CD}{AD} = \frac{6}{6\sqrt{3}} = \frac{1}{\sqrt{3}}$. So $\angle CAD = 30^\circ$.
 
 
 
@@ -282,7 +304,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Similar triangles have equal matching angles. Since A matches D, angle D equals angle A, so $\sin D = \sin A = 0.45$.
+
+Choice B is $1 - 0.45$. Choice A is about $\cos A$. The size of the triangles does not change the sine.
 
 
 
@@ -301,7 +325,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. In the right triangle, CB is the side adjacent to the $65^\circ$ angle and AC is the hypotenuse. So $\cos 65^\circ = \frac{3}{AC}$, and $AC = \frac{3}{0.4226} \approx 7.1$. The closest choice is 7.14.
+
+Choice C is $3 \tan 65^\circ$, which is AB. Choice A is $3 \cos 65^\circ$.
 
 
 
@@ -320,7 +346,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. In the right triangle, the hypotenuse is $3\sqrt{2}$ and a leg is 3. Then $\sin(\angle PRQ) = \frac{3}{3\sqrt{2}} = \frac{1}{\sqrt{2}}$, so the angle is $45^\circ$ (an isosceles right triangle).
+
+Choices A and D are the angles of a 30-60-90 triangle, which would need sides in the ratio $1 : \sqrt{3} : 2$.
 
 
 
@@ -339,7 +367,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Since ABC is similar to CBD, $\frac{AB}{BC} = \frac{BC}{BD}$, so $\frac{3}{4} = \frac{4}{BD}$ and $BD = \frac{16}{3}$. In right triangle CBD, the hypotenuse is $\sqrt{4^2 + \left(\frac{16}{3}\right)^2} = \frac{20}{3}$. So $\sin x^\circ = \frac{4}{20/3} = 0.6$.
+
+Since $0.5 \le 0.6 < 0.7$, the answer is B. Choice C would fit $\frac{4}{5} = 0.8$, which is the sine of the other acute angle.
 
 
 
@@ -350,7 +380,7 @@ Answer: 5/13
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{5}{13}$. The hypotenuse is 13 and the side opposite A is 12, so the side adjacent to A is 5. $\cos A = \frac{5}{13}$.
 
 
 
@@ -365,7 +395,7 @@ Answer: 38
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 38. In right triangle FHG, the angle at G is $45^\circ$, so $HG = FH = 14$. In right triangle FHE, $\tan 30^\circ = \frac{14}{EH}$, so $EH = 14\sqrt{3} \approx 14(1.73) = 24.22$. Then $EG = 24.22 + 14 = 38.22$, about 38 inches.
 
 
 
@@ -376,7 +406,7 @@ Answer: 12/5
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{12}{5}$. The right angle is at Y, so XZ is the hypotenuse. $XY = \sqrt{13^2 - 12^2} = 5$. For angle X, the opposite side is $YZ = 12$ and the adjacent side is $XY = 5$, so $\tan x^\circ = \frac{12}{5}$.
 
 
 
@@ -393,7 +423,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Point $(2, 2)$ is the same distance right and up, so segment OA makes a $45^\circ$ angle with the $x$-axis, where B lies. $45^\circ = \frac{\pi}{4}$ radians.
+
+Choice D is $90^\circ$. Choice C is $60^\circ$.
 
 
 
@@ -409,7 +441,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $\sin C = \cos C$ when the opposite and adjacent sides are equal, which happens at $45^\circ$, or $\frac{\pi}{4}$ radians.
+
+At $\frac{\pi}{3}$, $\sin C > \cos C$. At $\frac{\pi}{2}$, $\cos C = 0$.
 
 
 
@@ -428,7 +462,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The right angle is at C. The side opposite A is $BC = 8$, and the hypotenuse is $AB = 16$. So $\sin A = \frac{8}{16} = \frac{1}{2}$, and $A = 30^\circ = \frac{\pi}{6}$.
+
+Choice C is the other acute angle, B.
 
 
 
@@ -445,7 +481,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Each point is the same distance across and up (or down), so each makes a $45^\circ$ angle with the positive $x$-axis, one above and one below. Together, angle AOB is $90^\circ = \frac{\pi}{2}$.
+
+Choice A counts only one of the two $45^\circ$ angles.
 
 
 
@@ -460,7 +498,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Multiply by $\frac{\pi}{180}$: $210 \cdot \frac{\pi}{180} = \frac{7\pi}{6}$.
+
+Choice C is $150^\circ$. Choice B is $120^\circ$.
 
 
 
@@ -473,7 +513,7 @@ Answer: 4
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 4. Point $(1, 1)$ is the same distance right and up, so OB makes a $45^\circ$ angle with the $x$-axis. $45^\circ = \frac{\pi}{4}$, so $a = 4$.
 
 
 
@@ -490,7 +530,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Points A, O, and C lie on a straight line, which is $\pi$ radians. So $\angle COB = \pi - \frac{\pi}{6} = \frac{5\pi}{6}$.
+
+Choice C adds instead of subtracting. Choice D subtracts from $2\pi$.
 
 
 
@@ -507,7 +549,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. B is at $(-1, \sqrt{3})$. The reference angle with the negative $x$-axis has $\tan = \frac{\sqrt{3}}{1}$, so it is $60^\circ$. Measured from OA on the positive $x$-axis, the angle is $180^\circ - 60^\circ = 120^\circ = \frac{2\pi}{3}$.
+
+Choice A is the reference angle only.
 
 
 
@@ -524,7 +568,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. OA makes a $60^\circ$ angle with the positive $x$-axis ($\tan = \sqrt{3}$). OB makes $120^\circ$. The angle between them is $60^\circ = \frac{\pi}{3}$.
+
+Choice D is the angle from the $x$-axis to OB. Choice A is half the answer.
 
 
 
@@ -539,7 +585,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Supplementary angles add to $\pi$: $2B + B = \pi$, so $B = \frac{\pi}{3}$.
+
+Choice C is angle A.
 
 
 
@@ -558,7 +606,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $\sin A = \cos C$ for acute angles means A and C are complementary: $A + C = 90^\circ$. So $B = 180^\circ - 90^\circ = 90^\circ$.
+
+The other choices do not leave a sum of $90^\circ$ for A and C.
 
 
 
@@ -575,7 +625,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. A is on the positive $x$-axis, and B is in the second quadrant on the line that makes a $45^\circ$ angle with the negative $x$-axis. So angle AOB is $180^\circ - 45^\circ = 135^\circ = \frac{3\pi}{4}$.
+
+Choice A is the reference angle only. Choice C is $270^\circ$.
 
 
 
@@ -586,7 +638,7 @@ Answer: 3/5
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{3}{5}$. For any angle, $\sin(90^\circ - x^\circ) = \cos x^\circ$. So the value is $\frac{3}{5}$.
 
 
 `});

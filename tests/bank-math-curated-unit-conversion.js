@@ -18,7 +18,7 @@ Answer: 8400
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 8400. A week has 7 days: $1{,}200 \times 7 = 8{,}400$ vehicles.
 
 
 
@@ -33,7 +33,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $28 \times 1{,}000 = 28{,}000$ meters.
+
+Choices A and B divide instead of multiplying.
 
 
 
@@ -48,7 +50,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. One square mile is $5{,}280^2 = 27{,}878{,}400$ square feet. So $\frac{14{,}217{,}984}{27{,}878{,}400} \approx 0.51$ square miles.
+
+Choice C divides by 5,280 only once; area needs the square.
 
 
 
@@ -63,7 +67,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. His rate is $\frac{12}{x}$ napkins per minute. In $y$ hours there are $60y$ minutes: $\frac{12}{x} \cdot 60y = \frac{720y}{x}$.
+
+Choice D swaps $x$ and $y$. Choices A and B are upside down.
 
 
 
@@ -80,7 +86,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Steve: $\frac{12}{8} = 1.5$ hours. Adam: $\frac{12}{6} = 2$ hours. The difference is 0.5 hour, or 30 minutes.
+
+Choice A uses the race length. Choice C uses the wrong times.
 
 
 
@@ -97,7 +105,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Her rate is $\frac{2.5}{50} = 0.05$ mile per minute. In 2 hours (120 minutes): $0.05 \times 120 = 6$ miles.
+
+Choice B uses 100 minutes.
 
 
 
@@ -112,7 +122,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. In 60 minutes it fills $c$ cartons, so in 1 minute it fills $\frac{c}{60}$. In 5 minutes: $\frac{5c}{60}$.
+
+Choice A counts boxes, not cartons. Choice B multiplies by 60 instead of dividing.
 
 
 
@@ -127,7 +139,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. She worked $5 + 4 = 9$ hours. At 4 deliveries per hour, that is 36 deliveries. At \\$5 each: $36 \times 5 = 180$ dollars.
+
+Choice A is the number of deliveries. Choice B uses 15 deliveries per hour.
 
 
 
@@ -142,7 +156,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. 9.5 years is about $9.5 \times 365 \times 24 \approx 83{,}220$ hours. Speed: $\frac{4.67 \times 10^9}{83{,}220} \approx 5.61 \times 10^4$ miles per hour.
+
+Choice B uses days instead of hours. Choice A uses only the number of years in some form.
 
 
 
@@ -159,7 +175,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. 3 miles is $3 \times 5{,}280 = 15{,}840$ feet. In furlongs: $\frac{15{,}840}{660} = 24$.
+
+The other choices use the wrong conversion.
 
 
 
@@ -176,7 +194,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $3.5 \times 43{,}560 = 152{,}460$ square feet. Divide by 9: $16{,}940$ square yards.
+
+Choice A multiplies by 9 instead of dividing.
 
 
 
@@ -193,7 +213,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $11.9 \times 14 = 166.6$ pounds, and $166.6 \times 16 = 2{,}665.6$ ounces.
+
+Choice C adds instead of multiplying. Choice D divides.
 
 
 
@@ -210,7 +232,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $0.1$ pound is $1.6$ ounces, which is $1.6 \times 28.35 = 45.36$ grams. He pays 80% of \\$40, or \\$32 per gram: $45.36 \times 32 \approx 1{,}451$ dollars.
+
+Choice D uses the full \\$40 price. Choice A forgets to convert to grams.
 
 
 
@@ -225,7 +249,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. 300 million meters is 300,000 kilometers, per second. Multiply by 60: $18{,}000{,}000 = 1.8 \times 10^7$ kilometers per minute.
+
+Choice D forgets to convert meters to kilometers. Choice A divides by 60.
 
 
 

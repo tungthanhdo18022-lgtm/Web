@@ -22,7 +22,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The random sample represents the whole club. 45% of the 120 members is $0.45 \times 120 = 54$.
+
+Choice A is the percent, not a number of members. Choice C is the number who plan to compete.
 
 
 
@@ -37,7 +39,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. With the margin of error, between $75\% - 4\% = 71\%$ and $75\% + 4\% = 79\%$ of all 60,000 students did not support the system. That is between 42,600 and 47,400. Only 43,800 is in that range.
+
+Choices A and B are based on the 5,000 surveyed, not all 60,000 students. Choice C is far too low.
 
 
 
@@ -59,7 +63,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. In the sample, $\frac{441}{630} = 70\%$ chose the art museum and 30% chose the planetarium. The difference is 40%. For 2,520 students: $0.4 \times 2{,}520 = 1{,}008$.
+
+Choice D is the number expected to choose the art museum. Choice B is the number expected to choose the planetarium.
 
 
 
@@ -76,7 +82,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The sample gives $\frac{70}{200} = 35\%$. With a 6% margin of error, the true percent is plausibly between 29% and 41%.
+
+Choice C ignores the margin of error. Choices A and D give only one side of the range.
 
 
 
@@ -93,7 +101,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. In the bar graph, energy used by appliances and electronics is lower in homes built after 2000, while the number of appliances went up 15%. So lower energy use per appliance goes along with more appliances in each house.
+
+Choices A and B describe the opposite pattern. Choice D is false because appliance energy use went down.
 
 
 
@@ -108,7 +118,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The sample came from that day’s output, so the confidence interval is about the true average life of that day’s batteries.
+
+Choices B and D reach beyond the batteries sampled from. Choices C and D also misread the interval as a statement about individual batteries instead of the average.
 
 
 
@@ -123,7 +135,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Students chose whether to attend; they were not randomly assigned. Students who chose to attend may have been different in other ways, so no cause-and-effect conclusion can be made.
+
+Choices A, B, and C all claim cause and effect, which this study cannot show.
 
 
 
@@ -138,7 +152,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The cars were randomly chosen from this factory and randomly split into two groups, so the result can be applied to cars made at this factory.
+
+Choice B goes beyond this factory’s cars. Choice C compares with changes that were never tested. Choice A overstates how sure we can be about the size of the effect.
 
 
 
@@ -164,7 +180,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. At Pembroke, $\frac{25}{200} \times 1{,}800 = 225$ students are expected to have 4 pets. At Elkwood, $\frac{25}{200} \times 2{,}000 = 250$. Elkwood has 25 more.
+
+Choice A only compares the survey counts, which are equal, without scaling up to each school’s size. Choice D compares the school sizes.
 
 
 `});

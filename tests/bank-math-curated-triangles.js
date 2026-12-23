@@ -26,7 +26,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The triangles are similar, so angle B equals angle E, $52^\circ$. Triangle ABC has a right angle at A, so angle C is $90^\circ - 52^\circ = 38^\circ$.
+
+Choice B is angle B. Choices C and D are supplements, $180 - 52$ and $180 - 38$.
 
 
 
@@ -41,7 +43,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Triangle S has perimeter $3 \times 9 = 27$. Triangle T has perimeter $\frac{27}{3} = 9$, so each side is 3 inches.
+
+Choice B is the perimeter of T. Choice D is the perimeter of S.
 
 
 
@@ -56,7 +60,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $180 - 73 - 35 = 72^\circ$.
+
+Choice C is $73 + 35$. Choice A is $73 - 35$.
 
 
 
@@ -71,7 +77,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $\frac{1}{2}m(m + 5) = 18$, so $m^2 + 5m - 36 = 0$ and $(m + 9)(m - 4) = 0$. A length is positive, so $m = 4$.
+
+Choice B is the base when $m = 4$. Choice D forgets the $\frac{1}{2}$.
 
 
 
@@ -86,7 +94,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. In a 30-60-90 triangle, the sides are $x$, $x\sqrt{3}$, and $2x$. With $x = 15$: 15, $15\sqrt{3}$, and 30. The perimeter is $45 + 15\sqrt{3}$.
+
+Choice B leaves out the hypotenuse.
 
 
 
@@ -104,7 +114,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Two triangles are similar if two pairs of angles match. With I, angle C is $180 - 77 - 40 = 63^\circ$. With III, angle Y is $180 - 77 - 63 = 40^\circ$. So all angles match, and the triangles are similar.
+
+Choice C gives B = 40 and Y = 50, which do not match. Choice A ignores that one angle alone is not enough.
 
 
 
@@ -123,7 +135,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. In the figure, $z$ is the hypotenuse, so $x^2 + y^2 = z^2$. Then $y = \sqrt{12^2 - 5^2}$.
+
+Choices B, C, and D do not use the Pythagorean theorem correctly.
 
 
 
@@ -140,7 +154,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Both triangles have a $35^\circ$ angle and a $43^\circ$ angle. Two matching angles are enough to show the triangles are similar.
+
+Side lengths and the third angle are not needed.
 
 
 
@@ -153,7 +169,7 @@ Answer: 5
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 5. The other leg is $\sqrt{56^2 - 16^2} = \sqrt{3{,}136 - 256} = \sqrt{2{,}880} = \sqrt{576 \cdot 5} = 24\sqrt{5}$. So $s = 5$.
 
 
 
@@ -170,7 +186,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. In similar triangles, matching angles are equal. B matches E, so angle E is $30^\circ$.
+
+The side ratio $\frac{1}{3}$ changes sizes, not angles.
 
 
 
@@ -191,7 +209,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Since $\overline{BD} \parallel \overline{AE}$, triangles CBD and CAE are similar. From the figure, $CB = 6$ and $CA = 6 + 9 = 15$, so the scale factor is $\frac{6}{15} = \frac{2}{5}$. Then $BD = \frac{2}{5} \times 30 = 12$.
+
+Choice A uses the wrong ratio. Choice D is a side of the larger triangle.
 
 
 
@@ -208,7 +228,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The right angle is at A, so $\overline{BC}$ is the hypotenuse: $x^2 + AC^2 = y^2$. So $AC = \sqrt{y^2 - x^2}$.
+
+Choice C treats $AC$ as the hypotenuse. Choices A and D do not use the squares.
 
 
 
@@ -229,7 +251,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Since $\overline{AB} \parallel \overline{DE}$, triangles ABC and EDC are similar, with scale factor $\frac{AB}{DE} = \frac{12}{4} = 3$. Side BC matches side DC, so $BC = 3 \times 5 = 15$ meters.
+
+Choice C matches BC with EC, which is the wrong pair. Choice A is AB.
 
 
 
@@ -250,7 +274,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $\angle DCA$ is an exterior angle of triangle ABC, so it equals the sum of the two far angles: $105 = 35 + \angle ABC$. So $\angle ABC = 70^\circ$.
+
+Choice D is $\angle ACB = 180 - 105$. Choices A and B come from other errors.
 
 
 
@@ -267,7 +293,7 @@ Answer: 50
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 50. The segments across the triangle are parallel to the base, so they split $\overline{BD}$ in the same ratio as $\overline{AB}$: $x : 3x : 5x$, which is 9 parts. Each part of $BD$ is $\frac{90}{9} = 10$. The bottom part, $DE$, is 5 parts: $5 \times 10 = 50$.
 
 
 
@@ -282,7 +308,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The sun makes similar triangles: $\frac{0.7}{2} = \frac{h}{15}$. So $h = 15 \times 0.35 = 5.25$ meters.
+
+Choice C uses the wrong ratio. Choice A divides instead of multiplying.
 
 
 
@@ -301,7 +329,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. In triangle ABD (30-60-90), $AD = 3$, so $BD = \frac{3}{\sqrt{3}} = \sqrt{3}$. In triangle BDC (45-45-90), $BC = BD\sqrt{2} = \sqrt{3} \cdot \sqrt{2} = \sqrt{6}$.
+
+Choice B uses $BD = 3$. Choice A uses $BD = 1$.
 
 
 
@@ -322,7 +352,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The route makes a right triangle with hypotenuse 57 and one leg 25. The west leg is $\sqrt{57^2 - 25^2} = \sqrt{3{,}249 - 625} = \sqrt{2{,}624} \approx 51.2$, so about 51 miles.
+
+Choice B subtracts $57 - 25$. Choice D adds the squares.
 
 
 
@@ -337,7 +369,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The angles add to $\pi$: $\pi - \frac{\pi}{4} - \frac{\pi}{3} = \frac{12\pi - 3\pi - 4\pi}{12} = \frac{5\pi}{12}$.
+
+Choice B is $\frac{\pi}{4} + \frac{\pi}{3}$. Choices C and D are too large to fit in a triangle with these angles.
 
 
 
@@ -348,7 +382,7 @@ Answer: 9.9
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 9.9. The detour is the two legs of a right triangle with hypotenuse 29. The north leg is $\sqrt{29^2 - 13^2} = \sqrt{672} \approx 25.92$. The detour is $13 + 25.92 = 38.92$ miles, which is $38.92 - 29 \approx 9.9$ more miles.
 
 
 `});
