@@ -777,11 +777,13 @@ A. novels, though,
 B. novels, though:
 C. novels though
 D. novels. Though,
-Answer: D
+Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “His literary career goes beyond writing novels, though” is a complete clause; here “though” is an adverb meaning “however.” The next clause, “he is also the founder of an independent newspaper …,” explains how his career goes beyond novels. A colon can join two independent clauses when the second explains the first.
+
+Choice A joins two independent clauses with only commas, a comma splice. Choice C has no punctuation, a run-on. Choice D starts a new sentence with “Though,” which as a sentence-opening adverb is not standard and does not attach to the first clause.
 
 44.
 
@@ -3195,11 +3197,13 @@ A. though, in practice,
 B. though in practice,
 C. though: in practice,
 D. though; in practice
-Answer: A
+Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Mitchell’s work is not solely theoretical, though” is a complete clause; “though” here is an adverb meaning “however.” The next clause, “in practice, she frequently conducts excavations …,” explains how her work goes beyond theory. A colon joins two independent clauses when the second explains the first, and “in practice” is an introductory phrase followed by a comma.
+
+Choice A uses only commas, so two independent clauses are joined by a comma splice. Choice B reads “though” as “although,” which makes no sense: doing excavations does not contrast with work that is “not solely theoretical.” Choice D leaves out the comma after the introductory phrase “in practice.”
 
 179.
 
@@ -5395,7 +5399,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “She serves in the army for ten years and receives awards for her service from the Chinese emperor” is a complete sentence, and “Her fellow soldiers find out she is a woman only after …” is another. A period separates them.
+
+Choice A puts a semicolon before “and,” which is not used when a conjunction already joins the clauses. Choice B joins two independent clauses with only a comma, a comma splice. Choice C uses “and” with no comma, a run-on that also makes it seem the emperor and her fellow soldiers both gave awards.
 
 302.
 
@@ -5411,7 +5417,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The second most abundant mineral in the Earth’s crust” is an interruption that renames quartz. It is opened with a dash after “Quartz,” so it must be closed with a dash before the verb “is composed.”
+
+Choice A never closes the interruption. Choices B and C close it with a comma and a colon, which do not match the opening dash.
 
 303.
 
@@ -5427,7 +5435,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Here “for” is a conjunction meaning “because.” “Historian Stephen Pfann dismisses this theory” and “he suggests that the Holy Grail was … a cup made of clay” are two independent clauses, and a comma before “for” correctly joins them.
+
+Choice A uses both “and” and “for,” which stacks two conjunctions. Choice B also stacks “and for” and has no comma. Choice D leaves out the comma, so “theory for he suggests” reads as if “for” were a preposition.
 
 304.
 
@@ -5443,6 +5453,8 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence ends after “the first-ever women’s-only bank.” The next sentence is “Howe promised a high rate of return on savings accounts but paid those returns with money from new depositors.” A period separates them.
+
+Choice B uses “and” with no comma, a run-on. Choice C joins two independent clauses with only a comma, a comma splice. Choice D has no punctuation, a run-on.
 
 `});

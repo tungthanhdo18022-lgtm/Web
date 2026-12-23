@@ -25,7 +25,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that the poem shows a conflict between the promise of the American Dream and the reality of American life. In this quotation, America is “The land that never has been yet— / And yet must be.” It captures both the dream of freedom and the fact that this dream has not come true.
+
+Choice A shows only the dream. Choice B shows only the reality of greed. Choice C shows only the hardship of the people. None of these shows the two sides together.
 
 2.
 
@@ -41,7 +43,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that the king tells his companions he wants to travel again. In this line he speaks directly to them (“Come, my friends”) and says it is “not too late to seek a newer world.” It shows both parts of the claim.
+
+Choice A looks back on past travels. Choice B shows his restlessness but does not address his friends or mention travel. Choice C hints at future deeds but says nothing about travel or companions.
 
 3.
 
@@ -57,7 +61,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Harold’s actions toward Polly hint at his feelings. Here he presses her hand “very warmly” and whispers earnest wishes in her ear, which makes her blush. These are actions that reveal his feelings.
+
+Choice A shows his feelings about the whole family. Choice B shows he enjoys her conversation but describes no action toward her. Choice C describes his private thoughts, not actions that hint at them.
 
 4.
 
@@ -73,7 +79,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The team’s hypothesis is that parasites may wait until hosts are more developed, since older hosts give more food. If the Phora attacked larval bees much more often than eggs, that would support it.
+
+Choice A shows no preference for either stage. Choice B shows the flies found eggs more easily, which does not support the hypothesis. Choice D suggests a preference for eggs, which would weaken it.
 
 5.
 
@@ -89,7 +97,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The student claims Alvarez’s work introduces readers to the inequality of health care access in poor countries. A novel about a Dominican family that relies on a volunteer organization for health care shows that inequality through a relatable story.
+
+Choice B is about escaping a dictator, not health care. Choice C is about her immigrant experience. Choice D is about her husband, not her writing.
 
 6.
 
@@ -105,7 +115,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Wei’s hypothesis is that more varied tooth scratches mean a more varied diet. If modern panda teeth, from animals that eat only bamboo, can show the same variety of scratches depending on the type of bamboo, then varied scratches do not prove a varied diet. This undermines the hypothesis.
+
+Choice A is expected and does not challenge anything. Choice C is about evolution, not what scratches reveal. Choice D, if anything, fits the idea that varied scratches mean a varied diet.
 
 7.
 
@@ -121,7 +133,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Strafstrom hypothesizes that this spider catches prey without a web by using its large eyes and the vibration-sensing ability of its legs. If it caught prey in a webless enclosure while other spiders could not, that would support the idea that it has special non-web senses.
+
+Choice A relies on webs, which goes against the hypothesis. Choice B suggests those same traits are not enough, which weakens it. Choice C shows some individuals use webs, which does not support it.
 
 8.
 
@@ -137,7 +151,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that John G. is dependable and well-behaved. Calling him “a gentleman and a soldier, every inch of him,” with blue ribbons and twelve years of trust from “A” Troop, shows both qualities.
+
+Choice A only says he was ridden into the storm. Choice B shows him stepping nervously. Choice C shows he is fit and brave for his age, not well-behaved or reliable.
 
 9.
 
@@ -153,7 +169,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that the novel contrasts the narrator’s morality with the immorality of the people around him. He says, “I am one of the few honest people that I have ever known,” setting his honesty against others’ lack of it.
+
+Choice B is about summer and renewal. Choice C is about his mixed feelings toward life. Choice D says decency is unequally given at birth but does not clearly contrast him with his acquaintances.
 
 10.
 
@@ -171,7 +189,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis is that carrots grown in sand will be longer than those grown in clay. The graph shows that both Bolero and Nantes carrots grew longer in sand than in clay.
+
+Choice A compares the two varieties with each other, not sand with clay. Choice C says Nantes carrots grew longer in clay, which would weaken the hypothesis. Choice D gives a maximum length that says nothing about sand versus clay.
 
 11.
 
@@ -190,7 +210,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the table, the row for 2022 and the column for New South Wales meet at 864 millimeters.
+
+Choice A is Tasmania in 2020. Choice C is Victoria in 2022. Choice D is Tasmania in 2022.
 
 12.
 
@@ -208,7 +230,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The psychologist concludes that short-term memory has a limit. If subjects kept reciting more words in Trial 4 when they were given more words, then no limit has been reached yet, which weakens the conclusion.
+
+Choice A is only about words given, not recalled. Choice B misreads the graph: subjects cannot recite more words than they were given. Choice D shows perfect recall at one list size, which does not test whether a limit exists at larger sizes.
 
 13.
 
@@ -227,7 +251,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that the share of people in farming does not track where people live. Belize (16.80) and El Salvador (16.29) have almost the same share in agriculture, yet Belize’s urban share (45.87) is far lower than El Salvador’s (72.75). Similar farm work, very different living patterns: no strong correlation.
+
+Choice A is false: Costa Rica has the highest urban percentage. Choice B is false: Belize has the highest agricultural share but the lowest urban share. Choice D is false: Panama’s urban share (68.06) is lower than El Salvador’s (72.75).
 
 14.
 
@@ -246,7 +272,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The example must contrast O+ (most common) with B+ (least common) in the same region. In Asia, O+ is 37 percent and B+ is 25 percent, which completes the example.
+
+Choices A and C give O+ figures from other regions, so they do not show the O+ versus B+ contrast. Choice B gives B+ in Africa, a different region from the Asia figure it is being compared to.
 
 15.
 

@@ -25,7 +25,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that Finlay proposed that mosquitoes spread yellow fever, that other researchers rejected the idea, and that Reed’s experiment with volunteers gave “the first concrete demonstration” that the disease comes from infected mosquitoes. In short, Reed’s experiment gave firm evidence for a colleague’s (Finlay’s) theory.
+
+Choice A is wrong because the text shows that the origin of the disease was in fact determined. Choice C is wrong because Reed studied how the disease spreads, not its symptoms, and the text does not call his method a new invention. Choice D is wrong because the text says nothing about curing patients.
 
 2.
 
@@ -43,7 +45,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mrs. Kearney was waiting “for some suitor to brave it and offer her a brilliant life,” but the young men she met “were ordinary and she gave them no encouragement.” This shows she had standards for a husband: ordinary men did not meet them.
+
+Choice B is wrong because she hid her romantic desires, eating Turkish Delight “in secret.” Choice C is wrong because no one criticizes her for rudeness; she simply gave the men no encouragement. Choice D is wrong because the text never says the suitors behaved badly; they were only “ordinary.”
 
 3.
 
@@ -59,7 +63,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says it was long believed that Earth is the only planet with tsunamis. De Blasio’s team found evidence of a landslide on Mars whose path could only have been caused by a massive volume of water. This supports the idea that a tsunami happened somewhere other than Earth.
+
+Choice B is wrong because the research is about Mars, not past tsunamis on Earth. Choice C is wrong because the text does not discuss human life on Mars. Choice D is wrong because the text says nothing about building a timeline of changes on Mars.
 
 4.
 
@@ -75,7 +81,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Gerard is so devoted to reading and penmanship that he skips meals, stays up late with candles, and becomes so skilled that he ends up teaching the monks who taught him. His dedication shapes both his lifestyle (meals, late nights) and the people around him (the monks).
+
+Choice B is wrong because the text does not say Gerard is a monk or that his health is in danger. Choice C is wrong because he does not refuse to learn; he simply becomes more skilled than his teachers. Choice D is wrong because he stays up late to read and write, not to pray.
 
 5.
 
@@ -91,7 +99,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes Ramula’s experiment: lupines in soil with microbiota grew much larger and produced a stronger scent that keeps snails away. The study looks at one possible reason the plants grow and thrive: the bacteria in their roots.
+
+Choice B is wrong because the text does not criticize other researchers. Choice C is wrong because the effects in the study were clear, not hard to observe. Choice D is wrong because, although the study is about an invasive species, the text focuses on why lupines thrive, not on a threat the study tried to address.
 
 6.
 
@@ -107,7 +117,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text states directly that Ethelyn “was of an envious disposition” and that “she always wanted the belongings of someone else.”
+
+Choice A is wrong because the text never says she wants to be like her parents; they simply indulge her. Choice C is wrong because she wants to go to New York only because she envies the hotel, not because she loves to travel. Choice D is wrong because winter is mentioned only as the time she hopes to stay in New York.
 
 7.
 
@@ -123,7 +135,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. According to the text, Baeyer’s Strain Theory held that “molecular rings were two-dimensional,” meaning they lay flat, like flat circles.
+
+Choice A is wrong because the text does not say Baeyer treated civetone differently. Choice B is wrong because his theory said rings could hold no more than 8 atoms. Choice D is the opposite of his view: he believed more pressure made larger rings less stable.
 
 8.
 
@@ -139,7 +153,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Meg “didn’t brighten,” and her burden of “four spoiled children” seemed “heavier than ever.” She does not even have the heart to make herself pretty as usual. All of this shows that she feels overwhelmed by caring for the children.
+
+Choice A is wrong because she does not even get ready as usual, so she is not delaying her work by dressing up. Choice C is wrong because she is gloomy, not calm and helpful. Choice D is wrong because she normally enjoys looking nice; she just lacks the energy today.
 
 9.
 
@@ -155,7 +171,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text explains that, because it was seen as improper for women to have literary careers, Austen chose to publish anonymously. Even as her novels became popular, she kept the secret, so they were not credited to her.
+
+Choice B is wrong because the text does not claim anonymity is the “most efficient” method. Choice C is wrong because the text does not judge her choice as unethical. Choice D is wrong because her family kept her secret; nothing suggests they urged her to take credit.
 
 10.
 
@@ -171,7 +189,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Horowitz assessed dogs’ interest “based on the amount of time dogs spent sniffing” each sample. In other words, she measured sniffing time.
+
+Choice A is wrong because the text does not mention how the dogs approached the urine. Choice C is wrong because the experiment compared a dog’s own urine with its own urine mixed with oil, not other dogs’ urine. Choice D is wrong because facial reactions are not mentioned.
 
 11.
 
@@ -189,7 +209,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator says there was “a strong family resemblance between them” and compares them to two medals “struck from the same matrix.” They look alike.
+
+Choice B is wrong because the comparison to Greek medals is a figure of speech, not a statement about heritage. Choice C is wrong because only the grandfather is said to look younger than his age. Choice D is wrong because “side by side” describes how they look next to each other; the granddaughter is weeping near him, not lying down.
 
 12.
 
@@ -205,7 +227,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains that recovery programs usually aim for complete abstinence, but some experts argue that harm reduction, which focuses on reducing substance use, can be a useful step toward recovery. The word “However” and the phrase “Some experts argue” show that this view goes against the usual approach.
+
+Choice A is wrong because the text does not discuss people who use several programs. Choice B is wrong because the text does not say harm reduction has been proven more effective. Choice D overstates the experts’ view: they want programs to consider other paths, not to call abstinence problematic.
 
 13.
 
@@ -230,7 +254,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker hopes her loved one needs her “as flowers need the sun.” Just as flowers need the sun, the loved one needs her, so she provides something that is needed.
+
+Choice A is wrong because the poem compares her to the sun only in being needed, not in shining on others. Choice C is wrong because the speaker and her loved one are alone together. Choice D is wrong because the speaker is awake; it is the rest of the world that is asleep.
 
 14.
 
@@ -246,7 +272,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Although the text mentions Escoffier’s inventions, it says it is his cookbook Le Guide Culinaire that “makes Escoffier a legend.” The rest of the text explains why it was pivotal and is still “one of the leading texts on cuisine.” The main idea is that this large cookbook is highly influential.
+
+Choice A is wrong because the text does not say readers were encouraged to invent their own recipes. Choice B is wrong because nothing suggests the book was overlooked at first. Choice C focuses on the bouillon cube, which is mentioned only in passing.
 
 15.
 
@@ -263,7 +291,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sam is already “in a fit of temper,” and his mood “did not lessen” as he looked at the gray sky and its “promise of a dismal day.” The poor weather keeps his bad mood going and makes it worse.
+
+Choice B is wrong because the text does not say his father upset him. Choice C is wrong because nothing says he usually goes outside to feel better. Choice D misreads “as a matter of fact,” which simply means “in fact” and does not describe how Sam reacts.
 
 16.
 
@@ -279,7 +309,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text states that Miyazaki works on animated films and is “Drawing from Japanese elements” as he crafts his stories, such as the nature spirits in Princess Mononoke.
+
+Choice A is wrong because nature spirits are one example from one film, not his general source of inspiration. Choice C is wrong because Western influences are not mentioned. Choice D goes beyond the text: it says what his films show, not what he believes they will make people do.
 
 17.
 
@@ -297,7 +329,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the girl had “some mystic and adorable quality that Miss Julie could not name.” Miss Julie is enchanted by the girl but cannot describe why.
+
+Choice A is wrong because the girl’s face is only compared to a kitten’s. Choice B is wrong because it is the girl, not Miss Julie, who stands still. Choice C is wrong because the text does not say she enjoys dressing girls in general.
 
 18.
 
@@ -313,7 +347,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Cah Moo honors her heritage by writing in Yucatec, a Mayan language, but she breaks with tradition: Maya authors usually write short works about myths or Mayan culture, while she wrote a novel set in modern times about a revolutionary leader.
+
+Choice A is wrong because the text says she does not retell myths. Choice C is wrong because the text does not say she draws equally on Mexican heritage. Choice D is wrong because the text does not mention criticism of colonial powers or of her culture.
 
 19.
 
@@ -331,7 +367,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The cook was waiting anxiously “without knowledge of what lunch was to consist of” and wandered the house “seeking a mistress … who would tell her what to cook.” She finally goes to Lady Caroline to find out what to make for lunch.
+
+Choice A is wrong because her agitation is about lunch, not the condition of the kitchen. Choice C is wrong because she has no planned menu; that is the problem. Choice D is wrong because Francesca only told her where Lady Caroline was; she did not send a message.
 
 20.
 
@@ -347,7 +385,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Einstein proposed gravitational waves in 1911, but they “remained unproven until 2016,” when scientists measured them directly with LIGO. The text describes how this “first direct observation” worked. The main idea is that scientists now have clear evidence that gravitational waves exist.
+
+Choice A is wrong because measuring light patterns is the method, not the main point, and the text does not call it a new invention. Choice B is wrong because the text never calls the two detectors the “most critical factor.” Choice C is wrong because the text does not say the violent events make the waves hard to measure.
 
 21.
 
@@ -363,7 +403,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Small brain size had “always” been thought to mean a less complex structure. Homo naledi had a small brain but a structure similar to that of modern humans. This was the first sign that brain size and brain complexity may not go together.
+
+Choice A is wrong because the text says nothing about a timeline of brain evolution. Choice C is wrong because the text is about complexity, not brain shape, and does not say this was the first similar brain. Choice D is wrong because Homo naledi’s brain was about the same size as a known species, so it did not widen the range of sizes.
 
 22.
 
@@ -379,7 +421,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that Wickramasinghe supports panspermia, the idea that life on Earth came from microorganisms carried here from space, and that he has offered evidence for it (microorganisms high in the atmosphere, organic molecules in space dust and comets).
+
+Choice A is wrong because the text calls the theory controversial but does not say others reject it. Choice C overstates the case: the text says he uses data to argue for it, not that most data strongly support it. Choice D makes a claim the text does not make.
 
 23.
 
@@ -395,7 +439,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes how society had done Valjean “nothing but harm,” every contact “had been a blow,” and he moved “from suffering to suffering.” He has clearly suffered in his life.
+
+Choice A is the opposite of his view: society has only harmed him. Choice B is wrong because “life is a war” is a figure of speech, not a real battle. Choice C is wrong because the text mentions his mother and sister only as the last people who were kind to him in childhood.
 
 24.
 
@@ -411,7 +457,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Biologists are concerned because “reef coverage has declined significantly since 1950.” This means the reef once covered a much larger area than it does now.
+
+Choice A is wrong because the text does not say the reef is too large for new reefs. Choice B misreads the text: fertilizers are part of the pollution that harms the reef, not something it needs. Choice C is wrong because the text says the reef can regenerate if pollution is controlled.
 
 25.
 
@@ -429,7 +477,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Stephen imagines a priest’s face that is “sour-favoured and devout, shot with pink tinges of suffocated anger.” “Suffocated” anger is anger that is held in and not shown. This suggests the priests repress their emotions.
+
+Choice B is wrong because the priests’ faces show no joy or celebration. Choice C is wrong because the anger is still there, just held down. Choice D is the opposite: the anger is “suffocated,” not openly expressed.
 
 26.
 
@@ -459,7 +509,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator says, “I am called pumpkins,” and later, “I am a jack-o’-lantern.” It spots the hills with yellow balls and lights the cornfields with orange clusters, just as pumpkins do in autumn.
+
+Choice A is wrong because the children are separate from the narrator; they circle around it. Choice C is wrong because the children sing ghost songs, but the narrator is not a ghost. Choice D is wrong because autumn is when the narrator appears, not what it is.
 
 27.
 
@@ -480,7 +532,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Amory calls his mother by her first name, “Beatrice,” which the text calls “quaint” and says she “encouraged.” She tells him to stay in bed and has breakfast brought up, and she shares her feelings with him freely. This is an unusually friendly, casual relationship for a mother and son.
+
+Choice A is wrong because nothing in the text is religious. Choice C is wrong because using her first name is something she encourages, not a sign of disrespect. Choice D is the opposite of their warm, familiar exchange.
 
 28.
 
@@ -497,7 +551,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Joe leads the battles, never loses, ends each fight with a “dance of victory,” and plays “too fiercely” for the younger, more timid boys. His personality is forceful.
+
+Choices A and C are wrong because Joe does not give way to the others; he always wins. Choice D is wrong because nothing suggests that he lies or cheats.
 
 29.
 
@@ -514,7 +570,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Stanton argues that “the wheel of progress moves onward” toward “greater freedom and equality,” that those who block it “have invariably been ground to powder,” and that only those who “roll on the triumphal car of progress” are remembered. Her point is that progress toward equality cannot be stopped, so leaders should accept it rather than resist it.
+
+Choice A is wrong because Andrew Johnson is only an example that supports her larger point. Choice C is the opposite of her argument. Choice D is wrong because the snake is a single comparison, not a call to learn from animals.
 
 30.
 
@@ -531,7 +589,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Du Bois says he “can easily believe” that some, even many, slaves were happy, but he insists that the songs as a whole are “the music of an unhappy people.” He partly accepts the claim but mostly doubts it: qualified skepticism.
+
+Choice A is wrong because he disagrees with the overall claim. Choice C is too strong, since he admits it may be true of some. Choice D is wrong because his tone is serious and sorrowful, not hopeful.
 
 31.
 
@@ -547,7 +607,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The birds and honeysuckle have a mutualist relationship: both benefit. Birds get food, and the plant gets its seeds spread. In the same way, oxpeckers get food by eating insects, and zebras are rid of harmful pests.
+
+Choice A describes whales eating krill, which helps only the whales. Choice B describes behavior within one species, not a relationship between two. Choice D describes humans eating eggs, which does not benefit the chickens.
 
 32.
 
@@ -564,7 +626,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator says Jim was “an obscure young lawyer, struggling to make his way” when “his career was suddenly advanced by a brilliant marriage” to the daughter of a distinguished man. This suggests he married her because it helped his career.
+
+Choices A and C are wrong because the narrator never mentions love or admiration for her mind. Choice D is wrong because the text says she married him out of bravado, not sympathy for his poverty.
 
 33.
 
@@ -587,7 +651,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker lists the visible achievements he will not leave behind: inventions, a wealthy gift, brave deeds, literary success. Instead he leaves “only a few carols … For comrades and lovers.” He values his connection with people over public success.
+
+Choice A is the opposite: he values his songs over practical achievements. Choice C is wrong because he lists literary success as one thing he does not have, not as the meaning of American success. Choice D is wrong because the poem does not link technology to music.
 
 34.
 
@@ -605,7 +671,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Clarinda is weeping and pleads, “Is there no way?” Her father keeps telling her she “must not weep” and finally answers “No!” with “terrible finality.” He is impatient with her concerns and brushes them aside.
+
+Choice A is wrong because his final answer is harsh, not patient. Choice C is wrong because he is certain, not confused. Choice D is wrong because he does not try to understand her feelings.
 
 35.
 
@@ -622,7 +690,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Marija had nothing to take with her except her strong arms “and the word ‘job,’ laboriously learned.” If she had to work hard just to learn one English word, her English must be very limited.
+
+Choices A, B, and C all describe much greater skill than the text shows: she seems to know only a single word.
 
 36.
 
@@ -638,7 +708,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Antigenic shift happens when genes from two strains in an animal (such as a bird strain and a human strain) mix and produce “novel proteins to which the entire human race is vulnerable.” Antigenic drift is only “many point mutations over time.” Mixing whole gene segments across species makes a bigger change than small mutations.
+
+Choices A and B pick drift, which the text describes as a slow build-up of small mutations. Choice C picks shift but gives the wrong reason: both processes involve replication; what makes shift larger is the exchange of genes between strains from different species.
 
 37.
 
@@ -656,7 +728,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator says printing “has changed the destiny of Europe,” “has governed opinion,” and “has reigned despotically over the mind of man” since 1436. He sees its past impact as extremely significant, even though he predicts its decline.
+
+Choice B is the opposite of his view. Choice C takes “despotically” too literally: he uses it to show how powerful printing has been, not to call it cruel. Choice D is wrong because nothing in the text is about war.
 
 38.
 
@@ -675,7 +749,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Shelby suggests Tom alone should cover the whole debt, but Haley pushes back, says the deal is “too hard on a feller,” and asks for another person to be thrown in. He bargains hard for more.
+
+Choice A is wrong because he treats people as goods in a deal, with no sign of empathy. Choice B is wrong because he is clearly experienced at business deals. Choice D is wrong because he is not a go-between; he is one side of the deal.
 
 39.
 
@@ -691,7 +767,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Jim was “powerfully built” and that in the Eastern ports where he worked “he was very popular.”
+
+Choice A is wrong because, although he is “spotlessly neat,” nothing describes him as effeminate; he is compared to “a charging bull.” Choice B is wrong because his self-assertion “had nothing aggressive in it,” and he is popular, not lonely. Choice D is wrong because the text does not mention his schooling.
 
 40.
 
@@ -707,7 +785,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says that if the nuclear forces were slightly stronger, diprotons would exist, almost all hydrogen would be combined into heavier nuclei, and “stars like the sun … could not exist.”
+
+Choice A is the opposite of what the text says. Choice B is wrong because hydrogen “would be a rare element.” Choice C is wrong because the hydrogen would be combined into diprotons, not burned up; burning is what sun-like stars do.
 
 41.
 
@@ -723,7 +803,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tocqueville accepts that some power must be supreme, but he warns that “liberty is endangered when this power finds no obstacle” to slow it down. To protect freedom, the dominant power must face some opposition.
+
+Choice A is wrong because he says power can be checked by obstacles, not that nothing can ever limit it. Choice C is wrong because he does not talk about a single principle. Choice D is wrong because he does not say liberty needs a powerful minority in control.
 
 42.
 
@@ -739,7 +821,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says rabies is “diagnosed annually in wildlife and other animals where it continues to cause periodic epizootics” (outbreaks among animals). The disease is kept alive in nature by animals.
+
+Choice B is wrong because it affects wildlife, not only pets. Choice C is wrong because human deaths are rare in the US but it is still “an important zoonosis in much of the world,” where it is deadly. Choice D is wrong because a zoonosis is a disease that passes from animals to humans.
 
 43.
 
@@ -755,7 +839,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Artists and writers had always looked down on commercial activity, and since bourgeois society was “above all else a commercial society,” their “exasperation was bound to be all the more acute.” “Philistinism” arose to sum up this growing frustration.
+
+Choice A is wrong because the text does not say artists had to take part in commerce. Choice C is wrong because the word describes the artists’ feeling toward commerce, not commerce itself. Choice D is wrong because the term was not about the artists’ own role.
 
 44.
 
@@ -771,7 +857,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Foster says “my life has been my speech,” “action is eloquence,” and urges her listeners to go home “not to complain, but to work.” Her message is that actions matter more than words: don’t just talk the talk, walk the walk.
+
+Choice A is about backing words with money, which she never mentions. Choice B is about acting early, which is not her point. Choice C is about images, which are not mentioned.
 
 45.
 
@@ -787,7 +875,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The study of over 175 societies showed that adolescence as a distinct stage of life “is ubiquitous,” meaning it is found everywhere.
+
+Choices B, C, and D all make claims about conflict, antisocial behavior, or aggression that the text never mentions.
 
 46.
 
@@ -803,7 +893,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. According to the theory, the cicada is “trying to avoid” a parasite, and a prime-number life cycle such as 17 years means the two will “rarely meet.” The 17-year cycle evolved as a defense against a parasite.
+
+Choice A is wrong because the text says nothing about food or resources. Choice B is wrong because the text is about the timing of the cycles, not whether a parasite can survive 17 years. Choice C is wrong because the text does not say the parasite is extinct or that the two coexist.
 
 47.
 
@@ -819,7 +911,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the mid-1930s, “therapy had been discovered for great numbers of patients whose illnesses had previously been untreatable.” Doctors who once could do little could now cure disease, and this astonished them.
+
+Choice A is close but misses the key point: what amazed doctors was the change from having almost no cures to having cures, not drugs in general. Choice C is wrong because the text does not mention a new group of young doctors. Choice D is wrong because respect for doctors is not discussed.
 
 48.
 
@@ -835,7 +929,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Johnson says that Pontanus’s poetry relies on the same images (lilies, roses, satyrs) and that the fiction of the last age would vanish without its usual hermit, wood, battle, and shipwreck. His point is that past writers have overused standard characters and images.
+
+Choice A is wrong because Scaliger is only quoted; his writings are not the subject. Choice B is too narrow, since Pontanus is just the first example. Choice C is wrong because the problem is repetition, not difficulty.
 
 49.
 
@@ -851,7 +947,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The question asks what is not true. The text says the sophists “argued unsystematically and unfairly,” so the claim that they were always scrupulously fair is false.
+
+Choices A, B, and C are all true according to the text: they used “glossy rhetoric,” were “fast talker[s],” and could make powerful speeches on either side of a question.
 
 50.
 
@@ -865,7 +963,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The question asks what is not true. Franklin accepted “the difficult and dangerous mission to France,” so the claim that he never went to Europe is false.
+
+Choice A fits his witty, humble remark to Dr. Rush. Choice B fits his willingness to serve the cause of the Revolution. Choice D matches the text, which calls him “by far the most celebrated man in America.”
 
 51.
 
@@ -881,7 +981,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The soldier says his folks are in “Wyoming, out in the desert,” not quite farmers. The narrator explains they are in “a camp with barbed wire and watchtowers,” one of the “relocation centers.”
+
+Choice A is wrong because he says they are “not quite” farmers. Choice B is wrong because they are in Wyoming. Choice D is wrong because they are alive and living in the camp.
 
 52.
 
@@ -897,7 +999,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Franklin “claimed to be a follower of the theory of enlightened self-interest,” meaning he said he acted in ways that would benefit himself.
+
+Choice B is the opposite: he “made no extravagant claims for his own motives.” Choice C is wrong because chivalry is not mentioned. Choice D is wrong because Franklin called himself “old and good for nothing,” not the most useful person.
 
 53.
 
@@ -913,7 +1017,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Edgeworth argues that reading and writing are a good use of women’s time, better than “coquetting or gaming,” and she answers the critic (“You despise the writing of women”) by comparing women’s writing favorably to the foolish debates of learned men.
+
+Choice B is the opposite of her view. Choice C is a supporting detail, not her main point. Choice D misreads the needle example, which mocks learned men rather than urging women to sew.
 
 54.
 
@@ -929,7 +1035,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the importance of zoonoses “has waxed and waned over time,” meaning it has risen and fallen as conditions changed.
+
+Choice A is the opposite. Choice B is wrong because the text calls zoonoses important and of “great concern.” Choice C is wrong because the text does not mention the fall of civilizations.
 
 55.
 
@@ -945,7 +1053,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says cats and dogs have brought diseases such as rabies and plague into the home, and that “there is also potential for companion animals to transmit their pathogens to free-ranging wildlife.”
+
+Choice A is wrong because pets share the same diseases as wildlife. Choice B is wrong because they share diseases, not general traits. Choice C is wrong because of the word “never”: the text says pets can pass pathogens to wildlife.
 
 56.
 
@@ -961,7 +1071,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mead concluded that the conditions of Samoan life made adolescence calm, which led to her claim of “the primacy of nurture over nature.” Nurture means culture and upbringing; nature means biology, such as genetics. She argued that culture matters more.
+
+Choice A is only an observation, not her argument. Choice C is not mentioned. Choice D contradicts her point that culture changes the experience itself.
 
 57.
 
@@ -977,7 +1089,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Tocqueville argues that a majority is like a single person, and if one person with absolute power can misuse it “by wronging his adversaries,” a majority can do the same. In other words, a majority can make unjust decisions.
+
+Choice B is the opposite of his point. Choices C and D make claims about who can decide what is just, which the text does not discuss.
 
 58.
 
@@ -993,7 +1107,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The author says that if you recall something associated with the fact, then “when you least expect it, it will pop into your thought.” The memory returns later, not right away: delayed recall.
+
+Choice A is wrong because the recall does not happen instantly. Choice B is wrong because the author says not to waste energy “willing” it back. Choice D is wrong because the method depends on association.
 
 59.
 
@@ -1009,7 +1125,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After the girl refuses his card, the narrator realizes he is “different from the others; or like, mayhap, in heart and life and longing, but shut out from their world by a vast veil.” He is the same as them inside but separated from them by the way they treat him.
+
+Choice A is wrong because he says he may be “like” them “in heart and life and longing.” Choice B is wrong because the text does not mention other Black students being accepted. Choice D is wrong because the text does not say boys accepted him; the girl’s refusal simply makes him see the veil.
 
 60.
 
@@ -1025,7 +1143,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says that some people gave urban waterfowl “companion animal status,” which led them to oppose the culling needed to stop duck plague. People’s attachment to the birds “may interfere with needed disease control actions.”
+
+Choice A is the opposite: people cared so much they opposed the culling. Choice B is wrong because people wanted to protect the birds, not destroy them. Choice D is wrong because fishermen and hunters are not mentioned.
 
 61.
 
@@ -1043,7 +1163,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text lists many ways families saved money during the Great Depression: growing their own food, using the cheapest ingredients, eating horse meat, making clothes from flour sacks, and reusing worn-out fabric. Together these show families cutting corners to survive.
+
+Choices A, B, and C each focus on one detail (one full-time job, women staying home, horse meat) rather than the main idea that ties them together. Choice B also goes beyond the text, which says women were encouraged to stay home, not that they could not find jobs.
 
 62.
 
@@ -1068,7 +1190,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker says that “From childhood’s hour” he has not been “As others were,” has not seen as they saw, and that “all I loved I loved alone.” He has felt cut off from others since childhood.
+
+Choice A is too strong: he says his sorrow comes from a different source, not that he is extremely sad. Choice B is wrong because he has “passions”; they just come from a different spring. Choice D is wrong because he says his heart does not wake to joy “at the same tone” as others, not that he never feels joy.
 
 63.
 
@@ -1084,7 +1208,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The IPCC “attributes modern climate warming to the increase of anthropogenic Greenhouse Gases (GHGs) concentrations in the atmosphere.”
+
+Choice A is wrong because new evidence supports the conclusion; it does not cause warming. Choice C is wrong because the text names greenhouse gases specifically, not polluting gases in general. Choice D is wrong because population growth is not mentioned.
 
 64.
 
@@ -1100,7 +1226,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text calls Antarctica “the last stop on the train” for explorers, a place with no native population, rich ocean life, and “Unexplored valleys and unscaled mountains.” It presents Antarctica as the planet’s last unexplored frontier.
+
+Choice A takes “the last stop on the train” literally; it is a figure of speech. Choice C is only a detail used for comparison. Choice D is wrong because the text speaks of exploring, not tourism.
 
 65.
 
@@ -1118,7 +1246,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Goleman says a view of human nature that “ignores the power of human emotion is sadly shortsighted” and that we have “gone too far” in valuing pure reason. His central idea is that the power of emotion cannot be ignored.
+
+Choice A is not his claim; he says emotions are powerful, not that they make us weak. Choice B overstates his point: feeling counts “every bit as much — and often more — than thought,” not always more. Choice C is wrong because he calls the name misleading but does not say it should be dropped.
 
 66.
 
@@ -1134,7 +1264,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. To save the condor, conservationists removed all the parasites from the birds, and the California condor louse, which could live only on that species, “has apparently gone extinct.” The louse died out because of the effort to save the condor.
+
+Choice A is a detail and leaves out the main point about the louse. Choice B is reversed: the louse evolved to live on condors. Choice D is wrong because the text never says the louse caused the condor’s decline.
 
 67.
 
@@ -1152,7 +1284,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator describes rain, “droopy and woebegone” passengers, a flag that hung “limp and disheartened,” and calls it “the bluest, bluest spectacle.” The pleasure trip begins in a gloomy, unpromising way.
+
+Choice B is wrong because the rain is at the departure point, not the destination. Choice C is wrong because the scene is busy but gloomy, not exciting. Choice D is wrong because the passengers look miserable, not worried about the future.
 
 68.
 
@@ -1168,7 +1302,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that Yiddish came from several languages (German, Hebrew, Aramaic, Slavic, Romance) and spread as Jews migrated because of the plague and persecution. Its origin involved migration, a mix of influences, and hardship.
+
+Choice A is too strong: the text does not say Yiddish would not exist without the Crusades. Choice C is only partly supported: the text says it is no longer spoken in many places, not that it is dormant. Choice D wrongly blames the plague and Crusades for the language’s decline; they helped it spread.
 
 69.
 
@@ -1184,7 +1320,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Knudsen’s team found the remains of a Viking hall, and he expects to find nearby houses and farmland. The text covers both the find and the search for more.
+
+Choice B is wrong because the houses and farmland have not been found yet. Choice C is wrong because the hall has already been found. Choice D is only one detail, not the main idea.
 
 70.
 
@@ -1202,7 +1340,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator says she will leave Mango Street one day, and at the end she explains why: she will have “gone away to come back. For the ones I left behind.”
+
+Choice A is wrong because she says she will come back. Choice B goes beyond the text: books and paper hint at writing, but the text does not state this goal. Choice C is wrong because her neighbors will be puzzled, not said to miss her.
 
 71.
 
@@ -1218,7 +1358,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says ketamine “can often rapidly relieve depressive symptoms within hours,” while conventional antidepressants “typically take weeks or months to work.”
+
+Choice B is wrong because the text raises “concerns about side effects.” Choice C is wrong because the text mentions its “history as a drug of abuse.” Choice D is wrong because only intravenous use is mentioned.
 
 72.
 
@@ -1236,7 +1378,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says privatization is a method “that works” and gives several benefits: the government reduced its losses, earned over £34 billion from sales, and now collects taxes from the new private companies.
+
+Choice B is too broad: the text says privatization is a method that works, not that it overhauled the whole economy. Choice C is the opposite of the text’s claim. Choice D states an opinion more directly than the text, which focuses on the benefits.
 
 73.
 
@@ -1252,7 +1396,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes the large stone object found in 2011, lists several competing theories (UFO, glacial deposit, WWII relic), and ends by saying “the true nature and origin may never be known.” The object remains a mystery.
+
+Choice A picks only one of the theories, which many people claimed but the text does not support. Choice C is wrong because the text never suggests a hoax. Choice D gives size details but leaves out the main point, the mystery.
 
 74.
 
@@ -1268,7 +1414,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the creature is not impressive in size but “it is notable as the oldest dinosaur fossil found in Africa to date.”
+
+Choices A, B, and D are true details about the find, but the text does not give them as the reason it is significant.
 
 75.
 
@@ -1284,7 +1432,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Clark says that in models, “slight advantages allow one species to ‘out-compete’ the other,” so it “can be difficult to get species to coexist,” even though coexistence “occurs routinely in real life.” The models do not match what happens in nature.
+
+Choices A, C, and D give reasons (time scale, too few species, old data) that the text never mentions.
 
 76.
 
@@ -1302,7 +1452,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mole “rambled busily” through “the meadows,” “along the hedgerows,” and “across the copses.” He was traveling through the countryside.
+
+Choice B is wrong because the other creatures are busy with their own work, not urging him. Choice C is wrong because he is on holiday, which suggests he usually works. Choice D is wrong because the text says he felt no guilt, only how “jolly” it was to be idle.
 
 77.
 
@@ -1320,7 +1472,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator says the children “hated those marigolds” because they “said too much that we could not understand” and “did not make sense.”
+
+Choice A is too broad: the text describes only Miss Lottie’s yard and house, not the whole neighborhood. Choice C is wrong because the children hated the flowers, not feared them. Choice D goes beyond the text, which does not compare how much she cares.
 
 78.
 
@@ -1338,7 +1492,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The young man “was hopelessly in debt to his landlady,” which makes him feel “sick” and “ashamed” each time he passes her door. He feels the weight of a great obligation: his debt.
+
+Choice B is wrong because the text does not say he dislikes her food. Choice C is wrong because he has to pass her open kitchen every time he goes out. Choice D is wrong because his “sick” feeling comes from fear, not illness.
 
 79.
 
@@ -1356,7 +1512,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Where the Chippewas once camped, Carol now sees “flour-mills and the blinking windows of skyscrapers in Minneapolis and St. Paul.” The place has become industrialized.
+
+Choice A misreads “cornflower blue,” which describes the color of the sky. Choice B is wrong because “She saw no Indians now.” Choice D misreads the comparison: pioneer days are “deader now than Camelot,” but the hill is not Camelot.
 
 80.
 
@@ -1372,7 +1530,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Whitman “never learned the native language and refused to adopt any of the local culture,” which “led to discontent and distrust.” She did not want to fit into local society.
+
+Choice A is not presented as a drawback. Choice B is wrong because the mission’s location made it an important stopping point, which was a benefit. Choice D reverses the text: it was the local people who came to distrust her.
 
 81.
 
@@ -1390,7 +1550,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text opens by saying Scarlett “was not beautiful, but men seldom realized it when caught by her charm.” It then describes her striking features: an “arresting face,” pale green eyes, and slanting brows. Her looks and charm still attract men.
+
+Choice B is the opposite of the first sentence. Choice C is a detail, and the text says these features blend “too sharply,” not that they make her beautiful. Choice D is wrong because the text says it is her charm, not her features alone, that catches men.
 
 82.
 
@@ -1406,7 +1568,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The study combines scientific, popular, and insider sources “to educate the public” about veganism and help make it “more relatable/understandable.” One main goal is to teach others what veganism is.
+
+Choice A is wrong because the goal is understanding, not converting people. Choice B is wrong because the study tries to fight stereotypes, not explain the reasons for opposition. Choice D is wrong because the origins of veganism are not mentioned.
 
 83.
 
@@ -1422,7 +1586,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The researchers found a clear change, strongest in the southern Drake Passage in winter, but “aren’t sure of the exact mechanism driving these changes.” They found an effect but not its definite cause.
+
+Choice A is wrong because they used more than one million observations over 13 years. Choice B is wrong because they did collect winter data, where the effect was clearest. Choice C is wrong because the text does not say a narrow focus was the problem.
 
 84.
 
@@ -1440,7 +1606,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Keel says that tribes “must earn every penny to buy back their own land.” They get their land back by paying for it.
+
+Choices A and B describe methods (grants, proving historical ownership) that the text does not mention. Choice D is wrong because the IRA is a law, not something to become a member of.
 
 85.
 
@@ -1456,7 +1624,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says giant oarfish are the longest bony fish, up to eight meters or more, but they live deep in the sea and “seldom come to the surface.” They are huge but rarely seen.
+
+Choice B is wrong because the text does not call them the most famous. Choice C is wrong because the text says they probably inspired sea-serpent stories, not that people mistook them for other creatures. Choice D is wrong because seventeen meters is only a reported length; the usual maximum is eight meters.
 
 86.
 
@@ -1472,7 +1642,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text ends by saying “We also might not be able to detect biospheres even if they exist.” Even if life is present, we may fail to recognize it.
+
+Choice B confuses two numbers: 40 percent of stars may have an Earth-size planet, but the text does not say those planets have life. Choice C is too strong: the text explains how we might detect life, while admitting it is hard. Choice D is wrong because the whole text discusses the practical problem of finding life.
 
 87.
 
@@ -1488,7 +1660,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the threats to the birds grow “with each acre of forest that is cleared for charcoal production or illegal timber extraction,” and that 98 percent of the area’s forest has already been destroyed. Habitats are being destroyed partly by illegal logging.
+
+Choice A is wrong because the text does not say the Antwren lives only there. Choice B is wrong because the reserve protects Atlantic Rainforest, not the Amazon. Choice D misreads the numbers: 2 percent is the forest that remains, not where endangered birds live.
 
 88.
 
@@ -1506,7 +1680,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Stearns argues that the federal government supports slavery by recognizing the slave laws of the states, and that the way to remove this “prop” is “to repeal all laws recognising its existence.” Any law that supports slavery should be canceled.
+
+Choice A is wrong because he says the government does act on slavery by recognizing it as lawful. Choice B is wrong because he wants the laws repealed, not moved to the federal level. Choice C is wrong because he does not discuss proof of ownership.
 
 89.
 
@@ -1524,7 +1700,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The two oldest girls “begged to be allowed to do something toward their own support” and then worked with “hearty good will.” They chose to take on their work willingly.
+
+Choice A is wrong because they work hard “in spite of all obstacles.” Choice B is wrong because their parents agreed. Choice D is wrong because it was their father who lost his property helping a friend.
 
 90.
 
@@ -1540,7 +1718,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says early flavored mineral drinks were “mostly advertised … as having medicinal purposes,” and ginger beer was “one such drink.” It was sold as having healing qualities.
+
+Choice A is wrong because the text does not say it was the most popular. Choice B is wrong because the first carbonated drink was Schweppe’s mineral water. Choice D is wrong because the text does not say who first sold ginger beer.
 
 91.
 
@@ -1558,7 +1738,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives several statistics about how Australians get to work: car ownership, the preference for driving, falling train use, and the small share who walk. It is an overview of work travel figures.
+
+Choice A is wrong because train use has decreased. Choice C is wrong because the text blames longer distances, not dislike of walking. Choice D is only one detail of the overview.
 
 92.
 
@@ -1574,7 +1756,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first stand was so popular that the founders “leased it for other people to run so that they would be able to expand to other locations.” They wanted more restaurants than they could run themselves.
+
+Choices B and C give reasons the text does not mention. Choice D is wrong because they used their initials, and the text gives no reason for the name tied to franchising.
 
 93.
 
@@ -1592,7 +1776,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The residents “had had troubles enough of their own to make them comparatively indifferent to those of their neighbours.” They cared more about their own problems than about Ethan’s.
+
+Choice A is wrong because they agreed Ethan’s troubles were “beyond the common measure.” Choice B is wrong because only Mrs. Hale’s silence is mentioned, and nothing shows a plan to hide a secret. Choice D is wrong because the text does not describe any surprise.
 
 94.
 
@@ -1608,7 +1794,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text quotes Lewis et al. saying that current technologies “have moving parts (rotating rotor blades or flapping hydrofoils) that may harm marine life,” and it mentions fish being killed by blade strikes.
+
+Choices B, C, and D give reasons (location, sounds, new habitats) that the text does not mention.
 
 95.
 
@@ -1624,7 +1812,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Averick works on a related problem (extending naloxone’s lifetime) and finds Janda’s approach interesting, but he “wonders about the antibodies’ practicality as a treatment” because they are expensive to make. He is a researcher in the same area with reservations.
+
+Choice B is wrong because Averick uses nanoparticles, not antibodies. Choice C is wrong because Janda’s work does not build on Averick’s tests. Choice D is wrong because Averick did not repeat Janda’s tests.
 
 96.
 
@@ -1640,7 +1830,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Free rats quickly freed trapped rats they had been raised with, but often ignored a trapped rat that was a stranger. This suggests rats help only when they already have a relationship with the other rat.
+
+Choice A goes too far: ignoring a stranger does not mean disliking it. Choice C is wrong because they did not help all rats, and genes are not discussed. Choice D is wrong because the trapped rats were in the same situation; the difference was the relationship.
 
 97.
 
@@ -1656,7 +1848,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the pharaoh “oversaw all the land in Egypt (which was owned by the pharaoh).” If the pharaoh owned all the land, ordinary Egyptians owned none.
+
+Choice B is wrong because the pharaoh was a “divine intermediary,” a link between the gods and the people, not a god. Choice C is wrong because the text mentions “the gods,” plural. Choice D is wrong because the pharaoh was also head of state, making laws and collecting taxes.
 
 98.
 
@@ -1672,7 +1866,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. An onomatopoeia is a word that imitates the sound it describes. “Miaow” copies the sound a cat makes.
+
+Choice A names an object that makes a sound but does not imitate the sound. Choices B and D describe light, not sound.
 
 99.
 
@@ -1688,7 +1884,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Elephants spread the trees’ seeds in their dung across their wide ranges, and the elephant population “has decreased by over eighty percent.” With far fewer elephants, fewer seeds are being spread. That is the “vicious cycle”: fewer fruits mean fewer elephants, and fewer elephants mean fewer new trees.
+
+Choice A is wrong because the text does not mention new food sources. Choice C is wrong because tree planting is not mentioned. Choice D is wrong because the problem is the number of elephants, not how far each one travels.
 
 100.
 
@@ -1706,7 +1904,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Once outside the city, the narrator feels “as though a burden were falling off my soul” and “pleased as I never had before.” He calls himself “a half-sick townsman … almost stifling between city walls.” This suggests he walks because he is unhappy with his daily city life.
+
+Choice A is wrong because he enjoys strangers’ friendly looks but does not set out to meet people. Choice C is wrong because he forgets where he is rather than seeking adventure. Choice D is wrong because no sad event is mentioned.
 
 101.
 
@@ -1722,7 +1922,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The brothers’ fry-cutting machine left “huge amounts of fragments,” and they “experimented with ways to use them” until they invented the Tater Tot. The product was made from leftover scraps.
+
+Choice A is wrong because the Tater Tot was a new invention. Choice C is wrong because the text does not mention their other products. Choice D is wrong because the fragments came from potatoes cut for fries; corn is not part of the recipe.
 
 102.
 
@@ -1738,7 +1940,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Taugelchee is called “the most famous Navajo weaver,” her “unique variations on traditional patterns” made her work distinct, and she won first place at the local art show for over 40 years. She was clearly respected for her original work.
+
+Choice B is wrong because her income is not mentioned. Choice C is wrong because the text talks about patterns and fineness, not colors. Choice D goes too far: the text shows she set a record but does not say no one else could match her at any point.
 
 103.
 
@@ -1754,7 +1958,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Quilombo were founded by escaped slaves, and residents suffered prejudice “for their race” even after slavery ended. Since about 5,900 quilombo still exist, many of their residents are most likely descendants of slaves.
+
+Choice B is wrong because the text says nothing about electricity or water. Choice C is wrong because contact between quilombo is not discussed. Choice D confuses numbers: 5 million is the number of slaves brought to Brazil, not today’s population.
 
 104.
 
@@ -1779,7 +1985,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The reader “ate and drank the precious words,” and “His spirit grew robust.” The book feeds his spirit as food feeds the body.
+
+Choice A is wrong because he forgets he is poor; he does not become richer. Choice B is wrong because youth is not mentioned. Choice C is wrong because the liberty is that of “a loosened spirit,” not freedom from real slavery.
 
 105.
 
@@ -1795,7 +2003,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. At 18, the author “discovered the other half of the world” through a professor, and these places had been “hidden from my view by my Philadelphia suburban education.” He was fascinated because he had not seen these places before.
+
+Choice B is wrong because he grew up in the Philadelphia suburbs, not a small town. Choice C is wrong because the professor guided him through these places by teaching; nothing says the professor was in China. Choice D is the opposite of the text.
 
 106.
 
@@ -1811,7 +2021,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text calls it “sadly ironic” that a poor country has “trillions of dollars of untapped mineral reserves.” This suggests that mining them could bring enough money to improve living standards.
+
+Choice B is wrong because the minerals are “untapped”; no one is mining them yet. Choice C is wrong because the text does not discuss government spending. Choice D is wrong because foreign investment is not mentioned.
 
 107.
 
@@ -1829,7 +2041,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. His joy at being home made him “communicative and chatty in a very unusual degree.” If chattiness was unusual for him, he was not usually talkative.
+
+Choice A is not supported: his business was successful, but the text does not say he was rich. Choice C mixes up the people: he is glad to find his family at home, and friends are not mentioned. Choice D is wrong because his news is about a successful trip, not sad tales.
 
 108.
 
@@ -1845,7 +2059,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says chili is “the second cash gardening crop” in Benin, after the tomato. A cash crop is grown to sell, so chili is an important source of income for many farmers.
+
+Choice A is wrong because the text says salt stress is “a reality” there and is being studied. Choice C goes too far: it is a major garden crop, not one of the largest parts of the whole economy. Choice D is wrong because the text reports about 47,162 tons of production each year.
 
 109.
 
@@ -1861,7 +2077,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tapirs spread seeds “when they defecate,” which means they eat fruits or plants. So they are not purely meat-eaters.
+
+Choice A is wrong because intelligence is not mentioned. Choice B is wrong because the text does not discuss their past range. Choice C is wrong because the text names vehicle strikes as a threat but does not say tapirs are slow.
 
 110.
 
@@ -1877,7 +2095,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Clark concludes that forest biodiversity has been held steady by stabilizing forces, so losing a species “should cause us greater concern.” If diversity is a balanced system, an extinction may be a sign that the balance itself is breaking down.
+
+Choice A is the opposite of his warning. Choice B describes the view he rejects, that extinctions are random and replaced by new species. Choice C is wrong because the text does not predict fewer new species.
 
 111.
 
@@ -1895,7 +2115,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text mentions “his promise to his father,” which he had limited to helping his mother move her furniture. He had made his father a pledge about caring for his mother.
+
+Choice B is wrong because the reason he cannot help is the distance of her new house. Choice C is wrong because he makes no complaint about her belongings. Choice D is wrong because nothing suggests he wants her to stay at Norland; his “regret” is about the distance.
 
 112.
 
@@ -1911,7 +2133,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says that by studying the parts of language, such as syntax, semantics, and phonetics, “researchers can uncover the roots of our shared human experience.” Studying language shows us the experiences that connect people.
+
+Choice A twists the text: language shows human ingenuity, but the text does not say expressing feelings creates it. Choice C is wrong because the text says language goes beyond the barriers of time and space. Choice D is wrong because customs and manners are not mentioned.
 
 113.
 
@@ -1927,7 +2151,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the team had factors in their favor, including a design market that “had been strong and growing for the past several seasons.” That growth began before the pandemic.
+
+Choice A is wrong because the record was for online 20th-century design sales, not all design sales. Choice C is wrong because the top piece was from the late nineteenth century. Choice D goes too far: reasonable estimates were one factor, not the main cause of profit.
 
 114.
 
@@ -1943,7 +2169,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author argues that animal testing “is not only inhumane but also unnecessary” and calls it an “outdated and cruel practice” that should be replaced by “alternative methods that are more humane and effective.”
+
+Choice A is wrong because the text names computer models and cell cultures together as alternatives; it does not compare them. Choice C is wrong because the author does not allow animal testing as a last resort. Choice D is the opposite of the author’s view.
 
 115.
 
@@ -1961,7 +2189,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Circumstances had prevented him from taking service with the gallant army,” and he “chafed under the inglorious restraint,” longing for “the larger life of the soldier.” He was irritated because he wanted to join the army but had to stay behind.
+
+Choice A is the opposite: he wanted to serve. Choice C is wrong because he was already a secessionist. Choice D is wrong because the Corinth campaign was “disastrous”; he wanted to be a soldier, not to repeat that campaign.
 
 116.
 
@@ -1977,7 +2207,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the lemon’s “tangy, acidic pulp, enclosed by a thick, textured rind, presents abundant culinary and medicinal applications,” and that “with its diverse uses” it has left a mark on many cuisines. Its many uses explain its impact on food traditions.
+
+Choice A is wrong because color is about appearance, not use in cooking, and it is the aroma that fills the air. Choice B is wrong because its history adds intrigue but is not what makes it useful in cooking. Choice D is wrong because the rind is not said to add visual appeal.
 
 117.
 
@@ -1993,7 +2225,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text’s first sentence states the main idea: modern slavery is “a major problem in the global supply chains of multinational corporations.” The rest gives evidence (ILO data) and reasons (weak labor laws in developing countries).
+
+Choice A is too narrow, focusing only on the garment industry. Choice B describes a detail about supply chains, not the problem of slavery. Choice D misreads the 81 percent figure, which is an increase since 2005, not a share of workers.
 
 118.
 
@@ -2009,7 +2243,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes large, complex sauropod herds and how trackways reveal their movements, and it ends by saying that studying these herds “illuminates the behavioral tendencies and social organizations of dinosaurs” and the ecology of the prehistoric world.
+
+Choice A is a supporting detail. Choice C is too strong: the text does not say learning about prehistoric ecology is impossible without this. Choice D is a possible benefit of herds, not the main idea.
 
 119.
 
@@ -2025,7 +2261,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the hippocampus is important for “the consolidation of memories, the process by which newly acquired information is transferred from short-term to long-term memory storage.”
+
+Choice A is wrong because place cells are linked to spatial maps, not to consolidation. Choice B is wrong because the hippocampus is part of the medial temporal lobe and creates the map itself. Choice D is wrong because the text says understanding the hippocampus may help develop treatments, not that it treats disease.
 
 120.
 
@@ -2041,7 +2279,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text concludes that gender roles are “more fluid” and that “we should not make assumptions about someone’s gender based on their appearance or behavior.”
+
+Choice A is too broad: the text warns against assumptions based on looks or behavior, not all assumptions. Choice B is wrong because the text does not question the sample size. Choice D is too extreme: “fluid” does not mean “non-existent.”
 
 121.
 
@@ -2057,7 +2297,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the Axolotl’s “unique talent for healing itself without scarring has positioned it as an invaluable model organism,” which may offer insights into human regenerative medicine. Its scar-free healing is directly linked to its value in research.
+
+Choice A is wrong because the Axolotl regrows lost parts; it does not grow spare organs. Choice B is wrong because the text says nothing about regulations in Mexico. Choice D is wrong because its family is a classification fact, not the reason it matters to science.
 
 122.
 
@@ -2073,7 +2315,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the Uncertainty Principle “led to the development of quantum mechanics,” and that quantum mechanics helps explain how MRI machines work. The link runs from the principle, to quantum mechanics, to MRI.
+
+Choice A is wrong because the text connects them through quantum mechanics. Choice C reverses the order: the principle led to quantum mechanics, not the other way around. Choice D is wrong because the text does not say the principle improved existing MRI machines directly.
 
 123.
 
@@ -2089,7 +2333,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text opens by saying that in “ideologically diverse societies, establishing shared moral and ethical principles is more challenging” than in monocultures, and later adds that conformity is hard in “multicultural individualistic societies.”
+
+Choice B is not stated; the text is about shared values being harder to set, not competing ideologies. Choice C is a supporting detail about monocultures. Choice D is wrong because the text does not discuss a society changing from one type to another.
 
 124.
 
@@ -2105,7 +2351,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The study found an accelerating rate of extinction, worst in tropical regions, and linked it to “the significant influence of climate change,” calling for “prompt and decisive action.” The main idea combines the cause and the need to act.
+
+Choice B states the statistic but leaves out the cause and the call to action. Choice C is wrong because the study calls for action; it does not say action has already saved species. Choice D is wrong because the study calls for both more research and action, without ranking them.
 
 125.
 
@@ -2123,7 +2371,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The water-clerk races other clerks to reach a ship first, gives the captain the chandler’s card, and guides him to the chandler’s shop, where the captain is “received like a brother” amid comfort and welcome. The goal is to be first to bring the captain to the shop, where he is treated well so that he will buy.
+
+Choice A is wrong because the clerk brings the captain to the shop, not the products to ships. Choice C is wrong because the clerk works in one port, meeting ships as they arrive. Choice D is wrong because the clerk hands out cards but does not make promotional material.
 
 126.
 
@@ -2139,7 +2389,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text calls universal healthcare “a catalyst for enhanced well-being and a longer life span” and supports this with two studies: one showing better health outcomes and one showing life expectancy nearly three years longer.
+
+Choice A is wrong because life expectancy is one result, not presented as the best measure of success. Choice B describes the research, not its conclusion. Choice D focuses on a method, which is only a detail.
 
 127.
 
@@ -2163,7 +2415,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. When the speaker has “done wrong,” she wants the bitter memory to be her reminder and to “keep me silent when I would condemn.” Remembering her own mistakes keeps her from judging others.
+
+Choice A is wrong because she uses the memory as a reminder, not as a source of regret. Choices B and C are not linked to doing wrong in the poem.
 
 128.
 
@@ -2200,7 +2454,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. When the clerk explains that the Latin words mean God “has put down the mighty from their seat,” Robert mutters “scornfully,” calls the words “seditious,” and declares, “There is no power can push me from my throne!” He is angered and insists the words do not apply to him.
+
+Choice A is wrong because he listens and asks what the words mean. Choice B is wrong because he says it is good the words are in Latin, since few understand them. Choice C is wrong because he believes the words cannot apply to him.
 
 129.
 
@@ -2240,7 +2496,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker once prayed for “dying grace” but now, recovering, asks for “grace to live.” She lists small household annoyances (a crooked blind, messy cupboards, boiled-over milk) and asks God for wings to “rise above them.” She prays not to be bothered by these minor problems.
+
+Choice A is wrong because she does not say she wishes she had not prayed for dying grace. Choice B is wrong because she does not link her health to ignoring chores. Choice C is wrong because she does not express guilt about past time spent.
 
 130.
 
@@ -2274,7 +2532,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The wife asks him to guess what she is making, but he says he knows “the reason / For her secrecy profound”: she herself could not answer, “Dearest, what will that mess be?” The joke is that she doesn’t know what she is making.
+
+Choice A is wrong because the poem is about her secret, not his attention. Choice B is wrong because the kitchen is “exceeding clean”; “mess” refers to the food. Choice D is wrong because he says he does know the reason.
 
 131.
 
@@ -2310,7 +2570,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The poem describes three nearly blind animals and ends: “And blind as are / These three to me, / So, blind to Some-one / I must be.” Just as the speaker sees these animals as limited, someone greater may see the speaker as limited.
+
+Choice A is wrong because the poem does not say the animals see things people cannot. Choice B is too broad and misses the comparison. Choice C is wrong because the poem does not credit the animals with understanding.
 
 132.
 
@@ -2328,7 +2590,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Jo is glad of the money, but “the greater thrill came from the knowledge that others were reading her words,” which filled her with “an invigorating sense of purpose that she had never felt before.”
+
+Choices A and D are wrong because the text says the money mattered less than being read. Choice C is wrong because fame is not mentioned.
 
 133.
 
@@ -2343,7 +2607,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Dark matter had been “largely theoretical,” but Johnson’s team “had indirectly detected the presence of dark matter,” giving evidence that it exists.
+
+Choice A is too strong: the findings support a theory rather than overturning physics. Choice C focuses on a tool, a detail. Choice D is the opposite of the finding.
 
 134.
 
@@ -2368,7 +2634,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker has “revered” Tennyson since childhood, feels “very wealthy” to own his works, and hopes they will soon be “far more than mere acquaintance.” She respects him and wants to know his work deeply.
+
+Choice A is wrong because her friend gave her the book; nothing says the friend knew Tennyson. Choice C misreads “I blush not,” which means she is not embarrassed. Choice D is wrong because she calls her own thoughts “humble.”
 
 135.
 
@@ -2386,7 +2654,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Wendy “was particularly taken with Peter’s tales and often dreamt of flying away with him.”
+
+Choice A is wrong because, although fairies and mermaids are in Peter’s tales, the text names his tales as a whole, not these creatures. Choice C is wrong because the text does not say she wanted to escape the nursery. Choice D is wrong because she wanted to go.
 
 136.
 
@@ -2401,7 +2671,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says that newspapers, radio, and social media took over most news-sharing, “However, town criers haven’t entirely disappeared.” They are “still treasured” in ceremonial roles at festivals and events.
+
+Choices A and D are wrong because town criers still exist and keep their traditional style. Choice C is wrong because the text does not describe town criers’ preferences.
 
 137.
 
@@ -2419,7 +2691,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Jane’s memories of Thornfield are “etched deeply in her heart,” and she feels “a deep yearning.” To her, Thornfield was a place of “profound connections.” She treasures these memories.
+
+Choice A is the opposite. Choice C is wrong because she feels sorrow that the time has passed, not regret about her decisions. Choice D is wrong because she remembers his teasing fondly.
 
 138.
 
@@ -2434,7 +2708,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text traces Navajo pawn from the 1870s, says it became “a fully integrated part of Navajo life,” and states that “Today it remains a pivotal aspect of Navajo society.”
+
+Choice B is wrong because it is still pivotal today. Choice C is wrong because the text calls pawn different from banking, not more complex. Choice D is wrong because trust is part of how pawn works, but the text does not say it is why pawn became popular.
 
 139.
 
@@ -2449,7 +2725,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text calls knotweed “one of the most intractable” species. Removing it fully means digging out the land itself, and it can regrow from tiny fragments even after twenty years. It is extremely hard to get rid of for good.
+
+Choice A is wrong because the text does not say it was one of the first species moved. Choice B is wrong because removing the land is how you get rid of it. Choice D is wrong because growth speed is not discussed.
 
 140.
 
@@ -2464,7 +2742,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The building’s features are designed to help residents connect, and a tenant reports that her social life “had markedly improved.” The design seems to work.
+
+Choice A goes beyond the text: Mary felt a community she “had never felt before,” but the text does not say she always struggled. Choice B is wrong because environmental features are not mentioned. Choice D is wrong because gardens are one of several features.
 
 141.
 
@@ -2480,7 +2760,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lucie “remained hopeful, always believing in the goodness of people,” and “Her presence … brought an aura of light, healing not just her father but everyone around her.”
+
+Choice A is wrong because she responds with “undying love and patience.” Choice B is the opposite of her hopefulness. Choice C is wrong because she heals “everyone around her.”
 
 142.
 
@@ -2495,7 +2777,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The team watched the dogs’ reactions and found that they “consistently sniffed longer and more intently” at samples from people with certain conditions. They judged the dogs’ ability by how long they spent sniffing.
+
+Choice B is wrong because the dogs reacted to samples, not people. Choice C is wrong because the team knew the conditions, but that was not how they measured the dogs. Choice D is wrong because new environments are not mentioned.
 
 143.
 
@@ -2513,7 +2797,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The mirror shows a person’s “deepest desires.” Dumbledore says the happiest man would see “himself exactly as he is,” meaning he wants nothing more than what he already has. True happiness comes from being content with yourself, not from longing for what you lack.
+
+Choice A is wrong because Dumbledore is not saying magical objects are ordinary; he uses the mirror to make a point about desire. Choice B is wrong because he does not say Harry is that happy man. Choice D is the opposite: Dumbledore warns against getting lost in the mirror, not using it to change yourself.
 
 144.
 
@@ -2528,7 +2814,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text states that “Traditional submarine designs couldn’t withstand the extreme pressures found at these depths.”
+
+Choice A is wrong because filming is mentioned only as a result of the new submarine’s trip. Choice C is wrong because patents are not mentioned. Choice D is wrong because size and narrow spaces are not mentioned.
 
 145.
 
@@ -2546,7 +2834,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mrs. Penniman has “a certain foolish indirectness and obliquity of character,” “a passion for little secrets and mysteries,” and is “not absolutely veracious” (not fully truthful). The text presents her as an indirect, puzzling, secretive person.
+
+Choice B is a small detail (“a taste for light literature”), not the main idea. Choice C is wrong because she has “a perfectly amiable disposition,” meaning she is pleasant. Choice D is wrong because the text does not call her romantic or sentimental.
 
 146.
 
@@ -2561,7 +2851,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Ta Moko’s “intricate patterns” signify “tribal affiliations and personal stories,” and today it embodies “both ancestral ties and individual journeys.”
+
+Choice B is wrong because by the eighteenth century the tradition had become a more elaborate art form, not declined. Choice C is wrong because the text does not discuss who is allowed to have Ta Moko. Choice D is wrong because the tradition goes back centuries.
 
 147.
 
@@ -2576,7 +2868,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Amazon “produces a significant portion of the world’s oxygen,” and scientists are concerned because large parts of it are being cleared. Fewer trees mean the forest produces less oxygen than before.
+
+Choice B misreads the text: land is cleared for farming, not agricultural research. Choice C is wrong because new species are not mentioned. Choice D is the opposite: the forest is shrinking.
 
 148.
 
@@ -2591,7 +2885,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes advances in AI and then lays out two sides of a debate: some fear job loss and over-reliance on machines, while others think AI can create new opportunities.
+
+Choice B is wrong because the text says the issues “are often debated.” Choices C and D take one side of the debate and state it too strongly.
 
 149.
 
@@ -2606,7 +2902,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text calls the phonograph “a groundbreaking invention in the field of audio recording and playback” that “revolutionized the way people experienced music, speeches, and other audio content.”
+
+Choice A is wrong because Edison “was already well-known.” Choice B is the opposite of the text. Choice D is wrong because the text mentions his “numerous contributions to technology.”
 
 150.
 
@@ -2621,7 +2919,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text defines bioremediation as an “eco-friendly” process that uses microbes to break down contaminants, and it notes success with oil spills, industrial waste, and farm runoff, showing “its versatility.”
+
+Choice A is wrong because the text praises its versatility and does not call microbes a limitation. Choice B is wrong because it treats soil, water, and air, and air is not said to be its main focus. Choice D is wrong because the text says it “has been successful.”
 
 151.
 
@@ -2636,7 +2936,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text reports that a team designed bacteria that can break down plastic, and that this breakthrough could revolutionize waste management.
+
+Choice A is wrong because the text does not discuss the field’s history. Choice B is wrong because the focus is on a solution, not only on the problem. Choice C is wrong because the text does not rank plastic pollution as the top issue.
 
 152.
 
@@ -2651,7 +2953,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text defines NLP, lists its potential uses (virtual assistants, sentiment analysis, translation), and notes the challenges posed by complex human language. It is an overview of all three.
+
+Choice A covers only the challenges. Choices C and D each focus on a single application, which is only a detail.
 
 153.
 
@@ -2666,7 +2970,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says organizations “must focus on both process improvement and product development,” explains each, and concludes that “By balancing these two approaches,” companies succeed.
+
+Choices A and B each focus on only one of the two approaches. Choice C names the result of balancing them, not the main idea.
 
 154.
 
@@ -2681,7 +2987,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text notes Lincoln’s “humble beginnings as a self-educated lawyer” and explains that his “eloquent words” and determination made him a powerful leader, citing the Emancipation Proclamation and the Gettysburg Address.
+
+Choice A is wrong because the text does not list his challenges as president. Choice B focuses on his self-education, a detail. Choice D is wrong because the text mentions these documents briefly; it does not analyze them in detail.
 
 155.
 
@@ -2696,7 +3004,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that excise tax raises revenue and discourages harmful consumption, presents both views, and concludes that it “has both economic and social implications.”
+
+Choice A presents one side’s criticism as the tax’s main aim. Choice C is wrong because the text names social effects. Choice D is too narrow, since revenue is also a purpose.
 
 156.
 
@@ -2711,7 +3021,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes the power struggle between the Bolsheviks and the Provisional Government and says it ended with the Bolsheviks’ “victory and the establishment of the Soviet Union.”
+
+Choice A is wrong because the text credits popular support, not mainly Lenin’s charisma. Choice B is wrong because the text does not name a cause of the revolution. Choice C is the opposite of the text.
 
 157.
 
@@ -2726,7 +3038,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text explains Bohr’s model (electrons in set energy levels) and its importance: it explained atomic spectra and “laid the foundation for the development of quantum mechanics.”
+
+Choice B is wrong because classical physics is not mentioned. Choice C is close but leaves out the specific model and atomic spectra. Choice D is too narrow and adds a claim about the properties of atoms that the text does not make.
 
 158.
 
@@ -2741,7 +3055,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Lamarr co-developed a frequency-hopping system that “later became the foundation for modern technologies such as Wi-Fi, Bluetooth, and GPS.”
+
+Choice A is wrong because her beauty “overshadowed” her intelligence; it did not cause her success as an inventor. Choice B is wrong because the invention “was not used in the war.” Choice D is wrong because the text does not say her inventing hurt her acting career.
 
 159.
 
@@ -2756,7 +3072,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes Browning as a “distinguished” poet known for her “unique style” and her “thematic exploration of love, political change, and social injustice,” who produced an “influential body of work.”
+
+Choice A is wrong because love is one of several themes. Choice B is a detail. Choice D is wrong because her style blended “traditional and innovative techniques.”
 
 160.
 
@@ -2771,7 +3089,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The report concluded that “while external factors played a role, the company’s strong management and innovative strategies were the primary drivers behind its consistent growth.”
+
+Choice A is the opposite. Choice B is wrong because the report looked at several factors, not only market trends. Choice D is wrong because the report praises management.
 
 161.
 
@@ -2786,7 +3106,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text introduces Heisenberg’s uncertainty principle, explains what it states, and says it “revolutionized physics.”
+
+Choice A is wrong because the text is not a biography. Choice B is wrong because the text does not describe the scientific community’s immediate response. Choice D is wrong because the text gives no math.
 
 162.
 
@@ -2801,7 +3123,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text explains that the Jacobins pursued ideals of “reason and equality,” which led to the Reign of Terror, and that the revolution “ultimately led to the rise of Napoleon.”
+
+Choice B is the opposite. Choice C is wrong because the text does not call the Terror necessary. Choice D is wrong because the text does not discuss democratic government.
 
 163.
 
@@ -2816,7 +3140,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text names the three main powerlifting exercises, explains why they matter, and says a well-rounded program includes them along with accessory moves.
+
+Choice B is wrong because the exercises are compound movements that “engage multiple muscle groups.” Choice C is wrong because injury is not mentioned. Choice D is a detail.
 
 164.
 
@@ -2831,7 +3157,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text calls the battle “a crucial turning point in World War II” and says it showed “the resilience and determination of the Soviet people,” who won.
+
+Choices A and D are the opposite of the text. Choice C is wrong because the Germans lost.
 
 165.
 
@@ -2846,7 +3174,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text defines forensic engineering as investigating failures in structures, systems, or components and finding “ways to prevent similar failures in the future.”
+
+Choice B is wrong because forensic engineers work with several professions, not only insurers. Choice C is wrong because the focus is on failures, not improving materials. Choice D is wrong because they also study systems and components and work to prevent failures.
 
 166.
 
@@ -2861,7 +3191,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text introduces the setting, the children and teens who face the Upside Down’s monsters, and the adults who try to solve the mysteries. It sums up the challenges the characters face.
+
+Choices A, B, and C each focus on one part of the summary. Choice B is also not mentioned in the text.
 
 167.
 
@@ -2876,7 +3208,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes the thrill of jet skiing, then turns with “However” to its dangers (collisions and environmental harm) and concludes that “responsible jet skiing requires proper training, adherence to safety guidelines, and respect for the environment.”
+
+Choice A is wrong because history is not discussed. Choice C is wrong because techniques are not described. Choice D is wrong because types of jet skis are not mentioned.
 
 168.
 
@@ -2891,7 +3225,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Brazil “experienced significant economic and political growth” under the empire, “However, the empire faced challenges such as slavery, regional conflicts, and pressure for a more democratic government.”
+
+Choice B is wrong because the text does not credit the emperors with stability; it names conflicts. Choice C is wrong because the text does not link farming to the end of slavery. Choice D is wrong because of “solely”; trade was one of several factors.
 
 169.
 
@@ -2906,7 +3242,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains what 3D bioprinting is and says it “has the potential to revolutionize medicine and healthcare,” listing uses such as replacement organs and personalized drug testing.
+
+Choice A is wrong because bioinks are only defined, not the focus. Choice C is wrong because ethics are not mentioned. Choice D is wrong because the text does not discuss limitations.
 
 170.
 
@@ -2921,7 +3259,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Henry V was “a skilled military leader,” but “he was also a wise and diplomatic ruler who pursued peaceful relations when possible,” as shown by his marriage to Catherine of Valois.
+
+Choice A is wrong because he sought to unify England and France through diplomacy. Choice C is wrong because the text does not say Agincourt overshadowed his diplomacy. Choice D contradicts the text’s description of him as diplomatic.
 
 171.
 
@@ -2936,7 +3276,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says water skiing requires “physical strength but also mental agility” and that experienced skiers develop techniques that make them “better prepared to face the challenges of the sport.”
+
+Choice A is wrong because the boat’s speed is mentioned but not called the key to success. Choice C is wrong because equipment is one of several factors. Choice D is wrong because the text does not describe what happens when balance is lost.
 
 172.
 
@@ -2954,7 +3296,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The “young man” from old photos “had never for one second deserted Mr. Peters” and kept “making him do things that were not becoming in a man of forty-five,” such as showing off his ring and getting manicures. Mr. Peters acts like his younger self.
+
+Choice A is wrong because his family is not mentioned. Choice C is too narrow: showing off the ring is one example of his youthful vanity. Choice D is the opposite: he does not seem aware he has changed.
 
 173.
 
@@ -2972,7 +3316,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says scientists “do not know” how birds find the best position, lists possible explanations, and describes what “future studies” will investigate. Future research will help explain V formations.
+
+Choice A is wrong because who leads is a question for future study, not a finding. Choice B is wrong because mistakes are a possibility to be studied. Choice D is wrong because watching the leader is only one suggested idea.
 
 174.
 
@@ -2990,7 +3336,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says YInMn Blue “exhibits high absorbance in the UV region and high reflectivity in the near-infrared region when compared to currently-used Cobalt Blue pigments.” So Cobalt Blue has lower UV absorbance and lower infrared reflectivity.
+
+Choice A is wrong because indoor and outdoor uses are not mentioned. Choice B is wrong because the text says YInMn Blue’s intensity can be tuned but says nothing about Cobalt Blue in this respect. Choice C is wrong because purple pigment and ease of making the pigments are not discussed.
 
 175.
 
@@ -3008,7 +3356,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author says that “Done right, public transport can be faster, more comfortable, and cheaper than the private automobile,” and then gives examples from around the world.
+
+Choice A is too narrow, since examples also come from China, Latin America, and India. Choice C is wrong because the text does not mention Americans copying these systems. Choice D is wrong because working on board is only one example.
 
 176.
 
@@ -3024,7 +3374,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says that in 2017 Favela created “a life-size piñata-like sculpture of the Gypsy Rose lowrider car,” which was shown at the Petersen Automotive Museum.
+
+Choices A and B are wrong because his works were sculptures, not paintings. Choice C is wrong because Jesse Valadez drove the car; the sculpture was of the car.
 
 177.
 
@@ -3040,7 +3392,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mother found the house inconvenient and annoying, and Father mocked its ironwork, but the children, after two years in London, saw it as “a sort of Fairy Palace set down in an Earthly Paradise.”
+
+Choice A is wrong because the house is “not really a pretty house at all,” and the children love it. Choice B reverses the feelings. Choice C is wrong because the parents admire nothing about it.
 
 178.
 
@@ -3056,7 +3410,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. People say the doctor “carries more family secrets under his hat than any archbishop,” and those secrets “remain nicely bottled up.” People trust him to keep their secrets.
+
+Choice B is wrong because his messy hat is described with humor, not as something people put up with. Choice C is wrong because the text does not discuss his skill. Choice D is wrong because the secrets are other families’, which he keeps quiet.
 
 179.
 
@@ -3072,7 +3428,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Antidrug groups say marijuana “impairs judgment and hampers brain development,” while clinical studies show it has medical benefits for people with certain cancers and Crohn’s disease. Teens hear both that it helps sick people and that it is harmful.
+
+Choice B is a result of the debate, not the mixed message about safety the officials describe. Choices C and D mention age limits and parents, which the text does not discuss.
 
 180.
 
@@ -3088,7 +3446,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Holmes “accepts turnover as a fact of running a band,” but in “the mercurial world of part-time performers,” his core lineup “has … been fairly steady,” with members staying 3, 4, and 15 years.
+
+Choice A is wrong because changing styles is not mentioned. Choice B is wrong because private parties are not mentioned. Choice D is the opposite of the text.
 
 181.
 
@@ -3106,7 +3466,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Thinking of her grandchildren, Mrs. Dutta feels “a heaviness” and admits they have been “a disappointment.” They have not turned out as she expected.
+
+Choice A is wrong because her duties are not mentioned. Choice B is too general. Choice D is wrong because the text does not explain why she is disappointed.
 
 182.
 
@@ -3122,7 +3484,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The passage defines Homo economicus as a fully rational, well-informed, self-interested person, then lists critics: Sen says it ignores morality and culture; Frey says it ignores inner motivation; Veblen and Keynes say it assumes too much understanding of the economy. The model oversimplifies motives and overestimates what people understand.
+
+Choice A is wrong because the passage focuses on criticism, not usefulness. Choice B goes too far: the critics point out flaws, but the passage never calls the idea useless. Choice C is wrong because the critics are economists who understand the theory well.
 
 183.
 
@@ -3144,7 +3508,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Mrs. Pemberton tells October “in no uncertain terms” that no one smokes or drinks and no men are allowed upstairs. These firm rules are about personal respectability.
+
+Choices A and B mention requirements (family standing, recommendations) that the text does not. Choice D is wrong because the only house rule given is no nails in the walls, and nothing is called historical.
 
 184.
 
@@ -3160,7 +3526,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Frank says that not only leaders but “the little man is just as guilty” of war, because ordinary people have not revolted, and that people have an “urge to destroy.” She sees people as responsible for what happens to them.
+
+Choice A is wrong because she says rich and ordinary people are equally guilty. Choice B is the opposite: she does not see people as basically kind victims of rulers. Choice D is wrong because she says change will come only after great destruction, not that people welcome it.
 
 185.
 
@@ -3178,7 +3546,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says avant-garde composers stretch “the bounds of what most of us think music is,” going beyond melody, harmony, and instruments, like painters who “stepped outside the boundaries” of realistic art.
+
+Choice B overstates the comparison with painters. Choice C is a detail. Choice D is the opposite: their music has “the same type of emotional trajectory” as traditional music.
 
 186.
 
@@ -3196,7 +3566,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. While taking Juan Emilio’s information, the narrator notices that “something in his voice” suggested that “more than a doctor, he just needed someone to talk to.”
+
+Choice A is wrong because the narrator questions whether “reasonable” is even the right word. Choice B is wrong because his family is not mentioned. Choice D is wrong because the text does not say he sounded ill.
 
 187.
 
@@ -3212,7 +3584,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author valued school but knew “it wasn’t the only education I would need.” She learned the national anthem and the alphabet in school, and the song of the loon and the language of beavers from her Anishinaabe heritage.
+
+Choice A is wrong because school subjects are not compared. Choice B is wrong because the “language” of a beaver is a figure of speech. Choice C is wrong because she values both kinds of learning.
 
 188.
 
@@ -3243,7 +3617,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem opens: “Success is counted sweetest / By those who ne’er succeed.” It shows a dying, defeated soldier who understands victory more clearly than the winners.
+
+Choice A is not discussed in the poem. Choice C takes the nectar image too literally. Choice D is wrong because the soldiers are only an example.
 
 189.
 
@@ -3259,7 +3635,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says that “Even when new maps were published showing California attached to the mainland, the island kept on appearing,” and that even after the royal decree, it appeared as an island on a Japanese map as late as 1865.
+
+Choice A is wrong because the text does not discuss explorers. Choice B is wrong because the king issued a decree, not maps. Choice D is the opposite of what the decree said.
 
 190.
 
@@ -3286,7 +3664,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker says that not singing or not being loved is sad, but the “potent sorrow” is “To have come near to sing the perfect song / And only by a half-tone lost the key.” The greatest grief is coming close to something perfect and missing it.
+
+Choice A is a different saying that the poem does not support. Choice C is wrong because the speaker describes a sorrow, not a personal ambition. Choice D is wrong because the poem is about grief, not joy.
 
 191.
 
@@ -3302,7 +3682,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text defines factions as “groups of people with common interest adverse to the overall good of the nation.” Madison wanted to check them because they harm the common good.
+
+Choice B reverses cause and effect: a larger population is his way to weaken factions. Choice C is wrong because he warned against factions. Choice D is wrong because, although he admits removing their causes would destroy liberty, the reason he wants to check them is the harm they do.
 
 192.
 
@@ -3320,7 +3702,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cicero says the senators “permit it, they say nothing,” and that Catiline can “see their wishes in their silence.” Their silence shows they want Catiline gone: they are hostile to him.
+
+Choice B is wrong because the question is banishment, not execution. Choice C is wrong because morality is not mentioned. Choice D is wrong because Cicero uses their silence as support for his own view.
 
 193.
 
@@ -3336,7 +3720,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says paleontologists once thought dinosaurs “had such small, inefficient brains that they were somehow responsible for their own dying out.”
+
+Choice A misreads the sentence: paleontologists are the scientists who studied them. Choice B is wrong because “inefficient” describes their brains, not how they used food. Choice D is not mentioned.
 
 194.
 
@@ -3353,7 +3739,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text calls Prometheus “one of the most interesting” mythological characters and explains that he is “complex,” with “often contradictory characteristics” such as loyalty and defiance.
+
+Choice A focuses on one trait, defiance. Choice B is a detail. Choice C is wrong because the text calls his fondness for humans a “weakness” but does not say he should not have had it.
 
 195.
 
@@ -3369,7 +3757,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The author argues that a great mind’s power comes from concentration, and that “Noisy interruption is a hindrance to concentration.” This is why “distinguished minds” dislike noise so much.
+
+Choice B reverses the idea: great thinkers suffer from noise; the text does not judge people by how they handle it. Choice C is wrong because even noise he does not notice at first makes thinking harder. Choice D is wrong because ordinary people are less bothered by noise, not too weak to bear it.
 
 196.
 
@@ -3387,7 +3777,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says that Mr. Darcy would not join a family that included “the man whom he so justly scorned” — Lydia’s new husband. To scorn someone is to feel contempt for them.
+
+Choice A is wrong because his contempt is for the man, not the marriage itself. Choice B is wrong because Elizabeth trusts him to keep the secret. Choice C is wrong because the text does not describe his feelings about her telling him.
 
 197.
 
@@ -3403,7 +3795,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the study “was performed with cultured human cells in a laboratory.” It did not test inside human bodies.
+
+Choice A is wrong because the earlier studies, not the Cornell study, looked at mice, chickens, cats, and sheep. Choice B is the opposite: the study suggests the same protective effect exists in humans. Choice D is wrong because the viral DNA protects cells rather than infecting them.
 
 198.
 
@@ -3420,7 +3814,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Newman says “all branches of knowledge are connected together” and that the sciences “have multiple bearings on one another” and “complete, correct, and balance each other.” His main idea is that the sciences are interrelated.
+
+Choice A is the opposite: a science studied alone tells a different, incomplete story. Choice C is wrong because he warns against unsettling the boundaries, not about making them clearer. Choice D is wrong because he warns against giving one science too much weight but does not say universities do this.
 
 199.
 
@@ -3436,7 +3832,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each example pairs something good with a danger: the processes that make Florida sunny also cause hurricanes, the volcanoes that formed Hawaii threaten people, and rivers that water farms also flood. The features that make places desirable also create risk.
+
+Choice B is only one example. Choice C misses the key link between benefits and dangers. Choice D is wrong because sunny weather is just one example.
 
 200.
 
@@ -3452,7 +3850,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains that “The formation of sea ice causes the concentration of salt in surface waters to increase; less sea ice would mean a smaller increase in the concentration of salt.” The amount of sea ice affects how salty the surface water is.
+
+Choice A is wrong because Martinson describes a possible future, not a current decline. Choice B is the opposite: the ice “mostly disappears in the summer.” Choice D is the opposite of Martinson’s argument.
 
 201.
 
@@ -3470,7 +3870,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Tabary is “spluttering admiration” at Villon’s shoulder, even though Villon’s face shows “Greed” and “evil smiles.” Villon has won Tabary’s admiration despite his sinister qualities.
+
+Choice B is wrong because nothing suggests Tabary has higher morals. Choice C is wrong because Villon is writing a poem, not a scheme. Choice D is wrong because it is Villon, not Tabary, who is writing.
 
 202.
 
@@ -3496,7 +3898,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mrs. Allen worries only about her gown and simply agrees with whatever Catherine says, “with perfect serenity.” Catherine shows her discomfort and frustration, yet she keeps the conversation polite and lets Mrs. Allen lead the outing.
+
+Choice B is wrong because Catherine is not amused. Choice C is wrong because Mrs. Allen has no contacts here, and Catherine is not impressed. Choice D is too strong: Catherine is uncomfortable, not angry, and does not criticize Mrs. Allen’s tactics.
 
 203.
 
@@ -3515,7 +3919,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Gloria calls Anthony a “bluffer” and mocks his “work” as a show of sharpening pencils and drinking tea that ends with reading and bed. She believes he does not really mean to work.
+
+Choice B misreads “performance,” which refers to his work routine, not to his grandfather. Choice C is wrong because she does not mention the trip. Choice D is wrong because her complaint is about his effort, not about the job market.
 
 204.
 
@@ -3531,7 +3937,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text opens: “There are several forms of age-related bias, or ageism.” It then focuses on one form, discrimination against the elderly.
+
+Choices A and B mention facts the text does not include. Choice D is wrong because the text describes companies pushing older workers out as discrimination, not as something allowed.
 
 205.
 
@@ -3547,7 +3955,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Newman values knowledge but says it is “no guarantee for sanctity” and gives “no command over the passions.” Using images like cutting granite with razors, he says human knowledge cannot fight “the passion and the pride of man.” Virtue matters more because it can master them.
+
+Choices B and C wrongly rank knowledge above virtue. Choice D wrongly says virtue leads to an appreciation of knowledge, which the text does not claim.
 
 206.
 
@@ -3564,7 +3974,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The diarist blames the woman’s illness on her reading and writing, saying that had she kept to “household affairs, and such things as belong to women” instead of things “proper for men, whose minds are stronger,” she would have kept her wits. This shows a 1600s belief that women were unfit for much learning.
+
+Choice A is wrong because the diarist blames learning only for women. Choice B is wrong because wealth is not discussed. Choice C is wrong because sharing chores is not mentioned.
 
 207.
 
@@ -3582,7 +3994,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Young tarantulas walk away, dig burrows, and “spend the rest of their lives in solitude.” They are loners by nature.
+
+Choice A is wrong because they seem to have little or no hearing. Choice B is wrong because pressure and stroking are not compared. Choice C is wrong because they digest a meal for several days before eating again.
 
 208.
 
@@ -3598,7 +4012,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The author says young men are “fitter to invent than to judge” and make errors that are “the ruin of business,” while the experience of age guides older men. Good business judgment comes with time.
+
+Choice B is the opposite. Choice C is wrong because the text values older men’s experience. Choice D is wrong because clients are not mentioned.
 
 209.
 
@@ -3616,7 +4032,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator notices that “the stranger was certainly frightened himself”: he loosens his cutlass and keeps swallowing as if he had a lump in his throat. He is afraid of how the captain will react.
+
+Choice B is the opposite of his fear. Choices C and D give worries the text never mentions.
 
 210.
 
@@ -3632,7 +4050,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The author says he has studied the bee-moth for years and can “announce a system of management” to protect colonies, and that he will first describe the moth’s habits before explaining his method.
+
+Choice B is the opposite of his confidence. Choice C is wrong because the method is his own. Choice D is wrong because his method is based on hive design, not pesticide.
 
 211.
 
@@ -3648,7 +4068,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that monarchs are declining partly because of a loss of “sustenance resources,” and that milkweed is essential because monarchs lay their eggs on it and their caterpillars eat it. Losing milkweed threatens the butterflies.
+
+Choice A is wrong because the text does not say monarchs have new food sources. Choice C is wrong because only monarchs are discussed. Choice D is wrong because the text does not discuss monarchs’ role in ecosystems.
 
 212.
 
@@ -3664,7 +4086,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says researchers “hypothesize that this behavior is a specialized defense response to hornets,” since it does not happen when larger predators come near.
+
+Choice A is wrong because the text does not call hornets the main predator. Choice B is wrong because the text discusses only giant honeybees. Choice D is wrong because the text does not discuss defense against larger predators.
 
 213.
 
@@ -3680,7 +4104,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Beatrice likes new acquaintances because she needs to repeat certain stories “at regular intervals,” and new people have not heard them yet.
+
+Choice B is wrong because the family’s opinions are not mentioned. Choice C misreads the text: she tells each story to someone new, not to the same people many times. Choice D is wrong because Pasadena and Cape Cod describe the family’s standing, not where she lives.
 
 214.
 
@@ -3696,7 +4122,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Snowflakes fall through a warm layer that “entirely” melts them, then reach a shallow sub-freezing layer near the surface and freeze on contact. Snow melts, then meets freezing air at ground level.
+
+Choices A and B start with rain, but the text says the process starts with snow. Choice C reverses the order: the snow melts first, in the warm layer above.
 
 215.
 
@@ -3712,7 +4140,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says snow crystals are “individual crystals,” while snowflakes are “collections of two or more snow crystals.”
+
+Choices A and C describe how a single crystal grows, not what makes a snowflake different. Choice B reverses the relationship: crystals combine to form snowflakes.
 
 216.
 
@@ -3728,7 +4158,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Little was known about Herman because he refused to talk about his past, and neighbors guessed he had been a pirate based only on his weapon collection. He lives alone in a decaying house. He is a source of mystery and guesswork.
+
+Choice A is wrong because the text does not mention misunderstandings. Choice B is wrong because his pirate past is only a rumor. Choice C is too strong: the neighbors speculate about him but are not said to fear him.
 
 217.
 
@@ -3744,7 +4176,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text names “the relatively small number of meanings” as one limitation, since a typical list had only 28 to 40 items. Using a longer word list would address this weakness.
+
+Choice A is the opposite of what is needed: the problem is that the transcription system ignored important sound differences, so it should be more sensitive, not less. Choice B is wrong because exceptions are not named as a weakness. Choice C is wrong because the study already covered 4,298 languages.
 
 218.
 
@@ -3760,7 +4194,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author rejects both sides: he will not “join the lamenting party” against recorded music, and he “can[not] accept Gould’s slashing futurism” either. He wants a “pragmatic theory that mediates between live performance and reproduction.”
+
+Choice A is wrong because he admits no error. Choice B is wrong because he does not mock any view. Choice C is wrong because he does not mainly question recording technology; he wants a balanced view of it.
 
 219.
 
@@ -3776,7 +4212,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes how anteaters live where their prey is common and have “specialized tongues” that let them eat thousands of ants in minutes before soldier ants arrive. They are adapted to get enough food.
+
+Choice A is wrong because human disturbance is not mentioned. Choice B is wrong because the text does not say soldier ants are becoming more alert. Choice D is wrong because the text does not compare their food preferences.
 
 220.
 
@@ -3792,7 +4230,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The inscription says the tomb was bought by Hinat for “her and her descendants,” and over 80 people were buried inside. Most likely she was one of them.
+
+Choice A is wrong because nothing says she was royal. Choice B is wrong because the tomb was for her descendants, which suggests she had children. Choice C is wrong because the tomb was for her descendants, not her ancestors.
 
 221.
 
@@ -3808,7 +4248,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says “environmental impacts will very much depend on the size of installation and the location selected.” Where the system is placed is a key factor.
+
+Choice B is wrong because moving parts are not mentioned here. Choice C confuses studies of the impact with the cause of the impact. Choice D is wrong because energy output is not mentioned.
 
 222.
 
@@ -3824,7 +4266,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Keel describes his predecessors’ vision of reservations that keep old ways while embracing modern life, and says “This vision was shared by the U.S. Congress in 1934 when it passed the Indian Reorganization Act.” The act fit what earlier Native people wanted.
+
+Choice B is wrong because Congress passed the act; the predecessors did not write it. Choice C is the opposite of the text. Choice D goes beyond the text, which does not judge how successful the act has been.
 
 223.
 
@@ -3840,7 +4284,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator reports that Florence’s aunts called him “the laziest man in Philadelphia,” and admits that he “did nothing.” He knows others see him as lazy.
+
+Choice B is wrong because he does not mention his upbringing. Choice C is too strong: he hints the aunts are judgmental, but he also admits he did nothing. Choice D is wrong because he “didn’t see any call” to do anything.
 
 224.
 
@@ -3856,7 +4302,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Trevor is described as “a great friend” of Hughie and “had been very much attracted by Hughie at first … entirely on account of his personal charm.” The friendship began with an instant liking and is still strong.
+
+Choice B is wrong because nothing suggests Trevor’s success hurt the friendship. Choice C is wrong because competition is not mentioned. Choice D is wrong because Hughie is charming, not antisocial.
 
 225.
 
@@ -3872,7 +4320,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrator says he “was going towards my lodgings” and that his way “lay along the canal embankment.” He is simply walking home.
+
+Choice A is wrong because the empty street is a fact he notes, not a reason. Choice B is wrong because he is returning to town. Choice D is wrong because the adventure happens unexpectedly.
 
 226.
 
@@ -3888,7 +4338,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The beads let “the light … focus on the beads instead of the particles,” so researchers can move the particles without exposing them to the beam’s intense heat.
+
+Choice A is wrong because the beads keep the light off the particles; nothing says heat passes from the particles to the beads. Choice B is wrong because speed is not mentioned. Choice C is wrong because the text does not say weaker beams can be used.
 
 227.
 
@@ -3904,7 +4356,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says ketamine use “has raised concerns … especially given its history as a drug of abuse.” A drug that has been abused raises the worry that patients could become addicted.
+
+Choice A is wrong because effectiveness over time is not discussed. Choice B is wrong because other drugs are not mentioned. Choice D is wrong because relapse is not mentioned.
 
 228.
 
@@ -3920,7 +4374,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Rengetsu’s blend of poetry, calligraphy, and ceramics was “a distinctive blending of art forms not replicated by any other artist,” and her work is still “sought after by collectors.” Her art is prized for its unique qualities.
+
+Choice B is wrong because the text calls her inscribed vessels unique, not traditional. Choice C is wrong because she did all three arts herself. Choice D is wrong because households owned her pottery, not scrolls.
 
 229.
 
@@ -3938,7 +4394,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says “naloxone breaks down after about an hour, which allows a relapse into overdose unless the drug is re-administered.” It protects a patient only for a short time.
+
+Choice B is wrong because cost is not mentioned, and it is the only option. Choice C is too strong: it is “less effective” against strong synthetic opioids, not useless. Choice D is wrong because side effects are not mentioned.
 
 230.
 
@@ -3954,7 +4412,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mother Jones says, “I went to jail. I went to the federal courts, but I never took any back water!” She addresses her jail record before anyone can use it against her, presenting it as proof that she never backed down.
+
+Choice A is wrong because she does not discuss not being a miner. Choice C is wrong because government contacts are not mentioned. Choice D misreads the dog comparison, which is about the mine owners.
 
 231.
 
@@ -3970,7 +4430,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ishmael looks back on “Some years ago” and explains why he went to sea: he had little money, nothing interesting on shore, and needed to drive off gloom.
+
+Choice A is wrong because he does not say he was a captain. Choice C is wrong because salary is not discussed. Choice D is wrong because he explains why he sailed, not how he became poor.
 
 232.
 
@@ -3988,7 +4450,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Archaeologists hope to use scent “to better understand ancient rituals, trade, social hierarchies, and medicine.” Scents could shed light on important parts of ancient life.
+
+Choice A is wrong because changes in our sense of smell are not mentioned. Choice C is wrong because they want to understand ancient medicine, not make new medicines. Choice D is wrong because enjoyment is not mentioned.
 
 233.
 
@@ -4004,7 +4468,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Henri rebelled against the Academy’s “conservative restrictions” and “highly-polished art” by painting “the seedy underside of urban life.” This suggests the Academy artists avoided such low or undignified subjects.
+
+Choice A describes Henri’s new style, not the Academy’s. Choice B is wrong because the text does not say where Academy artists lived. Choice D is wrong because seasons are not discussed.
 
 234.
 
@@ -4020,7 +4486,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The study aimed “to provide an insider’s perspective of the vegan diet,” and the interviews asked about vegans’ personal history, beliefs, and reasons for becoming vegan. The interviews helped Mann understand vegans’ point of view.
+
+Choices A, B, and C each give a reason (conflict, settling a debate, bias in the literature) that the text does not mention.
 
 235.
 
@@ -4036,7 +4504,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Reading each other’s diaries “reduced cultural distance,” and each group began to see the other more positively. The intervention made the cultures seem closer to each other.
+
+Choice A is wrong because it changed how people saw the other culture, not their own. Choice B is wrong because it compared people from two different countries. Choice C is wrong because it changed how people viewed others, not how they behaved.
 
 236.
 
@@ -4052,7 +4522,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text lists the many materials Djongue uses (wood, skin, iron rings, cloth, rope) and explains how he combines them to make a djembe.
+
+Choice A is wrong because the text mentions no shortage of wood. Choice B is wrong because other drums are not discussed. Choice C overstates: he is well known, but the text does not call him the most respected.
 
 237.
 
@@ -4068,7 +4540,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The panopticon lets guards watch prisoners without being seen, so prisoners never know when they are watched. The text adds that people “act the way we think we should act when we are being observed.” The design controls behavior through the possibility of being watched.
+
+Choice B is wrong because the text does not recommend public use. Choice C is wrong because the last part applies the idea to people in general. Choice D is wrong because the design is about watching, not sharing information.
 
 238.
 
@@ -4084,7 +4558,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Critics see the second part as “a counterpoint that comments on, if it does not reverse, the first part, where a romantic reading receives more confirmation.” If the first part supports a romantic reading more, the second part supports it less.
+
+Choice A is wrong because critical attention is not compared. Choice B is wrong because the second part comments on the first, so they are related. Choice C is too strong: the text says the second part may comment on the first, not that it cancels it.
 
 239.
 
@@ -4100,7 +4576,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lincoln warns that rejecting Louisiana’s new government would be like dashing the “cup of liberty” from Black citizens’ lips, leaving them to gather “the spilled and scattered contents” at some uncertain time. The image stresses how easily their new freedoms could be lost.
+
+Choices A and B are wrong because the image warns about losing freedoms, not about benefits already secured. Choice C is wrong because the image is not about people taking freedom for granted.
 
 240.
 
@@ -4118,7 +4596,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Sir Walter “considered the blessing of beauty as inferior only to the blessing of a baronetcy.” He values good looks second only to his title.
+
+Choice A is wrong because the text does not rank his family. Choice B is wrong because reading is not mentioned. Choice D is wrong because his vanity is about himself, “of person and of situation,” not his family.
 
 241.
 
@@ -4134,7 +4614,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Ruth “was fortunate” because “fans celebrated his triumphs against the background of news from World War I and the 1918 influenza pandemic.” His success gave people something to cheer during a dark time.
+
+Choice A is wrong because he made his fame as an outfielder and batter, not as a pitcher. Choices C and D are wrong because the war and pandemic were background events; the text does not say he fought or fell ill.
 
 242.
 
@@ -4150,7 +4632,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Behavioral activation adds “small and enjoyable actions back into life,” starting with steps like showering, which lead to feeling a little better and then to bigger steps. Small, gradual actions change how the patient feels.
+
+Choice A is wrong because the therapy aims at “decreasing avoidance,” not doing what is comfortable. Choice C is wrong because it focuses on actions, not causes. Choice D is wrong because the patient acts now, “rather than waiting to feel better.”
 
 243.
 
@@ -4166,7 +4650,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Venus is hotter than Mercury because its atmosphere is about 96 percent carbon dioxide, which traps heat. Since Mercury is closer to the Sun but cooler, it most likely has less carbon dioxide in its atmosphere.
+
+Choice A goes too far: the text does not tell us Mercury has no sulfuric acid at all. Choice B goes too far: 462 degrees is Venus’s average, and nothing rules out Mercury ever reaching it. Choice D is wrong because Mercury’s visibility is not discussed.
 
 244.
 
@@ -4183,7 +4669,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sundays in winter “were dreary days”: the girls walked two miles in the cold, became “almost paralyzed” in church, and ate a small cold meal. The routine was unpleasant.
+
+Choice A is wrong because the walk is to church, not an escape. Choice B is wrong because religion is not said to help her. Choice D is wrong because the meal was cold and meager.
 
 245.
 
@@ -4199,7 +4687,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Kawabata’s novels may seem like “random snippets of experience” rather than full narratives, and The Sound of the Mountain “follows this perplexing template,” with no standard climax. The novel shows his unusual approach.
+
+Choice A is wrong because only “some critics” call it his masterpiece, which is not the same as “most satisfying.” Choice B is wrong because irony is not mentioned. Choice D is wrong because the text does not discuss influence on other writers.
 
 246.
 
@@ -4216,7 +4706,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Keel says the decision “will create two classes of Indian tribes: those who will benefit from Federal trust responsibility and those who will not.” The ruling applies the act to only some tribes.
+
+Choice A is wrong because wording is not discussed. Choice C is wrong because the decision has frozen land applications. Choice D is the opposite of the harms he describes.
 
 247.
 
@@ -4234,7 +4726,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mother Jones explains that money is taken out of the miners’ pay for food and rent at the company-run “pluck-me” stores, until nothing is left for their families. Their pay is not enough because of the mine owners’ practices.
+
+Choice A is wrong because wages elsewhere are not compared. Choice B is wrong because the deductions are explained (rent and food), not unexplained cuts. Choice C is wrong because minimum wages are not mentioned.
 
 248.
 
@@ -4250,7 +4744,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says Gorgas “tirelessly oversaw the efforts to keep the work crews healthy.” He was devoted to his duties regarding the workers’ health.
+
+Choice A describes Stevens, not Gorgas. Choice B is wrong because Gorgas was a sanitation engineer, not a doctor. Choice D is wrong because the survey was ordered by the King of Spain in 1534.
 
 249.
 
@@ -4268,7 +4764,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes a family photograph: a handsome father, a tall dark-haired mother, and Anthony at five in a velvet suit. It explains what his family looked like.
+
+Choice A is wrong because the picture had become as ordinary as furniture to him; he is not reminiscing. Choice C is wrong because no achievements are listed. Choice D is wrong because his mother’s death is mentioned but not its cause.
 
 250.
 
@@ -4284,7 +4782,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sweeney says the team sustained measurements in summer and winter every year for 13 years, making it “the densest ongoing time series in the Southern Ocean.” Its data are more complete than any other.
+
+Choice B is wrong because the instruments were placed on an existing supply ship; nothing says the equipment was new. Choice C is wrong because other types of data are not mentioned. Choice D is wrong because the text does not claim it was the first Southern Ocean study.
 
 251.
 
@@ -4300,7 +4800,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says kente has become “a symbol of many meanings—political and cultural, African and American, honorary and everyday.”
+
+Choice A is wrong because who can weave it is not discussed. Choice B is wrong because the text focuses on kente, not African textiles in general. Choice C is wrong because its origin is stated plainly.
 
 252.
 
@@ -4316,7 +4818,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Fedick and Santiago say a moderate drought “would have caused problems” but not starvation, and that collapse “could have been a matter of combined political and economic disruptions, not of drought alone.” A moderate drought would have harmed the Maya when combined with other troubles.
+
+Choice A describes an extreme drought. Choice C is not stated. Choice D is wrong because a moderate drought would still harm farming.
 
 253.
 
@@ -4332,7 +4836,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researchers exploited “the fact that Capybaras are already water-loving and would gravitate to a hot spring in the cold winter.”
+
+Choice A is wrong because “leisurely” describes capybaras, not a skin habit. Choice C is wrong because those benefits are what the study is testing. Choice D is wrong because ease of observation is not mentioned.
 
 254.
 
@@ -4352,7 +4858,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mr. Godfrey comes out first and holds up his hands “in a state of bewilderment.” Mr. Franklin hears the news “in his turn” and seems “as helpless as his cousin.” Both are confused, though they hear the alarm one after the other.
+
+Choice B is wrong because neither tries to go back to sleep. Choice C is wrong because they do not consult each other. Choice D is wrong because they do not alert anyone.
 
 255.
 
@@ -4374,7 +4882,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrator expects “instant compliance,” but Bartleby answers “in a singularly mild, firm voice”: “I would prefer not to.” He firmly declines despite what the narrator expects.
+
+Choice A is wrong because the narrator shows no bond with Bartleby. Choice B is wrong because Bartleby answers, so he clearly heard. Choice D is wrong because Bartleby gives no reason and does not call the task hard.
 
 256.
 
@@ -4390,7 +4900,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author grants that a late date is “not inconceivable,” but says that preferring that context over “the linguistic evidence of an eighth- or even seventh-century composition requires a level of justification that thus far has not been presented.” The later date is possible, but its supporters have not answered the evidence for an earlier date.
+
+Choice A is wrong because the author does not say the late-date evidence has been called into question. Choice B is wrong because the problem is ignoring linguistic evidence, not a controversial view of social conditions. Choice C is wrong because the text does not compare how well the poem fits each period.
 
 257.
 
@@ -4408,7 +4920,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sorrow has “left deep furrows upon her kindly face,” but she is “the pleasant hostess, forgetting her own sorrows in contributing to the enjoyment of others.”
+
+Choice A is wrong because she forgets her sorrows only “for a while.” Choice B is wrong because her guests’ feelings are not described. Choice D is the opposite: she is a warm hostess.
 
 258.
 
@@ -4424,7 +4938,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Reichert’s team found that reef-building corals “may be storing up to 20 million kilograms of microplastics each year.”
+
+Choice A is wrong because the study is about corals capturing plastic, not how they build reefs. Choice B is only background. Choice C is too vague and misses the specific finding.
 
 259.
 
@@ -4442,7 +4958,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Although Mary’s father is “harsh and silent to others,” he treats Mary “with tender love” and lets her manage all the money and the household. He shows her both affection and trust.
+
+Choice A is wrong because they share a strong bond. Choice B is wrong because Mary is running the household, not paralyzed by grief. Choice D is wrong because her peers are not discussed.
 
 260.
 
@@ -4460,7 +4978,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Seeing the boys play ball, Walter “felt a strong impulse to join in the game,” since he had played a lot as a student at the Essex Institute but had not played since.
+
+Choice A is wrong because he only feels the urge; he does not decide to play. Choice B is wrong because he shows no worry about the boys. Choice C is wrong because he hopes for nothing from Barclay here.
 
 261.
 
@@ -4490,7 +5010,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Later, when the poet lies “In vacant or in pensive mood,” the memory of the daffodils flashes on “that inward eye / Which is the bliss of solitude,” and “my heart with pleasure fills.” The flowers become a lasting inner comfort.
+
+Choice A is wrong because the memory comes while he lies at rest, not pushing him to go out. Choice B is wrong because the poem shows no limitation. Choice D is the opposite: the memory makes solitude blissful.
 
 262.
 
@@ -4506,7 +5028,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Owners believe breeds have typical personalities, but Morrill’s study found that while physical traits are predictably inherited, “behavior varies widely among dogs of the same breed.” The research does not support the common belief.
+
+Choice A is background, not the main point. Choice C is wrong because breed popularity is not discussed. Choice D focuses on the methods, not the finding.
 
 263.
 
@@ -4522,7 +5046,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Snow blindness causes pain and “sometimes disrupt[s] vision,” and it typically heals “on their own in a few days.” Eyesight can be affected for several days before recovery.
+
+Choice A is wrong because UV rays “temporarily damage the eyes” even in a single case. Choice B is wrong because other sources “all create the same effect.” Choice D is wrong because avoiding it is not discussed.
 
 264.
 
@@ -4539,7 +5065,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At first the narrator’s family thought Bill wanted company, “but at last we began to see he was desirous to avoid them.” He peeks at sailors before entering and stays “silent as a mouse” around them.
+
+Choice A is the family’s first guess, which they later reject. Choice B is wrong because jobs are not mentioned. Choice C is wrong because he is the one avoiding sailors.
 
 265.
 
@@ -4556,7 +5084,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator recalls a walking trip “last summer” and says his path wound so confusingly that “I no longer knew in what direction” the village lay. He admits he got lost.
+
+Choice B is wrong because the text focuses on confusion, not fond memories. Choice C is wrong because the place is not said to be often visited. Choice D is wrong because the text does not say how he solved the problem.
 
 266.
 
@@ -4572,7 +5102,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. As tectonic plates “pull the ocean floor apart along the ridges, molten rock deep within the earth’s interior must rise to fill the gap.” This rock comes from the upper mantle. Gaps in the ocean floor let molten rock rise.
+
+Choice B reverses cause and effect: the plates pull apart, not pressure building under the ridges. Choice C is wrong because plates pull apart rather than pile up. Choice D is wrong because the text mentions plates colliding with each other, not the crust colliding with the mantle.
 
 267.
 
@@ -4588,7 +5120,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. McKinnon notes that Ceres has a lot of water ice, unusual for an asteroid, and that its surface may have ammonium-rich clay that “has never been found in the fragments of asteroids.” Its makeup, including its surface, is unlike that of other asteroids.
+
+Choice A is wrong because temperature is not discussed. Choice B is wrong because changes in size are not discussed. Choice D misreads the text: the dip in Ceres’s light spectrum is a clue to its composition, not a sign that it reflects more light.
 
 268.
 
@@ -4604,7 +5138,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The park’s lack of a center “was precisely the intent” of Olmsted’s design, whose “main goal [was] the creation of a democratic playground” that favored no group or class.
+
+Choice A is too broad: the text is about the park, not the city. Choice B is wrong because the text does not recommend this for other parks. Choice C is a detail that supports the main idea.
 
 269.
 
@@ -4620,7 +5156,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Using a portable X-ray fluorescence tool, Niziolek’s team can compare the bowls’ chemical signatures with those of old kiln sites and “pinpoint which Chinese kilns likely produced” them.
+
+Choice A is wrong because the tool analyzes artifacts, not locates wrecks. Choice B is wrong because the kiln sites are already known; the goal is to match bowls to them. Choice D makes a claim about earlier methods that the text does not make.
 
 270.
 
@@ -4636,7 +5174,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The experiment showed that participants focused on counting passes failed to notice a person in a gorilla suit. The “invisible gorilla” describes how “keen attention can result in seemingly obvious oversights,” a concept about selective attention.
+
+Choice B is wrong because pressure is not mentioned. Choice C is wrong because later experiments are not discussed. Choice D is wrong because no misconception is said to be disproved.
 
 271.
 
@@ -4652,7 +5192,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Marey studied the fall “with a chronophotographic camera that shoots 12 images per second.” He captured the motion on camera.
+
+Choice A is wrong because the text describes the cat arching its back, not stretching its legs. Choice B is what he found, not how he studied it. Choice C is the old belief that his study disproved.
 
 272.
 
@@ -4668,7 +5210,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Globe at Night tracks the growing brightness of the night sky (about 10 percent a year) and recruits “citizen scientists” who help collect data and can reduce light pollution with simple habits such as switching off lights.
+
+Choice B is wrong because studying galaxies is not the project’s goal. Choice C is wrong because the text does not compare easy changes with harder ones. Choice D misreads the 10 percent figure, which is the yearly increase in brightness, not a reduction.
 
 273.
 
@@ -4686,7 +5230,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mrs. Spragg “wore as complete an air of detachment as if she had been a wax figure in a show-window.” She seems distant and disconnected.
+
+Choice A is wrong because she shows no anxiety. Choice B is wrong because her clothes are “fashionable enough” for a shop window display. Choice C is wrong because her face is “pale soft-cheeked” and “partially-melted,” not sharp.
 
 274.
 
@@ -4702,7 +5248,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says historians of Asian history “frequently examine cultural and religious distinctions … which extend beyond the traditional constraints of geography and time.”
+
+Choice A is wrong because the text does not call chronology insignificant. Choice B is wrong because the text does not say one method is more accurate. Choice D is wrong because the text is about how historians study history, not how important religion is to people.
 
 275.
 
@@ -4718,7 +5266,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The gods’ final, successful creation of humans was made “from ground maize, which accounts for the sacred place that maize holds in Mayan culture.” As the Day Keeper says, it feeds “our spirit as well as our bodies.”
+
+Choice B is wrong because humans, not gods, were made from maize. Choice C is wrong because maize is not compared to other foods for health. Choice D misreads “keep the days,” which means to live rightly in honor of the gods.
 
 276.
 
@@ -4734,7 +5284,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Although the party lasted only a decade and never won the presidency, it “played an important role in American history,” achieving many goals such as the income tax and direct election of senators.
+
+Choice B is wrong because the text says the Democrats adopted Populist ideas, not that the Populists made the Democrats powerful. Choice C is the opposite of the text. Choice D is wrong because the party grew very popular.
 
 277.
 
@@ -4752,7 +5304,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Celsus says a healthy man should stay active, because “inaction weakens the body” while “work strengthens it” and “prolongs youth.”
+
+Choice A is wrong because farming is one activity, not a comparison of professions. Choice C is wrong because excitement is not discussed. Choice D is wrong because exercise is said to keep a person young, not recommended only for the young.
 
 278.
 
@@ -4770,7 +5324,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Franklin set out to reach moral perfection but “soon found I had undertaken a task of more difficulty than I had imagined,” because “habit took the advantage of inattention” and “inclination was sometimes too strong for reason.”
+
+Choice A is wrong because he says he knew right from wrong. Choice B is too harsh: he finds the task hard, not foolish. Choice D is wrong because he does not suggest withdrawing from society.
 
 279.
 
@@ -4786,7 +5342,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says that, unlike North American slaves “relegated to plantation work,” African slaves in India “could rise to high stations” as advisors, administrators, and even sultans.
+
+Choice A is one example, not the main idea. Choice C is wrong because the scale of the trade is not compared. Choice D is wrong because the text does not discuss what former slaves did once in power.
 
 280.
 
@@ -4802,7 +5360,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In 2023, researchers identified “roughly 60% of the text” of the Kushan script by comparing it to Bactrian.
+
+Choice B is wrong because the script, not the empire, was discovered. Choice C is wrong because the work is not finished. Choice D is wrong because Bactrian was used for comparison, not found to be the same language.
 
 281.
 
@@ -4818,7 +5378,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The scarab, found in a copper mine and bearing Sheshonq I’s name, “has helped scholars identify the route and the objectives of Sheshonq’s military campaigns.”
+
+Choice B states his likely goal as a fact about his beliefs; the text says only “probably.” Choice C is too strong: the scarab helps identify the route but does not prove beyond doubt that he conquered the region. Choice D is wrong because his existence was not in doubt.
 
 282.
 
@@ -4843,6 +5405,8 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The truth is “Too bright for our infirm Delight,” and like lightning explained gently to children, it “must dazzle gradually / Or every man be blind.” Both can overwhelm us if we take them in all at once.
+
+Choice A is wrong because “slant” describes how to tell the truth, not lightning. Choice B is wrong because the poem says to tell the truth gradually, not avoid it. Choice C is the opposite: both are too bright to see directly.
 
 `});
