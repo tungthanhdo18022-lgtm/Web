@@ -22,7 +22,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The tank lost $7{,}854 - 1{,}192 = 6{,}662$ liters in 44 seconds. That is $\frac{6{,}662}{44} \approx 151$ liters per second.
+
+Choice D is the total amount drained, not the rate.
 
 
 
@@ -37,7 +39,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. A 9% decrease leaves $100\% - 9\% = 91\%$, so $m = 0.91$.
+
+Choice A is the decrease. Choice C is a 9% increase.
 
 
 
@@ -52,7 +56,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $20\%$ of 340 is $0.20 \times 340 = 68$ cookies.
+
+Choice B is 10%.
 
 
 
@@ -63,7 +69,7 @@ Answer: 837
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 837. A 25% decrease from 620 gives $0.75 \times 620 = 465$. Then 180% of that is $1.8 \times 465 = 837$ visitors per day.
 
 
 
@@ -78,7 +84,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Nails: 10 per minute for $x$ minutes is $10x$. Screws: $7y$. Total: $10x + 7y = 200$.
+
+Choices A and B divide instead of multiplying. Choice D uses the wrong total.
 
 
 
@@ -89,7 +97,7 @@ Answer: 140
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 140. $70\%$ of 200 is $0.70 \times 200 = 140$ dogs.
 
 
 
@@ -104,7 +112,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Time is distance divided by speed: $\frac{100}{20} = 5$ hours.
+
+Choice B is the speed. Choice C subtracts.
 
 
 
@@ -119,7 +129,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $21 \times 7 = 147$ pieces of mail.
+
+Choice A divides. Choice C adds.
 
 
 
@@ -134,7 +146,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $\frac{4{,}950{,}000}{45{,}000{,}000} = 0.11$, which is 11%.
+
+Choice D is the percent that are not white.
 
 
 
@@ -149,7 +163,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The base is always 0.65 times the height. A 13-inch drop in the base means the height must drop by $\frac{13}{0.65} = 20$ inches.
+
+Choice C keeps the same change, which would not keep the ratio. Choices A and B go the wrong way.
 
 
 
@@ -164,7 +180,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. With the discount, each laptop costs $149 \times 0.925 = 137.825$ dollars. Then $\frac{20{,}000}{137.825} \approx 145.1$, so the school can buy 145 laptops (which is at least 100, so the discount applies).
+
+Choice B ignores the discount. Choice D would cost more than \\$20,000.
 
 
 
@@ -175,7 +193,7 @@ Answer: 45
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 45. $0.6n = 27$, so $n = \frac{27}{0.6} = 45$.
 
 
 
@@ -192,7 +210,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. A round trip is $2m$ miles. Time is distance over speed: $t = \frac{2m}{38} = \frac{m}{19}$.
+
+Choice D is only one way. Choices A and B multiply instead of dividing.
 
 
 
@@ -209,7 +229,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Use the common denominator 40: $\frac{5}{40} + \frac{4}{40} = \frac{9}{40}$. This is in lowest terms, so $a = 9$.
+
+Choice A adds the numerators 1 + 1. Choice D is $b$.
 
 
 
@@ -226,7 +248,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. 45% of students are not in the choir. Of those, 80% are in the band: $0.8 \times 45\% = 36\%$. The rest of the non-choir students, $45\% - 36\% = 9\%$, do another activity.
+
+Choice C is the band. Choice B is $20\%$ of 55%.
 
 
 
@@ -243,7 +267,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $\frac{144}{9} = 16$ liters per day.
+
+Choice B subtracts. Choice D multiplies.
 
 
 
@@ -260,7 +286,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. A 4 to 3 ratio splits the votes into 7 parts. Candidate B got 3 parts: $\frac{3}{7} \times 140{,}000 = 60{,}000$.
+
+Choice D is Candidate A’s votes.
 
 
 
@@ -277,7 +305,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. 40% of the garages are not two-car, so these houses are $0.4 \times 0.8 = 0.32$ of all houses. Then $0.32n = 56$, so $n = 175$.
+
+Choices A, B, and C do not combine the two percents correctly.
 
 
 
@@ -294,7 +324,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. 4 more watches is 16% of Monday’s amount: $0.16M = 4$, so $M = 25$. Tuesday: $25 + 4 = 29$.
+
+Choice C is Monday’s number.
 
 
 
@@ -315,7 +347,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $BC$ is always $\frac{7}{5}$ times $AD$. If $AD$ drops by 1, $BC$ must drop by $\frac{7}{5} = 1.4$ units.
+
+Choice A keeps the same change, which changes the ratio. Choices B and D go the wrong way.
 
 
 
@@ -326,7 +360,7 @@ Answer: 1.65
 Domain: Problem-Solving and Data Analysis
 Skill: Percent; Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1.65. The price plus 3% tax is $1.03p = 56.65$, so $p = 55$. The tax is $56.65 - 55 = 1.65$ dollars.
 
 
 

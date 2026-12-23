@@ -22,7 +22,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Mean of S: $\frac{2 + 3 + 8 + 8 + 11 + 24}{6} = \frac{56}{6} \approx 9.33$. Mean of T: $\frac{54}{5} = 10.8$. So S’s mean is less.
+
+A quick way: S is T plus the value 2, which is below T’s mean, so it pulls the mean down.
 
 
 
@@ -39,7 +41,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Subtracting 8 from every value moves the whole data set down by 8. The spread does not change, so the ranges are equal. The mean also drops by 8, so S’s mean is less.
+
+Choices A and C say the means are equal, but every value got smaller. Choices A and B say the range shrinks, but every value moved the same amount.
 
 
 
@@ -50,7 +54,7 @@ Answer: 13
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 13. Total mass: $40(24) + 110(9) = 960 + 990 = 1{,}950$ kg. Mean: $\frac{1{,}950}{150} = 13$ kg.
 
 
 
@@ -73,7 +77,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Count how many times each number appears: 2 appears 2 times, 9 appears 3 times, 16 appears 4 times, and 26 appears 3 times.
+
+Choice A multiplies each number by its count. Choices C and D swap the rows.
 
 
 
@@ -88,7 +94,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The 7 values are already in order, so the median is the 4th value, 41.
+
+Choice A is the 3rd value. Choices B and D are not the middle value.
 
 
 
@@ -99,7 +107,7 @@ Answer: 105
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 105. The four values add to 440, so their mean is 110. The new mean must be an integer less than 110, so the 5-value total is at most $5 \times 109 = 545$ and must be a multiple of 5. Since 440 is a multiple of 5, the fifth value is a multiple of 5, greater than 101 and at most $545 - 440 = 105$. So it is 105, which is the smallest value in the set.
 
 
 
@@ -112,7 +120,7 @@ Answer: 10
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 10. The sum is $9 + 12 + 8 + 3 + 9 + 13 + 11 + 15 = 80$. There are 8 passengers, so the mean is $\frac{80}{8} = 10$ minutes.
 
 
 
@@ -131,7 +139,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. In the dot plots, the two branches have the same shape and spread; one is just shifted. Shifting data does not change how spread out it is, so the standard deviations are equal.
+
+Choices B and C would need one plot to be more spread out than the other.
 
 
 
@@ -156,7 +166,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Accounting total years: $19(1) + 14(2) + 7(3) + 8(4) + 6(5) = 130$. Marketing: $6 + 10 + 15 + 76 + 95 = 202$. Both have 54 employees, so Marketing’s mean is larger.
+
+Most Accounting employees have 1 or 2 years, while most Marketing employees have 4 or 5.
 
 
 
@@ -178,7 +190,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The table says 1 appears 3 times, 2 once, 3 twice, and 4 four times: 1, 1, 1, 2, 3, 3, 4, 4, 4, 4.
+
+Choices A and C use the wrong counts. Choice D multiplies values by frequencies.
 
 
 
@@ -192,7 +206,7 @@ Answer: 44
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 44. The 7 values add to 196, so the mean is 28. The new mean is 30, so the 8 values must add to $8 \times 30 = 240$. The 8th value is $240 - 196 = 44$.
 
 
 
@@ -211,7 +225,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Subtracting 35 from every value shifts the whole data set but does not change how spread out it is. So the standard deviations are equal.
+
+Choices B and C confuse a shift with a change in spread.
 
 
 
@@ -226,7 +242,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $x = \frac{m + 8}{2}$, $y = \frac{2m + 12}{2}$, and $z = \frac{3m + 16}{2}$. Their sum is $\frac{6m + 36}{2} = 3m + 18$. The average of the three is $\frac{3m + 18}{3} = m + 6$.
+
+Choice D is the sum, not the average.
 
 
 
@@ -237,7 +255,7 @@ Answer: 89
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 89. Total of the first 3 tests: $3 \times 84 = 252$. Total of the last 5: $5 \times 92 = 460$. Overall: $\frac{252 + 460}{8} = \frac{712}{8} = 89$.
 
 
 
@@ -250,7 +268,7 @@ Answer: 1200
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1200. The graph is in hundreds of shirts. The highest month and the lowest month differ by 12 hundred, which is $1{,}200$ shirts.
 
 
 
@@ -271,7 +289,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The range drops from $78 - 59 = 19$ to $70 - 59 = 11$, a change of 8. The median stays 65, and the mean drops by less than 1.
+
+An extreme value affects the range the most, because the range uses only the largest and smallest values.
 
 
 
@@ -297,7 +317,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The sum is $32 + 27 + 54 + 43 + 35 + 48 + 32 + 29 = 300$. The mean is $\frac{300}{8} = 37.5$.
+
+Choice B is the mode. Choice C is the median.
 
 
 
@@ -314,7 +336,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. In the chart, City A’s values are spread out across many numbers of cups, while City B’s values are bunched close together. More spread means a larger standard deviation.
+
+Choice B reverses the comparison.
 
 
 
@@ -329,7 +353,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Over 4 games the total is $4 \times 11 = 44$. The first 3 games total $7 + 18 + 6 = 31$. So the 4th game is $44 - 31 = 13$.
+
+Choice A is the average, not the missing score.
 
 
 
@@ -344,7 +370,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. To average 134 over 3 games, the total must be $3 \times 134 = 402$. He has $116 + 148 = 264$. He needs $402 - 264 = 138$.
+
+Choice B is just the average. Choice A is the mean of the first two games.
 
 
 
@@ -361,7 +389,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The chapters have 13, 5, 43, 8, and 36 recipes. The median is 13. Adding 25 gives 5, 8, 13, 25, 36, 43, with median $\frac{13 + 25}{2} = 19$, a change of 6. The mean only changes from 21 to about 21.7, and the range stays $43 - 5 = 38$.
+
+So the median changes the most.
 
 
 
@@ -379,7 +409,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Adding 5 to every score raises the mean by 5 (to 76) and the median by 5 (to 79). It does not change how spread out the scores are, so the standard deviation stays 6.
+
+Statement III is false, so Choice D is wrong.
 
 
 
@@ -396,7 +428,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. From the histogram, the 25th and 26th values (the middle of 50) fall in the 30-to-39 hour bar, so the median is between 30 and 40. The mean should also be near the center of the data. Only Choice C has both values in a reasonable place.
+
+Choices A and B put the median below 30. Choice D puts it at 40 or above.
 
 
 
@@ -407,7 +441,7 @@ Answer: 64
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 64. The first 6 days total $6 \times 66 = 396$. Add the 7th day: $396 + 52 = 448$. The average is $\frac{448}{7} = 64$.
 
 
 
@@ -426,7 +460,7 @@ Answer: 7.5
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 7.5. The largest known length is 9.5. For $x$ to be as small as possible, it must be the smallest value, and the range is $9.5 - x = 2$. So $x = 7.5$.
 
 
 
@@ -451,7 +485,7 @@ Answer: 642
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 642. The sum of the 11 values is 7,059. The mean is $\frac{7{,}059}{11} \approx 641.7$, which rounds to 642.
 
 
 
@@ -462,7 +496,7 @@ Answer: 5
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 5. An average of 8 over 10 ratings means a total of 80. The first 5 total $5 \times 7 = 35$, so the last 5 must total 45. The 7th through 10th ratings can be at most 10 each, which is 40. So the 6th rating must be at least $45 - 40 = 5$.
 
 
 
@@ -473,7 +507,7 @@ Answer: 81.4
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 81.4. Total for 18 students: $18 \times 82 = 1{,}476$. Two more: $2 \times 76 = 152$. Average: $\frac{1{,}476 + 152}{20} = \frac{1{,}628}{20} = 81.4$.
 
 
 
@@ -484,7 +518,7 @@ Answer: 99
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 99. All 20 total $20 \times 80 = 1{,}600$. The 19 total $19 \times 79 = 1{,}501$. The 20th student scored $1{,}600 - 1{,}501 = 99$.
 
 
 
@@ -503,7 +537,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. From the graph, 3 athletes scored 10 points, 5 scored 20, 3 scored 30, and 2 scored 50, for 13 athletes. Let $k$ athletes score 40. Through the 20-point group there are $3 + 5 = 8$ athletes. With $k = 2$, there are 15 athletes, and the median is the 8th value, which is 20.
+
+With $k = 3$, there are 16 athletes, and the median is the average of the 8th and 9th values, $\frac{20 + 30}{2} = 25$. Larger values of $k$ push the median even higher, so Choices B, C, and D do not work.
 
 
 
@@ -522,7 +558,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. From the histogram, the middle park (by count) falls in the 600-to-699 foot bar. So the median must be between 600 and 699, and 602 is the only choice in that range.
+
+Choices A, B, and D fall in other bars.
 
 
 
@@ -548,7 +586,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. In all, 400 students were surveyed. The 0-pet group has $60 + 80 = 140$ students and the 1-pet group has $50 + 40 = 90$, for a running total of 230. The 200th and 201st students are both in the 1-pet group, so the median is 1.
+
+The school sizes (1,800 and 2,000) do not matter, because the question asks only about the students surveyed.
 
 
 `});

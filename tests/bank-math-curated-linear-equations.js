@@ -420,7 +420,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by $t - 5$: $t - 3 = 7t - 35$. Then $32 = 6t$, so $t = \frac{32}{6} = \frac{16}{3}$.
+
+Choice A comes from $16 = 6t$. Choices C and D come from other algebra mistakes.
 
 
 
@@ -435,7 +437,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Cross-multiply: $30t = t + 6$, so $29t = 6$ and $t = \frac{6}{29}$.
+
+Choice A comes from a sign error. Choice B ignores the $+6$.
 
 
 
@@ -450,7 +454,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. For $y \ne 0$, $\frac{2y}{5y} = \frac{2}{5}$. So $\frac{x + 2}{x + 11} = \frac{2}{5}$. Cross-multiply: $5x + 10 = 2x + 22$, so $x = 4$ and $x + 11 = 15$.
+
+Choice A is the denominator 5, which only matches if $x + 2 = 2$, but then $x + 11 = 11$. Choice B is double 5.
 
 
 
@@ -461,7 +467,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 4. Multiply every term by $6(t - 1)(t + 2)$: $12(t + 2) + (t - 1)(t + 2) = 30(t - 1)$. This gives $t^2 + 13t + 22 = 30t - 30$, so $t^2 - 17t + 52 = 0$ and $(t - 4)(t - 13) = 0$. Since $t < 12$, $t = 4$.
 
 
 
@@ -476,7 +482,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Cross-multiply: $4(x + 8) = 7(x - 1)$, so $4x + 32 = 7x - 7$. Then $39 = 3x$ and $x = 13$.
+
+Choice B comes from $25 = 3x$, a sign error. Choices A and D are reciprocals or other errors.
 
 
 
@@ -491,7 +499,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. With $k = 4$: $\frac{x - 1}{2} = 4$, so $x - 1 = 8$ and $x = 9$.
+
+Choice C forgets to add 1. Choice B divides instead of multiplying.
 
 
 
@@ -506,7 +516,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. From $2x + 4 = 20$, $x = 8$. Then $4x + 5 = 32 + 5 = 37$.
+
+Choice A is $x$. Choice C is $4x$ without adding 5.
 
 
 
@@ -521,7 +533,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Left side: $\frac{5}{6}x - \frac{1}{6}x = \frac{4}{6}x = \frac{2}{3}x$. Right side: $\frac{4}{6} + \frac{3}{6} + \frac{5}{6} = \frac{12}{6} = 2$. So $\frac{2}{3}x = 2$ and $x = 3$.
+
+Choice A is the value of the right side. Choice D doubles 3.
 
 
 
@@ -536,7 +550,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. With $g = 5$: $\frac{x + 3}{4} = 5$, so $x + 3 = 20$ and $x = 17$.
+
+Choice A forgets to subtract 3. Choice B subtracts 2.
 
 
 
@@ -552,7 +568,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Expand the left: $8x - 8$. The right is $(a + 3)x - 8$. For infinitely many solutions, the two sides must match exactly, so $a + 3 = 8$ and $a = 5$.
+
+Any other value of $a$ gives different $x$-coefficients, so the equation would have only one solution, $x = 0$.
 
 
 
@@ -564,7 +582,7 @@ Answer: 0
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 0. Expand: $-6x + 7.5 = -15x + 7.5$. Add $15x$ and subtract 7.5: $9x = 0$, so $x = 0$.
 
 
 
@@ -575,7 +593,7 @@ Answer: 22
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 22. From $3x + 7 = 22$, $3x = 15$ and $x = 5$. Then $6x - 8 = 30 - 8 = 22$.
 
 
 
@@ -586,7 +604,7 @@ Answer: 5
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 5. Left side: $\frac{2}{8}x = \frac{1}{4}x$. Right side: $\frac{3}{4} + \frac{2}{4} = \frac{5}{4}$. So $\frac{1}{4}x = \frac{5}{4}$ and $x = 5$.
 
 
 
@@ -598,7 +616,7 @@ Answer: 1/40
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{1}{40}$. Expand: $1 - 2p = \frac{3}{4} + 8p$. Then $\frac{1}{4} = 10p$, so $p = \frac{1}{40}$.
 
 
 
@@ -610,7 +628,7 @@ Answer: 0.7
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 0.7. Expand: $-12x + 8.4 = -20x + 14$. Then $8x = 5.6$, so $x = 0.7$. (Another way: both sides equal 0 when $4x - 2.8 = 0$.)
 
 
 
@@ -625,7 +643,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. “10 more than 17” is 27, so $12 + 3x = 27$. Then $3x = 15$, $x = 5$, and $4x = 20$.
+
+Choice B is $x$. Choice A uses $12 + 3x = 17 - 10$... a misreading of “10 more than.”
 
 
 
@@ -640,7 +660,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Multiply both sides by 2: $g = \frac{6}{5}$.
+
+Choice C divides instead. Choice D is the reciprocal.
 
 
 
@@ -655,7 +677,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. “20 more than 4” is 24, so $6 + 9x = 24$. Then $9x = 18$, $x = 2$, and $5x = 10$.
+
+Choice A is $x$. Choice C is $9x$.
 
 
 
@@ -670,7 +694,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. From $7x + 3 = 38$, $7x = 35$ and $x = 5$. Then $4.5x = 22.5$.
+
+Choice A is $x$. Choice B is $3.5x$.
 
 
 
@@ -685,7 +711,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by $x + 1$: $x + 2 = 5x + 5$. Then $-3 = 4x$, so $x = -\frac{3}{4}$.
+
+Choice C has the wrong sign. Choice A comes from dropping the 4.
 
 
 
@@ -701,7 +729,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Left: $3x + 3$. Right: $-15x + 12 - 6 = -15x + 6$. So $3x + 3 = -15x + 6$, giving $18x = 3$ and $x = \frac{1}{6}$.
+
+Choice A has the wrong sign. Choice D is the reciprocal.
 
 
 
@@ -717,7 +747,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The left side simplifies to $8x - 1$. For infinitely many solutions, $(a + 1)x - 1$ must be the same, so $a + 1 = 8$ and $a = 7$.
+
+Choice B and others would give different coefficients of $x$, leaving only one solution.
 
 
 
@@ -732,7 +764,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The other two numbers add to $670 - x$. “50% more than” means 1.5 times: $x = 1.5(670 - x)$. So $x = 1{,}005 - 1.5x$, $2.5x = 1{,}005$, and $x = 402$.
+
+Choice A is half of 670. Choice D treats 50% more as adding 50... it does not use 1.5 times.
 
 
 
@@ -749,7 +783,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Solve each equation: $x = b + 5$ and $y = c + 5$. Then $x - y = b - c = \frac{1}{2}$. So $x$ is $y$ plus $\frac{1}{2}$.
+
+Choice D has the wrong direction. Choices A and C use other differences.
 
 
 
@@ -764,7 +800,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Tables need $\frac{180}{6} = 30$ volunteer-hours. Flyers need $\frac{300}{20} = 15$ volunteer-hours. Total: 45 hours. Each volunteer works 3 hours, so $\frac{45}{3} = 15$ volunteers.
+
+Choice B covers only the tables. Choice A covers only the flyers.
 
 
 
@@ -779,7 +817,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Saturday’s sales are twice Friday’s: $x = 2(26)$. Dividing by 2 gives the same fact: $\frac{x}{2} = 26$.
+
+Choice B says Friday’s sales are twice Saturday’s. Choices A and D do not match the situation.
 
 
 
@@ -794,7 +834,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. On-demand charges: $17.48 - 9.98 = 7.50$ dollars. At \\$2.50 each: $\frac{7.50}{2.50} = 3$ programs.
+
+Choice B uses \\$5.00. Choice D uses \\$10.00.
 
 
 
@@ -809,7 +851,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Losing 5 points 30 times is $150$ points. So $k - 150 = 50$, and $k = 200$.
+
+Choice B subtracts instead of adding back. Choice D adds an extra 100.
 
 
 
@@ -824,7 +868,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. From $4x + 10 = 6$, $4x = -4$ and $x = -1$. Then $2x + 5 = -2 + 5 = 3$ feet.
+
+Choice B is $x$. Choice A is $4x$.
 
 
 
@@ -835,7 +881,7 @@ Answer: 15
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 15. Divide the total erosion by the yearly rate: $\frac{36}{2.4} = 15$ years.
 
 
 
@@ -850,7 +896,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $c = 26$ and $h = 3$: $26 = 21 + b$, so $b = 5$.
+
+Choice D is the hourly rate. Choice B is the number of hours.
 
 
 
@@ -861,7 +909,7 @@ Answer: 2
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 2. Substitute: $26 = 8a + 10$. Then $8a = 16$, so $a = 2$ dollars per hour.
 
 
 
@@ -876,7 +924,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Subtract 3: $|x - 4| = 4$. So $x - 4 = 4$ or $x - 4 = -4$, giving $x = 8$ or $x = 0$. Only 0 is a choice.
+
+Choice C gives $0 + 3 = 3$. Choices B and D give $1 + 3$ and $3 + 3$.
 
 
 
@@ -891,7 +941,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $|x - 2| - 2 = 0$ when $|x - 2| = 2$, for example $x = 4$ or $x = 0$.
+
+In Choices B, C, and D, an absolute value (at least 0) plus 2 is always at least 2, so it is never 0.
 
 
 
@@ -906,7 +958,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Subtract 10: $|5x + 4| = -8$. An absolute value can never be negative, so there is no solution.
+
+Choices A, B, and C ignore that an absolute value is always 0 or more.
 
 
 
@@ -918,7 +972,7 @@ Answer: 1
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1. Add 7: $|x - 3| = 2$. So $x = 5$ or $x = 1$. The least value is 1.
 
 
 
@@ -931,7 +985,7 @@ Answer: 13
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 13. From $|8 - k| = 5$: $k = 3$ or $k = 13$. From $|k - 2| = 11$: $k = 13$ or $k = -9$. The common value is 13.
 
 
 
@@ -946,7 +1000,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $|n - 2|$ is at least 0, so $|n - 2| + 2$ is at least 2. It can never equal 0.
+
+Choice B makes the expression 2, not 0.
 
 
 
@@ -963,7 +1019,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Read point B’s coordinates from the graph and check: the absolute value of its $x$-coordinate minus the absolute value of its $y$-coordinate equals 3.
+
+For each of the other points, $|x| - |y|$ is a different number.
 
 
 
@@ -978,7 +1036,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The high and low are each 7 degrees away from 34. The distance from $t$ to 34 is $|34 - t|$, so $|34 - t| = 7$. This gives $t = 41$ or $t = 27$.
+
+Choices A, B, and C swap the roles of 34 and 7 or use the wrong sign.
 
 
 
@@ -993,7 +1053,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $|26x| = 13$ means $26x = 13$ or $26x = -13$. So $x = \frac{1}{2}$ or $x = -\frac{1}{2}$, and only these two values.
+
+Choice B describes an inequality, $|26x| \le 13$. Choices C and D do not match.
 
 
 
@@ -1008,7 +1070,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The limits are the weights exactly 0.5 ounce from 16. The distance from $x$ to 16 is $|x - 16|$, so $|x - 16| = 0.5$. This gives 16.5 and 15.5 ounces.
+
+Choices A and C swap 16 and 0.5. Choice D uses the wrong sign.
 
 
 
@@ -1023,7 +1087,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. From $3x = 27$, $x = 9$. Then $6x + 5 = 54 + 5 = 59$.
+
+Choice C forgets to add 5. Choice A is $x$.
 
 
 
@@ -1040,7 +1106,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Solve each: $x = b + 7$ and $y = c + 7$. Then $x - y = b - c = \frac{1}{2}$. So $x$ is $y$ plus $\frac{1}{2}$.
+
+Choices A, C, and D use differences other than $b - c$.
 
 
 
@@ -1055,7 +1123,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $3x + 9 = 3$ gives $3x = -6$, so $x = -2$. Then $2x + 15 = -4 + 15 = 11$.
+
+Choice A is $x$. Choice D adds 15 to 2 and subtracts 3.
 
 
 
@@ -1072,7 +1142,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $|m - 4| = 5$ gives $m = 9$ or $m = -1$; since $m < 0$, $m = -1$. $|k + 5| = 10$ gives $k = 5$ or $k = -15$; since $k < 0$, $k = -15$. So $m - k = -1 - (-15) = 14$.
+
+Choice A adds instead of subtracting. Choice B uses the positive values.
 
 
 
@@ -1087,7 +1159,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Solve $F = kx$ for $k$: $k = \frac{F}{x} = \frac{2{,}450}{1.5} \approx 1{,}633.3$ N/ft.
+
+Choice C multiplies instead of dividing. Choice A divides by 2.
 
 
 
@@ -1102,7 +1176,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $5x + 7 = -13$ gives $5x = -20$, so $x = -4$. Then $3x + 25 = -12 + 25 = 13$.
+
+Choice D uses $x = 4$. Choice A repeats the first result.
 
 
 
@@ -1117,7 +1193,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Multiply both sides by $\frac{3}{2}$: $w = \frac{5}{4} \cdot \frac{3}{2} = \frac{15}{8}$.
+
+Choice A is the reciprocal. Choice C multiplies by $\frac{2}{3}$ instead of dividing.
 
 
 `});

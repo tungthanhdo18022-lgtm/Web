@@ -24,7 +24,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. With $x = 39$, the first inequality holds. The second gives $39 - 7y < 16$, so $-7y < -23$ and $y > \frac{23}{7} \approx 3.29$. Only 4 works.
+
+Choices A, B, and C are all less than 3.29. Check $y = 3$: $39 - 21 = 18$, which is not less than 16.
 
 
 
@@ -39,7 +41,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. “14 more than 7 times $r$” is $7r + 14$. Since this is the maximum value of $q$, $q \le 7r + 14$.
+
+Choices C and D point the wrong way. Choices B and D swap 7 and 14.
 
 
 
@@ -56,7 +60,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Cart plus $n$ packages: $50 + 15n \le 700$. So $15n \le 650$ and $n \le 43.3$. The greatest whole number is 43.
+
+Choice C would weigh $50 + 660 = 710$, too much. Choice D ignores the cart.
 
 
 
@@ -75,7 +81,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Test $(-6, 0)$: $0 \le -3(-6) + 5 = 23$ is true, and $0 \ge -6 + 2 = -4$ is true.
+
+$(0, -6)$ fails $y \ge x + 2$. $(0, 6)$ fails $y \le -3x + 5$. $(6, 0)$ fails both.
 
 
 
@@ -90,7 +98,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Add 3: $6 > 9x$, so $x < \frac{2}{3}$. Only 0 is less than $\frac{2}{3}$.
+
+Choice B is equal to $\frac{2}{3}$, which does not make the inequality strict.
 
 
 
@@ -105,7 +115,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The first inequality gives $x > -6$. The second gives $-2x > -2$, so $x < 1$. Since $x$ must be greater than $-6$, the value $-6$ is not a solution.
+
+$-4$, 0, and $\frac{1}{2}$ are all between $-6$ and 1.
 
 
 
@@ -123,7 +135,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $xy < 0$ means $x$ and $y$ are nonzero with opposite signs. III: squares of nonzero numbers are positive, so $x^2 + y^2 > 0$ always.
+
+I fails for $x = 1, y = -2$. II fails for $x = -1, y = 1$, since $2 + 2 = 4 > 0$.
 
 
 
@@ -140,7 +154,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. With $y$ 20-ounce boxes, there are $50 - y$ 8-ounce boxes. Weight: $8(50 - y) + 20y < 600$, so $400 + 12y < 600$ and $y < 16.7$. The greatest whole number is 16.
+
+Choice B gives $400 + 204 = 604$, more than 600.
 
 
 
@@ -151,7 +167,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 4. Add 12: $5c \ge 20$. Divide by 5: $c \ge 4$. The least value is 4.
 
 
 
@@ -166,7 +182,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Add 4: $2b > 10$. Divide by 2: $b > 5$.
+
+Choices A and C flip the direction. Choice B uses the wrong number.
 
 
 
@@ -181,7 +199,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Multiply both sides by 4 (positive, so the sign stays): $a > -\frac{20}{8} = -\frac{5}{2}$.
+
+Choice B divides by 4 instead of multiplying. Choice D flips the sign.
 
 
 
@@ -196,7 +216,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Subtract $2x$ and add 2: $5 \ge x$. So $x$ must be at most 5, and 6 is not a solution.
+
+$-6$, $-4$, and 4 are all at most 5.
 
 
 
@@ -211,7 +233,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $2a - 3 \ge 1$ gives $2a \ge 4$. Then $2a + 3 \ge 7$. The least value is 7.
+
+Choice A is the least value of $a$. Choice D adds an extra 2.
 
 
 
@@ -229,7 +253,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $-y < x < y$ means $x$ is within $y$ of 0, which is exactly $|x| < y$. So III is true.
+
+I can fail: $x = -1, y = 2$. II is always false, since $x < y$.
 
 
 
@@ -244,7 +270,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Multiply both sides of $4 > -2x - 5$ by 5 (positive, so the sign stays): $20 > -10x - 25$. So $-10x - 25 < 20$.
+
+Choice D flips the sign. Choices A and B divide instead of multiplying.
 
 
 
@@ -260,7 +288,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Expand: $6x + 4 < 6x - 3$. Subtract $6x$: $4 < -3$, which is false. So there is no solution.
+
+Choices B and C come from algebra errors. Choice A would need a statement that is always true.
 
 
 
@@ -276,7 +306,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Left: $11x + 5$. Right: $11x - 6$. So $11x + 5 > 11x - 6$ becomes $5 > -6$, which is always true. Every real number works.
+
+Choice D would need a false statement. Choices B and C come from errors.
 
 
 
@@ -289,7 +321,7 @@ Answer: 9
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 9. The largest $y$ in the region is where the two boundary lines meet. Set $3x = -15x + 54$: $18x = 54$, so $x = 3$ and $y = 9$. So the maximum of $b$ is 9.
 
 
 
@@ -304,7 +336,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. They have 400 items total, so $b + c \le 400$. Cookies earn \\$2 each and brownies \\$3 each, and they want at least \\$500: $2c + 3b \ge 500$.
+
+Choices A and B swap the prices. Choice D divides by the prices instead of multiplying.
 
 
 
@@ -319,7 +353,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. “At least 50 balls” is $b + t \ge 50$. The budget is at most \\$150: $3b + 2t \le 150$.
+
+Choices A and D flip the first inequality. Choices A and C flip the budget inequality.
 
 
 
@@ -330,7 +366,7 @@ Answer: 16
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 16. Each class costs $1.5 \times 40 = 60$ dollars. Then $60n \le 1{,}000$ gives $n \le 16.67$. The greatest whole number is 16.
 
 
 
@@ -345,7 +381,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. After $y$ months the library has $13{,}500 + 95y$ books. At or above capacity means $13{,}500 + 95y \ge 15{,}000$.
+
+Choice B ignores the starting 13,500 books. Choice C points the wrong way.
 
 
 
@@ -360,7 +398,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Weight: $8x + 14y \le 96$. Number of boxes: $x + y \le 12$.
+
+Choice C swaps the limits. Choice B divides instead of multiplying.
 
 
 
@@ -375,7 +415,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. A round trip uses $2 \times 2{,}000 = 4{,}000$ gallons and $2 \times 190 = 380$ minutes. Two round trips would need 8,000 gallons and 760 minutes, which exceed both limits. So only 1 round trip is possible.
+
+Choice B treats each one-way flight as a round trip.
 
 
 
@@ -390,7 +432,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Weight: $50x + 80y \le 2{,}000$. Number of crates: $x + y \le 30$.
+
+Choice C swaps the limits. Choice A uses 2,000 for both.
 
 
 
@@ -405,7 +449,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Time is distance divided by speed: biking takes $\frac{b}{9}$ hours and walking takes $\frac{w}{3}$ hours. She wants the total under 1 hour: $\frac{b}{9} + \frac{w}{3} < 1$. The total distance is 6 miles: $b + w = 6$.
+
+Choices C and D multiply distance by speed, which does not give time. Choice B flips the time goal.
 
 
 
@@ -420,7 +466,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Time: $90w + 20m$ must be more than 300 minutes, so $90w + 20m > 300$. Paper: $3w + m$ can be as many as 20, so $3w + m \le 20$.
+
+Choice A flips both inequalities. Choice D swaps the limits. Choice C divides instead of multiplying.
 
 
 
@@ -435,7 +483,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. “At least 20 feet longer” means $x - y \ge 20$. “Perimeter not greater than 2,000” means $2x + 2y \le 2{,}000$.
+
+Choices B and D flip the first inequality. Choices B and C flip the perimeter inequality.
 
 
 
@@ -450,7 +500,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Cost: $12x + 2(15) = 12x + 30$. We need $90 \le 12x + 30 \le 105$, so $60 \le 12x \le 75$ and $5 \le x \le 6.25$. Only 5 is a choice in this range.
+
+Choice A gives \\$66, too little. Choices C and D give \\$114 and \\$126, too much.
 
 
 
@@ -472,7 +524,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Store A: $y = 500 + (25 + 70)x = 500 + 95x$. Store B: $y = 450 + (20 + 80)x = 450 + 100x$. B is at most A when $450 + 100x \le 500 + 95x$, so $5x \le 50$ and $x \le 10$.
+
+Choice D flips the inequality. Choices A and B use the wrong break-even point.
 
 
 
@@ -489,7 +543,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Both boundary lines pass through $(0, 1)$. In Quadrant III, $x < 0$, so $-3x + 1 > 1$, and $y \ge -3x + 1$ would need $y > 1$. But $y < 0$ in Quadrant III, so there are no solutions there.
+
+Points such as $(-1, 5)$ in Quadrant II, $(1, 5)$ in Quadrant I, and $(6, -0.5)$ in Quadrant IV satisfy both inequalities.
 
 
 
@@ -504,7 +560,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Test $x = -4$: $|2 + 16| = 18 > 10$. True.
+
+$x = -1$ gives 6, $x = 2$ gives 6, and $x = 3$ gives exactly 10, which is not greater than 10.
 
 
 
@@ -519,7 +577,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. “Within 4 inches of 70” means the distance from $h$ to 70 is at most 4: $|h - 70| \le 4$.
+
+Choices A and B swap 4 and 70. Choice D describes heights outside the range.
 
 
 
@@ -534,7 +594,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The allowed range is $2.5 \pm 0.05$, from 2.45 to 2.55 inches. Only 2.4671 is in this range.
+
+Choice A is below 2.45. Choices C and D are above 2.55.
 
 
 
@@ -552,7 +614,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. From $-y < y$, we get $y > 0$, so II is true. $-y < x < y$ is the same as $|x| < y$, so III is true.
+
+I can fail: $x = -1$, $y = 2$ satisfies $-2 < -1 < 2$.
 
 
 
@@ -567,7 +631,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The diameter can be at most 0.06 mm away from 12.25 mm: $|x - 12.25| \le 0.06$.
+
+Choice B uses the wrong sign. Choices C and D swap the numbers.
 
 
 
@@ -582,7 +648,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $|t - 75| \le 145$ means $-145 \le t - 75 \le 145$. Add 75: $-70 \le t \le 220$.
+
+Choice A centers the range at 0. Choice B and D add or subtract only on one side.
 
 
 
@@ -597,7 +665,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The temperature stays within 5 degrees of 180: $|x - 180| \le 5$.
+
+Choice B describes temperatures outside the range. Choices A and D swap the numbers.
 
 
 
@@ -612,7 +682,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Speed is distance over time. In 30 minutes (0.5 hour): $\frac{25}{0.5} = 50$ mph. In 40 minutes ($\frac{2}{3}$ hour): $\frac{25}{2/3} = 37.5$ mph. The middle is $\frac{37.5 + 50}{2} = 43.75$, and the half-width is $6.25$: $|x - 43.75| \le 6.25$.
+
+Choice A uses minutes, not speeds. Choice C is centered at 50.
 
 
 
@@ -623,7 +695,7 @@ Answer: 61
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 61. $|x - 72| \le 10.8$ means $72 - 10.8 \le x \le 72 + 10.8$. The lowest score is $61.2$, which rounds to 61.
 
 
 
@@ -634,7 +706,7 @@ Answer: 93.5
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 93.5. $|x - 110| \le 16.5$ means $110 - 16.5 \le x$, so the lowest price is $93.5$ dollars.
 
 
 
@@ -645,7 +717,7 @@ Answer: 2
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 2. He spends $3.75 + 2.25 = 6$ on food. With $f$ friends, tickets cost $7.50(f + 1)$. He must stay at most \\$35: $7.50(f + 1) + 6 \le 35$, so $f + 1 \le 3.87$ and $f \le 2.87$. He can bring 2 friends (spending \\$28.50, which is at least \\$25).
 
 
 
@@ -660,7 +732,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Julio needs a score from 80 to 100. The middle is 90 and the half-width is 10: $|x - 90| \le 10$.
+
+Choices A, B, and D give ranges that are far too wide or centered in the wrong place.
 
 
 
@@ -671,7 +745,7 @@ Answer: 11
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 11. $3a - 5 \ge 1$ gives $3a \ge 6$. Then $3a + 5 \ge 11$, so the least value is 11.
 
 
 
@@ -686,7 +760,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Subtract $5b$ and add 3: $-2b \ge 8$. Divide by $-2$ and flip the sign: $b \le -4$. So $-3$ is not a solution.
+
+$-6$, $-5$, and $-4$ are all at most $-4$.
 
 
 
@@ -701,7 +777,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. With $p$ podcasts, there are $25 - p$ songs. Data: $3.5(25 - p) + 20p \le 300$, so $87.5 + 16.5p \le 300$ and $p \le 12.9$. So 12 podcasts works.
+
+15, 17, and 20 podcasts all use more than 300 megabytes.
 
 
 
@@ -716,7 +794,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Subtract 6: $6 < 9mx$. Divide by 3: $2 < 3mx$. Add 2: $4 < 2 + 3mx$, so $2 + 3mx > 4$.
+
+Choice A flips the sign. Choices C and D use the wrong number.
 
 
 
@@ -727,7 +807,7 @@ Answer: 47
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 47. To use the fewest pages, each page holds the most words, 260. Then $\frac{12{,}000}{260} \approx 46.2$, so 46 pages are not enough and 47 pages are needed.
 
 
 
@@ -743,7 +823,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Test $a = 6$: $f(6) = |18 - 15| = 3$, and $3 < 6$. True.
+
+For $-6$, $-4$, and 0, $f(a)$ is positive (33, 27, 15) while $a$ is not, so $f(a) < a$ is false.
 
 
 
@@ -754,7 +836,7 @@ Answer: 18
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 18. He must buy at least one bundle of lumber, \\$100. That leaves \\$900 for paint, and $\frac{900}{50} = 18$ cans.
 
 
 `});

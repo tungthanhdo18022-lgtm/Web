@@ -23,7 +23,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. From $-7x = 14$, $x = -2$. Then $8(-2) - y = -17$, so $-16 - y = -17$ and $y = 1$. So $x - y = -2 - 1 = -3$.
+
+Choice C has the wrong sign. Choices A and D come from errors in solving for $y$.
 
 
 
@@ -38,7 +40,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Two lines have exactly one solution when their slopes are different. In D, the slopes are 4 and 8.
+
+In Choices A, B, and C, the lines are parallel (same slope, different intercept), so there is no solution.
 
 
 
@@ -53,7 +57,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Let $r$ and $b$ be the red and blue tokens. $r + b = 37$ and $90r + 120b = 3{,}810$. If all 37 were red, the mass would be $3{,}330$. The extra $480$ grams come from blue tokens, each adding 30 grams: $\frac{480}{30} = 16$.
+
+Choice C is the number of red tokens.
 
 
 
@@ -68,7 +74,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The second equation gives $y = 12x + 3.5$. The first is $y = 12x$. Same slope, different intercepts, so the lines are parallel and never meet.
+
+Choice B would need different slopes.
 
 
 
@@ -84,7 +92,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Multiply the first equation by 5: $20x + 10y = 20$. Subtract the second: $(20x - 19x) + 0 = 20 - 14$, so $x = 6$.
+
+The other choices come from subtracting incorrectly.
 
 
 
@@ -96,7 +106,7 @@ Answer: 12
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 12. Rewrite the second equation: $36g + 21 = 6f$, so $2f - 12g = 7$. The first is $2f - cg = 7$. For infinitely many solutions they must be the same equation, so $c = 12$.
 
 
 
@@ -114,7 +124,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 3y$: $-12 = 3y - y = 2y$, so $y = -6$ and $x = -18$.
+
+The other points do not satisfy $x = 3y$.
 
 
 
@@ -131,7 +143,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $q + r = 160$ and $r = 5q - 8$. So $6q - 8 = 160$, $q = 28$, and $r = 5(28) - 8 = 132$.
+
+Choice A is close to $q$. Choice D multiplies incorrectly.
 
 
 
@@ -149,7 +163,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. From $-5y = 30$, $y = -6$. Then $4x - 30 = -10$, so $4x = 20$ and $x = 5$.
+
+Choice A is $y$. Choice D forgets to divide by 4.
 
 
 
@@ -166,7 +182,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Let $m$ and $d$ be musical and drama tickets. $m = 4d$ and $m - d = 19{,}200$. So $3d = 19{,}200$, $d = 6{,}400$, and $m = 25{,}600$.
+
+Choice B is the drama tickets. Choice C is the difference.
 
 
 
@@ -181,7 +199,7 @@ Answer: −28
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is -28. Simplify the second equation: $4x + 9y = 0.3$. Multiply by 7: $28x + 63y = 2.1$, so $63y - 2.1 = -28x$. This must match $63y - 2.1 = tx$, so $t = -28$.
 
 
 
@@ -198,7 +216,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. If all 550 gallons were regular, the total would be $550(2.39) = 1{,}314.50$. The extra \\$30 comes from premium, which costs \\$0.40 more per gallon: $\frac{30}{0.40} = 75$ gallons.
+
+Choice D is the regular gasoline.
 
 
 
@@ -215,7 +235,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Line $l$: slope $\frac{11 - 5}{4 - 2} = 3$, so $y = 3x - 1$. Line $m$: slope $-2$ through $(2, 0)$, so $y = -2x + 4$. Set equal: $3x - 1 = -2x + 4$, so $x = 1$ and $y = 2$.
+
+Choice C is the $x$-value.
 
 
 
@@ -226,7 +248,7 @@ Answer: 3
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 3. From $\frac{7y}{2x} = 7$, $7y = 14x$, so $y = 2x$. Substitute: $4x + 4x = 24$, so $x = 3$.
 
 
 
@@ -241,7 +263,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. With $y = 0$, $x^2 = 9$, so $x = 3$ or $x = -3$. The two solutions $(3, 0)$ and $(-3, 0)$ have the same $y$-value.
+
+Choices A and B are pairs of lines with one solution. Choice D has two solutions with the same $x$-value, not the same $y$-value.
 
 
 
@@ -254,7 +278,7 @@ Answer: 202
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 202. For $x < 0$, $x - 2$ is negative, so $|x - 2| = 2 - x$. Then $y = -x - 2$. Substitute: $x + 2(-x - 2) = 200$, so $-x - 4 = 200$ and $x = -204$. Then $y = 204 - 2 = 202$.
 
 
 
@@ -271,7 +295,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Subtract the second equation from the first: $(3x + 2y) - (2y - x) = 2 - (-6)$, so $4x = 8$ and $x = 2$. Then $2y = -6 + 2 = -4$, so $y = -2$.
+
+Choices B, C, and D have $x = 2$ but the wrong $y$.
 
 
 
@@ -288,7 +314,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. From $\frac{x}{y} = 4$, $x = 4y$. Then $3y + 3 = 4y$, so $y = 3$.
+
+Choice D is $x$. Choice C is $3y$.
 
 
 
@@ -305,7 +333,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Check $(6, -3)$: $6 + (-3) = 3$ and $3(6) + 2(-3) = 12$. Both work.
+
+Choice B satisfies $3x + 2y = 3$, not 12. Choices A and D fail the first equation.
 
 
 
@@ -322,7 +352,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Multiply the first equation by 2 and the second by 3: $4x + 6y = -12$ and $9x - 6y = 51$. Add: $13x = 39$, so $x = 3$. Then $6 + 3y = -6$, so $y = -4$. So $x - y = 3 - (-4) = 7$.
+
+Choice A and others come from sign errors.
 
 
 
@@ -339,7 +371,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The first equation gives $3x - 2y = 8$. Add it to $x + 2y = 8$: $4x = 16$, so $x = 4$ and $y = 2$. Then $xy = 8$.
+
+Choice D is $x^2$. Choice B is $x + y$.
 
 
 
@@ -356,7 +390,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $y = 2x$ into $x = 2y$: $x = 4x$, so $x = 0$ and $y = 0$. There is exactly one solution, $(0, 0)$.
+
+The lines have different slopes (2 and $\frac{1}{2}$), so they cannot be parallel or the same.
 
 
 
@@ -373,7 +409,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. No solution means parallel lines: the $x$- and $y$-coefficients are in the same ratio but the constants are not. $\frac{6}{3} = 2$, so $a = 2 \cdot 2 = 4$. The constants give $\frac{-6}{-2} = 3 \ne 2$, so the lines are parallel and distinct.
+
+Any other value of $a$ gives different slopes and one solution.
 
 
 
@@ -390,7 +428,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The first line is $y = 2x + b$ with slope 2. The second is $y = \frac{x - b}{2}$ with slope $\frac{1}{2}$. Different slopes always meet at exactly one point.
+
+Choices A and D would need equal slopes.
 
 
 
@@ -407,7 +447,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Check $(0, -2)$: $-3(0) = 0$ and $6(-2) + 12 = 0$, true. $2(2(-2) + 3) = -2$ and $3(0) - 2 = -2$, true.
+
+Choice B fails the first equation: $6 \ne 12$. Choices C and D also fail one equation.
 
 
 
@@ -424,7 +466,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. For infinitely many solutions, the second equation must be a multiple of the first. Since $6x = 2(3x)$ and $-4 = 2(-2)$, the multiple is 2. So $-a = 2(5) = 10$, and $a = -10$.
+
+Choice D forgets the minus sign in front of $a$. Choices B and C use the wrong multiple.
 
 
 
@@ -441,7 +485,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The first equation gives $y = 2x + 3$ (slope 2). The second gives $4y = 12x - 8$, so $y = 3x - 2$ (slope 3). Different slopes mean the lines cross at exactly one point.
+
+Choices A and D would need equal slopes.
 
 
 
@@ -458,7 +504,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The first equation gives $4x + 12y = -16$ (multiply $-2x - 6y = 8$ by $-2$). The second gives $4x - 3ay = 18$. No solution means the same left side with a different constant: $-3a = 12$, so $a = -4$. The constants $-16$ and 18 differ, so there is no solution.
+
+The other values give different slopes and one solution.
 
 
 
@@ -471,7 +519,7 @@ Answer: 3/4
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{3}{4}$. Infinitely many solutions means the first equation is a multiple of the second. Since $10 = \frac{1}{2}(20)$, $a = \frac{3}{2}$ and $b = 2$. So $\frac{a}{b} = \frac{3}{4}$.
 
 
 
@@ -484,7 +532,7 @@ Answer: 1
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1. The first line is $y = -\frac{3}{2}x - 2$ (slope $-\frac{3}{2}$). The second is $3y = 2x - 8$, so $y = \frac{2}{3}x - \frac{8}{3}$ (slope $\frac{2}{3}$). Different slopes give exactly one solution.
 
 
 
@@ -499,7 +547,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Let $f$ be 4-seat tables and $s$ be 6-seat tables. $f + s = 15$ and $4f + 6s = 86$. If all 15 seated 4, that is 60 seats. The extra 26 seats come from 6-seat tables, 2 extra each: $\frac{26}{2} = 13$.
+
+Choice A is the number of 4-seat tables.
 
 
 
@@ -516,7 +566,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Set $1.0 + 0.2x = 0.4 + 0.4x$: $0.6 = 0.2x$, so $x = 3$. Then $a = 1.0 + 0.2(3) = 1.60$ dollars.
+
+Choice A uses $x = 1$. Choice D is not a price from the model at the equal point.
 
 
 
@@ -533,7 +585,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Set $145 + 0.1x = 75 + 0.2x$: $70 = 0.1x$, so $x = 700$. Then $d = 145 + 0.1(700) = 215$ dollars.
+
+Choice A is the starting price. Choice C uses the wrong $x$.
 
 
 
@@ -548,7 +602,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $4p + 2h = 36$ and $3p + 5h = 69$. From the first, $h = 18 - 2p$. Substitute: $3p + 90 - 10p = 69$, so $p = 3$ and $h = 12$. One of each costs $3 + 12 = 15$ dollars.
+
+Choice C is the difference $12 - 3$. Choice A forgets to add.
 
 
 
@@ -565,7 +621,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Set $6.5 + 0.5x = 4.5 + 0.7x$: $2 = 0.2x$, so $x = 10$ years.
+
+Choice A divides 2 by 0.4. Choices C and D move the decimal.
 
 
 
@@ -580,7 +638,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $m + c = 30$ and $4m + 6c = 140$. If all 30 boxes held 4, that is 120 items. The extra 20 come from cupcake boxes, 2 extra each: $c = 10$. So $m = 20$.
+
+Choice A is the number of cupcake boxes.
 
 
 
@@ -593,7 +653,7 @@ Answer: 30
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 30. Set $10 + 0.1m = 5.5 + 0.25m$: $4.5 = 0.15m$, so $m = 30$ minutes.
 
 
 
@@ -604,7 +664,7 @@ Answer: 10
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 10. $c + p = 15$ and $3c + 4p = 50$. If all 15 pounds were chicken, that is \\$45. The extra \\$5 comes from pork, \\$1 more per pound: $p = 5$. So $c = 10$ pounds.
 
 
 
@@ -617,7 +677,7 @@ Answer: 0.6
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 0.6. Set $2.6 - 0.5x = 1.8 - 0.3x$: $0.8 = 0.2x$, so $x = 4$. Then $t = 2.6 - 0.5(4) = 0.6$ dollars.
 
 
 
@@ -632,7 +692,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $J + R = 64$ and $J = R + 12$. So $2R + 12 = 64$, $R = 26$, and $J = 38$.
+
+Choice C is Rafael’s hours. Choice A subtracts 12 from 64.
 
 
 
@@ -647,7 +709,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The number of people is $x + y = 209$. The cost is \\$12.50 per adult and \\$6.75 per student: $12.5x + 6.75y = 2{,}118$.
+
+Choice A swaps the totals. Choice B swaps the prices. Choice D doubles the total.
 
 
 
@@ -662,7 +726,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Each 30-minute program has 6 minutes of ads, so each hour has 12 minutes. In 18 hours: $12 \times 18 = 216$ minutes. A 30-second ad is 0.5 minute and a 60-second ad is 1 minute: $0.5x + y = 216$. The slots total 325: $x + y = 325$.
+
+Choice B uses 1,080, which is 18 hours in minutes, not ad minutes. Choice C swaps the totals.
 
 
 
@@ -677,7 +743,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. “Costs \\$2.50 more than” means $f = s + 2.5$. The order total is $2f + 4s = 37.7$.
+
+Choices A and D use “2.5 times.” Choice C subtracts instead of adding.
 
 
 
@@ -692,7 +760,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Let a cup cost $c$, so a plate costs $c + 6.50$. Then $5c + 3(c + 6.50) = 55.50$, so $8c + 19.50 = 55.50$, $8c = 36$, and $c = 4.50$.
+
+Choice D is the price of a plate. Choice C is the difference in price.
 
 
 
@@ -709,7 +779,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Set $\frac{1}{2}p + 65 = 200 - p$: $\frac{3}{2}p = 135$, so $p = 90$ dollars.
+
+Choice D is the value of $\frac{3}{2}p$. Choice C is the quantity at that price.
 
 
 
@@ -724,7 +796,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $4a + 8c = 116$ and $6a + 2c = 89$. Multiply the second by 4: $24a + 8c = 356$. Subtract the first: $20a = 240$, so $a = 12$ dollars.
+
+Choice A is the child ticket price.
 
 
 
@@ -739,7 +813,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Let $g$ be graphic novels, so comics are $g + 40$. Then $3.5(g + 40) + 12.5g = 700$, so $16g + 140 = 700$ and $g = 35$. Comics: $35 + 40 = 75$.
+
+Choice A is the number of graphic novels. Choice B is the difference.
 
 
 
@@ -754,7 +830,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. With $p$ players: $n = 8p + 76$ and $n = 10p - 30$. So $8p + 76 = 10p - 30$, which gives $2p = 106$ and $p = 53$.
+
+Choice D forgets to divide by 2.
 
 
 
@@ -765,7 +843,7 @@ Answer: 45
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 45. Let $d$ be daisy bouquets, so roses are $d + 30$. Then $25(d + 30) + 15d = 1{,}350$, so $40d = 600$ and $d = 15$. Roses: $15 + 30 = 45$.
 
 
 
@@ -776,7 +854,7 @@ Answer: 65
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 65. Double the second order: $12b + 4t = 460$. Subtract from the first: $b = 25$. Then $6(25) + 2t = 230$, so $t = 40$. One of each: $25 + 40 = 65$ dollars.
 
 
 
@@ -787,7 +865,7 @@ Answer: 1925
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1925. $G + D = 55$ and $G = D + 15$, so $2D = 40$, $D = 20$, and $G = 35$ hours. Distance: $35 \times 55 = 1{,}925$ miles.
 
 
 
@@ -798,7 +876,7 @@ Answer: 38
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 38. Let pants be $p$ and backpack be $k$: $p + k = 78$ and $p + 1.06k = 80.40$. Subtract: $0.06k = 2.40$, so $k = 40$ and $p = 38$ dollars.
 
 
 
@@ -815,7 +893,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Check $(-6, 2)$: $2(-6) + 5(2) = -2$, true; $3(2) - (-6) = 12$, true.
+
+Choice D gives $12 - 10 = 2$, not $-2$. Choices A and B fail the first equation.
 
 
 
@@ -832,7 +912,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The first line passes through $(1, 0)$: $0 = a + 1$, so $a = -1$. Check the second: $(-1)(-6) - 0 = 6$, true. Both lines have slope $a$ with different intercepts, so they are parallel and the system has no solutions.
+
+Choices A, C, and D do not put the $x$-intercepts at the given points.
 
 
 
@@ -843,7 +925,7 @@ Answer: 5
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 5. Line 1: $y - 9 = 3(x - 1)$, so $y = 3x + 6$. Line 2: slope $\frac{1 - 3}{4 - 2} = -1$, so $y = -x + 5$. Set equal: $3x + 6 = -x + 5$, so $x = -\frac{1}{4}$ and $y = \frac{21}{4}$. Then $a + b = -\frac{1}{4} + \frac{21}{4} = 5$.
 
 
 
@@ -860,7 +942,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. With $b = 4$, the second equation is $y = 4x - 4$. For infinitely many solutions it must match $y = ax - 4$, so $a = 4$.
+
+Choice A has the wrong sign. Choices C and D do not match the lines.
 
 
 
@@ -877,7 +961,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The second equation is $y = x - 3$ (slope 1). The first has slope 2. Different slopes give exactly one solution.
+
+Choice A would need equal slopes and different intercepts.
 
 
 
@@ -894,7 +980,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The second equation is $y = 3x - 5$. The first is $y = 3x - 2$. Same slope, different intercepts: parallel lines with no solution.
+
+Choice D would need the same intercept too.
 
 
 
@@ -909,7 +997,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Set $2x - 4 = -3x + 6$: $5x = 10$, so $x = 2$ and $y = 0$. The streets meet at $(2, 0)$.
+
+Choice B swaps the coordinates. Choices A and C are not on both lines.
 
 
 
@@ -922,7 +1012,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 4. Substitute $(1, 1)$ into the first equation: $1 = -b + 5$, so $b = 4$. Check the second: $4(1) - 1 = 3$, true.
 
 
 
@@ -933,7 +1023,7 @@ Answer: 2
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 2. With $n = 3$: Johnson’s costs $30 + 36h$ and Clark’s costs $42 + 30h$. Set equal: $6h = 12$, so $h = 2$ hours.
 
 
 
@@ -948,7 +1038,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Let a fruit bar have $f$ calories, so a peanut butter bar has $f + 40$. Then $3(f + 40) + 4f = 750$, so $7f + 120 = 750$, $f = 90$, and a peanut butter bar has 130.
+
+Choice B is the fruit bar.
 
 
 
@@ -961,7 +1053,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 4. The point $(1, -1)$ is on $y = bx - 5$: $-1 = b - 5$, so $b = 4$.
 
 
 
@@ -974,7 +1066,7 @@ Answer: 38
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 38. Set $26 + 0.3x = 18 + 0.5x$: $8 = 0.2x$, so $x = 40$. Then $a = 26 + 0.3(40) = 38$ dollars.
 
 
 
@@ -989,7 +1081,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $M + D = 128$ and $D = M + 14$. So $2M + 14 = 128$, $M = 57$, and $D = 71$.
+
+Choice B is Mike’s number.
 
 
 
@@ -1004,7 +1098,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Set $0.45x + 22.5 = 0.55x + 22.1$: $0.4 = 0.1x$, so $x = 4$. That is the year 2004.
+
+Choice D uses $x = 8$. Choice A uses $x = 2$.
 
 
 
@@ -1021,7 +1117,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Set $60 + 0.3x = 62.25 + 0.15x$: $0.15x = 2.25$, so $x = 15$. Then $g = 60 + 0.3(15) = 64.50$ dollars.
+
+Choices A and B are the starting prices.
 
 
 
@@ -1034,7 +1132,7 @@ Answer: 5/18
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{5}{18}$. For infinitely many solutions, the first equation is $\frac{12}{72} = \frac{1}{6}$ of the second. So $a = \frac{2}{6} = \frac{1}{3}$ and $b = \frac{5}{6}$. Then $ab = \frac{5}{18}$.
 
 
 `});
