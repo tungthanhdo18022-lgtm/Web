@@ -22,7 +22,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Cross-multiply: $ac \cdot z = 20 \cdot 3d = 60d$. Divide by $ac$: $z = \frac{60d}{ac}$.
+
+Choice B is the reciprocal. Choices C and D do not isolate $z$ correctly.
 
 
 
@@ -37,7 +39,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Substitute $x = 8$: $30 - 8 = 22$.
+
+Choice D adds instead of subtracting.
 
 
 
@@ -48,7 +52,7 @@ Answer: 200
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 200. In $500b + 300g = 26{,}000$, each bat brings in \\$500 and each glove \\$300. The difference is $500 - 300 = 200$ dollars.
 
 
 
@@ -59,7 +63,7 @@ Answer: -11
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is -11. Combine like terms: $-3x^4 - 8x^4 = -11x^4$, and $13 - 9 = 4$. So the expression is $-11x^4 + 4$ and $c = -11$.
 
 
 
@@ -74,7 +78,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Cross-multiply: $22m \cdot 3s = 2n$, so $66ms = 2n$. Divide by $66s$: $m = \frac{2n}{66s}$.
+
+Choice B multiplies instead of dividing. Choices A and C do not come from cross-multiplying.
 
 
 
@@ -87,7 +93,7 @@ Answer: 50
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 50. Read the bar for day 7 on the graph: it reaches 50 dogs.
 
 
 
@@ -102,7 +108,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Both terms share the factor $7a$: $14a = 7a \cdot 2$ and $7ab^2 = 7a \cdot b^2$. So $14a + 7ab^2 = 7a(2 + b^2)$.
+
+Choice A expands to $14a + 14ab^2$. Choices C and D do not expand back to the original.
 
 
 
@@ -117,7 +125,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. In $20c + 25s = 1{,}000$, the 25 multiplies $s$, the number of solo missions. So the player scored 25 points for each solo mission.
+
+Choice B describes the 20. Choices A and C confuse a points value with a number of missions.
 
 
 
@@ -132,7 +142,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Expand $(px - q)(x - r) = px^2 - (pr + q)x + qr$. Matching the constant term gives $qr = 63$. So $\frac{63}{r} = q$, which is an integer.
+
+Choice B: $p = 11$, and $\frac{63}{11}$ is not an integer. Choices C and D depend on $k$, which can be many values, so they need not be integers.
 
 
 
@@ -143,7 +155,7 @@ Answer: 25
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 25. From $15a + 10b = 100$, each A tile is worth 15 points and each B tile is worth 10 points. One of each gives $15 + 10 = 25$ points.
 
 
 
@@ -158,7 +170,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Work inside the parentheses first: $6a - 2a = 4a$. Then $15a - 4a = 11a$.
+
+Choice B subtracts $6a + 2a$. Choice D adds instead of subtracting.
 
 
 
@@ -173,7 +187,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Factor 5 from the denominator: $\frac{15}{5y + 30} = \frac{15}{5(y + 6)} = \frac{3}{y + 6}$. So $c = 6$.
+
+Choice D multiplies 5 by 30. Choice A uses the numerator 3.
 
 
 
@@ -188,7 +204,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Add $6s$ to both sides: $p + 6s = 13r$. Divide by 13: $r = \frac{p + 6s}{13}$.
+
+Choice C divides only $p$ by 13. Choices A and B have sign or operation errors.
 
 
 
@@ -203,7 +221,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Combine like terms: $3a^3 - 5a^3 = -2a^3$. The $6a$ term is not alike, so it stays: $-2a^3 + 6a$.
+
+Choice D multiplies the terms. Choices B and C combine unlike terms.
 
 
 
@@ -218,7 +238,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. In $30a + 80b = 4{,}200$, 80 is the seating area in square feet. Multiplying it by $b$ gives a number of tiles, so $b$ is the number of tiles per square foot in the seating area.
+
+Choice D describes $80b$, not $b$. Choices A and B describe the lab area.
 
 
 
@@ -233,7 +255,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by 3: $a = 30 - 21b$. Then $21b = 30 - a$, so $b = \frac{30 - a}{21}$.
+
+Choice A has the signs reversed. Choices C and D do not isolate $b$.
 
 
 
@@ -251,7 +275,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Multiply both sides by $n$: $w = n(5t - 3)$. Divide by $5t - 3$: $n = \frac{w}{5t - 3}$.
+
+Choice B is upside down. Choice C solves for $w$, not $n$.
 
 
 
@@ -266,7 +292,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. “The sum of the squares of $x$ and $y$” is $x^2 + y^2$. “The square root of the difference of $x$ and $y$” is $\sqrt{x - y}$.
+
+Choice B swaps sum and difference. Choice C squares the sum instead of adding the squares. Choice D reverses the sides.
 
 
 
@@ -283,7 +311,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Cross-multiply: $acz = 60$. Divide by $ac$: $z = \frac{60}{ac}$.
+
+Choice B is the reciprocal. Choices C and D do not isolate $z$.
 
 
 
@@ -298,7 +328,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $\frac{20}{ab} = 10$ means $ab = 2$, so $a^2b^2 = (ab)^2 = 4$. Then $\frac{32}{4} = 8$.
+
+Choice D uses $ab = 2$ without squaring. Choice B is $a^2b^2$ itself.
 
 
 
@@ -313,7 +345,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. If $\frac{x}{y} = 3$, then $\frac{y}{x} = \frac{1}{3}$. So $\frac{6y}{x} = 6 \cdot \frac{1}{3} = 2$.
+
+Choice A uses $\frac{x}{y}$ instead of $\frac{y}{x}$.
 
 
 
@@ -328,7 +362,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Dividing by a fraction means multiplying by its reciprocal: $\frac{x + 5}{x + 4} \cdot \frac{2x + 8}{x - 7}$. Since $2x + 8 = 2(x + 4)$, the $x + 4$ cancels, leaving $\frac{2(x + 5)}{x - 7} = \frac{2x + 10}{x - 7}$.
+
+Choice B multiplies instead of dividing. Choices C and D come from multiplying out incorrectly.
 
 
 
@@ -344,7 +380,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Use the common denominator $2x$: $\frac{2(a + 3)}{2x} + \frac{b - 5}{2x} = \frac{2a + 6 + b - 5}{2x} = \frac{2a + b + 1}{2x}$.
+
+Choices A and B add the numerators without fixing the first fraction’s denominator.
 
 
 
@@ -359,7 +397,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Rewrite the numerator: $6x - 1 = 6(x + 4) - 25$. So $\frac{6x - 1}{x + 4} = 6 - \frac{25}{x + 4}$.
+
+Choice C uses $-1$ instead of $-25$. Choices A and B cancel $x$ illegally.
 
 
 
@@ -374,7 +414,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Note $x^2 + 4x + 4 = (x + 2)^2$. Rewrite the first fraction: $\frac{3(x + 2)}{(x + 2)^2}$. Then subtract: $\frac{3x + 6 - 2}{(x + 2)^2} = \frac{3x + 4}{x^2 + 4x + 4}$.
+
+Choice B subtracts numerators without a common denominator. Choices C and D come from other errors.
 
 
 
@@ -389,7 +431,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by $x$: $y + 1 = \frac{6x}{7}$, so $y = \frac{6x}{7} - 1 = \frac{6x - 7}{7}$. Divide by $x$: $\frac{y}{x} = \frac{6x - 7}{7x}$.
+
+Choice C wrongly subtracts $\frac{1}{7}$ instead of $\frac{1}{x}$. Choices A and D are not equivalent.
 
 
 
@@ -400,7 +444,7 @@ Answer: 20
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 20. From $5x^2 = 20$, $x^2 = 4$. From $4y = 20$, $y = 5$. So $x^2y = 4 \cdot 5 = 20$.
 
 
 
@@ -415,7 +459,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Subtract 40: $b - 40 = 0.45m$. Divide by 0.45: $m = \frac{b - 40}{0.45}$.
+
+Choice A adds 40. Choice C has the sign reversed. Choice D is upside down.
 
 
 
@@ -430,7 +476,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Add 24: $c + 24 = 12y$. Divide by 12: $y = \frac{c + 24}{12} = \frac{c}{12} + 2$.
+
+Choice B forgets to divide 24 by 12. Choices C and D subtract instead of adding.
 
 
 
@@ -446,7 +494,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Isolate $ay$: $ay = w - b + 0.5y^2$. Divide by $y$: $a = \frac{w - b}{y} + 0.5y$.
+
+Choice D has the sign of $b$ and $0.5y$ wrong. Choices A and B do not divide everything by $y$ correctly.
 
 
 
@@ -464,7 +514,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply both sides by $5r^2$: $5hr^2 = w$. Divide by $5h$: $r^2 = \frac{w}{5h}$.
+
+Choice A is upside down. Choices C and D misplace $h$ or $w$.
 
 
 
@@ -479,7 +531,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The new mass is $6(2d)\left(\frac{s}{2}\right)^2 = 6(2d)\frac{s^2}{4} = \frac{1}{2}(6ds^2)$. So the mass is halved.
+
+Choice B forgets that halving $s$ divides $s^2$ by 4. Choice D ignores the doubled density.
 
 
 
@@ -495,7 +549,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Look at the units: miles $\times$ dollars per gallon $\times\ k$ must give dollars. So $k$ must be gallons per mile, the gasoline needed for each mile.
+
+Choice C is miles per gallon, the reciprocal. Choice A would already include the distance.
 
 
 
@@ -506,7 +562,7 @@ Answer: 15
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 15. Solve for pressure: $P = \frac{nRT}{V}$. The numerator is multiplied by $20 \times 1.5 = 30$ and the denominator by 2. So $P$ is multiplied by $\frac{30}{2} = 15$.
 
 
 
@@ -521,7 +577,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. In $n(bK + w)$, $bK$ is the weight of the bricks in a box, so $K$ is the weight of one brick. A heavier material changes the weight of each brick, so $K$ changes.
+
+Choices A and B are counts, which stay the same. Choice D is the empty box’s weight, which does not depend on the bricks.
 
 
 
@@ -537,7 +595,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Subtract $20x$ and $b$: $kx^2 = c - b - 20x$. Divide by $x^2$: $k = \frac{c - b}{x^2} - \frac{20x}{x^2} = \frac{c - b}{x^2} - \frac{20}{x}$.
+
+Choice A forgets the $x$ on the 20. Choice C does not divide $20$ by $x$.
 
 
 
@@ -552,7 +612,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Doubling $d$ multiplies $E$ by 2. Doubling $r$ multiplies $r^3$ by $2^3 = 8$. Together: $2 \times 8 = 16$.
+
+Choice C forgets the distance. Choice B treats $r$ as squared.
 
 
 
@@ -567,7 +629,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Jack sent $m$ emails per hour for 3 hours: $3m$. Amy sent $a$ per hour for 4 hours: $4a$. The total is $3m + 4a$.
+
+Choice D swaps the hours. Choices A and B multiply the two people’s rates together.
 
 
 
@@ -582,7 +646,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Print brings in \\$12.50 each, so $12.50x$. Online brings in \\$9.99 each, so $9.99y$. The total is $12.50x + 9.99y$.
+
+Choice C swaps the prices. Choices B and D subtract instead of adding.
 
 
 
@@ -599,7 +665,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Tips: $t = 0.15(785) = 117.75$. Earnings: $s = 5.5(8) + \frac{117.75}{6} = 44 + 19.625 = 63.625$, which is \\$63.63.
+
+Choice B is only the hourly pay. Choice A is close to only the tip share.
 
 
 
@@ -614,7 +682,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Each day he needs $400 \div 23$ gallons. For $x$ days he needs $(400 \div 23)x$ gallons, and each gallon costs \\$2.19: $2.19[(400 \div 23)x]$.
+
+Choices A and D divide by $x$ or by the gallons. Choice B multiplies by 23 instead of dividing.
 
 
 
@@ -629,7 +699,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Since $a < 0$, $|a| = -a$. Since $b > 0$, $|b| = b$. So $|a| + |b| = -a + b$.
+
+Choice D would be wrong because $a$ is negative. Choices B and C make $b$ negative.
 
 
 
@@ -644,7 +716,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $|3^2 - 10| = |9 - 10| = 1$, and $|-(3)^2 - 2| = |-9 - 2| = 11$. So $-1 + 11 = 10$.
+
+Choice D adds 1 instead of subtracting it. Choice C forgets the first term.
 
 
 
@@ -659,7 +733,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. If $x < 0$, then $-x$ is positive, so $|-x| = -x$. For example, $x = -3$ gives $|3| = 3 = -x$.
+
+Choice B would be negative. Choice D is also negative.
 
 
 
@@ -674,7 +750,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{10{,}000}{50{,}000} = 0.2$, so $N = 10{,}000 + 0.7(10{,}000)(1 - 0.2) = 10{,}000 + 7{,}000(0.8) = 10{,}000 + 5{,}600 = 15{,}600$.
+
+The other choices come from using a wrong factor in place of $1 - 0.2 = 0.8$.
 
 
 
@@ -689,7 +767,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $14{,}200 = 10{,}000 + 7{,}000\left(1 - \frac{10{,}000}{K}\right)$. So $4{,}200 = 7{,}000\left(1 - \frac{10{,}000}{K}\right)$ and $0.6 = 1 - \frac{10{,}000}{K}$. Then $\frac{10{,}000}{K} = 0.4$, so $K = 25{,}000$.
+
+The other values do not give 14,200 when substituted.
 
 
 
@@ -711,7 +791,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The 18-egg carton has the lowest price per egg. All cartons hold multiples of 6, and 100 is 4 more than a multiple of 6, so 4 single eggs are needed. The cheapest way to get 96 eggs is $5 \times 18 + 6$: $5(5.89) + 3.50 = 32.95$. Add 4 single eggs: $32.95 + 4 = 36.95$.
+
+Other mixes, such as $4 \times 18 + 2 \times 12 + 4$ singles (\\$37.54), cost more. Choice D buys 100 single eggs.
 
 
 
@@ -726,7 +808,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Members in at least one class: $54 + 23 - 12 = 65$ (subtract the 12 counted twice). Members in neither: $121 - 65 = 56$.
+
+Choice B forgets to subtract the overlap: $121 - 77 = 44$. Choice D subtracts the overlap twice.
 
 
 
@@ -739,7 +823,7 @@ Answer: 2500
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 2500. $580 = 500 + 0.2(500)\left(1 - \frac{500}{K}\right) = 500 + 100\left(1 - \frac{500}{K}\right)$. So $0.8 = 1 - \frac{500}{K}$, which gives $\frac{500}{K} = 0.2$ and $K = 2{,}500$.
 
 
 
@@ -754,7 +838,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Since $i^2 = -1$, $i^2 + i^2 = -1 + (-1) = -2$.
+
+Choices A and B equal 1 and 2, since $i^4 = 1$. Choice C is wrong because the terms do not cancel.
 
 
 
@@ -769,7 +855,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Add real parts and imaginary parts separately: $(3 + 7) + (4 + 6)i = 10 + 10i$.
+
+Choice C has the wrong sign. Choice D equals $20$, not $10 + 10i$.
 
 
 
@@ -784,7 +872,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Distribute the minus sign: $4 + 2i - 7 + 2i = -3 + 4i$.
+
+Choice A forgets to change the sign of $-2i$. Choice D has the wrong sign on $i$.
 
 
 
@@ -799,7 +889,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Distribute: $-6i(3) + (-6i)(-2i) = -18i + 12i^2$. Since $i^2 = -1$, $12i^2 = -12$. So the result is $-12 - 18i$.
+
+Choice A has the wrong sign on 12. Choice C treats $i^2$ as $i$.
 
 
 
@@ -814,7 +906,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Distribute: $12i(4) + 12i(3i) = 48i + 36i^2$. Since $i^2 = -1$, this is $-36 + 48i$.
+
+Choice A has both signs flipped. Choice D adds the numbers as if $i$ were 1.
 
 
 
@@ -829,7 +923,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Divide each part by 2: $\frac{12}{2} + \frac{8i}{2} = 6 + 4i$.
+
+Choice D divides only the real part. Choices A and B add the real and imaginary parts together.
 
 
 
@@ -844,7 +940,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $i^4 = 1$ and $i^2 = -1$. So $5(1) - 5(-1) - 5 = 5 + 5 - 5 = 5$.
+
+Choice A treats $i^2$ as 1. Choice B treats $i^4$ as $-1$.
 
 
 
@@ -859,7 +957,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Inside the parentheses, $4 - 2i^2 = 4 - 2(-1) = 6$. Also $i^3 = i^2 \cdot i = -i$. So $5(-i)(6) = -30i$.
+
+Choice C forgets that $i^3 = -i$. Choice A uses $4 - 2 = 2$, treating $i^2$ as 1.
 
 
 
@@ -874,7 +974,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Distribute: $8i(7) - 8i(3i) = 56i - 24i^2 = 56i + 24$. Written in order: $24 + 56i$.
+
+Choice A forgets that $-24i^2 = +24$. Choice C swaps the real and imaginary parts.
 
 
 
@@ -889,7 +991,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $(4 - i)^2 = 16 - 8i + i^2 = 16 - 8i - 1 = 15 - 8i$.
+
+Choice C treats $i^2$ as $+1$. Choice B has the wrong sign on $8i$.
 
 
 
@@ -904,7 +1008,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. FOIL: $20 + 20i - 20i - 20i^2$. The $i$ terms cancel, and $-20i^2 = 20$. So the result is $20 + 20 = 40$.
+
+Choice D is the unsimplified form with an error in the middle term. Choices B and C do not cancel the $i$ terms.
 
 
 
@@ -919,7 +1025,9 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Powers of $i$ repeat every 4: $i, -1, -i, 1$. Since $32$ is a multiple of 4, $i^{32} = (i^4)^8 = 1$.
+
+The other choices are the values of $i^1$, $i^3$, and $i^2$.
 
 
 
@@ -934,7 +1042,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $47 = 4(11) + 3$, so $i^{47} = (i^4)^{11} \cdot i^3 = 1 \cdot (-i) = -i$.
+
+Choice A is $i^1$. Choice D is $i^2$.
 
 
 
@@ -949,7 +1059,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. FOIL: $12 - 28i + 6i - 14i^2 = 12 - 22i + 14 = 26 - 22i$.
+
+Choice C treats $-14i^2$ as $-14$. Choice A multiplies only the first and last terms.
 
 
 
@@ -964,7 +1076,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. This is a difference of squares: $8^2 - (3i)^2 = 64 - 9i^2 = 64 + 9 = 73$.
+
+Choice A treats $i^2$ as $+1$. Choices B and C keep an $i$ term, but the middle terms cancel.
 
 
 
@@ -979,7 +1093,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Difference of squares: $(i + 1)(i - 1) = i^2 - 1 = -1 - 1 = -2$.
+
+Choice A treats $i^2$ as 1. Choices B and C keep an $i$ term that cancels.
 
 
 
@@ -994,7 +1110,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Multiply top and bottom by $i$: $\frac{7i}{2i^2} = \frac{7i}{-2} = -\frac{7i}{2}$.
+
+Choice C forgets the negative from $i^2$. Choices A and B lose the $i$.
 
 
 
@@ -1009,7 +1127,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by the conjugate $1 - 8i$: numerator $9i(1 - 8i) = 9i - 72i^2 = 72 + 9i$; denominator $1 + 64 = 65$. So the result is $\frac{72 + 9i}{65}$.
+
+Choice D has the wrong sign. Choices A and C use 9 as the denominator.
 
 
 
@@ -1024,7 +1144,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Multiply top and bottom by $i$: $\frac{(9 - 4i)i}{-5i^2} = \frac{9i - 4i^2}{5} = \frac{9i + 4}{5}$.
+
+Choice C forgets that $-4i^2 = +4$. Choice D has the wrong sign on $9i$.
 
 
 
@@ -1039,7 +1161,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $i + i^2 + i^3 + i^4 = i - 1 - i + 1 = 0$. Any four consecutive powers of $i$ add to 0.
+
+Choices B and C treat the powers as all positive or mix signs. Choice D equals $i^2 = -1$.
 
 
 
@@ -1054,7 +1178,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by the conjugate $2 - 3i$: $\frac{4(2 - 3i)}{4 + 9} = \frac{8 - 12i}{13}$.
+
+Choice C has the wrong sign. Choice A uses $4 + 1 = 5$ as the denominator, treating $i^2$ incorrectly.
 
 
 
@@ -1069,7 +1195,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Multiply by the conjugate $2 - i$: numerator $(8 - 3i)(2 - i) = 16 - 8i - 6i + 3i^2 = 13 - 14i$; denominator $4 + 1 = 5$. So the expression is $\frac{13}{5} - \frac{14}{5}i$ and $a = \frac{13}{5}$.
+
+Choice B treats $3i^2$ as $+3$. Choices C and D use 3 as the denominator.
 
 
 
@@ -1084,7 +1212,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Both denominators multiply to $(5 + i)(5 - i) = 26$. First: $\frac{5(5 - i)}{26} = \frac{25 - 5i}{26}$. Second: $\frac{i(5 + i)}{26} = \frac{5i - 1}{26}$. Sum: $\frac{24}{26} = \frac{12}{13}$.
+
+The $i$ terms cancel, so Choices C and D cannot be right.
 
 
 
@@ -1095,7 +1225,7 @@ Answer: 9
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 9. Add real parts: $5 + 4 = 9$. Add imaginary parts: $6i - 6i = 0$. The result is 9.
 
 
 
@@ -1106,7 +1236,7 @@ Answer: 16
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 16. $i^4 = 1$ and $i^2 = -1$, so $1 - 6(-1) + 9 = 1 + 6 + 9 = 16$.
 
 
 
@@ -1117,7 +1247,7 @@ Answer: 41
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 41. Difference of squares: $16 - 25i^2 = 16 + 25 = 41$.
 
 
 
@@ -1128,7 +1258,7 @@ Answer: 1/5
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{1}{5}$. Cancel one $i$: $\frac{i^3}{-5i} = \frac{i^2}{-5} = \frac{-1}{-5} = \frac{1}{5}$.
 
 
 
@@ -1139,7 +1269,7 @@ Answer: 68
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 68. Difference of squares: $(-2)^2 - (8i)^2 = 4 - 64i^2 = 4 + 64 = 68$.
 
 
 
@@ -1150,7 +1280,7 @@ Answer: 1
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1. $\frac{i^7}{-i} = -i^6$. Since $i^6 = i^4 \cdot i^2 = -1$, the result is $-(-1) = 1$.
 
 
 
@@ -1161,7 +1291,7 @@ Answer: 6/5
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{6}{5}$. Common denominator $(2 + i)(2 - i) = 5$. Numerator: $(2 - i)^2 + (2 + i)^2 = (3 - 4i) + (3 + 4i) = 6$. So the value is $\frac{6}{5}$.
 
 
 
@@ -1176,7 +1306,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $(12 + 2i)^2 = 144 + 48i + 4i^2 = 144 + 48i - 4 = 140 + 48i$.
+
+Choice B treats $4i^2$ as $+4$. Choice C forgets the $4i^2$ term. Choice A drops the middle term.
 
 
 
@@ -1192,7 +1324,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by the conjugate $-3 - 5i$. Denominator: $9 + 25 = 34$. Numerator: $(10 + 40i)(-3 - 5i) = -30 - 50i - 120i - 200i^2 = 170 - 170i$. Divide: $5 - 5i$, so $b = -5$.
+
+Choices A and D forget to divide by 34. Choice C has the wrong sign.
 
 
 
@@ -1208,7 +1342,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Multiply by $T + L$: $RT + RL = T$. Move $T$ terms together: $RL = T - RT = T(1 - R)$. So $T = \frac{RL}{1 - R}$.
+
+Choice C has the denominator’s sign reversed. Choices A and B lose the $R$ in the numerator.
 
 
 
@@ -1223,7 +1359,9 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Cross-multiply: $7(a + b) = 9(a - b)$, so $7a + 7b = 9a - 9b$. Then $16b = 2a$, so $\frac{a}{b} = 8$.
+
+Choice B has the wrong sign. Choice D assumes specific values that do not have to be true.
 
 
 
@@ -1239,7 +1377,9 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by the conjugate $5 - 3i$. Denominator: $25 + 9 = 34$. Numerator: $(-16 + 4i)(5 - 3i) = -80 + 48i + 20i - 12i^2 = -68 + 68i$. Divide: $-2 + 2i$, so $a = -2$.
+
+Choices A and D forget to divide by 34. Choice C has the wrong sign.
 
 
 `});

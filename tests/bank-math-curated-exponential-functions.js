@@ -22,7 +22,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. In 20 days there are $\frac{20}{4} = 5$ halving periods. So the colony has $96{,}000\left(\frac{1}{2}\right)^5 = \frac{96{,}000}{32} = 3{,}000$ ants.
+
+Choice C halves only 4 times. Choice D halves only twice.
 
 
 
@@ -37,7 +39,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Each term is half the one before, so the sequence is geometric with first term 56 and ratio $\frac{1}{2}$. The $n$th term is $56\left(\frac{1}{2}\right)^{n-1}$. Check: $n = 1$ gives 56.
+
+Choice D gives 28 for the first term. Choices A and B are linear, not repeated halving.
 
 
 
@@ -52,7 +56,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. 75 minutes is $1.25$ hours. The exponent becomes $\frac{4}{5}(1.25) = 1$, so every 75 minutes the amount is multiplied by 0.87 once. That is a decrease of $1 - 0.87 = 0.13$, or 13%.
+
+Choice D is the percent that remains, not the percent lost. Choice A is the decay factor itself.
 
 
 
@@ -74,7 +80,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The table starts at 5 colonies, and each second the number is multiplied by 4 ($5 \to 20 \to 80 \to 320$). So $c = 5(4)^s = 5(1 + 3)^s$.
+
+Choice A starts at 1, not 5. Choices B and C use a growth factor of 6.
 
 
 
@@ -89,7 +97,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Losing one-fourth each year leaves $\frac{3}{4}$ of the money. Starting at \\$10,000: $d = 10{,}000\left(\frac{3}{4}\right)^y$.
+
+Choice C keeps only one-fourth each year. Choices A and B put the exponent on 10,000 by mistake.
 
 
 
@@ -106,7 +116,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. A 25% decrease each year leaves 75% of the value, so the factor is 0.75. Starting at \\$429: $v = 429(0.75)^y$.
+
+Choice D models a 25% increase. Choices A and B raise 429 to the power instead of the factor.
 
 
 
@@ -119,7 +131,7 @@ Answer: 13824
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 13824. From $f(2) = 8c^2 = 1{,}152$, $c^2 = 144$, so $c = 12$. Then $f(3) = 8(12)^3 = 8(1{,}728) = 13{,}824$.
 
 
 
@@ -132,7 +144,7 @@ Answer: 60
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 60. The population triples when the exponent of 3 goes up by 1, that is, when $\frac{y}{60} = 1$. So it takes $y = 60$ years.
 
 
 
@@ -149,7 +161,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The $y$-intercept is where the graph crosses the $y$-axis, where $x = 0$. The graph crosses at $y = -4$, so the point is $(0, -4)$.
+
+Choices A and B have $x = -4$, so they are not on the $y$-axis. Choice D is the origin, which the graph does not pass through.
 
 
 
@@ -162,7 +176,7 @@ Answer: 0.04
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 0.04. Substitute $y = 9.72$ and $w = 5$: $9.72 = t(3)^5 = 243t$. So $t = \frac{9.72}{243} = 0.04$.
 
 
 
@@ -175,7 +189,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 9. From $f(4) = \frac{1}{3}c^4 = 27$, $c^4 = 81$, so $c = 3$ (positive). Then $f(3) = \frac{1}{3}(3)^3 = \frac{27}{3} = 9$.
 
 
 
@@ -189,7 +203,7 @@ Answer: 3072
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 3072. Two years is $t = 24$ months. Then $n = 12(2)^{24/3} = 12(2)^8 = 12(256) = 3{,}072$ mice.
 
 
 
@@ -204,7 +218,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Growing 3% per year means multiplying by $1 + 0.03 = 1.03$ each year. Starting at 4 million: $s(t) = 4(1.03)^t$.
+
+Choice B models a 3% decrease. Choice C multiplies by 0.03, which would shrink the value. Choice D is linear, not exponential.
 
 
 
@@ -219,7 +235,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Losing 3% each day leaves 97%, so the factor is 0.97. Starting with 400 grams: $f(t) = 400(0.97)^t$.
+
+Choice A keeps only 3% each day. Choices B and D raise 400 to the power instead of the factor.
 
 
 
@@ -235,7 +253,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $P(2) = 2{,}000 \cdot 2^1 = 4{,}000$ and $P(4) = 2{,}000 \cdot 2^2 = 8{,}000$. The increase is $8{,}000 - 4{,}000 = 4{,}000$.
+
+Choice C is the population at $t = 4$, not the increase. Choice A is the starting population.
 
 
 
@@ -250,7 +270,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Set $20{,}000(0.8)^n = 10{,}240$. Divide: $(0.8)^n = 0.512$. Since $0.8^3 = 0.512$, $n = 3$.
+
+Check the others: $0.8^2 = 0.64$ gives \\$12,800, and $0.8^4 = 0.4096$ gives \\$8,192.
 
 
 
@@ -265,7 +287,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. A 10% decrease leaves 90%, so the factor is 0.9. It happens once every 4 years, so the exponent is $\frac{t}{4}$: $25{,}000(0.9)^{t/4}$.
+
+Choices A and C keep only 10% each time. Choices A and B use $4t$, which would apply the decrease 4 times a year.
 
 
 
@@ -280,7 +304,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. A 5% loss each year leaves 95%. After 10 years: $500{,}000(0.95)^{10} \approx 500{,}000(0.599) \approx 299{,}000$, which is about 300,000.
+
+Choice D is the number after only 2 years. Choices A and B are far too small for a 5% yearly loss.
 
 
 
@@ -293,7 +319,7 @@ Answer: 2
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 2. Losing 24% per week means $r = 0.76$. A drop of \\$114 means $V = 270 - 114 = 156$. After 1 week, $270(0.76) = 205.2$. After 2 weeks, $270(0.76)^2 \approx 155.95 \approx 156$. So it takes 2 weeks.
 
 
 
@@ -306,7 +332,7 @@ Answer: 7
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 7. With $V = 270(0.76)^t$: after 6 weeks, $V \approx 270(0.193) \approx 52.0$, still above \\$50. After 7 weeks, $V \approx 270(0.146) \approx 39.5$, which is at most \\$50. So it takes 7 weeks.
 
 
 
@@ -321,7 +347,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. With $2r$, the model is $c = ke^{2rt} = ke^{rt} \cdot e^{rt}$. That is the old value $ke^{rt}$ multiplied by $e^{rt}$.
+
+Choice A would need $2ke^{rt}$. Choice B would need $k^2e^{2rt}$. Choice C would need $ke^{rt+1}$.
 
 
 
@@ -334,7 +362,7 @@ Answer: 0.88
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 0.88. A 12% decrease each day leaves $100\% - 12\% = 88\%$, so $r = 0.88$.
 
 
 
@@ -347,7 +375,7 @@ Answer: 184
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 184. $V = 270(0.88)^3 = 270(0.681472) \approx 183.998$, which rounds to 184 cubic meters.
 
 
 
@@ -358,7 +386,7 @@ Answer: 1200
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1200. The balance is $P(1.02)^5 = 1{,}325$. Since $1.02^5 \approx 1.10408$, $P = \frac{1{,}325}{1.10408} \approx 1{,}200$. Joe deposited \\$1,200.
 
 
 
@@ -373,7 +401,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Compound interest at 15% per year multiplies the amount by $1 + 0.15$ each year: $A = 10{,}000(1 + 0.15)^t$.
+
+Choice A uses 1.5%, not 15%. Choice B uses 11.5. Choice D would shrink the money.
 
 
 
@@ -388,7 +418,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Adding the same amount every year is linear growth, not exponential growth.
+
+Choices A, B, and C all describe interest being added to the principal, so each year’s growth is based on a larger amount. That is compound, or exponential, growth.
 
 
 
@@ -403,7 +435,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Each term is $\frac{3}{2}$ times the one before (for example, $\frac{3}{2} \cdot \frac{3}{2} = \frac{9}{4}$). A constant ratio greater than 1 is exponential growth.
+
+Choices A and D add a constant amount (linear). Choice B has ratio $\frac{2}{3}$, which is exponential decay.
 
 
 
@@ -418,7 +452,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. \\$240 becoming \\$480 is a doubling. By the rule of 72, it takes about $\frac{72}{6} = 12$ years.
+
+Choice A is just the rate. Choice B divides 50 by 6. Choice D is the number 72 itself.
 
 
 
@@ -441,7 +477,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Every 30 minutes the count is multiplied by $\frac{150{,}000}{100{,}000} = 1.5$. At 3:30 PM: $225{,}000(1.5) = 337{,}500$. At 4:00 PM: $337{,}500(1.5) = 506{,}250$.
+
+Choice B is the count at 3:30 PM, not 4:00 PM. Choices A and C add a fixed amount, which is linear growth.
 
 
 
@@ -456,7 +494,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Earning 100% means gaining an amount equal to the whole investment each year. So the amount is multiplied by 2 every year: it doubles.
+
+Choice B confuses 100% with 100 times. Choice D treats it as a fixed dollar gain.
 
 
 
@@ -471,7 +511,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. At 9% the account grows to $P(1.09)^t$, and at 7% it grows to $P(1.07)^t$. The amount lost is the difference: $P\left((1 + \frac{9}{100})^t - (1 + \frac{7}{100})^t\right)$.
+
+Choices A, C, and D use 0.2, which is a 20% change, not the 2-point drop from 9% to 7%.
 
 
 
@@ -486,7 +528,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Semiannual compounding uses rate $\frac{r}{2}$ for $2t$ periods: $P(1 + \frac{r}{2})^{2t}$. Annual compounding gives $P(1 + r)^t$. The difference is $P\left((1 + \frac{r}{2})^{2t} - (1 + r)^t\right)$.
+
+Choice C uses $\frac{2r}{2} = r$ each period, which is too large. Choice A uses $\frac{2}{r}$. Choice B is not a compound interest formula.
 
 
 
@@ -501,7 +545,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Each account’s annual rate is $n\%$, and it is compounded $n$ times a year. So each period the rate is $\frac{n\%}{n} = 1\%$, and there are $nt$ periods: $A = P(1.01)^{nt}$.
+
+Choices A, B, and C use growth factors that do not match a 1% rate per period.
 
 
 
@@ -512,7 +558,7 @@ Answer: 5/3
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{5}{3}$. Divide a term by the one before it: $\frac{125/27}{25/9} = \frac{125}{27} \cdot \frac{9}{25} = \frac{5}{3}$. The terms are $\left(\frac{5}{3}\right)^2, \left(\frac{5}{3}\right)^3, \dots$
 
 
 
@@ -523,7 +569,7 @@ Answer: 96
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 96. Two 40% increases multiply the weight by $1.4 \times 1.4 = 1.96$. That is a 96% increase, not 80%.
 
 
 
@@ -542,7 +588,7 @@ Answer: 3125
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 3125. Each year the count is multiplied by $\frac{2{,}000}{1{,}600} = 1.25$ (also $\frac{2{,}500}{2{,}000} = 1.25$). Year 4: $2{,}500(1.25) = 3{,}125$ rabbits.
 
 
 
@@ -553,7 +599,7 @@ Answer: 10.5
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 10.5. Oxygen: after 60 seconds, $48 - 0.6(60) = 12$ grams. Hydrogen: 60 seconds is 5 halving periods, so $48\left(\frac{1}{2}\right)^5 = 1.5$ grams. The difference is $12 - 1.5 = 10.5$.
 
 
 
@@ -564,7 +610,7 @@ Answer: 3795
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 3795. First model on Day 10: $10(2)^9 = 5{,}120$ stars. Second model on Day 10: $200 + 9(125) = 1{,}325$ stars. The difference is $5{,}120 - 1{,}325 = 3{,}795$.
 
 
 
@@ -579,7 +625,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Doubling each hour is exponential growth, so the graph should start at a positive value and curve upward more and more steeply.
+
+The other graphs are a straight line, a decreasing curve, or a curve that levels off, which do not show doubling.
 
 
 
@@ -594,7 +642,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. 1.5% annual interest means multiplying by $1 + 0.015 = 1.015$ each year: $A = 200(1.015)^t$.
+
+Choices B and D use 15%. Choices A and B are linear, not compound.
 
 
 
@@ -620,7 +670,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The population always increases, and the increases get bigger over time (for example, +282 from 1650 to 1750, but +3,531 from 1950 to 2000). Growth that speeds up like this is exponential growth.
+
+Choice A would need roughly equal increases over equal time spans. Choices B and D describe a decreasing population.
 
 
 
@@ -637,7 +689,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. One week is $t = 7$ days. The fraction still fresh is $(0.95)^7 \approx 0.698$, or about 70%. So about $100\% - 70\% = 30\%$ are no longer fresh.
+
+Choice A is the loss for just one day. Choice D treats it as a linear loss of 5% per day ($7 \times 5\% = 35\%$), which ignores compounding.
 
 
 
@@ -654,7 +708,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Last year $S = B(0.95)^d$. This year $S = B(0.95)^{2d} = B(0.95)^d \cdot (0.95)^d$. So this year’s value is last year’s value multiplied by $0.95^d$.
+
+Choice D gives this year’s total factor, not the change from last year. Choices A and C do not depend on $d$.
 
 
 
@@ -681,7 +737,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The subscribership decreases each year by about the same percent (25%), so each value is about 0.75 times the previous one. A constant percent decrease is exponential decay.
+
+Choice B would need the same number lost each year, but the yearly losses shrink (78.4, then 61.1, and so on). Choices A and C describe increases.
 
 
 
@@ -696,7 +754,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The pay doubles every day, so it is multiplied by the same factor (2) each day. That is exponential growth.
+
+Choice A is a constant amount. Choice B is a single increase. Choice D adds the same number each year, which is linear growth.
 
 
 
@@ -707,7 +767,7 @@ Answer: 7639
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 7639. From 1980 to 2015 is 35 years. University A: $10{,}000(1.03)^{35} \approx 10{,}000(2.8139) \approx 28{,}139$. University B: $10{,}000 + 300(35) = 20{,}500$. The difference is $28{,}139 - 20{,}500 = 7{,}639$.
 
 
 
@@ -722,7 +782,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. A 6% increase each year means multiplying by 1.06 each year. Starting at 5 million: $P(t) = 5(1.06)^t$.
+
+Choice B models a 6% decrease. Choices C and D raise 5 to the power $t$ instead of the growth factor.
 
 
 `});

@@ -18,7 +18,7 @@ Answer: 208
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 208. The perimeter of a rectangle is $2(\text{length} + \text{width}) = 2(80 + 24) = 2(104) = 208$.
 
 
 
@@ -33,7 +33,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Density is mass divided by volume. The volume is $1.1 \times 0.8 \times 0.8 = 0.704$ cubic meters, so the density is $\frac{1{,}690}{0.704} \approx 2{,}400.6$, which rounds to 2,401 kilograms per cubic meter.
+
+Choice D comes from dividing by $0.8 \times 0.8 = 0.64$ only and forgetting the length. Choices A and B do not come from mass divided by volume.
 
 
 
@@ -48,7 +50,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Let the side of the square base be $s$. The prism has 2 square faces and 4 side faces of size $s \times 50$, so $S = 2s^2 + 200s$. Cutting parallel to the base gives two prisms of height 25, each with surface area $2s^2 + 4(25s) = 2s^2 + 100s$.
+
+Set $2s^2 + 100s = \frac{31}{56}(2s^2 + 200s)$. Multiply by 56: $112s^2 + 5{,}600s = 62s^2 + 6{,}200s$, so $50s^2 = 600s$ and $s = 12$.
 
 
 
@@ -67,7 +71,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Let $AB = x$, so $AD = 3x$. Opposite sides of a parallelogram are equal, so the perimeter is $2(x + 3x) = 8x$. Then $8x = 64$, so $x = 8$.
+
+Choice C is the length of $\overline{AD}$, not $\overline{AB}$.
 
 
 
@@ -82,7 +88,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Use $V = \pi r^2 h$: $144\pi = \pi r^2(4)$, so $r^2 = 36$ and $r = 6$. The diameter is $2r = 12$ mm.
+
+Choice A is the radius, not the diameter. Choice D is $r^2$.
 
 
 
@@ -97,7 +105,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The perimeter is $2(23 + 9) = 2(32) = 64$ inches.
+
+Choice A adds only two sides. Choice C is the area, $23 \times 9 = 207$.
 
 
 
@@ -114,7 +124,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Volume $=$ length $\times$ width $\times$ height $= 52 \times 52 \times 45 = 2{,}704 \times 45 = 121{,}680$ cubic centimeters.
+
+Choice A adds the sides. Choices B and C come from multiplying only some of the dimensions or adding areas.
 
 
 
@@ -127,7 +139,7 @@ Answer: 204
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 204. The perimeter is $2(45 + 57) = 2(102) = 204$ inches.
 
 
 
@@ -142,7 +154,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Volume $=$ length $\times$ width $\times$ depth, so $16{,}500 = 75 \times w \times 10 = 750w$. Then $w = \frac{16{,}500}{750} = 22$ feet.
+
+Choice D divides by the depth only: $\frac{16{,}500}{10 \cdot 15}$ does not use the length correctly.
 
 
 
@@ -155,7 +169,7 @@ Answer: 10648
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 10648. If the side of cube Y is $s$, the side of cube X is $22s$. The volumes are $s^3$ and $(22s)^3 = 22^3 s^3 = 10{,}648s^3$. So cube X’s volume is 10,648 times as great.
 
 
 
@@ -170,7 +184,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The volume of a pyramid is $V = \frac{1}{3}Bh = \frac{1}{3}(15)(4) = 20$ cubic centimeters. Density is mass divided by volume: $\frac{21.129}{20} \approx 1.06$ grams per cubic centimeter.
+
+Choice D divides by $15 \cdot 4 \div 3$ incorrectly or uses the base area alone. Choices B and C do not use $\frac{1}{3}Bh$ correctly.
 
 
 
@@ -186,7 +202,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The perimeter is $6 + 10 + 12 = 28$, so $s = 14$. Then $A = \sqrt{14(14 - 6)(14 - 10)(14 - 12)} = \sqrt{14 \cdot 8 \cdot 4 \cdot 2} = \sqrt{896}$.
+
+Since $896 = 64 \cdot 14$, $\sqrt{896} = 8\sqrt{14}$. Choice A takes the square root of 64 as 4 by mistake. Choices C and D are not simplified forms of $\sqrt{896}$.
 
 
 
@@ -201,7 +219,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The radius is half the diameter: $r = 10$ meters. So $V = \pi r^2 h = \pi(10)^2(8) = 800\pi$ cubic meters.
+
+Choice D uses the diameter 20 as the radius: $\pi(20)^2(8) = 3{,}200\pi$.
 
 
 
@@ -220,7 +240,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. A square with diagonal $4\sqrt{2}$ has side $\frac{4\sqrt{2}}{\sqrt{2}} = 4$. So the hexagon has side 4. A regular hexagon is made of 6 equilateral triangles, each with area $\frac{\sqrt{3}}{4}s^2 = \frac{\sqrt{3}}{4}(16) = 4\sqrt{3}$.
+
+The hexagon’s area is $6 \cdot 4\sqrt{3} = 24\sqrt{3}$. Choices A and B double or quadruple this, for example by using the diagonal as the side.
 
 
 
@@ -243,7 +265,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. A cylinder has volume $\pi R^2 H$ and a cone has volume $\frac{1}{3}\pi r^2 h$. Check each case.
+
+I: $r = \frac{R}{3}$, $h = 9H$ gives cone $= \frac{1}{3}\pi \frac{R^2}{9}(9H) = \frac{1}{3}\pi R^2 H$, only one third of the cylinder. Not equal. II: $R = 2r$, $h = 12H$ gives cylinder $= 4\pi r^2 H$ and cone $= \frac{1}{3}\pi r^2(12H) = 4\pi r^2 H$. Equal. III: same radius and $H = \frac{h}{3}$ gives cylinder $= \pi r^2 \frac{h}{3}$, which equals the cone. Equal. So only II and III work.
 
 
 
@@ -260,7 +284,7 @@ Answer: 16
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 16. The circumference is $2\pi r = 8\pi$, so $r = 4$. The triangle’s base is the diameter, 8, and its top vertex is on the semicircle directly above the center, so its height is the radius, 4. Area $= \frac{1}{2}(8)(4) = 16$.
 
 
 
@@ -281,7 +305,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The slant height 12 is the hypotenuse of a right triangle with the altitude and the radius. With a $30^\circ$ angle at the top, $r = 12\sin 30^\circ = 6$ and $h = 12\cos 30^\circ = 6\sqrt{3} \approx 10.39$.
+
+So $V = \frac{1}{3}\pi r^2 h = \frac{1}{3}\pi(36)(10.39) \approx 391.8$ cubic centimeters. Choice B swaps the radius and height ($r = 6\sqrt{3}$ is not possible here; it gives a different value), and Choice A forgets to use $r^2$.
 
 
 
@@ -296,7 +322,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. A pyramid’s volume is $\frac{1}{3}(\text{base area})(\text{height})$. For C: $\frac{1}{3}(9^2)(3) = \frac{1}{3}(81)(3) = 81$, and the solid is $3 \times 3 \times 9 = 81$. They are equal.
+
+A: $\frac{1}{3}(36)(4) = 48$ vs. 54. B: $\frac{1}{3}(9)(4) = 12$ vs. 18. D: $\frac{1}{3}(36)(8) = 96$ vs. 72. None of these match.
 
 
 
@@ -315,7 +343,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The liquid’s volume is the sphere’s volume: $\frac{4}{3}\pi(4)^3 = \frac{256}{3}\pi$. In the cylinder, $\pi(12)^2 h = 144\pi h$. Set them equal: $144h = \frac{256}{3}$, so $h = \frac{256}{432} \approx 0.593$ cm.
+
+The other choices come from mixing up the radii or forgetting to square 12.
 
 
 
@@ -326,7 +356,7 @@ Answer: 12
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 12. Use $V = \frac{4}{3}\pi r^3$: $\frac{4}{3}\pi r^3 = 288\pi$, so $r^3 = 216$ and $r = 6$. The diameter is $2r = 12$ inches.
 
 
 
@@ -347,7 +377,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The radius is $\frac{2}{2} = 1$ meter. Cylinder: $\pi(1)^2(30) = 30\pi$. Cone: $\frac{1}{3}\pi(1)^2(3) = \pi$. Total: $30\pi + \pi = 31\pi$ cubic meters.
+
+Choice C treats the cone like a cylinder ($3\pi$). Choice D uses the diameter as the radius in the cylinder.
 
 
 
@@ -368,7 +400,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Each cup holds $\frac{1}{3}\pi r^2 h = \frac{1}{3}\pi(9)(6) = 18\pi \approx 56.5$ cubic centimeters. Then $\frac{1{,}000}{56.5} \approx 17.7$, so only 17 cups can be completely filled.
+
+Choice C rounds up, but the 18th cup would not be full. Choice A treats each cup as a cylinder.
 
 
 `});

@@ -18,7 +18,7 @@ Answer: 7 | -7
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 7 or -7. Factor 7: $|7(x + 2)| = 7|x + 2| = 49$, so $|x + 2| = 7$. Then $x + 2 = 7$ or $x + 2 = -7$. Either value is accepted.
 
 
 
@@ -33,7 +33,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. From $10a = 30$, $a = 3$. Then $9a = 27$.
+
+Choice C multiplies 30 by 9. Choice B adds instead.
 
 
 
@@ -48,7 +50,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Each bag holds 4 apples, so $a$ bags have $4a$ apples. Each bunch holds 6 bananas, so $b$ bunches have $6b$ bananas. The total is $4a + 6b = 200$.
+
+Choice D swaps the 4 and 6. Choices A and B multiply sums, which does not match the situation.
 
 
 
@@ -59,7 +63,7 @@ Answer: -35/63 | -5/9 | -0.555 | -0.556 | -.5555 | -.5556
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $-\frac{5}{9}$. Infinitely many solutions means both sides are identical. Expand: $-7px - 7q$. Match constants: $-7q = \frac{35}{9}$, so $q = -\frac{35}{63} = -\frac{5}{9}$.
 
 
 
@@ -70,7 +74,7 @@ Answer: 32
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 32. Add 10 to both sides: $y = 22 + 10 = 32$.
 
 
 
@@ -85,7 +89,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. “$a$ is half of $b$” means $a = \frac{1}{2}b$.
+
+Choice D says $b$ is half of $a$. Choices B and C subtract or add 2.
 
 
 
@@ -96,7 +102,7 @@ Answer: 44
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 44. Notice $4y - 16 = 4(y - 4) = 4(11) = 44$.
 
 
 
@@ -111,7 +117,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. She has sent 43 and will send $24d$ more, and the total is 211: $24d + 43 = 211$.
+
+Choice A subtracts the 43 already sent. Choices C and D swap the numbers.
 
 
 
@@ -122,7 +130,7 @@ Answer: -120
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is -120. Expand: $3x - 24 - 16 = 8x + 80 + x$, so $3x - 40 = 9x + 80$. Then $-6x = 120$, so $6x = -120$.
 
 
 
@@ -137,7 +145,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Let $u = a - 3$. Then $8u - 17 = 9u$, so $u = -17$.
+
+Choice D is a value of 3 only. Choices A and C come from arithmetic errors.
 
 
 
@@ -152,7 +162,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Expand: $-24y - 12 = 12 - 24y$. Add $24y$: $-12 = 12$, which is false. So there are no solutions.
+
+Choice D would need both sides to be identical, but the constants $-12$ and 12 differ.
 
 
 
@@ -167,7 +179,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Add 5 to both sides of $2x - 5 = -15$: $2x = -10$.
+
+Choice A subtracts 5 instead of adding. Choice D multiplies.
 
 
 
@@ -182,7 +196,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Add 19 to both sides: $w = 513 + 19 = 532$.
+
+Choice B subtracts 19. Choice A divides. Choice D multiplies.
 
 
 
@@ -193,7 +209,7 @@ Answer: 12 | -18
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 12 or -18. $|y + 3| = 15$ means $y + 3 = 15$ or $y + 3 = -15$. So $y = 12$ or $y = -18$. Either value is accepted.
 
 
 
@@ -206,7 +222,7 @@ Answer: 12
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 12. Let $r$ be the hourly rate. Then $5r + 5 = 65$, so $5r = 60$ and $r = 12$ dollars.
 
 
 
@@ -221,7 +237,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. “2 times a number” is $2z$. “6 less than” that is $2z - 6$. It equals $-15$: $2z - 6 = -15$.
+
+Choice D swaps 6 and 2. Choice B subtracts 6 from the wrong side.
 
 
 
@@ -236,7 +254,9 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Add $75x$: $150x = 0$, so $x = 0$. There is exactly one solution.
+
+Choice C would need the two sides to be identical, but $75x$ and $-75x$ are equal only at 0.
 
 
 
@@ -251,7 +271,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The number is $\frac{84}{7} = 12$. Four times it is $48$.
+
+Choice B is $84 \div 3$. Choice D is $84 - 28$.
 
 
 
@@ -266,7 +288,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $x = \frac{12}{3} = 4$, so $\frac{24}{x} = \frac{24}{4} = 6$.
+
+Choice C is $x$. Choice A is upside down.
 
 
 
@@ -281,7 +305,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Cross-multiply: $2x(x + 2) = 2(x^2 + 1)$. So $2x^2 + 4x = 2x^2 + 2$, which gives $4x = 2$ and $x = \frac{1}{2}$.
+
+Check Choice D: $\frac{4}{5}$ vs. $\frac{2}{4}$, not equal. Choice C gives $0 \ne 1$.
 
 
 
@@ -296,7 +322,9 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Either $x = 2x - 1$, giving $x = 1$, or $x = -(2x - 1)$, giving $3x = 1$ and $x = \frac{1}{3}$. Both check, so there are 2 solutions.
+
+Choice B misses the negative case.
 
 
 
@@ -313,7 +341,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. “40 percent less than” means 60 percent of: $a = 0.6(b + c)$. Since $a + (b + c) = 400$, we get $1.6(b + c) = 400$, so $b + c = 250$.
+
+Choice C is the value of $a$. Choices A and B use 40 or 60 directly.
 
 
 
@@ -328,7 +358,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Multiply by $t - 3$: $t + 3 = 6t - 18$. Then $21 = 5t$, so $t = \frac{21}{5}$.
+
+Choice A makes the denominator 0. Choices B and C come from sign errors.
 
 
 
@@ -343,7 +375,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Cross-multiply: $2(x + 24) = 10x$, so $2x + 48 = 10x$ and $x = 6$. Then $\frac{x}{2} = 3$.
+
+Choice D is $x$ itself. Choice A is $\frac{2}{x}$.
 
 
 
@@ -358,7 +392,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Cross-multiply: $4x = x + 6$, so $x = 2$. Then $\frac{1}{x + 6} = \frac{1}{8}$.
+
+Choice B is the given ratio. Choice C uses only the 6.
 
 
 
@@ -369,7 +405,7 @@ Answer: 6
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 6. Multiply every term by $4(t + 2)(t + 10)$: $4(t + 10) = -8(t + 2) + (t + 2)(t + 10)$. So $4t + 40 = -8t - 16 + t^2 + 12t + 20 = t^2 + 4t + 4$. Then $t^2 = 36$, so $t = 6$ or $t = -6$. Since $t > 0$, $t = 6$. Check: $\frac{1}{8} = -\frac{2}{16} + \frac{1}{4}$, true.
 
 
 

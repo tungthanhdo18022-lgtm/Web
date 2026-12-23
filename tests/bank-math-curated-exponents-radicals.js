@@ -22,7 +22,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. With $m = -3$: $\sqrt{-3x - 5} = x + 3$. Square both sides: $-3x - 5 = x^2 + 6x + 9$, so $x^2 + 9x + 14 = 0$ and $(x + 2)(x + 7) = 0$. So $x = -2$ or $x = -7$.
+
+Check each one. For $x = -2$: $\sqrt{1} = 1$ and $-2 + 3 = 1$, true. For $x = -7$: $\sqrt{16} = 4$ but $-7 + 3 = -4$, false. So only $-2$ works. Choice C keeps the extra solution.
 
 
 
@@ -37,7 +39,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. With $k = 3$: $\sqrt{2x - 3} = 3 - x$. Square: $2x - 3 = 9 - 6x + x^2$, so $x^2 - 8x + 12 = 0$ and $x = 2$ or $x = 6$.
+
+Check: $x = 2$ gives $\sqrt{1} = 1 = 3 - 2$, true. $x = 6$ gives $\sqrt{9} = 3$ but $3 - 6 = -3$, false. So only 2 works. Choice C keeps the extra solution.
 
 
 
@@ -52,7 +56,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. A ninth root is the power $\frac{1}{9}$: $\sqrt[9]{s^5t^5} = (s^5t^5)^{1/9} = \left((st)^5\right)^{1/9} = (st)^{5/9}$.
+
+Choice B flips the fraction. Choices C and D subtract or rearrange the numbers instead of dividing 5 by 9.
 
 
 
@@ -67,7 +73,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Add $\frac{x^2}{\sqrt{9k^2 + x^2}}$ to both sides and add 83: $\frac{9k^2 + x^2}{\sqrt{9k^2 + x^2}} = 83$. A number divided by its own square root is the square root, so $\sqrt{9k^2 + x^2} = 83$.
+
+Square: $9k^2 + x^2 = 83^2$, so $x^2 = 83^2 - 9k^2$ and $x = \sqrt{83^2 - 9k^2}$. Choice C adds $9k^2$ instead of subtracting it.
 
 
 
@@ -82,7 +90,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Write both sides as powers of 3: $9^{-2} = (3^2)^{-2} = 3^{-4}$, and $\left(\frac{1}{3}\right)^x = 3^{-x}$. So $-x = -4$ and $x = 4$.
+
+Choice B uses the exponent of 9 without converting to base 3.
 
 
 
@@ -97,7 +107,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Subtract 22: $\sqrt{x} = 16$. Square: $x = 256$.
+
+Choice B is $\sqrt{x}$, not $x$. Choice A takes the square root of 16.
 
 
 
@@ -108,7 +120,7 @@ Answer: 4
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 4. Divide both sides by $4^x \cdot n$ (both are positive): $n = 4^{x + 1 - x} = 4$.
 
 
 
@@ -123,7 +135,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Square both sides: $-3x - 5 = x^2 + 6x + 9$, so $x^2 + 9x + 14 = 0$ and $x = -2$ or $x = -7$. Check $x = -2$: $\sqrt{1} = 1 = -2 + 3$, true. $x = -7$ gives $4 \ne -4$, so it does not work.
+
+Choice A gives $\sqrt{4} = 2$ but $-3 + 3 = 0$. Choices C and D make the inside of the root negative.
 
 
 
@@ -138,7 +152,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Multiply by 2: $\sqrt{x} = 4\sqrt{2}$. Square: $x = 16 \cdot 2 = 32$.
+
+Choice B forgets to square the $\sqrt{2}$. Choice C does not finish squaring.
 
 
 
@@ -149,7 +165,7 @@ Answer: 8
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 8. From $3b = 2$, $b = \frac{2}{3}$. Then $a^{2/3} = 4$. Raise both sides to the $\frac{3}{2}$ power: $a = 4^{3/2} = (\sqrt{4})^3 = 8$.
 
 
 
@@ -162,7 +178,7 @@ Answer: 2.7
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 2.7. Substitute: $18.225 = \frac{1}{2}(5)v^2 = 2.5v^2$. So $v^2 = \frac{18.225}{2.5} = 7.29$ and $v = \sqrt{7.29} = 2.7$ meters per second.
 
 
 
@@ -177,7 +193,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. A fractional exponent $\frac{m}{n}$ means the $n$th root of the $m$th power: $a^{4/5} = \sqrt[5]{a^4}$.
+
+Choice A equals $a^{1/5}$. Choice B equals $a^{5/2}$. Choice C equals $a^{1/20}$.
 
 
 
@@ -192,7 +210,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Write $4^x$ as $(2^2)^x = 2^{2x}$. Then $\frac{4^x}{2^y} = \frac{2^{2x}}{2^y} = 2^{2x - y} = 2^{18}$.
+
+Choice D is wrong because we do not need $x$ and $y$ separately; we only need $2x - y$.
 
 
 
@@ -208,7 +228,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. With $x = 6$: $\sqrt{3k^2 + 9} = 6$. Square: $3k^2 + 9 = 36$, so $3k^2 = 27$, $k^2 = 9$, and $k = 3$ (since $k > 0$).
+
+Choice D is the value of $x$, not $k$. Check Choice B: $\sqrt{12 + 9} = \sqrt{21} \ne 6$.
 
 
 
@@ -223,7 +245,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $\frac{x^a}{x^b} = x^{a - b} = x^1$, so $a - b = 1$. Then $b - a = -1$.
+
+The other choices do not follow from $a - b = 1$.
 
 
 
@@ -238,7 +262,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $1{,}000 = 10^3$, so $ab = 3$. With positive integers, $a$ and $b$ must be 1 and 3 in some order. So $a$ can be 3.
+
+Choices A, C, and D are not factors of 3, so $ab = 3$ would not work with an integer $b$.
 
 
 
@@ -254,7 +280,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Let $u = x - 6$. Then $u = \sqrt{u}$. Square: $u^2 = u$, so $u = 0$ or $u = 1$. That gives $x = 6$ or $x = 7$. Both check: $0 = \sqrt{0}$ and $1 = \sqrt{1}$.
+
+Choices A and B each miss one solution. Choice C includes $-6$, which gives $-12 = \sqrt{-12}$, impossible.
 
 
 
@@ -269,7 +297,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $m^2k^{-1} = \frac{m^2}{k} = 10m$. Divide by $m$: $\frac{m}{k} = 10$, so $m = 10k$. Then $m^{-1} = \frac{1}{m} = \frac{1}{10k}$.
+
+Choice D is $\frac{10}{k}$, which flips the relationship. Choice A is $\frac{k}{10}$, which would mean $m = \frac{10}{k}$.
 
 
 
@@ -280,7 +310,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 9. $\frac{x^{a^2}}{x^{b^2}} = x^{a^2 - b^2} = x^{36}$, so $a^2 - b^2 = 36$. Factor: $(a + b)(a - b) = 36$. Since $a + b = 4$, $4(a - b) = 36$ and $a - b = 9$.
 
 
 
@@ -291,7 +321,7 @@ Answer: 36
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 36. $2a = 6\sqrt{3}$, so $6\sqrt{3} = \sqrt{3x}$. Square both sides: $36 \cdot 3 = 3x$, so $108 = 3x$ and $x = 36$.
 
 
 
@@ -306,7 +336,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $2^a \cdot 2^b \cdot 2^c = 2^{a + b + c} = 64 = 2^6$, so $a + b + c = 6$. The only three different positive integers with sum 6 are 1, 2, and 3. So the sum is $2 + 4 + 8 = 14$.
+
+Choice D is 64 divided by 2. Choices A and C use other exponents that do not add to 6.
 
 
 
@@ -322,7 +354,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. For $x > 4$ the right side is positive, so squaring is safe: $x + 16 = (x - 4)^2 = x^2 - 8x + 16$. Subtract 16 from both sides: $x = x^2 - 8x$.
+
+Choice D forgets to subtract 16 from both sides. Choices A and B square $x - 4$ incorrectly.
 
 
 
@@ -337,7 +371,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. We need $\frac{5k}{4}$ to be a perfect square. Try the choices: $k = 20$ gives $\frac{100}{4} = 25$, and $\sqrt{25} = 5$.
+
+$k = 4$ gives $\sqrt{5}$, and $k = 5$ gives $\sqrt{6.25} = 2.5$, not integers. $k = 80$ also works ($\sqrt{100} = 10$) but is not the least.
 
 
 
@@ -353,7 +389,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Square both sides: $4x^2 + 1 = 4x^2 + 4x + 1$, so $4x = 0$ and $x = 0$. Check: $\sqrt{1} = 1 = 0 + 1$, true.
+
+Choices B and C describe ranges, but squaring shows only one value works. Choice D is wrong because the equation can be solved.
 
 
 
@@ -365,7 +403,7 @@ Answer: 5/4
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{5}{4}$. Square both sides: $x^2 - t^2 = 4t^2 - 4tx + x^2$. Cancel $x^2$: $-t^2 = 4t^2 - 4tx$, so $4tx = 5t^2$. Divide by $4t^2$: $\frac{x}{t} = \frac{5}{4}$. This also keeps $2t - x$ positive, so it checks.
 
 
 
@@ -383,7 +421,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Multiply both sides by 2: $2R = \sqrt{P}$. Square both sides: $P = (2R)^2 = 4R^2$.
+
+Choices A and B forget to square. Choice C squares $R$ but not the 2.
 
 
 
@@ -401,7 +441,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Rating depends on $\sqrt{P}$. If Anna has 9 times the projects, her rating is $\sqrt{9} = 3$ times Brenda’s. So Brenda’s rating is $\frac{1}{3}$ of Anna’s.
+
+Choice B forgets the square root. Choices C and D wrongly involve the 2, which cancels.
 
 
 
@@ -417,7 +459,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Square both sides: $\frac{\pi^2 d^2}{16} = \frac{w}{p}$. Multiply by $p$: $w = \frac{\pi^2 d^2 p}{16}$.
+
+Choice B squares $d$ but not $\pi$ or 4. Choice A does not square at all. Choice C divides by $p$ instead of multiplying.
 
 
 
@@ -433,7 +477,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Subtract 3: $9\sqrt{x^3} = x - 9$. Divide by 9: $\sqrt{x^3} = \frac{x - 9}{9}$. Square: $x^3 = \frac{(x - 9)^2}{81} = \frac{x^2 - 18x + 81}{81}$.
+
+Choice A forgets to square. Choice B does not divide by 81. Choice D squares the wrong side.
 
 
 
@@ -445,7 +491,7 @@ Answer: 1296
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1296. With $y = 6$: $36 = \sqrt{x}$. Square both sides: $x = 36^2 = 1{,}296$.
 
 
 `});

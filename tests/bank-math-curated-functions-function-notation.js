@@ -18,7 +18,7 @@ Answer: 184
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 184. $f(3) = 2(9) + 4 = 22$ and $f(5) = 2(25) + 4 = 54$. So $f(3) + 3f(5) = 22 + 3(54) = 22 + 162 = 184$.
 
 
 
@@ -37,7 +37,7 @@ Answer: 5
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 5. Use a point from the table, such as $(-6, 4)$: $4 = k(-6) + 34$. Then $-6k = -30$, so $k = 5$.
 
 
 
@@ -48,7 +48,7 @@ Answer: 61
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 61. $h(6) = 11(6) - 5 = 66 - 5 = 61$.
 
 
 
@@ -63,7 +63,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Square first, then multiply: $g(3) = -2(3)^2 = -2(9) = -18$.
+
+Choice D multiplies $-2 \cdot 3$ without squaring. Choice B computes $-2 \cdot 6$.
 
 
 
@@ -78,7 +80,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Set $\frac{\sqrt{x}}{2} = 5$. Multiply by 2: $\sqrt{x} = 10$. Square: $x = 100$.
+
+Choice A is $\sqrt{x}$. Choice B squares 5 instead of 10.
 
 
 
@@ -95,7 +99,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. From the graph, $g(x) = \frac{-9}{x - 3}$, with a vertical asymptote at $x = 3$. Replacing $x$ with $x - 3$ shifts the graph 3 units right: $h(x) = \frac{-9}{(x - 3) - 3} = \frac{-9}{x - 6}$.
+
+Choice B is $g$ itself. Choice C shifts left instead of right. Choice D simplifies to the constant $-9$.
 
 
 
@@ -110,7 +116,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The $x$-intercept is where $f(x) = 0$: $4^x - 1 = 0$, so $4^x = 1$ and $x = 0$. The intercept is $(0, 0)$.
+
+Choice A gives $4^{-1} - 1 = -\frac{3}{4}$, not 0. Choices C and D give very large values.
 
 
 
@@ -125,7 +133,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $g(3) = 3^2 - 1 = 9 - 1 = 8$.
+
+Choice B computes $3 \cdot 2 - 1$. Choice A computes $3 + 1$.
 
 
 
@@ -140,7 +150,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $p(2{,}000) = 2(2{,}000) + 150 = 4{,}000 + 150 = 4{,}150$ dollars.
+
+Choice C subtracts 150. Choice B adds 150 to 2,000 and more without doubling.
 
 
 
@@ -155,7 +167,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $f(6) = \frac{2}{3}(6) = 4$.
+
+Choice D computes $\frac{3}{2}(6)$.
 
 
 
@@ -178,7 +192,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $f(2) = 8 + 1 = 9$, $f(3) = 27 + 1 = 28$, and $f(4) = 64 + 1 = 65$.
+
+Choice B forgets to add 1 for some values. Choice C has $f(3)$ wrong. Choice A adds 1 to $x$ instead of $x^3$.
 
 
 
@@ -193,7 +209,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $g$ is undefined only when the denominator is 0. For $x^2 - 4x + 8 = 0$, the discriminant is $(-4)^2 - 4(1)(8) = 16 - 32 = -16 < 0$, so there are no real solutions. The function is never undefined.
+
+Choices B and C would need the discriminant to be 0 or positive.
 
 
 
@@ -204,7 +222,7 @@ Answer: 7
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 7. The function is undefined when $x^2 - 5x - 14 = 0$. Factor: $(x - 7)(x + 2) = 0$, so $x = 7$ or $x = -2$. The positive value is 7.
 
 
 
@@ -222,7 +240,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Plug in $x = 2$. For $f$: $(0)^2 + (-2)^2 = 4$, so $f(2) = \frac{1}{4}$, defined. For $g$: $4 - 12 + 8 = 0$, so $g(2)$ is undefined. For $h$: $4 + 20 + 16 = 40$, so $h(2) = 0$, defined.
+
+Choice C confuses a zero numerator (which is fine) with a zero denominator.
 
 
 
@@ -233,7 +253,7 @@ Answer: 6
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 6. The denominator is a perfect square: $(x - 7)^2 + 2(x - 7) + 1 = \left((x - 7) + 1\right)^2 = (x - 6)^2$. It equals 0 only when $x = 6$, so $h$ is undefined at $x = 6$.
 
 
 
@@ -248,7 +268,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. First $g(4) = 2(4) + 1 = 9$. Then $f(4) = 5g(4) = 5(9) = 45$.
+
+Choice A is $g(4)$ only. Choice C computes $5(4)\cdot 2 + 1$, multiplying in the wrong order.
 
 
 
@@ -263,7 +285,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Work from the inside out: $g(6) = 7$, then $f(7) = 6$.
+
+Choice D stops at $g(6)$. Choice B uses $f(6)$ instead of $f(7)$.
 
 
 
@@ -282,7 +306,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. From the table, $f(10) = 10{,}000$. Then $f(10{,}000) = 1$.
+
+Choice D stops after the first step. Choices B and C read the wrong columns.
 
 
 
@@ -297,7 +323,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. We need $f(2x + 7) = \sqrt{2x + 3}$. Notice $2x + 3 = (2x + 7) - 4$. So $f$ takes its input and subtracts 4 under a square root: $f(x) = \sqrt{x - 4}$.
+
+Check Choice A: $\sqrt{(2x + 7) + 4} = \sqrt{2x + 11}$, which is wrong. Choices C and D double the input again.
 
 
 
@@ -312,7 +340,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Inside first: $f(a) = b$. Then $g(b) = a$.
+
+Choice B stops at $f(a)$. Choice C uses $g(a)$ instead of $g(b)$.
 
 
 
@@ -327,7 +357,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Substitute $g(x) = x + 5$ into $f$: $(x + 5)^2 - 9 = x^2 + 10x + 25 - 9 = x^2 + 10x + 16$.
+
+Choice A multiplies $f(x)$ and $g(x)$. Choice D adds them.
 
 
 
@@ -342,7 +374,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $f(g(x)) = (5x)^2 + 2 = 25x^2 + 2$. $g(f(x)) = 5(x^2 + 2) = 5x^2 + 10$. Subtract: $25x^2 + 2 - 5x^2 - 10 = 20x^2 - 8$.
+
+Choice A assumes the order does not matter. Choice C multiplies the functions.
 
 
 
@@ -357,7 +391,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $y(y(x)) = \sqrt{\left(\sqrt{x^2 - 6}\right)^2 - 6} = \sqrt{x^2 - 6 - 6} = \sqrt{x^2 - 12}$.
+
+Choice D forgets that squaring a square root removes the root. Choice B subtracts 6 outside the root.
 
 
 
@@ -372,7 +408,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Reflecting over the $y$-axis replaces $x$ with $-x$, so $g(x) = f(-x)$. Replace $x$ with $-x$: $g(-x) = f(x)$.
+
+Choice C is a reflection over the $x$-axis. Choice D is a reflection over both axes.
 
 
 
@@ -387,7 +425,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. For $q$: shift up 4, then reflect: $q(x) = -(p(x) + 4) = -p(x) - 4$. For $r$: reflect, then shift up 4: $r(x) = -p(x) + 4$. So $q(x) = r(x) - 8$.
+
+Choice A assumes the order of the steps does not matter, but it does.
 
 
 
@@ -398,7 +438,7 @@ Answer: 23
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 23. $g(3) = 3(3) + 4 = 13$, so $f(3) = 13 + 10 = 23$.
 
 
 
@@ -414,7 +454,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. From $f(2) = 2a - 4 = 16$, $a = 10$. Then $f(3) = 10(3) - 4 = 26$.
+
+Choice B forgets to subtract 4. Choice C uses $a = 10$ but evaluates $f(1.4)$.
 
 
 
@@ -429,7 +471,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $f(-x) = (-x)^2 - 3 = x^2 - 3 = f(x)$ for every $x$, because squaring removes the sign.
+
+Choice D fails: $g(-x) = -4x - 4$, which differs from $4x - 4$ unless $x = 0$. Choices A and C would only be true when the value is 0.
 
 
 
@@ -444,7 +488,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $g(3) = 2(3) + 2 = 8$. Then $f(8) = 3(8) - 4 = 20$.
+
+Choice D is $g(3)$ only. Choice C is $g(f(3))$, the wrong order.
 
 
 
@@ -461,7 +507,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $f(-x)$ reflects the graph of $f$ across the $y$-axis, and multiplying by 2 stretches it vertically so every $y$-value doubles. The correct graph is the mirror image of $f$ with each height doubled.
+
+The other graphs either reflect across the $x$-axis, do not double the heights, or do not reflect at all.
 
 
 
@@ -476,7 +524,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Replace $x$ with $-5x$: $f(-5x) = 4(-5x) + 6 = -20x + 6$.
+
+Choice C multiplies the whole function by $-5$. Choice D multiplies $f(x)$ by $-5x$.
 
 
 
@@ -487,7 +537,7 @@ Answer: 108
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 108. $f(20) = 2(20) - 4 = 36$, so $g(20) = 3(36) = 108$.
 
 
 
@@ -498,7 +548,7 @@ Answer: 22
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 22. $f(2) = 2(2) + 5 = 9$ and $g(2) = 3(2) + 7 = 13$. So $h(2) = 9 + 13 = 22$.
 
 
 
@@ -512,7 +562,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 9. The graph shows $f(x + 6) = 1$ at $x = 3$. If $x + 6 = 9$ when $x = 3$, then $f(9) = 1$. So $f(x) = 1$ at $x = 9$.
 
 
 
@@ -527,7 +577,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. A square is never negative, so $(x - 1)^2 \ge 0$ for every $x$.
+
+Choices A and B equal $-1$ at $x = 0$. Choice D is negative for $x < 1$.
 
 
 
@@ -542,7 +594,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The expression under a square root cannot be negative: $2x - 8 \ge 0$, so $x \ge 4$.
+
+Choice B uses the 8 without dividing by 2. Choice A ignores the square root.
 
 
 
@@ -559,7 +613,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The graph is a V shape with its vertex at $(2, -2)$. The absolute value graph $|x|$ shifted 2 right and 2 down is $f(x) = |x - 2| - 2$.
+
+Choice A has its vertex at the origin. Choice B has its vertex at $(2, 0)$. Choice D is a straight line, not a V.
 
 
 
@@ -579,7 +635,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Read each point on the graph: at $x = -3$, $x = 1$, and $x = 2$, the graph is at height $y = 1$. So all three values equal 1.
+
+The other choices miss at least one of the points where the graph is at $y = 1$.
 
 
 
@@ -594,7 +652,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. $f(-x) = f(x)$ means the graph is symmetric about the $y$-axis. Since $(1, 4)$ is on the graph, $f(-1) = f(1) = 4$, so $(-1, 4)$ is on it too.
+
+Choices B and D change the sign of $y$, which is symmetry about the $x$-axis or origin. Choice A swaps the coordinates.
 
 
 
@@ -609,7 +669,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. A vertical asymptote occurs where the denominator is 0 and the numerator is not. The denominator $x + 2 = 0$ at $x = -2$, and the numerator there is $4 - 8 + 2 = -2 \ne 0$. So $a = -2$.
+
+Choice C has the wrong sign. Choice B makes the denominator 2, not 0.
 
 
 
@@ -624,7 +686,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. An absolute value is at least 0, so $2|x - 4| \ge 0$. The smallest value of $f$ is $0 + 2 = 2$, when $x = 4$.
+
+Choice D is the $x$-value where the minimum happens. Choices A and B are below the minimum.
 
 
 
@@ -639,7 +703,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $\frac{1}{x}$ can be any real number except 0. Subtracting 2 shifts this, so $f(x)$ can be any real number except $0 - 2 = -2$.
+
+Choice C is the range of $\frac{1}{x}$ before the shift. Choice D has the wrong sign.
 
 
 
@@ -654,7 +720,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. The denominator factors as $(x + 5)(x - 2)$, so $x = -5$ and $x = 2$ are not in the domain. $x = 0$ gives $\frac{-2}{-10} = \frac{1}{5}$, which is defined.
+
+Choices A and C make the denominator 0. Choice D ignores these excluded values.
 
 
 
@@ -669,7 +737,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Inside first: $f(0) = -1$. Then $g(-1) = 2$.
+
+Choice A stops at $f(0)$. Choice C uses $g(0)$.
 
 
 
@@ -684,7 +754,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Replace $x$ with $x + 4$: $2(x + 4) - 7 = 2x + 8 - 7 = 2x + 1$.
+
+Choice B adds 4 to the output instead. Choice C multiplies by 4.
 
 
 
@@ -695,7 +767,7 @@ Answer: 127
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 127. Moving 3 left gives $(x + 3)^3$, and moving 2 up adds 2: $g(x) = (x + 3)^3 + 2$. So $g(2) = 5^3 + 2 = 127$.
 
 
 
@@ -710,7 +782,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. $f(2) = |5 - 8| = 3$. Check $f\left(\frac{1}{2}\right) = |5 - 2| = 3$. They are equal.
+
+$f(-2) = |5 + 8| = 13$, $f(-1) = |5 + 4| = 9$, and $f(4) = |5 - 16| = 11$, so A, B, and C do not equal 3.
 
 
 
@@ -727,7 +801,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. On the graph, between 30 and 50 minutes the target heart rate goes up to a peak and then goes down, with no flat parts.
+
+The other intervals include flat sections or only increase or only decrease.
 
 
 
@@ -744,7 +820,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. While Joe takes photos, his distance from home does not change, so the graph is flat. The flat section lasts 30 minutes and ends at about 2:00, when the graph starts changing again.
+
+Choice A is before the flat section. Choices C and D are near the end of the ride.
 
 
 
@@ -761,7 +839,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Speed is shown on the vertical axis. The highest point on the graph is at speed 5, on the segment from $(25, 5)$ to $(30, 5)$.
+
+The other segments are at speeds 2, 3, or 4, which are lower.
 
 
 
@@ -779,7 +859,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. On the graph, the two temperature curves rise and fall in almost the same way over each interval, so their rates of change are roughly the same.
+
+Choices A and B claim one thermometer always changes faster, which the graph does not show. Choice C describes differences that are not there.
 
 
 
@@ -795,7 +877,9 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. We need $f(x^2 - 3) = \sqrt{x^2 - 6}$. Notice $x^2 - 6 = (x^2 - 3) - 3$. So $f$ subtracts 3 from its input under a root: $f(x) = \sqrt{x - 3}$.
+
+Check Choice C: $\sqrt{(x^2 - 3)^2 - 3}$ is not $\sqrt{x^2 - 6}$. Choice B also squares the input.
 
 
 
@@ -810,7 +894,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. $f(3x) = (3x)^2 + 1 = 9x^2 + 1$.
+
+Choice A squares only $x$, not the 3. Choice D adds 3 instead of 1.
 
 
 `});

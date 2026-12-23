@@ -24,7 +24,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Arc length $= r\theta$ when $\theta$ is in radians: $8 \cdot \frac{5}{16}\pi = \frac{5}{2}\pi$.
+
+Choice A is the angle itself, not the arc length. Choice C doubles the answer.
 
 
 
@@ -39,7 +41,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Circle R has center $(-3, 0)$ and radius 8. Shifting right 7 units moves the center to $(4, 0)$, so circle S is $(x - 4)^2 + y^2 = 64$.
+
+Choices A and B shift up or down instead. Choice D shifts left 7 units.
 
 
 
@@ -50,7 +54,7 @@ Answer: 1
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 1. Complete the square: $x^2 - \frac{1}{2}x = (x - \frac{1}{4})^2 - \frac{1}{16}$ and $y^2 - \frac{1}{2}y = (y - \frac{1}{4})^2 - \frac{1}{16}$. So $(x - \frac{1}{4})^2 + (y - \frac{1}{4})^2 = \frac{7}{8} + \frac{1}{8} = 1$. The radius is $\sqrt{1} = 1$.
 
 
 
@@ -61,7 +65,7 @@ Answer: 25
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 25. Circle O has $r^2 = 64$, so its radius is 8. Circle P’s radius is $8 - 3 = 5$, and in the circle equation the right side is $r^2$, so $c = 5^2 = 25$.
 
 
 
@@ -74,7 +78,7 @@ Answer: 65
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 65. The measure of a minor arc equals the measure of its central angle, so $a = 65$.
 
 
 
@@ -95,7 +99,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The area of a sector is $\frac{1}{2}r^2\theta$ with $\theta$ in radians: $\frac{1}{2}(8)^2\left(\frac{3}{4}\pi\right) = 32 \cdot \frac{3}{4}\pi = 24\pi$.
+
+Choice D forgets the $\frac{1}{2}$. Choice A is the arc length, $8 \cdot \frac{3}{4}\pi = 6\pi$, not the area. Choice B uses only half of the correct angle.
 
 
 
@@ -112,7 +118,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. In $y = |rx|$, the absolute value makes $y \ge 0$ for every $x$. The line pieces go up to the right and up to the left, meeting the circle once on each side. So the solutions are in Quadrants I and II.
+
+Choice A ignores the left half of the graph. Choice C is impossible because $y$ is never negative. Choice D is wrong because the sign of $r$ does not matter inside the absolute value.
 
 
 
@@ -133,7 +141,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Angle ABC is an inscribed angle that intercepts the same arc AC as the central angle AOC. An inscribed angle is half the central angle: $\frac{60^\circ}{2} = 30^\circ$.
+
+Choice D is the central angle itself. Choices A and B divide by the wrong number.
 
 
 
@@ -152,7 +162,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. In the figure, B, O, and C lie on a diameter, so angle ABC is an inscribed angle on arc AC: $\angle ABC = \frac{56^\circ}{2} = 28^\circ$. Triangle OAB is isosceles because $OA = OB$ (both radii), so $\angle OAB = \angle OBA = 28^\circ$.
+
+Choice C is the central angle. Choice A halves the angle twice. Choice D does not use the isosceles triangle.
 
 
 
@@ -167,7 +179,7 @@ Answer: 86
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 86. A central angle is twice the inscribed angle that intercepts the same arc: $2 \cdot 43^\circ = 86^\circ$.
 
 
 
@@ -188,7 +200,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Here $x$ is the central angle. Arc length $= r\theta$ with $\theta$ in radians: $8^\circ = \frac{8\pi}{180} \approx 0.1396$. So $r = \frac{1.58}{0.1396} \approx 11.32$ cm.
+
+The other choices come from using the angle in degrees, or treating it as an inscribed angle.
 
 
 
@@ -209,7 +223,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Arc length $s = r\theta$, so $\theta = \frac{s}{12}$ radians. For $s = 23$: $\frac{23}{12} \cdot \frac{180}{\pi} \approx 109.8^\circ$. For $s = 24$: $\frac{24}{12} \cdot \frac{180}{\pi} \approx 114.6^\circ$.
+
+So $x$ is between about 109.8 and 114.6, and the integer values are 110 through 114. The other ranges are outside these bounds.
 
 
 
@@ -224,7 +240,7 @@ Answer: 320
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 320. In triangle ABC, $\angle ACB = 180^\circ - 20^\circ - 80^\circ = 80^\circ$. Angle ACB is the inscribed angle on arc AB, so the arc measures $2 \cdot 80^\circ = 160^\circ$. Its length is $\frac{160}{360} \cdot 720 = 320$.
 
 
 
@@ -240,7 +256,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The form $(x - h)^2 + (y - k)^2 = r^2$ has center $(h, k)$ and radius $r$. Here $h = 6$, $k = -8$, and $r^2 = 16$, so $r = 4$.
+
+Choices C and D flip the signs of the center. Choices B and D use $r = 8$, but 16 is $r^2$, not $r$.
 
 
 
@@ -255,7 +273,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. Center $(5, -4)$ gives $(x - 5)^2 + (y + 4)^2$, and radius 8 gives $r^2 = 64$.
+
+Choices A and C flip the signs. Choices A and B use $r^2 = 16$, which would be radius 4.
 
 
 
@@ -270,7 +290,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. Center $(-3.6, -13.4)$ gives $(x + 3.6)^2 + (y + 13.4)^2$. The radius is $\sqrt{8}$, so $r^2 = 8$.
+
+Choices B and D have the wrong signs. Choices A and B use 2, which is not $(\sqrt{8})^2$.
 
 
 
@@ -285,7 +307,9 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice B is correct. Center $\left(\frac{1}{6}, \frac{5}{7}\right)$ gives $(x - \frac{1}{6})^2 + (y - \frac{5}{7})^2$. The radius $\frac{2}{3}$ gives $r^2 = \frac{4}{9}$.
+
+Choices A and C flip the signs. Choices C and D square only the numerator.
 
 
 
@@ -303,7 +327,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. From the graph, center M is at $(4, 3)$ and the radius is 2, so $r^2 = 4$. The equation is $(x - 4)^2 + (y - 3)^2 = 4$.
+
+Choices A and C have the wrong signs for the center. Choices A and B use the radius 2 instead of $r^2 = 4$.
 
 
 
@@ -318,7 +344,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The radius is the distance from $(-8, 11)$ to $(4, 11)$, which is $4 - (-8) = 12$. So $r^2 = 144$ and the equation is $(x + 8)^2 + (y - 11)^2 = 144$.
+
+Choice A uses 12 instead of $12^2$. Choices B and D flip the signs of the center.
 
 
 
@@ -334,7 +362,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The center is $(0, -3)$ and the radius is 4. Moving 1 unit up gives center $(0, -2)$, and the new radius is 5. So the equation is $x^2 + (y + 2)^2 = 25$.
+
+Choices A and B move the circle right instead of up. Choice D moves it down and adds 1 to $r^2$ instead of $r$.
 
 
 
@@ -350,7 +380,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The center $(0, 0)$ moves up 2 to $(0, 2)$, giving $(y - 2)^2$. The radius 5 becomes 4, so $r^2 = 16$.
+
+Choices A and B move the center down. Choices B and D increase the radius instead of decreasing it.
 
 
 
@@ -365,7 +397,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The radius is the distance from $(2, 5)$ to $(2, 2)$, which is 3. So $r^2 = 9$ and the equation is $(x - 2)^2 + (y - 5)^2 = 9$.
+
+Choices B and C have the wrong center. Choice D uses radius 4.
 
 
 
@@ -380,7 +414,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The center is the midpoint of the diameter: $\left(\frac{-4 + 8}{2}, -2\right) = (2, -2)$. The diameter is $8 - (-4) = 12$, so the radius is 6 and $r^2 = 36$.
+
+Choices C and D use the radius 8. Choices B and D flip the signs of the center.
 
 
 
@@ -396,7 +432,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The equation has center $(4, 5)$ and radius $\sqrt{36} = 6$. The correct graph is the circle centered at $(4, 5)$ that reaches 6 units in every direction, for example from $x = -2$ to $x = 10$.
+
+The other graphs have a different center or a different radius.
 
 
 
@@ -414,7 +452,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. From the graph, center C is at $(-4, 2)$ and the radius is 7. So the equation is $(x + 4)^2 + (y - 2)^2 = 49$.
+
+Choices B and D flip the signs of the center. Choices A and B use 14, which is the diameter, not $r^2$.
 
 
 
@@ -430,7 +470,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The center $(0, 7)$ moves 2 units left to $(-2, 7)$, giving $(x + 2)^2$. The radius 3 increases by 7 to 10, so $r^2 = 100$.
+
+Choices A and C move right. Choices A and B add 7 to $r^2$ instead of to the radius.
 
 
 
@@ -445,7 +487,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. A diameter of 14 means a radius of 7, so $r^2 = 49$. Choice A has center $(-1, -6)$; the distance to $(6, -6)$ is $6 - (-1) = 7$, so $(6, -6)$ is on the circle and can be an endpoint of a diameter.
+
+Choices C and D use $r^2 = 196$, which is radius 14. In Choice B, the distance from $(-6, 1)$ to $(6, -6)$ is $\sqrt{144 + 49} \ne 7$.
 
 
 
@@ -461,7 +505,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Undo the changes. The new center is $(3, -2)$, so the original center was 3 units left: $(0, -2)$. The new radius is 5, so the original radius was $5 - 3 = 2$ and $r^2 = 4$.
+
+Choices C and D move the center the wrong way. Choices B and D increase the radius instead of undoing the increase.
 
 
 
@@ -472,7 +518,7 @@ Answer: 5
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 5. Use the distance formula: $\sqrt{(4 - 0)^2 + (4 - 7)^2} = \sqrt{16 + 9} = \sqrt{25} = 5$.
 
 
 
@@ -484,7 +530,7 @@ Answer: 18
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 18. Complete the square: $(x^2 + 4x + 4) + (y^2 - 12y + 36) = 41 + 4 + 36$, so $(x + 2)^2 + (y - 6)^2 = 81$. The radius is 9, so the diameter is 18.
 
 
 
@@ -496,7 +542,7 @@ Answer: 20
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 20. Complete the square: $(x^2 - 6x + 9) + (y^2 - 16y + 64) = 27 + 9 + 64$, so $(x - 3)^2 + (y - 8)^2 = 100$. The radius is 10, so the diameter is 20.
 
 
 
@@ -507,7 +553,7 @@ Answer: 7/16
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{7}{16}$. A full circle is $2\pi$ radians. The sector is $\frac{7\pi/8}{2\pi} = \frac{7}{16}$ of the circle, so its area is $\frac{7}{16}$ of the circle’s area.
 
 
 
@@ -524,7 +570,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The pizza sector is $\frac{9}{20}$ of the chart (45%), so its angle is $\frac{9}{20} \cdot 2\pi = \frac{9\pi}{10}$ radians.
+
+Choice C multiplies by $\pi$ instead of $2\pi$. Choices A and B come from other percentages or errors in converting.
 
 
 
@@ -535,7 +583,7 @@ Answer: 3/10
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is $\frac{3}{10}$. A full circle is $2\pi$ radians, so the arc is $\frac{3\pi/5}{2\pi} = \frac{3}{10}$ of the circumference.
 
 
 
@@ -550,7 +598,9 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The radius is the distance from $(2, 4)$ to $(8, -4)$: $\sqrt{6^2 + 8^2} = \sqrt{100} = 10$. So $r^2 = 100$ and the equation is $(x - 2)^2 + (y - 4)^2 = 100$.
+
+Choice A flips the signs. Choices B and D use the wrong radius.
 
 
 
@@ -566,7 +616,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice D is correct. The equation has center $(4, 2)$ and radius $\sqrt{49} = 7$. The correct graph shows a circle centered at $(4, 2)$ reaching 7 units in each direction, for example from $x = -3$ to $x = 11$.
+
+The other graphs show a different center or radius.
 
 
 
@@ -581,7 +633,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. The radius squared is $(10 - 7)^2 + (5 - 1)^2 = 9 + 16 = 25$. So $(x - 7)^2 + (y - 1)^2 = 25$. Expand: $x^2 - 14x + 49 + y^2 - 2y + 1 = 25$, which gives $x^2 + y^2 - 14x - 2y = -25$.
+
+Choices B, C, and D have the wrong signs on the $x$ or $y$ terms, which would move the center.
 
 
 
@@ -596,7 +650,7 @@ Answer: 57
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 57. Inscribed angle BAC intercepts the same arc as central angle BOC, so it is half: $\frac{114^\circ}{2} = 57^\circ$.
 
 
 `});
