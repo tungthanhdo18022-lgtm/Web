@@ -136,7 +136,7 @@ SATLibrary.manifest([
   { file: 'bank-math-curated-exponents-radicals.js', v: '4', added: '2026-11-08' },
   { file: 'bank-math-curated-expressions.js', v: '4', added: '2026-11-08' },
   { file: 'bank-math-curated-functions-function-notation.js', v: '5', added: '2026-11-08' },
-  { file: 'bank-math-curated-linear-equations.js', v: '3', added: '2026-11-08' },
+  { file: 'bank-math-curated-linear-equations.js', v: '4', added: '2026-11-08' },
   { file: 'bank-math-curated-linear-functions.js', v: '4', added: '2026-11-08' },
   { file: 'bank-math-curated-linear-inequalities.js', v: '3', added: '2026-11-08' },
   { file: 'bank-math-curated-linear-system-of-equations.js', v: '3', added: '2026-11-08' },
