@@ -4521,7 +4521,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says sound reaches the inner ear, “where it is converted into electrical impulses in a fluid-filled part called the cochlea.”
+
+Choice A describes the auricle. Choice B describes the vestibule and semicircular canals. Choice C is not stated.
 
 234.
 
@@ -4537,7 +4539,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says people with strong views can listen to others without changing their minds. The underlined sentence shows one possible result of such a disagreement: they respectfully agree to disagree.
+
+Choice B is wrong; their opinions do not change. Choice C is too general. Choice D is wrong; they do not reconcile their views.
 
 235.
 
@@ -4555,7 +4559,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Paragraph 1 lists signs of sleep deprivation (daytime drowsiness, falling asleep fast, microsleeps). Paragraph 2 explains its dangers, especially when driving. The text warns readers about both the signs and the risks.
+
+Choice A is only one sentence. Choice B is not discussed. Choice D is only one detail.
 
 236.
 
@@ -4571,7 +4577,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text warns that we “should not overstate” posture’s effect on thinking, then uses O’Brien and Ahmed’s study, which found no difference, as an example.
+
+Choices A, B, and C misdescribe how the study is used.
 
 237.
 
@@ -4587,7 +4595,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence explains what yawn contagion is. The rest of the text discusses research on it.
+
+Choices B, C, and D do not fit a simple definition.
 
 238.
 
@@ -4603,7 +4613,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text explains how social media changed news, led to misinformation, and how tech companies are responding.
+
+Choices B, C, and D focus on topics the text does not develop.
 
 239.
 
@@ -4629,7 +4641,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker feels joy at seeing a rainbow and says it was so in childhood, is so now, and should be so in old age.
+
+Choice A is wrong; he does not say his life is ending. Choice B is not shown. Choice D is wrong; he does not question it.
 
 240.
 
@@ -4647,7 +4661,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text shows that Albert is dreamy, given to reverie, and not suited to regular work. It reveals his personality.
+
+Choice A overstates. Choice C is wrong; his career is only briefly mentioned. Choice D is only the first sentence.
 
 241.
 
@@ -4663,7 +4679,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text gives examples of Price’s importance: her award, a major orchestra performance, and recent recordings.
+
+Choice B is not argued. Choices C and D are only small details.
 
 242.
 
@@ -4679,7 +4697,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After saying younger musicians embraced the album, the sentence names two who cite it as an influence.
+
+Choice A is wrong; it urges nothing. Choice B is wrong; there is no criticism. Choice D is wrong; there is no contrast.
 
 243.
 
@@ -4703,7 +4723,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined lines describe the young soul as “untried,” longing “for life’s conflict,” and seeking “stirring songs” and “impassioned bards.” This shows a young person’s desire for excitement, which is why youth may not value Wordsworth’s calm poetry.
+
+Choice A is wrong; conflict is not criticized. Choice B is too general. Choice C is wrong; no consequences are given.
 
 244.
 
@@ -4721,7 +4743,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sara thinks the house is like Miss Minchin. The underlined part begins a comparison: respectable but ugly. The rest continues with hard, stiff details that suggest Miss Minchin is the same.
+
+Choice B is too literal. Choice C goes beyond the text. Choice D is wrong; Miss Minchin’s looks are not described.
 
 245.
 
@@ -4739,7 +4763,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first covers the narrator’s schooling and apprenticeship. The underlined sentence turns to his interest in travel: he learned navigation because he expected to travel.
+
+Choices B, C, and D are not supported.
 
 246.
 
@@ -4757,7 +4783,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator says readers will “doubtless” conclude certain things. The underlined list gives the behaviors readers would expect from a rich, good-hearted man.
+
+Choice B is wrong; these are assumptions, not a description. Choices C and D are not supported.
 
 247.
 
@@ -4773,7 +4801,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says giving nature human meaning can be a problem, for example calling species “invasive” leads to overly militaristic responses.
+
+Choice A contradicts the text. Choices B and D describe ideas the text questions.
 
 248.
 
@@ -4791,7 +4821,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The earlier sentences describe the river as bright and open (“luminous space”). The underlined sentence describes the town as dark and gloomy, creating a contrast.
+
+Choice A is wrong; the sentence is gloomy. Choice B misses the contrast. Choice C is not stated.
 
 249.
 
@@ -4809,7 +4841,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence compares a poor ear for music to a poor ear for words. Twain then develops this comparison to describe Cooper’s writing.
+
+Choice B is wrong; the claim is in the first sentence. Choices C and D are not supported.
 
 250.
 
@@ -4835,7 +4869,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The poem says life’s goal is not the grave, nor enjoyment or sorrow, but to act so that each day finds us “farther than to-day.”
+
+Choice A is the opposite. Choice B is too broad. Choice C contradicts the poem.
 
 251.
 
@@ -4871,7 +4907,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The poem lists what makes a happy, quiet life: inherited riches, a calm mind, good health, simple food, and contentment.
+
+Choices B, C, and D focus on single details or ideas not in the poem.
 
 252.
 
@@ -4889,7 +4927,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator explains the Embrenche mark, its meaning, and how his father and brother had it and he was meant to have it too.
+
+Choice A is wrong; there is no political career. Choice B misses the family focus. Choice C is not stated.
 
 253.
 
@@ -4907,7 +4947,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The “crown of thorns” and “cross of gold” refer to the crucifixion and compare the gold standard to that suffering.
+
+Choices B, C, and D misread the line.
 
 254.
 
@@ -4923,7 +4965,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says third parties have had “notable performances.” The parenthetical gives evidence: ten elections had third-party candidates winning over 10%.
+
+Choices B and C misdescribe it. Choice D is wrong; no parties are named.
 
 255.
 
@@ -4941,7 +4985,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cox admits he is inexperienced and says he will often have to rely on the senators’ “indulgence.” He is asking for their help.
+
+Choices B, C, and D are not supported.
 
 256.
 
@@ -4970,7 +5016,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker says “I will arise and go now” and imagines a simple life of peace there. He hears the lake in his heart even on grey streets, showing his longing.
+
+Choice A misses the longing. Choices C and D are too broad.
 
 257.
 
@@ -4998,7 +5046,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Others may have honors that can vanish “at a frown,” but the speaker is happy because he loves and is loved, a love that cannot be removed.
+
+Choice A is wrong; he is not jealous. Choice B misses his own contentment. Choice C is only part of it.
 
 258.
 
@@ -5023,7 +5073,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker says he was formed “from this soil, this air,” born of parents and grandparents from here. This ties him to the land.
+
+Choice B is wrong; it does not say his heritage is unique. Choice C is in a later line. Choice D is wrong; there is no contrast.
 
 259.
 
@@ -5048,7 +5100,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker says he does not just shout from the field; “No, not as there is a time to talk.” He then puts down his hoe and walks to the wall for a friendly visit.
+
+Choices A, C, and D are the opposite of what he does.
 
 260.
 
@@ -5071,7 +5125,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. His name “breathes” bravery into the tribe, meaning it gives or passes bravery to them. “Imparts” fits.
+
+Choices B, C, and D do not fit the context.
 
 261.
 
@@ -5095,7 +5151,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. When the robin sings alone, his song is sad. When another bird listens, his song is gay. The poem teaches that company can lift sorrow.
+
+Choices A, B, and D miss the lesson.
 
 262.
 
@@ -5121,7 +5179,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The poem says good poems need care and skill. Proud, “artless” poets run out of learning, and their poem “dies for want of nourishment.”
+
+Choices A and B contradict the poem. Choice D is not stated.
 
 263.
 
@@ -5141,7 +5201,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The critics reject the poet first for being unpopular, then for being popular. Their judgment simply follows popularity. Calling it a “Pop-gun” compares them to children with a toy.
+
+Choice B is only half the story. Choices C and D are not supported.
 
 264.
 
@@ -5163,7 +5225,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In both stanzas the speaker hides in a flower so the other person carries her love “unsuspecting.” She shows love the recipient does not know about.
+
+Choices A, B, and C do not match the poem.
 
 265.
 
@@ -5189,7 +5253,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The old man advises speaking in hints. The young man asks whether describing mutton pies as “dreams of fleecy flocks / Pent in a wheaten cell” would work, and the old man agrees. The example confirms the advice.
+
+Choices A, C, and D misread the exchange.
 
 266.
 
@@ -5211,7 +5277,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker’s river runs to the sea and asks, “Take me!” The sea stands for the person the speaker loves.
+
+Choice A is not shown. Choice C is wrong; the sea is the loved one, not the love. Choice D is not suggested.
 
 267.
 
@@ -5232,7 +5300,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Outside, a storm rages and ships are driven ashore. Inside, the land-locked waters move gently and a canoe glides. The text contrasts calm and rough waters.
+
+Choices A, C, and D are not supported.
 
 268.
 
@@ -5251,7 +5321,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker sees the cliffs again. “Behold” means look at, so “regard” fits.
+
+Choices A, C, and D do not fit.
 
 269.
 
@@ -5277,7 +5349,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In Text 1, the moon that “seemed so far away” is now like a balloon tangled in a mast, very close. In Text 2, the speaker asks whether the moon can hear “up so high,” stressing its distance.
+
+Choices A, B, and C misdescribe the texts.
 
 270.
 
@@ -5301,7 +5375,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Richard says he causes the trouble himself, blames others, weeps over Clarence in front of others, and tells them the queen turned the king against Clarence.
+
+Choice A is wrong; Derby and the others are not the queen’s allies. Choice B misses that Richard caused it. Choice C is not stated.
 
 271.
 
@@ -5323,7 +5399,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Anvil and strife” stand for hard work and conflict. The friend’s soul is calm because they are missing, so they contrast with his present peace.
+
+Choice A is the opposite. Choice B describes other lines. Choice C is wrong; nature is peaceful.
 
 272.
 
@@ -5339,7 +5417,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Camillo says he might comfort the king, then adds “or I o’erween to think so,” meaning he may be presuming too much. He admits this benefit is only a guess.
+
+Choice A is wrong; it is “another spur,” not the main reason. Choices B and C are not supported.
 
 273.
 
@@ -5362,7 +5442,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sculptor thought, “surely this shall last!” and “Fixed in immortal marble is my fame!” He believed it would bring lasting fame.
+
+Choices A, B, and D are not stated.
 
 274.
 
@@ -5387,7 +5469,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Prospero says, “If thou remember’st ought ere thou camest here, / How thou camest here thou mayst.” If she can recall earlier memories, she may recall how she came to the island.
+
+Choices A, B, and D are not supported.
 
 275.
 
@@ -5409,7 +5493,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Our deeper content was never spoken, / But each knew all the other said.” They understand each other without saying it.
+
+Choice A is not stated. Choice B is wrong; nature is only peaceful. Choice D is the opposite.
 
 276.
 
@@ -5425,7 +5511,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Waking “suddenly” from a dream means waking quickly and unexpectedly, so “abruptly” fits.
+
+Choices B, C, and D do not fit.
 
 277.
 
@@ -5446,7 +5534,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The leaf and its reflection blend so perfectly that even the sharpest eyes cannot see the border line. “Define” here means detect.
+
+Choices A, B, and D do not fit.
 
 278.
 
@@ -5468,7 +5558,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A book is like a ship (“Frigate”) or horses (“Coursers”) that take us to faraway lands. Even “the poorest” can make this trip “without oppress of Toll,” meaning it costs nothing.
+
+Choice A is wrong; modern finance is not discussed. Choice B is not mentioned. Choice C is wrong; the poem does not compare reading with real travel.
 
 279.
 
@@ -5490,7 +5582,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Everything around is asleep, and only the speaker’s heart is awake. This shows he feels alone as evening falls.
+
+Choice B is not stated. Choice C is wrong; other people are not mentioned. Choice D is wrong; “wakes” means stays awake, not that he just woke up.
 
 280.
 
@@ -5511,7 +5605,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker says Milton’s spirit has left, and the bright world now seems like “ashes dull and grey” and “a mimic play,” meaning fake and empty.
+
+Choices B, C, and D are not supported.
 
 281.
 
@@ -5534,7 +5630,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker calls himself the poet of opposites: the Body and the Soul, heaven and hell, woman and man.
+
+Choice A is not stated. Choice C is only one line. Choice D misreads the lines about heaven and hell.
 
 282.
 
@@ -5558,7 +5656,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker asks to be turned into tools (a crowbar, a steel spike) to tear down old things and hold up new skyscrapers. He wants to be useful to the world.
+
+Choice B is wrong; the speaker is a person, not steel. Choices C and D misread the metaphor.
 
 283.
 
@@ -5582,7 +5682,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The woman is scarred by slavery and “Reft of her children,” meaning her children were taken from her. “Deprived” fits.
+
+Choice A means comforted. Choice C means increased. Choice D means watchful.
 
 284.
 
@@ -5609,7 +5711,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker asks the wind to cut the heat and “plough through it,” pushing it to either side like a plough cutting soil. “Carve” fits.
+
+Choice A means dive in. Choice C means make a small hole. Choice D means take away, which misses the cutting motion.
 
 285.
 
@@ -5634,7 +5738,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Not one would mind” means no bird or tree would care if humans disappeared. The previous lines say “not one / Will care.”
+
+Choices A, C, and D do not fit.
 
 286.
 
@@ -5656,7 +5762,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker tells the gentle heart to keep dreaming and not wake up. “Indulge thy dreaming” means enjoy your dreams.
+
+Choice A means meet a need. Choice C means pamper too much. Choice D means allow, which is weaker than the meaning here.
 
 287.
 
@@ -5678,7 +5786,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The poem first describes an early morning (dawn, the faint moon). Then the speaker reflects on her loneliness and freedom.
+
+Choices B, C, and D miss the personal reflection.
 
 288.
 
@@ -5704,7 +5814,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Stanza 1 shows autumn images: sunset and falling leaves in the wind. Stanza 2 turns to the speaker’s heart: her dreams have gone like the leaves, and she wonders why she should stay.
+
+Choices B, C, and D do not match the poem.
 
 289.
 
@@ -5730,7 +5842,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker repeatedly asks to be remembered after death. Then, with “Yet,” she says it is better to forget and smile than to remember and be sad.
+
+Choices B, C, and D do not match the poem.
 
 290.
 
@@ -5756,7 +5870,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker “count[s] the ways” she loves, listing many depths and qualities, and ends by saying she will love even more after death.
+
+Choices B, C, and D do not match the poem.
 
 291.
 
@@ -5778,7 +5894,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Not everyone can be the captain, the highway, or the sun, but “Be the best of whatever you are!” The poem praises doing your best in any role.
+
+Choice A is wrong; leaders are not criticized. Choices C and D miss the message.
 
 292.
 
@@ -5803,7 +5921,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Public favor can disappear “at a frown,” but the speaker’s love is secure: he cannot be removed. The poem contrasts the two.
+
+Choice A is wrong; he is not envious. Choice B is the opposite. Choice C is not stated.
 
 293.
 
@@ -5829,7 +5949,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A storm approaches, but a “tyrant spell” holds the speaker, who repeats “I cannot go.” This creates a feeling of being trapped by a powerful force.
+
+Choices A and B are wrong; the mood is not peaceful. Choice D is wrong; the speaker shows no anger.
 
 294.
 
@@ -5852,7 +5974,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Outside, the storm hides everything and shuts friends out. Inside, the family sits around a “radiant fireplace” in a cozy “privacy of storm.” The lines show the warm shelter indoors.
+
+Choice A is wrong; the mood is cozy, not helpless. Choices B and C describe the earlier lines about the storm outside.
 
 295.
 
@@ -5877,7 +6001,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker says he was formed “from this soil, this air” and born of generations from this place. These lines tie him to the land.
+
+Choice B is wrong; his heritage is not called unique. Choice C is only one line. Choice D is wrong; there is no contrast.
 
 296.
 
@@ -5901,7 +6027,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Instead of shouting from the field, the speaker says it is “a time to talk.” He puts down his hoe and walks to the wall for a friendly visit.
+
+Choices A, C, and D are the opposite of what he does.
 
 297.
 
@@ -5925,7 +6053,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Life is a “brief candle,” a “walking shadow,” and “a tale / Told by an idiot ... Signifying nothing.” Life is short and has no meaning.
+
+Choices B, C, and D are far more positive than the text.
 
 298.
 
@@ -5947,7 +6077,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Stanza 1 shows the eagle alone, high near the sun. Stanza 2 ends with “like a thunderbolt he falls,” stressing his speed and power.
+
+Choices B, C, and D are not supported.
 
 299.
 
@@ -5969,7 +6101,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker cannot rest: day oppresses him with work, and night with grief at being far from his beloved. Day and night “shake hands to torture me.”
+
+Choices A, B, and C contradict the poem.
 
 300.
 
@@ -5993,7 +6127,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker is deeply moved and cries “because I could not speak the feeling” of solemn joy. She cannot put her emotion into words.
+
+Choice A misses the struggle. Choice B misses the tears. Choice D is not mentioned.
 
 301.
 
@@ -6015,7 +6151,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker values keeping your virtue with crowds, staying humble with kings, and treating everyone fairly but not too much. Maturity means moral balance in all settings.
+
+Choice A is the opposite. Choice C misreads “none can hurt you.” Choice D is only one line.
 
 302.
 
@@ -6041,7 +6179,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hope is a “little bird,” which sounds fragile, yet it sings “sweetest in the gale” and is rarely stopped by storms. It is both small and strong.
+
+Choice B is wrong; it asks for nothing. Choices C and D contradict the poem.
 
 303.
 
@@ -6069,7 +6209,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The horse’s groan reminds the speaker that “My grief lies onward and my joy behind.” It shows his sadness at traveling away from his friend.
+
+Choice A overstates. Choice C is wrong; he does not want speed. Choice D is wrong; the journey continues.
 
 304.
 
@@ -6093,7 +6235,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Death “kindly stopped” for the speaker and is later praised for “His Civility.” “Kindly” means politely or courteously.
+
+Choices A, C, and D do not fit.
 
 305.
 
@@ -6115,7 +6259,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker regrets that we have given our hearts to “getting and spending.” Calling this a “sordid boon” means a low, shameful gift.
+
+Choices A, B, and D do not fit the speaker’s disapproval.
 
 306.
 
@@ -6137,7 +6283,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The poem is about religious redemption. Being “refin’d” to join “th’ angelic train” means being spiritually purified.
+
+Choices B, C, and D do not fit the religious context.
 
 307.
 
@@ -6161,7 +6309,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker asks what “immortal hand” could “frame” the tiger’s symmetry, meaning make or create it.
+
+Choices A, B, and C do not fit.
 
 308.
 
@@ -6189,7 +6339,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker compares himself to late autumn, twilight, and a dying fire, three images of decline. The last two lines say seeing this makes the beloved’s love stronger.
+
+Choices B, C, and D do not match the poem.
 
 309.
 
@@ -6221,7 +6373,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Stanza 1 talks in general terms about hope being lost. Stanza 2 gives a concrete image: sand slipping through the speaker’s fingers, which he cannot hold.
+
+Choices A, B, and D do not match the poem.
 
 310.
 
@@ -6250,7 +6404,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Despite darkness and suffering, the speaker says his head is “bloody, but unbowed” and “I am the master of my fate.” He affirms his inner strength.
+
+Choice A is wrong; he asks for no help. Choices C and D are not supported.
 
 311.
 
@@ -6278,7 +6434,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker fears dying before he writes his books and before he enjoys love. At the end, he stands alone and thinks until love and fame seem like nothing, seeing them in a larger view.
+
+Choices A, B, and C are not supported.
 
 312.
 
@@ -6307,7 +6465,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker rejects the idea that “Life is but an empty dream,” says “Life is real! Life is earnest!”, and urges us to leave “footprints on the sands of time.”
+
+Choices B, C, and D contradict the poem.
 
 313.
 
@@ -6332,7 +6492,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker asks where spring’s songs are, then says, “Think not of them, thou hast thy music too.” The rest of the poem lists autumn’s own sounds: gnats, lambs, crickets, birds.
+
+Choice A is the opposite. Choices C and D are not supported.
 
 314.
 
@@ -6354,7 +6516,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The lines say love that changes when things change is not real love. True love is then described as an “ever-fixèd mark.”
+
+Choice A is not stated. Choice B is the opposite. Choice D is wrong; the sea images still describe love.
 
 315.
 
@@ -6384,7 +6548,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker says faith has withdrawn and the world has no “certitude, nor peace.” In response, he asks his love that they “be true / To one another!”
+
+Choices B, C, and D are not supported.
 
 316.
 
@@ -6414,7 +6580,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The bird’s song is “not a carol of joy or glee, / But a prayer” and “a plea.” It expresses pain and longing for freedom.
+
+Choices A, B, and C contradict the poem.
 
 317.
 
@@ -6442,7 +6610,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker says that even if they must die, they should die nobly and fight together, “Though far outnumbered.”
+
+Choices A, C, and D contradict the poem.
 
 318.
 
@@ -6464,7 +6634,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Books take us to faraway lands, and even “the poorest” can travel this way at no cost.
+
+Choices B, C, and D are not supported.
 
 319.
 
@@ -6493,7 +6665,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The townspeople admired Cory for his looks, wealth, and manners and wished they were him. His suicide shows they never saw his inner suffering.
+
+Choice A is wrong; they did not know. Choice B is not stated. Choice D is not supported.
 
 320.
 
@@ -6517,7 +6691,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Once the Soul chooses and “shuts the Door,” she is “Unmoved” even by chariots or a kneeling emperor.
+
+Choice A is the opposite. Choices C and D are not supported.
 
 321.
 
@@ -6546,7 +6722,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker admits “We are not now that strength” of the past but says they are still “strong in will / To strive, to seek, to find, and not to yield.”
+
+Choices A, B, and C contradict the poem.
 
 322.
 
@@ -6580,7 +6758,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Miniver loves the knights and armor of the past, hates modern things like a khaki suit, and in the end just keeps thinking and drinking.
+
+Choices B, C, and D are not supported.
 
 323.
 
@@ -6602,7 +6782,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Nature’s first leaf is gold, like a flower, but only for an hour. Then “leaf subsides to leaf,” becoming ordinary. This supports the idea that “Nothing gold can stay.”
+
+Choices A, B, and D are not supported.
 
 324.
 
@@ -6630,7 +6812,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The smith is strong, sweats with “honest” work, earns what he can, and “owes not any man,” so he can look the world in the face.
+
+Choices A, C, and D are not supported.
 
 325.
 
@@ -6654,7 +6838,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each worker sings “what belongs to him or her and to none else,” and together they form “America singing.” Each job adds a unique voice to the nation.
+
+Choices B, C, and D contradict the poem.
 
 326.
 
@@ -6679,7 +6865,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The statue’s “frown” and “sneer of cold command” show that the sculptor “well those passions read.” He understood the king’s pride and captured it.
+
+Choices A, C, and D are not supported.
 
 327.
 
@@ -6705,7 +6893,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Like the spider, the soul is “detached” in endless space yet keeps “seeking the spheres to connect them” until its thread catches somewhere.
+
+Choices A, B, and D contradict the poem.
 
 328.
 
@@ -6731,7 +6921,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. They “wear the mask that grins and lies” and smile “with torn and bleeding hearts.” They choose to look happier than they feel.
+
+Choice B is wrong; they know their suffering. Choice C is wrong; they want the world not to notice. Choice D is not stated.
 
 329.
 
@@ -6756,7 +6948,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Unlike the conquering Greek giant, the statue is “Mother of Exiles” and welcomes “your tired, your poor.” The nation shows strength by offering refuge.
+
+Choices A, B, and D contradict the poem.
 
 330.
 
@@ -6785,6 +6979,8 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The shellfish keeps leaving its old room for a bigger one. The speaker tells the soul to “Leave thy low-vaulted past” and its “outgrown shell.” Growth means leaving what has become too small.
+
+Choice A is wrong; the speaker urges effort. Choices C and D contradict the poem.
 
 `});
