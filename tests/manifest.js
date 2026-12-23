@@ -155,7 +155,7 @@ SATLibrary.manifest([
   { file: 'bank-rw-curated-central-ideas-and-details.js', v: '4', added: '2026-11-08' },
   { file: 'bank-rw-curated-command-of-evidence.js', v: '9', added: '2026-11-08' },
   { file: 'bank-rw-curated-cross-text-connections.js', v: '5', added: '2026-11-08' },
-  { file: 'bank-rw-curated-form-structure-and-sense.js', v: '6', added: '2026-11-08' },
+  { file: 'bank-rw-curated-form-structure-and-sense.js', v: '7', added: '2026-11-08' },
   { file: 'bank-rw-curated-inferences.js', v: '3', added: '2026-11-08' },
   { file: 'bank-rw-curated-rhetorical-synthesis.js', v: '4', added: '2026-11-08' },
   { file: 'bank-rw-curated-text-structure-and-purpose.js', v: '4', added: '2026-11-08' },
