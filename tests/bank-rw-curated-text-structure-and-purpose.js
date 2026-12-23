@@ -25,7 +25,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined claim says Simpson’s works hide their construction so viewers are not distracted by it. The quotation says viewers will notice “the cuts, the joinery, the fingerprints, the rough edges,” all “raw and present.” This directly contradicts the claim.
+
+Choices B, C, and D discuss spirituality, identity, and connection with other Indigenous peoples, not how the works are constructed.
 
 2.
 
@@ -41,7 +43,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that Maus made graphic novels a legitimate form and inspired new authors. A writer inspired by Maus becoming the first graphic novelist named a National Book Award finalist supports both points.
+
+Choice A shows a change in style, not legitimacy. Choice C is about short fiction. Choice D shows sales, not inspiration of others.
 
 3.
 
@@ -57,7 +61,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker is tired of questioning himself, and in the underlined lines he simply stands on a ship that “bears” him forward. He is carried along rather than steering, which shows his helplessness about where his life is going.
+
+Choice A is wrong; the lines are not about questioning. Choice B mentions other people, who are not in the poem. Choice D is wrong; he begs for calm, not answers.
 
 4.
 
@@ -73,7 +79,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem describes hope as a bird in the soul that “never stops” and keeps singing even in storms. This stresses the importance of keeping hope deep inside.
+
+Choice A takes the bird literally. Choice C claims specific methods, which the poem does not give. Choice D is about music, not hope.
 
 5.
 
@@ -89,7 +97,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first says when and why the reserve began, then explains how it worked (seizing and storing raisins), and finally says how it ended in 2015.
+
+Choice A leaves out the ending. Choice B misdescribes the text. Choice C wrongly says the text presents conflicting views.
 
 6.
 
@@ -105,7 +115,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes an AI experiment whose results suggest pareidolia evolved to help humans spot dangerous animals. That supports the idea that a brain function developed for protection.
+
+Choices B and C focus on comparing humans and AI, which is not the point. Choice D is wrong; animals were not studied, and nothing is “proven.”
 
 7.
 
@@ -121,7 +133,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Watson says he tried to use Holmes’s methods to solve crimes, then admits he had “indifferent success,” meaning he was not as good as Holmes.
+
+Choice A is wrong; Holmes does not solve the problem here. Choice B is about public image. Choice C does not match the order or content.
 
 8.
 
@@ -137,7 +151,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text introduces Scheele’s green, describes its uses (wallpaper, candles, insecticide, food dye), and also its dangers (toxic vapors).
+
+Choice A ignores the dangers. Choice B is wrong; there is no hypothesis. Choice D is wrong; the text does not question ethics.
 
 9.
 
@@ -153,7 +169,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Birdsong is usually linked with joy, but the speaker says this bird’s song is “not a carol of joy” but a prayer and plea. So a happy-seeming sound actually expresses pain and longing.
+
+Choices A, B, and C describe ideas that the poem does not discuss.
 
 10.
 
@@ -169,7 +187,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text introduces the research question, explains how the study was done and what it found, and ends with the research’s possible uses.
+
+Choices A, B, and D mention critiques, disproved hypotheses, or controversies, which are not in the text.
 
 11.
 
@@ -185,7 +205,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that biomarker levels can detect TBI. If the biomarkers drop after a few days, before many people seek treatment, testing would often miss TBI. This weakens the claim.
+
+Choice A is about recovery in low-level patients. Choice B partly supports the claim. Choice D supports the claim.
 
 12.
 
@@ -201,7 +223,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text defines afforestation and then explains its steps: surveying sites, preparing land, and planting.
+
+Choices A, B, and C describe reasons or criticisms, which the text does not focus on.
 
 13.
 
@@ -218,7 +242,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence says the grandfather acted like a “house-steward” to the grandmother, meaning she was in charge. This explains their relationship before the conflict that follows.
+
+Choice B is wrong; it is about the grandparents, not the narrator. Choices C and D are not supported.
 
 14.
 
@@ -236,7 +262,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes both kingdoms and says it was “clearer than crystal” to the ruling lords that things were “settled for ever.” This establishes their sense of stability.
+
+Choice A is too broad. Choice C focuses on a minor detail. Choice D goes beyond the text.
 
 15.
 
@@ -252,7 +280,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains why the new uranium extraction method is a big improvement, then adds limits: it has not been tested in the ocean and may not give a net energy gain.
+
+Choice A is wrong; the attempt was not a failure. Choice B is not about evaluating energy production. Choice D does not match the text.
 
 16.
 
@@ -268,7 +298,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence explains what students were shown, which is part of how the experiment was designed.
+
+Choice A describes the last sentence. Choices B and C do not describe the sentence’s role.
 
 17.
 
@@ -284,7 +316,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text explains how Hopkins handled smallpox in Sierra Leone: mass vaccination using jet injectors.
+
+Choice A is too narrow. Choice B is too broad. Choice C is not the focus.
 
 18.
 
@@ -300,7 +334,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Elinor describes a kind of mistake (misjudging people’s character) and then names what leads to it: what people say about themselves and what others say about them.
+
+Choice A is wrong; she makes no promise. Choice B is wrong; she does not discuss one person. Choice C is wrong; she issues no warning.
 
 19.
 
@@ -317,7 +353,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence compares playing with children her age to being with Cap’n Bill and says she enjoyed Cap’n Bill more. This shows how much she likes and admires him.
+
+Choice A repeats the toy-making idea, which the sentence does not mention. Choice C is not discussed. Choice D is wrong; we do not learn his view of her.
 
 20.
 
@@ -343,7 +381,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After a forest fire, a flower rises and “hides the scars.” It grows in burned land, which shows it has overcome hardship. The second stanza applies this to people recovering from grief.
+
+Choice A is wrong; there is no contrast with the author’s beliefs. Choice B describes the fire, not the flower. Choice C is wrong; the author is not detached.
 
 21.
 
@@ -360,7 +400,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The man’s way of “plunging into society” is only visiting his boss. This leaves him paralyzed, and afterward he puts off his desire to connect with people. So the visit actually extends his isolation.
+
+Choice A is wrong; he finds the visit pleasant. Choice B is not suggested. Choice D is the opposite of what the text shows.
 
 22.
 
@@ -376,7 +418,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains a problem with oral tradition (it is hard to verify accuracy) and then explains how cultures use devices like repetition and rhythm to help remember knowledge.
+
+Choice A says “propose,” but the text describes an existing practice. Choices B and D are not supported.
 
 23.
 
@@ -407,7 +451,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker first admits, “I am afraid to think about my death.” He then explains his belief that the dead cannot hear, see, or think, which leads to his preference: he would rather be “a living mouse” than dead.
+
+Choice B is wrong; his fears are not calming. Choice C is wrong; he says he is “no coward” and predicts no change. Choice D is wrong; he admits his feelings openly.
 
 24.
 
@@ -431,7 +477,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker asks why the far-off mountain looks sweeter than the nearby landscape and answers, “’Tis distance lends enchantment to the view.” So distance makes something more appealing.
+
+Choices A, B, and D raise ideas (lighting, depression, public behavior) that the poem does not discuss.
 
 25.
 
@@ -449,7 +497,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence describes what the girls look like: laughing, dancing, robes kilted high, and flowers in their hair. It paints a picture of these characters.
+
+Choice A is wrong; it does not illustrate the previous sentence. Choice B is wrong; the next sentence shows the girls’ thoughts, not a new emotion. Choice D is wrong; the girls tempt him to stay, not hurry.
 
 26.
 
@@ -467,7 +517,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The only sign of life in the distance is a far-off train, and the land is “desolate” and “treeless.” This stresses how alone the man is and how still the setting is.
+
+Choice B is not suggested. Choice C is wrong; the text does not say this is a daily walk. Choice D is wrong; the train’s destination is not mentioned.
 
 27.
 
@@ -483,7 +535,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentences introduce the carnival. The underlined sentence adds details about what happens during it: music, parades, and disguises.
+
+Choice B is wrong; it does not state the purpose. Choices C and D mention warnings and fundraising, which are not in the text.
 
 28.
 
@@ -509,7 +563,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sailor tells his child, “You have my heart,” and says his “one great thought shall ever be of thee.” He is assuring her she will not be forgotten.
+
+Choices B, C, and D are not the focus of the poem.
 
 29.
 
@@ -526,7 +582,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text opens with Ivan imagining pleasant pictures of his life, then gives specific fantasies: lying in the sun, his children playing, and not going to work.
+
+Choice A takes the fantasy as real. Choice C is wrong; we do not learn the result. Choice D is wrong; the text does not explain why he bought the ticket.
 
 30.
 
@@ -551,7 +609,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The poem describes the birds’ songs and the woods’ feeling, both tender and cheerful. Its purpose is to show the forest’s atmosphere.
+
+Choice A is wrong; there are no smells. Choice B is too vague. Choice C is wrong; the poem does not explain technique.
 
 31.
 
@@ -569,7 +629,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The captain first insists, “We love each other,” then lays out his plan: wait ten years, marry secretly, live apart until then, and write daily.
+
+Choice A is wrong; he wants them to marry eventually. Choice B is wrong; he asks for a ten-year delay. Choice D is wrong; he does not lie about love.
 
 32.
 
@@ -585,7 +647,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text introduces LEAP, an initiative promoting liberal arts, and then supports its economic value with CEO and employer data.
+
+Choice A is wrong; it does not outline a curriculum. Choice B is wrong; it gives no history. Choice C is wrong; it does not refute anyone.
 
 33.
 
@@ -601,7 +665,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first gives advocates’ arguments for the presidential model and then critics’ arguments against it. So it explores pros and cons.
+
+Choice B is wrong; the parliamentary model is barely discussed. Choice C ignores the criticisms. Choice D is wrong; no countries are named.
 
 34.
 
@@ -617,7 +683,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The writer claims advertising is everywhere. The underlined sentence backs this up with a number ($70 billion) and a list of other ad types.
+
+Choices A, B, and D describe purposes the sentence does not serve.
 
 35.
 
@@ -633,7 +701,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says many think intelligent aliens exist but we see no evidence “for a variety of reasons.” The final sentence lists those possible reasons.
+
+Choice A is wrong; the sentence is not pessimistic. Choice B is not supported. Choice C is wrong; it gives no recommended action.
 
 36.
 
@@ -650,7 +720,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Lehman mocks leaders who say they will act on civil rights only after studying it. “And, of course, that may take a long time” suggests they will use delay to avoid acting.
+
+Choices A, B, and D are not suggested by the sentence.
 
 37.
 
@@ -666,7 +738,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that humans, not just anaerobic organisms, sometimes use fermentation when they need extra energy, such as during hard exercise.
+
+Choice A is wrong; it is not the primary process. Choice C reverses the idea. Choice D is wrong; fermentation adds to respiration rather than replacing it.
 
 38.
 
@@ -689,7 +763,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Nobody sees the wind itself, but the poem shows its presence through trembling leaves and bowing trees.
+
+Choices A, B, and D describe topics the poem does not address.
 
 39.
 
@@ -710,7 +786,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker says the states “tend inland, and toward the Western Sea—and I will also.” Just as the nation spreads west, he will spread “robust American love.”
+
+Choice A is wrong; he does not lead the country. Choice C is wrong; there is no economic comparison. Choice D is wrong; the war had ended.
 
 40.
 
@@ -726,7 +804,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Unlike viruses that vaccines have wiped out, influenza “remains a perennial menace” and is “unlikely to ever be completely conquered.”
+
+Choices B and D contradict the text. Choice C is wrong; symptoms are not discussed.
 
 41.
 
@@ -744,7 +824,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The dog says the sausage had “false credentials,” which is a silly, made-up excuse for eating him. It is a dishonest explanation.
+
+Choice B is wrong; the excuse is not true. Choices C and D are not supported.
 
 42.
 
@@ -767,7 +849,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker “demand[s]” the right to make her dreams come true and says fate shall not “impede my steps.” She rises and strides forward.
+
+Choice A is wrong; she is determined, not frustrated. Choice B is the opposite. Choice C is not about travel.
 
 43.
 
@@ -785,7 +869,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Playing with fire” means doing something dangerous. Here it stresses that helping these groups could lead to bad results, such as ending the war without victory.
+
+Choice B takes the phrase literally. Choices C and D are the opposite of the warning.
 
 44.
 
@@ -801,7 +887,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text argues for learning multiple languages early and supports this with evidence: the 70% statistic and better test scores.
+
+Choice A is wrong; no specific language is named. Choice C is wrong; it is about young children. Choice D contradicts the text.
 
 45.
 
@@ -819,7 +907,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence says the shipwrecked men were treated “with great humanity”: given good lodging and money to travel. This shows hospitality.
+
+Choices A, C, and D describe scorn, envy, or humor, which are not in the sentence.
 
 46.
 
@@ -835,7 +925,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author argues the line between poem and song is blurry. Blake’s lines, which “practically beg to be set to music” and have been, are an example of a poem that is very like a song.
+
+Choice A is the opposite. Choices C and D go beyond the text.
 
 47.
 
@@ -851,7 +943,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Fenton says student poets should accept that they are the same people who love country music. In other words, they should use their love of music in their poetry.
+
+Choice A reverses the idea. Choice B is too narrow. Choice D reads the quotation too literally.
 
 48.
 
@@ -867,7 +961,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the real medical revolution did not begin with penicillin or with science, but with the discovery that much of medicine was nonsense. It removes false ideas and identifies the true cause.
+
+Choice A contradicts the text. Choice B is not stated. Choice D is not what the text does.
 
 49.
 
@@ -883,7 +979,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The author admits that claiming distant stars affect human existence sounds like astrology. This highlights how surprising it is that, in fact, they do.
+
+Choice A is not the point. Choice B is wrong; the sentence voices doubt rather than support. Choice D is not stated.
 
 50.
 
@@ -899,7 +997,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains that most people could not understand a “science of society” or practice self-denial. So an elite was needed to lead them.
+
+Choice A misstates the text. Choice B is not a comparison. Choice D misreads the link.
 
 51.
 
@@ -915,7 +1015,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains how careful observation of patients, accurate diagnosis, and prognosis turned the “art of medicine” into a science, with typhoid and typhus as an example.
+
+Choices A, C, and D do not describe the text’s structure.
 
 52.
 
@@ -931,7 +1033,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text explains that researchers expected to need a special approach for Titan but found it behaves like other worlds. As a result, the same tools could be used for very different worlds.
+
+Choice A is too general. Choice B is the opposite. Choice C is wrong; the text does not question the need for tools.
 
 53.
 
@@ -947,7 +1051,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text lists coastal processes (waves, tides, rivers, storms, plants) and ends by saying each is complex and together they form an intricate system.
+
+Choice B is wrong; it is not chronological. Choice C misuses the text’s words. Choice D contradicts the text; the system is in constant motion.
 
 54.
 
@@ -963,7 +1069,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author calls the title “tendentious,” meaning biased. A title asking whether the bomb was “necessary” leans toward the view that it was not, which is Joravsky’s side.
+
+Choices A, C, and D overstate the sentence’s point.
 
 55.
 
@@ -979,7 +1087,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text asks how the Boers came to be in South Africa and answers with their history, starting with the Dutch arrival in 1652.
+
+Choices A, C, and D misdescribe the text.
 
 56.
 
@@ -995,7 +1105,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives reasons why the United States is “the nation of human progress”: it looks to the future, has God on its side, and holds the truths of its founding.
+
+Choice A is wrong; it rejects the past. Choice C is the opposite. Choice D is part of the text but not its main purpose.
 
 57.
 
@@ -1011,7 +1123,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The author says prose poems often fail to combine prose and poetry, and then gives examples from Fanny Howe’s poem to support this.
+
+Choices B, C, and D contradict the author’s criticism.
 
 58.
 
@@ -1027,7 +1141,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes Henning and Hurford’s study of tidal stress on layered planets and its finding that such planets can reach safer orbits faster.
+
+Choice A focuses on the scientists. Choice B is wrong; they worked together. Choice C is wrong; the text gives few details.
 
 59.
 
@@ -1045,7 +1161,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It is surprising that thick ice, which is slippery, can create heat. “Surprisingly” signals this seeming contradiction.
+
+Choices B and D are wrong; the text explains the idea. Choice C is not supported.
 
 60.
 
@@ -1061,7 +1179,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Calling poetry and songwriting “sister arts” shows how closely related they are.
+
+Choice A is wrong; it is not about diversity. Choice B goes too far. Choice D focuses on the people instead of the arts.
 
 61.
 
@@ -1077,7 +1197,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The familiar example of rubbing sticks to start a fire helps readers picture how friction makes heat before the text applies it to planets.
+
+Choices B, C, and D do not describe the sentence’s role.
 
 62.
 
@@ -1093,7 +1215,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author says the government did not know then what we know now about the bomb’s effects. Eliot’s lines about history’s “cunning passages” support the idea that people cannot foresee the results of their actions.
+
+Choice A is related but not the main point. Choices B and C misread the quotation’s role.
 
 63.
 
@@ -1109,7 +1233,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The tension builds as the headman grows suspicious, and Luo’s bold title for the piece is the turning point. “The audacity!” marks this peak moment, after which the danger fades.
+
+Choice A is wrong; it does not develop a character. Choice C is wrong; the setting is already established. Choice D is wrong; no new relationship is introduced.
 
 64.
 
@@ -1125,7 +1251,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A trigger starts a chain of events. Calling the Nagasaki bomb “the trigger” stresses that the peace effort came after it, supporting the view that the second bomb was needed.
+
+Choices A and B are not stated. Choice C contradicts Alsop’s view.
 
 65.
 
@@ -1141,7 +1269,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes in order (“First,” “Then,” “once more”) how people of Japanese heritage were removed or confined.
+
+Choice B is wrong; it does not directly argue. Choices C and D contradict the text’s critical tone.
 
 66.
 
@@ -1157,7 +1287,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The question “What are zoonoses?” introduces the topic that the next sentences discuss and define.
+
+Choice A is too vague. Choice C describes the next sentences. Choice D is not supported.
 
 67.
 
@@ -1173,7 +1305,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says justice is a law approved by most of mankind. The underlined sentence concludes that every people’s rights are limited by what is just, so justice applies everywhere.
+
+Choices B, C, and D misdescribe the sentence.
 
 68.
 
@@ -1189,7 +1323,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Tocqueville argues that American democracy’s danger is its “irresistible strength.” He shows that every authority (public opinion, legislature, executive, jury, judges) is controlled by the majority. The underlined sentence concludes that you must submit even to an unjust measure, because the majority’s power cannot be checked.
+
+Choice A is wrong; the wrongs are not “unsubstantiated.” Choice B is wrong; the sentence comes at the end, as a conclusion, not an introduction. Choice D is wrong; the sentence does not discuss European views.
 
 69.
 
@@ -1205,7 +1341,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase defines “prosification” as publishing flat prose while claiming it is real poetry. That contradiction (prose presented as poetry) is its main feature.
+
+Choice A is wrong; the author criticizes it. Choice B is close but misses the contradiction. Choice D is wrong; it does not analyze form.
 
 70.
 
@@ -1221,7 +1359,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the costs of zoonoses “demand that these diseases be aggressively dealt with” and backs this with huge numbers of illnesses and deaths. Its goal is to persuade.
+
+Choice A is too weak. Choice B is wrong; it tells no story. Choice C is too general.
 
 71.
 
@@ -1239,7 +1379,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Fog fills everything, creeping, drooping, and “cruelly pinching.” It works as a metaphor for a heavy, oppressive mood.
+
+Choice A takes the fog literally. Choices B and C are not the focus.
 
 72.
 
@@ -1255,7 +1397,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes the macaw’s situation: extinction in the wild, its causes, the breeding program, and its reintroduction.
+
+Choices A and D are wrong; there is no warning or request. Choice C is wrong; it does not list steps.
 
 73.
 
@@ -1271,7 +1415,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After explaining the mouse finding, the text suggests the bacteria might be given to people as a pill to motivate them to exercise.
+
+Choice A is only part of it. Choice C overstates (“will be used”). Choice D is the opposite.
 
 74.
 
@@ -1287,7 +1433,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Saying the loss may be “over one hundred percent” stresses how large human impact is: without it, glaciers might have grown.
+
+Choice A is wrong; there is no calculation error. Choices C and D do not fit.
 
 75.
 
@@ -1303,7 +1451,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains how his childhood by the river and his walking tour deepened his love of nature, which became a main theme of his poetry.
+
+Choice A is too general. Choice B is wrong (“solely”). Choice D leaves out the “why and how.”
 
 76.
 
@@ -1319,7 +1469,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Novel” means new. The study is the first to identify HEPHL1 as a gene linked to hair abnormalities.
+
+Choice A is wrong; the gene was known. Choice C overstates. Choice D is not stated.
 
 77.
 
@@ -1335,7 +1487,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text traces the game’s history from chaupar to pachisi to Parcheesi.
+
+Choices A, C, and D do not describe the text.
 
 78.
 
@@ -1351,7 +1505,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text stresses missing data: few studies, little prototype data, and no large-system data. The underlined sentence adds that existing data are scattered, so the data set is incomplete.
+
+Choice B is the opposite. Choice C contradicts the text. Choice D is not stated.
 
 79.
 
@@ -1367,7 +1523,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the plant “probably” went extinct, which is a hypothesis. The underlined part gives the reason: ranchers cleared the forest.
+
+Choices A, B, and D do not fit.
 
 80.
 
@@ -1383,7 +1541,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains that Rococo was liked for a time but faded as class tensions grew and fell out of favor during the Revolution.
+
+Choice A reverses the cause. Choice C is not stated. Choice D is too strong.
 
 81.
 
@@ -1399,7 +1559,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes experts’ views on what caused the Renaissance and focuses on the printing press.
+
+Choice A is not argued. Choice B misses the focus on the printing press. Choice D is wrong (“sole reason”).
 
 82.
 
@@ -1415,7 +1577,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Saying veganism is “much more than a diet” shows that vegans see it as a lifestyle that includes animal rights, environment, exercise, and mindfulness.
+
+Choices A and B are not argued. Choice D is not established.
 
 83.
 
@@ -1431,7 +1595,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes the debate about veganism and ends with “Therefore, a study ... aimed to,” so everything before sets up the study.
+
+Choice A is wrong; it defines no key terms. Choice C is wrong; the author takes no side. Choice D is not the main function.
 
 84.
 
@@ -1447,7 +1613,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says current devices may not be accurate and then introduces Cambridge’s more accurate model.
+
+Choice A overstates (“prove”). Choice C is not argued. Choice D is not stated.
 
 85.
 
@@ -1463,7 +1631,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes his work: his poetry’s themes and his use of common speech.
+
+Choices B, C, and D are not the focus.
 
 86.
 
@@ -1481,7 +1651,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator usually sails as a merchant sailor. Calling this whaling trip a “brief interlude and solo between more extensive performances” shows it was not his usual work.
+
+Choices B, C, and D are not supported.
 
 87.
 
@@ -1499,7 +1671,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mother Jones urges the miners, “make no settlement until” the guards are removed. She tells them not to compromise.
+
+Choice A is only part of the speech. Choice C is wrong; she addresses miners. Choice D is wrong; she does not negotiate with guards.
 
 88.
 
@@ -1515,7 +1689,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence adds details about the girl’s success: no detectable cancer after six months.
+
+Choice A overstates (“various types”). Choice B focuses only on the warning. Choice D overstates the length of success.
 
 89.
 
@@ -1533,7 +1709,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Saying the owners treat their dogs better than the miners shows how bad the miners’ conditions are.
+
+Choices A, B, and C misread the comparison.
 
 90.
 
@@ -1551,7 +1729,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes the house: its exposed position, the wind-bent trees, and its strong build. It gives an impression of the building.
+
+Choice A is only part of it. Choices B and D are not the main purpose.
 
 91.
 
@@ -1569,7 +1749,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Alexander is speaking to tired, discouraged soldiers. By saying they shared the work and “the rewards are for us all,” he gives them a reason to keep fighting.
+
+Choice A states the fact but misses why he says it. Choice C ignores the rewards. Choice D is too narrow; the sentence focuses on sharing, not just treasure.
 
 92.
 
@@ -1585,7 +1767,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined part says salty soil is a real problem where chili is grown in Benin. This shows why the study on salt stress matters.
+
+Choices A, B, and D are not supported.
 
 93.
 
@@ -1601,7 +1785,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Twombly is an NSF program director, and she explains why the study is valuable. This is an expert opinion.
+
+Choices A, B, and D do not describe the quote.
 
 94.
 
@@ -1617,7 +1803,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text introduces the Artemis program, whose goal is a trip to Mars, and explains that the Moon is the first step.
+
+Choice B is a detail. Choice C is not argued. Choice D is too narrow.
 
 95.
 
@@ -1633,7 +1821,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes one document, the one-page disclosure, and what it must contain.
+
+Choice A is too broad. Choice C is too general. Choice D is only one detail.
 
 96.
 
@@ -1651,7 +1841,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The last sentence says he would think he was honoring the President, not the other way around. This shows his very high opinion of himself.
+
+Choice A is wrong; it is about self-image, not importance. Choice C is wrong; the event is imaginary. Choice D is not stated.
 
 97.
 
@@ -1667,7 +1859,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text introduces Mann’s study and lists the parts it covers: nutrition, health, ethics, and an insider view.
+
+Choices A, B, and C do not match the neutral, descriptive purpose.
 
 98.
 
@@ -1683,7 +1877,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A three-day boat trip to the nearest city shows how remote the village is.
+
+Choices B, C, and D are not the focus of the detail.
 
 99.
 
@@ -1701,7 +1897,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The child coming home crying with no food makes the store’s practice of keeping wages seem cruel.
+
+Choices A, B, and D misread the quote.
 
 100.
 
@@ -1719,7 +1917,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator describes Bretton’s peaceful rooms, clean street, and quiet atmosphere, which “pleased me well.” This sets a pleasant setting.
+
+Choice A is wrong; it does not describe a character. Choice C is not shown. Choice D is wrong; it is her godmother’s house.
 
 101.
 
@@ -1737,7 +1937,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Calling the guards “bloody murderer[s]” is strong language that stresses how cruel they are.
+
+Choice A is wrong; the tactics are described earlier. Choice B is wrong; the phrase labels them, but the reasons come earlier. Choice C is not stated.
 
 102.
 
@@ -1772,7 +1974,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The stanza asks whether we should look down on children because their hands are small and they seem made for play. The underlined lines answer “no”: the future of mankind lies in their hands. They reply to someone who would say “yes.”
+
+Choice A is wrong; the third stanza reveals they are children. Choice C is wrong; there is no criticism. Choice D is wrong; the first stanza’s question (“Who are these?”) is answered in the third stanza.
 
 103.
 
@@ -1803,7 +2007,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The poem says wealth, power, and pomp are “illusions” that Time destroys and that “naught of earth shall e’er endure.” Its message is that worldly things do not last.
+
+Choice A is too narrow. Choice B is the opposite. Choice C is wrong; it contrasts worldly things with faith, not learning.
 
 104.
 
@@ -1835,7 +2041,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. To see winter truly, one must “not think of any misery” in the wind. The listener, “nothing himself,” sees only what is there. The poem values seeing the world without adding personal feelings.
+
+Choice A is the opposite. Choice B misses the detachment. Choice D overstates listening.
 
 105.
 
@@ -1851,7 +2059,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says child labor laws created conflict between classes. The underlined sentence supports this: working-class mothers did not agree with the reformers.
+
+Choice B is wrong; it does not contest the opening. Choice C is not stated. Choice D is wrong; it states the mothers’ view rather than opposing it.
 
 106.
 
@@ -1881,7 +2091,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The child turns a teddy bear and a garden shed into dragons and a palace. The poem shows the child’s rich imagination.
+
+Choice A is a detail. Choice B is wrong; the child already “goes there.” Choice C is not the purpose.
 
 107.
 
@@ -1897,7 +2109,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Calling mastery “a journey” in which each batch reveals something new shows that the roaster keeps learning over time.
+
+Choice A describes earlier sentences. Choice B is too general. Choice D focuses on difficulty instead of growth.
 
 108.
 
@@ -1913,7 +2127,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Most of the text talks about children’s duties in general. The final sentence turns to the narrator: “I grow too.”
+
+Choice B is not stated. Choice C is wrong; the tone is not lamenting. Choice D describes earlier sentences.
 
 109.
 
@@ -1929,7 +2145,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains how World War II helped end the Great Depression through production and jobs.
+
+Choice A is a detail. Choice C adds a comparison not in the text. Choice D is wrong; the war did not cause the Depression.
 
 110.
 
@@ -1945,7 +2163,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The long list (new facilities, networks, fuel deliveries, robots) shows how big the project would be.
+
+Choices A and C focus on only one aspect. Choice B is wrong; nothing has been achieved yet.
 
 111.
 
@@ -1961,7 +2181,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The previous sentence says some personality disorders increase criminal behavior. The underlined sentence explains why: traits like impulsivity and lack of empathy.
+
+Choice B is wrong; it gives no data. Choices C and D contradict the text.
 
 112.
 
@@ -1977,7 +2199,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text praises Malinowski as a pioneer whose method had a lasting effect on anthropology.
+
+Choice A is not described. Choice B focuses on the method instead of the man. Choice D is wrong; there is no comparison.
 
 113.
 
@@ -1993,7 +2217,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text explains how the fossil discovery filled gaps in what we know about turtle evolution and showed it was more diverse and complex than thought.
+
+Choice B is too broad (“history of life on Earth”). Choice C is too general. Choice D focuses on the species’ features rather than what the discovery taught us.
 
 114.
 
@@ -2029,7 +2255,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Stanzas 1–2 develop the speaker’s view that love drives out hate. Stanzas 3–4 each give two options: grow love (a rose, a singing thrush) or neglect it and let hate grow (thistles, crows, vultures). This warns against going the other way.
+
+Choice A is wrong; no objections are addressed. Choice B is wrong; the first two stanzas are both personal. Choice D is wrong; stanza 2 continues the declaration rather than giving examples.
 
 115.
 
@@ -2065,7 +2293,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker says she will grieve for unknown people, explains this grief further, and ends with her reason: “Simply because they were human, I admire.”
+
+Choice A is wrong; she dares no one. Choice B is wrong; she does not anticipate objections. Choice D is wrong; she does not review her past.
 
 116.
 
@@ -2083,7 +2313,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The mirror is so narrow that only a thin, quick person can see themselves by looking at strips. This humorous detail shows how cheap the apartment is and how little money the couple has.
+
+Choice A is too narrow. Choice C is a side detail. Choice D focuses on Della instead of the money.
 
 117.
 
@@ -2099,7 +2331,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes a study on how traditional Chinese medicine relates to the mental health of Chinese immigrants.
+
+Choice A is wrong; there is no comparison with Western medicine. Choice C is wrong (“only”). Choice D overgeneralizes.
 
 118.
 
@@ -2130,7 +2364,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker says fancy dress may “slightly touch the heart,” but Nell’s “innocence and modesty” are what win him. He describes what sets her apart.
+
+Choice B is wrong (“only he sees”). Choice C is wrong; her feelings are not mentioned. Choice D is wrong; he still loves her.
 
 119.
 
@@ -2161,7 +2397,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The airship moves “with a floating cloud-like motion” and is called “a thing of summer itself.” It is described as part of nature.
+
+Choices A and C are only small parts of the poem. Choice D is wrong; the poem does not try to persuade.
 
 120.
 
@@ -2197,7 +2435,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Stanza 1 says where the man is laid. Each later stanza begins “Here will” and shows a part of nature (brooks, winds, stars) giving him peace, rest, and sleep.
+
+Choice A is wrong; his life is not described. Choice B is vague. Choice C is wrong; all stanzas describe the setting.
 
 121.
 
@@ -2213,7 +2453,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence states the main idea: the war has affected supply and demand. The rest gives examples from agriculture and energy.
+
+Choice B is wrong; no sector is ranked. Choice C is too narrow. Choice D contradicts the text.
 
 122.
 
@@ -2233,7 +2475,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Comparing change in Milton to water slowly seeping through a bog shows how slowly life moves there. This matches the earlier idea that life has stayed the same for generations.
+
+Choice B is wrong; the bog is only a comparison. Choices C and D add negative feelings that the gentle description does not suggest.
 
 123.
 
@@ -2248,7 +2492,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After showing how limited her town is, the text says Emily dreams of a big-city music school. This shows she wants a fuller musical life beyond her town.
+
+Choice A is not explained by the sentence. Choice B is shown in earlier sentences. Choice C is too strong.
 
 124.
 
@@ -2263,7 +2509,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence explains that some patches are better than others. This explains why families search for the best spots.
+
+Choices A, B, and D do not describe the sentence’s role.
 
 125.
 
@@ -2278,7 +2526,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes Cuddy’s discovery about power poses and what came from it.
+
+Choice A is too broad. Choice C is wrong; it does not advertise. Choice D is only a detail.
 
 126.
 
@@ -2293,7 +2543,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text claims Butler resisted being labeled only a science fiction writer. It then supports this with examples: her essays and the opera adaptation.
+
+Choices A, B, and C do not match this claim-and-support pattern.
 
 127.
 
@@ -2308,7 +2560,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined sentence explains how the research was done: a seven-year study in 12 cities measuring stress hormones.
+
+Choice A describes the findings. Choice B is wrong; it is not an anecdote. Choice D is wrong; no limitations are named.
 
 128.
 
@@ -2323,7 +2577,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Clarissa sees a peaceful park but thinks about wars and economic trouble. The text contrasts calm with chaos.
+
+Choice A is wrong; it is not about routine. Choice C is wrong; she shows no disdain. Choice D misses the contrast.
 
 129.
 
@@ -2338,7 +2594,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text stresses Jobs’s “knack for combining aesthetics with functionality.”
+
+Choice A overstates. Choice C is not explained. Choice D is not the purpose.
 
 130.
 
@@ -2353,7 +2611,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The man is separated from his family for years and lies awake wondering what he left behind. This shows the hardships of living far from home.
+
+Choices A, C, and D contradict the text’s quiet, lonely tone.
 
 131.
 
@@ -2368,7 +2628,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sentence 3 describes the acacia’s defense (ants). Sentence 4 gives the result: fewer animals eat these trees.
+
+Choice A is wrong; it is about the trees. Choice B is wrong; it gives a result, not a reason. Choice D is wrong; no chemicals are discussed.
 
 132.
 
@@ -2383,7 +2645,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sentence 3 introduces drones that pollinate crops. Sentence 4 explains how they work.
+
+Choices B, C, and D contradict the text.
 
 133.
 
@@ -2398,7 +2662,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker urges action and ends with “Time is of the essence!” She stresses urgency.
+
+Choice A is wrong; she gives no data. Choices C and D are not in the speech.
 
 134.
 
@@ -2413,7 +2679,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Nick is drawn to the city’s “wild promise” but feels lonely in his apartment, as if the city mocks him.
+
+Choices A, C, and D are not supported.
 
 135.
 
@@ -2428,7 +2696,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sentence 1 says healthy eating helps. Sentence 2 names the practical problem: getting people to eat that way. Dr. Green’s workshops in sentence 3 try to solve it.
+
+Choice A is wrong; it is a problem, not a solution. Choice B is wrong; it does not challenge the studies. Choice D describes sentence 3.
 
 136.
 
@@ -2443,7 +2713,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Victor says, “I should have heeded my father’s caution,” and wishes he had never started.
+
+Choices B, C, and D contradict or are not supported by the text.
 
 137.
 
@@ -2458,7 +2730,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After describing the growth of EVs, “However” introduces a problem with them: battery production harms the environment and raises human rights concerns.
+
+Choice A describes sentences 4–5. Choices C and D are the opposite of its role.
 
 138.
 
@@ -2473,7 +2747,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The book’s hero faces problems like Sarah’s own, so the book mirrors her situation.
+
+Choice A is wrong; it matches her mood. Choice C is not stated. Choice D describes the last sentence.
 
 139.
 
@@ -2488,7 +2764,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. George is “worn and anxious,” while Lennie happily murmurs about rabbits, “oblivious.” The text contrasts them.
+
+Choices A, B, and D are not shown.
 
 140.
 
@@ -2503,7 +2781,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says energy storage is essential and then explains PSH’s advantages: efficiency, capacity, stability, and fewer fossil-fuel backups.
+
+Choice A is too narrow. Choice B is a minor detail. Choice D overstates (“solely”).
 
 141.
 
@@ -2518,7 +2798,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text defines capital gains tax, explains its intended effect, and mentions criticism. It is an overview.
+
+Choice A is a detail. Choices B and C take sides, which the text does not.
 
 142.
 
@@ -2533,7 +2815,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text covers handball’s origins, its features, and its global recognition.
+
+Choice A is not argued. Choices B and D are not discussed.
 
 143.
 
@@ -2548,7 +2832,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text calls Benzer a pioneer and says his work still influences science today.
+
+Choice A contradicts the text. Choices B and D give details the text does not provide.
 
 144.
 
@@ -2563,7 +2849,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text briefly covers the war’s sides, causes, and outcome.
+
+Choices A, C, and D focus on topics the text does not discuss in depth.
 
 145.
 
@@ -2578,7 +2866,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text introduces synthetic biology, notes that it combines several fields, and highlights BioBricks.
+
+Choices A, B, and C are not discussed.
 
 146.
 
@@ -2593,7 +2883,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text lists Isabella’s achievements and says her reign “had a significant impact on the world.”
+
+Choices A, C, and D are not discussed.
 
 147.
 
@@ -2608,7 +2900,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text summarizes the film’s plot and main conflict.
+
+Choices B, C, and D are not discussed.
 
 148.
 
@@ -2623,7 +2917,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes Collins’s technique and how it changed agriculture.
+
+Choices A and C are not discussed. Choice D is wrong; there is no detailed process.
 
 149.
 
@@ -2638,7 +2934,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text presents both sides of the debate on trade agreements.
+
+Choices B and C take one side. Choice D is wrong; no specific agreement is analyzed.
 
 150.
 
@@ -2653,7 +2951,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text defines market failure, lists its causes, and mentions government responses.
+
+Choice B contradicts the text. Choices C and D overstate its scope.
 
 151.
 
@@ -2668,7 +2968,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes the Congress’s goals and its focus on negotiation.
+
+Choice A is wrong; no individuals are named. Choice B contradicts the text. Choice D is not discussed.
 
 152.
 
@@ -2683,7 +2985,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the novel shows the dangers of totalitarian control and the value of freedom and individualism.
+
+Choices A, B, and C are not discussed.
 
 153.
 
@@ -2698,7 +3002,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says Kahlo’s art came from her personal pain and that she kept creating despite her struggles.
+
+Choices A and B are not the focus. Choice C is too narrow.
 
 154.
 
@@ -2713,7 +3019,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says biomedical engineering “revolutionized the medical field” and improved care and research.
+
+Choices A and D are not covered. Choice B overstates.
 
 155.
 
@@ -2728,7 +3036,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Most of the text focuses on the “Spirit of the Game,” fair play, and self-officiating.
+
+Choices A, B, and C are not the main focus.
 
 156.
 
@@ -2746,7 +3056,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes the restaurant (layout, decoration) and the history book (its notes and marks). It establishes the setting.
+
+Choice A is wrong; we do not learn it is a nightly habit. Choice B is wrong; no date is suggested. Choice D is not supported.
 
 157.
 
@@ -2764,7 +3076,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The study’s result seemed strange: brain areas for images and navigation were active during memorizing. The underlined question stresses this puzzle, and the text then explains it (the athletes turn information into images along spatial routes).
+
+Choice A is wrong; the results are not doubted. Choice C is wrong; earlier studies are not undermined. Choice D is wrong; the question raises a puzzle rather than explaining a connection.
 
 158.
 
@@ -2782,7 +3096,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes internal waves (huge underwater waves that are hard to see) and explains why they matter: they move heat and cold water in the ocean.
+
+Choice A is wrong; no device is explained. Choice B is wrong; no misconception is named. Choice D is wrong; no study is presented.
 
 159.
 
@@ -2800,7 +3116,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The paragraph asks why Chie reacted as she did, wondering if she would have been more open had Akira followed tradition. It analyzes a reaction.
+
+Choice A is too broad. Choice B is wrong; the tradition is not criticized. Choice C is wrong; no suggestion is questioned.
 
 160.
 
@@ -2818,7 +3136,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The father invents attractions like a living chess game, books famous bands to a remote spot, and enjoys the gamble. This shows his unusual, risk-loving way of living.
+
+Choice A is wrong; travel is not mentioned. Choice B is too broad. Choice C is too negative; the text does not say he harmed the family.
 
 161.
 
@@ -2836,7 +3156,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrator says “the machinery of my destiny has worked in secret” and its “clockwork” led him to this moment. He feels moved by powerful forces outside his control. The next sentence supports this: he is “carried helplessly.”
+
+Choice A is wrong; he is not hiding anything. Choice B is wrong; he says his feelings are unclear, not methodical. Choice D is wrong; it is not his own preparation but destiny’s.
 
 162.
 
@@ -2852,7 +3174,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Wilde says the soul is “unknowable” and “The final mystery is oneself.” The question “Who can calculate the orbit of his own soul?” expects the answer “no one,” reinforcing his doubt that we can fully know ourselves.
+
+Choice A is wrong; the text gives no directions. Choice B is wrong; popularity is not discussed. Choice D is wrong; the text does not doubt the value of self-knowledge.
 
 163.
 
@@ -2868,7 +3192,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says it was unclear how stream-side forests affect biodiversity and then describes Giam’s study answering that question.
+
+Choices A, C, and D describe topics that are not in the text.
 
 164.
 
@@ -2884,7 +3210,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text tells how the cafe began and what it does today (fostering Nuyorican talent).
+
+Choices A and C are not explained. Choice B is too broad.
 
 165.
 
@@ -2900,7 +3228,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The savant thinks the man is a silly show-off but learns he is the famous scientist Humphry Davy. The text tells of a misunderstanding.
+
+Choice A is only part of it. Choice B is wrong; his embarrassment is not shown. Choice C is wrong; there is no history of fame.
 
 166.
 
@@ -2916,7 +3246,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes moral philosophy using two famous works, then says some works go further by also giving reasons to be good.
+
+Choice A overstates. Choice B is wrong; no further research is proposed. Choice C is wrong; the two works are not compared.
 
 167.
 
@@ -2932,7 +3264,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives ancient Greeks’ mixed views of Pytheas and modern scholars’ views.
+
+Choice A is not the focus. Choice C is wrong; no specific event is described. Choice D is wrong; the evidence is not summarized.
 
 168.
 
@@ -2948,7 +3282,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains how Hay-on-Wye went from a quiet town to the “Town of Books.”
+
+Choice A is not argued. Choices B and D are details within that story.
 
 169.
 
@@ -2964,7 +3300,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text first describes the Little Ice Age and evidence of a huge medieval eruption. It then explains that the eruption’s sulfur likely cooled the climate and caused the cold period.
+
+Choice A is wrong; no model is criticized. Choices C and D describe details, not the overall structure.
 
 170.
 
@@ -2980,7 +3318,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence gives the conventional view that serfdom blocked growth. Melton disagrees, and the underlined sentence gives evidence: serfs could buy passports to leave. This weakens the conventional view.
+
+Choice A is too complicated. Choice C is wrong; it raises no question. Choice D is wrong; Melton’s claim is the conclusion.
 
 171.
 
@@ -2996,7 +3336,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Noruzi describes what she loves in two Iranian children’s books: dreamy watercolors, beautiful colors, and quiet simplicity.
+
+Choice A is wrong; she talks about illustrations, not prose. Choice B is wrong; she mentions influence only from the first book. Choice D is not stated.
 
 172.
 
@@ -3012,7 +3354,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text uses the morning greetings to show the village’s idea of space as shared and open, with no fences.
+
+Choices A, C, and D do not match the text.
 
 173.
 
@@ -3028,7 +3372,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence says the first three years are crucial. The rest of the text supports this, so it is the foundation of the argument.
+
+Choices A, C, and D do not fit the serious, supported claim.
 
 174.
 
@@ -3044,7 +3390,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first shows the binary planet hypothesis cannot explain the Moon’s small core. It then presents the giant-impact hypothesis, which does.
+
+Choice A is wrong; one theory does not grow from the other. Choice B is wrong; the second is not shown inadequate. Choice C is wrong; the second theory is not undermined.
 
 175.
 
@@ -3060,7 +3408,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text first praises corn as a gift of nature. “But appearances can be deceptive” turns the focus to the idea that farming is technology.
+
+Choices A, B, and C do not describe this turning point.
 
 176.
 
@@ -3076,7 +3426,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text praises the Gee’s Bend quilts as “gorgeous” and striking.
+
+Choice A is wrong; there are many artists, not one. Choice B is a detail. Choice C is wrong; no technique is explained.
 
 177.
 
@@ -3094,7 +3446,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Beals lists three beliefs behind the policy (unity, democracy, peace-loving nations), calls them “falsehoods,” and argues against each.
+
+Choice A is wrong; there is only one rhetorical question. Choice B is wrong; he attacks the beliefs rather than supporting them. Choice D is wrong; he lists no steps.
 
 178.
 
@@ -3110,7 +3464,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Her friends now act differently toward her, either too formal or defiantly casual, and watch her for signs of snobbery. Their relationship has changed.
+
+Choice A is too narrow. Choice B is wrong; others misread her anxiety as disdain. Choice C is not shown.
 
 179.
 
@@ -3126,7 +3482,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The author says we use “good” almost every waking hour. Wanting “some test of this frequency,” he checks Shakespeare and finds thousands of uses, which confirms how common the word is.
+
+Choices B, C, and D misread why he looks at Shakespeare.
 
 180.
 
@@ -3138,11 +3496,13 @@ A. Suggest that worker deficiencies are likely to become more pronounced in the 
 B. Introduce facts that Handel may have failed to take into account
 C. Cite evidence supporting Handel’s argument about workers
 D. Show that the worker deficiencies cited by Handel are more than an age effect
-Answer: D
+Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Handel argues that workers’ poor attitudes are an age effect that they outgrow. The last sentence notes that complaints about young workers continue, but complaints about older workers have not grown as those same workers aged. This means workers did grow out of it, which supports Handel.
+
+Choice D is the opposite: the evidence shows it is an age effect. Choice A is not suggested. Choice B is wrong; the facts fit Handel’s view.
 
 181.
 
@@ -3158,7 +3518,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes the work of urban planners: land development, layout, policies, and projects.
+
+Choices A, B, and C are not discussed.
 
 182.
 
@@ -3174,7 +3536,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator describes how everyone in the family worked on ink and how proud Great-Granny is of the “ink palace.”
+
+Choices A, C, and D are not the focus.
 
 183.
 
@@ -3190,7 +3554,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Ducks from North America were found in Colombia, the Pacific, and England. The text shows how far pintails travel.
+
+Choices A and B are not discussed. Choice D is too narrow.
 
 184.
 
@@ -3206,7 +3572,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Most sea creatures communicate in nonvisual ways. The last sentence describes reef animals using bright color, which is unusual in the ocean.
+
+Choice A is wrong; there is no controversy. Choice B is too narrow. Choice C is wrong; it is not a new theory.
 
 185.
 
@@ -3222,7 +3590,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Sentence 1 says the rise of women cyclists was a major social effect. Sentence 2 adds that its impact came from reaching a wide range of women, not just a few privileged ones.
+
+Choice A is wrong; no misconception is corrected. Choice C misreads the focus. Choice D is explained later in the text.
 
 186.
 
@@ -3238,7 +3608,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Watson examines the visitor’s clothes and features and concludes he looks like an ordinary tradesman except for his red hair.
+
+Choices A, B, and C are not supported.
 
 187.
 
@@ -3254,7 +3626,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Gordon hopes for a letter from Rosemary, finds none, and feels a “stale feeling” of disappointment.
+
+Choice A is wrong; no reason is given. Choice B is wrong; he gets in. Choice C is wrong; he does not receive a letter.
 
 188.
 
@@ -3270,7 +3644,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says goose bumps may have “a new role” in humans. The underlined sentence explains it: they are linked to emotions and may signal them to others.
+
+Choices A, B, and C do not describe the sentence.
 
 189.
 
@@ -3286,7 +3662,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains what a forger must do: copy originals and fool trained eyes. These are the challenges forgers face.
+
+Choice A is wrong; motives are not discussed. Choice B is wrong; no forgeries are named. Choice D is too specific.
 
 190.
 
@@ -3302,7 +3680,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text presents the coastal-route theory and then explains why it was not considered before: geologists thought the coast was covered in ice.
+
+Choices A, B, and C misdescribe what follows the theory.
 
 191.
 
@@ -3318,7 +3698,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The writer praises recording thoughts: each one is “a nest egg,” and a journal helps us remember and stimulate ourselves. The text celebrates writing thoughts down.
+
+Choices A, B, and C focus on thinking itself rather than writing it down.
 
 192.
 
@@ -3350,7 +3732,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker says his fan “is an eagle,” then lists similarities: hollow bones, flying in thin air, gliding on currents, and circling.
+
+Choices B, C, and D do not match this structure.
 
 193.
 
@@ -3372,7 +3756,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Gloria is lying in a hammock “voluptuously” enjoying lemonade and a sandwich. This shows her love of comfort and pleasure, which fits her not wanting Anthony to leave.
+
+Choice B is wrong; the conversation is about Europe. Choice C is wrong; Anthony is not shown as ambitious. Choice D is wrong; poverty is not mentioned.
 
 194.
 
@@ -3388,7 +3774,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes two properties suggested by the findings (huge numbers, so mass; and changing flavors) and then discusses what they mean for solar physics and particle theory.
+
+Choice B is too narrow. Choice C is wrong; it does not compare explanations. Choice D lists the properties but leaves out the discussion of consequences.
 
 195.
 
@@ -3406,7 +3794,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Paine states a common argument (America needs Britain because it flourished under it) and calls it “fallacious,” then argues against it.
+
+Choices A, C, and D do not describe the text.
 
 196.
 
@@ -3424,7 +3814,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes the hilly land, the farmhouse, and the “soft bright crown of sunlight.” It gives an impression of the land at one moment.
+
+Choice A is wrong; there is no contrast of times. Choices B and D are not discussed.
 
 197.
 
@@ -3440,7 +3832,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The examples (music from cars, headphones, a phone) show that recorded music is everywhere, while almost none of it is played live by people.
+
+Choice A is wrong; the point is how everywhere it is, not its variety. Choice B is wrong; the focus is music. Choice D is wrong; the tone is critical.
 
 198.
 
@@ -3456,7 +3850,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. As the author learned plants one by one, her copy of the guide became stained, loose, and covered in notes. The last sentence shows how heavy use changed the book.
+
+Choice A is wrong; the wear comes from use, not poor quality. Choice C is wrong; the notes are hers. Choice D is wrong; she shows no regret.
 
 199.
 
@@ -3472,7 +3868,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes motivated reasoning, which it calls a “persistent and problematic” bias in science that leads people to bend observations to fit their beliefs. This makes scientific findings less reliable.
+
+Choice B is too extreme. Choice C overstates (“many” conclusions). Choice D is too general; the text describes the bias but does not focus on dangers.
 
 200.
 
@@ -3488,7 +3886,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says new animal behaviors keep being observed. The underlined part gives examples: octopuses, dolphins, and wasps using objects.
+
+Choice A is too narrow. Choices B and D contradict the text.
 
 201.
 
@@ -3504,7 +3904,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Models suggest one species should out-compete another, yet forests have many species. The study aims to find what lets species coexist.
+
+Choice A is wrong; it is not exploring the model. Choice C is wrong; there is no single incident. Choice D is not the stated goal.
 
 202.
 
@@ -3520,7 +3922,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After saying COROT-7b is rocky like Earth, the text adds “Not that anyone would call it Earth” and explains why: it is extremely close to its star, much closer than Mercury is to the Sun. This highlights a key difference.
+
+Choices B and C are not suggested. Choice D is wrong; Mercury is only a comparison.
 
 203.
 
@@ -3536,7 +3940,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Testing against drugs that police commonly seize shows the research uses fentanyl types people actually overdose on, so it applies to real cases.
+
+Choices A, C, and D are not suggested.
 
 204.
 
@@ -3552,7 +3958,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If the horses knew the people, they might react based on past experience. Using strangers removes that possibility, so the reaction comes only from the photos.
+
+Choice A is wrong; it is about the people, not how the horses were chosen. Choices B and C are not the point.
 
 205.
 
@@ -3568,7 +3976,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence explains what “median wage” means.
+
+Choices B, C, and D do not describe a definition.
 
 206.
 
@@ -3584,7 +3994,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mischel’s study seemed to show that willpower predicts success, but a later study found economic background explained the behavior better. The text shows that an obvious explanation may have alternatives.
+
+Choice A overstates (“most experiments”). Choice B is not argued. Choice C is too narrow.
 
 207.
 
@@ -3600,7 +4012,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Most readers have seen a rainbow. The author mentions it as a familiar example of the same light effect.
+
+Choices A, C, and D do not describe the rainbow’s role.
 
 208.
 
@@ -3616,7 +4030,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author argues sleep helps memory. With “Certainly,” the author admits that some memory consolidation happens while awake and does not depend on sleep. This concedes that memory has more than one factor, before returning to the main point with “But.”
+
+Choice A is wrong; that was explained earlier. Choice B overstates. Choice C is the opposite of the author’s view.
 
 209.
 
@@ -3632,7 +4048,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text introduces Shannon, describes his work with the “bit,” and quotes a colleague saying it started the communications revolution.
+
+Choice B focuses on the company. Choice C misses the introduction of Shannon. Choice D is wrong; the name’s change is not the focus.
 
 210.
 
@@ -3648,7 +4066,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text gives the Drake Passage results, compares them with earlier findings, and quotes the need for more measurements in the region.
+
+Choices A and B focus on minor points. Choice D is not stated.
 
 211.
 
@@ -3664,7 +4084,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Bishu drops in uninvited, belches, and critiques the food. This shows how comfortable and free he feels in their home, which annoys Bela.
+
+Choice A is wrong; it is Sanjay who takes his advice. Choice C is wrong; the belch is Bishu’s. Choice D is not stated.
 
 212.
 
@@ -3682,7 +4104,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “1861 was creeping up slowly on 1895” means the year of the Civil War was filling his thoughts in the present. The sentence adds that he thought mostly about the Civil War. He was living in the past.
+
+Choices B, C, and D misread the phrase.
 
 213.
 
@@ -3698,7 +4122,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence introduces the garden, and the next sentences describe it further (flowers, peach trees, birds).
+
+Choice B is wrong; there is no contrast. Choice C is wrong; it describes the place, not the characters. Choice D is wrong; the tone is pleasant.
 
 214.
 
@@ -3714,7 +4140,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined part explains what “productivity” means: the value created per unit of input, such as an hour of work.
+
+Choices A, B, and D do not describe a definition.
 
 215.
 
@@ -3730,7 +4158,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence says stop-motion had a big impact on American TV, and the next sentence gives famous examples.
+
+Choices A and D contradict the text. Choice B is wrong; it gives no reason.
 
 216.
 
@@ -3746,7 +4176,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The temperature of a normal gas stove on Earth (3100°F) is compared with the 900°F flame in space. This shows how different the results are.
+
+Choices A, B, and D do not describe a comparison.
 
 217.
 
@@ -3762,7 +4194,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The finding that HEPHL1 affects a copper-dependent enzyme leads to the idea that HEPHL1 may relate to the copper problem in Menkes disease.
+
+Choices B, C, and D are not supported.
 
 218.
 
@@ -3778,7 +4212,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The skull of Pachycephalosaurus “seems made for butting,” but the text gives reasons this idea may be wrong: it would be useless against T. rex, some skulls were thin, and the spikes were blunt.
+
+Choice B is wrong; no study is introduced. Choice C is close, but the text mainly questions the butting explanation. Choice D is wrong; no attempt to solve the mystery succeeds.
 
 219.
 
@@ -3794,7 +4230,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives the usual definitions of animals, plants, and minerals, then introduces the sponge and zoophyte, animals that do not fit those definitions.
+
+Choice A is only the first part. Choices C and D miss the main point.
 
 220.
 
@@ -3820,7 +4258,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker first describes her empty, cold cup, then says “the cup of my heart is still, / And cold, and empty,” using the cup to express her feelings.
+
+Choices A, C, and D do not match the structure.
 
 221.
 
@@ -3844,7 +4284,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The poem contrasts the busy, crowded street with the calm, distant star in the sky.
+
+Choices B, C, and D do not describe the poem.
 
 222.
 
@@ -3864,7 +4306,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The signal-man looks down the line instead of up toward the voice, and the narrator finds something “remarkable” in it without knowing why. This creates mystery.
+
+Choice A is wrong; he does not locate the sound. Choices B and D are not the focus.
 
 223.
 
@@ -3880,7 +4324,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The jellyfish seems simple and primitive, but the last sentence reveals it has sophisticated genes. This contradicts that assumption.
+
+Choices A, C, and D do not describe the sentence.
 
 224.
 
@@ -3900,7 +4346,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes women’s situation by listing the rights they are denied.
+
+Choice B is wrong; no common belief is refuted. Choices C and D are not in the text.
 
 225.
 
@@ -3916,7 +4364,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined sentence presents a puzzle: identical proteins should form a straight structure that cannot move, yet flagella coil. Egelman’s team then explains it.
+
+Choice B is wrong; it is a puzzle, not a hypothesis. Choice C is wrong; it comes before the findings. Choice D misses the puzzle.
 
 226.
 
@@ -3934,7 +4384,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. People turning to look at him leads D’Artagnan, for the first time, to feel ridiculous. The sentence stresses his discomfort.
+
+Choices A, B, and C do not describe the sentence’s role.
 
 227.
 
@@ -3952,7 +4404,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Holworthy’s room is used as a club by his friends, who gather often. The text shows his social life.
+
+Choice B is a small detail. Choices C and D are not discussed.
 
 228.
 
@@ -3968,7 +4422,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains that dopamine drives feelings in mammals and then reports that honeybees use a similar dopamine process.
+
+Choice A is wrong; it is not about humans. Choice B overstates. Choice D is wrong; it compares brain mechanisms, not behavior.
 
 229.
 
@@ -3986,7 +4442,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Saying his family made “a young god of him” leads into the rest of the sentence: they worshipped him and forgave him everything.
+
+Choices B, C, and D misread the sentence.
 
 230.
 
@@ -4005,7 +4463,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence introduces Una as a newcomer studying the city. The next sentence describes what she saw.
+
+Choice A is wrong; she is interested in modern sights too. Choice B is not shown. Choice D is wrong; her sociability is not shown.
 
 231.
 
@@ -4023,7 +4483,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Josephus criticizes other writers for using hearsay and false reports, then gives his credentials: a priest who fought in the war and was present.
+
+Choices A, B, and D do not match the structure.
 
 232.
 
@@ -4041,7 +4503,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says the father’s master was not a good one. The rest of the text explains why: strict treatment and endless labor.
+
+Choice A is wrong; the statement is not questioned. Choices B and C are wrong; no goal or ambition is mentioned.
 
 233.
 
