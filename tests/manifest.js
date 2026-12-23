@@ -160,7 +160,7 @@ SATLibrary.manifest([
   { file: 'bank-rw-curated-rhetorical-synthesis.js', v: '6', added: '2026-11-08' },
   { file: 'bank-rw-curated-text-structure-and-purpose.js', v: '6', added: '2026-11-08' },
   { file: 'bank-rw-curated-transitions.js', v: '5', added: '2026-11-08' },
-  { file: 'bank-rw-curated-words-in-context.js', v: '4', added: '2026-11-08' },
+  { file: 'bank-rw-curated-words-in-context.js', v: '5', added: '2026-11-08' },
   { file: 'bank-math-mads-areas-volumes.js', v: '3', added: '2026-11-08' },
   { file: 'bank-math-mads-circles.js', v: '3', added: '2026-11-08' },
   { file: 'bank-math-mads-exponential-functions.js', v: '2', added: '2026-11-08' },
