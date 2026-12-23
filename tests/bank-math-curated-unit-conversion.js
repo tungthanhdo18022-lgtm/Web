@@ -266,7 +266,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Change miles to feet by multiplying by 5,280, and change hours to minutes by dividing by 60: $\frac{30 \text{ miles}}{1 \text{ hour}} \cdot \frac{5{,}280 \text{ feet}}{1 \text{ mile}} \cdot \frac{1 \text{ hour}}{60 \text{ minutes}} = \frac{30 \times 5{,}280}{60}$ feet per minute.
+
+Choice B swaps 30 and 60. Choices C and D divide by 5,280 instead of multiplying.
 
 
 
@@ -281,7 +283,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. 200 tons is $200 \times 2{,}000 = 400{,}000$ pounds of aluminum. That is enough for about $\frac{400{,}000}{330} \approx 1{,}212$ cars. Steel: $1{,}212 \times 2{,}400 \approx 2{,}900{,}000$, about 3,000,000 pounds.
+
+Choice A forgets to convert tons to pounds. Choice D multiplies instead of dividing by 330.
 
 
 
@@ -296,7 +300,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. 12 hours is 720 minutes, which is $\frac{720}{12} = 60$ blocks of 12 minutes. At 10 cars per block: $60 \times 10 = 600$ cars.
+
+Choice B uses 10 blocks. Choice D multiplies 720 by 10 without dividing by 12.
 
 
 
@@ -307,7 +313,7 @@ Answer: 393
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 393. 2 meters is $\frac{2}{0.305} \approx 6.557$ feet, so her speed is about 6.557 feet per second. Multiply by 60: $6.557 \times 60 \approx 393$ feet per minute.
 
 
 
@@ -318,7 +324,7 @@ Answer: 60
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 60. Since 1 inch is 10 meters, 1 square inch is $10 \times 10 = 100$ square meters. The park is $120 \times 100 = 12{,}000$ square meters. At 1 ton per 200 square meters: $\frac{12{,}000}{200} = 60$ tons.
 
 
 
@@ -342,7 +348,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. Writing takes $\frac{7{,}500}{70} \approx 107$ minutes, about 1.8 hours. Add 3 hours of research: about 4.8 hours. At 2 hours per day: $\frac{4.8}{2} = 2.4$ days, which is closest to 2.
+
+Choice B rounds 2.4 up. Choices C and D do not divide by the 2 hours per day correctly.
 
 
 
@@ -359,7 +367,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The bar heights in the chart add up to 34. For the total to be 34,000, each unit on the vertical axis must stand for 1,000 households, so the label is “in thousands.”
+
+Choices A, B, and D would give totals of 340, 3,400, or 340,000.
 
 
 
@@ -385,7 +395,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice C is correct. The total time is $3.0 + 2.9 + 2.7 + 2.6 + 2.4 + 2.3 + 2.1 + 2.0 = 20$ minutes, so the average lap is 2.5 minutes. Speed: $\frac{0.25}{2.5} = 0.1$ mile per minute, which is $0.1 \times 60 = 6$ miles per hour.
+
+Choice B uses 0.25 mile per 1.5 minutes. Choice D does not convert minutes to hours.
 
 
 
@@ -400,7 +412,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: Choice A is correct. $h$ hours is $60h$ minutes, and each minute costs \\$0.15. So $c = 0.15(60h)$.
+
+Choice B adds 60 instead of multiplying. Choices C and D divide when they should multiply.
 
 
 
@@ -411,7 +425,7 @@ Answer: 4.5
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source books do not include an explanation for this question.
+Explanation: The correct answer is 4.5. 90 yards is $90 \times 3 = 270$ feet, so his speed is 270 feet per minute. Divide by 60: $\frac{270}{60} = 4.5$ feet per second.
 
 
 `});
