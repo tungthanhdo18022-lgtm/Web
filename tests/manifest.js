@@ -151,7 +151,7 @@ SATLibrary.manifest([
   { file: 'bank-math-curated-triangles.js', v: '2', added: '2026-11-08' },
   { file: 'bank-math-curated-trigonometry.js', v: '2', added: '2026-11-08' },
   { file: 'bank-math-curated-unit-conversion.js', v: '2', added: '2026-11-08' },
-  { file: 'bank-rw-curated-boundaries.js', v: '2', added: '2026-11-08' },
+  { file: 'bank-rw-curated-boundaries.js', v: '3', added: '2026-11-08' },
   { file: 'bank-rw-curated-central-ideas-and-details.js', v: '3', added: '2026-11-08' },
   { file: 'bank-rw-curated-command-of-evidence.js', v: '6', added: '2026-11-08' },
   { file: 'bank-rw-curated-cross-text-connections.js', v: '4', added: '2026-11-08' },
