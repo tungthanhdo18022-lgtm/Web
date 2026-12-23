@@ -3609,7 +3609,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Thousands suffered and died on the forced marches. As a result, the event had a lasting impact on the tribes. “Consequently” fits.
+
+Choices A, B, and D signal contrast, similarity, or another option.
 
 204.
 
@@ -3624,7 +3626,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After describing the two sides, the text gives how the war finally ended. “Ultimately” fits.
+
+Choices A, B, and C signal contrast, similarity, or addition.
 
 205.
 
@@ -3639,7 +3643,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Scientists can make specialized cells from stem cells. As a result, researchers can study diseases more accurately. “Consequently” fits.
+
+Choices A, B, and D signal contrast.
 
 206.
 
@@ -3654,7 +3660,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Monticello showed Jefferson’s skill in architecture. In the same way, his gardens showed his passion for horticulture. “Similarly” fits.
+
+Choices A, B, and C signal contrast.
 
 207.
 
@@ -3669,7 +3677,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Process flow diagrams are one tool. Piping and instrumentation diagrams are “another important tool” of the same kind. “Similarly” fits.
+
+Choice A signals a result. Choices B and C signal contrast.
 
 208.
 
@@ -3684,7 +3694,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes hairspray’s heavy use in the past. “However,” today’s formulas no longer contain harmful CFCs. This shows a change from the past.
+
+Choice B adds a point. Choice C offers an alternative. Choice D is too strong; the text contrasts past and present formulas, not two opposite things.
 
 209.
 
@@ -3699,7 +3711,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A market economy has advantages, but it also has drawbacks. “However” shows this contrast.
+
+Choices A and C add points. Choice D means the opposite of the previous claim is true, which is too strong.
 
 210.
 
@@ -3714,7 +3728,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Napoleon conquered much of Europe. As a result, European political structures changed. “Consequently” fits.
+
+Choices A, B, and C do not show cause and effect.
 
 211.
 
@@ -3729,7 +3745,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Watson won the Nobel Prize in 1962, and later he wrote a memoir. “Subsequently” shows this order.
+
+Choices A, B, and D signal contrast, addition, or another option.
 
 212.
 
@@ -3744,7 +3762,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Queen Elizabeth supported the arts. “Indeed,” this support produced famous works like Shakespeare’s. “Indeed” emphasizes and builds on the point.
+
+Choices B, C, and D signal another option or contrast.
 
 213.
 
@@ -3759,7 +3779,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Iraq invaded Kuwait, and the coalition responded by launching an offensive. “In response” fits.
+
+Choices B, C, and D do not show this reaction.
 
 214.
 
@@ -3775,7 +3797,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives several movements that came from facing flaws. “In fact,” every constructive movement came from examining failures. This strengthens the point.
+
+Choice A signals contrast. Choice C adds a side point. Choice D gives an example, but this sentence is a broader claim.
 
 215.
 
@@ -3791,7 +3815,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. People could wander and see scenes in any order. Therefore, each person’s show depended on their own movements.
+
+Choices A, B, and D do not show this result.
 
 216.
 
@@ -3807,7 +3833,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator doubted the wool hat because they were in tropical Maui. Even so, she decided to trust Kayla. “Still” shows this contrast.
+
+Choices A, B, and C do not fit.
 
 217.
 
@@ -3823,7 +3851,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Many modernists criticized McKay’s use of sonnets, but he kept writing them anyway. “Nevertheless” fits.
+
+Choices A, B, and C do not show contrast.
 
 218.
 
@@ -3839,7 +3869,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The concert is introduced as a great example. “In fact” adds the surprising background: it was originally scheduled for Constitution Hall but was canceled.
+
+Choices A and B signal a result or contrast that does not fit. Choice D is grammatical but less effective at signaling the surprising history that follows.
 
 219.
 
@@ -3855,7 +3887,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the separation happens so fast that scientists do not understand it. “After all,” the whole event lasts only a fraction of a second. This gives the reason.
+
+Choices A, B, and D do not explain.
 
 220.
 
@@ -3871,7 +3905,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Wood uses statistics to check hypotheses. The next sentence explains exactly how: she builds probability models. “Specifically” fits.
+
+Choices A, B, and C signal contrast, result, or time.
 
 221.
 
@@ -3887,7 +3923,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the US, comics are for kids and teenage boys. In Japan, people of all ages and genders read them. “On the other hand” shows this contrast.
+
+Choices A, B, and D do not show contrast.
 
 222.
 
@@ -3903,7 +3941,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Snakes can eat the eggs, but luckily the clutches have a defense. “Fortunately” fits.
+
+Choice B is the opposite. Choices C and D do not fit.
 
 223.
 
@@ -3919,7 +3959,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Bright light lowers melatonin. On the other hand, darkness raises it. “Conversely” shows this opposite.
+
+Choices A and B signal contrast without opposition. Choice C gives detail.
 
 224.
 
@@ -3935,7 +3977,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Women could not serve, yet Sampson joined the army. “Despite the fact that” shows this contrast.
+
+Choices B and C give reasons. Choice D does not fit.
 
 225.
 
@@ -3951,7 +3995,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Millions visit the cathedral, but it might not exist if not for Hugo’s novel. “Though” shows this contrast.
+
+Choices A, B, and C do not show contrast.
 
 226.
 
@@ -3967,7 +4013,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Wadhwa’s research shed light on the solar system’s history. The 2010 study is an example.
+
+Choices B, C, and D restate or signal contrast.
 
 227.
 
@@ -3983,7 +4031,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Most people struggle just to dive in, while synchronized swimmers spin upside down underwater. “Whereas” shows this contrast.
+
+Choices A and C signal time or condition. Choice B cannot start this kind of clause.
 
 228.
 
@@ -3999,7 +4049,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Fans in the stands saw the play once, but TV viewers saw it twice. “However” shows this contrast.
+
+Choices B, C, and D do not show contrast.
 
 229.
 
@@ -4015,7 +4067,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. These prairies were rare to begin with, and sadly most have been destroyed. “Unfortunately” fits.
+
+Choices A and D signal a result, but being flat or hilly did not cause their destruction. Choice B signals an example.
 
 230.
 
@@ -4031,7 +4085,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. New technologies will keep emerging, but Morse code may stay effective. “But” joins the two clauses and shows contrast.
+
+Choice A cannot join clauses this way. Choice B needs a semicolon before it. Choice D does not show contrast.
 
 231.
 
@@ -4047,7 +4103,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sampson kept her secret through winter and spring, but in July she was discovered. “However” fits.
+
+Choices B, C, and D do not show contrast.
 
 232.
 
@@ -4063,7 +4121,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Monte looked clumsy and out of proportion, yet he had learned grace. “Yet” shows this contrast.
+
+Choices A, B, and C do not show contrast.
 
 233.
 
@@ -4079,7 +4139,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Most studios used written sheet music, while Stax musicians composed on the spot. “In contrast” fits.
+
+Choices A, C, and D do not show contrast.
 
 234.
 
@@ -4095,7 +4157,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. By painting on antique ledgers, Montileaux joined others in reviving ledger art. “In doing so” links the action to its result.
+
+Choices A and D signal contrast. Choice B gives detail.
 
 235.
 
@@ -4111,7 +4175,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Scops were valued highly and given rewards. “In fact,” records show royals gave them land. This supports the point.
+
+Choices A, B, and C do not fit.
 
 236.
 
@@ -4127,7 +4193,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The site broadcast political messages and culture. Inutiq’s rap about pollution is an example.
+
+Choices A, C, and D do not introduce an example.
 
 237.
 
@@ -4143,7 +4211,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Borlaug was fascinated by his professors’ work, and because of that he decided to pursue research. “And so decided” shows this result.
+
+Choice A suggests he decided first. Choice B signals contrast. Choice D creates an awkward sequence.
 
 238.
 
@@ -4159,7 +4229,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Polishing may take hard work, but luckily the calcite is easy to polish by hand. “Fortunately” fits.
+
+Choices A, C, and D signal contrast, but the second sentence is good news, not an opposing fact.
 
 239.
 
@@ -4175,7 +4247,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Business was poor because women doctors were unusual. “Because” gives the reason.
+
+Choice B signals contrast. Choices C and D do not fit.
 
 240.
 
@@ -4191,7 +4265,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Animated films use the same principle as flip-books, although they are much harder to produce. “Although” shows this contrast.
+
+Choices B and C signal result or reason. Choice D is wordy and awkward.
 
 241.
 
@@ -4207,7 +4283,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Putting in lenses was hard, and sadly the old lenses were much thicker. “Unfortunately” adds this negative point.
+
+Choices A, B, and D do not fit.
 
 242.
 
@@ -4223,7 +4301,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Arctic mammals have thick fat, but tropical mammals have very little. “However” shows this contrast.
+
+Choices A, B, and D do not show contrast.
 
 243.
 
@@ -4239,7 +4319,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Digital tools make coloring simple. They also make changes easier. “In addition” adds this benefit.
+
+Choice B makes an incomplete sentence. Choice C signals contrast. Choice D emphasizes rather than adds.
 
 244.
 
@@ -4255,7 +4337,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The interior is harsh, but the peninsula is mild and full of life. “However” shows this contrast.
+
+Choice A is weaker. Choices B and D do not show contrast.
 
 245.
 
@@ -4271,7 +4355,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. We must learn for ourselves. To achieve that goal, we should seek reliable international news. “To that end” fits.
+
+Choices B, C, and D signal another option or contrast.
 
 246.
 
@@ -4287,7 +4373,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. His bike was stolen, so he was upset. “Devastated” describes his feeling as he vowed revenge.
+
+Choice B does not fit the sad event. Choices C and D do not create a complete sentence.
 
 247.
 
@@ -4303,7 +4391,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text lists parallels between Mitchell and Monet: her view of his house and landscape, and also her late works recall his. “Moreover” adds another parallel.
+
+Choices B, C, and D do not fit.
 
 248.
 
@@ -4319,7 +4409,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Drawings are first applied to cels. Later, the whole series is photographed. “Eventually” shows this order.
+
+Choices A, B, and C signal cause and effect.
 
 249.
 
@@ -4335,7 +4427,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The founders saw a benefit of monarchy (no fights over succession). So they created a Vice President to take over. “Accordingly” fits.
+
+Choice A shows only time. Choice B does not fit. Choice C signals contrast.
 
 250.
 
@@ -4351,7 +4445,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There were many trained clowns. Therefore, Ringling stopped the classes. A semicolon joins two full sentences, and “therefore” shows the result.
+
+Choice B uses an informal “So.” Choices C and D create comma splices.
 
 251.
 
@@ -4367,7 +4463,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Peruggia thought the painting belonged in Italy, from which Napoleon had stolen it. “From whence” means “from where.”
+
+Choices B, C, and D do not fit the meaning.
 
 252.
 
@@ -4383,7 +4481,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The study found that late eating affects hunger hormones. The next sentence gives exact details about leptin. “Specifically” fits.
+
+Choices A, B, and D do not fit.
 
 253.
 
@@ -4399,7 +4499,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. History mixes politics and science. “As well as” joins the two parts of this list.
+
+Choices A and B signal contrast. Choice D does not fit.
 
 254.
 
@@ -4415,7 +4517,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrator expected only nerds, and admits this category apparently included himself. “Apparently” fits his humorous self-awareness.
+
+Choices A, B, and D do not fit.
 
 255.
 
@@ -4431,7 +4535,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mauro warns that artists need computer skills. “In fact,” businesses rely heavily on graphic artists for digital media. This supports the point.
+
+Choices B, C, and D signal contrast.
 
 256.
 
@@ -4447,7 +4553,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence simply tells when the board meets again. “In late summer, the” fits.
+
+Choices B and D wrongly suggest cause and effect. Choice C signals contrast.
 
 257.
 
@@ -4463,7 +4571,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The brain uses 12 watts, while Watson used 90,000 watts. “For comparison” introduces this comparison.
+
+Choices A, C, and D do not fit.
 
 258.
 
@@ -4479,7 +4589,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem sold few copies. As a result, Eliot had to find other income.
+
+Choices A, C, and D do not show cause and effect.
 
 259.
 
@@ -4495,7 +4607,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Peruggia worked there barely a month, which evidently was enough time to plan the theft. “Evidently” fits.
+
+Choice A creates a comma splice. Choice C suggests luck that the text does not show. Choice D does not fit.
 
 260.
 
@@ -4511,7 +4625,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Most people think communication starts with words, but in truth it starts much earlier. “In truth” corrects the common belief.
+
+Choices A, C, and D do not correct a belief.
 
 261.
 
@@ -4527,7 +4643,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Blobs were thrown into the air. Then they fell back to Earth as solid beads. “Subsequently” shows this order.
+
+Choices A, B, and D do not fit.
 
 262.
 
@@ -4543,7 +4661,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The writer gives two frustrating options: fishing a lens from the toilet or pulling one from the drain. “Or” fits.
+
+Choices B and C signal contrast. Choice D suggests both happened at once.
 
 263.
 
@@ -4559,7 +4679,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Berry claimed sole credit for the hits, but his songwriting dried up once he stopped working with Johnson. “Although” shows this contrast and hints that Johnson deserved some credit.
+
+Choices B and D give a reason or result. Choice C cannot join the two clauses this way.
 
 264.
 
@@ -4575,7 +4697,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text lists odd facts about Arthur: earlier sources do not mention him, and the Historia does not even call him a king. “Curiously” marks this strange detail.
+
+Choice A signals a result. Choice B cannot start this kind of sentence. Choice C signals time.
 
 265.
 
@@ -4591,7 +4715,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Being understood speeds up language; on the opposite side, not being understood causes frustration. “Conversely” shows this opposite case.
+
+Choices B and C signal a result. Choice D signals similarity.
 
 266.
 
@@ -4607,7 +4733,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The name comes from “single number.” The next sentence explains more exactly what that means: placing a single number. “Specifically” fits.
+
+Choices A, C, and D signal contrast, a conclusion, or degree.
 
 267.
 
@@ -4623,7 +4751,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. English is growing as an international language, while some non-native speakers resent its status. “While” sets up this contrast within one sentence.
+
+Choices B and C cannot join the two clauses this way. Choice D adds a point.
 
 268.
 
@@ -4639,7 +4769,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The second sentence simply explains what intimate theater does. No transition is needed.
+
+Choices A, B, and C wrongly suggest time, contrast, or a result.
 
 269.
 
@@ -4655,7 +4787,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The foundation’s mission is fighting inequities. To reach that goal, it has increased vaccine access. “To this end” links the action to the goal.
+
+Choices A, B, and D do not show this purpose.
 
 270.
 
@@ -4671,7 +4805,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the body follows a daily routine of changes. Sleepiness at 3–5 p.m. and temperature changes are examples.
+
+Choices A, B, and C do not introduce examples.
 
 271.
 
@@ -4687,7 +4823,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Glucose activates a brain circuit, but artificial sweeteners do not. “In contrast” fits.
+
+Choices A, B, and D do not show contrast.
 
 272.
 
@@ -4703,7 +4841,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Adults dislike gray hair, yet teenagers happily dye their hair wild colors. “Yet” shows this contrast.
+
+Choice A signals a result. Choice B cannot join clauses after a comma. Choice D does not show contrast.
 
 273.
 
@@ -4719,7 +4859,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Volcanoes are feared and revered, and they also show how much we still have to learn. “And” adds this point.
+
+Choice A signals contrast. Choices B and C do not fit.
 
 274.
 
@@ -4735,7 +4877,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. This sentence adds another observation. No transition is needed.
+
+Choices A, B, and C wrongly suggest a result, an example, or a contrast.
 
 275.
 
@@ -4751,7 +4895,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Ferries proved costly, and by the 1880s the legislature was discussing a bridge. “By the 1880s” gives the time.
+
+Choice B is not supported. Choices C and D do not fit.
 
 276.
 
@@ -4767,7 +4913,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence states Mike’s usual opinion. No transition is needed.
+
+Choices A, B, and C wrongly suggest a result.
 
 277.
 
@@ -4783,7 +4931,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Geologic processes are slow, so research must study ancient records and old rocks. “So” shows this result.
+
+Choices A, B, and D signal contrast.
 
 278.
 
@@ -4799,7 +4949,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The agent started with the most expensive package, so the narrator interrupted. “So” shows this result.
+
+Choices B, C, and D give a reason, which reverses the logic.
 
 279.
 
@@ -4815,7 +4967,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Not all organisms use carbon dioxide. Photoheterotrophs are an example.
+
+Choices B, C, and D do not introduce an example.
 
 280.
 
@@ -4831,7 +4985,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Geologists made several excellent predictions, most notably at Pinatubo and Popocatépetl. “Most notably” introduces the best examples.
+
+Choices A, C, and D do not fit.
 
 281.
 
@@ -4847,7 +5003,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Cooling method decides the type of candy. Rock Candy is an example.
+
+Choices A, B, and C do not introduce an example.
 
 282.
 
@@ -4863,7 +5021,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Trailing dogs follow one person’s scent, while air-scent dogs search a general area. “By contrast” fits.
+
+Choices A and C signal a result. Choice D adds without contrast.
 
 283.
 
@@ -4879,7 +5039,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. White sailed into a war. As a result, he could not return until 1590.
+
+Choices B, C, and D do not show cause and effect.
 
 284.
 
@@ -4895,7 +5057,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Few colleges required philosophy. In addition, hundreds of philosophy departments were eliminated. “Moreover” adds this point.
+
+Choices A and B signal a result. Choice D signals contrast.
 
 285.
 
@@ -4911,7 +5075,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Males do not drink blood. “In fact,” they cannot even pierce skin. This strengthens the point.
+
+Choices A, B, and D do not fit.
 
 286.
 
@@ -4927,7 +5093,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Picasso let visitors watch to raise awareness. He also exhibited the painting worldwide to raise funds. “In addition” adds this point.
+
+Choices B, C, and D do not fit.
 
 287.
 
@@ -4943,7 +5111,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hisaishi usually uses traditional instruments, but for Spirited Away he used digital ones. “However” shows this contrast.
+
+Choices B, C, and D do not show contrast.
 
 288.
 
@@ -4959,7 +5129,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. He was praised at first, and later he was accused of restricting freedom. “Subsequently” shows this order.
+
+Choices A, B, and D wrongly suggest addition or cause.
 
 289.
 
@@ -4975,7 +5147,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes a trend of sampling. Drake sampling Lauryn Hill is an example.
+
+Choices A, B, and C do not introduce an example.
 
 290.
 
@@ -4991,7 +5165,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The diet lacks long-term research, and also scientists say it is misguided. “Moreover” adds this criticism.
+
+Choices A, B, and D do not fit.
 
 291.
 
@@ -5007,7 +5183,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Fuel output can be raised or lowered, but wind cannot. “However” shows this contrast.
+
+Choices A and B signal a contrast against something claimed, not a simple difference. Choice C adds a point.
 
 292.
 
@@ -5023,7 +5201,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 21.6 percent may seem large, but it is far below the world average. “Although” shows this contrast.
+
+Choices B and D give a reason. Choice C cannot be followed by a full clause.
 
 293.
 
@@ -5039,7 +5219,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Among” is used for a group of three or more: fishermen, media, and beach-goers.
+
+Choices A and C are for two things. Choice D does not fit.
 
 294.
 
@@ -5055,7 +5237,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Dandelions are seen as useless, yet they can be used in many recipes. “Nevertheless” shows this contrast.
+
+Choices A, C, and D do not show contrast.
 
 295.
 
@@ -5071,7 +5255,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The phrase “9-to-5” lives on, even though work has changed. Even so, “flexibility” is now a hot topic. “Nevertheless” shows this contrast.
+
+Choice B means the opposite is true. Choices C and D do not fit.
 
 296.
 
@@ -5087,7 +5273,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Fifteen films may seem few; however, seven were nominated for Best Director. The semicolon joins two full sentences, and “however” shows contrast.
+
+Choices A, B, and D do not show contrast.
 
 297.
 
@@ -5103,7 +5291,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The house is well preserved and a fine example. Therefore, it meets UNESCO’s criteria.
+
+Choices A, B, and D do not show a conclusion.
 
 298.
 
@@ -5119,7 +5309,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The theremin was not invented to create unease; rather, its inventor meant it to replace the violin. “Rather” corrects the first idea.
+
+Choices A, C, and D do not fit.
 
 299.
 
@@ -5135,7 +5327,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Zookeepers love working with animals, but they spend much of their time on other tasks. “However” shows this contrast.
+
+Choices A, B, and C do not show contrast.
 
 300.
 
@@ -5151,7 +5345,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Straw is not easily destroyed. “In fact,” it can be very durable. This strengthens the point.
+
+Choices A, B, and C do not fit.
 
 301.
 
@@ -5167,7 +5363,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Some say trees are too expensive, but a study showed they give a good return. “However” shows this contrast.
+
+Choices A, B, and D do not show contrast.
 
 302.
 
@@ -5183,7 +5381,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. While there are some administrative roles, most social workers work with clients. “While” sets up this contrast within one sentence.
+
+Choices A, C, and D cannot introduce this dependent clause.
 
 303.
 
@@ -5199,7 +5399,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Arctic mammals have thick fat, so they can tolerate cold water. “So” shows this result.
+
+Choice B gives a reason. Choices C and D signal contrast.
 
 304.
 
@@ -5215,7 +5417,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Clogs are mostly made for tourists. “In fact,” they are mostly sold to foreign buyers. This supports the point.
+
+Choices A, B, and D do not fit.
 
 305.
 
@@ -5231,7 +5435,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Arctic mammals have thick fat, but tropical mammals have very little. “However” shows this contrast.
+
+Choices A, C, and D do not show contrast.
 
 306.
 
@@ -5247,7 +5453,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Every decryption method failed. Therefore, most cryptologists concluded it is not in code or the code is too complex.
+
+Choices A, B, and D do not show a conclusion.
 
 307.
 
@@ -5263,7 +5471,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says various systems turn water flow into electricity. TidGen is an example.
+
+Choices A, C, and D do not introduce an example.
 
 308.
 
@@ -5279,7 +5489,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Messier cataloged the cluster, but he recorded the wrong coordinates, so it was lost again. It is ironic that the person who cataloged it caused it to be lost. “Ironically” fits.
+
+Choices A, C, and D do not fit.
 
 309.
 
@@ -5295,7 +5507,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Seeing eye dogs need rigorous training. The next sentence gives a specific example of what they learn. “Specifically” fits.
+
+Choices A, B, and D do not fit.
 
 310.
 
@@ -5311,7 +5525,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The monthly cost of over \$35 is restated in everyday terms: more than two lattes a week. “In other words” fits.
+
+Choices A, B, and C do not restate.
 
 311.
 
@@ -5327,7 +5543,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Researchers found a link between nuts and long life, but it is not proven that nuts cause it. “However” shows this contrast.
+
+Choices A, C, and D do not show contrast.
 
 312.
 
@@ -5343,7 +5561,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Knight painted figures in a personal way. Specifically, she painted portraits of friends and studies of dancers.
+
+Choices A, C, and D do not give specific details.
 
 313.
 
@@ -5359,7 +5579,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes two methods. Air scent is one; tracking is the other option. “Alternatively” fits.
+
+Choices A, B, and C do not introduce the second method.
 
 314.
 
@@ -5375,7 +5597,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. His career lasted only four years, yet he is very influential. “Even so” shows this contrast.
+
+Choices A, C, and D do not show contrast.
 
 315.
 
@@ -5391,7 +5615,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Google shows its attention in creative ways. Publicizing the testing process is one example.
+
+Choices B, C, and D signal contrast or surprise.
 
 316.
 
@@ -5407,7 +5633,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. She posts because she is passionate. “Indeed,” her enthusiasm makes her share. This supports and expands the point.
+
+Choices A and C signal contrast. Choice B signals the last item in a list.
 
 317.
 
@@ -5423,7 +5651,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Professional development benefits both employees and employers. Accordingly, both share responsibility for it.
+
+Choices B, C, and D do not show this logical result.
 
 318.
 
@@ -5439,7 +5669,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Experts debate the cause of death, but whatever the cause, the death was unexpected. “In any event” fits.
+
+Choices A and B signal a result. Choice C offers another option.
 
 319.
 
@@ -5455,7 +5687,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Prialt is very effective, but it is not widely used. “Despite” shows this contrast.
+
+Choices A and B give a reason. Choice D signals a result.
 
 320.
 
@@ -5471,7 +5705,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Science fields overlap. Paleontology and paleoichthyology are an example.
+
+Choices A, B, and D do not introduce an example.
 
 321.
 
@@ -5487,7 +5723,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Pranks are short-term, but hoaxes are meant to deceive for a long time. “On the other hand” shows this contrast.
+
+Choices A, B, and D do not show contrast.
 
 322.
 
@@ -5503,7 +5741,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Columbus worried about his crew’s safety. Therefore, he used the eclipse to intimidate the natives.
+
+Choices A, B, and C do not show cause and effect.
 
 323.
 
@@ -5519,7 +5759,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Echolocation is highly developed in only a few species, but it also exists in a limited form in shrews and some birds. “However” shows this contrast.
+
+Choices B, C, and D do not show contrast.
 
 324.
 
@@ -5535,7 +5777,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Carbon dating tells Racine about the ice. That information then lets him learn about climate change over centuries. “In turn” shows this next step.
+
+Choices A, C, and D do not fit.
 
 325.
 
@@ -5551,7 +5795,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Many animals recognize voices. “Indeed,” some animals, like gorillas, even link voices to memories. This builds on the point.
+
+Choice A signals a result. Choice C signals contrast. Choice D would give an example, but this sentence goes beyond the first claim.
 
 326.
 
@@ -5567,7 +5813,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Joel said he did not care about finishing school, yet years later he earned his degree. “Nonetheless” shows this contrast.
+
+Choices A, B, and C do not show contrast.
 
 327.
 
@@ -5583,7 +5831,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Gutenberg is best known because of his moveable type. “Because of” gives the reason.
+
+Choices B, C, and D do not give a reason.
 
 328.
 
@@ -5599,7 +5849,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. JIT means receiving goods only when needed. The final goal is to increase turnover and cut storage costs. “Ultimately” fits.
+
+Choices B, C, and D signal contrast or an example.
 
 329.
 
@@ -5615,7 +5867,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Seeger and Baez both objected to Dylan’s new sound and themes. Thus, some saw these changes as failures.
+
+Choice A is too broad. Choice B adds without concluding. Choice C signals contrast.
 
 330.
 
@@ -5631,7 +5885,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the past the game was suppressed, but now Choctaws play it with pride. “Previously” sets up this past-versus-now contrast.
+
+Choices A, C, and D do not fit.
 
 331.
 
@@ -5647,7 +5903,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives several reasons the atmosphere blurs and changes what we see. For these reasons, astronomers wanted a telescope above it.
+
+Choice A starts a list. Choice C signals similarity. Choice D calls the problems “advantages.”
 
 332.
 
@@ -5663,7 +5921,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Not all bacteria are harmful. “In fact,” some are essential for yogurt and cheese. This supports the point.
+
+Choices A, C, and D signal contrast.
 
 333.
 
@@ -5679,7 +5939,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Batesian mimicry is explained in general. The scarlet kingsnake is an example.
+
+Choices A, C, and D do not introduce an example.
 
 334.
 
@@ -5695,7 +5957,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sequoia is the largest tree. In addition, the largest one is General Sherman. “Furthermore” adds this fact.
+
+Choices B, C, and D do not fit.
 
 335.
 
@@ -5711,7 +5975,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Critics say remote workers struggle with work-life boundaries, but a survey shows a fairly good fit. “However” shows this contrast.
+
+Choices A, B, and D do not show contrast.
 
 336.
 
@@ -5727,7 +5993,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The tower has leaned for centuries. “Indeed,” it would likely have collapsed without the long breaks in construction. This strengthens the point.
+
+Choices B, C, and D do not fit.
 
 337.
 
@@ -5743,7 +6011,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The tongue is like a dragon’s, and in the same way, the body recalls the mythical creature. “Likewise” fits.
+
+Choices A, B, and C do not show similarity.
 
 338.
 
@@ -5759,7 +6029,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Advocates hope for a space economy, but the path is unclear. “However” shows this contrast.
+
+Choices A, B, and D do not show contrast.
 
 339.
 
@@ -5775,7 +6047,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The research was published, and later Canada banned phosphates. “Subsequently” shows this order.
+
+Choices A, B, and C do not fit.
 
 340.
 
@@ -5791,7 +6065,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Breathing is the most important part of swimming. “In fact,” no one becomes a good swimmer without it. This strengthens the point.
+
+Choices A, B, and C signal contrast.
 
 341.
 
@@ -5807,7 +6083,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The finding supports splitting African elephants into species, and it also suggests they might be different genera. “Furthermore” adds this stronger point.
+
+Choices B, C, and D signal contrast or another option.
 
 342.
 
@@ -5823,7 +6101,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The center is not a foreign lab set up in Africa. Rather, it is run by Malians. “Rather” corrects the false idea.
+
+Choices B, C, and D do not fit.
 
 343.
 
@@ -5839,7 +6119,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Parks had a “penchant for drama.” Specifically, she acted out the characters’ voices.
+
+Choices A, C, and D do not give specific detail.
 
 344.
 
@@ -5855,7 +6137,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The bones could not be removed safely. Thus, scientists used CT scans.
+
+Choices A, B, and C do not show this result.
 
 345.
 
@@ -5871,7 +6155,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pathogens kill Mediterranean trees. Furthermore, they are in over 70 countries and could harm biodiversity worldwide.
+
+Choices A, C, and D do not fit.
 
 346.
 
@@ -5887,7 +6173,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The exhibition opens a window on 1960s Africa. It also explores aesthetics, spirituality, and politics. “Moreover” adds this point.
+
+Choices A, B, and C do not fit.
 
 347.
 
@@ -5903,7 +6191,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text lists fields that benefit: evolutionary biology and also oncology. “In addition” adds the second field.
+
+Choices A, C, and D do not fit.
 
 348.
 
@@ -5919,7 +6209,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The music was popular locally, but other cities were harder to win over. “However” shows this contrast.
+
+Choices A, C, and D do not show contrast.
 
 349.
 
@@ -5935,7 +6227,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Minor damage uses glue; severe damage uses other materials. “Alternatively” introduces the other method.
+
+Choices B, C, and D do not fit.
 
 350.
 
@@ -5951,7 +6245,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The troops crushed the uprising, and after that, the government arrested and deported thousands. “Afterward” shows this order.
+
+Choices A, B, and D do not fit.
 
 351.
 
@@ -5967,7 +6263,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Duchamp influenced modern art. Warhol and Banksy are examples.
+
+Choices B, C, and D do not introduce examples.
 
 352.
 
@@ -5983,7 +6281,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hoaxes share certain features. The Philadelphia Experiment is an example.
+
+Choices B, C, and D do not introduce an example.
 
 353.
 
@@ -5999,7 +6299,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Werner’s story is told, and at the same time, Marie-Laure is living her own story. “Meanwhile” fits.
+
+Choice A suggests their lives are alike, but the text calls them “very different.” Choices C and D do not fit.
 
 354.
 
@@ -6015,7 +6317,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ai Weiwei has international recognition, yet his work is censored in China. “Nevertheless” shows this contrast.
+
+Choices A, C, and D do not show contrast.
 
 355.
 
@@ -6031,7 +6335,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Print book demand has declined, yet audiobooks have grown steadily. “Nevertheless” shows this contrast.
+
+Choices B, C, and D do not show contrast.
 
 356.
 
@@ -6047,7 +6353,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Crows make a shrill caw, while ravens make a deep croak. “On the other hand” shows this contrast.
+
+Choices A, C, and D do not show contrast.
 
 357.
 
@@ -6063,7 +6371,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Her first novel was only the beginning. “Indeed,” she kept winning prizes into the 2020s. This supports the point.
+
+Choices A, C, and D do not fit.
 
 358.
 
@@ -6079,7 +6389,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There is no cure, but treatments exist. “Currently,” medications reduce inflammation while gene therapies are studied.
+
+Choices B, C, and D do not fit.
 
 359.
 
@@ -6095,7 +6407,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Researchers found GPT 4.0 less accurate, but OpenAI insisted it is better. “However” shows this contrast.
+
+Choices A, B, and D do not show contrast.
 
 360.
 
@@ -6111,7 +6425,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says more nerve fibers improve brain communication. The next sentence restates this more simply. “In other words” fits.
+
+Choices B, C, and D do not restate.
 
 361.
 
@@ -6127,7 +6443,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Green contributes beyond literature. His YouTube channel is an example.
+
+Choices A, B, and D do not introduce an example.
 
 362.
 
@@ -6143,7 +6461,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Thomson rejects absolute pacifism and argues for relative pacifism instead. “Instead” fits.
+
+Choices B, C, and D do not show replacement.
 
 363.
 
@@ -6159,7 +6479,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Scientists believe fusion has great potential. Even so, no lab reaction had produced net energy before 2022. “That said” shows this contrast.
+
+Choices A, B, and C do not show contrast.
 
 364.
 
@@ -6175,7 +6497,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. It looks like a deep hole, but in reality it is only an illusion. “On the contrary” corrects the first impression.
+
+Choices A, C, and D do not fit.
 
 365.
 
@@ -6191,7 +6515,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Larlarb usually custom fits costumes, but for Sunshine she used standard sizes. “Nevertheless” shows this contrast.
+
+Choices B, C, and D do not show contrast.
 
 366.
 
@@ -6207,7 +6533,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Core differentiation alone cannot explain the siderophiles. Hence, extra material must have come from impacts.
+
+Choices A, C, and D do not show a conclusion.
 
 367.
 
@@ -6223,7 +6551,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. ABA slows growth in most plants, but in this mustard plant it speeds up growth. “In contrast” fits.
+
+Choices A, C, and D do not show contrast.
 
 368.
 
@@ -6239,7 +6569,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem may seem poor for analysis, yet Berlant finds rich material in it. “Nonetheless” shows this contrast.
+
+Choices A, C, and D do not show contrast.
 
 369.
 
@@ -6255,7 +6587,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The great depths make Iceland’s volcanoes outliers. “Indeed,” many volcanoes are fed by shallow magma. This explains why they are outliers.
+
+Choices B, C, and D do not fit.
 
 370.
 
@@ -6271,7 +6605,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The quad axel is an extreme feat, so it is fitting that the audience was awestruck. “Fittingly” fits.
+
+Choices A, C, and D do not fit.
 
 371.
 
@@ -6287,7 +6623,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Some scholars used GIS technology, while Massey focused on social forces. “By contrast” fits.
+
+Choices A, C, and D do not show contrast.
 
 372.
 
@@ -6303,7 +6641,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Ostrom showed shared resources can be managed well by users. As such, her work rejects the “tragedy of the commons.”
+
+Choices A, B, and C do not show this conclusion.
 
 373.
 
@@ -6319,7 +6659,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The US maglev dream is unrealized. “In fact,” all maglev trains are in Asia. This supports the point.
+
+Choices B, C, and D do not fit.
 
 374.
 
@@ -6335,7 +6677,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Genes are affected by interactions with proteins. Accordingly, research now studies the proteome.
+
+Choices A, B, and C do not show this result.
 
 375.
 
@@ -6351,7 +6695,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Aristotle said knowledge comes from engaging with the material world. The next part restates this: sensory experience is the source. “In other words” fits.
+
+Choices A, B, and D do not restate.
 
 376.
 
@@ -6367,7 +6713,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Soil can be removed to a landfill, or it can be cleaned by plants. “Alternatively” introduces the other method.
+
+Choices B, C, and D do not fit.
 
 377.
 
@@ -6379,11 +6727,13 @@ A. nevertheless,
 B. consequently,
 C. indeed,
 D. in addition,
-Answer: A
+Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Jets reaching the ionosphere (80 km up) are outliers. “Indeed,” most jets reach only 20 to 50 km. This explains why they are outliers.
+
+Choice A signals contrast, but the second clause supports the first. Choices B and D do not fit.
 
 378.
 
@@ -6399,7 +6749,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Microcrystalline crystals are also invisible to the eye, but unlike mtorolite they can be seen under a microscope. “That said” shows this contrast.
+
+Choices A, B, and D do not show contrast.
 
 379.
 
@@ -6415,7 +6767,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The photos look like planets, but in the end the title reveals they are a frying pan. “Ultimately” fits.
+
+Choices A, B, and D do not fit.
 
 380.
 
@@ -6431,7 +6785,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The architects championed nature, but “of course” a wavy staircase does not grow in a forest. “Of course” admits an obvious point.
+
+Choices A, B, and D do not fit.
 
 381.
 
@@ -6447,7 +6803,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Modern routes rarely just reach a summit. More often, they focus on recreation. “More often” contrasts with “rarely.”
+
+Choices A, B, and D do not fit.
 
 382.
 
@@ -6463,7 +6821,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The poem explores time and identity. It also reflects on poetry and other art forms. “What’s more” adds this point.
+
+Choices A, B, and D do not fit.
 
 383.
 
@@ -6479,7 +6839,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The letter was addressed to Cullen, but Bolívar’s real final goal was to persuade European leaders. “Ultimately” fits.
+
+Choices A, C, and D do not fit.
 
 384.
 
@@ -6495,7 +6857,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Dove places Thomas’s story in a historical context, and in the same way places Beulah’s story in one. “Similarly” fits.
+
+Choices A, B, and C do not show similarity.
 
 385.
 
@@ -6511,7 +6875,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. One might expect a modest career, but he won a Nobel Prize. “But” shows this contrast.
+
+Choices A, C, and D do not show contrast.
 
 386.
 
@@ -6526,7 +6892,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Coulomb’s finding led to Coulomb’s Law. “Consequently” shows this result.
+
+Choices B and C signal contrast. Choice D is too informal.
 
 387.
 
@@ -6541,7 +6909,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Broad leaves expose plants to pests. As a result, many plants release insecticides or grow tough textures.
+
+Choice A is not a transition. Choice B adds. Choice D creates an incomplete sentence.
 
 388.
 
@@ -6556,7 +6926,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Shinkansen was fast and punctual; before it, trains were slow and unpredictable. “In contrast” fits.
+
+Choices A, B, and C do not show contrast.
 
 389.
 
@@ -6572,7 +6944,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Research shows tulip mania was not as wild as believed. Therefore, the myth should be doubted.
+
+Choices A, B, and C do not show a conclusion.
 
 390.
 
@@ -6588,7 +6962,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text gives two examples of new conductors. “In addition” links the second example to the first.
+
+Choice B is wrong for a two-item pair. Choice C concedes a point. Choice D would introduce a first example.
 
 391.
 
@@ -6600,11 +6976,13 @@ A. therefore,
 B. in fact,
 C. moreover,
 D. though,
-Answer: B
+Answer: D
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The poem looks traditional, “though” Al-Malaika was still breaking new ground by honoring an unknown woman. “Though” shows this contrast.
+
+Choices A, B, and C do not show contrast.
 
 392.
 
@@ -6620,7 +6998,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. She wanted to coordinate suffragists. To reach that goal, she founded an association. “To that end” fits.
+
+Choices A, B, and D do not fit.
 
 393.
 
@@ -6636,7 +7016,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. De Larios’s art mixes cultures. Specifically, it draws on Mexico and Japan.
+
+Choices A, B, and D do not give specific detail.
 
 394.
 
@@ -6648,10 +7030,12 @@ A. for this reason,
 B. more often,
 C. additionally,
 D. nevertheless,
-Answer: D
+Answer: B
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Popular accounts say people moved to California. The study complicates this: “more often,” migrants merely moved within their region.
+
+Choices A, C, and D do not show that the study found a more common pattern.
 
 `});

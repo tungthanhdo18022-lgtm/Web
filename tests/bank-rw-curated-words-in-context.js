@@ -25,7 +25,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Critics predicted Corelli’s plots would hurt her earnings. “Despite” this, she became one of the most “marketable” (best-selling) writers. The word contrasts with the prediction about money.
+
+Choice A describes style, not earnings. Choice B is the opposite of success. Choice C means easily influenced.
 
 2.
 
@@ -41,7 +43,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The creatures could create chasms with a tail strike, so their size was “phenomenal” (extraordinary).
+
+Choice B means ordinary. Choice C means possible. Choice D means steady and does not describe size.
 
 3.
 
@@ -57,7 +61,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Oxygen stopped fermentation, so the fluid was no longer “conducive to” (helpful for) bacteria growth.
+
+Choice C is the opposite: “no longer inhospitable” would mean bacteria could grow. Choices A and B do not fit.
 
 4.
 
@@ -73,7 +79,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Julian’s commitment to chemistry and business led to great achievements. “Dedication to” fits.
+
+Choices A, B, and D suggest doubt, worry, or confusion, which would not lead to success.
 
 5.
 
@@ -89,7 +97,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Wrights moved aviation from experimental to commercial flights. Their impact was “powerful.”
+
+Choice B is too weak. Choices C and D are not supported.
 
 6.
 
@@ -105,7 +115,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Hilleman used the same method as the measles vaccine, so the mumps vaccine was “similar to” other vaccines in how it helped the immune system.
+
+Choice A means depending on. Choice B is the opposite. Choice C claims it was better, which the text does not say.
 
 7.
 
@@ -121,7 +133,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The two-point belt covered only the lower torso, so it often failed to “prevent” internal injuries.
+
+Choices A, B, and D do not fit the idea of protecting the body.
 
 8.
 
@@ -137,7 +151,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The boys were hidden behind the oak backs so they would not be caught. “Screened” means “shielded.”
+
+Choices A, B, and D do not mean hidden or protected.
 
 9.
 
@@ -153,7 +169,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Most writers revise by cutting, but Aira chooses “instead” to build creative solutions. He “avoids” the traditional process.
+
+Choices A, C, and D suggest he accepts or uses the process.
 
 10.
 
@@ -169,7 +187,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The nobles treated the lower class unfairly. Unfair treatment is “inflicted” by someone.
+
+Choices B, C, and D do not fit with “unfair treatment.”
 
 11.
 
@@ -185,7 +205,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Despite challenges, Anning’s team made a great discovery. They “conquered” (overcame) the challenges.
+
+Choices B, C, and D do not mean overcoming.
 
 12.
 
@@ -201,7 +223,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Salk believed the body could fight illness and protect itself. So medicine should use the ways the body “rehabilitates” (heals) itself.
+
+Choice A means destroys. Choices C and D do not fit healing.
 
 13.
 
@@ -217,7 +241,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mrs. Hale blames herself for not visiting. Mrs. Peters tells her not to “reproach,” or “criticize,” herself.
+
+Choice B is too strong. Choices C and D do not mean blame.
 
 14.
 
@@ -233,7 +259,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Morrison does not just mention inequality; she uses detailed techniques to show it. “Rather than merely referencing” fits.
+
+Choices A, B, and C do not contrast with deep treatment.
 
 15.
 
@@ -249,7 +277,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. There is a big gap between need and care received. So mental health care is still “lacking in” its ability to meet needs.
+
+Choice A suggests progress, which contradicts the gap. Choices B and C do not fit.
 
 16.
 
@@ -265,7 +295,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Skeptics thought sanitizing was “unhelpful,” so they argued these practices would be “futile” (useless).
+
+Choice B means unnecessary because repeated. Choices C and D are the opposite of skepticism.
 
 17.
 
@@ -281,7 +313,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Eliza says the pots are essential for doing her cooking. “Practice” here means “execution,” or carrying out her art.
+
+Choices A, B, and D do not mean doing or performing a skill.
 
 18.
 
@@ -297,7 +331,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The film “cautioned against” the ski resort, so it warned of a “detrimental” (harmful) impact.
+
+Choices A, C, and D do not show harm.
 
 19.
 
@@ -313,7 +349,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Only positive results came from women’s education, so concerns about suffrage were “unnecessary.”
+
+Choices A, B, and D do not fit.
 
 20.
 
@@ -329,7 +367,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Neurons activate only when monkeys see faces, and images can be reconstructed from them. So monkeys can “discern” (recognize) facial features.
+
+Choices A, B, and C do not mean recognize.
 
 21.
 
@@ -345,7 +385,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Dalí worked in a paranoid state to link unrelated objects. His style was “eccentric” (unusual).
+
+Choice A means impossible to understand. Choice B means traditional. Choice D does not fit.
 
 22.
 
@@ -361,7 +403,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A child says a bedtime prayer. The “childish treble” is the child’s high “voice.”
+
+Choices A, C, and D do not match a child saying a prayer softly.
 
 23.
 
@@ -377,7 +421,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. They spared no expense on “painstakingly replicated” art. Their fidelity was “scrupulous” (very careful).
+
+Choices A, B, and D do not show extreme care.
 
 24.
 
@@ -393,7 +439,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Gyatso’s work comes from his interest in Buddhist symbols. It is “inspired by” that interest.
+
+Choices A, B, and D do not fit.
 
 25.
 
@@ -409,7 +457,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Peyman wanted to avoid pain and scarring. Using a flap reduced these “repercussions” (negative effects).
+
+Choices A, B, and C would be good things or neutral, not problems to reduce.
 
 26.
 
@@ -425,7 +475,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Her parents worked at Kodak and Xerox, so she can “attribute” her interest in photos partly to her upbringing.
+
+Choices B, C, and D do not mean credit something to a cause.
 
 27.
 
@@ -441,7 +493,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Goodall’s research shows reforestation can “lessen” the negative impacts. So she works to “mitigate” them.
+
+Choices A, B, and C do not mean lessen.
 
 28.
 
@@ -457,7 +511,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mikhail loves her homeland but laments its violence. These mixed feelings are “ambivalent.”
+
+Choice A does not describe emotion. Choice C is only positive. Choice D means dull.
 
 29.
 
@@ -473,7 +529,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. With modern ventilators available, doctors began to “scrutinize” (question closely) the iron lung’s usefulness, noting its drawback.
+
+Choices A, B, and D are positive or do not fit.
 
 30.
 
@@ -489,7 +547,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. There is little evidence to “corroborate” (support) either theory.
+
+Choices A, B, and D do not mean support.
 
 31.
 
@@ -505,7 +565,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Subsistence farming aims to provide for the household. Farmers grow enough to “sustain” their families.
+
+Choices A and D are negative. Choice C does not fit.
 
 32.
 
@@ -521,7 +583,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text defines the word after the colon: created without any link to living organisms. This is “inorganic.”
+
+Choices A, B, and D do not match the definition.
 
 33.
 
@@ -537,7 +601,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. King’s actions “revealed” his dedication. “Evinced” means showed clearly.
+
+Choice A means described. Choice C means suppressed. Choice D means measured.
 
 34.
 
@@ -553,7 +619,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Paa Joe works with grieving customers and carefully honors their wishes. Remaining “compassionate” is key.
+
+Choices B and C do not fit. Choice D is the opposite.
 
 35.
 
@@ -569,7 +637,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Sweeping the carpet makes its colors stand out. “Bring out” means “emphasize.”
+
+Choices A, B, and C do not fit.
 
 36.
 
@@ -585,7 +655,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Analysts study a product’s life cycle to find out its environmental impact. They are tasked with “determining” it.
+
+Choices A, B, and C do not mean figure out.
 
 37.
 
@@ -601,7 +673,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Rainwater is collected and gathered in a large vessel. “Aggregated” means gathered together.
+
+Choice B means scattered. Choice C means seeped. Choice D refers to people working together.
 
 38.
 
@@ -617,7 +691,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The data may require only “some modifications,” not a complete change. “Overhaul” means completely rebuild, which contrasts with minor changes.
+
+Choices B, C, and D do not contrast with “some modifications.”
 
 39.
 
@@ -633,7 +709,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Richter builds music by weaving synthesizer sounds with samples. His music is “constructed from” these techniques.
+
+Choices A, B, and C do not show what the music is made of.
 
 40.
 
@@ -649,7 +727,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The leaves were prone to “decompose” from moisture. “Putrefaction” means rotting or decay.
+
+Choice B means drying out, the opposite. Choices A and D do not fit.
 
 41.
 
@@ -665,7 +745,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The square is “filled with throngs of people.” It is “bustling.”
+
+Choice D is the opposite. Choices A and C are not supported.
 
 42.
 
@@ -681,7 +763,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The scientists “confirmed” a pattern that only the Higgs could explain. They were able to “corroborate” its existence.
+
+Choices B, C, and D do not mean confirm.
 
 43.
 
@@ -697,7 +781,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text calls it “this condemnation.” “Censuring” means strongly criticizing.
+
+Choices A, C, and D do not mean condemning.
 
 44.
 
@@ -713,7 +799,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The city brought in sparrows to fight moths, believing the birds would “consume” (eat) insects. Later they learned the birds mostly eat grain.
+
+Choices B, C, and D do not fit.
 
 45.
 
@@ -729,7 +817,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The finding “challenges” an old assumption and is “significant.” It is “notable.”
+
+Choice A means typical. Choice B means causing division. Choice C describes people, not findings.
 
 46.
 
@@ -745,7 +835,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. AAPI are strongly urged to get tested, so CHB affects them “disproportionately” (more than others).
+
+Choice B is too strong because everyone should be screened. Choices C and D do not fit.
 
 47.
 
@@ -761,7 +853,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Heyer thought her private life was irrelevant, so she “refused” publicity.
+
+Choices B, C, and D suggest she wanted publicity.
 
 48.
 
@@ -777,7 +871,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Scientists call the stories “historical fiction” and explain why they are impossible. They “dismiss” them.
+
+Choices A, B, and D do not fit.
 
 49.
 
@@ -793,7 +889,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tharp’s discovery “proved” Wegener’s long-dismissed theory. She “vindicated” it (showed it was right).
+
+Choices A, C, and D do not mean prove right.
 
 50.
 
@@ -809,7 +907,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. No woman had done it before, but Earhart did not think it “impracticable” (impossible to do), and she succeeded.
+
+Choices A, B, and D do not fit.
 
 51.
 
@@ -825,7 +925,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Only after the Rosetta Stone could linguists “finally begin to understand” the symbols. Before, they were “incomprehensible.”
+
+Choices A, C, and D do not fit.
 
 52.
 
@@ -841,7 +943,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Archimedes described concepts thought to come from the 1500s. He “anticipated” calculus (came up with it early).
+
+Choices A, B, and D do not mean coming before.
 
 53.
 
@@ -857,7 +961,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. HIV spread because there were no “effective” ways to prevent it. The new gel was the first real help.
+
+Choices A and B would not explain the spread. Choice D does not fit.
 
 54.
 
@@ -873,7 +979,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The campaign used “nonviolent” methods. They were “peaceful.”
+
+Choices A, C, and D do not mean nonviolent.
 
 55.
 
@@ -891,7 +999,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mrs. Budd had been on one voyage and believed she knew all about boats. “Fancied” means “imagined,” suggesting her belief was overconfident.
+
+Choices A and C mean created a plan or idea. Choice D means described.
 
 56.
 
@@ -907,7 +1017,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. She is a corporate lawyer who uses her legal skill to help her tribe. “Prowess” means skill.
+
+Choices A, B, and C do not mean ability.
 
 57.
 
@@ -923,7 +1035,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Whiting worked on “renovation” and “preservation” of historic buildings. “Rehabilitation” means restoring.
+
+Choices A, C, and D do not mean restore.
 
 58.
 
@@ -939,7 +1053,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Her requests were unsuccessful, so Washington did not “approve” her appeal.
+
+Choices A, B, and D do not fit.
 
 59.
 
@@ -955,7 +1071,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Stress causes uneven wings, and uneven wings increased as temperatures rose. So bumblebees are “susceptible to” (easily harmed by) climate change.
+
+Choices A and C say they are not affected. Choice B means not matching.
 
 60.
 
@@ -976,7 +1094,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mrs. Pearce pairs “slovenly” with “untidy” and talks about cleanliness. “Slovenly” means “unkempt” (messy).
+
+Choices A and B do not fit. Choice C means casual, which is not the same as messy.
 
 61.
 
@@ -992,7 +1112,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Marshall was a “dedicated” lawyer who won many cases and kept serving until retirement. He was an “ardent” (passionate) jurist.
+
+Choices A and B mean hopeless or uncaring. Choice D means lively, which does not describe commitment.
 
 62.
 
@@ -1008,7 +1130,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The dance passes knowledge between bees. This is a “transmission” of information.
+
+Choices B, C, and D do not mean passing along information.
 
 63.
 
@@ -1024,7 +1148,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The plants turned out to be “surprisingly resilient,” so they were not as “assailable” (vulnerable) as people assumed.
+
+Choices B, C, and D do not contrast with “resilient.”
 
 64.
 
@@ -1040,7 +1166,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. People felt “intense alarm,” so their fear was “palpable” (strongly felt).
+
+Choices B and D are too weak. Choice A means deserving blame.
 
 65.
 
@@ -1056,7 +1184,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The process is brief, low-cost, and simple to use. It is “rudimentary” (basic).
+
+Choice B means widespread. Choice C means wrong. Choice D means on and off.
 
 66.
 
@@ -1072,7 +1202,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. To win support in slaveholding states, Lincoln rejected any suggestion that he would interfere with existing slavery. “Repudiated” means rejected.
+
+Choices A, B, and C do not mean rejecting a claim.
 
 67.
 
@@ -1088,7 +1220,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Appia helped Barton find people who gave money: “their funding.” These are “benefactors.”
+
+Choice A means branches of a company. Choices B and C do not fit funding.
 
 68.
 
@@ -1104,7 +1238,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The issue is not yet settled (a new method “may settle” it). Scientists have “deliberated” (debated) it for years.
+
+Choice A contradicts the text. Choices C and D do not fit.
 
 69.
 
@@ -1120,7 +1256,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The choir preserves “customary” songs and a centuries-old ritual. The performances are “traditional.”
+
+Choices B, C, and D do not fit.
 
 70.
 
@@ -1136,7 +1274,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Other armored dinosaurs walked on four legs and were huge, but this one walked on two legs and was dog-sized. It was “contrary to” them.
+
+Choices A, B, and D do not show contrast.
 
 71.
 
@@ -1152,7 +1292,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The scientists were “pooling their efforts.” They “collaborated on” the project.
+
+Choices B, C, and D do not mean working together.
 
 72.
 
@@ -1168,7 +1310,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The next sentence says Neruda was “well-known.” He was “a popular” poet.
+
+Choices A, B, and C contradict this.
 
 73.
 
@@ -1184,7 +1328,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Beethoven wrote most of his major works while losing his hearing, so his output was not “inhibited by” (held back by) deafness.
+
+Choices A, C, and D do not fit.
 
 74.
 
@@ -1200,7 +1346,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. No-till farming is a method of planting. It is a “technique.”
+
+Choices A and B mean goals or plans. Choice C does not fit.
 
 75.
 
@@ -1216,7 +1364,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Even with 20,000 people, many felt “a personal connection and a sense of closeness.” The concert felt “intimate.”
+
+Choices B, C, and D do not fit.
 
 76.
 
@@ -1232,7 +1382,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The writer asks the reader to think about the chemistry of cooking. “Food for thought” means “something worth considering.”
+
+Choices A, B, and C take the phrase too literally or add ideas not in the text.
 
 77.
 
@@ -1248,7 +1400,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Heads are attracted to water, while tails (“hydrophobic”) are pushed away by it. “Repelled” is the opposite of attracted.
+
+Choices B, C, and D do not fit.
 
 78.
 
@@ -1264,7 +1418,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Their last meeting went badly, so Emily had doubts about going. “Reservations” means doubts.
+
+Choice D suggests excitement. Choices A and B do not fit.
 
 79.
 
@@ -1280,7 +1436,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A highly specialized career often pays well. “Lucrative” means profitable.
+
+Choices A and C relate to money but do not describe a career. Choice B means overpriced.
 
 80.
 
@@ -1296,7 +1454,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. These laws reduce the bad effects of the bystander effect. “Negative impacts” fits.
+
+Choices B and C mean physical crashes or conflicts. Choice D is positive.
 
 81.
 
@@ -1312,7 +1472,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The next sentence explains: “its worth comes from the love of knowledge.” Education has intrinsic “value.”
+
+Choice B relates to money, which the text contrasts. Choices C and D do not fit.
 
 82.
 
@@ -1328,7 +1490,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The noise is not dangerous or evil; “rather,” it is patriotic. “Nefarious” means wicked.
+
+Choices A and C are positive. Choice D means dishonest.
 
 83.
 
@@ -1344,7 +1508,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Aerobic organisms get most of their energy from cellular respiration. “Derive” means obtain from a source.
+
+Choices A, B, and D do not fit.
 
 84.
 
@@ -1360,7 +1526,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text lists critiques. “Another drawback” (weakness) continues the list.
+
+Choice B is neutral. Choices C and D do not fit.
 
 85.
 
@@ -1376,7 +1544,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The next sentence talks about earning a high salary. “Compensation” means pay.
+
+Choice A means spending. Choice C means businesses. Choice D means repayment of costs.
 
 86.
 
@@ -1392,7 +1562,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Stages at top restaurants strengthen a chef’s resume. “Bolster” means strengthen.
+
+Choices A, B, and D do not fit.
 
 87.
 
@@ -1408,7 +1580,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Students learn about crashes, but the long-term success of investing is rarely stressed to them. “Impressed upon” means made clear to.
+
+Choices A, B, and C do not fit.
 
 88.
 
@@ -1424,7 +1598,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Work was impossible and the boss was frustrated. He told them to “call it a day” (stop working).
+
+Choices A, B, and C contradict the situation.
 
 89.
 
@@ -1440,7 +1616,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Recruiters threatened families if workers did not obey and pay. “Comply with” means obey.
+
+Choices C and D are the opposite. Choice A does not fit with “with the fees.”
 
 90.
 
@@ -1456,7 +1634,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Cullen won many awards, so he became a “renowned” (famous and respected) poet.
+
+Choice A means famous for something bad. Choice B means about to happen. Choice C does not fit.
 
 91.
 
@@ -1472,7 +1652,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Ensure” means make sure something happens. Teachers make sure students are prepared.
+
+Choice A means promise someone. Choice B relates to insurance. Choice D means comfort someone.
 
 92.
 
@@ -1488,7 +1670,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text lists why bedbugs are hard to remove. Their eggs are “impervious” (not affected) by regular pest control.
+
+Choices A, B, and D mean easily affected, the opposite.
 
 93.
 
@@ -1504,7 +1688,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Jim was depressed about his break-up. He felt “dispirited” (low in spirit).
+
+Choices A, C, and D mean energized.
 
 94.
 
@@ -1520,7 +1706,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The next sentence says, “Not being able to separate one product from another.” “Isolate” means separate.
+
+Choices A, B, and C do not mean separate.
 
 95.
 
@@ -1536,7 +1724,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Friction from moving molecules produces heat. “Evolving heat” means “generating” heat.
+
+Choices A, B, and C use other meanings of “evolve” that do not fit.
 
 96.
 
@@ -1552,7 +1742,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Juan rejected the information as lies. “Dismissed” fits.
+
+Choice C means admitted. Choices A and B do not fit.
 
 97.
 
@@ -1568,7 +1760,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Students who are good at math and science should consider engineering. “Aptitude” means natural ability.
+
+Choices B, C, and D do not mean ability.
 
 98.
 
@@ -1584,7 +1778,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The female dummy is “a miniaturized model” of the male one, so it is “scaled down.”
+
+Choices A and B mean made bigger. Choice D refers to shortening words.
 
 99.
 
@@ -1600,7 +1796,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. His father’s love of composers started Glass’s love of music. “Spurred” means prompted. It is past tense, matching the sentence.
+
+Choices A and C do not fit. Choice D is the wrong tense.
 
 100.
 
@@ -1616,7 +1814,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Bashō spent time with the lord’s son. “In the company of” means with.
+
+Choices B, C, and D do not fit.
 
 101.
 
@@ -1632,7 +1832,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Scientists changed the reaction to get a better product. “Modified” means changed.
+
+Choices B and C mean removed. Choice D means suggested.
 
 102.
 
@@ -1648,7 +1850,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Platypuses took over the land of the country, later losing it to marsupials “everywhere but in the water.” “Landscape” fits.
+
+Choice A means a wide view. Choice B means point of view. Choice D means farming.
 
 103.
 
@@ -1664,7 +1868,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A practice that seems trivial turns out to be important on close look. “Substantive” means meaningful.
+
+Choice A is the same as trivial. Choices C and D do not fit.
 
 104.
 
@@ -1680,7 +1886,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Laundromats, hotels, and libraries became places that spread bedbugs. “Agents for transmission” means means of spreading.
+
+Choices B, C, and D do not fit.
 
 105.
 
@@ -1696,7 +1904,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pitch was wild and the catcher had to chase it. Thad was “off his mark” (inaccurate).
+
+Choices B, C, and D do not explain the wild pitch.
 
 106.
 
@@ -1712,7 +1922,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Avenues to a career” means ways or paths to it.
+
+Choices A, B, and C are only literal roads and are not used this way.
 
 107.
 
@@ -1728,7 +1940,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Graffiti makes an area look abandoned, which “lowers” its value.
+
+Choices A, B, and D do not fit with “value.”
 
 108.
 
@@ -1744,7 +1958,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Removing the backbone splits the fat into three chains. “Breaking” means “separating.”
+
+Choice A means disobeying. Choice B means removing. Choice D means sorting.
 
 109.
 
