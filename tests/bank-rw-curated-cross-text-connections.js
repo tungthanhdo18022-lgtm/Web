@@ -31,7 +31,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mayer says binge-watching relieves stress by releasing dopamine. Carr warns that any dopamine-producing activity done too often can lead to dependence, “no matter how harmless that activity might seem.” So she would say frequent binge-watching may not be entirely positive.
+
+Choice A is about show content, which Carr does not discuss. Choice B is about streaming companies. Choice C is not her point: she already applies the same idea to all such activities.
 
 2.
 
@@ -53,7 +55,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says adaptive behavior matters especially when species face challenges posed by other species. In Text 2, humans responded to the cockatoos’ new behavior by installing tamper-proof lids, an adaptation of their own. The author of Text 1 would likely point out that humans adapted too.
+
+Choice A is unrealistic and not suggested. Choice C is wrong because both animals adapted to get food. Choice D compares reliance on human food, which Text 1 does not discuss.
 
 3.
 
@@ -75,7 +79,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Taylor’s team found ancient sea material trapped in pyrite. Text 2 calls pyrite “one of the most promising avenues” for finding trapped ancient seawater. Both would agree pyrite is a good place to look.
+
+Choice B is too strong: Text 2 says such finds are rare. Choice C is not stated as the reason samples are rare. Choice D contradicts Text 1, which says minerals do trap liquids.
 
 4.
 
@@ -97,7 +103,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 links archaeopteryx to birds partly because of its large, bird-like brain. Text 2 says bats also have brains of similar size, so a large brain does not prove the animal was a bird. The author would criticize the claim for assuming only birds could have such brains.
+
+Choice A misstates Text 2, which challenges the claim. Choice B describes a theory not mentioned. Choice C is wrong because Text 2 does not agree with the claim.
 
 5.
 
@@ -119,7 +127,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Classical conditioning says behavior comes only from outside stimuli, with no innate mind. Freud believed people are born with instinctual impulses. He would disagree that humans are shaped only by external stimuli.
+
+Choice B suggests he would accept their view. Choice C focuses on a narrow point about the id that neither text discusses. Choice D contradicts Freud’s belief in an inborn mind.
 
 6.
 
@@ -139,7 +149,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says drought (less rain) strained Maya society. Text 2 agrees climate mattered and that droughts matched the unrest, but says the key factor was unpredictable rainfall, not just less rainfall.
+
+Choice A is wrong because Text 2 agrees droughts matched unrest. Choice B adds a claim about mistrust that Text 2 does not make. Choice D is too strong: Text 2 does not say stable weather would have prevented the decline.
 
 7.
 
@@ -159,7 +171,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 reports that nostalgia is linked to well-being without separating its types. Newman, Stone, and Schwarz found that some types of nostalgia help but others hurt. They would say Text 1’s studies give an incomplete picture.
+
+Choice A is wrong because their findings partly disagree. Choices C and D do not capture their main point about different types of nostalgia.
 
 8.
 
@@ -179,7 +193,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says failed reproductions show a crisis and psychology studies cannot be trusted. Text 2 says this does not mean the field is broken; the real problem is that researchers have incentives to publish new studies instead of repeating old ones.
+
+Choice A is wrong because Text 2 does not criticize which studies were chosen. Choice B is wrong because Text 2 does not agree that most studies are untrustworthy. Choice C is wrong because Text 2 says reproducibility is important.
 
 9.
 
@@ -199,7 +215,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 claims Monte Verde and Topper confirm pre-Clovis people. Text 2 notes that dating stone tools is problematic, but the footprints were carbon-dated to 21,000–22,000 years ago. The author would agree with the claim but say the footprints are stronger evidence.
+
+Choice B is wrong because Text 2 supports a pre-Clovis people. Choice C is wrong because Text 2 does not defend Clovis theory. Choice D is wrong because Text 2 questions stone-tool evidence.
 
 10.
 
@@ -219,7 +237,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The “mystery” is why cancer cells waste so much glucose. Patti found cancer cells have an upper limit on how much glucose they can process efficiently, just like normal cells. Past that limit, extra glucose is wasted, which explains the mystery.
+
+Choice A is not suggested. Choice C is not stated. Choice D contradicts Text 1, which says the processes differ.
 
 11.
 
@@ -239,7 +259,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says cooperation evolved in the same way, through natural selection, in all social animals, including humans. Wrangham says humans, “unlike other animals,” became cooperative through self-domestication. He would reject the idea that cooperation evolved the same way in all species.
+
+Choice B misreads him: physical changes are his evidence, not a separate cause. Choice C is wrong because he agrees cooperation helped humans thrive. Choice D is the opposite of his view.
 
 12.
 
@@ -259,7 +281,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The scientists in Text 1 blamed US-1 because it is a very common cause of crop damage. Text 2’s researchers agree US-1 is common, but DNA analysis showed HERB-1 caused the famine. They would call the belief reasonable but wrong.
+
+Choice A is wrong because the scientists believed US-1, not HERB-1, was the cause. Choice B adds false details. Choice D is wrong because the reason for their belief is clear.
 
 13.
 
@@ -279,7 +303,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The critics in Text 2 call Spielberg’s close-ups manipulative because they push the audience to feel strong emotions that have not been “earned.” They would likely see Chaplin’s impassioned speech the same way, as an unwarranted attempt to stir a strong reaction.
+
+Choice A is the opposite of the critics’ view. Choice B is about politics, not emotional manipulation. Choice C is about silent films, which the critics never discuss.
 
 14.
 
@@ -299,7 +325,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 describes love as judging looks, clothing, voice, and words, with chemicals mentioned only at the end. Text 2 describes each step in terms of brain chemicals like dopamine and norepinephrine. So Text 2 focuses on the actual chemistry.
+
+Choice A is not a difference because Text 1 also mentions chemicals. Choice C is wrong because Text 2 has three steps. Choice D better fits Text 1.
 
 15.
 
@@ -319,7 +347,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 focuses on one painting by Seurat. Text 2 uses Monet’s painting to introduce the impressionist movement and describes the movement’s general style and habits. So Text 2 is more concerned with placing a painting in a larger artistic context.
+
+Choice A fits Text 1 more, which explains pointillism. Choice C is about the painting’s setting. Choice D is about the artist’s life, which neither text discusses much.
 
 16.
 
@@ -339,7 +369,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 argues online education is poised to overtake traditional education, partly because credentials make achievements easy to see. Text 2 describes free, easy-to-access online learning. The author of Text 1 would say this shows barriers to online education are falling, which will likely make online credentials more popular.
+
+Choice A is the opposite of Text 1’s optimism. Choice B is about in-person programs, which Text 2 does not discuss. Choice C is about business profits, which neither text discusses.
 
 17.
 
@@ -361,7 +393,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both texts discuss diseases that involve animals. Text 1 emphasizes their effect on people, such as HIV/AIDS infections and costs. Text 2 describes duck plague and the actions taken to eradicate and fight it.
+
+Choice A is wrong because HIV/AIDS is part of Text 1’s point about wildlife-rooted diseases. Choice C is wrong because Text 1 is not political. Choice D is wrong because both texts share the topic of animal-related diseases.
 
 18.
 
@@ -383,7 +417,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 shows how river water is overused or spoiled by competing uses. Text 2 shows groundwater overuse and overfishing caused by poor rules and unclear ownership. Both point out where the current management of renewable resources is failing.
+
+Choice A is wrong because Text 2 also discusses fish. Choice C is wrong because Text 2 supports private ownership. Choice D is wrong because Text 1 does not discuss free markets.
 
 19.
 
@@ -405,7 +441,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 shows man roaming the world, at home everywhere. Text 2 says “it is not thus with Woman,” who stays tied to the places of her childhood and family. The central contrast is a difference between the genders, matching Men Are from Mars, Women Are from Venus.
+
+Choice A is about myths about women only. Choice C is about missing spouses. Choice D is about one woman’s home.
 
 20.
 
@@ -427,7 +465,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Weeks argues that national borders chop Huntington’s “civilizations” into pieces. The quotation marks suggest doubt that these groups really are civilizations.
+
+Choice B is wrong because Weeks gives no definition of his own. Choice C is too strong. Choice D is too harsh; he is questioning one idea, not scorning scholars in general.
 
 21.
 
@@ -449,7 +489,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The statement says zoonoses (diseases from animals) cause disease in humans. The E. coli outbreak in children was traced to elk droppings, an animal disease that infected people.
+
+Choices A and D describe diseases spreading between animals, not to humans. Choice B is not mentioned in Text 2.
 
 22.
 
@@ -471,7 +513,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 says the Native American’s innate power and self-poise come from life outdoors and solitude and are quickly lost in a crowd. Text 1 describes poverty, dependency, and destroyed land. It can be inferred that such conditions would cause that innate power to be lost.
+
+Choice A is wrong because the texts are by different authors, so one cannot continue the other’s narrative. Choice C is wrong because both texts discuss Native Americans, not two different groups. Choice D goes too far.
 
 23.
 
@@ -493,7 +537,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In Text 1, Wayne mocks the traditionals and their “useless religion” and wants progress and business. Text 2 describes traditional beliefs: a religion that forbids gathering wealth and encourages sharing. These are likely the beliefs Wayne ridicules.
+
+Choice B adds a negative judgment Text 2 does not make. Choice C is wrong because Text 2 is not about the Navajo. Choice D confuses the texts: Diogenes is mentioned in Text 2.
 
 24.
 
@@ -515,7 +561,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says prose poems lack the musical quality that makes poetry. Text 2 says lyrics need music, while poetry does not. So the difference lies in how much musical quality each has: a prose poem has too little, and a lyric depends on music.
+
+Choice A uses the texts’ words but mixes up their meanings. Choices C and D are not supported by either text.
 
 25.
 
@@ -537,7 +585,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 2 says a poem should make the listener want to hear it again and again, as a song does. Johnson complains he has read so many prose poems that he is not sure of his criteria anymore. He would likely agree that prose poems lose their mission when they abandon the lyric, musical qualities of traditional poetry.
+
+Choices A and B suggest moving away from music, the opposite of Text 2. Choice C is too extreme: no one says poets should shun all prose.
 
 26.
 
@@ -559,7 +609,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 describes an “unprecedented global response” to bird flu across Asia and Europe. Text 2 describes public health agencies closing local swimming areas. The scope is global in Text 1 and local in Text 2.
+
+Choice A names places, not the scope of the response, and Text 2 names no country. Choice B names actions neither text describes. Choice C names diseases, not responses.
 
 27.
 
@@ -581,7 +633,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Wilson’s hypothesis is about a hotspot in the mantle beneath Hawaii. Text 2’s 3-D image shows the mantle beneath Hawaii, including hot material from a rising plume. Because both deal with the mantle below the islands, the image can test the hypothesis.
+
+Choice A is wrong because they are clearly related. Choice B misreads the data: low velocities indicate hot material, which supports Wilson. Choice D invents a contradiction.
 
 28.
 
@@ -603,7 +657,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 describes diseases passing between animals and humans, with humans playing a key role, as in measles spreading to great apes. Text 2 discusses disease transfer among wildlife only and never mentions humans.
+
+Choice A is wrong because Text 2 discusses pathogens. Choice B appears only in Text 2. Choice D is wrong because Text 2 is about wildlife, which are vertebrate animals.
 
 29.
 
@@ -625,7 +681,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 stresses that habitats are easily destroyed and that one use of a resource can spoil it for others. The author would likely see some merit in ownership but warn that one owner’s actions could damage habitats and affect neighboring owners.
+
+Choices B and D add conditions (fishing only, no oil drilling) that Text 1 never mentions. Choice C ignores Text 1’s concern about damage.
 
 30.
 
@@ -647,7 +705,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 introduces Wilson’s hotspot theory and explains his reasoning. Text 2 describes the PLUME experiment, which produced the best picture yet of a deep mantle plume, supporting the theory.
+
+Choice A is wrong because Text 2 describes one experiment, not two. Choice B is wrong because Text 1 describes one theory. Choice C is wrong because Text 1 explains a theory, not settled geological processes.
 
 31.
 
@@ -669,7 +729,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In Text 1, the man’s heavy footsteps break the “drowsy silence” on the yacht. In Text 2, the sleepy scene is broken by Clark’s noisy car and a “startling whistle.” In both, the male character interrupts a calm mood.
+
+Choice A is partly true but not their main effect. Choice B is not shown in Text 2. Choice D is wrong because neither arrival creates a serious atmosphere.
 
 32.
 
@@ -691,7 +753,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lady Bracknell thinks an invalid should simply decide “whether he was going to live or to die,” as if her party mattered more. Mrs. Stuart “chose to think herself a queen of society,” and her manners “often produced comic effects.” Both women hold inflated views of themselves, and the result is funny.
+
+Choices A and B are wrong because neither woman is gracious or caring. Choice C is the opposite: they are self-important, not self-deprecating.
 
 33.
 
@@ -713,7 +777,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Huntington uses “fault lines” for the cultural divides between civilizations. Weeks says Huntington’s idea “has its fault lines,” playing on the word: the real dividing lines are national borders, and Huntington’s theory itself is flawed (faulty).
+
+Choice B is not supported: we do not know who used the term first. Choice C describes Huntington’s use, not Weeks’s. Choice D is wrong because Weeks addresses the issue directly.
 
 34.
 
@@ -735,7 +801,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Huntington says religion is the most important difference among civilizations, “far more fundamental” than political ideologies. Weeks says the cultural and religious glue is “thin and cracked” and political regimes provide the main bonds. Only the author of Text 1 would agree with the statement.
+
+Choices A, C, and D misidentify which authors would agree.
 
 35.
 
@@ -757,7 +825,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 opens with the sun casting golden disks on the sea. Text 2 opens with sunlight dripping over the house “like golden paint.” Both settings focus on the sun.
+
+Choice A is wrong because the places are not otherworldly. Choice C ignores the shared focus on sunlight. Choice D is wrong because only Text 1 clearly personifies the sun, which is “shying” disks.
 
 36.
 
@@ -779,7 +849,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Weeks uses the Gulf War, in which Arab states fought each other, to show nation-states acting against their civilization. Huntington already notes this example himself and still argues that civilization identity will grow in importance. He would likely say such exceptions will occur, but loyalty to civilizations is the larger trend.
+
+Choices B and C give explanations that Text 1 does not suggest. Choice D would undercut Huntington’s own argument.
 
 37.
 
@@ -801,7 +873,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In Text 1, the girl reclines on a settee with her slippers swinging “nonchalantly.” In Text 2, Sally Carrol rests her chin on the sill and gazes “sleepily.” Both are relaxed.
+
+Choice A fits only Text 1, which describes the girl’s looks. Choice C fits only Text 1, where the girl reads a book. Choice D (lazy) is too negative for what the texts show.
 
 38.
 
@@ -823,7 +897,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says policy, including pricing, should reflect how scarce and vulnerable resources are. Text 2 says government should not set prices and should assign property rights instead. They disagree about what role government policy should play.
+
+Choices A and B name topics that are not their main disagreement. Choice C labels the authors in a way the texts do not support.
 
 39.
 
@@ -845,7 +921,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 criticizes poets who drop meter, rhyme, and other poetic devices, saying it lowers the art to fit weak talent. Text 2 says it is “suicidal” for poets to reject rhythm and repetition. Both say rejecting the lyric elements of poetry is a mistake that reflects poorly on the poet.
+
+Choice B is wrong because only Text 1 mentions jargon. Choice C mixes ideas from the two texts incorrectly. Choice D misstates both texts.
 
 40.
 
@@ -867,7 +945,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. O’Sullivan proudly says America “is destined for better deeds,” showing enthusiasm for its future. Washington warns that enemies will try to weaken national unity, urging watchfulness. So Text 1 shows enthusiasm and Text 2 shows vigilance.
+
+Choice A is wrong because Washington is not ashamed. Choice B is wrong because O’Sullivan does not seek revenge. Choice D is too extreme: Washington is cautious, not paranoid.
 
 41.
 
@@ -891,7 +971,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined sentence says differences among civilizations have caused the longest and most violent conflicts. The key implication is that future conflicts will come from civilizational differences, not political ideologies. Weeks argues the opposite: political decisions by nation-states drive events.
+
+Choice B is too absolute. Choices C and D make extreme claims Huntington does not make.
 
 42.
 
@@ -911,7 +993,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 claims climate change pushes bats near people, spreading the Hendra virus to humans. Text 2 describes human deaths from the virus and warns that more exposure will likely cause more deaths. The author of Text 2 would likely agree that increased exposure is dangerous to humans.
+
+Choices A and C reject a theory that Text 2 does not challenge. Choice B asks for evidence that Text 2 never discusses.
 
 43.
 
@@ -931,7 +1015,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says air travel for pleasure harms the environment through greenhouse gases and noise. Text 2 lists the economic benefits of tourism. The author of Text 1 would likely say tourism’s environmental costs may outweigh those benefits.
+
+Choices B and D are economic arguments Text 1 never makes. Choice C questions data, which Text 1 does not do.
 
 44.
 
@@ -951,7 +1037,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says the stone source was about 30 miles away; Text 2 says the river that shaped them is about 50 miles away and the rocks were moved by raft. Both agree the rocks were moved a long distance.
+
+Choice A is wrong because Text 2 says the river shaped them. Choice B is wrong because Text 2 says rafts made it easy. Choice C is wrong because Text 2 says the society was not advanced enough.
 
 45.
 
@@ -971,7 +1059,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 suggests feminists also opposed slavery because both causes were about freedom and equality. Mott worked her whole life for both women’s rights and freedom for enslaved people, so she and her peers would likely agree.
+
+Choices B, C, and D doubt or limit the theory, but Text 2 gives examples that support it.
 
 46.
 
@@ -991,7 +1081,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sweeney says scientists must keep measuring the Southern Ocean “despite the challenging environment.” Sutton calls the saildrone mission “high-risk, high reward.” Sweeney would likely say the need for data justified the risk.
+
+Choice B is wrong because the mission succeeded. Choices C and D are not supported: Sweeney wants more measurements, not fewer.
 
 47.
 
@@ -1023,7 +1115,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says people avoided young Franklin because of his arrogant, aggressive speech. The virtue of Silence (“Speak not but what may benefit others”) directly fixes that problem, likely helping him build good relations as an ambassador.
+
+Choices B, C, and D name virtues that do not address the speech problem described in Text 1.
 
 48.
 
@@ -1043,7 +1137,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says icebergs are “great hazards” for ships, like the one that sank the Titanic. Text 2 says large icebergs can disrupt wave patterns and affect wildlife. Both agree large icebergs can cause serious problems.
+
+Choice A appears only in Text 1. Choice B appears only in Text 2. Choice C reflects Text 1’s point about hidden ice, but Text 2 does not discuss monitoring.
 
 49.
 
@@ -1063,7 +1159,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 ends by welcoming the near-eradication of the Guinea worm. Text 2 says parasites play essential roles in ecosystems and should be preserved. Its author would likely worry that eliminating a parasite could have unexpected effects.
+
+Choices A and D express approval, which conflicts with Text 2’s call to preserve parasites. Choice B is wrong because Text 2 does not deny that parasites cause harm.
 
 50.
 
@@ -1083,7 +1181,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says protozoan parasites commonly cause gastrointestinal infections. Text 2 says a protozoan parasite is the most common parasitic cause of diseases like diarrhea. Both agree.
+
+Choices A and B are not stated in either text. Choice C appears only in Text 1.
 
 51.
 
@@ -1103,7 +1203,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says the pie was named for “shooing” flies away from its molasses. Text 2 says the pie was mainly eaten in winter, when there are few flies, and that the name came from a circus mule. So the author of Text 2 would say the fly theory is flawed.
+
+Choice A is not argued in Text 2. Choice C compares dates that Text 2 never gives. Choice D is not discussed.
 
 52.
 
@@ -1123,7 +1225,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 describes towering cumulus as forming from “low, large clouds.” Text 2 describes stratus as a “very low-lying gray layer.” Both are clouds found low in the sky.
+
+Choice A fits only cumulus clouds. Choice B fits only stratus. Choice D is wrong because stratus clouds bring little or no rain.
 
 53.
 
@@ -1143,7 +1247,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says the deaths were blamed on a curse. Text 2 says such deaths may be related to the tombs but have scientific causes, like bacteria or radiation. So the author would say tomb-related causes, not a curse, likely contributed.
+
+Choice A is wrong because Text 2 rejects spiritual causes. Choice B is wrong because Text 2 links the deaths to the tombs. Choice D focuses on written curses, which misses Text 2’s main point.
 
 54.
 
@@ -1163,7 +1269,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 presents continental drift as one of the earliest ideas about how continents move, later replaced by plate tectonics. Text 2 agrees, explaining that Wegener had the right general idea but the wrong mechanism, which plate tectonics later supplied. The author of Text 2 would likely appreciate Wegener as an early pioneer whose work led to today’s science.
+
+Choice A is wrong because Text 2 says part of Wegener’s theory was wrong. Choice B is wrong because Text 2 does not disagree with Text 1. Choice C is wrong because Text 2 states its view confidently.
 
 55.
 
@@ -1183,7 +1291,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says ball lightning is so unpredictable that a controlled experiment with all the relevant variables is impossible. So its author would likely doubt the claim that Tesla truly reproduced it. Even Text 2 admits it is unclear whether Tesla’s balls formed the same way.
+
+Choice B is wrong because Tesla did repeat his results. Choice C is wrong because nothing in Text 2 proves Text 1 wrong. Choice D contradicts Text 1’s view.
 
 56.
 
@@ -1205,7 +1315,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 says cost is the biggest obstacle to human spaceflight. Text 1 admits robots are cheaper but says human spaceflight is “truly awe-inspiring” and captures our imagination. Its author would argue these non-material benefits outweigh the cost.
+
+Choice A is not Text 1’s point. Choice C sides with Text 2. Choice D raises an idea neither text discusses.
 
 57.
 
@@ -1227,7 +1339,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 admits humans and animals behave differently but says animal studies still justify further research and identify risks. Its author would respond to the criticism by saying animal research is still valuable despite its limits.
+
+Choice B repeats Text 2’s point. Choice C is too extreme. Choice D reverses the relationship in Text 1.
 
 58.
 
@@ -1249,7 +1363,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 2 says garden cities lack “urbanity.” Text 1 says this criticism shows the critics’ narrow-mindedness, that garden cities are truly cities, and that “urbanity” is used without clear meaning. So the author would say the characterization is inaccurate and poorly defined.
+
+Choice A mentions research that Text 1 does not cite. Choice B agrees with Text 2. Choice C mentions authorities that Text 1 does not cite.
 
 59.
 
@@ -1271,7 +1387,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says supporters believe the death penalty strongly deters crime. Text 2 says it has “no impact on crime rates” and that life imprisonment also removes offenders. The author would argue the death penalty deters crime no better than life imprisonment.
+
+Choice A is the opposite of Text 2’s view. Choice B adds a comparison not in Text 2. Choice D ranks issues in a way Text 2 never does.
 
 60.
 
@@ -1293,7 +1411,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 describes duality: two ways of knowing, such as thinking and feeling. Text 2 explains how the brain’s two hemispheres became specialized. The author of Text 2 would likely explain duality as coming from this asymmetry of the brain.
+
+Choice A is wrong because Text 2 uses biology, not philosophy. Choice C is wrong because Text 2 says swimming and walking are symmetric activities. Choice D is wrong because hunting explains duality; it is not an example of it.
 
 61.
 
@@ -1315,7 +1435,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 praises the stock market as letting anyone invest and have a say. Text 2 says that promise is “more theoretical than actual”: dishonest people take advantage of investors, and wealthy professionals benefit. The author would call Text 1’s view flawed.
+
+Choice A misuses the Great Depression example. Choices B and D agree with Text 1.
 
 62.
 
@@ -1337,7 +1459,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 2 says experiences and resources shape who we become. Text 1 agrees environment matters but says genetics are the foundation and both work together. Its author would say inborn traits matter as much as outside factors.
+
+Choice A is too extreme: Text 1 says both matter. Choice B denies environment’s role, which Text 1 accepts. Choice D contradicts Text 1, which calls the interplay complex.
 
 63.
 
@@ -1359,7 +1483,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 2 says medication is essential and must not be disregarded. Text 1 warns medication is overused, can cause side effects, and fails to address core issues, so it favors therapy and lifestyle changes. Its author would stress alternatives because of medication’s drawbacks.
+
+Choice A contrasts two non-drug treatments, which Text 1 does not do. Choices B and D side with Text 2.
 
 64.
 
@@ -1381,7 +1507,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says early experiences with nature make people more pro-environment. Text 2 says human actions are “primarily influenced by cultural, societal, and economic factors,” not by nature. Its author would say early nature exposure is not the main influence on attitudes.
+
+Choice B is wrong because Text 2 admits nature can instill appreciation. Choice C does not reflect Text 2’s argument. Choice D does not respond to the claim.
 
 65.
 
@@ -1403,7 +1531,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says fluoridation is effective and safe. The participant in Text 2 does not challenge the science; she argues she should have the right to choose what she ingests. She raises an ethical issue about the practice.
+
+Choice B is wrong because she adds a new argument. Choice C is wrong because she opposes fluoridation. Choice D is wrong because she does not question the evidence.
 
 66.
 
@@ -1423,7 +1553,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 focuses on the cotton gin’s role in spreading slavery. Text 2 begins “Despite offering many benefits,” accepting that the gin had important effects, and then adds another: mass production lowered cloth prices and increased demand for other fabrics like wool and silk, a positive effect on the textile industry. The author would accept Text 1’s point and add this broader effect.
+
+Choice B is wrong because Text 2 does not challenge the link to slavery. Choice C is wrong because Text 2 describes the cotton industry growing. Choice D contradicts Text 2.
 
 67.
 
@@ -1443,7 +1575,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 discusses only removing rats. Text 2 adds that control efforts should also remove cats and other predators and restore vegetation.
+
+Choice A describes the experiments already discussed in Text 1. Choices C and D are not mentioned in either text.
 
 68.
 
@@ -1463,7 +1597,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says cold molecular clouds like the one in Vela may be where stars and planets form. Text 2 found unusually large amounts of molecular hydrogen in the Vela cloud, suggesting it may be more suited to forming stars and planets than any other such cloud. This sets the Vela cloud apart.
+
+Choices A, B, and C are about external pressure, radiation, and gravity, which Text 2 does not address.
 
 69.
 
@@ -1483,7 +1619,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says nutritionists recommend whole grains for everyone’s heart health. Patterson found the benefits may depend on a person’s gut bacteria. She would say the general advice is too simple and may not work for everyone.
+
+Choice B ignores her finding. Choice C is not her point. Choice D is too extreme: she says whole grains are “generally beneficial.”
 
 70.
 
@@ -1503,7 +1641,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Williams’s team says Johnson’s conclusions are “overly simplistic” because other factors, like acidification and human activity, also matter. They would call her conclusion limited.
+
+Choice A is wrong because they disagree that temperature is the only cause. Choice C is wrong because rising temperatures are not a new discovery. Choice D overstates the disagreement: both agree temperature matters.
 
 71.
 
@@ -1523,7 +1663,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Natarajan believes midsize black holes grow by absorbing gas and dust in star clusters. Bartos points to a key number: both black holes had spins near 0.7, the value expected after earlier mergers. He would say her belief overlooks this important statistic.
+
+Choice A is wrong because Natarajan does not discuss spin. Choice B is wrong because neither text questions the date. Choice C is wrong because Bartos himself relies on LIGO/Virgo data.
 
 72.
 
@@ -1543,7 +1685,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Thompson and Choi “acknowledge the improvements” in renewable technology but say storage needs, intermittency, and infrastructure will make the transition “likely slower than anticipated.” They accept the benefits but doubt the timeline.
+
+Choice B is too extreme. Choices C and D are the opposite of their view.
 
 73.
 
@@ -1563,7 +1707,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says the discovery turned the field “on its head.” Text 2 calls the research “intriguing but not definitive” and says it should be treated as preliminary. Its author would say the finding is significant but needs more study.
+
+Choice A is wrong because Text 2 says it is not definitive. Choice C is wrong because Text 2 finds it intriguing. Choice D is not stated.
 
 74.
 
@@ -1583,7 +1729,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 explains that climate change is melting sea ice, forcing bears to travel farther and meet more people. Text 2 proposes fences and rules to reduce conflicts. The author of Text 1 would likely agree these could help but note they do not address the root cause, climate change.
+
+Choice A is not suggested in Text 1. Choice B ranks the two species, which Text 1 does not do. Choice C is a solution Text 1 never mentions.
 
 75.
 
@@ -1603,7 +1751,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Oatley, Djikic, and Mar see fiction’s boost to mind-reading as a positive moral effect. Kidd agrees fiction improves this ability but notes it does not always lead to ethical behavior, since manipulating someone also requires understanding their emotions. So understanding others can have negative effects as well as positive ones.
+
+Choices A and B agree with Text 1 rather than adding Kidd’s caution. Choice D mentions non-fiction, which neither text discusses.
 
 76.
 
@@ -1625,7 +1775,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 focuses on the mystery around the Phantom. The critics in Text 2 focus on the novel’s themes of unrequited love and obsession. They would likely accept that the mystery exists but stress the obsession theme instead.
+
+Choice A repeats Text 1’s focus, not the critics’. Choices C and D attack the mystery, which the critics never do.
 
 77.
 
@@ -1647,7 +1799,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 praises Napoleon’s military genius. The historians in Text 2 say his ambition “often overshadowed his military acumen,” leading to his downfall. They admit his skill (“military acumen”) but stress that ambition hurt him in the long run.
+
+Choice A is illogical: it has the historians accusing themselves of bias. Choices B and C deny his genius, which Text 2 does not do.
 
 78.
 
@@ -1669,7 +1823,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Miller says the Duke is unreliable and exaggerates. Thompson says Browning’s portrayal “could be more accurate than previously thought,” because it matches historical accounts. He would argue the Duke’s portrayal may be more accurate than Miller suggests.
+
+Choice B is the opposite of his view. Choices C and D make claims about Miller’s method that Text 2 does not make.
 
 79.
 
@@ -1691,7 +1847,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 praises thought-controlled bionic limbs. Text 2’s researchers found these limbs can sometimes cause phantom limb pain. They would accept the advances but point out this problem.
+
+Choices B, C, and D bring up aesthetics, research funding, and other devices, none of which Text 2 discusses.
 
 80.
 
@@ -1713,7 +1871,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Harrison says racers should explore new techniques and that those who stick to old methods may fall behind. Jamison’s unconventional style is exactly what he recommends, so he would appreciate it.
+
+Choices A, C, and D express doubts about innovation, the opposite of Harrison’s view.
 
 81.
 
@@ -1735,7 +1895,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says the OAS succeeds at promoting peace and cooperation. The critics in Text 2 say its influence has weakened because of internal divisions and interventionist policies. They would argue its mission has been compromised.
+
+Choice A agrees with Text 1. Choices C and D propose changes the critics never mention.
 
 82.
 
@@ -1757,7 +1919,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 describes Armstrong’s hands-on teaching. Text 2 says his innovative teaching “helped shape generations of aerospace engineers.” The author of Text 2 would agree his approach was a valuable contribution.
+
+Choices A, B, and C question or downplay his teaching, which Text 2 praises.
 
 83.
 
@@ -1779,7 +1943,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Green says valuing ecosystem services “is essential” but “may not be enough,” and stresses the costs of moving to sustainable practices. He would accept Stewart’s idea and add this concern.
+
+Choice A contradicts his view that valuing services is essential. Choice C is too strong. Choice D misstates his position: he adds technology as another need, not a replacement.
 
 84.
 
@@ -1803,7 +1969,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 describes an exciting future of space mining. Text 2 says the legal framework is “fragmentary” and that without broad agreement, “claims will be disputed, investments risky, and the gains made insecure.” So that future will be hard to reach without regulations.
+
+Choice A is about sustainability, which Text 2 only hints at. Choice C is about technology. Choice D is about harm to Earth’s economy. Text 2 discusses none of these as its main concern.
 
 85.
 
@@ -1827,7 +1995,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Beecher says heaven gave men the superior position and women the subordinate one, with different ways of exercising influence. Grimké argues that sex does not give men higher rights than women, since all share the same moral nature. Beecher would disagree, because she sees men’s and women’s roles as fundamentally different.
+
+Choices A and B suggest agreement. Choice C is wrong because Beecher does not say women’s role is harder.
 
 86.
 
@@ -1849,7 +2019,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lacadena says the symbols stood for syllables. Text 2 says scholars now agree many symbols could stand for either words or syllables, depending on context. The author would say Lacadena’s theory misses this flexibility.
+
+Choice A misstates the theory, which says syllables, not words. Choices B and C describe criticisms not in Text 2.
 
 87.
 
@@ -1871,7 +2043,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says Austen “wrote about what she understood,” her small rural class society. Text 2 agrees she depicted “the class society that she lived in.” Both accept that she wrote about a world she knew.
+
+Choice A conflicts with Text 1, which says her vision was limited by her society. Choice B conflicts with Text 2, which says many upper-class characters are contemptible. Choice C is not discussed.
 
 88.
 
@@ -1892,7 +2066,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 calls figuring out Earth’s carrying capacity for humans “an art so dark” that sensible people avoid it. Text 2 says estimates range widely because the answer depends on how humans choose to live. Both say it is hard to determine.
+
+Choices A, C, and D make claims neither text supports.
 
 89.
 
@@ -1912,7 +2088,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 praises Rousseau’s emphasis on feeling as giving rise to the Romantic movement. Text 2 says his “worship of emotion over reason” gave parents permission to neglect discipline and teaching. So Text 2 sees it as harmful.
+
+Choice A is not suggested. Choice B fits Text 1’s view, not Text 2’s. Choice D is not mentioned.
 
 90.
 
@@ -1934,7 +2112,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 urges openness and Text 2 urges concealment, but neither explains how to carry out its advice.
+
+Choices B and D are discussed: Text 1 says “the bloom of life is gone,” and Text 2 warns of “invaders.” Choice C is also discussed: Text 1 says put off concealment “forever,” and Text 2 says “today.”
 
 91.
 
@@ -1960,7 +2140,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 uses photosynthesis as a key example of how life gets energy. Text 2 describes organisms that live on chemosynthesis, using energy from chemical bonds instead of sunlight. Its author would want Text 1 to mention such unusual energy sources.
+
+Choices B, C, and D are topics Text 2 does not discuss.
 
 92.
 
@@ -1984,7 +2166,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Twain says the American humorous story “may be spun out to great length.” Chesterton says American humor piles “towers on towers,” heaping a joke “up to the stars.” Both describe a long, building style.
+
+Choice A describes French wit according to Twain. Choices B and D are not supported.
 
 93.
 
@@ -2006,7 +2190,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined hypothesis is that coyotes prey on lynx. Text 2 says evidence for such killing is “essentially limited to anecdotal observations,” such as one juvenile lynx in the Yukon. The authors suggest the hypothesis rests on too little evidence.
+
+Choice A is wrong because the anecdote actually fits the hypothesis. Choices B and C are not stated.
 
 94.
 
@@ -2028,7 +2214,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says chemicals must be “widely used” to keep up with food demand. Text 2 agrees farming must become more productive but says the goal should be “efficient use of chemicals, not wide use,” and that resource-conserving methods can be just as productive. So chemicals can be used more sparingly and still raise yields.
+
+Choices A, B, and C raise points Text 2 does not make.
 
 95.
 
@@ -2050,7 +2238,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says the moon formed from debris over thousands of years. Text 2 says it formed right after impact, in just a few hours. So Text 1 says it formed more slowly.
+
+Choices B, C, and D discuss Theia’s existence, the surface, and timing that neither text addresses.
 
 96.
 
@@ -2072,7 +2262,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says Ludington is widely celebrated with stamps, statues, and TV shows. Text 2 says she “is revered by Americans today.” Both agree many people admire her story.
+
+Choice A is too strong: Text 2 doubts the ride, not her existence. Choice B is not claimed. Choice C contradicts Text 2.
 
 97.
 
@@ -2094,7 +2286,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says ancient DNA work “is not without challenges,” especially contamination. Text 2 compares it to Whac-A-Mole, with contamination, corruption, and shredding. Both agree it is difficult.
+
+Choice A is too extreme. Choice B mentions RNA, which neither discusses. Choice D is not suggested: Text 2 says breakthroughs have opened new areas of study.
 
 98.
 
@@ -2116,7 +2310,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 concludes that research should develop a better rapid-acting drug. The author of Text 1 prefers non-intrusive talk therapy, “much healthier than covering the problem with medications.” She would likely have reservations about relying on a new drug.
+
+Choice A is wrong because she believes talk therapy works. Choice C misstates Text 2, which wants improvement. Choice D is too extreme.
 
 99.
 
@@ -2138,7 +2334,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 says if people understood themselves and their emotions, they would act to prevent war. Text 1 says “we must have the telescope of philosophy to make us perceive distant ills,” meaning thoughtful understanding helps people see larger problems. This supports Text 2.
+
+Choices B, C, and D describe human selfishness, which suggests people will not act, against Text 2’s hope.
 
 100.
 
@@ -2158,7 +2356,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Twain praises the American humorous story as the only difficult kind, “spun out to great length” and told with skill. He would likely reject Chesterton’s claim that American humor lacks key qualities.
+
+Choice B is wrong because Twain is not apologetic. Choice C is about Bret Harte, whom Twain does not mention. Choice D contradicts Twain’s confident definitions.
 
 101.
 
@@ -2178,7 +2378,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says a meteor struck and caused a mass extinction. Text 2’s scientists “agree a strike occurred” but deny it caused a sudden mass extinction. Both accept the impact, though they disagree about its effect.
+
+Choice B mixes the views incorrectly. Choice C fits only Text 2. Choice D is not stated.
 
 102.
 
@@ -2198,7 +2400,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 credits hunting rules with helping polar bears recover. Text 2 points to another threat, melting sea ice, and notes some populations are declining. The author would see Text 1 as limited, because it addresses only one threat.
+
+Choice B agrees with Text 1. Choice C is not stated. Choice D misstates Text 1, which presents the effort as a success.
 
 103.
 
@@ -2217,7 +2421,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Dana says Whitman’s coarse language comes from innocence, like Adam and Eve. Griswold says writers like Whitman “presume superiority to justify expressing immoral thoughts.” He would say Whitman acted from arrogance, not naivety.
+
+Choice B is not Griswold’s point: he says Whitman chose to ignore manners, not that he failed to understand them. Choices C and D agree with Dana, which Griswold would not do.
 
 104.
 
@@ -2237,7 +2443,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Povinelli’s cooperation task with humans found no sign of theory of mind. Hare had chimpanzees compete for food against rivals, a task closer to their natural life, and found clear signs of it. He would likely say theory of mind is best tested in natural, competitive tasks.
+
+Choice B is the opposite of Hare’s findings. Choice C reverses the views: Povinelli is the skeptic. Choice D focuses on juice, a detail Hare does not discuss.
 
 105.
 
@@ -2257,7 +2465,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The great man theory credits charismatic leaders with driving change. Han argues that collective action and grassroots movements are what drive real change. She would call the theory an oversimplification for ignoring these efforts.
+
+Choice A argues leaders are even more important, the opposite of Han. Choice C overstates her view: she does not say many individuals matter more than one leader in every case. Choice D brings in an idea about consent that Text 2 does not mention.
 
 106.
 
@@ -2277,7 +2487,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 shows parents and students are very satisfied, largely because of cost savings and convenience. Hill says that despite these short-term savings, students score lower and suffer educationally. He would call the satisfaction shortsighted (myopic).
+
+Choice A is too extreme. Choice C is wrong because Hill admits lower costs are a reason. Choice D is too approving of the schedule.
 
 107.
 
@@ -2297,7 +2509,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 explains what hard and soft landings mean using the plane metaphor. Text 2 calls the soft landing “a pipe dream” that has never happened. So Text 1 defines the terms and Text 2 suggests a soft landing is unlikely.
+
+Choice A is wrong because Text 1 does not predict either outcome. Choice C is wrong because Text 1 gives no historical examples. Choice D is wrong because Text 2 doubts an outcome rather than arguing for one.
 
 108.
 
@@ -2317,7 +2531,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 retells Hanno’s voyage from the surviving record. Text 2 says that record is a single carving, translated much later, with contradictions, and that Hanno will remain an enigma “until more records emerge.” Its author would call the account questionable without more evidence.
+
+Choice A is wrong because Text 2 doubts the record. Choice C is wrong because Text 2 does not question whether the record is about Hanno. Choice D treats the account as fact.
 
 109.
 
@@ -2337,7 +2553,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 calls Archaeopteryx “the first major step” from dinosaurs to birds. Brusatte found that bird-like features evolved over millions of years before Archaeopteryx, which was the culmination of that process. He would say Text 1 wrongly treats it as the beginning.
+
+Choice A is not his main point. Choice C criticizes evidence that Text 2 does not discuss. Choice D overstates his disagreement.
 
 110.
 
@@ -2357,7 +2575,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The conventional view sees wasps as harmful pests. Howard and Dyer say wasps are important pollinators and pest controllers. They would say the common view overlooks these contributions.
+
+Choice A is wrong because they admit wasps have “painful stings.” Choices C and D go beyond what Text 2 says.
 
 111.
 
@@ -2377,7 +2597,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Roth noted that with a traditional 401K, retirees still owe taxes on withdrawals, a burden “when they could least afford it.” He would see this as the plan’s flaw.
+
+Choice B is wrong because Roth admits it gives an immediate tax break. Choice C is not mentioned. Choice D reverses the problem: the 401K lowers current taxes and raises future ones.
 
 112.
 
@@ -2397,6 +2619,8 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Morgan first criticized the Sutton-Boveri theory that genes sit on chromosomes. But his fruit fly experiments showed eye-color genes are on the X chromosome, which fits that theory. After his experiments, he would likely say it holds true despite his early doubts.
+
+Choice A suggests he only corrected minor details. Choices B and C say the theory lacks support, which his own data contradict.
 
 `});

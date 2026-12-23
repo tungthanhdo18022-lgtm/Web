@@ -5994,7 +5994,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says DC’s bike-share program was a success. The graph shows bike commuting in Washington, DC, rose from 2.1 percent in 2010 to 4.0 percent in 2015, nearly doubling.
+
+Choice B describes DC’s low starting point, not success. Choice C is false: Portland is at 6.4 percent, not over 8. Choice D is false: DC (4.0) is tied with San Francisco and only slightly above Seattle (3.7).
 
 316.
 
@@ -6010,7 +6012,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Macbeth sees his actions and life as pointless. Life is “a tale told by an idiot… signifying nothing,” meaning it has no meaning at all.
+
+Choices A, B, and C describe life as slow, short, or leading to death, but only Choice D states directly that it means nothing.
 
 317.
 
@@ -6026,7 +6030,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that Kabnis feels disconnected from his own humanity. He moves like a man with “artificial limbs… As a complete artificial man would,” as if he were not fully human.
+
+Choice A shows him listening to the wind. Choice C shows him gazing at the landscape. Choice D describes a nervous gesture. None suggests he feels less than human.
 
 318.
 
@@ -6046,7 +6052,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The example should show that salt delayed flowering. Plants at 90 mM took 39.66 days to flower, about 16 days longer than plants with no salt (23.66 days).
+
+Choices A and B are about capsaicinoids and nutrition, which the table does not show. Choice D misreads the table: 52 is days to first fruit, not the number of fruits.
 
 319.
 
@@ -6062,7 +6070,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Williams was full of natural talent and energy. Letterman says he “came in like a hurricane,” showing his energy, and thought “there goes my chance in show business,” showing how talented he was.
+
+Choice A is about his effect on audiences. Choice B is about his generosity. Choice C expresses grief at his loss.
 
 320.
 
@@ -6082,7 +6092,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The graph shows about 48,000 total opioid overdose deaths in 2017.
+
+Choice A gives a number close to prescription opioid deaths and calls it all drugs. Choice B gives the wrong total. Choice D is far higher than the graph shows for prescription opioids (about 15,000).
 
 321.
 
@@ -6102,7 +6114,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that electricity and heat production is the largest source of emissions. The table shows it at 25 percent, the highest of any sector.
+
+Choices B, C, and D describe other sectors and do not show that electricity and heat production is the largest.
 
 322.
 
@@ -6120,7 +6134,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says that although beetles were easily eaten, most escaped. The graph shows escape rates from about 65 percent to about 99 percent; for most species they are near or above 90 percent. So most swallowed beetles came out alive.
+
+Choice A is wrong because 65 percent is the lowest rate, not the highest. Choice B contradicts the graph. Choice C is about time, which the graph does not show.
 
 323.
 
@@ -6136,7 +6152,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that Dickinson personifies books. She calls an old book “his” and says he wears “the dress his century wore,” describing the book like a person.
+
+Choices B and C name famous people from the past, not the book itself. Choice D is less clear in giving the book human qualities.
 
 324.
 
@@ -6154,7 +6172,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The WHO limit for safe use is 0.3 mg/L or lower. Only Sample 2 (0.06) and Sample 6 (0.20) are below it, so only two samples are safe.
+
+Choice A is wrong because Sample 2 is the safest. Choice B is wrong because Sample 1 (0.80) is lower than Sample 4 (0.90). Choice C is wrong because two samples, not one, are below the limit.
 
 325.
 
@@ -6172,7 +6192,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The example should show nurses work in places other than hospitals, especially caring for seniors. The chart shows 7 percent work in nursing or residential care homes.
+
+Choice A is wrong because educational services is 3 percent. Choice B reverses the numbers (government 5 percent, ambulatory care 18 percent). Choice C is wrong because the chart shows shares, not an increase.
 
 326.
 
@@ -6190,7 +6212,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table shows speed rises with body length: the longest fish (163.7 cm) is fastest (97.7 cm/s) and the shortest (70.7 cm) is slowest (49.0 cm/s). Water temperature does not follow this pattern, so the data suggest speed depends on body length.
+
+Choice A is wrong because temperature shows no clear link with speed. Choice C reverses the relationship. Choice D is wrong because the study has no saltwater fish.
 
 327.
 
@@ -6206,7 +6230,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis is that people use baby talk with any listener who cannot speak, not just with babies. If people raise their pitch and slow down when speaking to non-verbal adults, that supports it.
+
+Choice A is about how listeners react, not how speakers talk. Choice B is about verbal adults. Choice D suggests people treat pets as young, which supports the age explanation instead.
 
 328.
 
@@ -6222,7 +6248,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis is that more danger leads to bigger brains and skulls. Red squirrels living among many predators had bigger skulls than those without predators, which supports this.
+
+Choice A is about which species thrive. Choice C shows the opposite pattern (bigger skulls in the city). Choice D is about physical abilities, not brain size.
 
 329.
 
@@ -6238,7 +6266,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Eriksen claims brewery waste could be food for the larvae. If larvae raised on brewery waste grew as fast as those on rotting fruit and had similar nutrients, brewery waste works as well as their natural food.
+
+Choice A suggests the larvae do worse on brewery waste. Choice B is about the larvae’s nutritional value but not growth. Choice D is about carrion, not brewery waste.
 
 330.
 
@@ -6256,7 +6286,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that human activities can be far louder than the ocean’s natural noise and harm marine life. A tanker ship at nearly 170 dB is far above the 116 dB that triggers avoidance in whales.
+
+Choice A is about conversation in air, not ocean activity. Choice B is wrong because concerts are about 110 dB. Choice D is wrong because thunder is natural, not human-made.
 
 331.
 
@@ -6272,7 +6304,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis is about physiological stress, measured by cortisol, differing between online and in-person classes. Significantly lower cortisol during online sessions shows a physical difference.
+
+Choices A and B are survey results about opinions and feelings, not physiology. Choice D shows no difference, which goes against the hypothesis.
 
 332.
 
@@ -6290,7 +6324,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The example shows median income varies by field. State government planners earn about $72,000, more than local government planners at about $70,000.
+
+Choice B is wrong because federal government pays the most. Choice C is wrong for the same reason. Choice D is wrong because consulting (about $71,000) is higher than local government.
 
 333.
 
@@ -6308,7 +6344,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If the nucleobases came from Earth soil, they would also appear in the soil. Isoguanine and purine were found in both meteorite samples but not in the soil, so they did not come from contamination.
+
+Choice A shows molecules found in the soil too, which suggests contamination. Choice B is false: both were found in sample 2. Choice D is false: purine was not detected in the soil.
 
 334.
 
@@ -6324,7 +6362,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that the author mourns a learned friend. “But O the heavy change, now thou art gon… and never must return!” expresses grief for someone who has died.
+
+Choice A describes picking berries. Choice B recalls their shared past but does not show grief. Choice D is about fame.
 
 335.
 
@@ -6342,7 +6382,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The team found that labor-heavy industries like healthcare rose in cost the most, compared with high-productivity industries. Hospital services (labor-heavy) rose by almost 250 percent, while phone services (high-productivity) fell by over 50 percent. This shows the contrast.
+
+Choice B misreads child care, which rose about 110 percent, not nearly 200. Choice C compares two labor-heavy industries, so it shows no contrast. Choice D uses earnings data the graph does not clearly support.
 
 336.
 
@@ -6358,7 +6400,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Kadoya thinks volcanic hydrogen and nitrogen soaked up oxygen until about 2.4 billion years ago. If, around 2.3 billion years ago, the atmosphere had less hydrogen and nitrogen and oxygen was starting to appear, that fits his theory: once those gases decreased, oxygen could build up.
+
+Choice A is about the mantle at a later time. Choice B suggests the gases were absent when they should have been present, which weakens the theory. Choice C shows high oxygen alongside high hydrogen and nitrogen, which contradicts it.
 
 337.
 
@@ -6376,7 +6420,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph shows Texas produced the most wind power, about 90 TWh.
+
+Choice A uses Texas’s total electricity (about 300 TWh), not its wind power. Choices C and D name states that produced much less wind power.
 
 338.
 
@@ -6392,7 +6438,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Inzlicht claims more effort can make an outcome feel more valuable. Climbers who see a harder mountain as a greater accomplishment value the outcome more because it took more effort.
+
+Choice A shows people avoiding effort. Choice B is about paying for an experience, not effort. Choice C shows people choosing less stress, the opposite of valuing effort.
 
 339.
 
@@ -6408,7 +6456,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is about a contrast between Lizzie and Laura. “Lizzie most placid in her look, / Laura most like a leaping flame” sets calm against fiery, a clear contrast.
+
+Choices A, B, and D show the two women acting alike, not differently.
 
 340.
 
@@ -6428,7 +6478,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that e-books did much better for fiction read straight through than for nonfiction you flip through. In 2016, e-books were 10.5 percent of cookbook sales (flip-through nonfiction) but 36.7 percent of science fiction and fantasy sales (read-through fiction).
+
+Choices B and D compare one genre across years, which shows growth, not a difference between genre types. Choice C compares two fiction genres in 2006, when e-books were almost zero.
 
 341.
 
@@ -6446,7 +6498,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers claim water quality kept improving downstream. But at Site 7, BOD rose and H′ fell compared with Site 6, meaning water quality got worse there. This weakens the conclusion.
+
+Choice A is about the reservoirs before plant use. Choice B describes the drop at Site 3, the starting point, not a trend downstream. Choice D shows water improved by Site 8, which supports the conclusion.
 
 342.
 
@@ -6462,7 +6516,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that the scene settles into peacefulness. The day has passed its peak, and the ocean now reflects “the calm Heaven,” creating a peaceful image.
+
+Choice A shows the narrator on a towering rock. Choices B and C describe dawn and bright, moving light, not a calm scene.
 
 343.
 
@@ -6480,7 +6536,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The example should show huge variability in tree populations. Red maple rose from about 15 to about 25 percent, a 10-point increase.
+
+Choice B describes beech staying stable, the opposite of variability. Choice C is not shown for all periods. Choice D is wrong because oak increased.
 
 344.
 
@@ -6496,7 +6554,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that Reefy’s strange behavior is ignored by the town. The quotation says “Winesburg had forgotten the old man,” while he worked alone, “building up something that he himself destroyed.”
+
+Choice A describes his odd habits but not the town ignoring him. Choice C describes his courtship. Choice D describes his thoughts.
 
 345.
 
@@ -6512,7 +6572,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Mencken’s false “facts” spread into scholarly writing. He says he found them “in the writings of other men,” cited by doctors, “in learned journals,” and even in Congress.
+
+Choice A shows readers responding to him, but not the facts spreading into serious writing. Choices B and C describe his original intent.
 
 346.
 
@@ -6528,7 +6590,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim has two parts: urban agriculture improves access to fresh produce and helps the environment. Choice D mentions both: more biodiversity and better soil (environment) and support for fruit and vegetable production (produce).
+
+Choices A and C cover only access to food. Choice B covers social benefits.
 
 347.
 
@@ -6546,7 +6610,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence says hurricanes are deadly, “yet” something limits that. Over 30 years, hurricanes averaged about 45 deaths a year, while heat averaged about 148, so hurricanes caused fewer deaths than heat.
+
+Choice A uses the number for wind, not hurricanes. Choice B is false: hurricanes (12) killed slightly more than lightning (11) in 2021. Choice C is false: tornadoes (49) killed far more than hurricanes (8) over 10 years.
 
 348.
 
@@ -6562,7 +6628,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that Jude becomes confident he can reach Christminster. He is “in an enthusiastic mood” and “seemed to see his way” to living there and studying within a year or two.
+
+Choices B and C show him thinking about his progress or future, but not his confidence. Choice D describes a problem.
 
 349.
 
@@ -6578,7 +6646,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that Ma Parker finds the young man’s habits unfortunate. His floor is “littered with toast crusts, envelopes, cigarette ends,” and she pities him for having no one to look after him.
+
+Choices B, C, and D are about Ma Parker’s hard life, not the young man’s habits.
 
 350.
 
@@ -6596,7 +6666,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Campfires reach about 400°C, so artifacts heated above that suggest fire use. L5_239 (about 550°C) and K3_18 (about 650°C) were both above 400°C.
+
+Choice A is false: those two artifacts were below 400°C. Choice C is true but does not reach the campfire temperature. Choice D compares two low temperatures that do not show fire.
 
 351.
 
@@ -6612,7 +6684,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The team concluded certain soil microbes might explain why some plants stayed healthy. If soil around healthy plants had much more of the microbes that fight the disease bacteria, that supports it.
+
+Choice B shows the disease bacteria were everywhere, which does not explain the difference. Choice C points to moisture instead. Choice D suggests microbes made no difference.
 
 352.
 
@@ -6630,7 +6704,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says India’s conservation efforts are paying off. India’s tiger population rose from about 1,450 in 2006 to almost 3,000 in 2018.
+
+Choice A is about the world population, which the graph does not show. Choices C and D bring in Russia, which is not about India’s efforts.
 
 353.
 
@@ -6648,7 +6724,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student says the two cities follow a similar pattern. In both cities, sunshine increases from April to June and then decreases from June to September.
+
+Choice A is wrong because both drop from June to July. Choice C is false: both have more than 200 hours in several months. Choice D is false: Anchorage never reaches 300 hours.
 
 354.
 
@@ -6664,7 +6742,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that Lisbeth feels intense love for Adam. The quotation calls him “her darling son” and says she loves him “with the love of a woman to whom her first-born has come late in life.”
+
+Choice B describes how she looks. Choice C describes the night. Choice D shows her alarm, not her steady affection.
 
 355.
 
@@ -6683,7 +6763,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table shows the key nutrients come naturally from animals, but vegans can get them from alternate sources such as supplements, enriched grains, and microalgae. So vegans should consider both man-made and natural sources.
+
+Choice A is wrong because fish and poultry are not vegan. Choice B is about vitamin D, which the table does not include. Choice D is off topic.
 
 356.
 
@@ -6699,7 +6781,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that Lord Henry values beauty too highly. He says real beauty “ends where an intellectual expression begins,” ranking looks above intelligence.
+
+Choice B is about resisting impulses. Choice C is about living for oneself. Choice D is about art.
 
 357.
 
@@ -6715,7 +6799,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that lack of sleep harms physical and mental health and can contribute to serious disease. The quotation links it to a weaker immune system and to diseases like heart disease, diabetes, and depression.
+
+Choice B gives statistics on how little people sleep. Choice C is about drowsy driving. Choice D shows a benefit of sleep, not harm from losing it.
 
 358.
 
@@ -6734,7 +6820,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion is that paywalls help large newspapers more. The New York Times (large) rose 20 percent, while the Denver Post (small) fell 1 percent.
+
+Choices A and B compare two large newspapers. Choice D describes only a small newspaper.
 
 359.
 
@@ -6750,7 +6838,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The student thinks Gidra reached more people than its 4,000 printed copies. If readers often passed their copies to others, each copy reached several people.
+
+Choices A, B, and C describe how the newsletter started or what it contained, not how widely it was read.
 
 360.
 
@@ -6768,7 +6858,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Milanovic claims growth in Asia has narrowed the gap between East and West. The graph shows China’s economy rising from almost nothing before 1990 to about $14.8 trillion in 2020, approaching the US at about $21.3 trillion.
+
+Choice A compares two Asian countries, so it says nothing about the East–West gap. Choice B suggests the gap remains. Choice C is false: Japan has stayed near $5 trillion since 1995.
 
 361.
 
@@ -6784,7 +6876,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The students concluded the garden built connections between volunteers and residents who were not volunteering. The respondent describes volunteers going to expert gardeners in the neighborhood, who were “eager to help” and to learn about the project.
+
+Choice A is about choosing plants. Choices C and D describe personal enjoyment and pride, not connections with other residents.
 
 362.
 
@@ -6800,7 +6894,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that Catlett was skilled at combining different artistic traditions. In Mother and Child, she used an ancient Indigenous technique and combined the styles of Mexican muralists and a German artist.
+
+Choice B describes one technique. Choice C praises one sculpture. Choice D describes the subjects of a print series. None shows traditions being combined.
 
 363.
 
@@ -6816,7 +6912,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that the Vikings reached North America by accident. A journal showing they wanted to explore and conquer new lands suggests their voyages were planned.
+
+Choice A gives dates of the Viking age. Choice B is about a forged map, which does not show intent. Choice C is a fact about Erik the Red’s life.
 
 364.
 
@@ -6832,7 +6930,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that the train trip offers an escape from everyday life. Whiting describes “a certain sense of detachment from ordinary day and daylight duties that is exhilarating.”
+
+Choice A is about opportunities in the region. Choice B praises the stops along the way. Choice C describes where the trip begins.
 
 365.
 
@@ -6848,7 +6948,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that fasting improves energy, mental clarity, and well-being. The participant feels “more energized and focused than ever” and says “a fog has been lifted from my brain.”
+
+Choices A and B focus on difficulty and saving money. Choice D mentions weight loss, not energy or clarity.
 
 366.
 
@@ -6864,7 +6966,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that body language shows Mrs. Hammond’s reluctance toward her husband. She does not answer and “gently she drew his hand away,” a gesture that pulls back from him.
+
+Choice A describes her turning and the harbor. Choice B shows her watching him. Choice D shows her touching his sleeve, which is warm, not reluctant.
 
 367.
 
@@ -6883,7 +6987,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table shows the lowest daily distances were in the cold-dry season for both females (9.28 km) and males (15.81 km).
+
+Choices B, C, and D name seasons with higher distances for at least one sex.
 
 368.
 
@@ -6901,7 +7007,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The example should show that a majority of workers in some industries prefer one type of gear. About 71 percent of construction workers and 73 percent of chemical workers wear goggles, a majority in both.
+
+Choice A is wrong because only about 23 percent of chemical workers wear respirators. Choice C is wrong because in manufacturing, coveralls (about 52 percent) beat goggles (about 32 percent). Choice D describes equal use, which does not show a strong preference.
 
 369.
 
@@ -6917,7 +7025,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis says masks make people less accurate at reading emotions. If accuracy for fear and disgust was the same with or without masks, that goes against the hypothesis.
+
+Choices A, B, and D all show worse accuracy with masks, which supports the hypothesis.
 
 370.
 
@@ -6933,7 +7043,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that Havel believed in the power of words. He says words can shake “the entire structure of government” and be “mightier than ten military divisions.”
+
+Choice A is about life and history. Choice B is about moral acts. Choice D is about people with principles in politics. None mentions words.
 
 371.
 
@@ -6953,7 +7065,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table shows geothermal heat pumps cost about $11 per MBtu, less than propane (about $33) and natural gas (about $15).
+
+Choice A is about maintenance costs, which the table does not show. Choice B is wrong because $11 is not less than half of natural gas’s $15. Choice D is about installation costs, which the table does not show.
 
 372.
 
@@ -6969,7 +7083,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that the house is given human qualities. “The heart of the house beats proudly” gives the house a heart and a feeling of pride, like a person.
+
+Choice A describes a door shutting. Choices B and D describe trees, wind, and rain, not the house.
 
 373.
 
@@ -6989,7 +7105,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The example needs an author with few novels but many total works. Fitzgerald wrote only 4 novels, the fewest, but 164 short stories.
+
+Choices A and B name authors with more novels and fewer total works. Choice D names Faulkner, who wrote 20 novels, the most in the table.
 
 374.
 
@@ -7005,7 +7123,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Mistress Hugh was corrupted by her role as a slaveholder. The quotation shows that being a slaveholder required her to see Douglass as “a mere chattel,” and that treating him as human was considered “not only wrong, but dangerously so.” Her new power pushed her to deny his humanity.
+
+Choice A is about Douglass’s view of his enslavers in general. Choice B shows her anger at his reading but not the cause. Choice C shows her change but credits her husband’s advice, not the power of her role.
 
 375.
 
@@ -7025,7 +7145,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence says the Moldovan-vs-Romanian name remains divisive. The graph shows 55 percent call their language Moldovan and 24 percent call it Romanian.
+
+Choices A and B focus on other languages, not the debate. Choice C compares Romanian to Gagauz, which is not part of the Moldovan–Romanian debate.
 
 376.
 
@@ -7045,7 +7167,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The example should show a top producer is not the top consumer. Italy produced the most wine (44.5 million hectoliters), but Portugal drank the most per person (51.9 liters).
+
+Choice A compares a small producer with a high consumer, which does not fit. Choice B compares a producer with a low consumer. Choice D misreads the table: Chile produced 13.4, and Argentina consumed 27.6.
 
 377.
 
@@ -7061,7 +7185,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that Plutarch cares about personality more than achievements. He says a “casual remark or jest” reveals more about a man “than the bloodiest battle,” directly ranking character above great deeds.
+
+Choice A apologizes for leaving out exploits. Choice B explains his sources. Choice C mentions minds but does not contrast them with accomplishments.
 
 378.
 
@@ -7077,7 +7203,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Maynard says the original Luddites were not completely against technology. If they were skeptical but “not entirely opposed to technological change,” that matches his claim.
+
+Choice B explains the name. Choice C is about group solidarity. Choice D is about their methods, and destroying machinery suggests opposition.
 
 379.
 
@@ -7093,7 +7221,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that Emerson honors the soldiers’ sacrifice for a higher cause. The heroes dared “to die, and leave their children free”: they gave their lives (sacrifice) for freedom (higher cause).
+
+Choice A describes the battle. Choice C says both sides are now dead. Choice D is about the monument.
 
 380.
 
@@ -7113,7 +7243,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that most actors earn less than the general population. About 71 percent of actors earn under $40,000, compared with about 50 percent of the general population.
+
+Choices A and C are false: about 5 percent of actors earn over $160,000, more than the general population’s 3 percent. Choice B is false: only about 14 percent of actors earn $40,000–$80,000.
 
 381.
 
@@ -7129,7 +7261,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that Nero was self-indulgent and arrogant, ignoring his people’s needs. He held banquets to win praise and used “the whole city… as his private house,” treating public space as his own.
+
+Choice B shows an impossible project. Choice C shows him entertaining the people. Choice D shows indulgence but says nothing about arrogance or ignoring the people.
 
 382.
 
@@ -7145,7 +7279,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The theory is that hornets reduce strawberries by killing honey bees, their pollinators. If fewer bees means fewer strawberries, the link in the middle of the chain is confirmed.
+
+Choice B shows bees rising with hornets, the opposite. Choice C shows strawberries falling as bees rise. Choice D shows bees falling as hornets fall.
 
 383.
 
@@ -7165,7 +7301,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The researchers concluded birds were more likely than bats to hit the pole at the turbine base. Between 0 and 4 meters from the base, bird death density was higher than bat death density.
+
+Choices A and D describe areas far from the base, where the blades reach. Choice C is about bats.
 
 384.
 
@@ -7181,7 +7319,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Riedel says bar graphs hide important nuances. If bar graphs cannot show how uncertain the data are, they hide information, which supports his claim.
+
+Choices A, C, and D describe ways bar graphs work well, which goes against his claim.
 
 385.
 
@@ -7201,7 +7341,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The student concluded the diluted energy drink produced the fastest growth. But on day 12, plants given the diluted drink and plants given plain water were the same height (about 13 mm). So the diluted drink did not produce clearly faster growth overall.
+
+Choice A describes only day 2, too early to judge growth. Choice B covers only two days. Choice C is false: the diluted drink plants were tallest for most days.
 
 386.
 
@@ -7217,7 +7359,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that the city is a living, pulsing thing. Cafes glitter “like jeweled teeth” and signs blink with “phosphorescent eyes,” giving the city body parts like a living creature.
+
+Choice A describes people on benches. Choice B describes wind and leaves. Choice D shows a sign flashing rhythmically, but without making the city seem alive as clearly as teeth and eyes do.
 
 387.
 
@@ -7233,7 +7377,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A positive correlation means the two scores rise and fall together. If students with lower growth mindset scores also had lower meaning-in-life scores, the two move together.
+
+Choices A and B compare groups by sex and age, not mindset. Choice C gives averages, which say nothing about how the two scores are related.
 
 388.
 
@@ -7253,7 +7399,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The model says more service jobs means more development. Around 2016–2021, Rwanda had a higher percentage of service workers than Ethiopia, so by the model Ethiopia fell behind.
+
+Choice A is about Rwanda alone, so it cannot show Ethiopia lagging. Choice C is about manufacturing, not services. Choice D refers to 2023, outside the graph’s years.
 
 389.
 
@@ -7273,7 +7421,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text predicts Wegovy will fade after a burst of popularity, like other diet trends. The graph shows Keto and Paleo grew popular over several years in the 2010s and then tapered off.
+
+Choice B describes trends at their peak, not fading. Choice C focuses on being overtaken, not on rising and falling. Choice D compares popularity in 2023, which does not show a rise and fall.
 
 390.
 
@@ -7291,7 +7441,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The entrepreneurs plan to sell lowfat ice cream. The table shows production of lowfat hard ice cream fell 9.2 percent from January 1999 to January 2000, a sign of weak demand.
+
+Choice A is about nonfat ice cream, a different product. Choice C is about water and juice ices. Choice D is about regular hard ice cream and frozen yogurt.
 
 391.
 
@@ -7309,7 +7461,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The map shows the 1850 purchase from Texas covering parts of New Mexico, Oklahoma, Colorado, Wyoming, and Kansas.
+
+Choice A is wrong because the original thirteen states were not purchased. Choice C is wrong because the Louisiana Purchase was from France. Choice D is wrong because the Pacific Northwest came through the Oregon Compromise; Russia sold Alaska.
 
 392.
 
@@ -7327,7 +7481,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The table shows marriages jump to 229,000 in June and stay above 200,000 through October. So most weddings happen in summer and early fall, which wedding planners could use.
+
+Choice A is about tradition, not the data. Choice B is wrong because winter months have few weddings. Choice C is wrong because April and May are not the peak months.
 
 393.
 
@@ -7341,11 +7497,13 @@ A. Age-adjusted death rates in the Four Corners states
 B. Age-adjusted death rates in the New England states
 C. Age-adjusted death rates in the Pacific Northwest states
 D. Age-adjusted death rates in the Southeast Mississippi Delta states
-Answer: A
+Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The writer says certain regions share a mortality pattern. On the map, the New England states fall into three different ranges: Maine, Vermont, and New Hampshire are in the third range, Massachusetts in the second, and Connecticut and Rhode Island in the lowest. A region with such mixed rates weakens the claim.
+
+Choice A is wrong because the Four Corners states are similar (three in the lowest range, New Mexico in the next). Choice C is wrong because Washington, Oregon, and Idaho are all in the same range. Choice D is wrong because the Delta states are all in the highest range, which supports the claim.
 
 394.
 
@@ -7361,7 +7519,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined claim is that hip-hop teaching raises students’ interest and engagement. If these courses have some of the highest enrollment and attendance, students are clearly interested and engaged.
+
+Choice B is about teachers’ enjoyment. Choice C compares rap and hip-hop. Choice D is about social justice interest, not engagement.
 
 395.
 
@@ -7377,7 +7537,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined statement says women see their violins as an extension of themselves. Saying “I feel incomplete without my violin” treats the violin as part of oneself.
+
+Choice A is about owning more violins. Choice B is about adjusting to the instrument. Choice C is about audience size.
 
 396.
 
@@ -7393,7 +7555,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author says broad economic indicators can hide big differences among industries. If, in the same recession, microchip profits rose sharply while steel profits plunged, an overall average would hide both trends.
+
+Choice A shows a gap between profit and output, a different point made earlier in the text. Choice C compares countries, not industries within an economy. Choice D describes industry as a whole, not differences among firms.
 
 397.
 
@@ -7409,7 +7573,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined claim is that past success predicts survival better than speed of adaptation. If successful species stayed more successful than faster-evolving rivals, past success mattered more than evolution speed.
+
+Choices A and D suggest evolution speed does affect survival, which goes against the claim. Choice B links evolution speed to survival in some cases, which also does not support it.
 
 398.
 
@@ -7425,7 +7591,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined claim is that the grid-cell-like behavior comes from the programmed rules, not real similarity to brains. If those rules have no equivalent in biological brains, the behavior cannot reflect how brains work.
+
+Choice B is about networks that did not show the behavior. Choice C describes the training process. Choice D is about modeling many cell types.
 
 399.
 
@@ -7441,6 +7609,8 @@ Answer: A
 Domain: Craft and Structure
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The research says too many choices make people less likely to buy and less satisfied. If many options make people physically feel overwhelmed, that helps explain why they would avoid buying or feel unhappy.
+
+Choice B shows more choice leading to more buying, the opposite. Choice C is about shopping at several stores. Choice D describes what companies do, not how consumers react.
 
 `});
