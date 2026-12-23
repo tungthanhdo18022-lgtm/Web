@@ -25,7 +25,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lithuanian has two words for blue, and Norwegian has one. When the subjects’ language ability was disrupted in Lithuanian, they identified colors more slowly than in Norwegian. So the language being used affected how the subjects sorted colors, which means linguistic context may affect color perception differently depending on the language.
+
+Choice A is wrong because the same bilingual people were tested in both languages, so the study says nothing about Norwegian speakers seeing color less well. Choice B is not supported, since the study only tested blue. Choice C misreads the purpose of verbal interference, which was meant to disrupt, not aid.
 
 2.
 
@@ -41,7 +43,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The treaty made trade between the two easier and gave American products “preference” in Hawaii, which increased American influence on Hawaii’s economy. It also gave the United States “sole use of Pearl Harbor,” which increased the American presence on the islands. The word “actually” signals a result different from Hawaii’s view that its independence was being honored.
+
+Choice B is not supported; nothing says Hawaiian businesses stopped investing. Choice C is wrong because Hawaii was not under foreign rule. Choice D is not mentioned in the text.
 
 3.
 
@@ -57,7 +61,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The twins were raised apart, but their IQs became more similar as they got older. The text concludes that genes matter more with age, “while environmental factors have greater significance during our earliest years.” So environment matters most early, and genes take over later.
+
+Choice A is wrong because fraternal twins were not studied. Choice C contradicts the finding. Choice D is wrong because the study did find a clear trend.
 
 4.
 
@@ -73,7 +79,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text first claims that rote memorization is “a valuable academic exercise.” Yet only about 10% of teachers favor it. This gap suggests that the practice may be more valuable than most teachers think.
+
+Choice B compares students and teachers, which the text does not do. Choices C and D give reasons for teachers’ views that the text never mentions.
 
 5.
 
@@ -89,7 +97,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Plants need nitrogen but cannot use free nitrogen because it is insoluble. Denitrifying bacteria break free nitrogen down into forms plants can absorb. So adding organisms that do the same job would help plant growth.
+
+Choice A only measures something and does not improve growth. Choice B is vague; the text points to organisms, not new processes. Choice D would not help, because free nitrogen still cannot be absorbed.
 
 6.
 
@@ -105,7 +115,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Postage was expensive and “largely limited to the wealthy.” Madison wanted postal money to “benefit the nation as a whole,” including young Americans, through a newspaper “for the general public.” Such a newspaper would bring news to everyone, including people in lower classes.
+
+Choice A is about letter postage, not a newspaper. Choice C is too broad; the text does not say the newspaper changes who can afford postage. Choice D is not supported.
 
 7.
 
@@ -121,7 +133,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. De Vere died in 1604, but about 14 of Shakespeare’s plays appeared after 1605. A dead man could not have written plays published later, so scholars now doubt that de Vere wrote them.
+
+Choice A misreads the numbers and adds a claim about education. Choice C supports the de Vere theory, which the evidence weakens. Choice D invents an Oxford education for Shakespeare.
 
 8.
 
@@ -137,7 +151,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The mussels spread on the bottoms of cargo ships, which is human activity. The studies also found more damage from zebra mussels in areas with more human activity. So human activity helped the mussels spread and harmed those waters.
+
+Choice A is not supported; nothing is said about evolution. Choice B is not shown, since the study compared places, not past and present. Choice D is too strong; less damage does not mean no contact at all.
 
 9.
 
@@ -153,7 +169,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Boiling kills the bacterium but destroys nutrients. Since the bacterium is almost always found in home-canned food, eating commercially canned food avoids it without boiling, so the nutrients are kept.
+
+Choice B is not related to the advice. Choice C is wrong because the bacterium is harmful, not healthful. Choice D is wrong because the advice is about avoiding tainted food, not eating it safely.
 
 10.
 
@@ -169,7 +187,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says some companies worry that investing in workers (such as training) might make the workers more attractive to other employers. Research shows that training raises productivity without large losses of workers. So companies should see that such policies, even if they make workers appealing to rivals, can still make the company more productive.
+
+Choice A is about stock value, which the research does not address. Choices B and D add ideas about contracts and pay that are not in the text.
 
 11.
 
@@ -185,7 +205,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researchers say that the link between electrical sleep waves and blood flow shows which brain regions fall asleep first. In the early minutes of sleep, the thalamus already shows the sleep pattern (less blood flow, more sleep waves). This suggests it is one of the first regions to fall asleep.
+
+Choice B reverses the pattern. Choice C contradicts the timing (“early minutes”). Choice D is not discussed.
 
 12.
 
@@ -201,7 +223,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In Alzheimer’s, the hippocampus is often the first area damaged, and early symptoms are short-term memory loss and trouble learning new information. This connection suggests the hippocampus helps form short-term memories and keep new information.
+
+Choice B is about diagnosis, which is not mentioned. Choice C is too absolute. Choice D is true in general but does not explain the link between the hippocampus and the early symptoms.
 
 13.
 
@@ -217,7 +241,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Current flu vaccines weaken over time because mutations build resistance. The nano-peptide raised virus-fighting antibodies and, because of its size, did not cause mutations. So it may be useful for targeting viruses without creating resistance over time.
+
+Choice A is about conditions unrelated to viruses. Choice C is not the purpose of the research. Choice D is the opposite of the goal; mutations are the problem.
 
 14.
 
@@ -233,7 +259,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Baron says too many direct quotes make a dissertation “stilted” and “difficult to read.” Paraphrasing would therefore help make dissertations clearer and easier to understand.
+
+Choice B is about non-scientists, who are not mentioned. Choice C is about agreeing with experts, not readability. Choice D is wrong because the text says citations are still necessary.
 
 15.
 
@@ -249,7 +277,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Every domestic cat in the sample fell into the same lineage as F. s. lybica, a wildcat from the Middle East. This suggests modern domestic cats came from Middle Eastern wildcats.
+
+Choice A is too uncertain; the data point to a clear origin. Choice B is wrong because only one lineage contains domestic cats. Choice C adds a claim about Egypt that the study does not address.
 
 16.
 
@@ -265,7 +295,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Game theorists say cooperating is “irrational” because it goes against self-interest, and betraying gives a personal benefit. So they would suggest that betraying is the more rational choice.
+
+Choice B recommends cooperation, which these theorists call irrational. Choice C is too absolute (“always”). Choice D is about everyday relevance, which the text does not discuss.
 
 17.
 
@@ -281,7 +313,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Many historians say the Early Classical style proves the statues are from the 5th century BCE. Ridgway argues that later artists copied that style on purpose. If later artists could imitate the style, then the style alone does not definitely prove the 5th-century date.
+
+Choice A supports the historians, not Ridgway. Choice C is not supported. Choice D goes too far; Ridgway’s idea shows the style is not proof, but it does not prove the opposite.
 
 18.
 
@@ -297,7 +331,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The puzzle is how doctors can prescribe placebos while staying honest. In the method described, patients are told that one medication is a placebo, so the doctor is not lying. This keeps communication honest.
+
+Choices A and C describe effects that the text does not mention. Choice B is the opposite of the point.
 
 19.
 
@@ -313,7 +349,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Nutrient levels rose as land plants developed. Today, nutrient influxes from plant roots cause algal blooms that remove oxygen and harm ocean life. The Devonian extinctions killed ocean life. So the researchers concluded that the spread of land plants caused the extinctions.
+
+Choices A and B make claims about modern species that the text does not support. Choice D focuses only on trees and is too absolute.
 
 20.
 
@@ -329,7 +367,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Ryugu samples were the closest match to the solar nebula ever found. This suggests Ryugu contains the same primitive materials that made up the solar nebula.
+
+Choice A reverses the relationship; the nebula formed the solar system, not the other way around. Choice B is about location, which the analysis did not test. Choice D is wrong because the findings support earlier research.
 
 21.
 
@@ -345,7 +385,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Engaging with known people lowered appearance satisfaction by 12.4°, a larger drop than the 5.3° for strangers. So contact with people one knows is linked to lower appearance satisfaction.
+
+Choice A reverses the result. Choice B misreads the data as a test of the scale. Choice C contradicts the clear drops that were measured.
 
 22.
 
@@ -361,7 +403,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mindfulness raised empathy in the experimental group, but both groups were equally committed to helping the stranger. So more empathy did not lead to more willingness to help.
+
+Choice A is wrong because the groups had similar commitment. Choice B is not stated. Choice C adds a claim about more sessions that the study did not test.
 
 23.
 
@@ -377,7 +421,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says recycling has a “lasting effect on the social dynamics of communities,” but only 8% of young adults said recycling can improve communities. So recycling has benefits that many young adults do not recognize.
+
+Choices A and D are about where people recycle, which the survey did not ask. Choice B compares individuals and communities in a way the text does not support.
 
 24.
 
@@ -393,7 +439,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Before the act, currency was based on both gold and silver. After it, the government would exchange only gold for currency. People who mainly had silver could no longer use it as easily to get currency, which limited their ability to repay debts.
+
+Choice A is too extreme. Choice B is the opposite; gold became more important. Choice C is not supported.
 
 25.
 
@@ -409,7 +457,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The stone was thought to belong to a chambered long barrow, but archaeologists found no evidence of a barrow there and found the stone was placed there in the 15th or 16th century. So it is not associated with a long barrow.
+
+Choice A is too broad; it is about all Neolithic communities. Choice C is not supported by any evidence. Choice D contradicts the finding of no barrow.
 
 26.
 
@@ -425,7 +475,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Scholars believed that before 10,000 years ago, amputations were deadly because people lacked tools and skills. But a 31,000-year-old skeleton shows a successful amputation with no infection. This suggests that people of that time may have been more advanced than scholars thought.
+
+Choice A is too strong (“must have had doctors”). Choice B is about life afterward, which the text does not discuss. Choice C goes too far; one case does not show that most amputations were safe.
 
 27.
 
@@ -441,7 +493,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. To appreciate hula fully, viewers need a strong familiarity with its history and stories. Tourists generally have less of this knowledge than natives who know the traditions, so they are less likely to appreciate it fully.
+
+Choices A and C compare hula with other art forms, which the text does not do. Choice B is about popularity, which is not the point.
 
 28.
 
@@ -457,7 +511,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The formula considers the number of axles and their spacing. A vehicle whose weight is concentrated in a smaller area can do more damage. A two-axle vehicle concentrates its weight on fewer points, so it would likely have a lower weight limit than a four-axle vehicle.
+
+Choice A reverses this. Choice B ignores the role of axles. Choice C confuses size with weight limit.
 
 29.
 
@@ -473,7 +529,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The expansion was thought to be about 2,500 years ago, but new models show migration through the rainforest over 4,000 years ago. So the expansion happened earlier than previously thought.
+
+Choice B contradicts the new evidence. Choice C is about the method, not the finding. Choice D is the opposite; the evidence challenges earlier beliefs.
 
 30.
 
@@ -489,7 +547,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says sterile conditions are crucial at certain times, when harmful bacteria are present. “However” then contrasts this with everyday life, so a constantly sterile environment is not necessary for the average person.
+
+Choices B and D agree with constant sterility, which does not fit the contrast. Choice C does not follow from the text.
 
 31.
 
@@ -505,7 +565,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Bacteria adapt to antibiotics and become more dangerous. If fewer antibiotics are prescribed, bacteria have fewer chances to adapt, so antibiotics will keep working for the people who really need them.
+
+Choice B misunderstands resistance; bacteria, not antibiotics, become resistant. Choices C and D are the opposite of the goal.
 
 32.
 
@@ -521,7 +583,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mendeleev’s predictions were confirmed, and his theory’s popularity “skyrocketed.” A logical result is that the periodic table quickly became a standard part of chemistry.
+
+Choice A contradicts the strong success. Choice B is about unrelated fields. Choice C does not connect to the theory’s popularity.
 
 33.
 
@@ -537,7 +601,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Polar bears have high fat and cholesterol levels that would cause heart disease in humans, yet “they do not experience any cardiovascular complications.” So heart attacks are not a concern for them.
+
+Choice A is about diet variety, which is not the point. Choice C contradicts the text. Choice D is about humans in general, not polar bears.
 
 34.
 
@@ -553,7 +619,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Newlands said elements follow an eight-step pattern, and he was criticized. His idea was later “vindicated,” or shown to be right, by the octet theory. So the octet theory must have confirmed that the eight-element pattern matters in chemical behavior.
+
+Choice A suggests more proof was still needed, which does not fit “vindicated.” Choice C says the theory took a different approach, which does not explain how it supported Newlands. Choice D is the opposite of “vindicated.”
 
 35.
 
@@ -569,7 +637,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Women’s participation in courts fell by 84%, and their power to defend themselves in court “suffered a significant blow.” Lower-class women, who felt these effects most, would have been largely unable to defend themselves, or “at the mercy of their accusers.”
+
+Choices B and C describe strength in court, the opposite of the text. Choice D is not supported.
 
 36.
 
@@ -585,7 +655,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mites breed inside sealed cells, where no one can see how many cells are infested. So at any time, there are more mites hidden in capped cells, where treatments may not reach them. This explains why the mites are hard to remove.
+
+Choice A is not supported. Choice B is about bee types, which is irrelevant. Choice C suggests the mites are easy to find, which works against the idea that they are hard to remove.
 
 37.
 
@@ -601,7 +673,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text calls MLM a “scheme” that looks like a job but is “designed to pad the pockets of a select few.” So it still promises people great wealth, but at a cost to them.
+
+Choices A and B present MLM positively, which contradicts the text. Choice C is not supported.
 
 38.
 
@@ -617,7 +691,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Boyle defined an element as something that cannot be broken into simpler forms. This definition lasted 300 years until something showed that elements can be broken down further. The discovery of subatomic particles in the 20th century did exactly that.
+
+Choices A, C, and D are events unrelated to the definition of an element.
 
 39.
 
@@ -633,7 +709,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes Haeckel’s many achievements as a scientist and artist. “Even though Americans aren’t as familiar with” him, the logical point is that he is still worth studying.
+
+Choice B is impossible, since he died in 1919. Choice C contradicts the praise. Choice D describes literary work, which the text does not mention.
 
 40.
 
@@ -649,7 +727,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Extrinsic motivators include “avoiding consequences.” Following the law to avoid being arrested is an example of avoiding a consequence.
+
+Choices A and D are examples of personal enjoyment or fulfillment, which are intrinsic. Choice B gives no clear outside motivator.
 
 41.
 
@@ -665,7 +745,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Some people propose plastic-eating microorganisms as a solution. “Others are skeptical” of the claims about this solution, so the doubt is about how useful the bacterium really is in consuming huge amounts of plastic.
+
+Choice A is about bacteria harming the environment, which is not the issue. Choice B is about lab skills. Choice D is not connected to the proposal.
 
 42.
 
@@ -681,7 +763,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text praises Sweden’s “remarkable capacity for compromise” among politicians, businesses, unions, and farmers. Although industry is mostly private, labor disputes are handled differently: by a government bureau that both sides trust. This fits the theme of cooperation.
+
+Choice B does not contrast with private ownership. Choice C does not describe how disputes are settled. Choice D shows conflict, not compromise.
 
 43.
 
@@ -697,7 +781,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Trommsdorff linked “turbulent” features like conflict between generations to the push for independence from parents in individualistic Western societies. So she would likely agree that adolescents in collectivistic cultures argue with their parents less.
+
+Choices A and B mix up the labels, which the text pairs as “traditional/collectivistic” versus “modern/individualistic.” Choice D is extreme and unsupported.
 
 44.
 
@@ -713,7 +799,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cassini always observed Titan while it was inside Saturn’s magnetic field and never detected a field from Titan. Since Titan is usually “cloaked” by Saturn’s field, Titan may have a field that is simply hard to detect.
+
+Choices B and C are too certain (“definitely”). Choice D is too extreme (“never”).
 
 45.
 
@@ -729,7 +817,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Giant planets often push smaller planets into elliptical orbits, and tidal friction can move some of them into round orbits. This means some round-orbit planets were once in elliptical orbits, while others may always have had round orbits.
+
+Choice A is too broad. Choice B contradicts the text, which says such planets are common. Choice C is too absolute (“all”).
 
 46.
 
@@ -745,7 +835,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The man sees the girl reading under the awning and makes “a long even grunt of disapproval.” The girl ignores him and keeps turning pages, which shows his disapproval is aimed at her reading and lounging.
+
+Choice A is not stated. Choice B is not supported. Choice C invents an illness.
 
 47.
 
@@ -761,7 +853,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The author says poetry professionals focus on “nonpoetic responsibilities,” such as attracting students and promoting colleagues’ work, and accept trends meant to make poetry “easier to produce and publish” rather than better. This implies many care more about their careers than about good poetry.
+
+Choice B is the opposite. Choices C and D make claims about the teachers’ own abilities, which the text does not discuss.
 
 48.
 
@@ -777,7 +871,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The physicians suggested that most treatments did not work and even did harm. Saying this about one’s own profession would likely make them unpopular with other doctors and risk their reputation, which is why it took courage.
+
+Choice A is about new drugs, which the text does not mention. Choice C is too mild. Choice D reverses the situation.
 
 49.
 
@@ -793,7 +889,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says “getting the incentives right” should mainly mean “assigning property rights to environmental goods,” not having the government set prices. So a key role of government is to assign those property rights.
+
+Choice B is too absolute (“no more instances”). Choice C contradicts the market-based approach. Choice D contradicts the claim that government lacks the knowledge to set prices.
 
 50.
 
@@ -809,7 +907,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The author assumes a transitional period like adolescence “exists almost universally,” but concludes that its features depend on culture. So adolescence occurs nearly everywhere, but its form varies.
+
+Choice A says rebellion is universal, which the author denies. Choices B and D say adolescence exists only in some societies, which contradicts “almost universally.”
 
 51.
 
@@ -825,7 +925,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Perfunctorily” means doing something as a routine, without real interest. “Brilliantly” adds a sense of show. So Clark treats the visit as a routine duty, done in a somewhat showy way.
+
+Choices A, B, and D suggest strong interest or excitement, which contradicts “perfunctorily.”
 
 52.
 
@@ -841,7 +943,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Wilson first “noted” long-lasting volcanism in places like Hawaii (observation). Then he “reasoned” that this “could only happen” if hotspots existed (deduction). Finally, he “hypothesized” how the island chain formed (hypothesis).
+
+Choice B uses “induction,” but the text shows reasoning to a necessary conclusion. Choice C includes testing, which the passage does not describe. Choice D puts the steps in the wrong order.
 
 53.
 
@@ -857,7 +961,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Luo’s quick thinking had softened the headman, and now the villagers are enjoying the music. Smoking quietly “like a man” shows calm satisfaction, as if he is pleased that his daring plan worked.
+
+Choice A shows worry, which does not fit the calm tone. Choice B is not supported. Choice D overstates the situation; the boys are still being “re-educated.”
 
 54.
 
@@ -873,7 +979,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Japanese people were being removed from the West Coast. Inabukuro wore an “I am Chinese” button and then got a shipyard job, which implies the button helped by making people believe he was not Japanese.
+
+Choice B contradicts the fact that he got the job. Choice C adds a claim about citizenship. Choice D adds a future dismissal that is not mentioned.
 
 55.
 
@@ -889,7 +997,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. O’Sullivan says America is destined for greatness because of its principle of equality, and that a nation’s happiness and greatness have always been “proportionate to the democratic equality in its system of government.” This implies democracy is the best form of government.
+
+Choices B and D are not discussed. Choice C contradicts his use of history (“the truthful annals of any nation”).
 
 56.
 
@@ -905,7 +1015,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the “equation,” the “poem” part adds poetic devices to text set like prose. So the prose poem combines poetic elements with prose elements.
+
+Choice B describes “poetic prose,” not a prose poem. Choice C takes “equation” too literally. Choice D is not supported.
 
 57.
 
@@ -921,7 +1033,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The snowball was “big enough to wipe out the rising sun,” a symbol of Japan. This describes the growing American war effort against Japan, which also made the removal of Japanese people in America easy.
+
+Choice A misreads the image. Choice C is part of the result, but the snowball is aimed at the whole “rising sun.” Choice D is not supported.
 
 58.
 
@@ -937,7 +1051,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Socrates adapted to “so many different characters and outlooks,” knew how to flatter people subtly, and found “the side of which each man could be best approached.” These skills show a deep understanding of human nature.
+
+Choices A, C, and D are not suggested by the description.
 
 59.
 
@@ -953,7 +1069,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Jim uses a false name to hide “a fact.” “When the fact broke through the incognito he would leave suddenly.” So he leaves each port when his secret becomes known.
+
+Choice A is not stated. Choice C contradicts the idea that he leaves good jobs. Choice D contradicts the idea that he is hiding something shameful.
 
 60.
 
@@ -969,7 +1087,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The scientists used “large earthquakes around the world” and measured how their waves traveled under Hawaii. Since the earthquakes happened worldwide, they were likely unrelated to activity in Hawaii.
+
+Choices A and B link the earthquakes to Hawaii, which the text does not suggest. Choice D is not supported.
 
 61.
 
@@ -985,7 +1105,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Friend says urban areas are important habitats and that wildlife disease must be addressed there, since that is where people meet wildlife. This suggests wildlife managers and health professionals should work together to control disease.
+
+Choice A is too pessimistic. Choice C is extreme and not mentioned. Choice D contradicts his concern.
 
 62.
 
@@ -1001,7 +1123,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The author complains about prose poems, so saying a program “understands the genre well enough” to offer a whole course is not sincere praise. Right after, he says “the jury is still out on definitions.” This gap between the words and the real meaning creates an ironic tone.
+
+Choice B is too harsh. Choice C would mean the author mocks himself. Choice D suggests mixed feelings, but the author clearly doubts the genre.
 
 63.
 
@@ -1017,7 +1141,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Morris gave his fortune and energy to support the Revolution, which shows patriotism. His words, “The United States may command all that I have, except my integrity,” show he valued his integrity above all. So the author sees him as both patriotic and honest.
+
+Choices A, B, and D contradict the admiring description.
 
 64.
 
@@ -1033,7 +1159,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A “powerful outburst of solar activity” and a “strong surge in the solar wind” pushed Saturn’s magnetosphere inward. This shows that the solar wind can be stronger at some times than others, so its strength varies.
+
+Choice B contradicts the effect described. Choice C compares Saturn and Earth, which the text does not do. Choice D is not supported.
 
 65.
 
@@ -1049,7 +1177,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The “book of rules” connects to Anami’s insistence on fighting to the end and an “honor-satisfying bloodbath.” It refers to deep Japanese values about honor, national pride, and conduct in war.
+
+Choice A misreads who followed the rules; the peace advocates tore them up. Choice C is too narrow. Choice D limits the rules to soldiers.
 
 66.
 
@@ -1065,7 +1195,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says even a slight angle between waves and land creates currents that move sediment along the shore. If there is no angle, these longshore currents would not form, so sediment would not be moved along the shore.
+
+Choices A and B are not supported. Choice D describes what happens when there is an angle.
 
 67.
 
@@ -1081,7 +1213,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text blames overuse on a lack of clear property rights and says cattle would become scarce if owned in common, like buffalo. It also supports assigning ownership rights to the ocean. The implication is that private ownership is better than common ownership.
+
+Choice C is the opposite. Choices A and B are not the point.
 
 68.
 
@@ -1097,7 +1231,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The caves start out sterile, but they offer a glimpse of possible life on other planets. This makes sense if microbes soon fill the caves and thrive in the extreme conditions.
+
+Choices A, C, and D give facts about caves but do not explain the connection to life on other planets.
 
 69.
 
@@ -1113,7 +1249,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Proxima Centauri might be “close enough for us to reach using current technology,” and then says that with Breakthrough Starshot, “plans for this are already afoot.” “This” refers to reaching that system, so the project plans to send spacecraft there.
+
+Choice A describes the Berkeley astronomers’ work. Choices C and D describe goals the text never connects to the project.
 
 70.
 
@@ -1129,7 +1267,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If the continents were once joined, similar or identical fossils should appear in places that are now far apart. Such fossils would confirm Pangaea.
+
+Choice A is about earlier supercontinents, not proof of Pangaea. Choice B describes a theory that was “unsound,” so it cannot confirm anything. Choice D is about effects of the breakup, not evidence that Pangaea existed.
 
 71.
 
@@ -1145,7 +1285,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Bergmann’s Rule links body shape to heat: bulky bodies with less surface area keep heat in the cold. By contrast, lighter builds have more surface area relative to mass, which helps release heat in warm climates.
+
+Choices B, C, and D mention fat, food, or migration, which do not explain the rule’s focus on surface area and heat.
 
 72.
 
@@ -1161,7 +1303,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A war memorial honors and remembers people who died. “Commemorates” means to honor the memory of, which fits a memorial for employees killed in the war.
+
+Choice B (“idolizes”) means worships. Choice C (“celebrates”) suggests joy, which does not fit deaths in war. Choice D (“overlooks”) means ignores.
 
 73.
 
@@ -1177,7 +1321,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text lists benefits for the bears and then says “there are drawbacks… for the bears.” A high death rate among cubs, mostly from vehicles, is a drawback for the bears.
+
+Choice B is a drawback for people, not bears. Choices C and D describe city rules, not harm to bears.
 
 74.
 
@@ -1193,7 +1339,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Masso believes “language is essential to regrow a sense of community.” So he would work to spread the use of the native language.
+
+Choices B, C, and D describe other activities that are not connected to language.
 
 75.
 
@@ -1209,7 +1357,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Tree rings can show when a tree lived. “By extension,” the same method can show when wood from that tree was cut and used, such as for a painting panel or a building.
+
+Choice A says the ages are found “more generally,” which contradicts the point that tree rings give specific dates. Choices B and D are unrelated to dating objects.
 
 76.
 
@@ -1225,7 +1375,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence says the eels use electricity for more than hunting and defense. Using it for navigation through electroreceptors gives another use.
+
+Choice A describes their organs, not another use. Choices B and C are unrelated facts.
 
 77.
 
@@ -1241,7 +1393,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The dye was used for ceremonies, and later only the emperor could use it. As a result, it came to be called imperial or royal purple.
+
+Choices B, C, and D do not follow from the dye’s link to emperors.
 
 78.
 
@@ -1257,7 +1411,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text lists stereotyped female roles in Shakespeare’s plays. A logical explanation is that his writing reflected the social standards of his era.
+
+Choice B makes a claim about changing roles that the text does not support. Choice C gives a personal opinion. Choice D claims to know Shakespeare’s beliefs, which the text does not show.
 
 79.
 
@@ -1275,7 +1431,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence is about how the Amish “till their lands” and “farm without… chemical fertilizers.” The contrast is that their farming, or agriculture, is still very productive.
+
+Choices B, C, and D are too general; the sentence focuses specifically on farming.
 
 80.
 
@@ -1291,7 +1449,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Lack of sleep raises health risks, many students do not get enough sleep, and most schools start before 8:30 a.m. This suggests that a later start would help students sleep more and be healthier.
+
+Choice A contradicts the link the text draws. Choice B is too strong (“directly linked”). Choice D is the opposite of the logical solution.
 
 81.
 
@@ -1307,7 +1467,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Spilsbury made his “dissections” in 1760, but they were not technically jigsaw puzzles. The reason is that the jigsaw, the tool that gives the puzzles their name, had not been invented yet.
+
+Choices A, B, and C do not explain why they could not be called jigsaw puzzles.
 
 82.
 
@@ -1323,7 +1485,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The blank describes how Champollion found “the key to solving the puzzle.” Realizing that the writing used phonetic spellings is the kind of insight that unlocks a language.
+
+Choices B and D describe what happened after the discovery. Choice C does not explain how he solved it.
 
 83.
 
@@ -1339,7 +1503,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The research was done “to better understand people living with PTSD.” So the results are expected to help treat people with PTSD and related disorders.
+
+Choice B focuses on mice, not people. Choice C repeats a finding rather than a contribution. Choice D is not the main goal.
 
 84.
 
@@ -1355,7 +1521,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The old view was that tusks were weapons for fighting. Learning that the tusk is a sensory organ full of nerve endings would make scientists rethink that view, since a sensitive organ is unlikely to be used for violent combat.
+
+Choices A and B describe teeth and tusk numbers, which do not challenge the combat idea. Choice D shows another use but does not explain why the combat idea is wrong.
 
 85.
 
@@ -1371,7 +1539,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Marx first used “subtle earth colors” but found that “almost the opposite” worked best. The opposite of subtle earth colors is bright colors and strong contrast.
+
+Choices A, B, and C do not describe the opposite of her first approach.
 
 86.
 
@@ -1387,7 +1557,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Her invention was not used by the military then, but she “changed the world of communication.” This makes sense if her idea later became the basis of WiFi, Bluetooth, and GPS.
+
+Choices A, C, and D give facts about her life but do not explain how she changed communication.
 
 87.
 
@@ -1399,11 +1571,13 @@ A. dark matter would have detrimental effects on the Milky Way
 B. photography would actually complicate the work of scientists
 C. dark matter would change some fundamental beliefs about astronomy
 D. dark matter would make it easier to determine a star's distance
-Answer: B
+Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Astronomers once believed space was “empty and transparent.” Dark matter showed that space contains clouds of material that dim starlight, which makes measuring star locations and brightness harder. Accepting this meant changing some basic beliefs about astronomy, which explains why astronomers were hesitant.
+
+Choice A is not supported. Choice B is wrong because photography helped reveal the clouds. Choice D is the opposite of the problem described.
 
 88.
 
@@ -1419,7 +1593,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says preserving these languages is “crucial to maintaining cultural identity.” So linguists could generalize that learning and keeping a language is linked to keeping a cultural identity.
+
+Choice B reverses the relationship. Choice C is about other cultures. Choice D is about learning more than one language, which the text does not discuss.
 
 89.
 
@@ -1435,7 +1611,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text presents both positive and negative effects of term limits. A fair conclusion is that any judgment should consider both.
+
+Choice A is not supported. Choices B and C are too extreme (“necessarily,” “most important”).
 
 90.
 
@@ -1451,7 +1629,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The canyon exposes over two billion years of rock, from very old to young. This cross-section helps geologists understand geological processes over a long time.
+
+Choice B is too extreme (“solely”). Choice C is too strong (“fully understood”). Choice D is about living organisms, which the text does not discuss.
 
 91.
 
@@ -1467,7 +1647,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In flipped learning, students explore content on their own and then apply it in class. This shifts control from the teacher to the students, making learning more student-centered.
+
+Choice A says it supports teacher-centered learning, the opposite. Choice C claims the teacher’s role keeps growing, which is not supported. Choice D misreads the comparison.
 
 92.
 
@@ -1483,7 +1665,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text explains that required schooling builds tolerance and a more skilled workforce, which drives growth. The blank sums this up: mandatory education raises the nation’s overall education, so such policies help society flourish.
+
+Choices B, C, and D are not the reasons the text gives.
 
 93.
 
@@ -1499,7 +1683,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In many island nations, “environmental conditions and cultural traditions are deeply intertwined,” which makes climate change’s impact “more severe.” So some cultures will be affected more than others.
+
+Choice A mixes ideas that the text keeps separate. Choice C is a generalization the text does not make. Choice D is not stated.
 
 94.
 
@@ -1517,7 +1703,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator says it was “not disagreeable” to be recognized and stared at, calls his position “a distinguished one,” and says he was “not at all dissatisfied.” This shows pride in returning home.
+
+Choices A, B, and C describe negative feelings that do not match the narrator’s satisfaction.
 
 95.
 
@@ -1533,7 +1721,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the diversity and beauty of sounds are “essential to our appreciation of the world and our emotional well-being.” So we should preserve and celebrate the many sounds around us.
+
+Choice A focuses only on playing an instrument. Choice B ranks natural sounds above others, which the text does not do. Choice C is about communication, not beauty or well-being.
 
 96.
 
@@ -1549,7 +1739,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Without which” refers to open communication and active participation. Without these, students would likely struggle to learn and apply new concepts.
+
+Choice A is the opposite of what would happen. Choice B is about teachers’ feelings, not results. Choice C describes a positive result, which does not fit “without.”
 
 97.
 
@@ -1565,7 +1757,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Critics say the benefits of globalization are “not always distributed evenly” and that standards can fall. So they would likely want policies to spread the benefits more fairly.
+
+Choice A is not discussed. Choice B is the opposite of the critics’ view. Choice C is not mentioned.
 
 98.
 
@@ -1585,7 +1779,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Stowe says that a class of educated, refined “ladies who do their own work” exists only in America. So in other countries, upper-class women doing their own labor was not an existing idea.
+
+Choices A, B, and C make claims about authority, feminism, and leadership that the text does not discuss.
 
 99.
 
@@ -1600,7 +1796,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The DNA shows Asian corn split from Central American corn about 70,000 years ago, long before ocean voyages between the regions. So people did not carry corn across the ocean, and human activity likely played no role in bringing it to Asia.
+
+Choice A is not supported. Choice B contradicts the timing. Choice D is not supported by the DNA evidence described.
 
 100.
 
@@ -1615,7 +1813,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Indus Valley Civilization declined around 1900 B.C.E., and identical pottery techniques appeared in eastern Iran only after 1950 B.C.E. This timing suggests that some people moved from the Indus Valley to Iran and brought their methods with them.
+
+Choice A is not discussed. Choice C is not supported. Choice D reverses the direction of influence.
 
 101.
 
@@ -1630,7 +1830,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Some students read familiar stories and others read unfamiliar ones. Familiarity could make some students seem better at comprehension than they are, so it is a confounding variable that could distort the results.
+
+Choice B treats the flawed study as reliable. Choice C is about older students, which is not the issue. Choice D adds a claim about cultural background.
 
 102.
 
@@ -1645,7 +1847,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If companies can keep their environmental impact reports secret, outside experts cannot check them. This is the unintended effect critics worry about.
+
+Choices A, B, and D are not connected to keeping reports confidential.
 
 103.
 
@@ -1660,7 +1864,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Some chapters contain ideas that seem borrowed from Greek thinkers. So Avicenna, though Persian, was likely influenced by Greek thinkers.
+
+Choices A and C go too far by calling the work a translation or giving credit to the Greeks. Choice D is not supported.
 
 104.
 
@@ -1675,7 +1881,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Some parrots got easy puzzles and others got hard ones, but all were judged by the same standard. A parrot with a hard puzzle could look less able than one with an easy puzzle, even if their abilities are the same. So the results could show differences that do not really exist.
+
+Choices B and D make claims the flawed design does not support. Choice C is about other species, which is not the problem the text describes.
 
 105.
 
@@ -1690,7 +1898,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Upton says good writing also deals with counterarguments. Examining research that disagrees with them lets authors respond to it, which makes their arguments more credible and thorough.
+
+Choice A is about length, not quality. Choice B is the opposite; addressing counterarguments admits that the argument can be challenged. Choice D is a side benefit, not the main point.
 
 106.
 
@@ -1705,7 +1915,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Pride and Prejudice” has themes that remain relevant today, but “Mansfield Park” requires deep knowledge of 19th-century England. So many modern readers are likely to find “Mansfield Park” less engaging.
+
+Choice B compares Austen with contemporary works, which the text does not do. Choice C is too extreme (“most accessible of all”). Choice D is not supported.
 
 107.
 
@@ -1720,7 +1932,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Newton’s laws work just as well if time runs backward. The examples are things happening in reverse: people walking backward and clocks running from evening to morning. Apples rising from the ground back to the branch is another example of time reversed.
+
+Choices A, B, and C do not describe events running backward in time.
 
 108.
 
@@ -1735,7 +1949,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Ruiz warns that models rely on simplified assumptions. To make results robust, scientists should test the models in many scenarios, especially ones that challenge those assumptions.
+
+Choice A tells scientists to ignore the problem. Choice B is too narrow (“solely”). Choice D would remove the main reason to use models: studying events that cannot be observed.
 
 109.
 
@@ -1750,7 +1966,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Normal Green sea turtles ate more at 25°C. When their native enzymes were replaced with enzymes from a species that does not eat more in warm water, the increase disappeared. So their native enzymes are needed for the increase.
+
+Choice B is too broad; another species does not show this behavior. Choice C is not shown; the feeding rate simply did not rise. Choice D is not supported.
 
 110.
 
@@ -1765,7 +1983,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Catherine was also a major patron of the arts. People who see her importance only in politics would miss her cultural impact.
+
+Choices A, B, and D are not connected to her role as an arts patron.
 
 111.
 
@@ -1780,7 +2000,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Wagner’s operas “require some knowledge” of Germanic myths for full appreciation. So listeners who do not know these myths may find the stories challenging.
+
+Choice A is about how often works are performed, which is not mentioned. Choice C judges quality, which the text does not do. Choice D is too extreme (“exclusively”).
 
 112.
 
@@ -1795,7 +2017,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Researchers need a similar group that does not take the new drug. But if an effective treatment exists, they cannot ethically deny it to patients. So they have trouble finding an appropriate placebo group.
+
+Choice A is the opposite. Choice C is too extreme. Choice D would make the comparison invalid.
 
 113.
 
@@ -1810,7 +2034,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Many faculty around the world came from Ivy League schools. This makes sense if the skills they gained are valued in academia everywhere.
+
+Choices B and D point away from academia. Choice C would not explain why they are hired worldwide.
 
 114.
 
@@ -1825,7 +2051,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Solar disks were linked not only to Ra but also to other gods. So a male figure with a solar disk might not be Ra.
+
+Choice B is about Ra’s importance, which is not discussed. Choice C ignores the new research. Choice D is too extreme.
 
 115.
 
@@ -1840,7 +2068,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Researchers need a comparison group in similar health, but patients differ greatly in health and in other medications. This makes it hard to build a matching control group.
+
+Choice A is not supported. Choice B is too extreme. Choice C would make the comparison unfair.
 
 116.
 
@@ -1855,7 +2085,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The act encourages sustainable practices but does not require monitoring once they are in place. So countries might adopt the practices but not follow them consistently.
+
+Choices A and C are positive results, not worries. Choice B is about other pollution sources, which is not connected to the lack of monitoring.
 
 117.
 
@@ -1870,7 +2102,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Predators avoid brightly colored animals because they link the colors with toxins. Non-toxic amphibians that copy these colors are avoided too, without having to produce toxins. So they get the benefit of the warning without the cost.
+
+Choice A is not supported. Choice B is not discussed. Choice C is partly implied but does not explain the benefit to the mimics.
 
 118.
 
@@ -1885,7 +2119,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. One might think eye-tracking comes from social life, but chameleons, which are mostly solitary, also track moving objects. So researchers should not assume the behavior comes from social living.
+
+Choice A is about mammals and is not supported. Choice C is about future change. Choice D is too broad (“all vertebrates”).
 
 119.
 
@@ -1900,7 +2136,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The blue pigment was not made locally until the 5th century, and Dariel became an arts center only in the 6th century. If artworks there used the pigment, it likely came from, or was influenced by, neighboring regions where it was available earlier.
+
+Choice A contradicts the pigment record. Choice C does not fit the timeline. Choice D is not supported.
 
 120.
 
@@ -1915,7 +2153,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Many of these musicians had never been to Africa, and the rhythms are too complex to invent without exposure. So they likely learned the rhythms from others who had direct exposure.
+
+Choice B does not explain how they learned the specific rhythms. Choice C contradicts the trend. Choice D contradicts the claim that the rhythms cannot be reproduced without exposure.
 
 121.
 
@@ -1930,7 +2170,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. To prove that the Yamnaya spread Indo-European languages, DNA would need to show their genes spreading widely. Yamnaya genes appearing across Europe and Asia about 5,000 years ago supports this.
+
+Choices A and B are details that do not clearly link the Yamnaya to the spread. Choice D is about language, not DNA.
 
 122.
 
@@ -1945,7 +2187,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Australian baobab split from African baobabs about 200,000 years ago, but humans have been in Australia only about 65,000 years. So the tree reached Australia before people did, without human help.
+
+Choice A contradicts the timeline. Choices C and D are not supported.
 
 123.
 
@@ -1960,7 +2204,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The patterns were unique to the Indus Valley and later appeared in Mesopotamia around 2000 B.C.E. This suggests the two regions were in contact or traded at that time.
+
+Choice B contradicts the claim that the patterns were unique to the Indus Valley. Choice C reverses the direction of influence. Choice D is too extreme.
 
 124.
 
@@ -1975,7 +2221,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Some historians link the river to Osiris, but Thompson says rivers and animals were common symbols of prosperity in Egyptian art. So these symbols do not prove the figure is Osiris.
+
+Choice B is not supported. Choice C goes too far; the figure could still be Osiris. Choice D supports the historians’ view, not Thompson’s.
 
 125.
 
@@ -1990,7 +2238,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Some rituals in the scrolls closely resemble practices of civilizations thousands of miles away. This suggests some contact or exchange with distant civilizations.
+
+Choice B is not suggested. Choice C is about the celestial event, which matched neighbors, not distant lands. Choice D is not supported.
 
 126.
 
@@ -2005,7 +2255,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Zoologists thought cheetahs became fast because their prey became more agile. But fossils show no increase in prey agility at that time. So the cheetah’s speed was not only a response to prey agility.
+
+Choice A is not supported. Choice C is too extreme. Choice D contradicts the evidence.
 
 127.
 
@@ -2020,7 +2272,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. When honeybees were absent, wild bees pollinated more. This suggests that honeybees may sometimes compete with or interfere with wild bees.
+
+Choice A is about effectiveness, which was not measured. Choice C reverses the situation. Choice D is too extreme.
 
 128.
 
@@ -2035,7 +2289,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Some people praise Castro and others criticize him. So his legacy is a subject of strong debate with different views.
+
+Choices A and C are one-sided. Choice B is extreme and unsupported.
 
 129.
 
@@ -2050,7 +2306,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Penrose works in physics but is also interested in consciousness and quantum mechanics. This shows he explores topics across fields.
+
+Choices A and B make claims about how his work is judged, which the text does not support. Choice D is false; his work involves black holes.
 
 130.
 
@@ -2065,7 +2323,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the OAS is biased toward certain political ideologies, its actions and decisions may be shaped by specific political interests.
+
+Choice A is too extreme. Choice C is unrelated. Choice D may be possible but is less directly tied to bias than Choice B.
 
 131.
 
@@ -2080,7 +2340,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Economists say quality of education matters for growth. So simply adding more schools and students may not produce significant growth if quality is low.
+
+Choice B is not implied. Choice C is too narrow. Choice D is about a correlation that the text does not discuss in this way.
 
 132.
 
@@ -2095,7 +2357,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text presents both views of Columbus: exploration and cultural exchange on one side, and colonization and exploitation on the other. So one’s view depends on how one weighs these.
+
+Choices B, C, and D focus on narrow issues that are not the center of the debate.
 
 133.
 
@@ -2110,7 +2374,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Ellison’s work explores identity and invisibility in the lives of Black Americans. By doing so, he raises awareness of their struggles.
+
+Choices A, B, and C misrepresent his message.
 
 134.
 
