@@ -34,7 +34,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Skilled speakers understand the fine points of persuasion. That understanding would logically help them sway the crowd, which explains their outsized influence.
+
+Choices A, C, and D go beyond the text: it says nothing about the crowd learning skills, ignoring the speech, or demand for speeches.
 
 2.
 
@@ -58,7 +60,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If areas with Sykes-Picot borders had more conflict than areas with natural or cultural borders, that supports the critics’ claim that the agreement helped cause tensions.
+
+Choice B says the opposite. Choice C contradicts the comparison. Choice D contradicts the idea of a lasting effect.
 
 3.
 
@@ -82,7 +86,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Petrovich says robust models should account for outliers. Including extreme cases would help a model handle unusual situations, so it would generalize better.
+
+Choices A, B, and C are not supported; the text is about model strength, not textbooks, rules for scientists, or novices.
 
 4.
 
@@ -106,7 +112,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hedonism says pleasure is the highest good, yet Epicurus wrote mainly about avoiding pain. Both can be true only if Epicurus treated avoiding pain as a form of pleasure.
+
+Choices B, C, and D do not keep both statements true; they claim contradiction, confusion, or misattribution.
 
 5.
 
@@ -130,7 +138,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At 1300°C, only the real olivine model had much lower viscosity. So olivine is what reduces mantle viscosity at high temperature.
+
+Choice A goes beyond the data. Choice B is not tested. Choice C overstates “no significant difference” in viscosity as “identical properties.”
 
 6.
 
@@ -154,7 +164,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The novel shows deep prejudice through the eyes of characters who learn moral lessons. The most direct message is that understanding and empathy help fight prejudice.
+
+Choices B, C, and D are narrower ideas that the text does not identify as the main message.
 
 7.
 
@@ -178,7 +190,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The study ignored differences in noise tolerance. So its conclusions may not apply equally to birds that tolerate noise better or worse.
+
+Choices B and C overstate the results. Choice D contradicts the finding of stress and lower reproduction.
 
 8.
 
@@ -202,7 +216,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Socrates wrote nothing, and we know his ideas mostly from students like Plato. So his philosophy is understood mainly through their writings.
+
+Choice B is too extreme. Choice C contradicts the text. Choice D is not mentioned.
 
 9.
 
@@ -226,7 +242,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Zero Trust faces user resistance and compatibility problems. These practical limits could reduce how well it works.
+
+Choices B, C, and D make strong claims the text does not support.
 
 10.
 
@@ -250,7 +268,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Critics point to the characters’ youthful impulsiveness, which raises doubts about how deep and mature their love is. So this is often debated.
+
+Choice A contradicts the critics. Choices C and D ignore the link the text draws between impulsiveness and the tragedy.
 
 11.
 
@@ -274,7 +294,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Overuse of antibiotics created resistant bacteria. So keeping antibiotics effective depends on using them responsibly and on new science.
+
+Choices A and D ignore the threat. Choice C is too extreme.
 
 12.
 
@@ -298,7 +320,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says population growth and climate change put pressure on water. The issue is complex because both of these factors keep changing.
+
+Choices A, B, and C may be true but do not explain why the management problem is complex in the way the text describes.
 
 13.
 
@@ -322,7 +346,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. With 16 sunrises and sunsets a day, natural light changes constantly and cannot be relied on. So astronauts need artificial light to work.
+
+Choice A is too extreme. Choice C is unrelated to lighting. Choice D is a benefit, but “However” signals a drawback.
 
 14.
 
@@ -346,7 +372,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Air pollution kills millions, and growth will make it worse even with current policies. So more measures are needed.
+
+Choices A and D would worsen the problem. Choice C is extreme and unrealistic.
 
 15.
 
@@ -370,7 +398,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Renewables produce fewer emissions, and energy demand keeps rising. So it is important to develop renewable technology.
+
+Choice B contradicts the goal. Choice C ignores impacts. Choice D is too extreme.
 
 16.
 
@@ -394,7 +424,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says chemicals also harm non-target species, while the new method affects only H. axyridis. So the logical result is fewer H. axyridis without harm to other species.
+
+Choices A, C, and D go beyond the text or contradict it; nothing suggests more diversity, resistant beetles, or new insecticides.
 
 17.
 
@@ -418,7 +450,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Moving to EVs is a major change. The phrase “not only... but also” adds another effect, and a big shift in technology naturally creates both new challenges and chances for innovation.
+
+Choices A, B, and D are extreme or unsupported.
 
 18.
 
@@ -442,7 +476,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers judged all the animals by the same standard without accounting for sea conditions. So differences in the results might come from sea conditions rather than from real differences in ability.
+
+Choice A is not supported. Choice B is about other species. Choice D refers to controlled conditions, but the penguins were tracked at sea.
 
 19.
 
@@ -466,7 +502,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says chemicals also harm non-target species, while the new method affects only O. stricta. So the logical result is fewer O. stricta without harm to other species.
+
+Choices A, C, and D are not supported by the text.
 
 20.
 
@@ -490,7 +528,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says many scholars miss Hemingway’s influence on Paris. People who see Paris only as his inspiration would therefore underestimate his influence on Parisian writers.
+
+Choices B, C, and D raise ideas the text does not discuss.
 
 21.
 
@@ -514,7 +554,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Dickens’s novels have broad themes readers still relate to, but his short stories require knowledge of Victorian details. So modern readers likely find the short stories harder to access.
+
+Choice A is about historians, not mentioned. Choice B compares with modern literature, not mentioned. Choice C is too strong.
 
 22.
 
@@ -538,7 +580,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The study found that a fish-rich diet helped aging adults. So guidelines could recommend more fish or omega-3 foods for that group.
+
+Choices B and D are extreme. Choice C goes beyond the group studied.
 
 23.
 
@@ -562,7 +606,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Harappans disappeared, and their distinctive features showed up in the Gangetic plains only right after that. The most logical explanation is that some Harappans moved there and brought their methods with them.
+
+Choice A is about environment, not pottery. Choice B is too strong; the text only says these specific features were new. Choice D reverses the direction of influence.
 
 24.
 
@@ -586,7 +632,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Latin declined while vernacular languages became more common in literature and scholarship. This shows a shift toward vernacular languages.
+
+Choice A judges Latin’s quality, which the text does not do. Choice B is not the point. Choice D is about modern times.
 
 25.
 
@@ -610,7 +658,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the work has several important themes besides the love story. Readers who focus only on the love story would likely miss or undervalue those other themes.
+
+Choices B, C, and D raise ideas the text does not discuss.
 
 26.
 
@@ -634,7 +684,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Silk Road spread Buddhism but also other beliefs. So its role in religion was not limited to Buddhism.
+
+Choices B, C, and D are not supported.
 
 27.
 
@@ -658,7 +710,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Some scholars link this feature to Poseidon, but the text then gives another explanation: tridents were also common fishing tools. Since the feature can be explained another way, it is not definite proof that the figure is Poseidon.
+
+Choice A is not supported. Choice C is too strong. Choice D contradicts the fishing-tool explanation.
 
 28.
 
@@ -682,7 +736,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Plants with ZmLHC and plants without it acted the same under normal conditions, but only the plants with ZmLHC sped up under intense light. So ZmLHC is what lets Z. mays respond to intense light.
+
+Choice A goes too far. Choice C is about production levels, which the study did not measure. Choice D is false; the plants grew in normal light too.
 
 29.
 
@@ -706,7 +762,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Digital technology cut costs most in printing and distribution, which happen after writing and design. So the costs of creating the magazine were affected less.
+
+Choices A, B, and C raise topics the text does not discuss.
 
 30.
 
@@ -730,7 +788,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Music majors are a small share of graduates but a large share of workers in advertising agencies. The text explains that their skills are valuable in that field, so those jobs are a good fit and attract them.
+
+Choices A, B, and D talk about film, study habits, or curriculum, which the text does not discuss.
 
 31.
 
@@ -754,7 +814,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the strongest work anticipates and answers objections. Discussing scholars who disagree does exactly that, so it would make the critic’s argument stronger.
+
+Choices A, B, and D are unrelated to the idea of answering objections.
 
 32.
 
@@ -778,7 +840,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Minoans produced surplus food. A logical result is that they needed more storage for it.
+
+Choice A contradicts the advanced farming. Choice C is not supported. Choice D ignores that the climate was already ideal.
 
 33.
 
@@ -802,7 +866,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The researchers judged all the animals by the same standard without accounting for how familiar the meerkats were with their groups. So differences in the results might come from how familiar the meerkats were with their groups rather than from real differences in ability.
+
+Choices A, B, and C do not follow from the flaw described.
 
 34.
 
@@ -826,7 +892,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Geologists are a small share of graduates but a large share of workers in urban planning departments. The text explains that their skills are valuable in that field, so those jobs are a good fit and attract them.
+
+Choices B, C, and D talk about mining, courses, or research focus, which the text does not discuss.
 
 35.
 
@@ -850,7 +918,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Some scholars link this feature to a deity, but the text then gives another explanation: animals often showed companionship or power. Since the feature can be explained another way, it is not definite proof that the figure is a deity.
+
+Choice A contradicts Smith. Choice B goes beyond the text. Choice C is too strong.
 
 36.
 
@@ -874,7 +944,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Exercise strengthens brain connections tied to memory and problem-solving. So regular exercise would likely improve those abilities.
+
+Choices A, B, and D contradict the positive findings.
 
 37.
 
@@ -898,7 +970,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The hypothesis said complex calls came from simple ones. But gibbons use complex calls for long-distance communication, which suggests complex calls may have evolved because they help over long distances.
+
+Choice B is unsupported. Choice C calls it chance, which is not suggested. Choice D says nothing about the gibbon evidence.
 
 38.
 
@@ -922,7 +996,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Some scholars link this feature to Hercules, but the text then gives another explanation: strength often symbolized moral fortitude. Since the feature can be explained another way, it is not definite proof that the figure is Hercules.
+
+Choice B is not supported. Choice C is too strong. Choice D contradicts Acker.
 
 39.
 
@@ -946,7 +1022,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the strongest work anticipates and answers objections. Discussing scholars who disagree does exactly that, so it would make the critic’s argument stronger.
+
+Choices A, C, and D are unrelated to answering objections.
 
 40.
 
@@ -970,7 +1048,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cities grew quickly as people moved for factory work. Rapid growth would create problems in planning and public health.
+
+Choices A, B, and D contradict the text.
 
 41.
 
@@ -994,7 +1074,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researchers judged all the animals by the same standard without accounting for how complex the layouts were. So differences in the results might come from how complex the layouts were rather than from real differences in ability.
+
+Choices B, C, and D do not follow from the flaw described.
 
 42.
 
@@ -1018,7 +1100,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Wealth was concentrated in a small elite while most people did not benefit. That shows income inequality was a major issue.
+
+Choice A contradicts the prosperity. Choice C contradicts the inequality. Choice D is not supported.
 
 43.
 
@@ -1042,7 +1126,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the painting’s accuracy has been debated by historians. So its historical authenticity remains disputed.
+
+Choices A and D contradict the debate. Choice C is a value judgment the text does not make.
 
 44.
 
@@ -1066,7 +1152,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Blockchain could help many sectors, yet they adopt it slowly. The logical explanation is that those sectors are not yet ready or willing.
+
+Choices A, B, and D contradict the text’s claim about blockchain’s broad potential.
 
 45.
 
@@ -1090,7 +1178,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The symphony broke tradition and drew mixed reviews, with some calling it too innovative. So it challenged expectations and divided opinion at first.
+
+Choices A and D are too extreme. Choice B goes too far; reviews were mixed.
 
 46.
 
@@ -1114,7 +1204,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says chemicals also harm non-target species, while the new method affects only red imported fire ants. So the logical result is fewer red imported fire ants without harm to other species.
+
+Choices A, B, and C go beyond what the targeted virus is said to do.
 
 47.
 
@@ -1138,7 +1230,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The novel explores characters’ inner lives and society. Readers who focus only on Woolf’s techniques might miss its social commentary and themes.
+
+Choices A, C, and D raise ideas the text does not discuss.
 
 48.
 
@@ -1162,7 +1256,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Large wingspans did not line up with times of food shortage. So something other than food scarcity likely drove the change.
+
+Choices A, C, and D make claims the text does not support.
 
 49.
 
@@ -1186,7 +1282,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Culture is deeply rooted and resistant to change. So progress likely requires a slow, cooperative approach with education and dialogue.
+
+Choices B, C, and D are forceful or extreme and do not fit resistance to change.
 
 50.
 
@@ -1210,7 +1308,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Diversity brings benefits but also communication problems. So organizations should invest in training that improves communication.
+
+Choices A, C, and D do not address communication problems; C even works against diversity.
 
 51.
 
@@ -1234,7 +1334,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the novel’s importance comes from themes of class and family. Readers who focus on romance would underestimate those other themes.
+
+Choice A, B, and C raise ideas the text does not discuss. Choice C is close, but the text stresses other themes rather than “human nature” as a whole.
 
 52.
 
@@ -1250,7 +1352,7 @@ C. create advertisements that target specific demographics to maximize their eff
 
 D. negative advertisements have a more positive impact on voter behavior than what most people believe.
 
-Answer: A
+Answer: D
 
 Domain: Information and Ideas
 
@@ -1258,7 +1360,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lee’s data show negative ads can motivate some voters, but 80% of people surveyed believe negative ads cause apathy. So negative ads work better than most people think. Choice D is also the only choice that completes the sentence grammatically after “suggests that.”
+
+Choices A, B, and C lack a subject and do not follow from the survey; they read like advice to candidates.
 
 53.
 
@@ -1282,7 +1386,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In times of upheaval, artists create works that question the status quo. That shows art serves as a platform for social and political commentary.
+
+Choice B is about artists’ sensitivity. Choices C and D are too strong.
 
 54.
 
@@ -1306,7 +1412,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If noise pollution changed the sparrow’s song, other songbirds living in noisy cities might have changed their songs too.
+
+Choices B and D are too strong. Choice C contradicts the theory.
 
 55.
 
@@ -1330,7 +1438,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Online news makes it easy to spread misinformation. So the credibility of news can be weakened.
+
+Choices A, C, and D are unsupported or extreme.
 
 56.
 
@@ -1354,7 +1464,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The machine was efficient, but workers resisted it because they feared job loss. So new technology can face resistance because of its effects on society.
+
+Choice A contradicts the efficiency. Choices B and D are not supported.
 
 57.
 
@@ -1378,7 +1490,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The movement went beyond individual artists and changed what people consider art. So its influence was deep and broad.
+
+Choice A contradicts the text. Choices B and C are not supported.
 
 58.
 
@@ -1402,7 +1516,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says chemicals also harm non-target species, while the new method affects only D. polymorpha. So the logical result is fewer D. polymorpha without harm to other species.
+
+Choice A is not supported. Choice B is possible but misses the key benefit of not harming other species. Choice C refers to all mussels, not only the invasive one.
 
 59.
 
@@ -1426,7 +1542,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the strongest work anticipates and answers objections. Discussing scholars who disagree does exactly that, so it would make the critic’s argument stronger.
+
+Choices B, C, and D are unrelated to answering objections.
 
 60.
 
@@ -1450,7 +1568,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Imitation, repetition, and positive reinforcement improve word learning. Caregivers who provide these should help children learn and remember new words.
+
+Choices A, B, and D contradict the findings.
 
 61.
 
@@ -1474,7 +1594,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Sumerians disappeared, and their distinctive features showed up in Anatolia only right after that. The most logical explanation is that some Sumerians moved there and brought their methods with them.
+
+Choice A is about conditions, not patterns. Choice B is too strong. Choice C reverses the direction.
 
 62.
 
@@ -1498,7 +1620,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Sociology graduates are a small share of graduates but a large share of workers in market research firms. The text explains that their skills are valuable in that field, so those jobs are a good fit and attract them.
+
+Choices A, C, and D talk about social work, courses, or research focus, which the text does not discuss.
 
 63.
 
@@ -1522,7 +1646,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Hemingway’s novels have broad appeal, but his journalism requires knowledge of specific historical contexts. So many readers today likely find his journalism less engaging.
+
+Choices A, B, and D raise comparisons the text does not support.
 
 64.
 
@@ -1546,7 +1672,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The San extract water from plants and store it in gourds, which lets them thrive in the desert.
+
+Choices A, B, and D contradict the text.
 
 65.
 
@@ -1570,7 +1698,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Plants with SlSP5G and plants without it acted the same under normal conditions, but only the plants with SlSP5G sped up under high temperatures. So SlSP5G is what lets S. lycopersicum respond to high temperatures.
+
+Choice A goes too far. Choice B is about production levels. Choice D is not tested.
 
 66.
 
@@ -1594,7 +1724,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Some areas have the same minerals but not the same formations. So the minerals are needed but are not enough on their own.
+
+Choices A and C are too extreme. Choice D is unsupported.
 
 67.
 
@@ -1618,7 +1750,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. People who often shift attention were better at tasks needing quick changes in strategy. So practice should improve that skill.
+
+Choices A, B, and C contradict the positive findings.
 
 68.
 
@@ -1642,7 +1776,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The agreement lets enterprises keep their contracts confidential. Then outsiders cannot check whether the artisans are paid fairly.
+
+Choices B, C, and D do not follow from the confidentiality problem.
 
 69.
 
@@ -1666,7 +1802,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Few recognize Steinbeck’s influence on how rural life is portrayed. People who see rural life only as his inspiration might miss that influence.
+
+Choices A, C, and D raise ideas the text does not discuss.
 
 70.
 
@@ -1690,7 +1828,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Fertile soil, a calendar, and irrigation gave abundant harvests. Surplus food would free resources for arts and architecture.
+
+Choices B and C contradict the abundant yields. Choice A is not supported.
 
 71.
 
@@ -1714,7 +1854,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The theory said tools came from ground-dwelling foraging. Orangutans in trees use tools to get and handle food, which suggests tool use developed because it helps with food.
+
+Choice A is not supported. Choices B and D repeat the theory rather than drawing from the new evidence.
 
 72.
 
@@ -1738,7 +1880,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The latter argument says the challenge of the language adds to enjoyment. If that is true, the difficulty itself enhances the beauty of the language.
+
+Choice A contradicts the argument. Choices C and D are not supported.
 
 73.
 
@@ -1762,7 +1906,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Kim says tests are useful but miss the full range of abilities. So schools should use a broader assessment that captures individual abilities.
+
+Choices A and D drop tests entirely. Choice C contradicts her view.
 
 74.
 
@@ -1786,7 +1932,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Impressionism was a radical break, and critics called it unfinished or crude. That shows critics resisted the new approach.
+
+Choices A, C, and D are not supported.
 
 75.
 
@@ -1810,7 +1958,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Entanglement contradicts classical physics. If it is real, classical physics cannot explain every phenomenon.
+
+Choices A, B, and D go beyond the text.
 
 76.
 
@@ -1834,7 +1984,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Moby Dick failed in its time but is now a classic. So early reception does not decide a work’s lasting value.
+
+Choices A, C, and D are not supported.
 
 77.
 
@@ -1858,7 +2010,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says chemicals also harm non-target species, while the new method affects only emerald ash borers. So the logical result is fewer emerald ash borers without harm to other species.
+
+Choices A, B, and C go beyond what the parasitic wasps are said to do.
 
 78.
 
@@ -1884,7 +2038,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Winston’s memory focuses on his father’s hand clutching his and the frightened rush underground. This shows he felt the fear of war as a young child.
+
+Choice A overstates his memory, since he does not remember the raid itself. Choice B ignores the constant war. Choice D says “numerous references,” but the passage has only one.
 
 79.
 
@@ -1908,7 +2064,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Some studies support the effect and others do not. So it is still debated.
+
+Choices A and C are too strong. Choice D is not a scientific approach.
 
 80.
 
@@ -1932,7 +2090,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Some critics say the style is key to the themes, while others see it as detached. Readers who look only at style might miss the deeper themes.
+
+Choices B, C, and D raise ideas the text does not discuss.
 
 81.
 
@@ -1956,7 +2116,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Parkour is popular but still not officially recognized as a sport. The most cautious explanation is that it does not meet the usual criteria for recognition.
+
+Choices A and D are extreme and not supported. Choice C is not mentioned.
 
 82.
 
@@ -1980,7 +2142,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Cubism broke objects into fragments and showed many viewpoints at once, and it faced early resistance. That suggests it was a radical change from traditional art.
+
+Choice A insults the critics without support. Choice B is not mentioned. Choice C contradicts its influence.
 
 83.
 
@@ -2004,7 +2168,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The steam engine raised efficiency but also displaced artisans. This shows that new technology can bring social and economic change.
+
+Choice A is too extreme. Choice B blames artisans without support. Choice D claims a purpose the text does not state.
 
 84.
 
@@ -2028,7 +2194,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The power loom made cloth production much faster than hand weaving. If machines do the work faster, fewer workers are needed.
+
+Choice A contradicts the move away from home production. Choice B is possible but not the direct result of efficiency. Choice D is not supported.
 
 85.
 
@@ -2052,7 +2220,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Urban sprawl destroys habitats. Controlling sprawl would therefore help prevent that destruction.
+
+Choice A goes too far. Choices C and D describe harms of sprawl, not results of controlling it.
 
 86.
 
@@ -2076,7 +2246,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Chernobyl is unsafe for people, yet wolves and deer thrive there. This suggests those animals may tolerate radiation better than humans.
+
+Choice B is not mentioned. Choice C contradicts the radiation. Choice D is a risky leap the text does not support.
 
 87.
 
@@ -2100,7 +2272,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Blockchain has potential in many industries but is rarely used outside currencies. This suggests something is blocking wider adoption.
+
+Choices A, C, and D are extreme and contradict the stated potential.
 
 88.
 
@@ -2124,7 +2298,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The city shows more advanced technology than expected for its time. That could make researchers rethink how technology developed in ancient times.
+
+Choice A is not implied. Choice B is too strong. Choice D is not stated; the city may belong to a known civilization.
 
 89.
 
@@ -2148,7 +2324,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The critics say the narrative is complex and hard to follow. If they are right, the novel may be difficult for some readers.
+
+Choices A and D are too extreme. Choice B blames the subject matter, but the critics point to the narrative style.
 
 90.
 
@@ -2172,7 +2350,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says current methods cause harm beyond the target, while the new method is targeted at Japanese knotweed. So the logical result is controlling Japanese knotweed without harming other species or the environment.
+
+Choices A, B, and C contradict or go beyond the text.
 
 91.
 
@@ -2196,7 +2376,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The systems make more errors for some groups, and the findings were not used to fix them. So the technology may continue unfair outcomes.
+
+Choices A, B, and D contradict the findings.
 
 92.
 
@@ -2220,7 +2402,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. No similar technology from that period appears in the historical record. So if the device really made such predictions, it was probably unique.
+
+Choice B is not supported. Choices C and D contradict the lack of similar devices.
 
 93.
 
@@ -2244,7 +2428,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Murano was famous for glassmaking, but similar techniques were used elsewhere in Italy. So Venetian glassmaking was likely influenced by those other traditions.
+
+Choice B contradicts the text. Choice C is too strong. Choice D contradicts Murano’s role as the hub.
 
 94.
 
@@ -2268,7 +2454,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The policy reached its goal but also created unexpected problems. This shows that population controls can have complex, unforeseen effects.
+
+Choices A and B are too extreme. Choice D is not stated.
 
 95.
 
@@ -2292,7 +2480,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Constant connection causes stress and burnout. Experts who want employees to disconnect would argue that balance makes employees happier and more productive.
+
+Choice A restates the policy, not a reason for it. Choice B is too strong. Choice D is a possible benefit but not tied to the stress problem.
 
 96.
 
@@ -2316,7 +2506,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The novel shows a society where women lose their rights. As a cautionary tale, it warns that progress can be reversed if people are not watchful.
+
+Choices B, C, and D are related ideas, but only A captures the warning about losing rights, which is the point of a cautionary tale.
 
 97.
 
@@ -2340,7 +2532,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Dubai’s fast growth raised sustainability concerns. Recognizing these concerns suggests future growth will need to focus on sustainability.
+
+Choice A ignores the concerns. Choice B contradicts them. Choice D is too specific.
 
 98.
 
@@ -2364,7 +2558,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. AI can do many tasks in journalism but has not been widely adopted. This suggests barriers such as ethical or practical concerns.
+
+Choice A contradicts AI’s abilities. Choice B blames journalists without support. Choice D is too extreme.
 
 99.
 
@@ -2388,7 +2584,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. No change in prey size or defenses lines up with key stages of theropod growth. So something other than an arms race likely caused the large size.
+
+Choices B, C, and D add claims the text does not support.
 
 100.
 
@@ -2412,7 +2610,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The researchers did not control temperature, which can also affect sleep. So temperature may have influenced the results.
+
+Choices B, C, and D do not follow from the uncontrolled temperature.
 
 101.
 
@@ -2436,7 +2636,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The study ignored other factors such as soil microbes. So its findings may not capture all the factors that affect soil health.
+
+Choices B and C are too strong. Choice D is a recommendation, not a conclusion about the findings.
 
 102.
 
@@ -2460,7 +2662,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says current methods cause harm beyond the target, while the new method is targeted at C. edulis. So the logical result is controlling C. edulis without harming other species or the environment.
+
+Choice A goes beyond the text. Choices B and C contradict the goal of removing the plant.
 
 103.
 
@@ -2484,7 +2688,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Coins from the fifth century BCE fit a city founded in the sixth century, but the text frames this as a tension to explain. If both are correct, the coins could have been made elsewhere and brought in later through trade or migration.
+
+Choices B, C, and D do not explain how both facts can be true.
 
 104.
 
@@ -2508,7 +2714,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Flightless birds use their wings for balance and support. This suggests wings may have developed for purposes other than flight.
+
+Choice B is not supported. Choice C is a word game. Choice D is not supported by the observations.
 
 105.
 
@@ -2532,7 +2740,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Dogs got tasks of different difficulty but were judged by the same standard, and their prior training was ignored. So the results might show differences in ability that are not real.
+
+Choices B, C, and D do not follow from the flaw described.
 
 106.
 
@@ -2556,7 +2766,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “flexible work arrangements,” treated here as one policy that gives workers balance. The singular verb “gives” requires a singular pronoun, “it.”
+
+Choice B is plural and does not match “gives.” Choices C and D refer to people, not the policy.
 
 107.
 
@@ -2580,7 +2792,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Dissent helps, but too much dissent is harmful. The ideal is a balanced amount of respectful dissent.
+
+Choice A is too rigid. Choices C and D are specific methods not suggested by the text.
 
 108.
 
@@ -2604,7 +2818,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Elizabeth and Darcy overcome their misconceptions and learn about themselves and each other. This shows that open-mindedness leads to growth and understanding.
+
+Choices A, C, and D are related ideas, but only B matches the process of overcoming prejudice and learning.
 
 109.
 
@@ -2628,7 +2844,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Sethe, a former slave, is still haunted by her past. This shows slavery continues to affect its victims after it ends.
+
+Choices A and C add ideas not stated. Choice D is too general.
 
 110.
 
@@ -2652,7 +2870,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Woolf weaves together the inner thoughts of many characters during one day. This shows that people’s experiences are connected yet deeply personal.
+
+Choices B, C, and D are not the conclusion the critic draws from the technique.
 
 111.
 
@@ -2676,7 +2896,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The novel shows a society under constant surveillance and thought control. As a warning, it says the danger of totalitarianism is always present.
+
+Choices A, C, and D are related but narrower ideas.
 
 112.
 
@@ -2700,7 +2922,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Critics say the hypothesis overstates how much language shapes thought. If they are right, other factors also shape perception.
+
+Choices A and D are too extreme. Choice B contradicts the controversy.
 
 113.
 
@@ -2724,7 +2948,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says current methods cause harm beyond the target, while the new method is targeted at zebra mussels. So the logical result is controlling zebra mussels without harming other species or the environment.
+
+Choice A is only one possible benefit. Choices B and C are not supported.
 
 114.
 
@@ -2748,7 +2974,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The debate about the woman’s identity has lasted centuries. This suggests her identity may never be known for certain.
+
+Choices A, B, and C make claims the text does not support.
 
 115.
 
@@ -2772,7 +3000,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The critics say pop art lost its subversive power once it became mainstream. So becoming mainstream neutralized its subversiveness.
+
+Choices B, C, and D go beyond the critics’ claim.
 
 116.
 
@@ -2796,7 +3026,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The plant remembers pests in a way similar to immune memory. So plants may have some kind of memory of pest exposure.
+
+Choices A, B, and D go far beyond one plant species.
 
 117.
 
@@ -2820,7 +3052,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Plants with PHYB and plants without it acted the same under normal conditions, but only the plants with PHYB sped up under high sunlight. So PHYB is what lets S. lycopersicum respond to high sunlight.
+
+Choice A goes too far. Choice B is about production levels, which the study did not measure. Choice D is not tested.
 
 118.
 
@@ -2844,7 +3078,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Wetlands protect shorelines and store carbon. So it is crucial to preserve and restore them.
+
+Choices A, C, and D ignore or exaggerate the role of wetlands.
 
 119.
 
@@ -2868,7 +3104,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Green spaces improve air and mental health. So city planners should include and protect them.
+
+Choices A, C, and D are extreme or ignore the benefits.
 
 120.
 
@@ -2892,7 +3130,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. No rise in marine productivity matches the key stages of ichthyosaur growth. So something other than abundant food likely caused their size.
+
+Choice A is too vague. Choice C is not supported. Choice D is too extreme.
 
 121.
 
@@ -2916,7 +3156,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Krakauer cares more about understanding McCandless than about the survival story. So the book likely spends more pages on his background and motives.
+
+Choice B contradicts that focus. Choices C and D are not supported.
 
 122.
 
@@ -2940,7 +3182,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Treatment aims to reduce pain or increase mobility. Both are addressed when medicine reduces pain and therapy builds mobility at the same time.
+
+Choices B, C, and D do not show both goals being addressed together.
 
 123.
 
@@ -2961,7 +3205,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. E-sports are growing in viewers and money. This could lead to recognition as a real sport.
+
+Choices A, C, and D are not suggested.
 
 124.
 
@@ -2982,7 +3228,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The debris problem is in low Earth orbit. So it would threaten satellites, space stations, and activities there.
+
+Choices A, B, and D concern deep space, which the debris does not affect.
 
 125.
 
@@ -3003,7 +3251,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The telescope looks at very distant, ancient light. That helps scientists understand how the universe and galaxies developed.
+
+Choices A, B, and D go far beyond the telescope’s stated purpose.
 
 126.
 
@@ -3024,7 +3274,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Himalayas have frequent earthquakes and landslides. So communities need to prepare for disasters.
+
+Choices B, C, and D do not address the disaster risk.
 
 127.
 
@@ -3045,7 +3297,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Participants undergo the same ritual, which creates communitas. So they feel a shared drive that binds them together.
+
+Choice A is about loneliness. Choice C is about distant communities. Choice D is not supported.
 
 128.
 
@@ -3069,7 +3323,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At a distance, predators cannot see fine details or separate closely spaced colors. So the bands blur together, and the fish blends into the background.
+
+Choice A contradicts the blurring. Choice B is too general. Choice D is about a group, but the text describes one fish.
 
 129.
 
@@ -3090,7 +3346,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. People are good at judging what friends and family believe. So asking people about their social circles could give accurate information about trends.
+
+Choices B, C, and D do not follow from “social sensing.”
 
 130.
 
@@ -3111,7 +3369,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If the system always favored borrowing over saving, it would never reward saving. The claim that it does not consistently favor borrowing is supported if there is tax relief for money set aside as savings.
+
+Choices B and C reward borrowing, which would support favoring borrowing. Choice D taxes a savings incentive, which also does not show favor for saving.
 
 131.
 
@@ -3132,7 +3392,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Elected officials make policies that will get them reelected. So if a policy hurts the environment, they must believe voters do not strongly want a different one.
+
+Choices A, B, and C do not connect to the officials’ wish to be reelected.
 
 132.
 
@@ -3156,7 +3418,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Companies can offset emissions instead of reducing them. Critics worry this removes the pressure to find real ways to cut emissions.
+
+Choice B contradicts the offset idea. Choices C and D are not supported.
 
 133.
 
@@ -3177,7 +3441,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Gaitonde’s paintings can recall different sources at the same time. So works based on Asian art still contain hints of European art.
+
+Choices A, C, and D contradict the idea that he blended sources.
 
 134.
 
@@ -3198,7 +3464,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The chiefs arrived by plane to visit a dam they opposed. This shows they used modern technology when practical, as a necessity.
+
+Choice A is about economic pressure. Choice B is not mentioned. Choice C conflicts with their use of the plane.
 
 135.
 
@@ -3219,7 +3487,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Duke championed environmental conservation as part of her legacy. So it is natural that her foundation works on conservation.
+
+Choices A, B, and C are not related to her stated causes in a direct way.
 
 136.
 
@@ -3243,7 +3513,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Despite strong resistance, authorities have already issued permits. So deep-sea mining is moving forward and could harm the ecosystem.
+
+Choice A is not supported. Choices B and D make claims the text does not support.
 
 137.
 
@@ -3267,7 +3539,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Crows with larger brains and no model learned faster than crows with models and smaller brains. So brain size mattered more than social learning.
+
+Choices A, B, and D contradict this result.
 
 138.
 
@@ -3291,7 +3565,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Soto has a devoted following even though he barely exists online. So his weak online presence has little effect on his audience.
+
+Choices A and C contradict the devoted following. Choice D is not supported.
 
 139.
 
@@ -3315,7 +3591,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Maslon chose musicals that work without music, dancing, and performance. Leaving out West Side Story suggests he thinks it depends on performance for its appeal.
+
+Choices A, C, and D give reasons that do not match his stated criterion.
 
 140.
 
@@ -3339,7 +3617,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The settlers depended on limited coastal farmland. When glaciers reached the coast, that land disappeared, so they likely left.
+
+Choices A, B, and D contradict or go beyond the text.
 
 141.
 
@@ -3363,7 +3643,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Relaxed muscles make the color cells contract and the squid translucent. A squid that lost muscle control would have relaxed muscles, so it would be colorless.
+
+Choices B and D contradict the mechanism. Choice C says “muted,” but the text says translucent.
 
 142.
 
@@ -3387,7 +3669,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sellers must list how earlier franchise owners may differ from the buyer, such as where they live. This matters because such differences can affect earnings.
+
+Choices B, C, and D are not supported.
 
 143.
 
@@ -3411,7 +3695,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After Huck decides to follow his conscience, he feels “easy and happy and light as a feather.” This shows relief at doing what his conscience says is right.
+
+Choice A contradicts his decision. Choice B is not shown. Choice D contradicts his strong feelings.
 
 144.
 
@@ -3437,7 +3723,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After losing his wife, Theodore’s passion for music grows stronger, as if he is trying to fill the void. Music helps him cope with grief.
+
+Choice A contradicts his growing passion. Choices C and D contradict his fame and talent.
 
 145.
 
@@ -3463,7 +3751,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Ahab sees all evil in the whale and pours all human rage onto it. His obsession consumes him and drives him to extremes.
+
+Choice A contradicts “crazy Ahab.” Choice B is not shown. Choice D is not mentioned.
 
 146.
 
@@ -3494,7 +3784,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker begs the woman to stay, or else his joys will die. That shows she makes him happy.
+
+Choices A, B, and C are not supported by the poem.
 
 147.
 
@@ -3520,7 +3812,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Elizabeth calls her behavior despicable and admits that vanity caused her mistakes. This shows self-reflection.
+
+Choices A, B, and D contradict her admission.
 
 148.
 
@@ -3546,7 +3840,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker hates leaving places without knowing it and wants to feel a good-by. This shows a need for closure.
+
+Choices A, C, and D contradict his wish to mark the departure.
 
 149.
 
@@ -3572,7 +3868,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Customers come early to get the freshest bakes. This shows they value her dedication to fresh ingredients.
+
+Choices A, C, and D contradict their behavior.
 
 150.
 
@@ -3598,7 +3896,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Elizabeth is wise, empathetic, and often sought for advice. So she is respected in her town.
+
+Choice A is not stated. Choices B and D contradict the text.
 
 151.
 
@@ -3624,7 +3924,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Amelia embraced the city with enthusiasm and determination. These traits helped her adjust.
+
+Choices A, B, and D contradict her positive response.
 
 152.
 
@@ -3648,7 +3950,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Catherine says “I am Heathcliff” and that he is “my own being.” So he is part of her identity.
+
+Choices A and D contradict the text. Choice B contradicts “not as a pleasure.”
 
 153.
 
@@ -3672,7 +3976,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Janie feels “sudden newness and change” and is impatient under Nanny’s close attention, yet she also wants to embrace Nanny and be glad. This shows appreciation along with a longing for new experiences.
+
+Choices A and D are too harsh. Choice B overstates the tension.
 
 154.
 
@@ -3698,7 +4004,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The assistants were irritated at first but grew to appreciate the professor’s careful approach.
+
+Choices A, C, and D describe only their early feelings, not how they changed.
 
 155.
 
@@ -3724,7 +4032,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lucy has insatiable curiosity and steadfast commitment, and these drive her long hours.
+
+Choices A, C, and D are not supported.
 
 156.
 
@@ -3750,7 +4060,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Isabella’s candidness often startled her peers. So they were taken aback by her frank criticisms.
+
+Choices A, C, and D are not supported; nothing is said of her art or humility.
 
 157.
 
@@ -3776,7 +4088,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Darcy first criticized her looks but soon found her face beautiful and intelligent. His attraction is growing.
+
+Choices B, C, and D contradict his changing view.
 
 158.
 
@@ -3802,7 +4116,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Instead of looking ashamed, Hester shines with beauty and wears a bold dress that expresses her reckless spirit. She is strong and defiant.
+
+Choice A contradicts the text. Choices B and D are not supported.
 
 159.
 
@@ -3828,7 +4144,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Meg feels Jo is right but wishes she could be happy with a different life. She sees Jo’s point but is not sure it suits her.
+
+Choices B and C contradict her mixed feelings. Choice D misstates her view; she thinks Jo is right.
 
 160.
 
@@ -3852,5 +4170,7 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author warns that “up to” claims need proof and that sellers are trying to sell. This suggests ads usually show the best possible results.
+
+Choice A is too broad. Choice C is about sellers, not buyers. Choice D is too strong.
 `});
