@@ -183,7 +183,7 @@ SATLibrary.manifest([
   { file: 'bank-math-mads-trigonometry.js', v: '4', added: '2026-11-08' },
   { file: 'bank-math-mads-unit-conversion.js', v: '2', added: '2026-11-08' },
   { file: 'bank-rw-mads-boundaries.js', v: '5', added: '2026-11-08' },
-  { file: 'bank-rw-mads-central-ideas-and-details.js', v: '3', added: '2026-11-08' },
+  { file: 'bank-rw-mads-central-ideas-and-details.js', v: '4', added: '2026-11-08' },
   { file: 'bank-rw-mads-command-of-evidence.js', v: '7', added: '2026-11-08' },
   { file: 'bank-rw-mads-cross-text-connections.js', v: '4', added: '2026-11-08' },
   { file: 'bank-rw-mads-form-structure-and-sense.js', v: '3', added: '2026-11-08' },

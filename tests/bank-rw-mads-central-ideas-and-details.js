@@ -32,7 +32,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text walks through each part (heart, arteries, veins, capillaries, lymphatic system) and ends by saying that understanding the whole system shows how circulation supports health. That is an overview of the system and its life-sustaining role.
+
+A and C give the wrong jobs to the lymphatic system and to arteries/veins. D invents an error the text never makes.
 
 2.
 
@@ -56,7 +58,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text sets up an old view (mostly plant diet), then reports Chang's tooth-wear and cooking-site evidence of meat eating, which \"contrasts with the earlier belief.\"
+
+A says \"always\"; B says fire was for plants; D says the question can't be studied, but the study did study it.
 
 3.
 
@@ -80,7 +84,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The study reports lower latency, five times the speed, and lower energy use for GX-2, calling it \"a transformative step.\"
+
+A and B say there was no improvement. C says \"solely\" thermal, but the text stresses electrical performance too.
 
 4.
 
@@ -104,7 +110,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text moves from the old belief (barren depths) to new evidence (many new species) and ends with a caveat: some researchers want more study. C keeps all three parts.
+
+B and D claim full agreement or proof, ignoring the skeptics. A says biologists \"always knew.\"
 
 5.
 
@@ -128,7 +136,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Molecular data point to an earlier (Jurassic) origin, but scientists disagree about replacing fossil evidence; some want to integrate the two. That is an ongoing debate.
+
+A, B, and D all claim a settled answer, which the text does not give.
 
 6.
 
@@ -152,7 +162,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Most children trusted whoever showed the card, and the researchers say \"visual confirmation played a key role.\"
+
+B is about teaching methods, which weren't tested. D contradicts the result.
 
 7.
 
@@ -176,7 +188,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The narrator feels \"both relieved and irritated\" at Reva's arrival, comparing it to being interrupted in a life-threatening act. The interruption is annoying, but the relief shows it also feels like a rescue.
+
+B is wrong because the narrator says it was not suicide. C ignores the relief. A says Reva's interruption is the self-preservation, but the hibernation is.
 
 8.
 
@@ -200,7 +214,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The old view was a steady pulsar signal; Patel's team found fluctuations that \"challenge the established understanding.\"
+
+C says the study supports the old view. A and D add claims not in the text.
 
 9.
 
@@ -224,7 +240,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim was that dances vary little; Finch's team found \"significant variations,\" challenging that idea.
+
+A and B repeat or reverse the old claim. D says the study used only genetics, but it also used field observation.
 
 10.
 
@@ -248,7 +266,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text asks whether tail wagging hides \"a more complex significance,\" calls it a possible language, and says it offers insights into dogs and human nature.
+
+A denies any meaning. C and D make precise claims the text never makes.
 
 11.
 
@@ -272,7 +292,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The antibody failed by making the damage worse, but \"the way that it failed\" may reveal new things about antibody biochemistry and eventually help victims.
+
+A leaves out the new study. B and D claim success, which is the opposite of what happened.
 
 12.
 
@@ -296,7 +318,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text grants that early machines had basic adaptive functions but notes they lacked the complexity of later systems, and that researchers resist calling them autonomous. So the debate is whether early adaptivity counts as autonomy.
+
+B and C claim agreement or settlement. D says historians claim fully operational autonomous systems, which overstates their position.
 
 13.
 
@@ -348,7 +372,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the first half, the speaker loved the beloved as an angelic, shapeless presence (\"a voice,\" \"a shapeless flame\"). In the second half he says love, like the soul, must \"take a body too,\" so he lets it settle in her lip, eye, and brow.
+
+B describes only the first half. A and D get the order and attitude wrong.
 
 14.
 
@@ -388,7 +414,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poet hears each rustle as \"a tale\" and \"a verse in Earth's lore\" and reflects on it under the moon. The leaves are a figurative history of the Earth.
+
+D takes the metaphor literally. A and C invent rituals and documentation.
 
 15.
 
@@ -412,7 +440,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sonatas are often \"understated\" next to the symphonies, but Torres's study suggests their influence may equal or surpass the symphonies'.
+
+B reverses the finding. A and D use absolute words (\"solely,\" \"only\").
 
 16.
 
@@ -436,7 +466,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The old belief was that small birds can't migrate far; tracking data showed some do, \"challenging the previously held assumption.\"
+
+C reverses the finding. A and D are unsupported.
 
 17.
 
@@ -460,7 +492,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The cruise combined new cameras (3D, laser motion detection) and a soft robotic arm to study and gently capture mid-water life. That's a technological advance for studying these organisms.
+
+B says \"solely\" cameras; C and D say traditional or unchanged technology.
 
 18.
 
@@ -484,7 +518,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The old view was that endophytes uniformly help plants; Klein's team found some act as commensals or even pathogens, which \"dismantle[s] the monolithic view.\"
+
+A and B restate the old view. D mistakes a method for the main focus.
 
 19.
 
@@ -508,7 +544,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Renaissance-like features appear in late 14th-century works, but historians disagree about whether to move the start date.
+
+A, C, and D each claim a settled answer.
 
 20.
 
@@ -532,7 +570,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both teachers shared equally, but children called the one who explained the reason more generous. So the explanation added to their sense of generosity.
+
+A says context doesn't matter; C says no cues are needed; D says sharing matters less, which the study never shows.
 
 21.
 
@@ -556,7 +596,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The professor warns that Tchartkoff's colouring \"asserts itself too loudly\" (garish) and his drawing is \"weak\" (lacking technique). So great art should be technically sound and not showy.
+
+B adds popularity; C praises spontaneity, but he urges patience; D is never discussed.
 
 22.
 
@@ -580,7 +622,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Production, shipping, and colonies are \"the key\" to coastal nations' history and policy, shaped mostly by natural conditions but also by individual men's actions.
+
+D says military force matters most, but the text says the fleet rests on commerce. A and B misstate the causes.
 
 23.
 
@@ -604,7 +648,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text praises her science but says it \"often overshadow[s] her personal life,\" including the challenges she faced as a woman scientist.
+
+B garbles which part overshadows which. C and D raise points the text does not argue.
 
 24.
 
@@ -628,7 +674,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Contraception lowered fertility, but because total yearly growth kept rising, scientists (including Borlaug) remained worried about overpopulation.
+
+B and D say contraception \"failed\"; C says it was the cause of the slowed growth rate, which the text doesn't claim.
 
 25.
 
@@ -652,7 +700,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The passage tells the whole event: Paulina dashes out, the narrator watches, and a gentleman catches her and brings her back inside.
+
+A stops before the rescue and calls the narrator alarmed, though she watched \"calmly.\" C and D are minor details.
 
 26.
 
@@ -676,7 +726,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Roosevelt lists factory owners who overwork women, endanger workers, and exploit children, arguing that Wilson's \"liberty\" protects such abuses.
+
+A and D state Wilson's view, which Roosevelt attacks. B reverses Roosevelt's attitude toward Wilson.
 
 27.
 
@@ -700,7 +752,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Basil closes his eyes and presses the lids \"as though he sought to imprison within his brain some curious dream\" he fears waking from.
+
+A contradicts his smile of pleasure. D is Lord Henry's opinion, not Basil's reaction.
 
 28.
 
@@ -724,7 +778,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says losing keystone species causes \"a ripple effect that leads to the loss of many more species.\" C restates this in harder vocabulary.
+
+A says the effect is inconsequential; D says seastars mostly eat other animals, but they prey on mussels.
 
 29.
 
@@ -748,7 +804,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The last sentence says cultural knowledge and medicinal resources may be disappearing as cultural and biological diversity are lost.
+
+A, B, and C each contradict a statement in the text.
 
 30.
 
@@ -772,7 +830,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives an example from Julius Africanus' text (\"Olympiad 77\") to show how later Greeks used Olympiads to date years.
+
+A confuses Hippias's list of victors with political leaders. C contradicts \"international institution.\"
 
 31.
 
@@ -808,7 +868,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Oliver answers each of Ruth's sad remarks with a cheerful reframing (\"Isn't it great?\" \"It's just a matter of perspective\") to help her see the trees positively.
+
+B misses his comforting purpose. D is too harsh: he holds her so she won't fall.
 
 32.
 
@@ -832,7 +894,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A sermon lasts only as long as memory can carry it; a printed book is a lasting record that endures \"for ages to come.\"
+
+A reverses the idea. B and C go beyond the text.
 
 33.
 
@@ -856,7 +920,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Some critics fault the abrupt endings; others say the books form one long work. That is a disagreement about how well the structure works.
+
+B, C, and D raise ideas the text doesn't discuss.
 
 34.
 
@@ -880,7 +946,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Conventional methods heat from the surface inward, while microwaves heat inside the food, \"thus reducing industrial cooking times.\" So conventional methods take longer.
+
+B, C, and D are not mentioned.
 
 35.
 
@@ -904,7 +972,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Jess finds her grandfather \"mellower and smaller than the picture that her mother had painted,\" yet she still fears he'll shout. Her mother's description shapes her fear.
+
+A conflicts with his mellow, playful manner. B and C aren't in the text.
 
 36.
 
@@ -928,7 +998,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Oliver is patient and accepting; Ruth is \"neither patient nor accepting\" and misses city life. Their opposite natures make the island harder for her.
+
+A ignores Ruth's unhappiness with nature. B and C invent quarrels and illness.
 
 37.
 
@@ -952,7 +1024,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Zhang studied shared mechanisms and Zwaan studied different ones; Green and Extavour looked at both in one study, which makes it more comprehensive.
+
+B is not stated. C and D misdescribe whose data were used and who compared both.
 
 38.
 
@@ -976,7 +1050,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After the ice melted, these areas \"began to rebound\" and are still rising, so something beneath the crust is pushing it up.
+
+B reverses the timing: the crust sank during the ice age and rises now.
 
 39.
 
@@ -1000,7 +1076,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Villasana honors both cultural icons (Muhammad Ali) and ordinary people, aiming to depict \"the power and interconnectedness of all people.\"
+
+A invents a career change. B and C compare works in ways the text doesn't.
 
 40.
 
@@ -1036,7 +1114,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The lines \"take my waking slow,\" \"We think by feeling,\" and \"I learn by going\" point to moving slowly, trusting intuition, and learning by experience.
+
+C and D each capture only one line. B adds nature's plans, which isn't in the excerpt.
 
 41.
 
@@ -1062,7 +1142,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Florentino plays \"sad and melancholy tunes\" and, being alone, \"gave free rein to the sadness in his heart.\"
+
+A is only setting. B and C aren't the focus.
 
 42.
 
@@ -1086,7 +1168,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The kiwikiu is specialized for its Hawaiian habitat, which makes it \"especially vulnerable\" to environmental changes.
+
+A and B talk about relationships to other birds, which the text never discusses.
 
 43.
 
@@ -1110,7 +1194,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Victor says even the most learned philosophers knew little, and that causes \"were utterly unknown to him\"; he had \"repined\" at these barriers. Conventional science won't give him the answers he wants.
+
+A and B misread the comparison: the peasant and philosopher know about the same. C contradicts his disappointment.
 
 44.
 
@@ -1136,7 +1222,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Eleven months among political talk in Madrid \"aroused the lifeblood within him,\" so that by the time he reached Manila he believed he could reform it.
+
+C says he was detached; A makes it a struggle; B is about other people.
 
 45.
 
@@ -1160,7 +1248,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Ice preserved the sandal for centuries, and a warm summer melted the ice to reveal it. Temperature both protected and exposed it.
+
+A and D aren't discussed; B reverses: being in ice kept it from degrading.
 
 46.
 
@@ -1184,7 +1274,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker praises Donny as \"a good bowler and a good man\" and commits his remains to the ocean with a farewell. That is a eulogy at a funeral.
+
+B, C, and D don't match the tone of loss.
 
 47.
 
@@ -1208,7 +1300,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Donne's own generation was puzzled by him, and he wasn't really appreciated until the twentieth century, centuries after his death.
+
+B and D are details; A is too broad for this text about Donne.
 
 48.
 
@@ -1232,7 +1326,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Wild wheat's seed-scattering hurt farming, and humans created a stable environment that favored the mutations that made it farmable.
+
+C and D are details or general claims. B misses the role humans played.
 
 49.
 
@@ -1258,7 +1354,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mercedes hears the train whistles and feels they express the pain of separation she and Clarence share.
+
+A and C are not supported. D is a detail, not the main idea.
 
 50.
 
@@ -1282,7 +1380,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Zhang studied shared mechanisms and Moczek studied different ones; Green and Extavour evaluated both in one study, making theirs more comprehensive.
+
+A, C, and D aren't stated.
 
 51.
 
@@ -1306,7 +1406,7 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Wertham \"believed that comic books were leading the nation's youth into crime, violence, and drug abuse.\"
 
 52.
 
@@ -1330,7 +1430,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says \"the element 'yê' in okayeyê gets repeated in ati okayeyê'tesel.\"
+
+D contradicts \"many examples\"; A and B aren't mentioned.
 
 53.
 
@@ -1354,7 +1456,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Astronomers want to build a huge telescope on the far side of the moon because it is cold, still, and dark: ideal conditions.
+
+A says \"most\"; C and D aren't supported.
 
 54.
 
@@ -1378,7 +1482,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. New evidence suggests advanced technology in the late Republic, but scholars still debate whether this changes the timeline.
+
+A, C, and D each claim the matter is settled.
 
 55.
 
@@ -1402,11 +1508,23 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The satellite \"showed how our planet bulges out around the equator,\" meaning Earth's shape isn't uniform.
+
+A misreads: it measured density, not that the atmosphere is tenuous as an achievement. D isn't mentioned.
 
 56.
 
-The following text is adapted from Herman Melville’s 1851 novel, Moby Dick; or The Whale. Now, when I say that I am in the habit of going to sea, I do not mean that I ever go to sea as a passenger. For to go as a passenger you must needs have a purse, and a purse is but a rag unless you have something in it. Besides, passengers get sea-sick—grow quarrelsome—don’t sleep—— no, I never go as a passenger; nor, though I am something of a salt, do I ever go to sea as a Commodore, or a Captain, or a Cook. I abandon the glory and distinction of such offices to those who like them. I always go to sea as a sailor, because they make a point of paying me for my trouble, whereas they never pay passengers a single penny that I ever heard of. Based on the text, why does Ishmael avoid traveling aboard ship as a passenger? A. He does not want excessive responsibilities. B. He desires reimbursement for his efforts. C. He sometimes enters periods of deep depression. D. He hungers for recognition for his efforts.
+The following text is adapted from Herman Melville’s 1851 novel, Moby Dick; or The Whale. Now, when I say that I am in the habit of going to sea, I do not mean that I ever go to sea as a passenger. For to go as a passenger you must needs have a purse, and a purse is but a rag unless you have something in it. Besides, passengers get sea-sick—grow quarrelsome—don’t sleep—— no, I never go as a passenger; nor, though I am something of a salt, do I ever go to sea as a Commodore, or a Captain, or a Cook. I abandon the glory and distinction of such offices to those who like them. I always go to sea as a sailor, because they make a point of paying me for my trouble, whereas they never pay passengers a single penny that I ever heard of.
+
+Based on the text, why does Ishmael avoid traveling aboard ship as a passenger?
+
+A. He does not want excessive responsibilities.
+
+B. He desires reimbursement for his efforts.
+
+C. He sometimes enters periods of deep depression.
+
+D. He hungers for recognition for his efforts.
 
 Answer: B
 
@@ -1416,7 +1534,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ishmael goes as a sailor \"because they make a point of paying me for my trouble,\" whereas passengers are never paid.
+
+A and D: he gives up glory and offices, but that's about not being a captain, not about passengers. C isn't mentioned.
 
 57.
 
@@ -1440,7 +1560,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Botanists assumed strawberry plants lacked complex communication, but Greene's team found they changed defenses when connected neighbors were damaged.
+
+A and D are too general; B is about structure, not communication.
 
 58.
 
@@ -1464,7 +1586,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Zoo buildings copied the architecture of the animals' homelands and \"reinforced the sensation\" that the animals were exotic.
+
+B is one example only. C contradicts \"no home for subtlety.\"
 
 59.
 
@@ -1488,7 +1612,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Disease was lowest when both genes were present \"in similarly high amounts,\" and benefits shrank when one was more abundant.
+
+A gets the roles wrong. D says disparity helps, which is the opposite.
 
 60.
 
@@ -1512,7 +1638,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Both \"coyote\" and \"guava\" passed from an Indigenous language into Spanish and then into English, so Spanish acted as a bridge.
+
+A and D reverse the direction of borrowing.
 
 61.
 
@@ -1536,7 +1664,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Cassini found a wobble, and Rhoden's model suggests a hidden ocean could explain it.
+
+A says \"confirm\"; B contradicts the study; C misdescribes the model.
 
 62.
 
@@ -1560,7 +1690,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Wladyslaw I Herman's rule is dated and accepted, while Lestek's \"historical actuality is disputed\" because the record relies on oral tradition.
+
+A and D reverse which ruler has better evidence. C reverses the order.
 
 63.
 
@@ -1584,7 +1716,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Tomato\" comes from Nahuatl tomatl and \"guava\" from Taíno guayabo; both passed through Spanish.
+
+B, C, and D aren't mentioned.
 
 64.
 
@@ -1608,7 +1742,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The tribute-system records show how the powerful documented abuses of the natives, helping historians recover the lives of \"the downtrodden,\" an often hidden side of history.
+
+A, B, and C don't match the cultural-criticism point.
 
 65.
 
@@ -1650,7 +1786,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Blake's two collections contrast innocence and experience; this Experience poem shows a world-weary view of poverty, matching the \"two contrary states of the human soul.\"
+
+A, C, and D describe attitudes about charity, not the purpose of the collection.
 
 66.
 
@@ -1674,7 +1812,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The professor criticizes loud colouring and weak drawing, urging careful, patient work: art should be technically skilled and not showy.
+
+B, C, and D aren't the professor's points.
 
 67.
 
@@ -1698,7 +1838,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Akira says \"Please don't judge my candidacy by the unseemliness of this proposal,\" showing he fears Chie will find the direct request improper.
+
+A focuses on the timing of the visit rather than the proposal itself.
 
 68.
 
@@ -1722,7 +1864,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Peoples grow \"incorrigible\" with age and \"can no longer bear\" reform of their faults: they resist change.
+
+B contradicts the text. C and D aren't mentioned.
 
 69.
 
@@ -1746,7 +1890,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Spotify encouraged inclusivity \"excessively so, many fans say,\" by adding outliers like Kate Bush. Some listeners are annoyed by atypical songs.
+
+A reverses the effect. B and C aren't mentioned.
 
 70.
 
@@ -1770,7 +1916,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The abrupt endings only matter if each book is seen alone; the next book picks up where the last left off, so the series is best seen as one continuous story.
+
+A, B, and D add claims not in the text.
 
 71.
 
@@ -1796,7 +1944,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Yung Wing contrasts a city of 250,000 to 300,000 in 1847 with a metropolis of skyscrapers and mansions comparable to London.
+
+A says New York surpassed London, but the text says \"comparable.\" B reverses the change.
 
 72.
 
@@ -1848,7 +1998,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker asks to be loved \"for love's sake only,\" not for her smile, way of speaking, or thoughts, since those can change.
+
+C is a supporting reason. A and D are details, not the main point.
 
 73.
 
@@ -1874,7 +2026,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Edward's dislike has \"the high flavour... of envy\"; he hates the narrator because the narrator equals or exceeds him in knowledge and skill.
+
+B reverses: \"Had I been in anything inferior to him, he would not have hated me so.\"
 
 74.
 
@@ -1898,7 +2052,7 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The next sentence explains the underlined phrase: \"The dying poet is taking a nostalgic survey of his works.\"
 
 75.
 
@@ -1922,7 +2076,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text stresses that Olmsted \"foresaw,\" \"anticipated,\" and could \"see into the future\": he was a visionary.
+
+A, C, and D are supporting details.
 
 76.
 
@@ -1946,7 +2102,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Smith offers a \"rule of thumb\" for classifying epidemics by how they spread, and the author applies it to crime. It's a useful model for many phenomena.
+
+A, B, and D misdescribe its role.
 
 77.
 
@@ -1970,7 +2128,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The author says progress moved \"slowly and tortuously,\" and we're \"still plagued by faulty intuitions.\" That describes halting progress.
+
+C and D contradict the author's view that progress happened.
 
 78.
 
@@ -1994,7 +2154,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Philosophers who stopped seeing the sun and moon as gods still thought a Divine Being moved them, so astronomy and religion stayed linked.
+
+B, C, and D aren't mentioned.
 
 79.
 
@@ -2018,7 +2180,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text presents Khalid (geoengineering) and O'Connor (economic restructuring) as two sides of a debate reflecting the complexity of climate policy.
+
+A, B, and C each describe only one side.
 
 80.
 
@@ -2042,7 +2206,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Embryos begin in low oxygen, then higher oxygen after implantation triggers stem cells to differentiate into tissues and organs.
+
+A credits the cardiovascular system; C reverses the oxygen levels; D reverses the order.
 
 81.
 
@@ -2066,7 +2232,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Einstein's legacy is \"further enriched by his activism,\" making him \"a multifaceted figure.\"
+
+A and C downplay his science. D ignores the activism.
 
 82.
 
@@ -2090,7 +2258,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Despite huge environmental changes, \"the total amount of biological energy... remained steady\": life stayed consistently active.
+
+B contradicts \"different species flourished.\" A and C are garbled.
 
 83.
 
@@ -2114,7 +2284,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The \"situation\" is one in which private companies fund research and keep it secret \"for fear of handing the next big thing to a rival\": competing corporations.
+
+D is the opposite situation.
 
 84.
 
@@ -2138,7 +2310,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker promises to act as a \"mere friend\" but admits he'll hold her hand \"so very little longer\": his feelings can't simply switch off.
+
+B says love evaporates; it clearly hasn't. C and D aren't supported.
 
 85.
 
@@ -2162,7 +2336,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The majority must rule, but its will must be reasonable, and the minority's rights must be protected; violating them \"would be oppression.\"
+
+A, B, and D aren't the focus.
 
 86.
 
@@ -2186,7 +2362,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. All requesters \"used the same script,\" so one group couldn't make a more convincing request than the other.
+
+A, B, and C aren't controlled by using the same script.
 
 87.
 
@@ -2210,7 +2388,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hunt uses \"broad forms rather than extreme accuracy,\" as in his machine-like Arachne and his flame-like tribute to Ida B. Wells.
+
+B, C, and D aren't supported.
 
 88.
 
@@ -2234,7 +2414,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Users had high expectations, felt let down, but used cognitive mechanisms to reverse that disappointment.
+
+B contradicts the finding. C and D aren't stated.
 
 89.
 
@@ -2258,7 +2440,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text opens by calling the case \"a most challenging one\" and then shows that different processes shaped different traits.
+
+C and D cover single findings; A covers only the general description.
 
 90.
 
@@ -2282,7 +2466,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Moreno's propulsion work and Wang's materials work together advance space exploration.
+
+A, B, and C invent tensions or setbacks.
 
 91.
 
@@ -2306,7 +2492,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Harris's story keeps changing (the captain, the mate, another man), but he's always one of those not seasick. He's bragging.
+
+A, B, and D aren't in the text.
 
 92.
 
@@ -2330,7 +2518,7 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says Villasana applies \"colorful yarn to photographs of people.\"
 
 93.
 
@@ -2354,7 +2542,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Robert is daring, prompt, firm, and kind, and he wins respect from officers and love from comrades: he fits military life well.
+
+A says he sought attention; C invents mistakes.
 
 94.
 
@@ -2378,7 +2568,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text defines wave-particle duality: particles show wave-like or particle-like behavior depending on the experiment, as the double-slit experiment shows.
+
+D contradicts the text. C overstates one example.
 
 95.
 
@@ -2402,7 +2594,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says entanglement \"challenges classical notions of causality.\"
+
+A and D are details; C contradicts \"groundbreaking discoveries.\"
 
 96.
 
@@ -2426,7 +2620,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The treaty ended wars and set up the sovereignty of nation-states with non-interference in each other's affairs.
+
+D contradicts \"turning point.\" B and C are garbled.
 
 97.
 
@@ -2450,7 +2646,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text ends by saying the theory sheds light on how people deal with inconsistencies and make decisions.
+
+A says actions; the text says beliefs. D contradicts \"far-reaching implications.\"
 
 98.
 
@@ -2474,7 +2672,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Intertextuality is prominent and refers to the web of connections between literary works.
+
+B says only consciously; D contradicts \"dynamic.\"
 
 99.
 
@@ -2498,7 +2698,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Brooke hands Dorothea to Casaubon, but privately he finds it \"wonderful that she should like him\" and only thinks the match is \"perhaps better\" because she refused Chettam. His approval is outward; inwardly he has doubts.
+
+A says he's convinced they suit each other. D says he warns her, but he never does.
 
 100.
 
@@ -2522,7 +2724,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Cave sediment, low oxygen, and petroleum and tar from the Woodford Shale all helped preserve Richards Spur fossils.
+
+A says \"only site\"; C reverses the effect of the tar; D contradicts \"rare.\"
 
 101.
 
@@ -2546,7 +2750,7 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains why they're bizarre: they're huge and \"completely lacked mouths and guts.\"
 
 102.
 
@@ -2570,7 +2774,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Bacteria live nearly everywhere, but \"no surface on earth is naturally sterile, apart from\" very hot places like volcanoes.
+
+B ignores that exception. C reverses the trend; D contradicts \"give or take a digit.\"
 
 103.
 
@@ -2594,7 +2800,7 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Boxes, purse, and bag are all described as hard metal. Her nasty disposition isn't one of the metallic objects.
 
 104.
 
@@ -2618,7 +2824,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lunar eclipses are visible over half the Earth, while total solar eclipses are seen only along a narrow belt, so more people see lunar eclipses.
+
+D reverses the areas.
 
 105.
 
@@ -2642,7 +2850,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Thus we disagree, and government is the resultant of all these diverse views\"; democracy is \"a life, a spirit, a growth,\" not a fixed rule.
+
+D is called not a dogma; A and C aren't stated.
 
 106.
 
@@ -2666,7 +2876,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tyrrell's team found no known virus, proved the samples caused colds, grew B814 only in a special tracheal culture, and reported it unrelated to known viruses.
+
+C contradicts the difficulties. D says it was influenza.
 
 107.
 
@@ -2690,7 +2902,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. CS-545 adds carbon to silicon and reaches record 34% efficiency, making it promising for future solar cells.
+
+A and D deny the improvement. C reverses the main benefit.
 
 108.
 
@@ -2714,7 +2928,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Dunnigan is one example of Black journalism's rich US history, which the NABJ preserves and honors.
+
+A and C mention other countries. D says 1900s; it was 1975, but that's a detail anyway.
 
 109.
 
@@ -2738,7 +2954,7 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Moody worked as an NSA cryptanalyst, and Baginski entered cryptology/intelligence as well.
 
 110.
 
@@ -2762,7 +2978,7 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Peppers produce capsaicin \"possibly to deter mammalian herbivores,\" protecting the plant from being eaten.
 
 111.
 
@@ -2786,7 +3002,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator says it's the \"fixed idea of each member of the crew\" that he does everything; Harris and George are examples.
+
+A, C, and D aren't supported.
 
 112.
 
@@ -2810,7 +3028,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains the purr-versus-roar difference through the hyoid bone: rigid in wildcats, flexible and ligament-attached in leopards.
+
+B and D are details; A ignores the hypothesis.
 
 113.
 
@@ -2834,7 +3054,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Most models lack \"calibration... using real-world data\"; this study used videos of real commuters to fix that.
+
+A, B, and C aren't mentioned.
 
 114.
 
@@ -2858,7 +3080,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. She takes coins \"from the belt of some drunken sailor\" and uses them to buy honey-cakes.
+
+D contradicts her neglectful parents.
 
 115.
 
@@ -2882,7 +3106,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Eel DNA shows there are many eels, not that there's a giant one, and \"no one can say for sure.\"
+
+A, B, and C aren't mentioned.
 
 116.
 
@@ -2906,7 +3132,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Delaney calls the work \"part of a larger plan\" to fight many diseases with cord-blood cells: an early step in a bigger initiative.
+
+A says a single catastrophe. C goes beyond the text.
 
 117.
 
@@ -2930,7 +3158,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Glasgow's early deaths are serious (\"it's about grief\") and their cause \"remained a mystery.\"
+
+A captures the jokes but not the seriousness Walsh insists on. D says illusory.
 118.
 
 The intellectual odyssey of Dr. Helena Markov and Professor Amir Rashid manifests as a paradigmatic juxtaposition, illuminating the nuanced divergences in their conceptual approaches to the quantum entanglement phenomenon. Dr. Markov, ensconced in the traditional Copenhagen interpretation, postulates that the observer-centric perspective is quintessential in unraveling the enigmatic nature of quantum mechanics. Her treatises, replete with empirical rigor, advocate for a deterministic universe where observer-induced collapse plays a pivotal role. In contrast, Professor Rashid, a vanguard of the many-worlds interpretation, espouses a radical ontological perspective, positing that each quantum event bifurcates reality into a multiplicity of coexisting universes. His theoretical framework, eschewing the need for an observer, delves into the realms of metaphysical speculation, challenging the epistemological boundaries of quantum mechanics. The academic discourse between these two luminaries, steeped in erudition and theoretical profundity, offers a fertile ground for scholarly debate, underscoring the intrinsic pluralism inherent in the pursuit of scientific truth.
@@ -2953,5 +3183,7 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text presents two contrasting interpretations and ends by calling their debate a sign of \"the intrinsic pluralism\" in science.
+
+A, B, and C describe one side or one detail.
 `});
