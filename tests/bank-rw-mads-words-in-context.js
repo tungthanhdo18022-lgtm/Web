@@ -3004,7 +3004,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The tradition goes back to the Native Hawaiians' traditional stories. \"Traces back\" fits.
+
+A, C, and D don't express origin.
 
 116.
 
@@ -3028,7 +3030,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. She loves bold colors, so her artworks are bright. \"Vivid\" fits.
+
+A, B, and C don't fit.
 
 117.
 
@@ -3052,7 +3056,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The campaign sparked demand and sales surged. \"Catalyzing\" means triggering.
+
+A, C, and D don't fit.
 
 118.
 
@@ -3076,7 +3082,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Their achievements produced awe. \"Engender\" means cause.
+
+A, B, and D don't fit.
 
 119.
 
@@ -3100,7 +3108,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. To see the high kite, he tilts his head back.
+
+B, C, and D don't fit as precisely.
 
 120.
 
@@ -3124,7 +3134,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Few buildings are as large as this mosque. \"Match\" means equal.
+
+A, B, and C don't fit.
 
 121.
 
@@ -3148,7 +3160,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second half stresses that his works were far from the center of Islamic philosophy, which explains doubts that others imitated them.
+
+A, B, and D don't connect to the distance point.
 
 122.
 
@@ -3172,7 +3186,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The exchange helps small companies thrive. \"Nurture\" fits.
+
+A, B, and D don't fit.
 
 123.
 
@@ -3196,7 +3212,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Unlike Xu, Qi used traditional techniques. \"Embraced\" fits.
+
+B, C, and D don't fit.
 
 124.
 
@@ -3220,7 +3238,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Although... universal\" contrasts with being tied to Hawaiian tradition. \"Inextricable from\" means inseparable.
+
+B, C, and D don't fit.
 
 125.
 
@@ -3244,7 +3264,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Paired with labeling outcomes \"immoral,\" the blank must be dismissive. \"Sneer at\" fits.
+
+B, C, and D are neutral or positive.
 
 126.
 
@@ -3268,7 +3290,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Building teachers' ability for new curricula. \"Capacity building\" fits.
+
+B, C, and D don't fit.
 
 127.
 
@@ -3292,7 +3316,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The crisis interrupted the old system, which created a chance for change. \"An opportunity\" fits.
+
+A, C, and D don't fit as well.
 
 128.
 
@@ -3328,7 +3354,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Love means suffering, and \"throe\" means a spasm of pain. \"Agony\" fits.
+
+A, C, and D don't fit.
 
 129.
 
@@ -3352,7 +3380,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Congress depends on regulators to enforce the rules. \"Relies on\" fits.
+
+A, C, and D don't fit.
 
 130.
 
@@ -3376,7 +3406,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. He could arrange visits as he liked. \"Command\" means control.
+
+B, C, and D don't fit.
 
 131.
 
@@ -3400,7 +3432,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"While some... for others it was impossible\" contrasts with staying to watch eggs. \"Looked after\" fits.
+
+A, B, and C don't fit the contrast.
 
 132.
 
@@ -3424,7 +3458,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. She repeatedly claimed these losses. \"Maintained\" means asserted.
+
+A, B, and D don't fit.
 
 133.
 
@@ -3448,7 +3484,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Subjects weren't told the true purpose. \"Ignorant\" means unaware.
+
+B is the opposite. C and D don't fit.
 
 134.
 
@@ -3472,7 +3510,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 70% of US offices are open concept, so companies took up the design. \"Adopted\" fits.
+
+A, B, and D don't fit.
 
 135.
 
@@ -3496,7 +3536,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. They see crying as unmanly by nature. \"Inherently\" fits.
+
+A, C, and D don't fit.
 
 136.
 
@@ -3520,7 +3562,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Despite\" contrasts the communities almost disappearing with the legacy they leave. \"Vanished\" fits.
+
+A, B, and D don't fit as well.
 
 137.
 
@@ -3544,7 +3588,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. They eat meat only when they can afford it, so they're vegetarians unwillingly. \"Reluctant\" fits.
+
+A, B, and C suggest choice.
 
 138.
 
@@ -3568,7 +3614,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The hall could seat everyone. \"Commodious\" means roomy.
+
+A, B, and C don't fit.
 
 139.
 
@@ -3592,7 +3640,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. She grudgingly agreed to follow the decision. \"Abide by\" fits.
+
+B is too positive. C and D don't fit.
 
 140.
 
@@ -3616,7 +3666,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. He didn't believe a word. \"Incredulous\" means unbelieving.
+
+A, C, and D don't fit.
 
 141.
 
@@ -3640,7 +3692,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Discordant horns make a harsh mix of sounds. \"Cacophony\" fits.
+
+A is an adjective. B and D don't fit.
 
 142.
 
@@ -3664,7 +3718,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Reviewers often disagree, which is why vetoes would help. \"Quarrel\" fits.
+
+B, C, and D don't fit.
 
 143.
 
@@ -3688,7 +3744,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. An orchestral work arranged for piano is an adaptation.
+
+A, B, and D don't fit.
 
 144.
 
@@ -3712,7 +3770,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The aura seizes the person before a seizure. \"Grips\" fits.
+
+A, C, and D don't fit.
 
 145.
 
@@ -3736,7 +3796,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Everyone rushes out with pots. \"Congregation\" here means a crowd.
+
+A and D are religious meanings. C doesn't fit.
 
 146.
 
@@ -3760,7 +3822,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Arduous and strenuous\" labor makes it difficult.
+
+B is partly true but misses the effort. C and D don't fit.
 
 147.
 
@@ -3784,7 +3848,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. An autobiography is patterned after another person's life story. \"Narrative\" fits.
+
+A, B, and C don't fit.
 
 148.
 
@@ -3808,7 +3874,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To recover tax revenue on spirits, they wanted to end prohibition. \"Abrogate\" means repeal.
+
+A is the opposite. C and D don't fit.
 
 149.
 
@@ -3832,7 +3900,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Instead of straightforward, the tax code is complicated. \"Labyrinth\" fits.
+
+A, B, and D don't fit.
 
 150.
 
@@ -3856,7 +3926,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A factual, nonconfrontational editorial aims to correct the article.
+
+A and B are too confrontational. D supports.
 
 151.
 
@@ -3880,7 +3952,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The old, gray years are the twilight years. \"Crepuscular\" means of twilight.
+
+A, B, and C don't fit.
 
 152.
 
@@ -3904,7 +3978,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. To boost ratings, loyalists flood the media with praise. \"Accolades\" fits.
+
+B is neutral. C and D aren't implied.
 
 153.
 
@@ -3928,7 +4004,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tourists can easily recognize the influence. \"Palpable\" means clearly felt.
+
+A, C, and D don't fit.
 
 154.
 
@@ -3952,7 +4030,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Between growing and declining is unchanging. \"Static\" fits.
+
+B, C, and D don't fit.
 
 155.
 
@@ -3976,7 +4056,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. His writing is easily accessible. \"Readily\" fits.
+
+B, C, and D don't fit.
 
 156.
 
@@ -4002,7 +4084,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The next generation won't blame us for what we did. \"Charge\" means accuse.
+
+B, C, and D don't fit.
 
 157.
 
@@ -4026,7 +4110,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says success comes from collaboration, so winners don't work in isolation.
+
+A, B, and D don't fit.
 
 158.
 
@@ -4050,7 +4136,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Corpora show how common a word is. \"Pervasive\" means widespread.
+
+B, C, and D don't fit.
 
 159.
 
@@ -4074,7 +4162,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. She \"played with fire\" and lived in a time open to change. \"Experimenting\" fits.
+
+B, C, and D don't fit.
 
 160.
 
@@ -4098,7 +4188,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Water so hot it felt cold shows two opposites meeting. \"Polarity\" means opposites.
+
+A, B, and C don't fit.
 
 161.
 
@@ -4122,7 +4214,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mountains and rain forest fortify the country. \"Impenetrable\" fits.
+
+B, C, and D don't fit.
 
 162.
 
@@ -4146,7 +4240,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Her friends were very different, so she didn't choose carefully. \"Indiscriminate\" fits.
+
+A, C, and D don't fit.
 
 163.
 
@@ -4170,7 +4266,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Rings symbolizing promises are votive (expressing a vow).
+
+A, B, and C don't fit.
 
 164.
 
@@ -4194,7 +4292,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Weather that needs umbrellas and sunglasses keeps changing. \"Kaleidoscopic\" fits.
+
+A, B, and C don't fit.
 
 165.
 
@@ -4218,7 +4318,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Charging very high interest is usury.
+
+A, C, and D don't fit.
 
 166.
 
@@ -4242,7 +4344,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A bitter antagonist who ends up alone felt ill will. \"Malevolence\" fits.
+
+A, C, and D don't fit.
 
 167.
 
@@ -4266,7 +4370,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. He was cautious and stayed anonymous. \"Wary\" fits.
+
+B is weaker. C and D don't fit.
 
 168.
 
@@ -4290,7 +4396,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The jury felt he wasn't to blame. \"Culpable\" fits.
+
+A, B, and C don't fit.
 
 169.
 
@@ -4314,7 +4422,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Harsh comments left her feeling low. \"Malaise\" fits.
+
+A, B, and C don't fit.
 
 170.
 
@@ -4338,7 +4448,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Their loud shouting drowned out actors. \"Vociferations\" fits.
+
+B, C, and D don't fit.
 
 171.
 
@@ -4362,7 +4474,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The kittens let children carry and dress them, so they were calm. \"Placid\" fits.
+
+A, B, and D don't fit.
 
 172.
 
@@ -4386,7 +4500,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Her reckless habits invite disaster. \"Court\" means provoke.
+
+A, B, and D are legal meanings.
 
 173.
 
@@ -4410,7 +4526,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. An emperor becoming a gardener was humbled by life's changes. \"Humbled... vicissitudes\" fits.
+
+A, B, and D don't fit.
 
 174.
 
@@ -4434,7 +4552,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. They exercise good judgment, so their sense is dependable. \"Reliable\" fits.
+
+A, B, and D are negative.
 
 175.
 
