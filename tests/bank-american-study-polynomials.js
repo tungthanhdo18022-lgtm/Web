@@ -32,7 +32,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x(xy)³(x/y) = x · x³y³ · x/y. Multiply the x's: x¹⁺³⁺¹ = x⁵. The y's: y³/y = y². Result: x⁵y².
 
 
 2.
@@ -55,7 +55,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Find two numbers that multiply to −48 and add to −8: −12 and 4. So x² − 8x − 48 = (x − 12)(x + 4).
 
 
 3.
@@ -71,7 +71,7 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -6. Factor: 3x(x² − 3x − 18) = 3x(x − 6)(x + 3). The factors of the form x + k are x (k = 0), x − 6 (k = −6), and x + 3 (k = 3). The smallest k is −6.
 
 
 4.
@@ -94,7 +94,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 4x⁴ = (2x²)², 9 = 3², and the middle term −12x² = −2(2x²)(3). So it is a perfect square: (2x² − 3)².
 
 
 5.
@@ -117,7 +117,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² − 4 = (x − 2)(x + 2). Cancel x + 2: 2(x − 2) = 2x − 4.
 
 
 6.
@@ -140,7 +140,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 2x³ + 8 = 62, so 2x³ = 54, x³ = 27, and x = 3.
 
 
 7.
@@ -163,7 +163,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Combine like terms: (3x² + 4x²) + (−3x − 8x) = 7x² − 11x.
 
 
 8.
@@ -186,7 +186,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Every term has a factor of 5: 10x² + 20x + 25 = 5(2x² + 4x + 5).
 
 
 9.
@@ -201,7 +201,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. The x² term of (ax + 2)(bx − 3) is abx². It must equal 4x², so ab = 4.
 
 
 10.
@@ -225,7 +225,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The solutions are x = −4, 3, and 9. Their sum is −4 + 3 + 9 = 8.
 
 
 11.
@@ -250,7 +250,9 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph crosses the x-axis at x = −3, 0, and 5, so the factors are x, x + 3, and x − 5. The graph starts high on the left and ends low on the right, so the leading coefficient is negative: −a(x)(x + 3)(x − 5).
+
+A and C have the wrong zeros. D has degree 4, so both ends would point the same way.
 
 
 12.
@@ -275,7 +277,9 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph crosses the x-axis at x = −4 and x = −1. A zero at x = −1 means x + 1 is a factor.
+
+The graph does not cross at 5, −2, or 4.
 
 
 13.
@@ -298,7 +302,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (x − 2)²(x + 2)² = [(x − 2)(x + 2)]² = (x² − 4)² = x⁴ − 8x² + 16.
 
 
 14.
@@ -315,7 +319,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. Combine: 5x⁴ + (1 − 3)x³ + (−4 − 1)x² + 8x = 5x⁴ − 2x³ − 5x² + 8x. So c = −5 and d = 8, and c + d = 3.
 
 
 15.
@@ -340,7 +344,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 3x² + 13x − 30 = (3x − 5)(x + 6). Check: 18x − 5x = 13x. So a = 5, b = 6, and a + b = 11.
 
 
 16.
@@ -363,7 +367,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (3a² + 6b²)² = (3a²)² + 2(3a²)(6b²) + (6b²)² = 9a⁴ + 36a²b² + 36b⁴.
 
 
 17.
@@ -378,7 +382,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. Substitute (3, 8): 27 − 9b − 3 + 2 = 8, so 26 − 9b = 8 and b = 2.
 
 
 18.
@@ -403,7 +407,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 4x⁴ = (2x²)², 25y² = (5y)², and 20x²y = 2(2x²)(5y). So it equals (2x² + 5y)².
 
 
 19.
@@ -420,7 +424,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 64. (2x + 3)² − (4x − 7) = 4x² + 12x + 9 − 4x + 7 = 4x² + 8x + 16. So a = 4, c = 16, and ac = 64.
 
 
 20.
@@ -437,7 +441,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12/5. Take square roots: 2(x − 3) = ±3(x − 2). With +: 2x − 6 = 3x − 6, so x = 0. With −: 2x − 6 = −3x + 6, so x = 12/5. The positive solution is 12/5.
 
 
 21.
@@ -460,7 +464,7 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. y + yz = y(1 + z) = (x + 1/2)(2x − 2) = 2x² − 2x + x − 1 = 2x² − x − 1.
 
 
 22.
@@ -483,7 +487,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 3(x² − 3x − 10) + 2(x² + 4x + 3) = 3x² − 9x − 30 + 2x² + 8x + 6 = 5x² − x − 24.
 
 
 23.
@@ -514,7 +518,7 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The zeros of (x + 1)(x − 2)(x + 4) are x = −1, 2, and −4. Only graph B crosses the x-axis at −4, −1, and 2. It also rises to the right, matching a positive leading coefficient.
 
 
 24.
@@ -537,7 +541,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Factor out −4x: −4x² − 12x = −4x(x + 3).
 
 
 25.
@@ -560,7 +564,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x^(5/2) means the square root of x⁵: √(x⁵).
 
 
 26.
@@ -583,7 +587,7 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. FOIL: 5x² − (1/4)x − (5/2)x + 1/8. −1/4 − 10/4 = −11/4. Result: 5x² − (11/4)x + 1/8.
 
 
 27.
@@ -606,7 +610,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 3q(q − 5r + 3) = 3q² − 15qr + 9q. 7r(q − 5r + 3) = 7qr − 35r² + 21r. Add: 3q² + 9q − 8qr − 35r² + 21r.
 
 
 28.
@@ -621,7 +625,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. Move all terms to one side: (x − 2)² − 4(x − 2) = 0, so (x − 2)(x − 6) = 0. x = 2 or x = 6; either is accepted.
 
 
 29.
@@ -645,7 +649,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (3x² + 7) + (3x + 3) = 3x² + 3x + 10.
 
 
 30.
@@ -668,7 +672,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. P(2) = 16 − 40 − 10 + 6 + 4k = −28 + 4k. Set it equal to −20: 4k = 8, so k = 2.
 
 
 31.
@@ -691,7 +695,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Add like terms: 3x⁵ + 12x³ + (4 − 2)x² + (8 + 6) = 3x⁵ + 12x³ + 2x² + 14.
 
 
 32.
@@ -716,7 +720,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Set each factor to 0: 2x − 1 = 0 gives x = 1/2, and x + 2 = 0 gives x = −2.
 
 
 33.
@@ -739,7 +743,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Common denominator 6x²: 4/(6x²) − 1/(6x²) = 3/(6x²) = 1/(2x²).
 
 
 34.
@@ -762,7 +766,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Set x² = 9x − 8: x² − 9x + 8 = 0, so (x − 1)(x − 8) = 0. The sum is 1 + 8 = 9.
 
 
 35.
@@ -785,7 +789,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (−4x³)^(2/3) = ((−4x³)²)^(1/3) = (16x⁶)^(1/3) = x² · ∛16 = x² · 2∛2 = 2x²∛2.
 
 
 36.
@@ -808,7 +812,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. FOIL: 6x² + 9x + 4x + 6 = 6x² + 13x + 6.
 
 
 37.
@@ -831,7 +835,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (3x + 2)² = 9x² + 12x + 4. Subtract 6x² + 5x: 3x² + 7x + 4.
 
 
 38.
@@ -854,7 +858,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(1) = 2 − 5 + 6 = 3.
 
 
 39.
@@ -877,7 +881,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Factor out x(2x − 3)(x + 1): what remains is (2x − 3) − (x − 1) = x − 2. So a = −2.
 
 
 40.
@@ -900,7 +904,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(−1) = −1 + 3 + 6 − 1 = 7.
 
 
 41.
@@ -923,7 +927,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (3 + 4)x⁴ + (2 + 7)x³ = 7x⁴ + 9x³.
 
 
 42.
@@ -938,7 +942,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 210. h(x) = (x + 5)(x − 6)(x − 7). The constant term is 5 × (−6) × (−7) = 210.
 
 
 43.
@@ -961,7 +965,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x⁴ − 16 = (x² − 4)(x² + 4) = (x − 2)(x + 2)(x² + 4). Cancel x − 2: (x + 2)(x² + 4).
 
 
 44.
@@ -984,7 +988,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 2x² − 2 + 3x² + 6 = 5x² + 4.
 
 
 45.
@@ -1007,7 +1011,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 4x² + 20x + 25 = (2x + 5)², so 2x + 5 is a factor.
 
 
 46.
@@ -1022,7 +1026,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 80. (x − 8)² + (2x + 4)² = x² − 16x + 64 + 4x² + 16x + 16 = 5x² + 80. This is 80 more than 5x².
 
 
 47.
@@ -1047,7 +1051,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (2x⁵ − x⁵) + (−4x⁴ + x⁴) = x⁵ − 3x⁴.
 
 
 48.
@@ -1070,7 +1074,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x² − 3² = (x − 3)(x + 3). Cancel x − 3: 1/(x + 3).
 
 
 49.
@@ -1085,7 +1089,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0. The graph of y = x² is symmetric about the y-axis. A horizontal line above the vertex meets it at x = √k and x = −√k, which add to 0 (a line through the vertex meets it only at 0). So the total is 0.
 
 
 50.
@@ -1100,7 +1104,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/2. For ax² + bx + c = 0, the sum of the solutions is −b/a = 3/2.
 
 
 51.
@@ -1125,7 +1129,7 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The vertex of y = (x + k)² is at x = −k. The graph's vertex is at x = −3, so −k = −3 and k = 3.
 
 
 52.
@@ -1140,7 +1144,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. Left side: 2x³ + 2a + 2b. Matching terms: c = 2 and 2a + 2b = 12, so a + b = 6. a + b + c = 8.
 
 
 53.
@@ -1155,7 +1159,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. Let u = x − 1: 8u² = 80u, so 8u(u − 10) = 0. u = 0 or u = 10; either is accepted.
 
 
 54.
@@ -1178,7 +1182,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The zeros are x = 0, −13, and 14, three different values, so the graph meets the x-axis at 3 points.
 
 
 55.
@@ -1201,7 +1205,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Distribute the minus sign: x³ − 2x² − 3.
 
 
 56.
@@ -1224,7 +1228,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x³(x² − 1) + 2(x² − 1) = x⁵ − x³ + 2x² − 2.
 
 
 57.
@@ -1247,7 +1251,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The vertex moves from (3, 8) to (5, 5): 2 units right and 3 units down.
 
 
 58.
@@ -1270,7 +1274,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Distribute the minus: 3x²y + 5x − 3x²y² + 2x²y = −3x²y² + 5x²y + 5x.
 
 
 59.
@@ -1293,7 +1297,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Factor out 4x²: 4x³ + 8x² = 4x²(x + 2).
 
 
 60.
@@ -1308,7 +1312,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. The sum of the solutions is −b/a = 6/1 = 6.
 
 
 61.
@@ -1331,7 +1335,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The x² terms are −3x² and −2x², which add to −5x². So a = −5.
 
 
 62.
@@ -1346,7 +1350,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. The solutions are 0, −3, and b. Their sum: −3 + b = 5, so b = 8.
 
 
 63.
@@ -1361,7 +1365,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Move everything to one side: (x − 5)(x + 2) − (x + 2) = 0, so (x + 2)(x − 6) = 0. The solutions are −2 and 6, and their sum is 4.
 
 
 64.
@@ -1386,7 +1390,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. h(x) = 2x⁵ + (a + s)x⁴ + (b + t)x³. To be divisible by x⁴, every term needs at least x⁴, so the x³ term must vanish: b + t = 0.
 
 
 65.
@@ -1410,7 +1414,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 4(4x² + 12x + 9) + 2x = 16x² + 48x + 36 + 2x = 16x² + 50x + 36.
 
 
 66.
@@ -1434,7 +1438,7 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The y-intercept gives d = 2. The x-intercept gives 0 = 27a + 18 + 15 + 2, so 27a = −35 and a = −35/27.
 
 
 67.
@@ -1459,7 +1463,7 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph touches the x-axis at x = 1 without crossing (double root), and crosses at x = 2 and x = 4. So the factors are (x − 1)², (x − 2), and (x − 4). The graph is negative far to the right, so the leading coefficient is negative. Check x = 3: −(4)(1)(−1) = 4, which matches the graph.
 
 
 68.
@@ -1484,7 +1488,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. h(x) = (4x² − 7x + 3) − (2x² − 5x − 4) = 2x² − 2x + 7. 2h(x) = 4x² − 4x + 14.
 
 
 69.
@@ -1509,7 +1513,7 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Factor f by grouping: x²(x + 2) − 16(x + 2) = (x + 2)(x − 4)(x + 4). g = (x + 2)(x + 4) has zeros −2 and −4. The third zero of f is 4, so (4, 0).
 
 
 70.
@@ -1532,7 +1536,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 10x/y = 10(a − b)(a + b) / [2(a − b)] = 5(a + b) = 5a + 5b.
 
 
 71.
@@ -1555,7 +1559,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(1) = 1 − 1 + p − 3 = 0, so p = 3.
 
 
 72.
@@ -1580,7 +1584,7 @@ Skill: Polynomials
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(x) − (2x + 4) = x³ − x² − 6x = x(x − 3)(x + 2). On −2 < x < 0, x is negative, x − 3 is negative, and x + 2 is positive, so the product is positive. On 0 < x < 2 it is negative. So f(x) > 2x + 4 for −2 < x < 0.
 
 
 73.
@@ -1603,7 +1607,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Numerator: 1 + 1/(x + 1) = (x + 2)/(x + 1). Denominator: 1 − 1/(x − 1) = (x − 2)/(x − 1). Divide: (x + 2)(x − 1)/[(x + 1)(x − 2)].
 
 
 74.
@@ -1618,7 +1622,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/2. Group: x²(2x − 3) + 2(2x − 3) = (x² + 2)(2x − 3). x² + 2 is never 0, so 2x − 3 = 0 and x = 3/2.
 
 
 75.
@@ -1641,7 +1645,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. y³/y⁻² = y⁵, and x^(−1/3) = 1/∛x. Result: y⁵/∛x.
 
 
 76.
@@ -1664,7 +1668,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 2x − 4 = 2(x − 2) and −x + 3 = −(x − 3). So x(2x − 4)(−x + 3) = −2x(x − 2)(x − 3).
 
 
 77.
@@ -1687,7 +1691,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. By the Remainder Theorem, the remainder is the value at x = 4: 16 − 20 + 6 = 2.
 
 
 78.
@@ -1710,7 +1714,9 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. g(−x) = −g(x) means only odd powers of x. g(x) = x³ gives g(−2) = −8 ✓.
+
+x³ − x gives g(−2) = −6. C and D are not odd functions.
 
 
 79.
@@ -1733,7 +1739,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Let u = x − 2: u² − 6u + 9 = (u − 3)² = 0, so u = 3 and x = 5.
 
 
 80.
@@ -1756,7 +1762,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Take the square root of each factor: √16 = 4, (x⁹)^(1/2) = x^(9/2), (y³)^(1/2) = y^(3/2).
 
 
 81.
@@ -1779,7 +1785,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. FOIL: x² + 5x − 3x − 15 = x² + 2x − 15.
 
 
 82.
@@ -1802,7 +1808,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Distribute the minus: 3x²y + 5x − 3x²y² + 2x²y = −3x²y² + 5x²y + 5x.
 
 
 83.
@@ -1825,7 +1831,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 6xy(y + 3x) = 6xy² + 18x²y. 2x(3xy + y²) = 6x²y + 2xy². Subtract: 4xy² + 12x²y.
 
 
 84.
@@ -1848,7 +1854,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Multiply by x − 3: −2x² + 5x + 10 = A(x − 3) + 7, so A(x − 3) = −2x² + 5x + 3 = −(2x + 1)(x − 3). A = −2x − 1.
 
 
 85.
@@ -1871,7 +1877,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 1/(x − 2) + 1/(x + 2) = [(x + 2) + (x − 2)]/(x² − 4) = 2x/(x² − 4). Its reciprocal is (x² − 4)/(2x).
 
 86.
 
@@ -1895,7 +1901,7 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Group: 2w(3y − z) + x(3y − z) = (2w + x)(3y − z). a = 2, b = 3, a + b = 5.
 
 87.
 
@@ -1909,6 +1915,6 @@ Skill: Polynomials
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 56. (9x + 5y)(−11x + 3y) = −99x² + 27xy − 55xy + 15y² = −99x² − 28xy + 15y². Times 2: −198x² − 56xy + 30y². So b = 56.
 
 `});
