@@ -1672,7 +1672,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The mean (11,000 dollars) is much higher than the median (7,000 dollars). A few very expensive cars pull the mean up but barely change the median.
 
 
 66.
@@ -1695,7 +1695,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. She needs 1,000 − 550 = 450 more contacts. 450 ÷ 25 = 18 per week.
 
 
 67.
@@ -1718,7 +1718,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The lift rose 225 − 180 = 45 pounds over 24 − 6 = 18 days. 45 ÷ 18 = 2.5 pounds per day.
 
 
 68.
@@ -1743,7 +1743,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Data set 1 is piled up near its center, with only a few values at the ends. Data set 2 has more values far from its center. Less spread means a smaller standard deviation, so data set 1's is less.
 
 
 69.
@@ -1776,7 +1776,9 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Group 1 total: 1(25) + 2(80) + 3(50) + 4(35) + 5(10) = 525, mean 2.625. Group 2 total: 1(80) + 2(50) + 3(35) + 4(10) = 325, mean 1.625. Group 1 has the greater mean.
+
+Group 2 has the same frequencies, just shifted one hour lower.
 
 
 70.
@@ -1799,7 +1801,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Total of 7 scores: 7 × 1,320 = 9,240. Add 1,460: 10,700. New mean = 10,700/8 = 1,337.5, about 1,340.
 
 
 71.
@@ -1824,6 +1826,6 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 2.23 is larger than every value, so the mean and range increase, and the standard deviation increases because 2.23 is far from the mean. The old median (12 values) is (1.39 + 1.39)/2 = 1.39. The new median (13 values) is the 7th value, still 1.39.
 
 `});
