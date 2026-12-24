@@ -462,7 +462,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: The correct answer is 3/4. Using the right triangle in the figure, angle C equals the angle whose opposite side is BD = 6 and adjacent side is AD = 8, so tan C = 6/8 = 3/4.
+Explanation: The correct answer is 3/4. Angle BAC is a right angle and AD is perpendicular to CB. In right triangle ABC, angle C = 90° − B, and in right triangle ABD, angle BAD = 90° − B. So angle C = angle BAD, and tan C = tan(BAD) = BD/AD = 6/8 = 3/4.
 
 
 22.
