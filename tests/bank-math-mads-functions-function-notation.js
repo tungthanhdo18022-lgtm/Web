@@ -21,7 +21,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Let u = 3x: f(u) = 2u − 16, slope 2. Shifting horizontally does not change the slope, so g also has slope 2.
 
 
 2.
@@ -37,7 +37,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The V-shaped graph has its vertex at (−2, −1). y = |x − h| + k has vertex (h, k), so y = |x + 2| − 1.
 
 
 3.
@@ -51,7 +51,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. t = 12.25 − 1 = 11.25, and the ceiling of 11.25 is 12. C = 0.40 + 0.20(12) = 2.80.
 
 
 4.
@@ -65,7 +65,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 2 and −18 are the same distance (10) from x = −8, so f(−18) = f(2) = −2.
 
 
 5.
@@ -75,7 +75,7 @@ Answer: 5.6
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5.6. g(x) = (2/5)(x − 3) − 3 + a. g(1) = −0.8 − 3 + a = 4, so a = 7.8. g(5) = 0.8 − 3 + 7.8 = 5.6.
 
 
 6.
@@ -89,7 +89,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² − 2x + k = (x − 1)² + (k − 1): right 1 unit and up k − 1 units.
 
 
 7.
@@ -99,7 +99,7 @@ Answer: 61
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 61. g(10) = f(20) − 1 = 62 − 1 = 61.
 
 
 8.
@@ -113,7 +113,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A(19) = 2,888 means a base of 19 cm gives an area of 2,888 cm².
 
 
 9.
@@ -127,7 +127,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (a² − 4)/3 = 15, so a² = 49 and a = 7. g(16) = (256 − 4)/3 = 84.
 
 
 10.
@@ -141,7 +141,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Let u = 2x + 3: f(u) = 15 − 8(u − 3) = 39 − 8u. g(x) = 39 − 8(36 − x) = 8x − 249, slope 8.
 
 
 11.
@@ -157,7 +157,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The parabola has vertex (3, −12) and passes through (0, 0): y = (4/3)(x − 3)² − 12. At x = 1: (4/3)(4) − 12 = −20/3. Table C matches.
 
 
 12.
@@ -173,7 +173,7 @@ Answer: 1
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1. f(1) = 2/2 = 1. f(3) = 8/6 = 4/3 and f(−3) = −10/6. Only x = 1 gives 1, so k = 1.
 
 
 13.
@@ -193,7 +193,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The table values fit a line: slope (1.5 − 1)/2 = 0.25, and f(−6) = 1 + 0.25(−7) = −0.75 ✓. f(0) = 0.75, so g(0) = 0.75/3 = 0.25.
 
 
 14.
@@ -207,7 +207,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(x) = 3√(8(x − 0.5)) + 6: x is replaced by x − 0.5 (right 0.5), and 6 is added (up 6).
 
 
 15.
@@ -221,7 +221,9 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 3x² = 3(x − 2)² when x² = (x − 2)², so x = 1. The graphs share the point (1, 3).
+
+Both ranges are y ≥ 0 (A), g is f shifted right (C), and both domains are all real numbers (D).
 
 
 16.
@@ -237,7 +239,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph has the axes as asymptotes, so b = 0 and f(x) = 6/x. g(x) = f(x + 4) = 6/(x + 4).
 
 
 17.
@@ -247,7 +249,7 @@ Answer: -28
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -28. s < 0, so |15s| = −15s and f(15s) = −15 − 5 = −20. f(3s) = −3 − 5 = −8. Sum: −28.
 
 
 18.
@@ -261,7 +263,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(x) = 3(x − 1)² − 1 has vertex (1, −1). g has vertex (−3, 1), which is 4 units left and 2 units up from f's vertex.
 
 
 19.
@@ -275,7 +277,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 4x⁴ − 4 = 4, so x⁴ = 2 and x = 2^(1/4) ≈ 1.19.
 
 
 20.
@@ -291,7 +293,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph of g is the graph of f moved 2 units left and 2 units down: g(x) = f(x + 2) − 2.
 
 
 21.
@@ -301,7 +303,7 @@ Answer: 198
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 198. g(0) = f(3) − 234 = (45 + 3 + 384) − 234 = 198.
 
 
 22.
@@ -311,7 +313,7 @@ Answer: 14
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14. f(4) = g(1) + 3 = 11 + 3 = 14.
 
 
 23.
@@ -326,7 +328,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. |17 − 2k| = 3k. Try 17 − 2k = 3k: k = 17/5, and 3k > 0 ✓.
 
 
 24.
@@ -342,7 +344,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The asymptote is x = −4, so f(x) = 6/(x + 4). g(x) = f(x + 4) = 6/(x + 8).
 
 
 25.
@@ -358,7 +360,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The graph of f(x − 2) + 3 is f moved right 2 and up 3, with vertex (−2, −1). So f's vertex is (−4, −4): f(x) = |x + 4| − 4.
 
 
 26.
@@ -374,7 +376,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line through (−2, −3) and (3, 7) has slope 2: f(x) = 2x + 1. The y-intercept of f(x − 3) + 8 is f(−3) + 8 = −5 + 8 = 3.
 
 
 27.
@@ -384,7 +386,7 @@ Answer: -266
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -266. g(0) = f(0) + 4 = (−9)(−6)(−5) + 4 = −270 + 4 = −266.
 
 
 28.
@@ -398,7 +400,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(22) = 0 means √(b − 22) = 0, so b = 22. f(−22) = a√44 < 0 requires a < 0.
 
 
 29.
@@ -418,7 +420,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(x) = g(x)(x + 5): f(−20) = 4(−15) = −60, f(−8) = 0, f(10) = 6(15) = 90. Slope = 150/30 = 5, so f(x) = 5(x + 8) and f(0) = 40.
 
 
 30.
@@ -428,7 +430,7 @@ Answer: 25
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 25. 2³ + 17 = 25.
 
 
 31.
@@ -438,7 +440,7 @@ Answer: 488
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 488. x/2 = 244, so x = 488.
 
 
 32.
@@ -452,7 +454,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. An x-intercept at (6, 0) means f(6) = 0.
 
 
 33.
@@ -466,7 +468,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 3f(−5) = 3(−3) = −9 and g(−5) = −10. −9 − (−10) = 1.
 
 
 34.
@@ -476,7 +478,7 @@ Answer: 77
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 77. (7/10)(20) + 63 = 14 + 63 = 77.
 
 
 35.
@@ -490,7 +492,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 2 + √400 = 2 + 20 = 22.
 
 
 36.
@@ -504,7 +506,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 5|−3| = 15.
 
 
 37.
@@ -519,7 +521,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. √(5a + 6) = −5a needs a ≤ 0. Squaring: 25a² − 5a − 6 = 0, so (5a − 3)(5a + 2) = 0. a = −2/5.
 
 
 38.
@@ -529,7 +531,7 @@ Answer: 16
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. f(0) = (−1)(6)(−2) = 12. g(0) = 12 + 4 = 16.
 
 
 39.
@@ -544,6 +546,6 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Right 4: replace x with x − 4. Down 3: subtract 3. g(x) = (a − 19)/(x − 4) + 5 − 3 = (a − 19)/(x − 4) + 2.
 
 `});

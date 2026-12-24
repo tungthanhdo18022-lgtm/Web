@@ -158,7 +158,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (x + 7)² + (y − 3)² = 81 expands to x² + 14x + y² − 6y + 49 + 9 − 81 = 0. So a = 14, b = −6, c = −23, and a + b + c = −15.
 
 
 11.
@@ -174,7 +174,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. y = 3 − 2k is a horizontal line. The circle's y-values run from −1 − 10 = −11 to −1 + 10 = 9. No solution means the line is above 9 or below −11. k = 8 gives y = −13, below the circle.
+
+k = −3 gives y = 9 (touches the top), k = 0 gives y = 3, and k = 6 gives y = −9: all meet the circle.
 
 
 12.
@@ -188,7 +190,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The segment passes through the center, so it is a diameter and the center is its midpoint. (x + 9)/2 = 6 gives x = 3, and (5 + y)/2 = 3 gives y = 1. x + y = 4.
 
 
 13.
@@ -203,7 +205,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Complete the square: (x + 10)² + (y + 8)² = −20 + 100 + 64 = 144. Radius = 12.
 
 
 14.
@@ -213,7 +215,7 @@ Answer: 72
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 72. The square's diagonal is the circle's diameter: 18√2. A square's side is diagonal/√2 = 18. Perimeter = 4 × 18 = 72.
 
 
 15.
@@ -224,7 +226,7 @@ Answer: -20
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -20. The center is (−a, −b) and the radius is 10. Tangent to both axes means |a| = |b| = 10. The smallest sum is a = b = −10: a + b = −20.
 
 
 16.
@@ -238,7 +240,9 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. r² = (4 − 1)² + (2 − 4)² = 9 + 4 = 13, so (x − 4)² + (y − 2)² = 13.
+
+B uses r instead of r². C and D have the wrong signs for the center.
 
 
 17.
@@ -252,7 +256,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Arcs AB and DA make up a semicircle (B to D), so AB = 60° and DA = 120°. Arc BC is opposite arc DA, so it is also 120°: (120/360)(84π) = 28π.
 
 
 18.
@@ -266,7 +270,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope of the radius from (−2, −4) to (−5, −5): (−1)/(−3) = 1/3. A tangent is perpendicular to the radius, so its slope is −3.
 
 
 19.
@@ -281,7 +285,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (x − 3)² + (y − 6)² = 36 + 9 + 36 = 81, so r = 9. The square's side is the diameter, 18. Perimeter = 72.
 
 
 20.
@@ -293,6 +297,6 @@ Answer: 13343.4
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13343.4. XY is the arc for a 120° central angle: (120/360) × 2π × 6,371 ≈ 13,343.4 km.
 
 `});

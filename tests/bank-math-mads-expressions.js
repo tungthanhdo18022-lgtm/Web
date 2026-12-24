@@ -21,7 +21,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Combine: 2(x + 5) + 3(x − 2) = 5x + 4. r = 5, t = 4, rt = 20.
 
 
 2.
@@ -41,7 +41,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 4p + 9f + 4c = 180. 9f = 180 − 4(p + c), so f = 20 − (4/9)(p + c).
 
 
 3.
@@ -55,7 +55,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x stations use 6x teaspoons and 5 − x stations use 4(5 − x). Total: 6x + 20 − 4x = 2x + 20.
 
 
 4.
@@ -66,7 +66,7 @@ Answer: 440
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 440. (R − S)(R + S) = 84, and both factors must be even (same parity). Options: 2 × 42 gives R = 22, S = 20, RS = 440; 6 × 14 gives R = 10, S = 4, RS = 40. Maximum: 440.
 
 
 5.
@@ -80,7 +80,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. y divides both 15 and 21 and is greater than 1, so y = 3. Then x = 5 and z = 7: z > x > y.
 
 
 6.
@@ -95,7 +95,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Undefined where the denominator is 0: 6x² − 13x − 5 = (3x + 1)(2x − 5) = 0, so x = −1/3 or 5/2.
 
 
 7.
@@ -109,7 +109,9 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. |27 + x³| = 0 when x = −3.
+
+A, B, and C are always at least 50 or √50.
 
 
 8.
@@ -123,7 +125,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The new computer does a/b per hour, which is a/(60b) per minute. The old one does c/d per minute. In m minutes: m(a/(60b) + c/d).
 
 
 9.
@@ -137,7 +139,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 375/15 = 25 groups, costing 25r cents = 0.25r dollars. Total: (1/4)r + m.
 
 
 10.
@@ -151,7 +153,7 @@ Answer: A
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (x − y)(x + y) = 1, so x + y = 1/(x − y). If x − y is between −1 and 0, its reciprocal is less than −1.
 
 
 11.
@@ -161,7 +163,7 @@ Answer: 0.25
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.25. 1/(8x + 12) = 1/(4(2x + 3)) = (1/4)/(2x + 3). k = 1/4.
 
 
 12.
@@ -175,7 +177,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. a = |1/(−1)| = 1 and b = 1/(−1) = −1. a + b = 0.
 
 
 13.
@@ -186,7 +188,7 @@ Answer: 0.09
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.09. 0.36 = 4a, so a = 0.09. (Check: 7(0.09) = 0.63 and 13(0.09) = 1.17.)
 
 
 14.
@@ -200,7 +202,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 1/(x − 6) + 1/(x + 6) = ((x + 6) + (x − 6))/(x² − 36) = 2x/(x² − 36). n = 2x.
 
 
 15.
@@ -215,7 +217,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. xy(x/y) − xy(y) = x² − xy².
 
 
 16.
@@ -230,7 +232,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiply by 12/b: 12ak/b = 7 + m, so m = 12ak/b − 7.
 
 
 17.
@@ -240,7 +242,7 @@ Answer: 4.25
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4.25. In 22.5x + 26.75y = 242, mulch costs 22.50 dollars per cubic yard and river rock 26.75 dollars per ton. Difference: 4.25.
 
 
 18.
@@ -255,7 +257,7 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Divide by 7: (6/7)r = s + t, so s = (6/7)r − t.
 
 
 19.
@@ -270,6 +272,6 @@ Answer: C
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 5(x + 5) + 3(x − 2) = 8x + 19. r = 8, t = 19, rt = 152.
 
 `});
