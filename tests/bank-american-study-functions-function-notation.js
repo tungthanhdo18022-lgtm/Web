@@ -482,7 +482,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. g(x) = −mx − b = −f(x), so the graph of g is the graph of f reflected across the x-axis. Both the slope and the y-intercept change sign. Graph C shows this.
 
 
 21.
@@ -507,7 +507,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The zeros of f are the x-values where the graph touches or crosses the x-axis. Multiplying the zeros read from the graph gives 3/2.
 
 
 22.
@@ -524,7 +524,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. For f(x) = ab^x, f(0) = a. The graph crosses the y-axis at 5, so a = 5.
 
 
 23.
@@ -547,7 +547,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(x) = 2x + 7, so f(2) = 4 + 7 = 11.
 
 
 24.
@@ -570,7 +570,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. From the table, f(4) = 6, so a = 6. Then g(6) = 7.
 
 
 25.
@@ -585,7 +585,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -12. h(x) = (1/4)x − 9 + (3/4)x + 21 = x + 12. Set h(x) = 0: x = −12.
 
 
 26.
@@ -608,7 +608,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. −2a − 3 = 2, so −2a = 5 and a = −5/2.
 
 
 27.
@@ -623,7 +623,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. Slope = (16 − 12)/(1 − (−1)) = 4/2 = 2.
 
 
 28.
@@ -646,7 +646,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(−2) = 2(−2) − 11 = −4 − 11 = −15.
 
 
 29.
@@ -669,7 +669,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(3) = 3(8) = 24, so g(3) = 24 + 5 = 29.
 
 
 30.
@@ -692,7 +692,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 19/21 is the fraction left when the exponent 20t equals 1, that is, t = 1/20 minute = 3 seconds. So 19/21 is the fraction of the fuel remaining 3 seconds after launch.
 
 
 31.
@@ -709,7 +709,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2.4. g(x) = x/2 − 6 + 2x = 2.5x − 6. Set g(x) = 0: x = 6/2.5 = 2.4.
 
 
 32.
@@ -732,7 +732,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(a) + 1 = 4a − 5 + 1 = 4a − 4 = 3a, so a = 4.
 
 
 33.
@@ -757,7 +757,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Find the region labeled prisms on the graph. It lies at about 20°F with very low humidity, so 20°F and 0.02 g/m³ falls inside it.
 
 
 34.
@@ -780,7 +780,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(3) = (3 − 5)(9 − 1) = (−2)(8) = −16.
 
 
 35.
@@ -805,7 +805,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(x) = −(1/2)(x − 4) + 1 = −(1/2)x + 3. The line has a negative slope and a positive y-intercept (3), and it crosses the x-axis at x = 6. Graph B matches.
 
 
 36.
@@ -822,7 +822,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. The y-intercept is 2. The graph passes through another point such as (2, 3), so m = (3 − 2)/(2 − 0) = 1/2.
 
 
 37.
@@ -845,7 +845,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(1) = 2^1 = 2.
 
 
 38.
@@ -870,7 +870,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The two lines are parallel, and g lies 4 units below f at every x. So g(x) = f(x) − 4.
 
 
 39.
@@ -885,7 +885,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 48. f(5) = 15 + 4k = 23, so k = 2. Then f(10) = 30 + 2(9) = 48.
 
 
 40.
@@ -908,7 +908,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. g(9) = 15 + k = 12, so k = −3. Then g(−3) = −5 − 3 = −8.
 
 
 41.
@@ -931,7 +931,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(a − 2) = (a − 2)/a and f(a) = a/(a + 2). Multiplying, the a’s cancel: (a − 2)/(a + 2).
 
 
 42.
@@ -954,7 +954,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. g(0) = b = 8, so g(x) = (1/2)x + 8.
 
 
 43.
@@ -981,7 +981,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The table is symmetric (r(−x) = r(x)) and all values are positive. They grow as x approaches 0 (4 at x = ±1) and shrink farther out (1 at x = ±2). Graph A shows this shape.
 
 
 44.
@@ -1010,7 +1010,9 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(x) = 2x + c has slope 2, and c can be any number. Lines I and III each rise 2 units for every 1 unit to the right, so their slope is 2. Line II rises only 1 unit per unit, so its slope is 1.
+
+Any choice that includes II is wrong because II does not have slope 2.
 
 
 45.
@@ -1033,7 +1035,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 1/144 = 12^(−2), so 12^(−x) = 12^(−2) and x = 2.
 
 
 46.
@@ -1048,7 +1050,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. f(k) = k + 1, so 4k − 5 = k + 1, which gives 3k = 6 and k = 2.
 
 
 47.
@@ -1071,7 +1073,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(4) = (1/2)(12 − 12) = 0.
 
 
 48.
@@ -1096,7 +1098,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(0) is the y-value where the graph crosses the y-axis, which is the point (0, b). So f(0) = b.
 
 
 49.
@@ -1121,7 +1123,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(0) is the y-intercept. From the graph, the curve crosses the y-axis at −6.
 
 
 50.
@@ -1144,7 +1146,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(−2) = (−8) − 2(4) = −16.
 
 
 51.
@@ -1167,7 +1169,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope = (7 − 3)/(9 − 5) = 1. g(x) = x + b with g(5) = 3, so b = −2: g(x) = x − 2.
 
 
 52.
@@ -1190,7 +1192,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Adding 2 shifts the graph up 2, so the y-intercept moves from (0, −12) to (0, −10).
 
 
 53.
@@ -1215,7 +1217,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At x = 16 on the horizontal axis, the curve is at about 15,000 fish.
 
 
 54.
@@ -1240,7 +1242,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The curve reaches 5 million at about 7 years after 2005, which is 2012.
 
 
 55.
@@ -1263,7 +1265,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. −3n/5 = −36, so −3n = −180 and n = 60.
 
 
 56.
@@ -1288,7 +1290,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line crosses the y-axis at −3 and rises 3 for every 4 units right, so the slope is 3/4 = 0.75. f(x) = 0.75x − 3.
 
 
 57.
@@ -1311,7 +1313,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(3) = 6 means an input of 3 moles of nitrogen gives an output of 6 moles of ammonia.
 
 
 58.
@@ -1334,7 +1336,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope 5 and y-intercept 2: f(x) = 5x + 2.
 
 
 59.
@@ -1357,7 +1359,9 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Total fuel: (10 + 8n) + (17 + 7k) = 100. So 8n + 7k = 73.
+
+Choice A forgets the starting fuel of 10 and 17 ounces.
 
 
 60.
@@ -1380,7 +1384,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 8n + 7k + 27 = 216, so 8n + 7k = 189, and n + k = 25. Substitute k = 25 − n: n + 175 = 189, so n = 14 and k = 11. The difference is 3.
 
 
 61.
@@ -1403,7 +1407,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(10) = 0.025 + 10.30 = 10.325, which rounds to 10.3.
 
 
 62.
@@ -1426,7 +1430,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 0.0025 is the slope: the predicted length increases by 0.0025 micrometers each minute.
 
 
 63.
@@ -1447,7 +1451,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. The y-intercept is f(0), which the table gives as 7.
 
 
 64.
@@ -1476,7 +1480,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope = (−2 − (−1))/3 = −1/3. f(x) = −(1/3)x − 1, so f(−6) = 2 − 1 = 1.
 
 
 65.
@@ -1502,7 +1506,9 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (x − 1)/(x − 2) = x − 1. One solution is x = 1. Otherwise divide by x − 1: 1/(x − 2) = 1, so x = 3 and y = 2. (3, 2) is a choice.
+
+Check the others: at x = 0, f(0) = 0.5 but x − 1 = −1.
 
 
 66.
@@ -1525,7 +1531,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 3(second) − 4 = 20, so the second term is 8. The fourth term is 3(20) − 4 = 56. 8 + 56 = 64.
 
 
 67.
@@ -1548,7 +1554,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(−2x) = 2 − 2(−2x) = 2 + 4x.
 
 
 68.
@@ -1565,7 +1571,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. f(u) = 0 when 2 − 4u = 0, so u = 1/2. Then 5m − 2 = 1/2, so m = 1/2.
 
 
 69.
@@ -1596,7 +1602,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The rating rises by 1 at the start of each hour or part of an hour, so it is a step function. It is 1 for times up to 1 hour, 2 up to 2 hours, and so on, stopping at 6. Graph A shows these steps.
 
 
 70.
@@ -1619,7 +1625,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(g(x)) = −(2x − 5) + 3 = −2x + 5 + 3 = −2x + 8.
 
 
 71.
@@ -1642,7 +1648,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(7) = 5 and f(5) = 4, so the difference is 1.
 
 
 72.
@@ -1667,7 +1673,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The y-intercept is where the graph crosses the y-axis (x = 0). From the graph, that is (0, 4).
 
 
 73.
@@ -1690,7 +1696,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope = (−3 − (−1))/(4 − 3) = −2. f(x) = −1 − 2(x − 3), which is 0 when x − 3 = −1/2, so x = 2.5.
 
 
 74.
@@ -1713,7 +1719,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Left 1: replace x with x + 1. Up 1: add 1. y = 2(x + 1) + 1 = 2x + 3.
 
 
 75.
@@ -1728,7 +1734,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. y = 3(x + 2) + 5 + 1 = 3x + 12, so the new y-intercept is 12.
 
 
 76.
@@ -1751,6 +1757,6 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. g(2) = 7, so f(g(2)) = f(7) = 9.
 
 `});

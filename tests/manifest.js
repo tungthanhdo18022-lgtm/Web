@@ -109,7 +109,7 @@ SATLibrary.manifest([
   { file: 'bank-american-study-exponents-radicals.js', v: '5', added: '2026-11-08' },
   { file: 'bank-american-study-expressions.js', v: '6', added: '2026-11-08' },
   { file: 'bank-american-study-form-structure-and-sense.js', v: '8', added: '2026-11-08' },
-  { file: 'bank-american-study-functions-function-notation.js', v: '4', added: '2026-11-08' },
+  { file: 'bank-american-study-functions-function-notation.js', v: '5', added: '2026-11-08' },
   { file: 'bank-american-study-inferences.js', v: '4', added: '2026-11-08' },
   { file: 'bank-american-study-linear-equations.js', v: '5', added: '2026-11-08' },
   { file: 'bank-american-study-linear-functions.js', v: '5', added: '2026-11-08' },
