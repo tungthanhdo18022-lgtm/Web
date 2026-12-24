@@ -23,7 +23,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Two independent clauses are joined. A comma plus the conjunction \"but\" is correct.
+
+A is a comma splice. B is a run-on. C needs a comma before \"but.\"
 
 2.
 
@@ -38,7 +40,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Though... Revolution\" is a dependent clause, so it's followed by a comma and the main clause \"he was famous...\"
+
+A uses a semicolon after a dependent clause. B adds \"but,\" which is redundant with \"Though.\" D lacks the comma.
 
 3.
 
@@ -53,7 +57,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Sociologist Michael Stevens\" is the subject. No punctuation goes between a title and a name, or between the subject and the verb \"found.\"
+
+A, B, and D add unnecessary punctuation.
 
 4.
 
@@ -68,7 +74,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three actions with semicolons (introduced...; taught...; and used...). A semicolon must end the first item, \"an uncommon method at the time.\"
+
+A, C, and D use commas, which break the semicolon-separated list.
 
 5.
 
@@ -83,7 +91,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"A high-speed train... arrived in Berlin Station\" is a complete sentence. The next sentence starts with the modifier \"Having left...\"
+
+A, C, and D join two sentences incorrectly.
 
 6.
 
@@ -98,7 +108,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The parentheses close after \"Alabama,\" and then a dash closes the interruption that began with \"regions—\" before the sentence continues with \"from racial segregation.\"
+
+A, B, and C don't close the dash interruption.
 
 7.
 
@@ -113,7 +125,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Laminin\" is an essential identifier of which compound, so no commas are used.
+
+A, B, and C add commas that treat the name as nonessential.
 
 8.
 
@@ -128,7 +142,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"In part due to its immense length\" is set off by commas. The colon then introduces an explanation: how long the cable is.
+
+A lacks a comma. C is a comma splice. D's period and extra commas are wrong.
 
 9.
 
@@ -143,7 +159,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The interruption began with a dash (\"that—through...\"), so it must close with a matching dash.
+
+B, C, and D don't match the opening dash.
 
 10.
 
@@ -158,7 +176,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A comma introduces the appositive \"a conceptual model...\" that describes the Laffer curve.
+
+A lacks punctuation. B uses a semicolon before a phrase. C adds a verb.
 
 11.
 
@@ -173,7 +193,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A comma introduces the modifying phrase \"including a rare sighting...\"
+
+A lacks punctuation. B and C are wrong before a phrase.
 
 12.
 
@@ -188,7 +210,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Two independent clauses (\"...scientists rely...\" and \"for the Nile River..., agencies collect...\") are joined by a semicolon.
+
+B and D run on. C is a comma splice.
 
 13.
 
@@ -203,7 +227,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Harmony\" is an essential title, so no comma comes before it. A comma comes before \"which.\"
+
+B lacks the comma before \"which.\" C and D wrongly separate the title.
 
 14.
 
@@ -218,7 +244,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The colon introduces examples that explain the first sentence.
+
+A and C create errors. B runs on.
 
 15.
 
@@ -233,7 +261,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"What the enzyme is acknowledged for\" flows directly into the appositive. No punctuation is needed before \"its role\" except as given.
+
+B, C, and D add punctuation that breaks the phrase.
 
 16.
 
@@ -248,7 +278,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Two independent clauses are joined with a semicolon.
+
+A runs on. B can work but a semicolon is the standard choice. C needs a capital letter.
 
 17.
 
@@ -263,7 +295,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"With the landmark success of... Theory\" is set off by a pair of commas. The opening comma needs a matching closing comma.
+
+A, B, and C don't match the opening comma.
 
 18.
 
@@ -278,7 +312,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Asserts botanist Dr. Alexander Petros\" is set off by commas. The opening comma needs a closing comma.
+
+A, C, and D don't match.
 
 19.
 
@@ -293,7 +329,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Sarantos does not... nevertheless\" is a complete sentence. A period separates it from the next sentence.
+
+A, C, and D create run-ons or comma splices.
 
 20.
 
@@ -308,7 +346,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends with the title. \"Nonetheless\" begins a new sentence.
+
+A and D are comma splices. C runs on.
 
 21.
 
@@ -323,7 +363,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"The mina and the kor were ancient units of measurement\" is a complete clause. A semicolon separates it from the next clause, which begins with the modifier \"utilized to track...\"
+
+A, C, and D join the clauses incorrectly.
 
 22.
 
@@ -338,7 +380,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. No punctuation goes between the title and the name, or between the subject and verb.
+
+B, C, and D add unnecessary punctuation.
 
 23.
 
@@ -353,7 +397,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The colon introduces the list explaining how the work is multifaceted.
+
+A and C create fragments. B runs on.
 
 24.
 
@@ -368,7 +414,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"That\" introduces an essential clause, so no commas are used around it.
+
+A, C, and D add incorrect commas.
 
 25.
 
@@ -383,7 +431,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The colon introduces the name of the registry.
+
+B creates a fragment. C is wrong before a noun phrase. D runs on.
 
 26.
 
@@ -398,7 +448,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The colon introduces an explanation of the relationship.
+
+A runs on. C and D are wrong here.
 
 27.
 
@@ -413,7 +465,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Though\" is set off by commas, and the sentence continues with \"considering.\"
+
+B, C, and D punctuate incorrectly.
 
 28.
 
@@ -428,7 +482,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A comma introduces the absolute phrase \"the former establishing... the latter securing...\"
+
+A runs on. B makes the phrase ungrammatical. C creates a fragment.
 
 29.
 
@@ -443,7 +499,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The list of three factors uses semicolons because the items contain commas.
+
+A, C, and D break the semicolon list.
 
 30.
 
@@ -458,7 +516,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"However\" begins a new clause, so a semicolon goes before it and a comma after.
+
+A runs on. B is acceptable in form but C is the standard choice. D misplaces the semicolon.
 
 31.
 
@@ -473,7 +533,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Two independent clauses are joined with a semicolon.
+
+A is a comma splice. B runs on. D needs a comma.
 
 32.
 
@@ -488,7 +550,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. No punctuation goes between the title \"political analysts\" and the names, or between the subject and verb.
+
+A, B, and C add unnecessary commas.
 
 33.
 
@@ -503,7 +567,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The interruption began with a dash, so it must close with a dash.
+
+A, B, and C don't match.
 
 34.
 
@@ -518,7 +584,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A comma separates the main clause from the contrasting clause \"while radiating..., the installation mirrors...\"
+
+B, C, and D punctuate incorrectly.
 
 35.
 
@@ -533,7 +601,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Especially after... awards\" is set off by commas.
+
+A, B, and C don't match the closing comma.
 
 36.
 
@@ -548,7 +618,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Claim dendrochronologist Valerie Trouet\" is set off by commas.
+
+A, B, and D don't match the closing comma.
 
 37.
 
@@ -563,7 +635,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence ends after \"organizations.\" The next sentence begins with the modifier \"Established...\"
+
+B, C, and D join the clauses incorrectly.
 
 38.
 
@@ -578,7 +652,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Through the integration of...\" is set off by commas.
+
+A, B, and D don't match the closing comma.
 
 39.
 
@@ -593,7 +669,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A comma introduces the modifying phrase \"satisfying one of the conditions...\"
+
+A and B are wrong before a phrase. C creates a fragment.
 
 40.
 
@@ -608,7 +686,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The colon introduces the three effects.
+
+A and C create fragments. B runs on.
 
 41.
 
@@ -623,7 +703,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Drive their car tires\" is a verb and its object. No punctuation goes between them.
+
+A, C, and D separate the verb from its object.
 
 42.
 
@@ -638,7 +720,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. No punctuation is needed between \"best known\" and \"as a novelist.\"
+
+B, C, and D add unnecessary punctuation.
 
 43.
 
@@ -653,7 +737,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A semicolon separates the two clauses, and a comma follows \"however.\"
+
+B is a comma splice. C creates a fragment. D runs on.
 
 44.
 
@@ -668,7 +754,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A period separates the two independent clauses.
+
+B and D run on. C is a comma splice.
 
 45.
 
@@ -683,7 +771,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The colon introduces an explanation of \"the ultimate goal.\"
+
+B runs on. C and D create fragments.
 
 46.
 
@@ -698,7 +788,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Uprising\" is an essential title. A comma comes before \"which.\"
+
+B lacks the comma. C and D separate the title incorrectly.
 
 47.
 
@@ -713,7 +805,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"With the breakout success of... Gothic\" is set off by commas.
+
+A, B, and C don't match the opening comma.
 
 48.
 
@@ -728,7 +822,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The colon introduces the examples that explain the first clause.
+
+A and C are wrong. B runs on.
 
 49.
 
@@ -743,7 +839,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends after the parenthesis. The next sentence begins with the modifier \"Occurring...\"
+
+A, C, and D join the clauses incorrectly.
 
 50.
 
@@ -758,7 +856,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. No comma between the title and names. A comma begins the phrase \"integrating methods...,\" which ends with a comma before \"have analyzed.\"
+
+A lacks the comma. B and D add a comma before the names.
 
 51.
 
@@ -773,5 +873,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"What the area is well known for\" flows into the appositive with no added punctuation.
+
+B, C, and D add punctuation that breaks the phrase.
 `});
