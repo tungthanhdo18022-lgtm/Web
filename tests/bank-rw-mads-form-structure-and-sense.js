@@ -32,7 +32,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Whose covers were adorned\" is a relative clause that describes the books: \"She handed me some books, whose covers were adorned with intricate designs.\"
+
+A and C use \"them,\" which makes a comma splice. B has no verb (\"the cover of which adorned\" is missing \"was\").
 
 2.
 
@@ -56,7 +58,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is \"Jessica\"; the phrase \"in addition to Michael\" doesn't make it plural. A singular subject takes \"is,\" and the rest of the sentence is in the present.
+
+D is plural. B and C shift to the past for no reason.
 
 3.
 
@@ -80,7 +84,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"She stayed up late..., and the clock's chimes at midnight seemed especially loud\" joins two independent clauses with a comma and \"and.\"
+
+B and D create a comma splice. C gives \"there was a sound seemed,\" two verbs in a row.
 
 4.
 
@@ -104,7 +110,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The people expressing opinions are Alex and Pat, a plural pair, so the pronoun is \"they.\" The next sentence also refers to them as \"they.\"
+
+B and C don't match two people. D isn't a pronoun.
 
 5.
 
@@ -128,7 +136,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is \"Chenoweth\" (singular), and the action began in the past and continues, so \"has spent\" fits. The next sentence also uses \"have scoured.\"
+
+B and D are plural. C doesn't fit an action that has lasted years.
 
 6.
 
@@ -152,7 +162,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The list is \"melting ice, warming seas, and dying forests,\" all in the same form: adjective plus noun.
+
+A adds a full clause. B and C break the parallel pattern.
 
 7.
 
@@ -176,7 +188,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"It is probably only a matter of time\" uses the standard \"it is\" structure, in present tense to match \"say.\"
+
+A and C have no plural noun to refer to. D shifts to past tense.
 
 8.
 
@@ -200,7 +214,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase \"Driven by human-caused global heating and El Niño\" must describe the subject that follows. It was the heat that was driven, so \"the heat\" must come right after the comma.
+
+A and C make \"they\" the thing driven. B (\"was refused to relent\") is ungrammatical.
 
 9.
 
@@ -224,7 +240,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After a comma, a nonessential clause about a thing (the agency) takes \"which.\"
+
+A can't follow a comma in a nonessential clause. C is for times. D is for people.
 
 10.
 
@@ -248,7 +266,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Whose testimony\" shows possession: Hansen's testimony.
+
+A, C, and D can't show possession here.
 
 11.
 
@@ -272,7 +292,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Water backed up into a reservoir\" uses the participle \"backed up\" to describe the water, which had collected behind the dam.
+
+A adds a verb with no subject. B suggests the water was still backing up. D is a base verb.
 
 12.
 
@@ -296,7 +318,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Many\" needs a plural (\"considerations\"). After \"but,\" the phrase \"in the majority of cases\" is set off by commas.
+
+B, C, and D use the singular \"consideration\" after \"many.\"
 
 13.
 
@@ -320,7 +344,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Sarah uncovers \"a small, shimmering object,\" which is singular and not a person, so the pronoun is \"it.\"
+
+A is plural. C and D refer to Sarah.
 
 14.
 
@@ -344,7 +370,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is the textbook, and the sentence needs a main verb: \"The textbook discusses this concept.\"
+
+B, C, and D aren't main verbs, so the sentence would be incomplete.
 
 15.
 
@@ -368,7 +396,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The opening phrase \"A theoretical relationship between tax rates and revenues\" describes the curve, so \"the curve\" must come right after the comma.
+
+A and B make Laffer the relationship. D makes the napkin the relationship.
 
 16.
 
@@ -392,7 +422,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Each will then shift\" requires a clear pair of individuals. \"Two such electric fish\" names them clearly.
+
+A and D have no clear antecedent; D is also an object pronoun. C is about a whole species, not two fish.
 
 17.
 
@@ -416,7 +448,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to \"a robot,\" which is singular and not a person, so \"its\" fits: a robot's likability and its human resemblance.
+
+A and C are plural. D refers to a female person.
 
 18.
 
@@ -440,7 +474,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence needs a subject and verb after the opening phrase: \"they set box traps.\"
+
+A and C aren't complete verbs. B makes the whole sentence a fragment.
 
 19.
 
@@ -464,7 +500,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Roboticist\" works as a title in front of the name, so no commas are used: \"roboticist Masahiro Mori proposed.\"
+
+A and D put a comma between a title and the name. B adds a comma between the subject and verb.
 
 20.
 
@@ -488,7 +526,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Born in New York...\" must describe the person who comes right after the comma: Escrogima.
+
+B and C make the languages or her father the one who was born. D is ungrammatical (\"was fluency\").
 
 21.
 
@@ -512,7 +552,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"People who are suffering\" uses a present-tense relative clause, matching the present tense of the passage.
+
+B shifts to the past. C has no relative pronoun. D is ungrammatical.
 
 22.
 
@@ -536,7 +578,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Feeling energized\" is a participle phrase describing her as she runs.
+
+A and B use \"which,\" which would refer to the run, not her. D suggests she runs in order to feel energized, which changes the meaning.
 
 23.
 
@@ -560,7 +604,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is \"Structures\" (plural), so the verb is \"suggest.\"
+
+A is singular. C and D aren't main verbs.
 
 24.
 
@@ -584,7 +630,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Is why her work has been featured\" is a statement, not a question, so it uses normal word order and ends with a period.
+
+A and B invert the word order. C ends a statement with a question mark.
 
 25.
 
@@ -608,7 +656,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Which\" begins a clause describing body temperature: body temperature, which typically peaks in the early evening.
+
+A creates a comma splice. B refers to time. D can't follow a comma in a nonessential clause.
 
 26.
 
@@ -632,7 +682,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After the preposition \"for,\" use a gerund: \"known for reviving classic Spanish forms.\"
+
+A and B are verbs. C needs \"of\" (\"revival of\").
 
 27.
 
@@ -656,7 +708,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Its\" is the possessive for the park (Freshkills): its design.
+
+B means \"it is.\" C is plural. D also works grammatically, but \"Its\" is the concise choice the question is testing.
 
 28.
 
@@ -680,7 +734,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A comma inside the closing quotation mark ends the quote before the speaker tag: \"ripple effects,\" explains Vignali.
+
+B and D use a semicolon before a speaker tag. C puts the comma outside the quotes.
 
 29.
 
@@ -704,7 +760,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The departure belongs to several residents, so the plural possessive \"residents'\" is needed.
+
+A is singular. C and D aren't possessive.
 
 30.
 
@@ -720,7 +778,7 @@ C. lists. In
 
 D. lists:
 
-Answer: D
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -728,7 +786,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Sei Shōnagon composed many lists\" is a complete sentence. A new sentence begins with \"In 'Things That Have Lost Their Power,' ... she bemoans....\"
+
+A and D (the old key) leave \"she bemoans\" stuck after the title with no connecting word. B creates a run-on.
 
 31.
 
@@ -752,7 +812,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The list is parallel: \"causing a collapse..., putting millions out of work, and erasing the savings.\"
+
+A adds \"by,\" C changes the form, and D switches to a past-tense verb.
 
 32.
 
@@ -776,7 +838,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence compares the power-generating apparatus of two cars, so \"that of a hybrid car\" (apparatus) is needed, and a singular \"that\" takes \"depends.\"
+
+B and C compare an apparatus with cars. D adds an unnecessary possessive and uses a plural verb.
 
 33.
 
@@ -800,7 +864,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Sustaining life during space travel\" says the idea clearly with no extra words.
+
+A, B, and C are wordy or redundant (for example, \"travelling on journey\").
 
 34.
 
@@ -824,7 +890,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject \"Our genes\" is plural, so the verb is \"consist.\"
+
+A is singular. B is ungrammatical. D shifts the tense for no reason.
 
 35.
 
@@ -840,7 +908,7 @@ C. STS-53 lasting
 
 D. STS-53. Lasting
 
-Answer: A
+Answer: D
 
 Domain: Standard English Conventions
 
@@ -848,7 +916,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence ends after \"STS-53.\" A new sentence begins: \"Lasting seven days and seven hours, the mission ended....\"
+
+A (the old key), B, and C join two independent clauses with just a comma or nothing, which is a comma splice or run-on.
 
 36.
 
@@ -872,7 +942,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence is inverted; the subject is \"the works\" (plural), so the verb is \"were,\" past tense to match 2020.
+
+A and C are singular. D isn't a main verb.
 
 37.
 
@@ -896,7 +968,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is \"reforms.\" With \"by helping...prerogatives\" removed, the sentence reads \"Gorbachev's reforms contributed to the breakup.\"
+
+A, B, and D aren't main verbs, so the sentence would have no verb.
 
 38.
 
@@ -920,7 +994,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"A profile appearing in the Navajo Times\" uses a participle to describe the profile.
+
+A, C, and D add a second main verb, so the sentence breaks.
 
 39.
 
@@ -944,7 +1020,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The main clause is \"he set a garden table\" (subject \"he\"). \"Waiting for Pari...\" describes him while he does it.
+
+A and C add another main verb, causing a comma splice or a missing link. D shifts tense.
 
 40.
 
@@ -968,7 +1046,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The research happened in the past (\"Kis's research team began\"), so \"set out\" in the past tense fits.
+
+A is present. C isn't a main verb. D is passive and wrong.
 
 41.
 
@@ -992,7 +1072,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Madhavi Mudgal is the epitome...\" is a complete clause. A colon can then introduce the explanation.
+
+A is a comma splice. C and D leave the subject without a main verb.
 
 42.
 
@@ -1016,7 +1098,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The thing children should keep is the Cape Cod shoreline. \"This shoreline\" is clear.
+
+A and B have no clear antecedent. C is the whole state, not the shoreline.
 
 43.
 
@@ -1040,7 +1124,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The decision makers are \"the judges,\" plural, so the pronoun is \"they.\"
+
+A, B, and C don't match a group of judges.
 
 44.
 
@@ -1064,7 +1150,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is two journals (\"a prestigious journal... and that by...\"), plural, so the verb is \"have been.\"
+
+A and C are singular. B is \"had accused,\" which changes the meaning.
 
 45.
 
@@ -1088,7 +1176,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The arrivals already happened, so the simple past \"arrived\" fits.
+
+A and B suggest an ongoing action. D suggests a future one.
 
 46.
 
@@ -1112,7 +1202,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"The milk produced by cattle\" uses the participle \"produced\" to describe the milk.
+
+B, C, and D add a second main verb to the clause.
 
 47.
 
@@ -1136,7 +1228,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Conceived by... Mellon as a gift\" must describe what comes right after the comma: the museum.
+
+A and D make admission the gift. C makes the public the gift.
 
 48.
 
@@ -1160,7 +1254,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"An English-born entrepreneur\" describes Fred Harvey, so it is set off by commas: \"Fred Harvey, an English-born entrepreneur, decided....\"
+
+A and C break the sentence apart. B puts a colon between the subject and verb.
 
 49.
 
@@ -1176,7 +1272,7 @@ C. includes
 
 D. has included
 
-Answer: A
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -1184,7 +1280,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"The centerpiece... was dominated by images... and included an eagle\" uses two past-tense verbs with the same subject.
+
+A (the old key) makes it sound as if the oppressed native people included an eagle. C and D are in the wrong tense.
 
 50.
 
@@ -1200,7 +1298,7 @@ C. wider carbon nanotubes’
 
 D. wider carbon nanotube’s
 
-Answer: A
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -1208,7 +1306,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence compares water permeability with the permeability of wider nanotubes. \"Wider carbon nanotubes'\" (plural possessive) means \"wider nanotubes' permeability.\"
+
+A (the old key) uses the plural \"those\" for singular \"permeability.\" B and D have the wrong possessive.
 
 51.
 
@@ -1232,7 +1332,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is \"The key metric,\" and the sentence needs a verb: \"is known as slip length.\"
+
+B, C, and D leave the sentence without a main verb.
 
 52.
 
@@ -1256,7 +1358,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The boundary belongs to \"space,\" singular, so the pronoun is \"Its.\"
+
+B is plural. C and D are wordy and C has a redundant article.
 
 53.
 
@@ -1280,7 +1384,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"After years of telling themselves...\" must describe the people who did this: the Greek philosophers. B puts them right after the comma, in past tense.
+
+A and D make the forces of nature the ones telling. C shifts to present perfect.
 
 54.
 
@@ -1304,7 +1410,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Who\" is the subject of the clause describing Hemingway: Hemingway, who received the prize.
+
+A makes a comma splice. C can't follow a comma here. D is an object pronoun.
 
 55.
 
@@ -1320,7 +1428,7 @@ C. there was a sound
 
 D. Anna’s clock’s chimes at midnight
 
-Answer: A
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -1328,7 +1436,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Having stayed up late\" must describe the person who did it, Anna. In B, \"Anna\" comes right after the comma: Anna felt the clock's chimes seemed especially loud.
+
+A (the old key) and D make the clock's chimes the ones that stayed up. C has two verbs.
 
 56.
 
@@ -1352,7 +1462,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The office space belongs to one skyscraper, the Empire State Building, so the singular possessive \"skyscraper's\" is needed.
+
+A and D are plural. C isn't possessive.
 
 57.
 
@@ -1376,7 +1488,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The passage describes what generally happens in present tense (\"appear,\" \"blur\"), so \"swirl\" fits.
+
+B, C, and D shift tense.
 
 58.
 
@@ -1400,7 +1514,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Ushered into the lab... to shoulder the burden\" must describe the women, so \"dozens of women\" must come right after the comma.
+
+A and D make engineers or calculations the ones ushered in. B puts another phrase before the subject, which is awkward.
 
 59.
 
@@ -1424,7 +1540,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject \"Christmas specials\" is plural, and the event was in the past (2003), so \"were moved.\"
+
+B and D are singular. C is present tense.
 
 60.
 
@@ -1448,7 +1566,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The verb \"have remained\" is plural, so the subject must be plural: \"principles\" (ideas).
+
+A is singular. C and D (\"principal\") mean main or head of a school.
 
 61.
 
@@ -1472,7 +1592,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"The chemical compound that serves as the blueprint of life\" is an appositive that renames DNA.
+
+A is unclear. B creates a comma splice. D is wordy.
 
 62.
 
@@ -1496,7 +1618,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The verb parallels \"reveals,\" also present tense: \"reveals the date... and provides a direct record.\"
+
+B, C, and D shift tense.
 
 63.
 
@@ -1520,7 +1644,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is \"the number\" (singular), and the passage is in present tense, so \"is.\"
+
+B and D are plural. C is past.
 
 64.
 
@@ -1544,7 +1670,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"As strong an impact as Charlie Chaplin had\" uses the \"as... as\" structure correctly.
+
+A is redundant. B is awkward. C uses \"than\" with \"as.\"
 
 65.
 
@@ -1568,7 +1696,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Zhou dynasty ended long ago, and the next sentence says \"received,\" so \"produced\" in the past tense fits.
+
+B, C, and D are in the wrong tense.
 
 66.
 
@@ -1592,7 +1722,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Having 15,118 feet of prominence\" must describe the mountain, so Nanga Parbat must come right after the comma.
+
+A, B, and D make the ranking, geographers, or the list the thing with prominence.
 
 67.
 
@@ -1616,7 +1748,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject \"even-toed ungulates\" is plural (the example is set off as extra), so the verb is \"belong.\"
+
+A and D are singular. B is an unusual form.
 
 68.
 
@@ -1640,7 +1774,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"What's\" is a contraction of \"what is\": \"we lose what's real and in front of our faces.\"
+
+A and B are misspelled. C (\"what's being real\") is ungrammatical.
 
 69.
 
@@ -1664,7 +1800,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Each with its advantages and disadvantages\" ends a complete clause, so a colon can introduce the list of three approaches.
+
+B, C, and D insert extra words before the colon.
 
 70.
 
@@ -1688,7 +1826,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The gentle pressure belongs to \"the infant's hand,\" singular, so the pronoun is \"its.\"
+
+A is plural. C refers to Mr. Allworthy. D is first person.
 
 71.
 
@@ -1712,7 +1852,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Parallel with \"Regulation is about creating rules,\" the second clause reads \"supervision is about enforcing them.\"
+
+A lacks a verb. C misspells \"supervision's.\" D breaks the parallel structure.
 
 72.
 
@@ -1736,7 +1878,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Its\" is possessive for the museum. A colon introduces the explanation: the Thorne Miniature Rooms.
+
+A and D use \"it's\" (it is). B uses a semicolon before a phrase, which isn't a clause.
 
 73.
 
@@ -1760,7 +1904,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Was the first to implement\" uses past tense and the standard \"the first to [verb]\" structure.
+
+A, B, and C have the wrong tense or awkward form.
 
 74.
 
@@ -1784,7 +1930,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"He never shrinks from describing it\" and \"he gives us the shape...\" are two independent clauses; a semicolon joins them.
+
+A and D are comma splices. C adds an unnecessary \"and\" after a semicolon.
 
 75.
 
@@ -1808,7 +1956,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"He became fascinated..., so he decided to pursue research\" uses \"so\" to join two independent clauses and shows cause and effect.
+
+A and D suggest the fungi decided. B (\"but\") implies a contrast that isn't there.
 
 76.
 
@@ -1832,7 +1982,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Some other quality... that makes these objects or experiences stand out as art.\" \"Quality\" is singular, so \"makes.\"
+
+C uses the plural \"make.\" B and D are unclear.
 
 77.
 
@@ -1856,7 +2008,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The extra phrase about Lawrence's cyclotron is set off by a matching pair of dashes, and the main verb is \"use.\"
+
+A, B, and C use mismatched or missing punctuation.
 
 78.
 
@@ -1880,7 +2034,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Software can't develop itself, so the passive \"must be developed\" is needed.
+
+A is ungrammatical. C makes software the developer. D is too informal.
 
 79.
 
@@ -1904,7 +2060,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The list is parallel: \"identifying..., gathering..., and finding the most reliable explanation for that evidence.\"
+
+A and C break the parallel form. D is wordy.
 
 80.
 
@@ -1928,7 +2086,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The main verb is \"is\"; \"functioning... to portray summer\" is a participle phrase describing the painting.
+
+A, B, and D add a second main verb.
 
 81.
 
@@ -1952,7 +2112,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After \"It is widely known that,\" the clause needs a main verb: \"MoMA houses a vast collection.\"
+
+A, B, and D aren't main verbs.
 
 82.
 
@@ -1976,7 +2138,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The main verb is \"traces.\" \"Integrating text and music clips\" is a participle phrase between commas.
+
+A, C, and D add a second main verb.
 
 83.
 
@@ -2000,7 +2164,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Not only... but also\" is a fixed pair: \"has not only yielded answers... but also illustrates.\"
+
+A, B, and D don't complete the pair.
 
 84.
 
