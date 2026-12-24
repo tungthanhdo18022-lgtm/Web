@@ -1330,7 +1330,7 @@ Difficulty: Medium
 
 Explanation: Choice A is correct. Text 1 uses satellite radar and Text 2 uses submersible drones; both use new technology to find new data.
 
-B is only Text 1. C is only Text 2. D: the Sahara aquifer isn't an extreme environment exploration in the same way.
+B is only Text 1 and C is only Text 2. D partly fits, but the aquifer was found from space by satellite rather than by exploring the desert; what both texts clearly share is new technology producing new data.
 
 42.
 
