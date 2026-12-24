@@ -1062,9 +1062,7 @@ Explanation: Choice D is correct. Substitute $x = 8$: $f(8) = \frac{1}{2}(8 + 10
 
 7.
 
-![Figure|360](tests/images/bank-math-trigonometry/fig-258.svg)
-
-Note: Figure not drawn to scale.
+![Right triangle ABC with a right angle at C|260](tests/images/real-2024-03-asia-v3/w2t43.svg)
 
 What is the value of $\cos A$ in the triangle shown?
 

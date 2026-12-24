@@ -219,17 +219,11 @@ Explanation: Choice B is correct. The narrator calls the old woods “my favouri
 
 13.
 
-Annual Mean Forest Patch Size for Three Land Use Capability Classes in the Chorotega Region, Costa Rica
-| Year | Class VIII (cannot be used for commercial crops) | Class VI (severe limitations on use for crops) | Class VII (very severe limitations on use for crops) |
-| --- | --- | --- | --- |
-| 1960 | 128 | 67 | 77 |
-| 1979 | 125 | 77 | 87 |
-| 1986 | 35 | 20 | 27 |
-| 2000 | 60 | 35 | 48 |
+![Graph: Annual Mean Forest Patch Size for Three Land Use Capability Classes in the Chorotega Region, Costa Rica|430](tests/images/real-2023-11-asia-v1/w2pat.svg)
 
 To understand the extent of deforestation in the Chorotega region of Costa Rica, Juan Pablo Arroyo-Mora and colleagues used historical aerial photography and remote sensing data to track changes in the annual mean size of forest patches across different land use capability classes (categories that indicate possible uses of forest land). Due to the Chorotega region’s accessibility, various types of forest areas were converted to cattle practices as rising international meat prices drove a cattle ranching boom in the 1960s and 1970s. By the mid 1980s, however, increased public awareness and environmental reforms, along with a decline in meat prices, engendered a natural forest regrowth, as evident by the ______
 
-Which choice most effectively uses data from the table to complete the assertion?
+Which choice most effectively uses data from the graph to complete the assertion?
 
 A. difference between mean forest patch size in Class VIII and in Class VI in 2000.
 B. steady increase in mean forest patch size from 1960 to 1979, followed by a more sudden increase in 1986 for all classes.

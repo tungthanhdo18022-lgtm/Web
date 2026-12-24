@@ -191,19 +191,11 @@ Explanation: Choice B is correct. The claim is that the father cares for his law
 
 12.
 
-Annual Average Hours of Highway Traffic Delay per Auto Commuter
-| Year | New York City, New York | Beaumont, Texas | Allentown-Bethlehem, Pennsylvania |
-| --- | --- | --- | --- |
-| 1990 | 42 | 8 | 18 |
-| 1992 | 45 | 10 | 20 |
-| 1994 | 49 | 15 | 26 |
-| 1996 | 54 | 16 | 31 |
-| 1998 | 58 | 20 | 33 |
-| 2000 | 62 | 23 | 35 |
+![Graph: Annual Average Hours of Highway Traffic Delay per Auto Commuter|430](tests/images/real-2023-06-asia-v1/w2tr1.svg)
 
 In a college course on urban affairs, a student asserts that increased traffic congestion in the 1990s in the United States was present both in very large cities such as New York City, New York, and smaller areas such as Allentown-Bethlehem, Pennsylvania, and Beaumont, Texas; though those smaller areas may have been less affected by traffic congestion than very large cities, this congestion also worsened in them over time.
 
-Which choice best describes data from the table that support the student’s claim?
+Which choice best describes data from the graph that support the student’s claim?
 
 A. While the number of hours of traffic delay per commuter per year was always lower in the Allentown-Bethlehem, Pennsylvania, area than in the New York City, New York, area for each year between 1990 and 2000, the amount of traffic delay rose in both areas during this period.
 B. In at least one of the three urban areas shown, the amount of traffic delay was less than 20 hours per person per year at one point between 1990 and 2000.
@@ -1068,7 +1060,7 @@ Explanation: Choice D is correct. The percentage is the part divided by the whol
 
 8.
 
-![Graph in the xy-plane|260](tests/images/bank-math-linear-functions/fig-20.svg)
+![Graph of line n in the xy-plane|280](tests/images/real-2023-06-asia-v1/w2l6.svg)
 
 Line $n$ is shown in the $xy$-plane. Line $k$ (not shown) is perpendicular to line $n$. What is the slope of line $k$?
 
@@ -1080,7 +1072,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Choice A is correct. In the figure, line $n$ passes through $(-1, 0)$ and $(0, 5)$, so its slope is $\frac{5 - 0}{0 - (-1)} = 5$. A perpendicular line has the negative reciprocal slope, $-\frac{1}{5}$. Choice C is the slope of line $n$ itself.
+Explanation: Choice B is correct. First find the slope of line $n$. In the graph, the line crosses the $y$-axis at $4$ and goes up about $6$ units for each $1$ unit to the right, so its slope is $6$. Perpendicular lines have slopes that are opposite reciprocals: flip the number and change the sign. So the slope of line $k$ is $-\frac{1}{6}$. Choice D is the slope of line $n$ itself.
 
 9.
 

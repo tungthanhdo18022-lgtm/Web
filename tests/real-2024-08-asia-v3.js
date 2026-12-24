@@ -29,7 +29,7 @@ Explanation: Choice B is correct. The book’s reception “has been very good,�
 
 2.
 
-The following text is adapted from Mary Seacole’s 1857 autobiography *Wonderful Adventures of Mrs*. Seacole in Many Lands.
+The following text is adapted from Mary Seacole’s 1857 autobiography *Wonderful Adventures of Mrs. Seacole in Many Lands*.
 
 That journey across the Isthmus [of Panama], insignificant in distance as it was, was by no means an easy one. It seemed as if nature had determined to throw every <u>conceivable</u> obstacle in the way of those who should seek to join the two great oceans of the world.
 
@@ -704,18 +704,11 @@ Explanation: Choice B is correct. Large vortices cause high pressure fluctuation
 
 12.
 
-Average Survival of Fruit Flies following Infection
-| Days after infection | type A flies | type AB flies | type B flies |
-| --- | --- | --- | --- |
-| 0 | 100 | 100 | 100 |
-| 2 | 100 | 100 | 96 |
-| 6 | 96 | 47 | 41 |
-| 10 | 92 | 12 | 4 |
-| 14 | 90 | 0 | 0 |
+![Graph: Average Survival of Fruit Flies following Infection|430](tests/images/real-2024-08-asia-v3/w2fly.svg)
 
-In a study of the evolution of *DptA* and *DptB*—*Diptericin* genes encoding antimicrobial peptides that combat pathogens and foster beneficial microbes in fruit flies (*Drosophila*)—researchers assessed *Drosophila melanogaster* resistance to pathogenic infections by *Providencia rettgeri* and *Acetobacter sicerae*, bacteria common in the flies’ environments. Subjects included flies identified by mutations silencing *DptA*, *DptB*, or both *DptA* and *DptB* (termed types A, B, and AB, respectively). In conjunction with the observation that resistance to *P. rettgeri* correlates with *DptA* activity but is not significantly affected by *DptB* activity, data in the table of survival rates post-*A. sicerae* infection suggest that ______
+In a study of the evolution of *DptA* and *DptB*—*Diptericin* genes encoding antimicrobial peptides that combat pathogens and foster beneficial microbes in fruit flies (*Drosophila*)—researchers assessed *Drosophila melanogaster* resistance to pathogenic infections by *Providencia rettgeri* and *Acetobacter sicerae*, bacteria common in the flies’ environments. Subjects included flies identified by mutations silencing *DptA*, *DptB*, or both *DptA* and *DptB* (termed types A, B, and AB, respectively). In conjunction with the observation that resistance to *P. rettgeri* correlates with *DptA* activity but is not significantly affected by *DptB* activity, data in the graph of survival rates post-*A. sicerae* infection suggest that ______
 
-Which completion of the text is best supported by data in the table?
+Which completion of the text is best supported by data in the graph?
 
 A. *DptA* confers defense against *A. sicerae* regardless of the presence of *DptB*.
 B. *DptB* may have developed as a specific defense against *A. sicerae*.
@@ -727,7 +720,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Choice B is correct. Type A flies have *DptA* silenced but still have *DptB*, and 90 percent of them survived 14 days after *A. sicerae* infection. Type B flies (*DptB* silenced) and type AB flies (both silenced) all died by day 14. So *DptB* is what protects flies against *A. sicerae*, while *DptA* does not appear to. Since the text says resistance to P. rettgeri depends on *DptA* and not *DptB*, *DptB* seems to matter specifically for *A. sicerae*, consistent with its having developed as a specific defense against that bacterium.
 
-Choice A is wrong because type B flies still had *DptA* yet none survived. Choice C goes beyond the data: only two bacteria are discussed, and *DptA* did not protect against *A. sicerae*. Choice D cannot be supported because the table has no flies with both genes active to compare.
+Choice A is wrong because type B flies still had *DptA* yet none survived. Choice C goes beyond the data: only two bacteria are discussed, and *DptA* did not protect against *A. sicerae*. Choice D cannot be supported because the graph has no flies with both genes active to compare.
 
 13.
 
