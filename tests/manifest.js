@@ -349,5 +349,11 @@ SATLibrary.manifest([
   { file: 'real-2025-10-asia-v8.js', v: '1', added: '2026-12-24' },
   { file: 'real-2026-03-us-v4.js', v: '1', added: '2026-12-24' },
   { file: 'real-2026-09-asia-v3.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-05-us-v2.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2026-03-us-v1.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2026-03-us-v5.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2026-06-asia-v5.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2026-11-us-v1.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2026-11-us-v2.js', v: '1', added: '2026-12-24' },
 
 ]);
