@@ -34,7 +34,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The y-intercept is where the line crosses the y-axis (x = 0). From the graph, that is at y = 6.
 
 
 2.
@@ -57,7 +57,9 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The slope is the rate of change: each additional tree adds 200 dollars. So the slope is the fee for each tree.
+
+The one-time 600-dollar fee is the y-intercept (A).
 
 
 3.
@@ -80,7 +82,9 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Slope = (4 − (−14))/(0 − (−3)) = 18/3 = 6, and the y-intercept is 4 (the point (0, 4)). y = 6x + 4.
+
+Choice A uses the wrong slope.
 
 
 4.
@@ -103,7 +107,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. y = mx + b with slope 2/7 and y-intercept 11: y = (2/7)x + 11.
 
 
 5.
@@ -126,7 +130,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pressure goes up by the same amount (1 atmosphere) for every 33 feet, which is a constant rate of increase: increasing linear.
 
 
 6.
@@ -149,7 +153,9 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 6x + 2y = 9 gives y = −3x + 9/2, so its slope is −3. A perpendicular slope is the negative reciprocal, 1/3.
+
+Choice A is parallel. Choice B has slope −1/3, which is the reciprocal but not the negative reciprocal.
 
 
 7.
@@ -164,7 +170,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 44. Parallel lines have the same slope, 5. Line l is y = 5x + 4, so k = 5(8) + 4 = 44.
 
 
 8.
@@ -187,7 +193,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope 4/5 and y-intercept −4: y = (4/5)x − 4.
 
 
 9.
@@ -218,7 +224,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The account grows by 25 dollars each week. Week 7 is 2 weeks after week 5: 300 + 2(25) = 350.
 
 
 10.
@@ -241,7 +247,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Empty means w(h) = 0: −6.5h + 39 = 0, so h = 39/6.5 = 6 hours.
 
 
 11.
@@ -266,7 +272,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the graph, the tree is about 21.4 inches at t = 0 and about 101.4 inches at t = 14, so it grows 80/14 ≈ 5.71 inches per year. h(t) ≈ 21.4 + 5.71t = 260 gives t ≈ 42 years.
 
 
 12.
@@ -289,7 +295,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope = (18 − 5)/(2 − (−3)) = 13/5.
 
 
 13.
@@ -312,7 +318,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. h(0) = −3 is the y-intercept, and the slope is (0 − (−3))/(1 − 0) = 3. h(t) = 3t − 3.
 
 
 14.
@@ -336,7 +342,9 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The coefficient of t, 5, is the number of gallons added each minute.
+
+2,000 is the starting volume (C).
 
 
 15.
@@ -361,7 +369,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. From the graph, the line crosses the y-axis at −2 and rises 3.5 for every 1 unit right: y = 3.5x − 2. Choice D rearranges to 2y + 4 = 7x, so y = 3.5x − 2.
 
 
 16.
@@ -384,7 +392,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. g(5) = 5k + 2 = −8, so 5k = −10 and k = −2.
 
 
 17.
@@ -414,7 +422,9 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each hour Ian adds 5 patches and Kari adds 5 patches, so they sew at the same rate.
+
+Ian is always 1 patch ahead, so they never have equal counts (A).
 
 
 18.
@@ -439,7 +449,9 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Line m rises from left to right with slope about 5/3. A perpendicular line has slope −3/5. 5y = −3x + 15 gives y = −(3/5)x + 3.
+
+Choices A and D have slope 5/3 (parallel). Choice B has slope 3/5.
 
 
 19.
@@ -462,7 +474,9 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The coefficient of x, 24.45, is the charge per session.
+
+The monthly flat fee is 10.50 dollars (A).
 
 
 20.
@@ -485,7 +499,9 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Distance = speed × time: 5a + 14b = 11 nautical miles.
+
+Choice D treats a and b as minutes.
 
 
 21.
@@ -510,7 +526,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The C-intercept is the cost when t = 0, which is the price of a pizza with no toppings.
 
 
 22.
@@ -535,7 +551,9 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line passes through A(−6, 0) and B(0, −10). Intercept form: x/(−6) + y/(−10) = 1. Multiply by −60: 10x + 6y = −60.
+
+Check: (−6, 0) gives −60 ✓ and (0, −10) gives −60 ✓.
 
 
 23.
@@ -560,7 +578,7 @@ Skill: Linear Functions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the grid, G = (0, 3), H = (4, 0), and R = (0, 2). GH has slope −3/4, so line l has slope 4/3 and passes through (0, 2): y = (4/3)x + 2. Multiply by 3: −4x + 3y = 6.
 
 
 24.
@@ -587,7 +605,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. From the graph, the line crosses the y-axis at 1 and rises 3 units for every 1 unit right. y = 3x + 1.
 
 
 25.
@@ -612,7 +630,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. W(7) = 2.5(7) + 21 = 17.5 + 21 = 38.5.
 
 
 26.
@@ -637,7 +655,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 10 packages per hour for t hours gives n = 10t.
 
 
 27.
@@ -654,7 +672,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13/12. To keep 12C + 13S = 18, a decrease of 1 in S (which removes 13) must be made up by 12ΔC = 13. So ΔC = 13/12 gallons.
 
 
 28.
@@ -671,7 +689,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3.4. The second order has 1 fewer pound of each fruit, so the difference is 1.90 + 1.50 = 3.40 dollars.
 
 
 29.
@@ -694,7 +712,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Slope 4 and y-intercept −3: y = 4x − 3.
 
 
 30.
@@ -717,7 +735,7 @@ Skill: Linear Functions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Line l: slope = (−5 − (−1))/(−1 − 1) = 2, and −1 = 2(1) + b gives b = −3. Line m: slope −1/2 and y-intercept −3 + 4 = 1. y = −(1/2)x + 1.
 
 
 31.
@@ -740,7 +758,9 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Start at 63,083 and add 1,597 per quarter: y = 1,597x + 63,083.
+
+Choice C swaps the slope and intercept.
 
 
 32.
@@ -765,7 +785,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Compare the price change over each period on the graph. The rise from Jan. 1, 2012 to Jan. 1, 2014 is the largest.
 
 
 33.
@@ -788,7 +808,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each successive measure increases n by 1, which raises d by the slope, 5 decibels.
 
 
 34.
@@ -803,7 +823,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5/4. Line t: (5/6)y = −(2/3)x − 10, so y = −(4/5)x − 12 and its slope is −4/5. A perpendicular slope is 5/4.
 
 
 35.
@@ -826,7 +846,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 8 pounds per gallon times g, plus the tank’s 4 pounds: w = 8g + 4.
 
 
 36.
@@ -857,7 +877,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. y drops by 2 when x rises by 1, so the slope is −2. Going from x = 1 to x = −1 (2 steps left) adds 4: a = 3 + 4 = 7.
 
 
 37.
@@ -882,7 +902,9 @@ Skill: Linear Functions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the graph, the line passes through (0, −3) and (1, 2), so its slope is 5. A perpendicular line has slope −1/5.
+
+Choice D is parallel. Choice A has slope −5.
 
 
 38.
@@ -905,7 +927,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Start with 28 ounces and lose 2.4 each day: C = −2.4d + 28.
 
 
 39.
@@ -928,7 +950,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Credits: 900x dollars. Room and board: 4 × 1,000 = 4,000 dollars. y = 900x + 4,000.
 
 
 40.
@@ -956,7 +978,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. When s = 0, t = 5, and the slope is (5 − 0)/(0 − (−5)) = 1. t = s + 5.
 
 
 41.
@@ -981,7 +1003,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the graph, the line crosses the y-axis at 5 and crosses the x-axis at 10, so the slope is −5/10 = −1/2. y = −(1/2)x + 5.
 
 
 42.
@@ -1006,7 +1028,7 @@ Skill: Linear Functions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Line l crosses the axes at (3, 0) and (0, 2), so its slope is −2/3. A parallel line through (0, 3) is y = −(2/3)x + 3.
 
 
 43.
@@ -1029,7 +1051,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Solve for y: 4y = −5x − 3, so y = −(5/4)x − 3/4. Slope −5/4 and y-intercept (0, −3/4).
 
 
 44.
@@ -1052,7 +1074,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The capacity starts at 300,000 when t = 0 and decreases by the same 1,700 each year, so the graph is a straight line falling from 300,000. Graph A shows this.
 
 
 45.
@@ -1075,7 +1097,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 1993 is 65 years after 1928. 300,000 − 1,700(65) = 300,000 − 110,500 = 189,500.
 
 
 46.
@@ -1100,7 +1122,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph is steeper below 100 pounds than above 100 pounds. A smaller slope means a lower price per pound, so orders over 100 pounds cost less per pound.
 
 
 47.
@@ -1123,7 +1145,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. −2y = −4x + 11, so y = 2x − 11/2 and the slope is 2.
 
 
 48.
@@ -1148,7 +1170,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The graph starts at 5 gallons (h = 0) and reaches 0 at h = 10, so the slope is −5/10 = −1/2. g = −(1/2)h + 5.
 
 
 49.
@@ -1163,7 +1185,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1350. C(600) = 850 + 5(100) = 1,350.
 
 
 50.
@@ -1180,7 +1202,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Line t is y = (1/2)x. With y = 2, x = 4.
 
 
 51.
@@ -1203,7 +1225,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Slope = (12 − 4)/(4 − 2) = 4. f(2) = 8 + b = 4, so b = −4. f(x) = 4x − 4.
 
 
 52.
@@ -1233,7 +1255,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the table, y = 3x − 1: the slope is 3 and the line passes through (1, 2). Graph B is the line with these points.
 
 
 53.
@@ -1262,7 +1284,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each softwood figurine sells for 10 dollars and costs 4 dollars to make, so the profit is 6 dollars each, minus 5 dollars of maintenance: p = 6f − 5.
 
 
 54.
@@ -1291,7 +1313,9 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 7 is the slope: each extra carving sold increases profit by 7 dollars.
+
+40 dollars is the daily cost subtracted (related to C).
 
 
 55.
@@ -1316,7 +1340,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph has a flat section, where the distance does not change. So it is not true that the distance increased in every 2-month period.
 
 
 56.
@@ -1333,7 +1357,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. From the graph, the line rises 1 unit for every 2 units to the right, so m = 1/2.
 
 
 57.
@@ -1358,7 +1382,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Triple the population is 1,200,000. 400,000 + 10,000t = 1,200,000, so t = 80.
 
 
 58.
@@ -1384,7 +1408,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. g(x) = f(x) + 2, so the graph of g is the graph of f moved up 2 units.
 
 
 59.
@@ -1407,7 +1431,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Slope = (8 − 5)/(−4 − 2) = −1/2. y − 5 = −(1/2)(x − 2). With y = 5/2: −5/2 = −(1/2)(a − 2), so a − 2 = 5 and a = 7.
 
 
 60.
@@ -1430,7 +1454,9 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. g passes at 12.50 dollars each plus t passes at 1.50 dollars each total 80: 12.50g + 1.50t = 80.
+
+Choice C swaps the prices.
 
 
 61.
@@ -1455,7 +1481,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Using the tick marks, the line crosses the x-axis at 6 and the y-axis at 8, so the slope is −8/6 = −4/3. y = −(4/3)x + 8.
 
 
 62.
@@ -1478,7 +1504,7 @@ Skill: Linear Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Solve for y: y = −(a/b)x + 1. The y-intercept is 1, and since 0 < a < b, the slope is between −1 and 0 (a gentle downward line). Graph C shows this.
 
 
 63.
@@ -1493,7 +1519,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 74. Slope = (2 − (−6))/2 = 4, so y = 4x − 6 and w = 4(20) − 6 = 74.
 
 
 64.
@@ -1516,7 +1542,9 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A line perpendicular to slope 2 has slope −1/2. 6x + 12y = 36 gives y = −(1/2)x + 3.
+
+A has slope −2, B has slope 1/2, and C has slope 2.
 
 
 65.
@@ -1539,7 +1567,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Start at 18 inches and grow 12 inches per day: h = 12d + 18.
 
 
 66.
@@ -1560,7 +1588,7 @@ Skill: Linear Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. Each 3 steps left in x add 6 to y, so the slope is −2. From (7, 4), y reaches 0 after 2 more units to the right: x = 9.
 
 
 67.
