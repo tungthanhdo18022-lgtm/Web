@@ -1074,7 +1074,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The hypothesis links certain plasmids to resistance. A shows a specific plasmid producing an enzyme that neutralizes many antibiotics, a direct link.
+
+B and D are about exposure, not the plasmid's role. C says many plasmids are unrelated to resistance.
 
 59.
 
@@ -1089,7 +1091,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The theory says drought cut food supplies, leaving societies without resources. If collapsed societies still had large food and water stockpiles, that reasoning fails.
+
+A and B are minor limits. C fits the theory (conflicts and raids).
 
 60.
 
@@ -1104,7 +1108,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If currents quickly carried the iron-rich water away, the test didn't really give plankton iron for long. So the failed test doesn't prove the hypothesis false.
+
+A and B don't explain the failed test. C is irrelevant.
 
 61.
 
@@ -1119,7 +1125,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If guides need bigger boats and many more trips into the fragile habitat, the plan could harm manatees and fail its conservation goal.
+
+A says only some tourists aren't interested. B and C don't threaten the plan.
 
 62.
 
@@ -1134,7 +1142,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The argument says less vitamin D intake raises fracture risk. If the body can't make vitamin D without sunlight or diet, intake directly controls vitamin D levels.
+
+A and D suggest other causes, which weakens it. C is irrelevant.
 
 63.
 
@@ -1149,7 +1159,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If some immune responses don't produce detectable antibodies, antibody tests can miss real immunity, so they aren't the best indicator.
+
+A is vague. C and D don't challenge the link between antibodies and immunity.
 
 64.
 
@@ -1164,7 +1176,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If the publisher asked for the annotations to attract readers who already had the serialized version, they were added for marketability.
+
+A, B, and D don't show a marketing motive.
 
 65.
 
@@ -1179,7 +1193,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Chapters before breaks or finales are mostly \"red,\" while resuming chapters are \"blue\" or \"yellow.\" This matches the claim.
+
+A is about other language. B is within chapters. C doesn't compare chapters before breaks.
 
 66.
 
@@ -1194,7 +1210,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If cottage dwellers have broader influence than manor dwellers, the assumption that manors signal greater reach is wrong.
+
+A is about fate. B supports the assertion. C is about language.
 
 67.
 
@@ -1209,7 +1227,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If mice go outside for months in spring, signs could vanish even though the mice are alive.
+
+A says mice are hard to detect, but it doesn't explain the absence of signs. B and D are irrelevant.
 
 68.
 
@@ -1224,7 +1244,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Helmets cut the fatality rate for serious head injuries. That explains how severe injuries could rise while deaths fell.
+
+A, B, and C don't link helmets to fewer deaths.
 
 69.
 
@@ -1239,7 +1261,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If electricity powers more miles than the gasoline used to make it could, hybrids truly save gasoline.
+
+A and B are irrelevant. C weakens the argument.
 
 70.
 
@@ -1254,7 +1278,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A slow new peer-review process would cut the number of articles for another reason, which undermines the student's assumption.
+
+A and D don't explain fewer articles on this topic. B supports the student.
 
 71.
 
@@ -1269,7 +1295,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If merit pay reduces collaboration, an essential part of good teaching, it could hurt instruction quality.
+
+A is mild. B is irrelevant. C supports the experts.
 
 72.
 
@@ -1284,7 +1312,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If the number of drivers halved, fewer arrests may reflect fewer drivers, not the legal measures.
+
+A, B, and C don't explain the drop.
 
 73.
 
@@ -1299,7 +1329,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Similar ruins without the permit limits decayed faster, which suggests the permits helped.
+
+A and B are about income. C is about funding elsewhere.
 
 74.
 
@@ -1310,11 +1342,13 @@ A. There are several minor crops that can be harvested in as few as 20 days.
 B. A third insecticide not mentioned in the passage protects crops better than either Insecticide Q or P.
 C. Foods treated with Insecticide P are often banned from organic markets.
 D. Both Insecticides Q and P can be used on the same crop.
-Answer: A
+Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Insecticide Q could protect a crop for its first 30 days, and then Insecticide P could take over. So Q does have a use for major crops.
+
+A is about minor crops, which the conclusion doesn't cover. B and C don't show any use for Q.
 
 75.
 
@@ -1329,7 +1363,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If people can't afford healthy food and exercise, education alone won't change their behavior.
+
+A, B, and C don't show that education would fail.
 
 76.
 
@@ -1344,7 +1380,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If many diseases can be prevented with vaccines, teaching prevention is valuable.
+
+B describes the imbalance but not why it's misguided. C and D are irrelevant.
 
 77.
 
@@ -1359,7 +1397,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Abraham wonders whether Tess's new wealth would buy him a big spyglass, which shows interest in how her change affects him.
+
+A is background. B and C don't show self-interest.
 
 78.
 
@@ -1374,7 +1414,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Basil says \"we shall all suffer for what the gods have given us,\" meaning gifted people suffer.
+
+A, B, and C don't express this view.
 
 79.
 
@@ -1389,7 +1431,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. He walks \"as if he were passing under his own triumphal arch,\" which shows an inflated sense of importance through his appearance.
+
+B and C describe clothes only. D is about his voice.
 
 80.
 
@@ -1404,7 +1448,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Young males learning by watching their elders shows the style is learned (cultural).
+
+A, C, and D don't show learning.
 
 81.
 
@@ -1419,7 +1465,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If later cultures copy the tools of earlier inhabitants, the Maya may have copied an earlier culture's design. So the tools don't prove Maya were there.
+
+A, B, and C don't challenge the inference.
 
 82.
 
@@ -1434,7 +1482,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. North American sites older than any South American ones contradict the idea that people arrived in South America first.
+
+A, C, and D don't challenge the order.
 
 83.
 
@@ -1449,7 +1499,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the gain comes mainly from fewer infant deaths, adults back then may have lived long lives. The low average doesn't mean people were old at 40.
+
+A, C, and D don't address the average.
 
 84.
 
@@ -1464,7 +1516,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Animals given antibiotics in feed could create resistance even without human prescriptions.
+
+A supports the microbiologist. C and D are indirect.
 
 85.
 
@@ -1479,7 +1533,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If Florence had only one plague in the 1100s, the plague mentioned must be the 1148 one.
+
+A, B, and C don't fix the date.
 
 86.
 
@@ -1494,7 +1550,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If methane traps heat more than carbon dioxide, converting methane to carbon dioxide still reduces warming.
+
+A and B are irrelevant. C weakens the proposal.
 
 87.
 
@@ -1509,7 +1567,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. With a model female that gives no feedback, males didn't favor their orange side. So the males respond to feedback from females.
+
+B, C, and D don't test feedback.
 
 88.
 
@@ -1524,7 +1584,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Moths unaffected by the fungus became a larger share of the population, which suggests the fungus killed the others.
+
+B is irrelevant. C and D suggest other causes.
 
 89.
 
@@ -1539,7 +1601,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Owls eat rodents, so poisoned rodents could poison the owls.
+
+A says owls don't eat red squirrels. C and D don't threaten owls.
 
 90.
 
