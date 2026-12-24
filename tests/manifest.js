@@ -188,7 +188,7 @@ SATLibrary.manifest([
   { file: 'bank-rw-mads-cross-text-connections.js', v: '6', added: '2026-11-08' },
   { file: 'bank-rw-mads-form-structure-and-sense.js', v: '5', added: '2026-11-08' },
   { file: 'bank-rw-mads-inferences.js', v: '9', added: '2026-11-08' },
-  { file: 'bank-rw-mads-rhetorical-synthesis.js', v: '6', added: '2026-11-08' },
+  { file: 'bank-rw-mads-rhetorical-synthesis.js', v: '7', added: '2026-11-08' },
   { file: 'bank-rw-mads-text-structure-and-purpose.js', v: '3', added: '2026-11-08' },
   { file: 'bank-rw-mads-transitions.js', v: '5', added: '2026-11-08' },
   { file: 'bank-rw-mads-words-in-context.js', v: '5', added: '2026-11-08' },
