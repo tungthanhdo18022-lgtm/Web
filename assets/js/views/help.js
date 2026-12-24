@@ -52,7 +52,7 @@
     root.innerHTML = '<div class="help"><div class="page-head"><div class="eyebrow">Help</div><h1>How tunn.sat works</h1><p>A Bluebook-style practice room for the Digital SAT.</p></div>' +
       '<section><h2>Getting started</h2><ul>' +
       '<li>Sign in with Google or with an email and password. You must be signed in to start a test.</li>' +
-      '<li>Pick a test: <b>Practice Tests</b> (sections from each month\'s SAT), <b>Real Tests</b> (full-length tests by exam month) or <b>Advanced Tests</b> (harder sets by chapter).</li>' +
+      '<li>Pick a test: <b>Practice Tests</b> (sections from each month\'s SAT), <b>Real Tests</b> (full-length tests by exam month), <b>Advanced Tests</b> (harder sets by chapter) or <b>Prediction Tests</b> (full tests for the next SAT).</li>' +
       '<li>Or build your own drill in the <b>Question Bank</b>: pick the skills, difficulty and number of questions.</li>' +
       '<li>Your answers save automatically to your account. Leave at any time and press <b>Resume</b> on this or any other device where you are signed in.</li>' +
       '<li>Practising 30 minutes in a day counts toward your streak.</li></ul></section>' +

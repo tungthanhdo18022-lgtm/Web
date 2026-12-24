@@ -1,9 +1,9 @@
-/* Real Tests and Advanced pages (new banner UI).
+/* Real Tests, Advanced and Prediction pages (new banner UI).
    Real: month cards with the green geometric banner; clicking a month
    opens a popover under the card (INT / US groups, one letter chip per
    test, then Full / RW-only / Math-only picker + Start).
-   Advanced: banner cards, test name only.
-   Globals: Views.real, Views.advanced */
+   Advanced / Prediction: banner cards, test name only.
+   Globals: Views.real, Views.advanced, Views.prediction */
 (function (global) {
   'use strict';
   var U = global.U, V = global.V, L = global.SATLibrary, S = global.Store;
@@ -379,6 +379,106 @@
       }
     };
     render();
+    return { refresh: render };
+  };
+
+  /* Prediction Tests: banner cards, test name only. Clicking a card opens
+     a chooser with the Full / RW-only / Math-only picker. */
+  Views.prediction = function (root) {
+    var chTest = null, chSection = null, chooserEl = null;
+    function num(e) { var m = /(\d+)\s*$/.exec(e.card.title); return m ? +m[1] : 0; }
+    function render() {
+      var list = V.section('prediction').slice().sort(function (a, b) { return num(a) - num(b) || (a.card.title < b.card.title ? -1 : 1); });
+      root.innerHTML = '<div class="studio studio-prediction"><h1>Prediction Tests</h1><div class="rt-grid">' + (list.length ? list.map(function (e) {
+        const n=num(e);
+        const illustrated = n >= 1 && n <= 10;
+        /* Status line under the number: exam month, then Premium lock or
+           the student's progress, so cards are told apart at a glance. */
+        const st = e.locked ? null : V.status(e);
+        const when = /^\d{4}-\d{2}/.test(e.card.date || '') ? 'For ' + monthLabel(e.card.date) : '';
+        const state = e.locked ? U.icon('lock') + 'Premium' :
+          st.state === 'done' ? U.icon('check') + 'Done · ' + U.esc(V.estText(st.best)) :
+          st.state === 'progress' ? 'In progress · ' + st.answered + '/' + st.total : 'Not started';
+        const meta = '<em class="pred-meta">' + (when ? '<span>' + U.esc(when) + '</span>' : '') +
+          '<span class="pred-state' + (e.locked ? ' is-locked' : '') + '">' + state + '</span></em>';
+        const cover = illustrated ?
+          '<strong>Prediction Test</strong><b>' + String(n).padStart(2, '0') + '</b>' + meta +
+          '<img src="assets/img/studio/prediction-' + n + '.webp" alt=""><span aria-hidden="true">→</span>' :
+          '<strong>' + U.esc(e.card.title) + '</strong>' + meta;
+        return '<button type="button" class="rt-card studio-cover" aria-label="' + U.esc(e.card.title) +
+          '" data-id="' + U.esc(e.id) + '">' + cover + '</button>';
+      }).join('') : '<div class="empty">' + U.icon('sparkles') + '<p>No Prediction tests yet.</p></div>') + '</div>' +
+      '<div class="rt-chooser is-hidden" id="rtChooser"><div class="rt-chooser-backdrop" data-close></div>' +
+      '<div class="rt-chooser-box" role="dialog" aria-label="Choose section"><button type="button" class="rt-chooser-x" data-close aria-label="Close">✕</button><div id="rtChooserBody"></div></div></div></div>';
+      chooserEl = root.querySelector('#rtChooser');
+    }
+    function openChooser(id) {
+      var e = L.get(id);
+      if (!e) return;
+      chTest = e; chSection = null;
+      renderChooser();
+      chooserEl.classList.remove('is-hidden');
+    }
+    function closeChooser() {
+      if (!chooserEl) return;
+      chooserEl.classList.add('is-hidden');
+      chTest = null; chSection = null;
+    }
+    function renderChooser() {
+      var c = chTest.card, meta = V.sectionMeta(c);
+      /* Same name as on the card ("Prediction Test 01", not "... 1"). */
+      var cn = num(chTest), title = cn ? 'Prediction Test ' + String(cn).padStart(2, '0') : c.title;
+      var h = '<h3>' + U.esc(title) + '</h3>' +
+        '<div class="rt-pills" style="margin-top:10px"><span class="pill">' + c.minutes + ' min</span><span class="pill">' + c.count + ' total</span>' +
+        (c.mcq ? '<span class="pill">' + c.mcq + ' MCQ</span>' : '') + (c.spr ? '<span class="pill">' + c.spr + ' SPR</span>' : '') + '</div>';
+      if (chTest.locked) {
+        var hasLic = !!(global.Premium && global.Premium.active && global.Premium.active());
+        h += '<p class="small muted" style="margin:14px 0 0">This is a Premium test.</p>' +
+          (V.premiumConfigured() ? '<div style="display:flex;gap:8px;margin-top:12px"><button type="button" class="btn btn-sm btn-primary" data-premium-code>Unlock with a code</button><button type="button" class="link-btn" data-premium-pay>Pay now</button></div>' : '<span class="pill">Coming soon</span>') +
+          (hasLic ? '<button type="button" class="btn btn-sm btn-ghost" data-retry-unlock style="margin-top:10px">Try unlocking again</button>' : '') +
+          (chTest._retryFailed ? '<p class="small muted" style="margin:10px 0 0">Still locked — check your connection and try again, or sign out and back in.</p>' : '');
+      } else {
+        h += '<div class="rt-sections">' +
+          V.sectionOptsHtml(meta, chSection) + '</div>' +
+          '<button type="button" class="rt-start" data-start ' + (chSection ? '' : 'disabled') + '>Start</button>';
+      }
+      root.querySelector('#rtChooserBody').innerHTML = h;
+      root.querySelectorAll('#rtChooserBody .rt-opt').forEach(function (o) {
+        o.addEventListener('click', function () { chSection = o.getAttribute('data-s'); renderChooser(); });
+      });
+      var sb = root.querySelector('#rtChooserBody [data-start]');
+      if (sb) sb.addEventListener('click', startChosen);
+      var rb = root.querySelector('#rtChooserBody [data-retry-unlock]');
+      if (rb) rb.addEventListener('click', function () {
+        rb.disabled = true; rb.textContent = 'Unlocking…';
+        var P = global.Premium;
+        if (!P || !P.unlockAll) { renderChooser(); return; }
+        P.unlockAll().then(function (n) {
+          chTest._retryFailed = !n && chTest.locked;
+          renderChooser();
+        });
+      });
+    }
+    function startChosen() {
+      if (!chTest || !chSection) return;
+      var btn = root.querySelector('#rtChooserBody [data-start]');
+      if (btn) { btn.disabled = true; btn.textContent = 'Loading…'; }
+      L.ensure([chTest.id]).then(function () {
+        var entry = L.get(chTest.id);
+        if (!entry) return;
+        if (chSection === 'rw') return V.startSection(entry, 'rw', true);
+        if (chSection === 'math') return V.startSection(entry, 'math', true);
+        return V.startTest(entry, true);
+      }).then(function () {
+        if (btn && chooserEl.contains(btn)) { btn.disabled = false; btn.textContent = 'Start'; }
+      });
+    }
+    render();
+    root.onclick = function (ev) {
+      var card = ev.target.closest('.rt-card[data-id]');
+      if (card) { openChooser(card.getAttribute('data-id')); return; }
+      if (ev.target.closest('[data-close]')) { closeChooser(); return; }
+    };
     return { refresh: render };
   };
 })(window);
