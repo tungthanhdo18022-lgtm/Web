@@ -244,7 +244,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. Triangle DEC must be a copy of triangle ABC with DC matching AC. Reflecting B across the line through C (or rotating the triangle onto DC) puts E at a point with y = 5.
+Explanation: Choice C is correct. From the grid: A(3, 0), B(0, 3), C(3, 2), D(5, 2). AC and CD both have length 2. For triangle DEC to match triangle ABC, flip triangle ABC over the line through C that swaps A and D (the line through C with slope −1). B is 3 left and 1 up from C, so its image E is 1 left and 3 up from C: E = (2, 5). So y = 5.
 
 
 12.
@@ -271,7 +271,7 @@ Skill: Triangles
 
 Difficulty: Hard
 
-Explanation: Choice C is correct. BE ∥ CD, so triangle ABE is similar to triangle ACD. Use the given lengths to scale up, find the missing sides of ACD (with the Pythagorean theorem for the right angle), and add them: about 41.5.
+Explanation: Choice C is correct. BE ∥ CD, so triangle ABE is similar to triangle ACD. BE/CD = 3/9 = 1/3, so AC = 3 × AB = 15. Then AD = √(15² + 9²) = √306 ≈ 17.49. Perimeter: 15 + 9 + 17.49 ≈ 41.5.
 
 
 13.
@@ -544,7 +544,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: The correct answer is 8. BE ∥ CD, so triangle ABE is similar to triangle ACD. Set up the proportion with the given lengths and solve: AB = 8 inches.
+Explanation: The correct answer is 8. BE ∥ CD, so triangle ABE is similar to triangle ACD. BE/CD = AB/AC: 2/3 = AB/12, so AB = 8 inches.
 
 
 26.
@@ -617,7 +617,7 @@ Skill: Triangles
 
 Difficulty: Hard
 
-Explanation: Choice A is correct. Triangle AHB is a right triangle with legs giving hypotenuse AB. DE is perpendicular to AB, so use similar triangles (or area) to find DE = 4.8 miles.
+Explanation: Choice A is correct. AH = 8 + 4 = 12 and HB = 9, so AB = √(144 + 81) = 15. Triangles ADE and ABH are similar (each has a right angle and they share angle A). DE/HB = AD/AB: DE = 9 × 8/15 = 4.8 miles.
 
 
 29.
@@ -634,7 +634,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: The correct answer is 15. BD ∥ AE, so triangle CBD is similar to triangle CAE. Using the given lengths, the scale factor gives AE = 15.
+Explanation: The correct answer is 15. BD ∥ AE, so triangle CBD is similar to triangle CAE. CE = CD + DE = 12 + 6 = 18. AE/BD = CE/CD = 18/12, so AE = 10 × 1.5 = 15.
 
 
 30.
@@ -763,7 +763,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. In this 30-60-90 triangle, use the side of length 4 and the 30° angle. AC is the side opposite 60° when the hypotenuse is 4: (√3/2)(4) = 2√3.
+Explanation: Choice B is correct. The right angle is at A, and the hypotenuse BC is 4. AC is next to the 30° angle at C: AC = 4 cos 30° = 4(√3/2) = 2√3.
 
 
 35.

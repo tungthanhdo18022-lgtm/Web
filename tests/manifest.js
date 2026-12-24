@@ -126,7 +126,7 @@ SATLibrary.manifest([
   { file: 'bank-american-study-scatterplots.js', v: '6', added: '2026-11-08' },
   { file: 'bank-american-study-text-structure-and-purpose.js', v: '4', added: '2026-11-08' },
   { file: 'bank-american-study-transitions.js', v: '7', added: '2026-11-08' },
-  { file: 'bank-american-study-triangles.js', v: '4', added: '2026-11-08' },
+  { file: 'bank-american-study-triangles.js', v: '5', added: '2026-11-08' },
   { file: 'bank-american-study-trigonometry.js', v: '4', added: '2026-11-08' },
   { file: 'bank-american-study-unit-conversion.js', v: '4', added: '2026-11-08' },
   { file: 'bank-american-study-words-in-context.js', v: '4', added: '2026-11-08' },
