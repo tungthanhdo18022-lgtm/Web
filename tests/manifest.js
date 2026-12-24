@@ -100,7 +100,7 @@ SATLibrary.manifest([
   { file: 'real-2026-10-us-v1.js', v: '10', added: '2026-11-06' },
   { file: 'real-2026-11-asia-v1.js', v: '2', added: '2026-11-07' },
   { file: 'bank-american-study-areas-volumes.js', v: '6', added: '2026-11-08' },
-  { file: 'bank-american-study-boundaries.js', v: '2', added: '2026-11-08' },
+  { file: 'bank-american-study-boundaries.js', v: '3', added: '2026-11-08' },
   { file: 'bank-american-study-central-ideas-and-details.js', v: '4', added: '2026-11-08' },
   { file: 'bank-american-study-circles.js', v: '6', added: '2026-11-08' },
   { file: 'bank-american-study-command-of-evidence.js', v: '8', added: '2026-11-08' },
