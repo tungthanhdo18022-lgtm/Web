@@ -32,7 +32,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After describing students who pick traditional fields or their passions, the text adds a further group: students choosing interdisciplinary programs. \"Additionally\" adds a new point.
+
+A suggests an alternative to a single option. B claims similarity. C stresses timing.
 
 2.
 
@@ -56,7 +58,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence gives a common assumption (city life is stressful), and the next sentence rejects it. \"On the contrary\" rejects a stated claim.
+
+A shows a result. C concedes. D contrasts two different things rather than correcting a claim.
 
 3.
 
@@ -80,7 +84,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Training was the cause and a more skilled workforce was the result. \"Consequently\" shows cause and effect.
+
+A contrasts. B adds. C shows only time order.
 
 4.
 
@@ -104,7 +110,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The company decided on stricter controls; from now on, employees must use multi-factor authentication. \"Henceforth\" means from this point on.
+
+A shows a logical result, but the sentence describes a new rule going forward. C and D don't fit.
 
 5.
 
@@ -128,7 +136,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. He had no time for a short break, so a leisurely meal was even less possible. \"Let alone\" introduces something even less likely.
+
+A, C, and D don't express this.
 
 6.
 
@@ -152,7 +162,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence gives the exact temperatures the experiments studied. \"Specifically\" adds precise detail.
+
+A suggests one example among many. B claims similarity. D concedes.
 
 7.
 
@@ -176,7 +188,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Stone tablets lasting millennia contrast with fragile digital storage. \"However\" shows contrast.
+
+A rejects a claim, which wasn't made. B and D concede a point.
 
 8.
 
@@ -200,7 +214,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lomahaftewa uses Indigenous motifs, while mid-century painters followed Abstract Expressionism instead. \"In contrast\" shows the difference.
+
+A, B, and C don't show contrast.
 
 9.
 
@@ -224,7 +240,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence gives a general definition of philosophy, and then \"more pragmatically\" gives specific skills. \"In broad terms\" signals the general description.
+
+B and C show contrast. D signals an example.
 
 10.
 
@@ -248,7 +266,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text moves from Ford in the 1920s to prefabricated homes now. \"Today\" marks the shift in time.
+
+A, C, and D don't fit the time shift.
 
 11.
 
@@ -272,7 +292,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The last sentence strengthens the claim of popularity: the piece is so overused a critic joked it should be banned. \"Indeed\" emphasizes and builds on the claim.
+
+A and D show contrast. C lacks the comma and is weaker.
 
 12.
 
@@ -296,7 +318,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Machado being remembered as a first is an example of the general claim about being first. \"For instance\" introduces an example.
+
+A shows result. C shows replacement. D signals a detail of the same idea, not an example.
 
 13.
 
@@ -320,7 +344,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Consumers have concerns, but those concerns are unfounded. \"However\" shows the contrast.
+
+B, C, and D show cause and effect.
 
 14.
 
@@ -344,7 +370,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The field doesn't know its polarity from 50,000 years ago, and even less from 780,000 years ago. \"Let alone\" fits.
+
+B, C, and D don't fit.
 
 15.
 
@@ -368,7 +396,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In theory Ecuador could export a lot of shrimp; in reality it doesn't. \"In actuality\" contrasts theory with what is real.
+
+A and D signal examples. B contrasts too, but \"in actuality\" best matches \"in theory.\"
 
 16.
 
@@ -392,7 +422,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text moves from Leda to another moon, Ananke. \"Elsewhere\" signals a different place.
+
+A, C, and D signal examples or restatement.
 
 17.
 
@@ -416,7 +448,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Seeing far-off galaxies is one benefit; tracking how galaxies changed is an additional one. \"Furthermore\" adds.
+
+A, B, and D show contrast.
 
 18.
 
@@ -440,7 +474,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mercer sees benefits, but Rivera stresses concerns. \"In contrast\" shows the opposing views.
+
+A, C, and D add or show a result.
 
 19.
 
@@ -456,7 +492,7 @@ C. Surprisingly,
 
 D. To that end,
 
-Answer: D
+Answer: A
 
 Domain: Expression of Ideas
 
@@ -464,7 +500,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because the owners worry the policy could hurt their businesses, they argue for a balanced approach. \"Thus\" shows this result.
+
+B shows contrast. C signals surprise. D (\"To that end\") needs a goal stated before it, but the previous sentence gives a concern, not a goal.
 
 20.
 
@@ -488,7 +526,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conference room is unavailable, so the meeting will be in the lobby in its place. \"Instead\" shows replacement.
+
+A shows similarity. B suggests one option among others, but the plan is decided. D restates.
 
 21.
 
@@ -512,7 +552,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After physical problems, the text adds mental health problems. \"Additionally\" adds a new point.
+
+A signals an example. C shows a result. D emphasizes the same point.
 
 22.
 
@@ -536,7 +578,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Most Native languages belong to families, but Chimariko was an isolate. \"In contrast\" shows the difference.
+
+A adds. B rejects a claim. C shows a result.
 
 23.
 
@@ -560,7 +604,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Broadcasting news, music, and Cup'ik programming are examples of how the station serves communities. \"For instance\" introduces examples.
+
+A, B, and C don't fit.
 
 24.
 
@@ -584,7 +630,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text moves from La Venta to another site, San Lorenzo. \"Elsewhere\" signals a different place.
+
+A, C, and D don't fit.
 
 25.
 
@@ -608,7 +656,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because she wrote both science fiction and fantasy, fans of both read her. \"Therefore\" shows the result.
+
+A, B, and D don't show cause and effect.
 
 26.
 
@@ -632,7 +682,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the resolution, new buildings must meet standards from now on. \"Henceforth\" means from this point forward.
+
+A adds. C and D don't fit.
 
 27.
 
@@ -656,7 +708,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Gentle Giant's charity work is an example of charity serving as advertising. \"For example\" introduces it.
+
+B, C, and D don't fit.
 
 28.
 
@@ -680,7 +734,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Being abundant is one reason; its role in agriculture is another. \"Additionally\" adds a reason.
+
+A, C, and D don't fit.
 
 29.
 
@@ -704,7 +760,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The second sentence supports the claim that Chaucer pioneered literary English. \"Indeed\" reinforces the point.
+
+A and B show contrast. C adds a side point.
 
 30.
 
@@ -728,7 +786,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The regional data confirm the claim that urbanization rose across Southeast Asia. \"Indeed\" supports the claim.
+
+A and C show contrast. D shows time.
 
 31.
 
@@ -752,7 +812,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text contrasts the role of the prefrontal cortex with that of the amygdala. \"On the other hand\" compares two different things.
+
+B suggests a reversal. C adds. D rejects a claim.
 
 32.
 
@@ -776,7 +838,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Monitoring large debris is helpful, but it isn't enough. \"That said\" introduces a limitation.
+
+B, C, and D don't fit.
 
 33.
 
@@ -800,7 +864,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After discussing rockets, the text says rockets aren't the only option. \"However\" shows the shift.
+
+A adds. C shows method. D shows a reversal.
 
 34.
 
@@ -824,7 +890,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sodium reacts violently, but calcium reacts slowly. \"However\" shows contrast.
+
+A has wrong punctuation and rejects a claim. B and D don't fit.
 
 35.
 
@@ -848,7 +916,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sickle cell anemia is an example of a mutation that causes significant change. \"For example\" introduces it.
+
+B, C, and D don't fit.
 
 36.
 
@@ -872,7 +942,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Jupiter and Earth are examples of planets with different compositions. \"For instance\" introduces examples.
+
+A, B, and C don't fit.
 
 37.
 
@@ -896,7 +968,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the items were removed, the spiders searched for them. \"Subsequently\" shows what happened next.
+
+A and C show contrast. D shows similarity.
 
 38.
 
@@ -920,7 +994,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The second sentence explains exactly how Fountain challenged ideas of art. \"Specifically\" adds detail.
+
+A, B, and C don't fit.
 
 39.
 
@@ -942,7 +1018,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because designers must communicate clearly, they need to be skilled writers and speakers. \"Consequently\" shows the result.
+
+A, B, and D don't fit.
 
 40.
 
@@ -966,7 +1044,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The quote from Antigone is an example of Greeks seeing humans as privileged. \"For example\" fits.
+
+A, C, and D don't fit.
 
 41.
 
@@ -990,7 +1070,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Backyard poultry isn't more contaminated, but it still puts vulnerable people at risk. \"Although\" shows concession.
+
+A shows cause. C is hypothetical, but the statement is presented as fact. D compares.
 
 42.
 
@@ -1014,7 +1096,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Malmendier's citation count is an example of using citations to judge research. \"For example\" fits.
+
+A, C, and D don't fit.
 
 43.
 
@@ -1038,7 +1122,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Decades later, researchers found the hormone in plants. \"Eventually\" shows a later outcome.
+
+A, C, and D don't fit.
 
 44.
 
@@ -1062,7 +1148,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Kotlin is object-oriented, but Pascal is not. \"Conversely\" shows the opposite.
+
+A and C add. D rejects a claim, which wasn't made.
 
 45.
 
@@ -1086,7 +1174,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Volcanoes are active, but their CO2 output is small. \"However\" shows the contrast within the sentence.
+
+A, C, and D don't fit.
 
 46.
 
@@ -1110,7 +1200,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second sentence strengthens the claim of cultural significance. \"Indeed\" emphasizes it.
+
+A, C, and D don't fit.
 
 47.
 
@@ -1134,7 +1226,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. It's obvious that Western European views may not match the rest of the world. \"Of course\" acknowledges this expected point.
+
+A, C, and D don't fit.
 
 48.
 
@@ -1158,7 +1252,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If electronic media harmed intelligence, science would decline, but discoveries are multiplying. \"Still\" shows contrast with that expectation.
+
+B, C, and D don't fit.
 
 49.
 
@@ -1182,7 +1278,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Using e-mail instead of texting is an example of sticking with older methods. \"For instance\" fits.
+
+A, B, and D don't fit.
 
 50.
 
@@ -1206,7 +1304,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because exercise matters, guidelines recommend 150 minutes a week. \"Accordingly\" shows a fitting result.
+
+A adds. B contrasts. D shows time.
 
 51.
 
