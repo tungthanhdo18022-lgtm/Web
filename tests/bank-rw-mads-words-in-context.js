@@ -6138,7 +6138,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Despite early detractors, critics now praise the films, so their reputations are firm. \"Solid\" fits.
+
+A, B, and D don't fit.
 
 236.
 
@@ -6162,7 +6164,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A fast-mutating virus is a dangerous threat. \"Perilous\" fits.
+
+B means spreading. C and D are positive.
 
 237.
 
@@ -6186,7 +6190,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Hackers break into weak systems. \"Compromised\" means breached.
+
+A, B, and D don't fit.
 
 238.
 
@@ -6210,7 +6216,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Deontology alone may not be enough. \"Suffice\" means be adequate.
+
+B, C, and D don't fit.
 
 239.
 
@@ -6234,7 +6242,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The balance is between a soft approach and a firm stance. \"Lenient\" contrasts with firm.
+
+A is the firm side. C means generous. D means reserved.
 
 240.
 
@@ -6258,7 +6268,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The decline of hereditary power describes the aristocracy.
+
+B, C, and D aren't hereditary.
 
 241.
 
@@ -6282,7 +6294,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Selective permeability lets some molecules pass and blocks others. \"Discriminating\" (selective) fits.
+
+A contradicts selectivity. C and D are vague.
 
 242.
 
@@ -6306,7 +6320,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Corpus analysis tests hypotheses with real data. \"Observational\" fits.
+
+A, C, and D don't fit.
 
 243.
 
@@ -6330,7 +6346,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The snow carpet seemed too fragile to step on.
+
+A, C, and D don't fit.
 
 244.
 
@@ -6354,7 +6372,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. External supports that reinforce walls are buttresses.
+
+B supports arches or bridges. C and D don't fit.
 
 245.
 
@@ -6378,7 +6398,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A system with flexibility and discretion in sentencing is lenient.
+
+B and D are the opposite. C means shockingly bad.
 
 246.
 
@@ -6402,7 +6424,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Vaccines and screenings aim to prevent disease. \"Preclude\" fits.
+
+A, B, and D don't fit.
 
 247.
 
@@ -6426,7 +6450,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Unauthorized access endangers confidentiality. \"Compromised\" fits.
+
+A, C, and D don't fit.
 
 248.
 
@@ -6450,7 +6476,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Additional materials that complement textbooks are a supplement.
+
+B, C, and D don't fit.
 
 249.
 
@@ -6474,7 +6502,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Geysers occur only in certain regions, so they are unusual. \"Peculiarity\" fits.
+
+A, B, and D mean sameness.
 
 250.
 
@@ -6498,7 +6528,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Experts follow \"prescribed\" techniques, so the standards are required. \"Mandated\" fits.
+
+A means forbidden. C and D are the opposite.
 
 251.
 
@@ -6522,7 +6554,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A storm makes them stop temporarily. \"Halt\" fits.
+
+A suggests ending for good. C and D are the opposite.
 
 252.
 
@@ -6546,7 +6580,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Weather patterns develop over the coming days. \"Unfold\" fits.
+
+B means happen. C and D mean fade.
 
 253.
 
@@ -6570,7 +6606,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Disrespecting sacred beliefs is sacrilege.
+
+A is about contrary doctrine. B and D don't fit.
 
 254.
 
@@ -6594,7 +6632,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A safety breach is dangerous. \"Perilous\" fits.
+
+A and B are positive. C doesn't fit.
 
 255.
 
@@ -6618,7 +6658,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Benching a star for a minor infraction seemed excessively harsh. \"Severe\" fits.
+
+A, B, and D don't fit.
 
 256.
 
@@ -6642,7 +6684,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Nuances come into view as readers look deeper. \"Emerge\" fits.
+
+A and B are less precise. D is the opposite.
 
 257.
 
@@ -6666,7 +6710,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The next sentence calls the loss \"ignominious.\"
+
+A and D are positive. B doesn't match the restatement.
 
 258.
 
@@ -6690,7 +6736,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. An aggressive, force-using approach is bellicose.
+
+A, C, and D are peaceful.
 
 259.
 
@@ -6714,7 +6762,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Practices seen as offending others' beliefs are blasphemous.
+
+A, B, and D don't fit.
 
 260.
 
@@ -6738,7 +6788,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Violating one's moral code is seen as a violation of something sacred. \"Sacrilegious\" fits.
+
+A and B are the opposite. D doesn't fit.
 
 261.
 
@@ -6762,7 +6814,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Uninhabited, with limited access, the area is secluded.
+
+A, B, and C don't fit.
 
 262.
 
@@ -6786,7 +6840,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. An imposing presence that captivates is commanding.
+
+A is close but stresses expertise rather than presence. B and C are opposites.
 
 263.
 
@@ -6810,7 +6866,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Intricate, multi-layered plots are elaborate.
+
+A, B, and D don't fit.
 
 264.
 
@@ -6834,7 +6892,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The community fell silent, struggling to recognize the depth of the work. \"Acknowledge\" fits.
+
+A, C, and D don't fit.
 
 265.
 
@@ -6858,7 +6918,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A scandal causes a shameful downfall. \"Ignominious\" fits.
+
+A, B, and D don't fit.
 
 266.
 
@@ -6882,7 +6944,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Which lacks these abrupt interruptions\" describes seamless motion.
+
+A, B, and C don't fit the contrast.
 
 267.
 
@@ -6906,7 +6970,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Answers lacking formality that make people doubt sincerity are facetious (joking).
+
+B, C, and D don't fit.
 
 268.
 
@@ -6930,7 +6996,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Colleagues were puzzled by an unclear explanation. \"Ambiguous\" fits.
+
+A means overly detailed. C is too strong. D means unnecessary.
 
 269.
 
@@ -6954,7 +7022,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Rehearsed testimony lacking candor is disingenuous.
+
+A and D are the opposite. B doesn't fit.
 
 270.
 
@@ -6978,7 +7048,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hostility and conflict describe a pugnacious personality.
+
+B, C, and D don't fit.
 
 271.
 
@@ -7002,7 +7074,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Despite support, the student stubbornly refused to change. \"Intransigent\" fits.
+
+A is close but less precise. B and D are opposites.
 
 272.
 
@@ -7026,7 +7100,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Despite interventions, he resisted reform. \"Recalcitrant\" fits.
+
+A is too absolute. B and D are opposites.
 
 273.
 
@@ -7050,7 +7126,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Precise, skilled use of a scalpel is dexterous.
+
+A and C are opposites. D doesn't fit.
 
 274.
 
@@ -7074,7 +7152,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The diplomat guided the talks away from conflict. \"Navigating\" fits.
+
+B, C, and D don't fit.
 
 275.
 
@@ -7098,7 +7178,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The CEO guided the company toward growth. \"Steering\" fits.
+
+A is negative. C and D don't fit.
 
 276.
 
@@ -7122,7 +7204,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Thorough analysis is meticulous.
+
+A, C, and D are opposites.
 
 277.
 
@@ -7146,7 +7230,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Workers must broaden their skills for new tasks. \"Diversify\" fits.
+
+B is the opposite. C and D don't fit.
 
 278.
 
@@ -7170,7 +7256,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Without standards, validation is hard to achieve. \"Elusive\" fits.
+
+A, B, and D don't fit.
 
 279.
 
@@ -7194,7 +7282,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Digitizing makes archives more accessible. \"Enhancing\" fits.
+
+A, B, and D don't fit.
 
 280.
 
@@ -7218,7 +7308,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Benz earned a place in history. \"Secure\" fits.
+
+A, B, and D mean lose.
 
 281.
 
@@ -7242,7 +7334,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The meals are essential parts of their culinary heritage. \"Integral to\" fits.
+
+A and C are opposites. B is too strong.
 
 282.
 
@@ -7266,7 +7360,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The database lets editors worldwide see his work. \"Share\" fits.
+
+B, C, and D don't fit.
 
 283.
 
@@ -7290,7 +7386,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 80 to 90 percent is a much greater problem. \"Pronounced\" means marked.
+
+B, C, and D don't fit.
 
 284.
 
@@ -7314,5 +7412,7 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Its disappearance affected other species, so it had consequences for the ecosystem.
+
+A, B, and D don't fit.
 `});
