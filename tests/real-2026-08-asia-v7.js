@@ -613,7 +613,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined clause names Barnes’s curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text.
+Explanation: The underlined clause names Barnes’s curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text. Choice A is wrong because the text does not say that one dance has had more impact. Choice B is wrong because the clause says that there are similarities but does not name them. Choice C is wrong because no reason for overlooking these connections is given.
 
 7.
 
@@ -730,7 +730,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice A is correct. The claim is that many hoards were found before twenty-first-century technology. The Coleraine (1854) and Derrynaflan (1980) hoards were both found before 2000.
+Explanation: Choice A is correct. The claim is that many hoards were found before twenty-first-century technology. The Coleraine (1854) and Derrynaflan (1980) hoards were both found before 2000. Choice D gives the wrong year, because 1854 is the year for the Coleraine Hoard. Choices B and C include the Dooyork Hoard, but it was found in 2001, in the twenty-first century.
 
 13.
 
@@ -769,7 +769,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: If increased attention is usually accompanied by an increase in pupil size, but the lullaby decreased pupil size, then the attention explanation for the decreased heart rate is weakened.
+Explanation: If increased attention is usually accompanied by an increase in pupil size, but the lullaby decreased pupil size, then the attention explanation for the decreased heart rate is weakened. Choice A is wrong because the critic’s claim is about the infants, not about what the parents liked. Choice C does not help us decide between relaxation and attention. Choice D is wrong because the study did not measure blinking.
 
 15.
 

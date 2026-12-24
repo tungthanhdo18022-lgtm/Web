@@ -42,7 +42,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: King's family members 'kept their heads down and worked' but 'also bucked convention,' showing an independent streak through their behavior. In context, 'demonstrated' means they exhibited, or displayed, that streak.
+Explanation: King's family members 'kept their heads down and worked' but 'also bucked convention,' showing an independent streak through their behavior. In context, 'demonstrated' means they exhibited, or displayed, that streak. “Protested” means spoke against, “defined” means gave the meaning of, and “confirmed” means proved to be true. None of these means showing a quality through actions.
 
 3.
 
@@ -104,7 +104,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The text introduces the land art movement and gives examples (the Uffington White Horse, Nancy Holt's Sun Tunnels) without arguing a position. Its purpose is to provide information about the movement.
+Explanation: The text introduces the land art movement and gives examples (the Uffington White Horse, Nancy Holt's Sun Tunnels) without arguing a position. Its purpose is to provide information about the movement. Choice A says the opposite, because the text presents outdoor art in a neutral way. Choices C and D are wrong because the text does not mention art galleries or the benefits of being an artist.
 
 7.
 
@@ -119,7 +119,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Zhao casts nonprofessional actors from the places she portrays and has them put themselves into their roles, which 'adds powerful resonance' to films about place, home, and staying or leaving. Her filmmaking decisions reinforce her films' themes, as choice B states.
+Explanation: Zhao casts nonprofessional actors from the places she portrays and has them put themselves into their roles, which 'adds powerful resonance' to films about place, home, and staying or leaving. Her filmmaking decisions reinforce her films' themes, as choice B states. Choice A is wrong because the text says only that the style is “documentary-like,” not that Zhao made documentaries before. Choice C is wrong because no change over time is described. Choice D is wrong because the text calls the films “fictional.”
 
 8.
 
@@ -134,7 +134,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The text first describes the widely accepted approach of curbing methane emissions, then warns it can backfire by increasing nitrous oxide, and finally draws the implication that researchers must account for such interactions. Choice B traces exactly this structure.
+Explanation: The text first describes the widely accepted approach of curbing methane emissions, then warns it can backfire by increasing nitrous oxide, and finally draws the implication that researchers must account for such interactions. Choice B traces exactly this structure. Choice A is wrong because the text discusses only one method, not competing ones. Choice C is wrong because the text gives advice but does not “admonish,” or scold, anyone. Choice D is wrong because the text does not say that the problem itself will get worse over time.
 
 9.
 
@@ -182,13 +182,13 @@ Great Expectations is an 1861 novel by Charles Dickens. The narrator describes h
 Which quotation from Great Expectations most effectively illustrates the claim?
 A. "There I stood, for minutes, looking at Joe, already at work with a glow of health and strength upon his face that made it show as if the bright sun of the life in store for him were shining on it."
 B. "In his working-clothes, Joe was a well-knit characteristic-looking blacksmith; in his holiday clothes, he was more like a scarecrow in good circumstances, than anything else."
-C. "I have often thought [Joe] since, like the steam-hammer that can crush a man or pat an egg-shell, in his combination of strength with gentleness
+C. "I have often thought [Joe] since, like the steam-hammer that can crush a man or pat an egg-shell, in his combination of strength with gentleness.”
 D. "Estella opened the gate as usual, and, the moment she appeared, Joe took his hat off and stood weighing it by the brim in both his hands."
 Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The claim is that Joe is both powerful and tender. The steam-hammer quotation compares Joe to a hammer 'that can crush a man or pat an egg-shell,' pairing great strength with gentleness, so it illustrates both parts of the claim.
+Explanation: The claim is that Joe is both powerful and tender. The steam-hammer quotation compares Joe to a hammer 'that can crush a man or pat an egg-shell,' pairing great strength with gentleness, so it illustrates both parts of the claim. Choice A shows only that Joe is healthy and strong. Choice B is about how his clothes look. Choice D shows that he is polite or nervous, but not that he is powerful.
 
 12.
 
@@ -220,7 +220,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The underlined claim is that Baxandall's period eye significantly influenced art history. Choice D supports this directly: many later art historians focused on how artworks were interpreted at the time of their creation, the approach Baxandall advocated.
+Explanation: The underlined claim is that Baxandall's period eye significantly influenced art history. Choice D supports this directly: many later art historians focused on how artworks were interpreted at the time of their creation, the approach Baxandall advocated. Choice A is about the time *before* the period eye was introduced. Choice B is wrong because it says that historians rejected an idea close to Baxandall’s. Choice C shows a difficulty of the method, not its influence.
 
 14.
 
@@ -235,7 +235,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: The passage describes growing bottlenecks and innovations that create new obstacles and are 'not ready for full-scale implementation.' The logical conclusion is that companies will continue to struggle with last-mile delivery until viable solutions become available.
+Explanation: The passage describes growing bottlenecks and innovations that create new obstacles and are 'not ready for full-scale implementation.' The logical conclusion is that companies will continue to struggle with last-mile delivery until viable solutions become available. Choice A is wrong because the text does not say what companies tell their customers. Choice B is too positive, because the solutions are not ready. Choice C is wrong because the growing problem gives companies a strong reason to find a solution.
 
 15.
 
@@ -250,7 +250,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Native seed-spreading birds are extinct, but non-native fruit-eating birds now spread seeds on Oahu. The ecologists' suggestion is that the native plants may now depend on these non-native birds to maintain and increase their populations.
+Explanation: Native seed-spreading birds are extinct, but non-native fruit-eating birds now spread seeds on Oahu. The ecologists' suggestion is that the native plants may now depend on these non-native birds to maintain and increase their populations. Choice A is wrong because the non-native birds came only in the last 150 years, but the plants are native. Choice C is wrong because the text does not say when the plants began to disappear. Choice D is wrong because the number of fruits is never discussed.
 
 16.
 
@@ -259,13 +259,13 @@ Established in 1935 for the specific purpose of promoting collective bargaining 
 Which choice completes the text so that it conforms to the conventions of Standard English?
 A. the US government's many ways, just one of which was the National Labor Relations Act (NLRA),
 B. the National Labor Relations Act (NLRA) was just one of many ways the US government
-C. many ways, just one of which was the National Labor Relations Act(NLRA), were how the US government
+C. many ways, just one of which was the National Labor Relations Act (NLRA), were how the US government
 D. the US government in many ways, just one of which was the National Labor Relations Act (NLRA),
 Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The sentence needs a subject that the National Labor Relations Act can be: 'the National Labor Relations Act (NLRA) was just one of many ways the US government helped the nation recover.' Only choice B makes the NLRA the subject of 'was' and completes the sentence grammatically.
+Explanation: The sentence needs a subject that the National Labor Relations Act can be: 'the National Labor Relations Act (NLRA) was just one of many ways the US government helped the nation recover.' Only choice B makes the NLRA the subject of 'was' and completes the sentence grammatically. The words “Established in 1935” must describe the noun right after the comma. In Choices A and D, this would be the US government, and in Choice C, it would be “many ways.” But the act is the thing that was established in 1935.
 
 17.
 
@@ -295,7 +295,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: The first clause ends with 'in which it originates,' and the next sentence begins 'Many folktales told in the Pashto language...' The two independent clauses must be separated by a period, as in choice A.
+Explanation: The first clause ends with 'in which it originates,' and the next sentence begins 'Many folktales told in the Pashto language...' The two independent clauses must be separated by a period, as in choice A. Choice B uses only a comma between two complete sentences, which is a comma splice. Choices C and D put no punctuation between the two sentences, so they run together.
 
 19.
 
@@ -340,7 +340,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The first clause ends with 'cultivate pineapples,' and the next sentence begins 'For the small group of wealthy consumers...' The two independent clauses must be separated by a period, as in choice D.
+Explanation: The first clause ends with 'cultivate pineapples,' and the next sentence begins 'For the small group of wealthy consumers...' The two independent clauses must be separated by a period, as in choice D. “For” here means “in the opinion of,” and it belongs to the second sentence. Choice C uses only a comma between two complete sentences, which is a comma splice. Choice A has no punctuation between them. Choice B makes a “which” clause that does not fit with “the fruits had become.”
 
 22.
 
@@ -370,7 +370,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: The second sentence adds a further contribution of Capek's play beyond coining 'robot,' so the transition must signal going beyond the first point: 'Beyond the simple coining of a term.'
+Explanation: The second sentence adds a further contribution of Capek's play beyond coining 'robot,' so the transition must signal going beyond the first point: 'Beyond the simple coining of a term.' Choice A, “Despite,” shows a contrast, but the two contributions do not go against each other. Choice B is wrong because creating a new word was not described as a goal. Choice C is wrong because the play “left an indelible mark,” which means that its influence was *not* limited.
 
 24.
 
@@ -390,7 +390,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is to define 'epistolary novel.' Choice D uses the definition from the notes (a novel written primarily as a series of fictional documents) and the examples (letters, journal entries, newspaper clippings), without extra detail about Smollett's novel.
+Explanation: The goal is to define 'epistolary novel.' Choice D uses the definition from the notes (a novel written primarily as a series of fictional documents) and the examples (letters, journal entries, newspaper clippings), without extra detail about Smollett's novel. Choices A, B, and C give facts about Smollett’s novel, but they never say what the term “epistolary novel” means.
 
 25.
 
@@ -409,7 +409,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The notes show Jamaica's capital (Kingston) is also its largest city, but Morocco's capital (Rabat) is not its largest city (Casablanca). The generalization supported by both cases is that a country's capital is not always its most populous city.
+Explanation: The notes show Jamaica's capital (Kingston) is also its largest city, but Morocco's capital (Rabat) is not its largest city (Casablanca). The generalization supported by both cases is that a country's capital is not always its most populous city. A generalization is a statement about a whole group. Choices A, C, and D give only facts about certain cities, not about capital cities in general.
 
 26.
 
@@ -428,7 +428,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is to name whom the award is named for and identify one recipient. Choice A does both: the award is named for Alan Turing, and Edgar F. Codd won it in 1981.
+Explanation: The goal is to name whom the award is named for and identify one recipient. Choice A does both: the award is named for Alan Turing, and Edgar F. Codd won it in 1981. Choices B and D name the winner but not the person whom the award is named for. Choice C tells only why the award is given.
 
 27.
 
@@ -466,7 +466,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Kautsky's recitals combine performance, a lecture, and a slideshow, so they have many aspects. 'Multifaceted' is the only choice that means having many facets or aspects.
+Explanation: Kautsky's recitals combine performance, a lecture, and a slideshow, so they have many aspects. 'Multifaceted' is the only choice that means having many facets or aspects. “Circumscribed” means limited, which is the opposite. “Undiscerning” means showing poor judgment. “Exuberant” means full of energy, but the list shows variety, not energy.
 
 2.
 
@@ -481,7 +481,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Tropical species are grouped around deep-bodied forms while polar and temperate species spread across the spectrum, so the deep-bodied forms are 'concentrated among' tropical species.
+Explanation: Tropical species are grouped around deep-bodied forms while polar and temperate species spread across the spectrum, so the deep-bodied forms are 'concentrated among' tropical species. “Habituated to” means used to something. “Authenticated by” means proved to be real by something. “Contemporary with” means living at the same time as something. None of these shows the contrast with “highly dispersed,” which means spread out.
 
 3.
 
@@ -513,7 +513,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Subjects looked where the ball 'would have gone if' the other ball did not exist, imagining a scenario contrary to what happened. Such what-if scenarios are counterfactual.
+Explanation: Subjects looked where the ball 'would have gone if' the other ball did not exist, imagining a scenario contrary to what happened. Such what-if scenarios are counterfactual. “Analogical” means based on a comparison. “Retrospective” means looking back at the past as it really was. “Ambivalent” means having mixed feelings.
 
 5.
 
@@ -528,19 +528,19 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined sentence presents the everyday scenario (sharing good news) whose psychological effect the study then investigated. It is the setup for the experiment, not its conclusion.
+Explanation: The underlined sentence presents the everyday scenario (sharing good news) whose psychological effect the study then investigated. It is the setup for the experiment, not its conclusion. Choice A is wrong because the text does not doubt the study. Choice B is wrong because the study’s conclusion comes after “but,” and nobody criticizes the method. Choice D is wrong because the study showed that keeping the news secret felt better, so it did not support this first instinct.
 
 6.
 
 Text 1
 
-For decades, ornithologists assumed that if they saw a singing winter wren-a bird species found in temperate North America-they must be observing a male trying to attract a mate or claim territory. As Peter J.B. Slater and Nigel I. Mann have emphasized, however, a similar assumption can't be made about birds in the tropics, where females sing as often as males do. Slater and Mann call for more research on this discrepancy between tropical and temperate female birdsong.
+For decades, ornithologists assumed that if they saw a singing winter wren—a bird species found in temperate North America—they must be observing a male trying to attract a mate or claim territory. As Peter J.B. Slater and Nigel I. Mann have emphasized, however, a similar assumption can't be made about birds in the tropics, where females sing as often as males do. Slater and Mann call for more research on this discrepancy between tropical and temperate female birdsong.
 
 Text 2
 
 Recent evidence shows that a female winter wren is as capable of song as a male is. In fact, female birdsong is more common among temperate species than currently assumed, claim Evangeline Rose and colleagues. These female songbirds sing less frequently than males do, and in duller tones, making it "easy for researchers to miss the quiet and hidden females and focus on the loud and colorful males," says Rose.
 
-Based on the texts, how would Rose and colleagues (Text 2) most likely respond to the assertion by Slater and Mann (Text 1) about the different prevalence of female birdsong intemperate and tropical areas?
+Based on the texts, how would Rose and colleagues (Text 2) most likely respond to the assertion by Slater and Mann (Text 1) about the different prevalence of female birdsong in temperate and tropical areas?
 A. They would concede that the geographic difference in prevalence is real but argue that the frequency with which male tropical birds sing has been overstated by previous researchers
 B. They would caution that the seeming difference in prevalence may be an artifact of researchers' tendency to study birdsong among temperate species more frequently than among tropical species.
 C. They would raise the possibility that the difference in prevalence may be due to differences in the timing of the mating season among temperate and tropical bird species.
@@ -549,19 +549,19 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Text 2 says female temperate birdsong is quieter and duller, so researchers easily miss it and focus on loud males. Rose and colleagues would therefore argue that the apparent gap between temperate and tropical female birdsong may partly reflect how easily each can be detected.
+Explanation: Text 2 says female temperate birdsong is quieter and duller, so researchers easily miss it and focus on loud males. Rose and colleagues would therefore argue that the apparent gap between temperate and tropical female birdsong may partly reflect how easily each can be detected. Choice A is wrong because they do not talk about how often tropical males sing. Choice B is wrong because the problem is the quiet song of the females, not how many studies there are in each area. Choice C is wrong because Text 2 does not mention the mating season.
 
 7.
 
 Text 1
 
-In separate studies, Yanbo Xiao and colleagues and Xinhua He and colleagues examined whether plants transfer nutrients to one another using a common mycorrhizal network (CMN) --- a lattice of fungal strands in the soil. Xiao and colleagues excluded all pathways other than the CMN by using barriers to keep the plants’ root systems separate while allowing mycorrhizal strands through --- a crucial step He and colleagues’study did not take.
+In separate studies, Yanbo Xiao and colleagues and Xinhua He and colleagues examined whether plants transfer nutrients to one another using a common mycorrhizal network (CMN) — a lattice of fungal strands in the soil. Xiao and colleagues excluded all pathways other than the CMN by using barriers to keep the plants’ root systems separate while allowing mycorrhizal strands through — a crucial step He and colleagues’ study did not take.
 
 Text 2
 
 Xiao and colleagues took the necessary precaution of separating the plants’ root systems (thereby excluding root-to-root transmission). However, any barrier used must allow the thread-like hyphae of a CMN to pass through, and this permeability would also allow liquids through. Thus, the researchers’ experimental design cannot ensure that any nutrient transfer observed can be attributed to a CMN and not to some other pathway.
 
-Based on the texts, how would the author of Text 2 most likely respond to the characterization of Xiao and colleagues’study in Text 1?
+Based on the texts, how would the author of Text 2 most likely respond to the characterization of Xiao and colleagues’ study in Text 1?
 A. By arguing that the author of Text 1 has conflated the method used by Xiao and colleagues with that used by He and colleagues
 B. By claiming that the author of Text 1 has misrepresented what Xiao and colleagues were trying to achieve with their experimental design
 C. By asserting that the author of Text 1 has overstated the effectiveness of the method that Xiao and colleagues used
@@ -570,11 +570,11 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Text 1 praises Xiao and colleagues for excluding other pathways with barriers. Text 2 replies that the permeable barriers also let liquids through, so nutrient transfer cannot be pinned to the fungal network. Text 2 would say Text 1 overstated the method's effectiveness.
+Explanation: Text 1 praises Xiao and colleagues for excluding other pathways with barriers. Text 2 replies that the permeable barriers also let liquids through, so nutrient transfer cannot be pinned to the fungal network. Text 2 would say Text 1 overstated the method's effectiveness. Choice A is wrong because Text 1 clearly separates the two methods. Choice B is wrong because both texts agree about the goal of the study. Choice D is wrong because Text 2 does not mention other studies with different results.
 
 8.
 
-Since 2012, a consortium of research institutions has released an annual report that ranks countries by their populations’ well-being, which the authors of the report derive using data from a globally administered survey of respondents’self-assessed levels of happiness. However, some other scholars caution that this approach reflects a tendentious understanding of the relationship between these two metrics. For example, studies have revealed a tendency among people in some non-Western countries to regard individual happiness as less important to their well-being than other ideals (e.g., a sense of harmony or balance).
+Since 2012, a consortium of research institutions has released an annual report that ranks countries by their populations’ well-being, which the authors of the report derive using data from a globally administered survey of respondents’ self-assessed levels of happiness. However, some other scholars caution that this approach reflects a tendentious understanding of the relationship between these two metrics. For example, studies have revealed a tendency among people in some non-Western countries to regard individual happiness as less important to their well-being than other ideals (e.g., a sense of harmony or balance).
 
 Based on the text, what is a potential weakness of the annual report issued by the consortium of research institutions?
 A. It may not adequately account for cultural variations in the value attached to a particular concept.
@@ -585,7 +585,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: The report ranks countries by self-assessed happiness, but some cultures value happiness less than other ideals such as harmony. The report may therefore not adequately account for cultural differences in how much a concept is valued.
+Explanation: The report ranks countries by self-assessed happiness, but some cultures value happiness less than other ideals such as harmony. The report may therefore not adequately account for cultural differences in how much a concept is valued. Choice B is wrong because the text does not say that the people in the survey were unusual for their countries. Choice C is wrong because no change over time is discussed. Choice D is wrong because the text does not say how many countries were included.
 
 9.
 
@@ -677,7 +677,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Streaming charges a flat fee for a whole catalog, making variety free, while buying music assigns a cost per song. The researchers' reasoning suggests streaming listeners' music choices would likely be more varied than those of non-streaming listeners.
+Explanation: Streaming charges a flat fee for a whole catalog, making variety free, while buying music assigns a cost per song. The researchers' reasoning suggests streaming listeners' music choices would likely be more varied than those of non-streaming listeners. Choice A is wrong because gifts are not discussed. Choice B is wrong because the text is about listeners, not about the money that publishers make. Choice D is wrong because the age of the music is not discussed.
 
 15.
 
@@ -692,7 +692,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: The study found that using several diversification practices together improved both biodiversity and yields more than single practices did. So diversification does not inherently force a trade-off, but focusing only on crop variety may diminish farmers' chances of avoiding one.
+Explanation: The study found that using several diversification practices together improved both biodiversity and yields more than single practices did. So diversification does not inherently force a trade-off, but focusing only on crop variety may diminish farmers' chances of avoiding one. Choice A is about what farmers believe, but the study did not ask them. Choice B is wrong because the study does not say that growing more kinds of crops leads to smaller yields. Choice D is about cost, which the study did not compare.
 
 16.
 
@@ -737,7 +737,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The drone is the subject of 'flew,' so the blank needs a participial phrase describing the drone: 'photographing the landscape.' The present participle keeps the sentence grammatical.
+Explanation: The drone is the subject of 'flew,' so the blank needs a participial phrase describing the drone: 'photographing the landscape.' The present participle keeps the sentence grammatical. Choices A, C, and D are full verbs. The sentence already has a main verb, “flew,” so it would have two main verbs with nothing to join them.
 
 19.
 
@@ -782,7 +782,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The clause after the blank explains the contrast introduced before it, so a colon is needed after 1714: 'in 1714: the latter's connection to the empire is so attenuated...' (As printed, choice D reads '1714:00:00,' an apparent typesetting error for '1714:')
+Explanation: Choice D is correct. The part before the blank tells us to contrast Uruguay with Belgium. The part after it explains this contrast: Spanish is seldom spoken in Belgium today. A colon can introduce this explanation. Both parts are complete sentences, so Choice C, with only a comma, is a comma splice. Choice B has no punctuation, so the two sentences run together. Choice A needs a comma before “and,” and “and” does not show that the second part is an explanation.
 
 22.
 
@@ -797,7 +797,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: The samples were collected and analyzed, and the sentence then reports the result of that process. 'Ultimately' marks the outcome reached after the described work.
+Explanation: The samples were collected and analyzed, and the sentence then reports the result of that process. 'Ultimately' marks the outcome reached after the described work. Choice A, “Similarly,” and Choice C, “By comparison,” are for comparing two things, but only one method is used here. Choice D, “In addition,” adds a new point, but this is the final result of the same work.
 
 23.
 
@@ -842,7 +842,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: The missing millions of years might suggest nothing happened, but the sentence insists time did pass and the material was eroded. 'Of course' acknowledges the obvious point that time did not stand still.
+Explanation: The missing millions of years might suggest nothing happened, but the sentence insists time did pass and the material was eroded. 'Of course' acknowledges the obvious point that time did not stand still. “As a result” introduces an effect, “In particular” introduces a detail, and “On the contrary” introduces an opposite. Here the writer only reminds us of something obvious.
 
 26.
 

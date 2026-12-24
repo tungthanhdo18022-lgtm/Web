@@ -647,7 +647,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Text 1 presents the study as potentially resolving why *P. seppenradensis* grew so large, while Text 2 acknowledges its value but notes the key question remains unresolved for lack of direct evidence.
+Explanation: Text 1 presents the study as potentially resolving why *P. seppenradensis* grew so large, while Text 2 acknowledges its value but notes the key question remains unresolved for lack of direct evidence. Choice A is wrong because Text 1 is mainly about this one large species, not ammonites in general. Choice C is wrong because Text 2 does not say that the data are false; it says that something is missing. Choice D goes too far, because Text 2 accepts that mosasaurs ate *certain* ammonites.
 
 9.
 

@@ -347,7 +347,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The list of languages (COBOL, Harbour, Clojure) contains commas within its items, so semicolons separate the items: ‘COBOL, developed by Grace Hopper in 1959; Harbour, developed by Antonio Linares in 1999; and Clojure,’.
+Explanation: The list of languages (COBOL, Harbour, Clojure) contains commas within its items, so semicolons separate the items: ‘COBOL, developed by Grace Hopper in 1959; Harbour, developed by Antonio Linares in 1999; and Clojure,’. Choice A has a comma after “1959” and no comma after “Harbour.” Choice C puts a semicolon inside one item, between “Harbour” and its description. Choice D uses a comma before “and Clojure,” but all the items must be separated in the same way.
 
 21.
 

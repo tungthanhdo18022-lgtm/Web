@@ -40,11 +40,11 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The surrounding English text lets readers who do not know Spanish understand the Spanish words, so it suggests, or hints at, their meaning. Only 'suggests' fits.
+Explanation: The surrounding English text lets readers who do not know Spanish understand the Spanish words, so it suggests, or hints at, their meaning. Only 'suggests' fits. “Loses” would mean that readers cannot find the meaning, but they “can easily read the story.” A text cannot purchase (buy) or suspect anything.
 
 3.
 
-The following text is from Billie Jean King’s 2021 autobiography All In. [P]eople on both sides of my family had repeatedly <u>demonstrated</u> an independent streak. In the end, that was the temperament I gravitated toward, too. Both the Moffitts and the members of my mother’s clan, the Jermans, came from mining and oil-geyser towns on the western frontier. They kept their heads down and worked, worked, worked.But they also bucked convention. ©2021 by Billie Jean King Enterprises, Inc.
+The following text is from Billie Jean King’s 2021 autobiography All In. [P]eople on both sides of my family had repeatedly <u>demonstrated</u> an independent streak. In the end, that was the temperament I gravitated toward, too. Both the Moffitts and the members of my mother’s clan, the Jermans, came from mining and oil-geyser towns on the western frontier. They kept their heads down and worked, worked, worked. But they also bucked convention. ©2021 by Billie Jean King Enterprises, Inc.
 
 As used in the text, what does the word “demonstrated” most nearly mean?
 A. Defined
@@ -55,7 +55,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: King's family members 'kept their heads down and worked' but 'also bucked convention,' showing an independent streak through their behavior. In context, 'demonstrated' means they exhibited, or displayed, that streak.
+Explanation: King's family members 'kept their heads down and worked' but 'also bucked convention,' showing an independent streak through their behavior. In context, 'demonstrated' means they exhibited, or displayed, that streak. “Protested” means spoke against, “defined” means gave the meaning of, and “confirmed” means proved to be true. None of these means showing a quality through actions.
 
 4.
 
@@ -70,7 +70,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The algae reabsorb nearly 40% of the carbon dioxide they produce and use it for photosynthesis, which is a form of recycling. 'Reuse' is the only choice that names taking carbon back into use.
+Explanation: The algae reabsorb nearly 40% of the carbon dioxide they produce and use it for photosynthesis, which is a form of recycling. 'Reuse' is the only choice that names taking carbon back into use. “Supply” means an amount that is ready to use. “Imitation” means copying. “Examination” means studying something closely. None of these is a kind of recycling.
 
 5.
 
@@ -100,7 +100,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The text introduces the land art movement and gives examples (the Nazca lines, Oppenheim's Annual Rings) without arguing a position. Its purpose is to provide information about the movement.
+Explanation: The text introduces the land art movement and gives examples (the Nazca lines, Oppenheim's Annual Rings) without arguing a position. Its purpose is to provide information about the movement. Choice B says the opposite, because the text presents outdoor art in a neutral way. Choices A and C are wrong because the text does not mention the benefits of being an artist or art galleries.
 
 7.
 
@@ -115,7 +115,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Zhao casts nonprofessional actors from the places she portrays and has them put themselves into their roles, which 'adds powerful resonance' to films about place, home, and staying or leaving. Her filmmaking decisions reinforce her films' themes, as choice D states.
+Explanation: Zhao casts nonprofessional actors from the places she portrays and has them put themselves into their roles, which 'adds powerful resonance' to films about place, home, and staying or leaving. Her filmmaking decisions reinforce her films' themes, as choice D states. Choice B is wrong because the text says only that the style is “documentary-like,” not that Zhao made documentaries before. Choice A is wrong because no change over time is described. Choice C is wrong because the text calls the films “fictional.”
 
 8.
 
@@ -125,12 +125,12 @@ Which choice best describes the overall structure of the text?
 A. It presents an ongoing environmental challenge, demonstrates why the impact of that challenge may intensify over time, and then criticizes a misguidedly narrow attempt to address that impact.
 B. It describes a widely accepted approach to addressing an environmental issue caused by a type of chemical emissions, indicates a potential disadvantage of that approach, and then discusses an implication of that disadvantage.
 C. It reports on a predicament resulting from emissions of a particular greenhouse gas, outlines a strategy aimed at solving that predicament, and then admonishes those who utilize that strategy without fully comprehending its ramifications.
-D. It introduces a common strategy for mitigating emissions of one greenhouse gas, explains how that strategy could inadvertently increase emissions of another greenhouse gas, and then calls for a more comprehensive approach that accounts for such interactions.
+D. It mentions a phenomenon that negatively affects the environment, summarizes competing methods for remedying that phenomenon, and then concedes that even apparently distinct methods share similar problems.
 Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: The text first describes the widely accepted approach of curbing methane emissions, then warns it can backfire by increasing nitrous oxide, and finally draws the implication that researchers must account for such interactions. Choice B traces exactly this structure.
+Explanation: The text first describes the widely accepted approach of curbing methane emissions, then warns it can backfire by increasing nitrous oxide, and finally draws the implication that researchers must account for such interactions. Choice B traces exactly this structure. Choice D is wrong because the text discusses only one method, not competing ones. Choice C is wrong because the text gives advice but does not “admonish,” or scold, anyone. Choice A is wrong because the text does not say that the problem itself will get worse over time.
 
 9.
 
@@ -160,7 +160,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Peeters painted still lifes when the genre was not even named, her influence spread across Western Europe, and later painters were described as belonging to her 'circle.' The main idea is that she was an important figure in the development of still-life painting.
+Explanation: Peeters painted still lifes when the genre was not even named, her influence spread across Western Europe, and later painters were described as belonging to her 'circle.' The main idea is that she was an important figure in the development of still-life painting. Choice B is wrong because the text is about only one genre, still life. Choice C is wrong because the text says only that the term did not exist in her language, not that she created it. Choice D is wrong because the “circle” means painters with similar subjects, not mistakes about who painted what.
 
 11.
 
@@ -175,7 +175,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The claim is that Joe is both powerful and tender. The steam-hammer quotation compares Joe to a hammer 'that can crush a man or pat an egg-shell,' pairing great strength with gentleness, so it illustrates both parts of the claim.
+Explanation: The claim is that Joe is both powerful and tender. The steam-hammer quotation compares Joe to a hammer 'that can crush a man or pat an egg-shell,' pairing great strength with gentleness, so it illustrates both parts of the claim. Choice A is about how Joe’s clothes look. Choice B shows only that he is careful and quiet. Choice C shows that he is healthy and strong, but not that he is tender.
 
 12.
 
@@ -185,14 +185,14 @@ Lin-Tai Ho and colleagues monitored fish populations in a tide pool in Taiwan. T
 
 Which choice most effectively uses data from the graph to complete the example?
 A. barred flagtail in January of 2001.
-B. striated rockshipper in January and April of 2001.
+B. striated rockskipper in January and April of 2001.
 C. barred flagtail in October of 2001.
 D. combtooth blenny in January of 2001.
 Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: The graph shows the striated rockskipper's counts as 0 in January, 0 in April, 5 in July, and 4 in October, so it was entirely absent in January and April of 2001. (The choice spells the species 'rockshipper' as printed.)
+Explanation: Choice B is correct. The graph shows the striated rockskipper’s counts as 0 in January, 0 in April, 5 in July, and 4 in October, so it was completely absent in January and April of 2001. Choices A and C are wrong because barred flagtails were seen in every month. Choice D is wrong because combtooth blennies were also seen in January.
 
 13.
 
@@ -222,7 +222,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Water leaving the crust leaves voids that oil fills, so more moisture lost means more oil absorbed. The more moisture a food loses during frying, the higher its fat content will be.
+Explanation: Water leaving the crust leaves voids that oil fills, so more moisture lost means more oil absorbed. The more moisture a food loses during frying, the higher its fat content will be. Choice A is wrong because temperature is not discussed. Choice B is wrong because the text does not say how soft the crust is. Choice D is wrong because water keeps moving only while the crust is *still* permeable, so losing more water does not mean that the crust closes faster.
 
 15.
 
@@ -237,7 +237,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Native seed-spreading birds are extinct, but non-native fruit-eating birds now spread seeds on Oahu. The ecologists' suggestion is that the native plants may now depend on these non-native birds to maintain and increase their populations.
+Explanation: Native seed-spreading birds are extinct, but non-native fruit-eating birds now spread seeds on Oahu. The ecologists' suggestion is that the native plants may now depend on these non-native birds to maintain and increase their populations. Choice B is wrong because the non-native birds came only in the last 150 years, but the plants are native. Choice A is wrong because the text does not say when the plants began to disappear. Choice C is wrong because the number of fruits is never discussed.
 
 16.
 
@@ -282,7 +282,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The sentence introduces one case among several: 'Among several noun cases ... is the locative case.' The singular subject 'the locative case' takes the singular verb 'is.'
+Explanation: The sentence introduces one case among several: 'Among several noun cases ... is the locative case.' The singular subject 'the locative case' takes the singular verb 'is.' Choices A, B, and D are plural verbs (“have been,” “are,” “were”). Be careful: “cases” and “languages” are plural, but they are not the subject. The subject comes after the verb.
 
 19.
 
@@ -331,7 +331,7 @@ Explanation: Choice C is correct. The sentence before says that the World Cup us
 
 22.
 
-Karel Căpek’s 1920 play R.U.R.(Rossum’s Universal Robots), in which artificial workers overthrow their masters, left an indelible mark on the science fiction genre, and the English language, by introducing the term “robot” (derived from the Czech word robota, meaning “indentured labor” or “drudgery”). ______ Căpek’s play also contributed to a venerable literary and mythological tradition: using artificial beings as mirrors and foils for humanity.
+Karel Čapek’s 1920 play R.U.R. (Rossum’s Universal Robots), in which artificial workers overthrow their masters, left an indelible mark on the science fiction genre, and the English language, by introducing the term “robot” (derived from the Czech word robota, meaning “indentured labor” or “drudgery”). ______ Čapek’s play also contributed to a venerable literary and mythological tradition: using artificial beings as mirrors and foils for humanity.
 
 Which choice completes the text with the most logical transition?
 A. By achieving such a lofty goal,
@@ -342,7 +342,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The second sentence adds a further contribution of Capek's play beyond coining 'robot,' so the transition must signal going beyond the first point: 'Beyond the simple coining of a term.'
+Explanation: The second sentence adds a further contribution of Capek's play beyond coining 'robot,' so the transition must signal going beyond the first point: 'Beyond the simple coining of a term.' Choice C, “Despite,” shows a contrast, but the two contributions do not go against each other. Choice A is wrong because creating a new word was not described as a goal. Choice D is wrong because the play “left an indelible mark,” which means that its influence was *not* limited.
 
 23.
 
@@ -362,7 +362,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is to define 'epistolary novel.' Choice D uses the definition from the notes (a novel written primarily as a series of fictional documents) and the examples (letters, journal entries, newspaper clippings), without extra detail about Graffigny's novel.
+Explanation: The goal is to define 'epistolary novel.' Choice D uses the definition from the notes (a novel written primarily as a series of fictional documents) and the examples (letters, journal entries, newspaper clippings), without extra detail about Graffigny's novel. Choices A, B, and C give facts about Graffigny’s novel, but they never say what the term “epistolary novel” means.
 
 24.
 
@@ -383,7 +383,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is to emphasize a difference between the two seaweeds. The notes rate wakame's umami as moderate and ma-konbu's as high, so choice B states that ma-konbu's umami flavor was the more intense of the two.
+Explanation: The goal is to emphasize a difference between the two seaweeds. The notes rate wakame's umami as moderate and ma-konbu's as high, so choice B states that ma-konbu's umami flavor was the more intense of the two. Choices A, C, and D tell what the two seaweeds have in common: both contain umami, and both are brown seaweeds. They do not show a difference.
 
 25.
 
@@ -402,7 +402,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is to provide a specific example of an isthmus. Choice B names the Isthmus of Tehuantepec in Mexico as one example, using the relevant notes directly.
+Explanation: The goal is to provide a specific example of an isthmus. Choice B names the Isthmus of Tehuantepec in Mexico as one example, using the relevant notes directly. Choice A talks about a land bridge but does not name it. Choice C explains what an isthmus is but gives no example. Choice D describes the place but does not name it or call it an isthmus.
 
 26.
 
@@ -464,7 +464,7 @@ Explanation: The documentaries offer 'stories without any depth,' so they are su
 
 2.
 
-Among saltwater fish species, there is a clear association between habitat latitude and morphological variety. While tropical species are ______ deepbodied physical forms (body shapes that are laterally compressed but vertically extended), polar and temperate species are highly dispersed across the morphological spectrum.
+Among saltwater fish species, there is a clear association between habitat latitude and morphological variety. While tropical species are ______ deep-bodied physical forms (body shapes that are laterally compressed but vertically extended), polar and temperate species are highly dispersed across the morphological spectrum.
 
 Which choice completes the text with the most logical and precise word or phrase?
 A. authenticated by
@@ -475,7 +475,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Tropical species are grouped around deep-bodied forms while polar and temperate species spread across the spectrum, so the deep-bodied forms are 'concentrated among' tropical species.
+Explanation: Tropical species are grouped around deep-bodied forms while polar and temperate species spread across the spectrum, so the deep-bodied forms are 'concentrated among' tropical species. “Habituated to” means used to something. “Authenticated by” means proved to be real by something. “Contemporary with” means living at the same time as something. None of these shows the contrast with “highly dispersed,” which means spread out.
 
 3.
 
@@ -507,7 +507,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Subjects looked where the ball 'would have gone if' the other ball did not exist, imagining a scenario contrary to what happened. Such what-if scenarios are counterfactual.
+Explanation: Subjects looked where the ball 'would have gone if' the other ball did not exist, imagining a scenario contrary to what happened. Such what-if scenarios are counterfactual. “Analogical” means based on a comparison. “Retrospective” means looking back at the past as it really was. “Ambivalent” means having mixed feelings.
 
 5.
 
@@ -522,19 +522,19 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The text introduces Linebarger's Army guide, summarizes its central idea (propaganda should match popular films in appeal), and then shows its broader influence on the US approach to promoting national interests. Choice D traces exactly this structure.
+Explanation: The text introduces Linebarger's Army guide, summarizes its central idea (propaganda should match popular films in appeal), and then shows its broader influence on the US approach to promoting national interests. Choice D traces exactly this structure. Choice A is wrong because the influence “continues”; it did not come back after a break. Choice B is wrong because the text does not describe how the guide was written. Choice C is wrong because the text does not say that the guide was underappreciated.
 
 6.
 
 Text 1
 
-In separate studies, Lingbo Meng and colleagues and Xinhua He and colleagues examined whether plants transfer nutrients to one another using a common mycorrhizal network (CMN) —a lattice of fungal strands in the soil. Meng and colleagues excluded all pathways other than the CMN by using barriers to keep the plants’ root systems separate while allowing mycorrhizal strands through—a crucial step He and colleagues’study did not take.
+In separate studies, Lingbo Meng and colleagues and Xinhua He and colleagues examined whether plants transfer nutrients to one another using a common mycorrhizal network (CMN) —a lattice of fungal strands in the soil. Meng and colleagues excluded all pathways other than the CMN by using barriers to keep the plants’ root systems separate while allowing mycorrhizal strands through—a crucial step He and colleagues’ study did not take.
 
 Text 2
 
 Meng and colleagues took the necessary precaution of separating the plants’ root systems (thereby excluding root-to-root transmission). However, any barrier used must allow the thread-like hyphae of a CMN to pass through, and this permeability would also allow liquids through. Thus, the researchers’ experimental design cannot ensure that any nutrient transfer observed can be attributed to a CMN and not to some other pathway.
 
-Based on the texts, how would the author of Text 2 most likely respond to the characterization of Meng and colleagues’study in Text 1?
+Based on the texts, how would the author of Text 2 most likely respond to the characterization of Meng and colleagues’ study in Text 1?
 A. By asserting that the author of Text 1 has overstated the effectiveness of the method that Meng and colleagues used
 B. By pointing out that the author of Text 1 has overlooked studies that reported results that contradict those reported by Meng and colleagues
 C. By claiming that the author of Text 1 has misrepresented what Meng and colleagues were trying to achieve with their experimental design
@@ -543,7 +543,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Text 1 praises Meng and colleagues for excluding other pathways with barriers. Text 2 replies that the permeable barriers also let liquids through, so nutrient transfer cannot be pinned to the fungal network. Text 2 would say Text 1 overstated the method's effectiveness.
+Explanation: Text 1 praises Meng and colleagues for excluding other pathways with barriers. Text 2 replies that the permeable barriers also let liquids through, so nutrient transfer cannot be pinned to the fungal network. Text 2 would say Text 1 overstated the method's effectiveness. Choice D is wrong because Text 1 clearly separates the two methods. Choice C is wrong because both texts agree about the goal of the study. Choice B is wrong because Text 2 does not mention other studies with different results.
 
 7.
 
@@ -602,7 +602,7 @@ Strontium Isotope Ratios and Corresponding Numerical Ages in the Global Seawater
 | 0.709040 | 4.75 |
 | 0.709060 | 3.00 |
 
-The late Hemphillian (Hh) North American Land Mammal Age includes the subdivisions Hh3, 6.8 million years ago(Ma) to 6 Ma, and Hh4, 6 Ma to 4.75 Ma. While mammalian fossils have indicated that Florida’s Montbrook Fossil Site (MFS) and Palmetto Fauna of the Bone Valley Region (PFBV) date to Hh4, a more precise determination of the sites’ ages has proved challenging. Stephanie R.Killingsworth et al. compared average ratios of strontium-87 to strontium-86 (87Sr/86Sr) in fossil shark teeth from MFS and PFBV — 0.709000 and 0.709028, respectively — to 87Sr/86Sr ratios in the global strontium seawater curve, a record that shows how 87Sr/86Sr ratios in seawater correspond to numerical ages and that is used to date fossils and, by extension, fossil sites. The researchers concluded that ______
+The late Hemphillian (Hh) North American Land Mammal Age includes the subdivisions Hh3, 6.8 million years ago (Ma) to 6 Ma, and Hh4, 6 Ma to 4.75 Ma. While mammalian fossils have indicated that Florida’s Montbrook Fossil Site (MFS) and Palmetto Fauna of the Bone Valley Region (PFBV) date to Hh4, a more precise determination of the sites’ ages has proved challenging. Stephanie R. Killingsworth et al. compared average ratios of strontium-87 to strontium-86 (87Sr/86Sr) in fossil shark teeth from MFS and PFBV — 0.709000 and 0.709028, respectively — to 87Sr/86Sr ratios in the global strontium seawater curve, a record that shows how 87Sr/86Sr ratios in seawater correspond to numerical ages and that is used to date fossils and, by extension, fossil sites. The researchers concluded that ______
 
 Which choice most effectively uses data from the table to complete the statement?
 A. mammalian fossil evidence offers less dating precision than do 87Sr/86Sr ratios in fossil shark teeth and that PFBV likely was deposited closer to the Hh3-Hh4 boundary than was MFS.
@@ -613,7 +613,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: MFS has an average ratio of 0.709000, matching 5.86 Ma in the table, and PFBV has 0.709028, between the 5.40 and 4.75 Ma rows, so PFBV is younger. Both ages fall within Hh4 (6 to 4.75 Ma), corroborating the fossil-based estimates while refining the relative ages.
+Explanation: MFS has an average ratio of 0.709000, matching 5.86 Ma in the table, and PFBV has 0.709028, between the 5.40 and 4.75 Ma rows, so PFBV is younger. Both ages fall within Hh4 (6 to 4.75 Ma), corroborating the fossil-based estimates while refining the relative ages. Remember: a larger Ma number means older. Choice A is wrong because PFBV is *farther* from the Hh3–Hh4 boundary (6 Ma) than MFS is. Choice B is wrong because the two sites have different ages. Choice C is wrong because the results fully agree with the fossil evidence.
 
 11.
 
@@ -634,18 +634,18 @@ Explanation: The researchers concluded that emphasizing density over preferences
 
 12.
 
-Last-mile delivery refers to the final step in delivering packages to customers—and this final step can be very difficult. Delivery companies are contending with the increasing popularity of next-day delivery and with the increasing volume of parcels to be delivered, resulting in a growing bottleneck of packages in the last-mile delivery stage. These companies have been experimenting with innovative solutions in last-mile delivery, including self-service lockers (containers where consumers can pick up their parcels using a unique code). Unfortunately, many of these innovations create new obstacles (e.g., convenient placement of selfservice lockers is challenging) and are not ready for full-scale implementation. As a result, delivery companies will likely ______
+Last-mile delivery refers to the final step in delivering packages to customers—and this final step can be very difficult. Delivery companies are contending with the increasing popularity of next-day delivery and with the increasing volume of parcels to be delivered, resulting in a growing bottleneck of packages in the last-mile delivery stage. These companies have been experimenting with innovative solutions in last-mile delivery, including self-service lockers (containers where consumers can pick up their parcels using a unique code). Unfortunately, many of these innovations create new obstacles (e.g., convenient placement of self-service lockers is challenging) and are not ready for full-scale implementation. As a result, delivery companies will likely ______
 
 Which choice most logically completes the text?
-A. A encourage consumers to expect next-day delivery only for products that are widely available.
-B. B continue to struggle with last-mile delivery operations until viable solutions become available.
-C. C be able to meet consumer’s expectations for next-day delivery in many areas but not in all regions.
-D. D have little incentive to find a solution to last-mile delivery challenges.
+A. encourage consumers to expect next-day delivery only for products that are widely available.
+B. continue to struggle with last-mile delivery operations until viable solutions become available.
+C. be able to meet consumer’s expectations for next-day delivery in many areas but not in all regions.
+D. have little incentive to find a solution to last-mile delivery challenges.
 Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: The passage describes growing bottlenecks and innovations that create new obstacles and are 'not ready for full-scale implementation.' The logical conclusion is that companies will continue to struggle with last-mile delivery until viable solutions become available.
+Explanation: The passage describes growing bottlenecks and innovations that create new obstacles and are 'not ready for full-scale implementation.' The logical conclusion is that companies will continue to struggle with last-mile delivery until viable solutions become available. Choice A is wrong because the text does not say what companies tell their customers. Choice C is too positive, because the solutions are not ready. Choice D is wrong because the growing problem gives companies a strong reason to find a solution.
 
 13.
 
@@ -691,7 +691,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The mission name ends the first sentence, and 'Lasting six days and twenty-three hours' begins a new sentence, so a period and a capital letter are needed: 'Mission STS-51-D. Lasting six days...'
+Explanation: The mission name ends the first sentence, and 'Lasting six days and twenty-three hours' begins a new sentence, so a period and a capital letter are needed: 'Mission STS-51-D. Lasting six days...' Choice A is a comma splice, because it puts only a comma between two complete sentences. In Choices B and C, the words “lasting six days” would join the first sentence, and then “the mission ended” would start a new sentence without a period before it.
 
 16.
 
@@ -736,7 +736,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The phrase 'bolstered by dozens of New Yorker essays' is a participial phrase set off by commas. The reputation 'has perhaps overshadowed' his editing career, so the blank needs only a comma: 'one of the greatest baseball writers of all time, bolstered by...'
+Explanation: The phrase 'bolstered by dozens of New Yorker essays' is a participial phrase set off by commas. The reputation 'has perhaps overshadowed' his editing career, so the blank needs only a comma: 'one of the greatest baseball writers of all time, bolstered by...' Choices A, C, and D add a verb (“was” or “had been”). But the sentence already has a main verb, “has perhaps overshadowed,” so there would be two main verbs with nothing to join them.
 
 19.
 
@@ -761,12 +761,12 @@ Which choice completes the text so that it conforms to the conventions of Standa
 A. 1648 and
 B. 1648:
 C. 1648,
-D. 1,648
+D. 1648
 Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The clause after the blank explains the contrast introduced before it, so a colon is needed after 1648: 'in 1648: the latter's connection to the empire is so attenuated...'
+Explanation: The clause after the blank explains the contrast introduced before it, so a colon is needed after 1648: 'in 1648: the latter's connection to the empire is so attenuated...' Both parts are complete sentences, so Choice C, with only a comma, is a comma splice. Choice D has no punctuation, so the two sentences run together. Choice A needs a comma before “and,” and “and” does not show that the second part is an explanation.
 
 21.
 
@@ -781,7 +781,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: The samples were collected and analyzed, and the sentence then reports the result of that process. 'Ultimately' marks the outcome reached after the described work.
+Explanation: The samples were collected and analyzed, and the sentence then reports the result of that process. 'Ultimately' marks the outcome reached after the described work. Choice C, “Similarly,” and Choice B, “By comparison,” are for comparing two things, but only one method is used here. Choice A, “In addition,” adds a new point, but this is the final result of the same work.
 
 22.
 
@@ -796,7 +796,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Lysithea orbits in the same direction the planet rotates, which is the definition of a prograde orbit. 'Thus' signals that the description follows from the fact just given.
+Explanation: Lysithea orbits in the same direction the planet rotates, which is the definition of a prograde orbit. 'Thus' signals that the description follows from the fact just given. Choice A, “Likewise,” compares two similar things. Choice B, “Next,” is for steps in time. Choice D, “However,” shows a contrast, but the two sentences agree.
 
 23.
 
@@ -841,7 +841,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: The sentence concedes that the building could not literally grow in a forest, then insists that natural influences are still visible. 'Still' marks that concession followed by the counterpoint.
+Explanation: The sentence concedes that the building could not literally grow in a forest, then insists that natural influences are still visible. 'Still' marks that concession followed by the counterpoint. The word “Granted” prepares us for a contrast like this. Choice A, “Furthermore,” and Choice B, “Similarly,” add something that agrees. Choice D, “In other words,” says the same idea again.
 
 26.
 
@@ -860,7 +860,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is to name whom the award is named for and identify one recipient. Choice B does both: the award is named for Alan Turing, and Barbara Liskov won it in 2008.
+Explanation: The goal is to name whom the award is named for and identify one recipient. Choice B does both: the award is named for Alan Turing, and Barbara Liskov won it in 2008. Choices A and D name the winner but not the person whom the award is named for. Choice C tells only why the award is given.
 
 27.
 
@@ -880,7 +880,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is to identify an emission spectrum with a wavelength in the violet range (380-450 nm). Titanium's spectrum includes 430.5 nm, which falls in that range, while krypton's 583.2 nm does not. Only choice D states this correctly.
+Explanation: The goal is to identify an emission spectrum with a wavelength in the violet range (380-450 nm). Titanium's spectrum includes 430.5 nm, which falls in that range, while krypton's 583.2 nm does not. Only choice D states this correctly. Choice A is false, because 583.2 is not between 380 and 450. Choice C makes the same mistake about krypton. Choice B is true, but it does not name an element’s emission spectrum.
 
 ## Math Module 1 | 35
 

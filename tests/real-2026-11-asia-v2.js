@@ -89,7 +89,7 @@ Choice A, “salutary,” means “helpful,” but critics are complaining. Choi
 
 5.
 
-Archaeologist Yijie Zhuang and colleagues uncovered a network of ceramic pipes and drainage ditches in China that date back to the Longshan period (about 4,000 years ago). The system’s complexity would have required a highly advanced level of community-wide planning, but there is no evidence of a centralized authority that could have overseen such planning. The intricacy of the network refutes the common view that only a centralized governing power would be able to gather the to build such a complex water-management system.
+Archaeologist Yijie Zhuang and colleagues uncovered a network of ceramic pipes and drainage ditches in China that date back to the Longshan period (about 4,000 years ago). The system’s complexity would have required a highly advanced level of community-wide planning, but there is no evidence of a centralized authority that could have overseen such planning. The intricacy of the network refutes the common view that only a centralized governing power would be able to gather the resources to build such a complex water-management system.
 
 Which choice best describes the overall structure of the text?
 
@@ -101,7 +101,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The text describes the discovery, notes the lack of evidence for a centralized authority, and then draws the implication that the find refutes the common view.
+Explanation: The text describes the discovery, notes the lack of evidence for a centralized authority, and then draws the implication that the find refutes the common view. Choice B is wrong because no future research is mentioned. Choice C is wrong because the text begins with a discovery, not with an argument that someone answers. Choice D is wrong because the last part is about what the discovery means, not about how the pipes worked.
 
 6.
 
@@ -665,7 +665,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Text 2 shows nearly all living species belong to clades that originated much more recently than the 80-million-year-old split, so few if any Gondwanan species could belong to a clade with living members on the island.
+Explanation: Text 2 shows nearly all living species belong to clades that originated much more recently than the 80-million-year-old split, so few if any Gondwanan species could belong to a clade with living members on the island. Choice A is wrong because 12.8 million years is only the age of the flea beetle clade. Choice C is wrong because it says that most of these species still have living descendants there, but Text 2 suggests the opposite. Choice D is wrong because the Gondwanan species lived on the island 80 million years ago, so their clades must be older than that.
 
 9.
 

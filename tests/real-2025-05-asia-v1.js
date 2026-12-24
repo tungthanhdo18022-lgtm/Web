@@ -674,7 +674,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice C is correct. The claim is that many hoards were found before twenty-first-century technology. The Coleraine (1854) and Derrynaflan (1980) hoards were both found before 2000.
+Explanation: Choice C is correct. The claim is that many hoards were found before twenty-first-century technology. The Coleraine (1854) and Derrynaflan (1980) hoards were both found before 2000. Choice A gives the wrong year, because 1854 is the year for the Coleraine Hoard. Choices B and D include the Dooyork Hoard, but it was found in 2001, in the twenty-first century.
 
 11.
 

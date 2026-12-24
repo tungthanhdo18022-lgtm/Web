@@ -667,7 +667,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Choice B is correct. If green space reduces coarse particulate matter only modestly overall, and has little or even a negative effect where heavy tree cover blocks ventilation on busy streets, then cutting emissions should remain the primary focus.
+Explanation: Choice B is correct. If green space reduces coarse particulate matter only modestly overall, and has little or even a negative effect where heavy tree cover blocks ventilation on busy streets, then cutting emissions should remain the primary focus. Choice A would support adding green space in cities, not putting it second. Choice C compares types of plants, and Choice D talks about weather. Neither of them shows that cutting emissions is better.
 
 11.
 

@@ -357,7 +357,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Ferreira's team found phenolic compounds in mushrooms, and the next sentence gives a specific instance: protocatechuic acid in Agaricus bisporus, biochanin in Ganoderma lucidum. 'For example,' (D) introduces that instance.
+Explanation: Ferreira's team found phenolic compounds in mushrooms, and the next sentence gives a specific instance: protocatechuic acid in Agaricus bisporus, biochanin in Ganoderma lucidum. 'For example,' (D) introduces that instance. Choice A, “Nevertheless,” and Choice B, “However,” show a contrast, but the two sentences agree. Choice C, “For this reason,” introduces a result, but the details did not happen because of the general finding.
 
 23.
 

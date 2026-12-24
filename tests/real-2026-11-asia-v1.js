@@ -109,7 +109,7 @@ Explanation: Choice D is correct. The sentence before uses the term “debut nov
 
 6.
 
-Archaeologist Yijie Zhuang and colleagues uncovered a network of ceramic pipes and drainage ditches in China that date back to the Longshan period (about 4,000 years ago). The system’s complexity would have required a highly advanced level of community-wide planning, but there is no evidence of a centralized authority that could have overseen such planning. The intricacy of the network refutes the common view that only a centralized governing power would be able to gather the to build such a complex water-management system.
+Archaeologist Yijie Zhuang and colleagues uncovered a network of ceramic pipes and drainage ditches in China that date back to the Longshan period (about 4,000 years ago). The system’s complexity would have required a highly advanced level of community-wide planning, but there is no evidence of a centralized authority that could have overseen such planning. The intricacy of the network refutes the common view that only a centralized governing power would be able to gather the resources to build such a complex water-management system.
 
 Which choice best describes the overall structure of the text?
 
@@ -122,7 +122,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The text describes the discovery, notes the lack of evidence for a centralized authority, and then draws the implication that the find refutes the common view.
+Explanation: The text describes the discovery, notes the lack of evidence for a centralized authority, and then draws the implication that the find refutes the common view. Choice B is wrong because no future research is mentioned. Choice C is wrong because the text begins with a discovery, not with an argument that someone answers. Choice D is wrong because the last part is about what the discovery means, not about how the pipes worked.
 
 7.
 
@@ -198,7 +198,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The experts claim high-speed rail is more cost-effective than highways, and C states exactly that comparison: expanding highways costs more per unit of traffic accommodated.
+Explanation: The experts claim high-speed rail is more cost-effective than highways, and C states exactly that comparison: expanding highways costs more per unit of traffic accommodated. Choice A talks about a need for more money. Choice B says that new rail lines would be hard to build, so it goes against the claim. Choice D is about what people like, not about cost.
 
 11.
 
@@ -253,7 +253,7 @@ Explanation: Choice A is correct. The climate is changing, so species may move t
 
 14.
 
-To investigate the root of people’s resistance to AI-created art, researchers conducted a study in which participants rated a series of AI-generated that were randomly labeled as “human-created” or “AI-created.” Unsurprisingly, participants consistently gave higher scores to those labeled as human-created. One explanation for this is the effort heuristic effect, whereby awareness of the effort invested in a work of art enhances people’s appreciation of it. Interestingly, this tendency might also be exploited to mitigate the bias against AI-created art: in another study, participants who had watched videos of robots creating paintings rated the AI-created paintings more favorably than did participants who hadn’t watched them, presumably because the videos ______
+To investigate the root of people’s resistance to AI-created art, researchers conducted a study in which participants rated a series of AI-generated paintings that were randomly labeled as “human-created” or “AI-created.” Unsurprisingly, participants consistently gave higher scores to those labeled as human-created. One explanation for this is the effort heuristic effect, whereby awareness of the effort invested in a work of art enhances people’s appreciation of it. Interestingly, this tendency might also be exploited to mitigate the bias against AI-created art: in another study, participants who had watched videos of robots creating paintings rated the AI-created paintings more favorably than did participants who hadn’t watched them, presumably because the videos ______
 
 Which choice most logically completes the text?
 
@@ -266,7 +266,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Watching robots paint shows the labor involved, which under the effort heuristic raises appreciation — the videos challenged the idea that AI art takes little effort.
+Explanation: Watching robots paint shows the labor involved, which under the effort heuristic raises appreciation — the videos challenged the idea that AI art takes little effort. Choice B is wrong because the text does not mention fear of losing artists. Choice C is wrong because the videos showed robots, not the work of humans. Choice D is wrong because the effect depends on *effort*, not on whether the AI had intentions.
 
 15.
 
@@ -334,7 +334,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The opening modifier “Inspired by…” must describe Begay herself, and the relative clause “from which she sources many of her dyes” must attach to her homeland, which only A places directly before the comma.
+Explanation: The opening modifier “Inspired by…” must describe Begay herself, and the relative clause “from which she sources many of her dyes” must attach to her homeland, which only A places directly before the comma. In Choice B, the landscape would be “inspired,” and in Choice D, the tapestries would be. In Choice C, “tapestries” comes right before “from which,” so the sentence would say that she gets her dyes from the tapestries.
 
 19.
 
@@ -458,7 +458,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: C contrasts the two posters directly using only facts from the notes: the studio poster credited no Black actors while the Harlem poster gave Beavers top billing.
+Explanation: C contrasts the two posters directly using only facts from the notes: the studio poster credited no Black actors while the Harlem poster gave Beavers top billing. Choices A and B have facts that are not in the notes: the Harlem poster gave Beavers *top* billing, not equal billing, and the studio poster did not list her name at all. Choice D talks about only one of the two posters.
 
 26.
 
@@ -492,7 +492,7 @@ While researching a topic, a student has taken the following notes:
 - 1992: Native artist Jaune Quick-to-See Smith (Confederated Salish and Kootenai Tribes) curated a traveling art exhibition titled The Submuloc Show/Columbus Wohs.
 - Smith called the exhibition “a visual commentary on the Columbus quincentennial from the perspective of America’s first people.”
 - In a 2020 article, art historian Ariel Bonilla analyzed Smith’s response to the Columbus quincentennial celebration.
-- Bonilla: used her curatorial role to create a counter-narrative...visualizing the Native American survival of Columbian conquest.”
+- Bonilla: Smith “used her curatorial role to create a counter-narrative...visualizing the Native American survival of Columbian conquest.”
 - Bonilla: Smith’s show was “disinterested in financial gain as a primary or even secondary motivation.”
 
 The student wants to use a quotation from Bonilla to explain Smith’s motivation for curating the show. Which choice most effectively uses relevant information from the notes to accomplish this goal?
@@ -506,7 +506,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: D quotes Bonilla’s own words about Smith’s purpose — creating a counter-narrative centered on Native American survival — which explains why she curated the show.
+Explanation: D quotes Bonilla’s own words about Smith’s purpose — creating a counter-narrative centered on Native American survival — which explains why she curated the show. Choice A uses the words of Smith, not Bonilla. Choice B is wrong because the show was *not* a celebration of the voyage. Choice C uses Bonilla’s words in the wrong way, because Bonilla used them to talk about money.
 
 ## Reading and Writing Module 2 | 32
 
@@ -593,7 +593,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The text opens with the novel's central question, describes its five-story structure, and ends with Hall's conclusion that AI reflects an existential attempt to transcend mortality.
+Explanation: The text opens with the novel's central question, describes its five-story structure, and ends with Hall's conclusion that AI reflects an existential attempt to transcend mortality. Choice A is wrong because the text begins with a question, not a paradox. Choice B is wrong because the text gives Hall’s own conclusion, not a challenge to common views about technology. Choice C is wrong because the text does not say that one thing is more important than the other.
 
 6.
 
@@ -610,7 +610,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: If isolates are remnants of families whose other members vanished, they were once part of families — so the isolate/nonisolate distinction may not have applied in the distant past.
+Explanation: If isolates are remnants of families whose other members vanished, they were once part of families — so the isolate/nonisolate distinction may not have applied in the distant past. Choice B is wrong because the sentence does not say that the record shows too much of one type. Choice C turns the idea around: the isolates’ relatives were the ones that disappeared. Choice D is wrong because the relatives vanished; the sentence does not say that another language changed Kootenai and Tunica.
 
 7.
 
@@ -620,7 +620,7 @@ The island of Grande Terre split from the former supercontinent Gondwana around 
 
 Text 2
 
-Thomas R. Buckley et al. found that the crown age—the age of the most recent common ancestor of all species in the clade (i.e., the clade's founder)—of Terre's clade of insects is 41.1 million years, which is among the oldest clade crown ages of species inhabiting the island today. Nearly all of Grande Terre's living species belong to clades that originated much more recently: for example, the crown age of the island's clade of flea beetles is 12.8 million years.
+Thomas R. Buckley et al. found that the crown age—the age of the most recent common ancestor of all species in the clade (i.e., the clade's founder)—of Grande Terre's clade of stick insects is 41.1 million years, which is among the oldest clade crown ages of species inhabiting the island today. Nearly all of Grande Terre's living species belong to clades that originated much more recently: for example, the crown age of the island's clade of flea beetles is 12.8 million years.
 
 Based on the texts, the author of Text 2 would most likely agree with which statement about the “Gondwanan species” discussed in Text 1?
 
@@ -633,7 +633,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Text 2 shows nearly all living species belong to clades that originated much more recently than the 80-million-year-old split, so few if any Gondwanan species could belong to a clade with living members on the island.
+Explanation: Text 2 shows nearly all living species belong to clades that originated much more recently than the 80-million-year-old split, so few if any Gondwanan species could belong to a clade with living members on the island. Choice A is wrong because 12.8 million years is only the age of the flea beetle clade. Choice C is wrong because it says that most of these species still have living descendants there, but Text 2 suggests the opposite. Choice D is wrong because the Gondwanan species lived on the island 80 million years ago, so their clades must be older than that.
 
 8.
 
@@ -656,7 +656,7 @@ Explanation: Choice B is correct. Aunt Polly thinks that her questions are very 
 
 9.
 
-In her history of the US Civil Rights Movement, Tomiko Brown-Nagin notes that much of the NAACP's national agenda in the 1950s was shaped by the progressive ideas of the organization's New York-based lawyers, who civil rights cases in federal courts on behalf of clients in distant locations, mostly in the South. Meanwhile, the efforts of NAACP branch leaders in the South, such as A.T. Walden in Atlanta, were made alongside community members, many of whom were business owners, educators, or health care workers. Like Walden, they tended to favor conservative social values and an approach to civil rights work suited to local circumstances.
+In her history of the US Civil Rights Movement, Tomiko Brown-Nagin notes that much of the NAACP's national agenda in the 1950s was shaped by the progressive ideas of the organization's New York-based lawyers, who litigated civil rights cases in federal courts on behalf of clients in distant locations, mostly in the South. Meanwhile, the efforts of NAACP branch leaders in the South, such as A.T. Walden in Atlanta, were made alongside community members, many of whom were business owners, educators, or health care workers. Like Walden, they tended to favor conservative social values and an approach to civil rights work suited to local circumstances.
 
 What does the text most strongly suggest about the NAACP in the 1950s?
 
@@ -669,13 +669,13 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: The national agenda was shaped by New York lawyers working for distant clients, while local leaders like Walden worked alongside the community — so national priorities came from people with less direct contact with those represented.
+Explanation: The national agenda was shaped by New York lawyers working for distant clients, while local leaders like Walden worked alongside the community — so national priorities came from people with less direct contact with those represented. Choice A is wrong because the text does not talk about a shared plan. Choice B is wrong because no arguments among leaders in Atlanta are mentioned. Choice D is wrong because the text tells what the lawyers did, not that they thought that the courts were the *best* way.
 
 10.
 
 The following text is from Nathaniel Hawthorne's 1830 short story “Sir William Phips.”
 
-The knowledge, communicated by the historian and biographer, is analogous to that which we acquire of a country by the map,—minute, perhaps, and accurate, and available for all necessary purposes, but cold and naked, and wholly destitute of the mimic charm produced by painting. These defects are partly remediable, and even without an absolute violation of literal truth, although by methods rightfully interdicted to professors of biographical exactness.
+The knowledge, communicated by the historian and biographer, is analogous to that which we acquire of a country by the map,—minute, perhaps, and accurate, and available for all necessary purposes, but cold and naked, and wholly destitute of the mimic charm produced by landscape painting. These defects are partly remediable, and even without an absolute violation of literal truth, although by methods rightfully interdicted to professors of biographical exactness.
 
 Which choice best states the main idea of the text?
 
@@ -688,7 +688,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Historical knowledge is likened to a map: accurate but cold and lacking the charm of painting, and the defects are only partly remediable without violating literal truth.
+Explanation: Historical knowledge is likened to a map: accurate but cold and lacking the charm of painting, and the defects are only partly remediable without violating literal truth. Choice B takes the comparison too literally: maps and paintings are only used here to explain how history writing feels. Choice C is wrong because no disagreement among historians is mentioned. Choice D is wrong because the text puts historians and biographers together and does not compare them.
 
 11.
 
@@ -714,7 +714,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: July was the warmest month (average high 87°F) and its male wing centroid size (2.02 mm) exceeded October's (1.98 mm), the coldest month — warmer months, larger wings, greater fitness.
+Explanation: July was the warmest month (average high 87°F) and its male wing centroid size (2.02 mm) exceeded October's (1.98 mm), the coldest month — warmer months, larger wings, greater fitness. Choice A compares females with males, not warm months with cool months. Choice C is only about temperature, not about wings. Choice D gives a false number: the female size in July was 2.31 mm.
 
 12.
 
@@ -740,7 +740,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The North Mediterranean lineage is 86.4–95.8% in every state shown, and the same haplotypes (C1, C2j, C2d) recur across states — low diversity, hence vulnerability.
+Explanation: The North Mediterranean lineage is 86.4–95.8% in every state shown, and the same haplotypes (C1, C2j, C2d) recur across states — low diversity, hence vulnerability. Choice B is wrong because the table shows only one time, so we cannot see an increase. Choice C is wrong because the table does not show that any lineage is getting smaller. Choice D gives a reason (resistance) that the data do not show.
 
 13.
 
@@ -782,7 +782,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: If Malia's methods were shared with other cultures, their consistency does not prove local continuity — an incoming culture could have used the same methods.
+Explanation: If Malia's methods were shared with other cultures, their consistency does not prove local continuity — an incoming culture could have used the same methods. Choice A does not weaken the argument, because it says nothing about whether the methods belonged only to Malia. Choice C is about which method was better, not about who used it. Choice D is about where the stone came from, not about how people worked with it.
 
 15.
 
@@ -799,11 +799,11 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Different grid resolutions giving different respiration rates shows landscape variation affects net CO₂ in ways coarse models miss — exactly the researchers' conclusion.
+Explanation: Different grid resolutions giving different respiration rates shows landscape variation affects net CO₂ in ways coarse models miss — exactly the researchers' conclusion. In Choice B, the two grids gave *identical* net CO₂, so the finer grid did not help. In Choices C and D, both grids gave the same result too, so these findings do not show that the size of the grid is important.
 
 16.
 
-Artificial intelligence (AI) technology is increasingly prevalent in online marketing, largely in the form of autonomously operating algorithms make use of extensive collections of data about individuals' behavior to generate highly personalized advertisements in real time. In a recent survey of college students' attitudes toward AI marketing, researchers found that respondents expressed little concern about AI marketing technology in general but expressed a high degree of concern about the collection and use of personal data (be it their own or other people's). Since machine learning on immense troves of such data is intrinsic to the functionality of AI marketing tools, this discrepancy suggests that ______
+Artificial intelligence (AI) technology is increasingly prevalent in online marketing, largely in the form of autonomously operating algorithms that make use of extensive collections of data about individuals' behavior to generate highly personalized advertisements in real time. In a recent survey of college students' attitudes toward AI marketing, researchers found that respondents expressed little concern about AI marketing technology in general but expressed a high degree of concern about the collection and use of personal data (be it their own or other people's). Since machine learning on immense troves of such data is intrinsic to the functionality of AI marketing tools, this discrepancy suggests that ______
 
 Which choice most logically completes the text?
 
@@ -816,7 +816,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Respondents were unconcerned about AI marketing in general yet highly concerned about personal data collection, even though data use is intrinsic to the technology — suggesting they may not understand how it works.
+Explanation: Respondents were unconcerned about AI marketing in general yet highly concerned about personal data collection, even though data use is intrinsic to the technology — suggesting they may not understand how it works. Choice A is wrong because the text talks only about the students, not about other people. Choice C is wrong because the students worried about other people’s data too. Choice D is wrong because the students had *little* concern about AI marketing in general.
 
 17.
 
@@ -867,7 +867,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: 'Across the Caribbean,' closes the introductory participial phrase, and 'Pestle and colleagues' is the subject of 'explicitly reject' — no comma may separate the subject from its verb.
+Explanation: 'Across the Caribbean,' closes the introductory participial phrase, and 'Pestle and colleagues' is the subject of 'explicitly reject' — no comma may separate the subject from its verb. In Choice A, “Caribbean, Pestle, and colleagues” looks like a list of three things. Choices C and D put a comma between the subject and its verb. Choice D also has no comma after the introduction.
 
 20.
 
@@ -901,7 +901,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The dash breaks off before the object, the sentence ends, and 'A vibrant artistic practice dating back to the 1920s' stands as a fronted appositive renaming 'truck art,' which then 'represents the blending of multiple folk art traditions.'
+Explanation: The dash breaks off before the object, the sentence ends, and 'A vibrant artistic practice dating back to the 1920s' stands as a fronted appositive renaming 'truck art,' which then 'represents the blending of multiple folk art traditions.' Choices B and C do not put a period in the right place: there are two complete sentences here. In Choice B, “the country is famous for” is left without the thing it is famous for. Choice C has only a dash and commas, so the two sentences run together. Choice D has the same problem and adds a comma after “for.”
 
 22.
 
@@ -1005,7 +1005,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: D connects the quotation to the urban-population increase: the growth is reflected in before-and-after maps of Manchester, which Sherman calls a powerful visual representation of the transformation.
+Explanation: D connects the quotation to the urban-population increase: the growth is reflected in before-and-after maps of Manchester, which Sherman calls a powerful visual representation of the transformation. Choices A and B are wrong because the quotation is about *maps* of *Manchester*, not about the movement of people or the whole UK. Choice C is wrong because 2,000% is the growth of Manchester; the number for the UK was 30%.
 
 27.
 

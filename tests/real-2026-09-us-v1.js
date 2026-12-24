@@ -91,7 +91,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Dryden and Eliot 'instead spoke of his perceived artistic failings,' breaking from contemporaries who did the opposite, praising his works. 'Commended' means praised, which is the contrast the sentence sets up.
+Explanation: Dryden and Eliot 'instead spoke of his perceived artistic failings,' breaking from contemporaries who did the opposite, praising his works. 'Commended' means praised, which is the contrast the sentence sets up. “Authenticated” means proved to be real. “Probed” means examined closely, which is not clearly positive. “Disputed” means argued against, but then there would be no contrast with Dryden and Eliot.
 
 6.
 
@@ -106,7 +106,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined sentence explains what follows from relying on small samples: biased analysis can lead to reports of exaggerated effects. It elaborates on a potential consequence of Jutfelt and Hedgarde's small sample size.
+Explanation: The underlined sentence explains what follows from relying on small samples: biased analysis can lead to reports of exaggerated effects. It elaborates on a potential consequence of Jutfelt and Hedgarde's small sample size. Choice A is wrong because the sentence agrees with Sundin and adds to the warning. Choice C is wrong because no change in understanding is described. Choice D is wrong because the sentence says that the effect may be *exaggerated*, so it does not stress how large the effect is.
 
 7.
 
@@ -121,7 +121,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The underlined portion lists assemblages and 'Happenings' as examples of the radically new works produced at the Judson Gallery. Its purpose is to give examples of unconventional art featured there.
+Explanation: The underlined portion lists assemblages and 'Happenings' as examples of the radically new works produced at the Judson Gallery. Its purpose is to give examples of unconventional art featured there. Choice A is wrong because the underlined part explains what these types of art *are*, not why people found them new. Choice B is wrong because the text does not say that the gallery showed traditional art first. Choice D is wrong because pop art is mentioned only later, for one artist.
 
 8.
 
@@ -153,7 +153,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Some tree species have not expanded their ranges even though warming conditions seem right, a phenomenon called 'migration lag.' The unexpected observation is that some species are not increasing their ranges despite suitable climate conditions.
+Explanation: Some tree species have not expanded their ranges even though warming conditions seem right, a phenomenon called 'migration lag.' The unexpected observation is that some species are not increasing their ranges despite suitable climate conditions. Choice A is wrong because the text does not say that the trees move south. Choice C is wrong because the fungi are only one possible reason, and no resistance is mentioned. Choice D is the opposite: the trees are expanding *less* than the models predicted.
 
 10.
 
@@ -200,7 +200,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: May is puzzled by Newland's lack of enthusiasm for Newport. Choice C quotes May herself not understanding his 'obscure reluctance to fall in with so reasonable and pleasant a way of spending the summer,' which illustrates the claim directly.
+Explanation: May is puzzled by Newland's lack of enthusiasm for Newport. Choice C quotes May herself not understanding his 'obscure reluctance to fall in with so reasonable and pleasant a way of spending the summer,' which illustrates the claim directly. Choice A is about Newland’s pride in his wife. Choice B gives only a fact about a club. Choice D describes excitement, which is the opposite of a lack of enthusiasm.
 
 13.
 
@@ -217,7 +217,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Canada's export growth rate was higher in the five years before NAFTA (5.0%) than in the five years after (3.2%), so joining the FTA did not increase its growth rate. That data weakens the student's claim.
+Explanation: Canada's export growth rate was higher in the five years before NAFTA (5.0%) than in the five years after (3.2%), so joining the FTA did not increase its growth rate. That data weakens the student's claim. Choices B and D show growth rates that went *up* after the agreement, so they support the claim. Choice C talks only about the years after joining, so we cannot compare them with the years before.
 
 14.
 
@@ -232,7 +232,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: The researchers found defensive ultrasound in 52 of 252 genera, far more than the few groups previously known to produce it. The finding suggests anti-bat ultrasound production may be more prevalent among large-bodied moths than previously known.
+Explanation: The researchers found defensive ultrasound in 52 of 252 genera, far more than the few groups previously known to produce it. The finding suggests anti-bat ultrasound production may be more prevalent among large-bodied moths than previously known. Choice A goes too far: the study looked only at sounds, not at other defenses. Choice C is wrong because other strategies are not discussed. Choice D is wrong because the moths made the sounds in response to *bats*, so another purpose is not suggested.
 
 15.
 
@@ -281,7 +281,7 @@ Explanation: Choice D is correct. The subject is “The poem,” and the sentenc
 
 18.
 
-Composed of clay and silicate rocks, ______ are typically dark in appearance. M- type asteroids, on the other hand, are composed of nickel-iron and appear much brighter.
+Composed of clay and silicate rocks, ______ are typically dark in appearance. M-type asteroids, on the other hand, are composed of nickel-iron and appear much brighter.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
 A. C-type asteroids, such as 93 Minerva and 45 Eugenia,
@@ -292,7 +292,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The opening phrase 'Composed of clay and silicate rocks' must modify the subject that follows. Only choice A supplies a subject that is composed of clay and silicate rocks: 'C-type asteroids, such as 93 Minerva and 45 Eugenia,'.
+Explanation: The opening phrase 'Composed of clay and silicate rocks' must modify the subject that follows. Only choice A supplies a subject that is composed of clay and silicate rocks: 'C-type asteroids, such as 93 Minerva and 45 Eugenia,'. Choice B says that all “asteroids” are dark, but then the next sentence about M-type asteroids would not make sense. In Choice C, the subject is “the classification,” which cannot be made of clay. In Choice D, the sentence breaks after the comma, and it says that asteroids in general are dark.
 
 19.
 
@@ -337,7 +337,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The passage first describes pumping salt water through a membrane, then collecting the fresh water, and the blank introduces the last step, disposing of the leftover brine. 'Finally' marks the final step in the sequence.
+Explanation: The passage first describes pumping salt water through a membrane, then collecting the fresh water, and the blank introduces the last step, disposing of the leftover brine. 'Finally' marks the final step in the sequence. Choice A, “On the contrary,” shows an opposite. Choice B, “For example,” introduces an example. Choice D, “Similarly,” is for two things that are alike. None of these shows the order of steps.
 
 22.
 
@@ -352,7 +352,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Greenidge-Sabral wanted to avoid harsh synthetic dyes, so she began experimenting with natural dyes. 'With this in mind' signals that the experiment follows from her goal.
+Explanation: Greenidge-Sabral wanted to avoid harsh synthetic dyes, so she began experimenting with natural dyes. 'With this in mind' signals that the experiment follows from her goal. Choice A, “In actuality,” corrects a wrong idea. Choice B, “To sum up,” gives a summary. Choice D, “Nevertheless,” shows a contrast, but her action agrees with her goal.
 
 23.
 
@@ -397,7 +397,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: The passage praises the plant's ability to absorb chromium, then notes a limitation: its roots may not reach far enough. 'That said' introduces that qualification.
+Explanation: The passage praises the plant's ability to absorb chromium, then notes a limitation: its roots may not reach far enough. 'That said' introduces that qualification. Choices A and D say more good things about the plant, but the next words tell about a problem. Choice B, “On the contrary,” is wrong because it says the same thing as the sentence before, not the opposite.
 
 26.
 
@@ -418,7 +418,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is to explain what Rhizome's design symbolizes, using a quotation from Cornille. Choice D quotes her directly: the design's 'lines represent the rhizome of plants' as 'a metaphor for the urban rhizome,' reflecting the complexity and interconnectedness of Brussels.
+Explanation: The goal is to explain what Rhizome's design symbolizes, using a quotation from Cornille. Choice D quotes her directly: the design's 'lines represent the rhizome of plants' as 'a metaphor for the urban rhizome,' reflecting the complexity and interconnectedness of Brussels. Choice A uses the quotation in the wrong way, because Cornille did not compare Brussels to “momentary beauty.” Choice B says that the influences represent the plants, but the notes say that the *lines* do. Choice C says that the metaphor is for viewers to think about breathing, but it does not explain what the design itself shows.
 
 27.
 
@@ -439,7 +439,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is to present the study's research question. Choice D states it directly from the notes: the 2019 study researched whether torsional cooling could be used as a refrigeration method.
+Explanation: The goal is to present the study's research question. Choice D states it directly from the notes: the 2019 study researched whether torsional cooling could be used as a refrigeration method. Choice A gives a general fact. Choice B explains a term. Choice C gives a result of the study, not the question that the researchers asked.
 
 ## Reading and Writing Module 2 | 32
 
@@ -457,7 +457,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Boredom creates tension with nowhere to fix attention, and the text says it induces anxiety rather than a drowsy state. 'Lethargy' (sluggishness or torpor) is the word for the drowsiness boredom does not induce.
+Explanation: Boredom creates tension with nowhere to fix attention, and the text says it induces anxiety rather than a drowsy state. 'Lethargy' (sluggishness or torpor) is the word for the drowsiness boredom does not induce. “Perturbation” means worry, which is almost the same as anxiety, so “not … but” would make no sense. “Indifference” means not caring, which is not the same as being sleepy. “Endurance” means the strength to continue.
 
 2.
 
@@ -472,7 +472,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: No proof of the conjecture existed from 1988 until 2003, so a conclusive demonstration had escaped, or eluded, mathematicians for fifteen years. 'Eluded' is the only choice that means it remained out of reach.
+Explanation: No proof of the conjecture existed from 1988 until 2003, so a conclusive demonstration had escaped, or eluded, mathematicians for fifteen years. 'Eluded' is the only choice that means it remained out of reach. “Epitomized” means was a perfect example of. “Convinced” means made someone believe. “Defamed” means said bad and false things about someone.
 
 3.
 
@@ -487,22 +487,22 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Economists treat Manchester's textile clustering as the classic example of industrial agglomeration generally. 'Paradigmatic of' means serving as the model or prime example of something.
+Explanation: Economists treat Manchester's textile clustering as the classic example of industrial agglomeration generally. 'Paradigmatic of' means serving as the model or prime example of something. “Idiosyncratic within” means unusual, which is the opposite. “Emphatic about” means speaking strongly about something. “Attenuated by” means made weaker by something.
 
 4.
 
 In what is now Minnesota, the Shakopee Mdewakanton Sioux Community operates the Hoċokata Ti, a cultural center. Relying on traditional knowledge to guide the design of exhibits, this institution presents Dakota history and culture to the tribe’s citizens. The Bois Forte Band of Chippewa, a tribe in Minnesota, employs a similar strategy in its own cultural center. <u>Both centers contrast with museums that aren’t Indigenous-led;</u> when displaying Indigenous artifacts, such museums tend to anticipate mainly non-Indigenous audiences and rely on Euro-centric strategies for designing exhibits.
 
 Which choice best describes the function of the underlined portion in the text as a whole?
-A. It marks a transition from a discussion of Indigenous forms of knowledge to non- Indigenous forms of knowledge.
-B. It introduces a discussion of differences between tribal cultural centers and non- Indigenous institutions.
+A. It marks a transition from a discussion of Indigenous forms of knowledge to non-Indigenous forms of knowledge.
+B. It introduces a discussion of differences between tribal cultural centers and non-Indigenous institutions.
 C. It addresses a potential criticism about the size and scope of tribal cultural centers.
 D. It examines the relationship between the size of certain institutions and their ability to attract their intended audiences.
 Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined sentence contrasts the two tribal cultural centers with museums that are not Indigenous-led, and the rest of the text explains how those museums differ. It introduces a discussion of differences between tribal cultural centers and non-Indigenous institutions.
+Explanation: The underlined sentence contrasts the two tribal cultural centers with museums that are not Indigenous-led, and the rest of the text explains how those museums differ. It introduces a discussion of differences between tribal cultural centers and non-Indigenous institutions. Choice A is wrong because the sentence compares types of *centers and museums*, not only types of knowledge. Choices C and D are wrong because the text does not talk about the size of the centers.
 
 5.
 
@@ -517,7 +517,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Beal buried the bottles in 1879, and researchers are still retrieving them and checking seed viability today, with Verbascum seeds still viable after more than 140 years. The text discusses an ongoing experiment.
+Explanation: Beal buried the bottles in 1879, and researchers are still retrieving them and checking seed viability today, with Verbascum seeds still viable after more than 140 years. The text discusses an ongoing experiment. Choice B is wrong because the text does not describe problems with keeping seeds. Choice C is wrong because there is only one experiment. Choice D is wrong because the goal is to learn how long seeds live, not to remove plants.
 
 6.
 
@@ -538,7 +538,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Text 2 says Luttrell sincerely believed the property was rightfully his, since the dispute was legally ambiguous. That belief is a mitigating factor: it softens the judgment that his reputation is simply 'questionable.'
+Explanation: Text 2 says Luttrell sincerely believed the property was rightfully his, since the dispute was legally ambiguous. That belief is a mitigating factor: it softens the judgment that his reputation is simply 'questionable.' Choice A is wrong because Text 2 does say how Luttrell understood the conflict: he believed that he was right. Choice B is wrong because the law was *not* clear (“legally ambiguous”). Choice D is wrong because Text 2 gives a reason for his actions.
 
 7.
 
@@ -553,7 +553,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Nixon is 'most famous' for Watergate, but the text then lists notable achievements (opening relations with China, health care reform) that this association overshadows. The main idea is that the scandal overshadows his achievements.
+Explanation: Nixon is 'most famous' for Watergate, but the text then lists notable achievements (opening relations with China, health care reform) that this association overshadows. The main idea is that the scandal overshadows his achievements. Choice B is only a detail about the health care policy. Choice C is about two people who are mentioned only as examples. Choice D is wrong because the text speaks of Nixon’s own “participation” in the scandal.
 
 8.
 
@@ -568,7 +568,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: The needle let artisans make smaller holes and thus finer seams than the awl, which required pushing cord through holes manually. So clothing made with awls at Sunghir likely had coarser seams than clothing made with needles at Khayrgas Cave.
+Explanation: The needle let artisans make smaller holes and thus finer seams than the awl, which required pushing cord through holes manually. So clothing made with awls at Sunghir likely had coarser seams than clothing made with needles at Khayrgas Cave. Choice A says the opposite about the seams. Choice B switches the tools: awls were used at Sunghir, and the needle was found at Khayrgas Cave. Choice C is wrong because the needle “sped up the process.”
 
 9.
 
@@ -583,7 +583,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Ang argues that both theories presume linear causality, while neither phenomenon is truly independent of the other. She would agree that meritocratic hiring initiatives cannot be explained simply as either a precondition or a consequence of capitalist growth.
+Explanation: Ang argues that both theories presume linear causality, while neither phenomenon is truly independent of the other. She would agree that meritocratic hiring initiatives cannot be explained simply as either a precondition or a consequence of capitalist growth. Choice A is wrong because Ang does not say that growth is the one cause. Choice B is wrong because Ang does not say that the initiatives get too much attention. Choice C is wrong because Ang talks about the direction of cause and effect, not about differences between countries.
 
 10.
 
@@ -608,7 +608,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: The angles cluster by family: canids measure about 54-57 degrees and felids about 66-68 degrees, even though species within each family occupy different habitats and substrates. The data do not support the hypothesis that ecological niche drives the trait.
+Explanation: The angles cluster by family: canids measure about 54-57 degrees and felids about 66-68 degrees, even though species within each family occupy different habitats and substrates. The data do not support the hypothesis that ecological niche drives the trait. Choices A and D say “Yes,” but the data do not support the hypothesis. (Choice D describes the pattern correctly, but this pattern points to shared family, not to habitat.) Choice C gives true numbers, but these numbers are not close to each other, and they miss the real pattern: the families.
 
 11.
 
@@ -638,7 +638,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Averages hide variation between species: the text warns that a robin could be affected as severely as a whale. The logical completion is that the effects of noise on some bird species could be much stronger than on some mammal species.
+Explanation: Averages hide variation between species: the text warns that a robin could be affected as severely as a whale. The logical completion is that the effects of noise on some bird species could be much stronger than on some mammal species. Choice A is wrong because, on average, the effects were greater for *mammals*. Choice B is wrong because the text does not say which group was studied more. Choice C is wrong because the types of noise are not compared.
 
 13.
 
@@ -653,7 +653,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Frank and Podewski caution that literary-critical methods assume authorial control in ways that do not fit periodicals. Applying those methods to periodicals risks producing scholarship that fails to attend to the defining characteristics of the periodical as an object of study.
+Explanation: Frank and Podewski caution that literary-critical methods assume authorial control in ways that do not fit periodicals. Applying those methods to periodicals risks producing scholarship that fails to attend to the defining characteristics of the periodical as an object of study. Choice B is wrong because the warning is about using the wrong methods, not about finding differences inside literary criticism. Choice C is wrong because the social and historical context is not discussed. Choice D is wrong because the text does not say that periodicals are studied only because they do not last long.
 
 14.
 
@@ -668,7 +668,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The sentence needs a main verb for the subject 'reforms': they 'contributed to the Soviet Union's breakup.' The simple past 'contributed' completes the sentence.
+Explanation: The sentence needs a main verb for the subject 'reforms': they 'contributed to the Soviet Union's breakup.' The simple past 'contributed' completes the sentence. Choices A (“contributing”) and C (“having contributed”) are not full verbs. Choice D (“which contributed”) makes a describing part, so the sentence would still have no main verb.
 
 15.
 
@@ -683,7 +683,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The list of languages (COBOL, Harbour, Clojure) contains commas within its items, so semicolons separate the items: 'COBOL, developed by Grace Hopper in 1959; Harbour, developed by Antonio Linares in 1999; and Clojure,'.
+Explanation: The list of languages (COBOL, Harbour, Clojure) contains commas within its items, so semicolons separate the items: 'COBOL, developed by Grace Hopper in 1959; Harbour, developed by Antonio Linares in 1999; and Clojure,'. Choice A uses a comma before “and Clojure,” but all the items must be separated in the same way. Choice B has a comma after “1959” and no comma after “Harbour.” Choice C puts a semicolon inside one item, between “Harbour” and its description.
 
 16.
 
@@ -698,7 +698,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The Arrhenius equation provides the framework, and a new sentence begins with 'Using data on the relatively short lifespans...' A period separates the two sentences, as in choice A.
+Explanation: The Arrhenius equation provides the framework, and a new sentence begins with 'Using data on the relatively short lifespans...' A period separates the two sentences, as in choice A. Choice B has no punctuation between the two sentences, so they run together. In Choice C, “it uses data …, the equation extrapolates” is a comma splice. Choice D joins the words in the wrong place, and it also makes a comma splice.
 
 17.
 
@@ -728,7 +728,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The relative clause 'that, given each group's commitment..., are important to US civil rights history' modifies 'two dates.' The word 'that' begins the clause, and a comma sets off the parenthetical phrase that follows.
+Explanation: The relative clause 'that, given each group's commitment..., are important to US civil rights history' modifies 'two dates.' The word 'that' begins the clause, and a comma sets off the parenthetical phrase that follows. The words “given each group’s commitment” are an extra part, and there is already a comma at the end of it, so we need one at the beginning too. Choice B has no comma there. Choice C puts the comma before “that,” but this “that” clause is necessary. Choice D uses a dash at the beginning and a comma at the end, and these do not match.
 
 19.
 
@@ -743,7 +743,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The sentence needs a participial phrase modifying Sontag's argument: 'Replacing direct experience with a curated set of images, Sontag argues, ultimately weakens our ability...' Only the participle 'Replacing' works.
+Explanation: Choice C is correct. The main verb is “weakens,” and it needs a subject. “Replacing direct experience with a curated set of images” is the subject: this action weakens our ability. (“Sontag argues” is only an extra part between commas.) Choices A (“When we replace”) and B (“By replacing”) make only an introduction, so “weakens” would have no subject. Choice D (“It replaces”) is already a full sentence, so “weakens” would be a second verb with nothing to join it.
 
 20.
 
@@ -788,7 +788,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: The sentence acknowledges an obvious fact: by 1994 the tickers were long retired, so the parade used shredded paper instead. 'Of course' marks that acknowledged point.
+Explanation: The sentence acknowledges an obvious fact: by 1994 the tickers were long retired, so the parade used shredded paper instead. 'Of course' marks that acknowledged point. Choice A, “For example,” is wrong because the 1994 parade did *not* use ticker paper. Choice C, “As a result,” is wrong because the earlier parades did not cause the tickers to disappear. Choice D, “In addition,” adds a similar point, but this one is different.
 
 23.
 
@@ -803,7 +803,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Edwards and the Delta blues were both born in Mississippi, so their histories are interwoven. 'Indeed, their respective histories are deeply interwoven' confirms and extends the opening claim.
+Explanation: Edwards and the Delta blues were both born in Mississippi, so their histories are interwoven. 'Indeed, their respective histories are deeply interwoven' confirms and extends the opening claim. Choice B is wrong because the first sentence is about where the music was born, not about a mix of traditions, so this is not the same idea “in other words.” Choice C is about Edwards’s fame, and Choice D is about his birthplace. They do not lead to the point about the history of the music.
 
 24.
 
@@ -818,7 +818,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: The previous sentence says the steel is meant to accommodate cracking, and this sentence confirms that cracking is what activates the steel's full support. 'Indeed' reinforces the point.
+Explanation: The previous sentence says the steel is meant to accommodate cracking, and this sentence confirms that cracking is what activates the steel's full support. 'Indeed' reinforces the point. Choice B, “However,” and Choice C, “Nevertheless,” show a contrast, but the two sentences agree. Choice D, “Thus,” introduces a result, but this sentence makes the same point stronger; it is not a result.
 
 25.
 
@@ -838,7 +838,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is to provide evidence that the journey was a true circumnavigation. One requirement is beginning and ending in the same port, and Lehtinen began and ended in Les Sables d'Olonne, France, so choice A supplies the evidence.
+Explanation: The goal is to provide evidence that the journey was a true circumnavigation. One requirement is beginning and ending in the same port, and Lehtinen began and ended in Les Sables d'Olonne, France, so choice A supplies the evidence. Choice B states the rule but does not say that Lehtinen’s trip followed it. Choice C uses the three capes, but the notes do not say that this is a requirement. Choice D names only the port at the end, not at the start.
 
 26.
 
@@ -859,7 +859,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is to summarize the study's results. Choice D captures both parts: in forty of forty-seven sets the majority chose correctly, but in seven sets the majority chose an altered version.
+Explanation: The goal is to summarize the study's results. Choice D captures both parts: in forty of forty-seven sets the majority chose correctly, but in seven sets the majority chose an altered version. Choices A and B tell what the researchers *did*, not what they found. Choice C gives the result for only one of the forty-seven sets.
 
 27.
 
@@ -880,7 +880,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is to make a generalization from the study. The average benefit across all 25 cities was 0.10, above zero, so the overall effect of parks on happiness is positive, even though it varies by city. Choice B states this generalization.
+Explanation: The goal is to make a generalization from the study. The average benefit across all 25 cities was 0.10, above zero, so the overall effect of parks on happiness is positive, even though it varies by city. Choice B states this generalization. Choice A tells only which posts were studied. Choice C tells how the study worked. Choice D is false, because a benefit greater than 0 is still positive, so Columbus’s parks also had a positive effect.
 
 ## Math Module 1 | 35
 

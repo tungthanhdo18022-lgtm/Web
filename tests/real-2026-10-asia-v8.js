@@ -880,7 +880,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice A is correct. “The djeser ... and the sa ... were ancient Egyptian units of measurement” is a complete sentence. “Used to record length and area, respectively, the djeser and sa have since fallen out of use” is another, so a period is needed.
+Explanation: Choice A is correct. “The djeser ... and the sa ... were ancient Egyptian units of measurement” is a complete sentence. “Used to record length and area, respectively, the djeser and sa have since fallen out of use” is another, so a period is needed. Choice C uses only a comma between two complete sentences, which is a comma splice. Choices B and D do not separate the two sentences, so they run together.
 
 21.
 

@@ -3476,8 +3476,8 @@ Explanation: The correct answer is 7. Substitute $2 - 5x = 42$: $\frac{42}{6} = 
 
 54.
 
-If $|18 − 2x| = 54$, what is one possible value of $9 − x$?
-Answer: 27
+If $|18 - 2x| = 54$, what is one possible value of $9 - x$?
+Answer: 27 | -27
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium

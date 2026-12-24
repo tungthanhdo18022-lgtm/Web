@@ -148,7 +148,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: The passage explains the division-of-labor system and ends by saying it increased the amount of goods produced. Its main focus is C: how division of labor improves efficiency.
+Explanation: The passage explains the division-of-labor system and ends by saying it increased the amount of goods produced. Its main focus is C: how division of labor improves efficiency. Choice A is wrong because the text does not say how workers are trained. Choices B and D use words from the example (zippers and backpacks), but the example only helps to explain the main idea.
 
 10.
 
@@ -323,7 +323,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The sentence needs the plural possessive 'analysts'' (more than one analyst) and the plural possessive 'countries'' (more than one country). Only B has both apostrophes in the right places.
+Explanation: The sentence needs the plural possessive 'analysts'' (more than one analyst) and the plural possessive 'countries'' (more than one country). Only B has both apostrophes in the right places. Choices A, C, and D each miss an apostrophe or put it in the wrong place. Choice A, “analyst’s … country’s,” is singular, but the text later says “scholars” and “countries.” In Choices C and D, “analysts” has no apostrophe, so it does not show whose access it is.
 
 21.
 
@@ -385,7 +385,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Point-based judging is described first, then Muay Thai judging is presented as the opposite approach — an overall evaluation rather than a point total. 'By contrast with that model' (C) marks that opposition.
+Explanation: Point-based judging is described first, then Muay Thai judging is presented as the opposite approach — an overall evaluation rather than a point total. 'By contrast with that model' (C) marks that opposition. Choices A and D show agreement or a result, but Muay Thai judges do *not* use points. Choice B is wrong because Muay Thai is not an example of the point system.
 
 25.
 

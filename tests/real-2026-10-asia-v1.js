@@ -46,7 +46,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Studying the blood of people who live below sea level is a new, unconventional approach compared with the usual focus on people above sea level, so the path is “innovative.”
+Explanation: Studying the blood of people who live below sea level is a new, unconventional approach compared with the usual focus on people above sea level, so the path is “innovative.” “Idealistic” means believing in very high goals. “Predictable” and “timeworn” (old and used too much) are the opposite of something new. The word “instead” shows that the path is different from the usual one.
 
 3.
 
@@ -96,7 +96,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The passage dwells on the man’s breathing, sweating, and tense expression as he approaches the meeting, portraying his anxiety through his physical state and demeanor.
+Explanation: The passage dwells on the man’s breathing, sweating, and tense expression as he approaches the meeting, portraying his anxiety through his physical state and demeanor. Choice A is wrong because the text does not show that he *wants* to go; it shows only that he is nervous. Choice C is wrong because the shell is only a comparison, not an event from his past. Choice D is wrong because riding the horse is not described as a problem.
 
 6.
 
@@ -128,7 +128,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined sentence describes what Price and Weitz did: they compared vascular function in reticulate and branching vein patterns to assess the trade-offs.
+Explanation: The underlined sentence describes what Price and Weitz did: they compared vascular function in reticulate and branching vein patterns to assess the trade-offs. Choice A is wrong because the sentence does not show doubt; it only says what the team did. Choice B is wrong because the text does not call the method new. Choice D is wrong because the text does not say that anyone was surprised.
 
 8.
 
@@ -160,7 +160,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: The main idea is that the ants deliberately modify their nest architecture — faster growth, wider spacing, less central key chambers — to keep a harmful fungus from spreading.
+Explanation: The main idea is that the ants deliberately modify their nest architecture — faster growth, wider spacing, less central key chambers — to keep a harmful fungus from spreading. Choice A is wrong because the ants change the nest; they do not leave it. Choice C is wrong because the nest grows *faster*, but the text does not say that it is larger. Choice D is wrong because the ants *did* make the key chambers less central.
 
 10.
 
@@ -212,7 +212,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: For undistributed income (failure to meet the minimum charitable distribution requirement), the 2003 bar is about 79% of the total penalty and the 2005 bar about 55%, so the 2003 group collectively paid a larger percentage that year.
+Explanation: For undistributed income (failure to meet the minimum charitable distribution requirement), the 2003 bar is about 79% of the total penalty and the 2005 bar about 55%, so the 2003 group collectively paid a larger percentage that year. Choice A is wrong because the bar for self-dealing goes *down* from 2003 to 2004. Choice B is wrong because the graph shows parts of the total, not the average penalty. Choice D is wrong because the graph shows only private foundations, not organizations that filed Form 990.
 
 13.
 
@@ -252,7 +252,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The table shows Jakarta–Singapore carried 4,812,342 passengers in 2018 while Mexico City–Monterrey carried 3,474,971 that year: an international route carried more travelers than a highly traveled domestic route.
+Explanation: The table shows Jakarta–Singapore carried 4,812,342 passengers in 2018 while Mexico City–Monterrey carried 3,474,971 that year: an international route carried more travelers than a highly traveled domestic route. Choice A compares distances, but the text is about the number of passengers. Choice B is wrong because the domestic route (Mumbai–Delhi) had *more* passengers. Choice C compares one route with itself, so there is no domestic route.
 
 15.
 
@@ -260,15 +260,15 @@ Last-mile delivery, the final stage in the delivery of products to customers, is
 
 Which choice most logically completes the text?
 
-A. delivery companies will continue promising next-day delivery out of a desire to meet consumer’' expectations.
+A. delivery companies will continue promising next-day delivery out of a desire to meet consumers’ expectations.
 B. innovations in the use of drones for last-mile delivery will stall unless delivery companies shift their focus to methods with fewer complications.
-C. delivery companies will need to keep experimenting with new ideas for last-mile delivery if they hope to keep pace with consumer’ expectations.
+C. delivery companies will need to keep experimenting with new ideas for last-mile delivery if they hope to keep pace with consumers’ expectations.
 D. advances in last-mile technologies will slow as delivery companies focus more on meeting customer expectations for increased convenience.
 Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Drones are promising but face obstacles such as limited flight range, so delivery companies will need to keep experimenting with new ideas to keep pace with consumer expectations.
+Explanation: Drones are promising but face obstacles such as limited flight range, so delivery companies will need to keep experimenting with new ideas to keep pace with consumer expectations. Choice A is wrong because the text is about finding better ways to deliver, not about promises. Choice B goes too far: the text calls drones “promising.” Choice D is wrong because meeting customers’ expectations is the *reason* for new technology, so it would not slow it down.
 
 16.
 
@@ -412,7 +412,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: The sentence concedes a point about the English-speaker figures: the advantage is due more to population size than to language penetration, so “Granted,” fits.
+Explanation: Choice B is correct. India has a very large *number* of English speakers, 129 million. But only 10% of the people speak English. How can both be true? India has a very large population. Choice B says exactly this, and “Granted” is used to accept a fact that makes the point a little weaker. Choice C only says the 10% in another way. Choice A is about first languages, and the 10% does not show this. Choice D is about jobs, but the text gives no information about who can get them.
 
 25.
 
@@ -434,7 +434,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is to introduce Acoustic Soul to an audience already familiar with India Arie; only C names it as her first studio album and mentions its featured song.
+Explanation: The goal is to introduce Acoustic Soul to an audience already familiar with India Arie; only C names it as her first studio album and mentions its featured song. These readers already know India Arie, so we do not need to say who she is. Choice A and Choice D both call her a “singer and songwriter,” which the readers already know. Choice B is about her music in general and does not name the album.
 
 26.
 
@@ -606,7 +606,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Only the author of Text 2 expresses a close sense of identification with palm trees, describing consciousness streaming through each blade of grass and rising with the sap through the trees.
+Explanation: Only the author of Text 2 expresses a close sense of identification with palm trees, describing consciousness streaming through each blade of grass and rising with the sap through the trees. Choice B is wrong because in Text 1 the palms are *not* home; they are the opposite of the home scene. Choice C is wrong because no work of growing palms is mentioned in Text 1. Choice D is wrong because Text 2 is about how close the author feels to nature, not about how palms are connected with other plants.
 
 8.
 
@@ -638,7 +638,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: If cover crops build soil organic carbon, fields without cover crops should have lower SOC stocks than fields where cover crops have been grown for years — D is most consistent with the conclusion.
+Explanation: If cover crops build soil organic carbon, fields without cover crops should have lower SOC stocks than fields where cover crops have been grown for years — D is most consistent with the conclusion. Choice A is about gas levels around the fields, not about fields with and without cover crops. Choice B compares flax alone with flax in a mix. Choice C is about how much the numbers vary, not about more carbon.
 
 10.
 
@@ -663,7 +663,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: The business sector’s share fell from 66.0% to 65.4%, but its headcount rose from 220,700 to 232,300, so the decline did not result from an overall contraction of the sector.
+Explanation: The business sector’s share fell from 66.0% to 65.4%, but its headcount rose from 220,700 to 232,300, so the decline did not result from an overall contraction of the sector. Choice B is wrong because the number of workers in the business sector went *up*, so the table does not show thousands of people leaving it. Choice C is wrong because the leisure share went *down* (55.3% to 54.2%). Choice D is wrong because the share of “other” businesses went up a little (5.0% to 5.1%).
 
 11.
 
@@ -696,13 +696,13 @@ Which quotation from a literary scholar would most directly support the underlin
 
 A. “Though at the outset of his project Mackey conceived of Song of the Andoumboulou and Mu as two discrete series, in the preface of 2006’s Splay Anthem, Mackey indicates that their seriality eventually enabled his realization that they were in fact two facets of a single work.”
 B. “Though nominally an epic whose band of wandering travelers evoke the ancient Greek epic hero Odysseus, unlike traditional Western epics, which often conclude with the hero’s return home, Mackey’s long song possesses an open-endedness that renders the final homecoming elusive.”
-C. “The intellectual scope of Mackey’s work is capacious, drawing on such wide- ranging cultural influences as the traditional stories of the Dogon people of West Africa, philosophical schools of the ancient Mediterranean, the history of the African diaspora, quantum mechanics, modernist poetry, and experimental jazz music.”
+C. “The intellectual scope of Mackey’s work is capacious, drawing on such wide-ranging cultural influences as the traditional stories of the Dogon people of West Africa, philosophical schools of the ancient Mediterranean, the history of the African diaspora, quantum mechanics, modernist poetry, and experimental jazz music.”
 D. “Seriality in Mackey’s long song operates recursively, meaning that, in combination with the work’s marshaling of an eclectic array of cultural allusions, it endlessly reiterates and recontextualizes the same archetypal images and narrative incidents, uncovering in these elements new and unexpected meanings with each repetition.”
 Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: The quotation states that, unlike traditional epics that end with the hero’s return, Mackey’s long song is open-ended and renders the final homecoming elusive — directly supporting the underlined claim.
+Explanation: Choice D is correct. The claim is that the poem has no fixed ending or line, so readers cannot find one final meaning in its pictures of world cultures. Choice D says the same thing: the poem “endlessly” repeats its cultural references and finds “new and unexpected meanings with each repetition.” Choice A is only about how the two poems became one work. Choice B mentions open-endedness, but it is about the hero’s return home, not about the meaning of different cultures. Choice C lists the many cultures in the work, but it does not say anything about its open form.
 
 13.
 
@@ -718,7 +718,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Navrátil’s study found the association in waters disturbed by coal emissions, so urban development’s effect should not be taken as indicative of every type of disturbance.
+Explanation: Navrátil’s study found the association in waters disturbed by coal emissions, so urban development’s effect should not be taken as indicative of every type of disturbance. Choice A is wrong because the text does not compare the methods of the two studies. Choice B is wrong because the number of water bodies is not discussed. Choice D is wrong because the text is about the *link* between carbon and mercury, not about which waters have more of them.
 
 14.
 
@@ -734,7 +734,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: The researchers applied Tan and Goh’s finding (attitude predicts purchase intention) to a different kind of good, so they assumed the relationship is not substantially affected by the type of good.
+Explanation: The researchers applied Tan and Goh’s finding (attitude predicts purchase intention) to a different kind of good, so they assumed the relationship is not substantially affected by the type of good. Choice B is wrong because the text does not ask if the goods are *really* sustainable. Choice C is wrong because the step from attitude to buying is the question, not where the attitude comes from. Choice D is wrong because the researchers did not need to compare suburban people in the two countries; they had their own survey in Turkey.
 
 15.
 
@@ -750,7 +750,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Niche distinction lets rare temperate species thrive by exploiting resources underexploited by other local species, mitigating the risk from high local competition.
+Explanation: Niche distinction lets rare temperate species thrive by exploiting resources underexploited by other local species, mitigating the risk from high local competition. Choice A is wrong because these rare trees do *not* get the RSA benefit. Choice C helps the common species, not the rare ones. Choice D talks about how one species affects others nearby, which is not the problem here.
 
 16.
 
@@ -782,7 +782,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: “Experienced operators, recognizing that … recommendations are only the first considerations, learn to balance…” — the participial phrase needs the comma + “recognizing.”
+Explanation: “Experienced operators, recognizing that … recommendations are only the first considerations, learn to balance…” — the participial phrase needs the comma + “recognizing.” The sentence already has a main verb, “learn.” Choices A (“have recognized”), B (“recognize”), and D (“can recognize”) are full verbs too, so there would be two main verbs with nothing to join them.
 
 18.
 

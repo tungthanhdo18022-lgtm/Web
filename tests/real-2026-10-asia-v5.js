@@ -204,7 +204,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: New Zealand has 8 volcanoes active since 1960, while El Salvador has 3, so New Zealand has more volcanoes active since 1960 than El Salvador has. New Zealand also has more, not the same number, active since 1800 (9 vs. 5).
+Explanation: New Zealand has 8 volcanoes active since 1960, while El Salvador has 3, so New Zealand has more volcanoes active since 1960 than El Salvador has. New Zealand also has more, not the same number, active since 1800 (9 vs. 5). Choice A says the opposite. Choice D is wrong because a volcano that has been active since 1960 has also been active since 1800, so the number cannot be zero.
 
 12.
 

@@ -111,7 +111,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The text opens with the novel’s central question, describes its five-story structure, and ends with Hall’s conclusion that AI reflects an existential attempt to transcend mortality.
+Explanation: The text opens with the novel’s central question, describes its five-story structure, and ends with Hall’s conclusion that AI reflects an existential attempt to transcend mortality. Choice A is wrong because the text begins with a question, not a paradox. Choice B is wrong because the text gives Hall’s own conclusion, not a challenge to common views about technology. Choice C is wrong because the text does not say that one thing is more important than the other.
 
 7.
 
@@ -269,7 +269,7 @@ Explanation: Choice B is correct. The songs describe building clam gardens, and 
 
 15.
 
-In her history of the US Civil Rights Movement, Tomiko Brown-Nagin notes that much of the NAACP’s national agenda in the 1950s was shaped by the progressive ideas of the organization’s New York-based lawyers, who civil rights cases in federal courts on behalf of clients in distant locations, mostly in the South. Meanwhile, the efforts of NAACP branch leaders in the South, such as A.T. Walden in Atlanta, were made alongside community members, many of whom were business owners, educators, or health care workers. Like Walden, they tended to favor conservative social values and an approach to civil rights work suited to local circumstances.
+In her history of the US Civil Rights Movement, Tomiko Brown-Nagin notes that much of the NAACP’s national agenda in the 1950s was shaped by the progressive ideas of the organization’s New York-based lawyers, who litigated civil rights cases in federal courts on behalf of clients in distant locations, mostly in the South. Meanwhile, the efforts of NAACP branch leaders in the South, such as A.T. Walden in Atlanta, were made alongside community members, many of whom were business owners, educators, or health care workers. Like Walden, they tended to favor conservative social values and an approach to civil rights work suited to local circumstances.
 
 What does the text most strongly suggest about the NAACP in the 1950s?
 
@@ -281,7 +281,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: The national agenda was shaped by New York lawyers working for distant clients, while local leaders like Walden worked alongside the community — so national priorities came from people with less direct contact with those represented.
+Explanation: The national agenda was shaped by New York lawyers working for distant clients, while local leaders like Walden worked alongside the community — so national priorities came from people with less direct contact with those represented. Choice A is wrong because the text does not talk about a shared plan. Choice B is wrong because no arguments among leaders in Atlanta are mentioned. Choice D is wrong because the text tells what the lawyers did, not that they thought that the courts were the *best* way.
 
 16.
 
@@ -666,7 +666,7 @@ Choice A is wrong because the text does not describe what the painting looks lik
 
 The following text is from Nathaniel Hawthorne’s 1830 short story “Sir William Phips.”
 
-The knowledge, communicated by the historian and biographer, is analogous to that which we acquire of a country by the map,—minute, perhaps, and accurate, and available for all necessary purposes, but cold and naked, and wholly destitute of the mimic charm produced by painting. These defects are partly remediable, and even without an absolute violation of literal truth, although by methods rightfully interdicted to professors of biographical exactness.
+The knowledge, communicated by the historian and biographer, is analogous to that which we acquire of a country by the map,—minute, perhaps, and accurate, and available for all necessary purposes, but cold and naked, and wholly destitute of the mimic charm produced by landscape painting. These defects are partly remediable, and even without an absolute violation of literal truth, although by methods rightfully interdicted to professors of biographical exactness.
 
 Which choice best states the main idea of the text?
 
@@ -678,7 +678,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Historical knowledge is likened to a map: accurate but cold and lacking the charm of painting, and the defects are only partly remediable without violating literal truth.
+Explanation: Historical knowledge is likened to a map: accurate but cold and lacking the charm of painting, and the defects are only partly remediable without violating literal truth. Choice B takes the comparison too literally: maps and paintings are only used here to explain how history writing feels. Choice C is wrong because no disagreement among historians is mentioned. Choice D is wrong because the text puts historians and biographers together and does not compare them.
 
 11.
 
@@ -736,7 +736,7 @@ Choices A and C each have only one change, because Finland had the same number (
 
 14.
 
-To investigate the root of people’s resistance to AI-created art, researchers conducted a study in which participants rated a series of AI-generated that were randomly labeled as “human-created” or “AI-created.” Unsurprisingly, participants consistently gave higher scores to those labeled as human-created. One explanation for this is the effort heuristic effect, whereby awareness of the effort invested in a work of art enhances people’s appreciation of it. Interestingly, this tendency might also be exploited to mitigate the bias against AI-created art: in another study, participants who had watched videos of robots creating paintings rated the AI-created paintings more favorably than did participants who hadn’t watched them, presumably because the videos ______
+To investigate the root of people’s resistance to AI-created art, researchers conducted a study in which participants rated a series of AI-generated paintings that were randomly labeled as “human-created” or “AI-created.” Unsurprisingly, participants consistently gave higher scores to those labeled as human-created. One explanation for this is the effort heuristic effect, whereby awareness of the effort invested in a work of art enhances people’s appreciation of it. Interestingly, this tendency might also be exploited to mitigate the bias against AI-created art: in another study, participants who had watched videos of robots creating paintings rated the AI-created paintings more favorably than did participants who hadn’t watched them, presumably because the videos ______
 
 Which choice most logically completes the text?
 
@@ -748,7 +748,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Watching robots paint shows the labor involved, which under the effort heuristic raises appreciation — the videos challenged the idea that AI art takes little effort.
+Explanation: Watching robots paint shows the labor involved, which under the effort heuristic raises appreciation — the videos challenged the idea that AI art takes little effort. Choice B is wrong because the text does not mention fear of losing artists. Choice C is wrong because the videos showed robots, not the work of humans. Choice D is wrong because the effect depends on *effort*, not on whether the AI had intentions.
 
 15.
 
@@ -796,7 +796,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: ‘Across the Caribbean,’ closes the introductory participial phrase, and ‘Pestle and colleagues’ is the subject of ‘explicitly reject’ — no comma may separate the subject from its verb.
+Explanation: ‘Across the Caribbean,’ closes the introductory participial phrase, and ‘Pestle and colleagues’ is the subject of ‘explicitly reject’ — no comma may separate the subject from its verb. In Choice A, “Caribbean, Pestle, and colleagues” looks like a list of three things. Choices C and D put a comma between the subject and its verb. Choice D also has no comma after the introduction.
 
 18.
 

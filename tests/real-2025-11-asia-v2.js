@@ -152,7 +152,7 @@ Explanation: Choice D is correct. The text says that the Hispanic Society “has
 
 The following text is adapted from Daniel Defoe’s 1704 nonfiction book *The Storm*.
 
-If I judge right, ‘tis the duty of an historian to set everything in its own light, and to convey matter of fact upon its legitimate authority, and no other: I mean thus, (for I would be as explicit as | can) that where a story is vouched to him with sufficient authority, he ought to give the world the special testimonial of its proper voucher, or else he is not just to the story: and where it comes without such sufficient authority, he ought to say so; otherwise he is not just to himself.
+If I judge right, ‘tis the duty of an historian to set everything in its own light, and to convey matter of fact upon its legitimate authority, and no other: I mean thus, (for I would be as explicit as I can) that where a story is vouched to him with sufficient authority, he ought to give the world the special testimonial of its proper voucher, or else he is not just to the story: and where it comes without such sufficient authority, he ought to say so; otherwise he is not just to himself.
 
 Which choice best states the main idea of the text?
 
@@ -164,7 +164,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Choice C is correct. Defoe says a historian should give a story’s “proper voucher” when it has sufficient authority and say so when it doesn’t, that is, historians should make clear how trustworthy each source is.
+Explanation: Choice C is correct. Defoe says a historian should give a story’s “proper voucher” when it has sufficient authority and say so when it doesn’t, that is, historians should make clear how trustworthy each source is. Choice A is wrong because Defoe does not talk about missing information or about one final version of history. Choice B goes too far: historians may still tell a story without strong support, but they must say so. Choice D is wrong because Defoe never tells them to avoid eyewitness stories.
 
 10.
 

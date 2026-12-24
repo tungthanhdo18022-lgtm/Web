@@ -242,7 +242,7 @@ Choice A is wrong because the text does not discuss gardening techniques. Choice
 
 14.
 
-*The Age of Innocence* is a 1920 novel by Edith Wharton set in New York City in the 1870s. In the novel, Newland Archer attends an opera. The narrator describes the New York society to which Archer belongs as preferring familiarity over novelty:
+*The Age of Innocence* is a 1920 novel by Edith Wharton set in New York City in the 1870s. In the novel, Newland Archer attends an opera. The narrator describes the New York society to which Archer belongs as preferring familiarity over novelty: ______
 
 Which quotation from *The Age of Innocence* best illustrates the claim?
 
@@ -254,7 +254,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Choice A is correct. Quotation A shows New York society content to keep meeting in the “shabby” old Academy even while a new, splendid opera house was discussed, a preference for the familiar over the new.
+Explanation: Choice A is correct. Quotation A shows New York society content to keep meeting in the “shabby” old Academy even while a new, splendid opera house was discussed, a preference for the familiar over the new. Choice B is about arriving late at the opera. Choice C is about the type of carriage. Choice D describes the singer on the stage. None of these compares something old with something new.
 
 15.
 

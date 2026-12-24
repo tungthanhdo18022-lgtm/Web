@@ -541,13 +541,13 @@ Explanation: The underlined idea — 'the camera itself is a character in the fi
 
 Text 1
 
-For decades, ornithologists assumed that if they saw a singing Bell's vireo-a bird species found in temperate North America-they must be observing a male trying to attract a mate or claim territory. As Peter J. B. Slater and Nigel I. Mann have emphasized, however, a similar assumption can't be made about birds in the tropics, where females sing as often as males do. Slater and Mann call for more research on this discrepancy between tropical and temperate female birdsong.
+For decades, ornithologists assumed that if they saw a singing Bell's vireo—a bird species found in temperate North America—they must be observing a male trying to attract a mate or claim territory. As Peter J. B. Slater and Nigel I. Mann have emphasized, however, a similar assumption can't be made about birds in the tropics, where females sing as often as males do. Slater and Mann call for more research on this discrepancy between tropical and temperate female birdsong.
 
 Text 2
 
 Recent evidence shows that a female Bell's vireo is as capable of song as a male is. In fact, female birdsong is more common among temperate species than currently assumed, claim Evangeline Rose and colleagues. These female songbirds sing less frequently than males do, and in duller tones, making it "easy for researchers to miss the quiet and hidden females and focus on the loud and colorful males," says Rose.
 
-Based on the texts, how would Rose and colleagues (Text 2) most likely respond to the assertion by Slater and Mann (Text 1) about the different prevalence of female birdsong intemperate and tropical areas?
+Based on the texts, how would Rose and colleagues (Text 2) most likely respond to the assertion by Slater and Mann (Text 1) about the different prevalence of female birdsong in temperate and tropical areas?
 A. They would concede that the geographic difference in prevalence is real but argue that the frequency with which male tropical birds sing has been overstated by previous researchers.
 B. They would argue that the apparent difference in prevalence may partly reflect a difference in the ease with which female birdsong and male birdsong can be detected.
 C. They would caution that the seeming difference in prevalence may be an artifact of researchers' tendency to study birdsong among temperate species more frequently than among tropical species.

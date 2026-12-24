@@ -534,7 +534,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Choice A is correct. The example says few economists “would have predicted” the rise in poster prices, so the market is hard to forecast (predict). The example is about prediction, not about avoiding, exchanging or monitoring the market.
+Explanation: Choice A is correct. The example says that few economists “would have predicted” the high prices of old action figures. So it is hard to say what this market will do, and “forecast” means predict. Choice B, “avoid,” means to stay away from. Choice C, “exchange,” means to trade. Choice D, “monitor,” means to watch. The example is about predicting, not about these.
 
 3.
 

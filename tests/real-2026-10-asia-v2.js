@@ -114,7 +114,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The underlined sentence summarizes the purpose of founding the National Association of Black Journalists: to support Black media professionals and honor people like Douglass.
+Explanation: The underlined sentence summarizes the purpose of founding the National Association of Black Journalists: to support Black media professionals and honor people like Douglass. Choice A is wrong because the sentence does not name any members. Choice B is wrong because no problems are mentioned. Choice C is wrong because the sentence says why the group was started, not what it has achieved.
 
 7.
 
@@ -557,7 +557,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The underlined sentence describes an event in Liang’s life — writing about an imaginary voyage, then seeing Boston in reality — that exemplifies the phenomenon of imagination foreshadowing reality.
+Explanation: The underlined sentence describes an event in Liang’s life — writing about an imaginary voyage, then seeing Boston in reality — that exemplifies the phenomenon of imagination foreshadowing reality. Choice B is wrong because Liang does not say that a child could not tell dreams from reality. Choice C is wrong because the point is not a love of adventure but how imagination can come true. Choice D is wrong because Liang does not talk about being a good writer.
 
 6.
 
@@ -573,7 +573,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The text provides details about Salazar’s artworks, discusses specific examples, and relates them to her goal of depicting the power and interconnectedness of all people.
+Explanation: The text provides details about Salazar’s artworks, discusses specific examples, and relates them to her goal of depicting the power and interconnectedness of all people. Choice A is wrong because no other artists are mentioned. Choice B is wrong because the text does not give the history of yarn in art. Choice C is wrong because the text does not describe Salazar’s background or future projects.
 
 7.
 
@@ -597,7 +597,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Palm trees evoke natural beauty in both texts, but only the author of Text 2 expresses a close sense of identification with them, with consciousness streaming through the grass and trees.
+Explanation: Palm trees evoke natural beauty in both texts, but only the author of Text 2 expresses a close sense of identification with them, with consciousness streaming through the grass and trees. Choice A is wrong because Text 1 does not mention the work of growing palms. Choice B is wrong because Text 2 is about how close the author feels to nature, not about how palms are connected with other plants. Choice C is wrong because in Text 1 the palms are *not* home; they are the opposite of the home scene.
 
 8.
 
@@ -638,7 +638,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The business sector’s share fell from 66.0% to 65.4%, but its headcount rose from 220,700 to 232,300, so the decline did not result from an overall contraction.
+Explanation: The business sector’s share fell from 66.0% to 65.4%, but its headcount rose from 220,700 to 232,300, so the decline did not result from an overall contraction. Choice A is wrong because the number of workers in the business sector went *up*, so the table does not show thousands of people leaving it. Choice B is wrong because the leisure share went *down* (55.3% to 54.2%). Choice C is wrong because the share of “other” businesses went up a little (5.0% to 5.1%).
 
 10.
 
@@ -663,7 +663,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Growth in the proportion of workers residing in cities was mainly in cities established after 1870, and in 1930 the manufacturing share was smaller in incumbent cities than in new cities and hinterlands.
+Explanation: Growth in the proportion of workers residing in cities was mainly in cities established after 1870, and in 1930 the manufacturing share was smaller in incumbent cities than in new cities and hinterlands. Choice A compares manufacturing with services, but the conclusion is about *where* manufacturing grew. Choice B is about farm work and the total population, not manufacturing. Choice C makes a guess about farm workers that the table does not show.
 
 11.
 
@@ -718,7 +718,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Seriality endlessly reiterates and recontextualizes the same images, uncovering new meanings with each repetition — supporting the claim that the long song’s open-endedness resists a definitive interpretation.
+Explanation: Choice A is correct. The claim is that the poem has no fixed ending or line, so readers cannot find one final meaning in its pictures of world cultures. Choice A says the same thing: the poem “endlessly” repeats its cultural references and finds “new and unexpected meanings with each repetition.” Choice B is only about how the two poems became one work. Choice C lists the many cultures in the work, but it does not say anything about its open form. Choice D mentions open-endedness, but it is about the hero’s return home, not about the meaning of different cultures.
 
 14.
 
@@ -734,7 +734,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: The researchers applied Nguyen and Tran’s finding (attitude predicts purchase intention) to a different kind of good, so they assumed the relationship is not substantially affected by the type of good.
+Explanation: The researchers applied Nguyen and Tran’s finding (attitude predicts purchase intention) to a different kind of good, so they assumed the relationship is not substantially affected by the type of good. Choice C is wrong because the text does not ask if the goods are *really* sustainable. Choice A is wrong because the step from attitude to buying is the question, not where the attitude comes from. Choice D is wrong because the researchers did not need to compare suburban people in the two countries; they had their own survey in Canada.
 
 15.
 
@@ -750,7 +750,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Since responsiveness varies even within a country, controlling for import-export ratios would not necessarily let economists characterize oil shocks in the abstract.
+Explanation: Since responsiveness varies even within a country, controlling for import-export ratios would not necessarily let economists characterize oil shocks in the abstract. Choice B is wrong because the text does not talk about why oil shocks happen or how to reduce their effects. Choice C is wrong because the differences appear inside *one* country, so they do not come from differences between countries. Choice D is wrong because the estimates differ even in the same time frame, so changes over time are not the reason.
 
 16.
 
@@ -798,7 +798,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: “Experienced technicians, recognizing that … recommendations are only the first considerations, learn to balance...” — the participial phrase needs the comma + “recognizing.”
+Explanation: “Experienced technicians, recognizing that … recommendations are only the first considerations, learn to balance...” — the participial phrase needs the comma + “recognizing.” The sentence already has a main verb, “learn.” Choices B (“have recognized”), C (“recognize”), and D (“can recognize”) are full verbs too, so there would be two main verbs with nothing to join them.
 
 19.
 
@@ -878,7 +878,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: The sentence concedes a point about the English-speaker figures: the advantage is due more to population size than to language penetration, so “Granted,” fits.
+Explanation: The sentence concedes a point about the English-speaker figures: the advantage is due more to population size than to language penetration, so “Granted,” fits. Choice C only says the 10% in another way. Choice A is about first languages, and the 10% does not show this. Choice D is about jobs, but the text gives no information about who can get them.
 
 24.
 
@@ -917,7 +917,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is to contrast methane and hexafluoroethane: only D gives both compositions — methane is hydrogen and carbon, hexafluoroethane is fluorine and carbon.
+Explanation: The goal is to contrast methane and hexafluoroethane: only D gives both compositions — methane is hydrogen and carbon, hexafluoroethane is fluorine and carbon. Choices B and C tell what the two chemicals have in common: both are refrigerants. Choice A talks about only one of them.
 
 26.
 
@@ -1229,9 +1229,9 @@ Explanation: Since $\frac{\sin X}{\cos Y} = 1$ and $Y = 53^\circ$, $\sin X = \co
 
 20.
 
-If $|18 − 2x| = 54$, what is one possible value of $9 − x$?
+If $|18 - 2x| = 54$, what is one possible value of $9 - x$?
 
-Answer: 27
+Answer: 27 | -27
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium

@@ -161,7 +161,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Paid and free stations provide roughly equivalent service, yet paid stations get more negative reviews — so users of paid stations must have higher expectations.
+Explanation: Paid and free stations provide roughly equivalent service, yet paid stations get more negative reviews — so users of paid stations must have higher expectations. Choice B is wrong because the text does not compare the prices in the two states. Choice C is wrong because the text does not say what drivers know about the owners. Choice D is wrong because the number of stations of each type is not discussed.
 
 10.
 
@@ -177,7 +177,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: The researchers assume the attitude–purchase relationship found for homes in Malaysia applies to a food product in Vietnam — that is, that the relationship is not substantially affected by the type of good.
+Explanation: The researchers assume the attitude–purchase relationship found for homes in Malaysia applies to a food product in Vietnam — that is, that the relationship is not substantially affected by the type of good. Choice D is wrong because the text does not ask if the goods are *really* sustainable. Choice C is wrong because the step from attitude to buying is the question, not where the attitude comes from. Choice A is wrong because the researchers did not need to compare parents in the two countries; they had their own survey in Vietnam.
 
 11.
 
@@ -611,7 +611,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined sentence recounts Liang’s boyhood composition about an imaginary voyage to Boston — an event that exemplifies the phenomenon that imagination foreshadows reality.
+Explanation: The underlined sentence recounts Liang’s boyhood composition about an imaginary voyage to Boston — an event that exemplifies the phenomenon that imagination foreshadows reality. Choice B is wrong because Liang does not say that a child could not tell dreams from reality. Choice C is wrong because the point is not a love of adventure but how imagination can come true. Choice D is wrong because Liang does not talk about being a good writer.
 
 10.
 
@@ -627,7 +627,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: The Buckley finding (41.1 million years) seems to support the hypothesis, but the text goes on to show most clades have much more recent crown ages — so the underlined portion concedes some consistent evidence before the hypothesis is largely undermined.
+Explanation: The Buckley finding (41.1 million years) seems to support the hypothesis, but the text goes on to show most clades have much more recent crown ages — so the underlined portion concedes some consistent evidence before the hypothesis is largely undermined. Choice A is wrong because the text says that *most* studies go against the hypothesis, so the evidence is not equal on both sides. Choice B is wrong because this finding does not weaken the hypothesis. Choice D is wrong because the two studies are about different clades, and neither is called inaccurate.
 
 11.
 
@@ -649,7 +649,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Text 1 presents the study as potentially resolving why P. seppenradensis grew so large, while Text 2 acknowledges its value but notes the key question remains unresolved for lack of direct evidence.
+Explanation: Text 1 presents the study as potentially resolving why P. seppenradensis grew so large, while Text 2 acknowledges its value but notes the key question remains unresolved for lack of direct evidence. Choice A is wrong because Text 1 is mainly about this one large species, not ammonites in general. Choice C is wrong because Text 2 does not say that the data are false; it says that something is missing. Choice D goes too far, because Text 2 accepts that mosasaurs ate *certain* ammonites.
 
 12.
 
@@ -665,7 +665,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Excluding grazing increased plant abundance regardless of livestock species or climate, so grazing negatively affects abundance across differing sites and climates.
+Explanation: Excluding grazing increased plant abundance regardless of livestock species or climate, so grazing negatively affects abundance across differing sites and climates. Choice A is wrong because the effect was the same for every climate and every type of livestock. Choice C turns the result around: grazing goes together with *fewer* plants. Choice D is wrong because the text does not say that ecosystems adapt.
 
 13.
 
@@ -695,7 +695,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: The hypothesis predicts fewer sounds the farther a language is from Africa; Pirahã (South America, far from Africa) has only 11 sounds, far fewer than Southwest Asian languages — supporting it.
+Explanation: The hypothesis predicts fewer sounds the farther a language is from Africa; Pirahã (South America, far from Africa) has only 11 sounds, far fewer than Southwest Asian languages — supporting it. Choices B and D go against the hypothesis, because the language closer to Africa has *fewer* sounds. Choice C compares two places at the same distance from Africa, so it cannot test the hypothesis.
 
 15.
 
@@ -888,7 +888,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is the book’s overall organization: twenty-four narrative units, each with three passages — one on oral tradition, one on historical records, one on personal reflections.
+Explanation: The goal is the book’s overall organization: twenty-four narrative units, each with three passages — one on oral tradition, one on historical records, one on personal reflections. Choice A tells about a benefit of the book, not its organization. Choice B switches the numbers: there are twenty-four units with three passages each. Choice C tells what the book is about, not how it is organized.
 
 26.
 

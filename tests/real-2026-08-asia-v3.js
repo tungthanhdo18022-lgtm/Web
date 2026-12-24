@@ -111,7 +111,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined clause names Barnes’s curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text.
+Explanation: The underlined clause names Barnes’s curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text. Choice A is wrong because no reason for overlooking these connections is given. Choice B is wrong because the text does not say that one dance has had more impact. Choice D is wrong because the clause says that there are similarities but does not name them.
 
 7.
 
@@ -187,7 +187,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Choice C is correct. Hawthorne compares history and biography to an accurate but “cold and naked” map lacking the charm of a painting, suggesting historians’ strict fidelity to fact makes their work less engaging.
+Explanation: Choice C is correct. Hawthorne compares history and biography to an accurate but “cold and naked” map lacking the charm of a painting, suggesting historians’ strict fidelity to fact makes their work less engaging. Choice A is wrong because no disagreement among historians is mentioned. Choice B takes the comparison too literally: maps and paintings are only used here to explain how history writing feels. Choice D is wrong because the text does not talk about fiction.
 
 11.
 

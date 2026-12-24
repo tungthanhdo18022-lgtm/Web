@@ -223,7 +223,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice B is correct. The two invasive neighbors (musk thistle and leafy spurge) both have negative effect values, which supports the conclusion that invasive neighbors tend to be harmful.
+Explanation: Choice B is correct. The two invasive neighbors (musk thistle and leafy spurge) both have negative effect values, which supports the conclusion that invasive neighbors tend to be harmful. Choices A and D are wrong because no invasive species in the table has a positive value. Choice C is wrong because there are two negative values, not one.
 
 12.
 

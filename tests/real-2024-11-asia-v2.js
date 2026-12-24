@@ -158,7 +158,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Choice A is correct. Hawthorne compares history and biography to an accurate but “cold and naked” map lacking the charm of a painting, suggesting historians’ strict fidelity to fact makes their work less engaging.
+Explanation: Choice A is correct. Hawthorne compares history and biography to an accurate but “cold and naked” map lacking the charm of a painting, suggesting historians’ strict fidelity to fact makes their work less engaging. Choice B is wrong because the text does not talk about fiction. Choice C is wrong because no disagreement among historians is mentioned. Choice D takes the comparison too literally: maps and paintings are only used here to explain how history writing feels.
 
 9.
 

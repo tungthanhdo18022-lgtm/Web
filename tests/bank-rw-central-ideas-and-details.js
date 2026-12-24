@@ -7150,7 +7150,7 @@ Explanation: Choice C is correct. The text's final sentence says, "There are man
 
 The following text is adapted from Daniel Defoe's 1704 nonfiction book <i>The Storm</i>.
 
-If I judge right, ‘tis the duty of an historian to set everything in its own light, and to convey matter of fact upon its legitimate authority, and no other: I mean thus, (for I would be as explicit as | can) that where a story is vouched to him with sufficient authority, he ought to give the world the special testimonial of its proper voucher, or else he is not just to the story: and where it comes without such sufficient authority, he ought to say so; otherwise he is not just to himself.
+If I judge right, ‘tis the duty of an historian to set everything in its own light, and to convey matter of fact upon its legitimate authority, and no other: I mean thus, (for I would be as explicit as I can) that where a story is vouched to him with sufficient authority, he ought to give the world the special testimonial of its proper voucher, or else he is not just to the story: and where it comes without such sufficient authority, he ought to say so; otherwise he is not just to himself.
 
 Which choice best states the main idea of the text?
 A. Historians should clearly indicate the extent to which each of their sources is trustworthy.

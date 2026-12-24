@@ -188,14 +188,14 @@ Lin-Tai Ho and colleagues monitored fish populations in a tide pool in Taiwan. T
 Which choice most effectively uses data from the graph to complete the example?
 
 A. barred flagtail in January of 2001.
-B. striated rockshipper in January and April of 2001.
+B. striated rockskipper in January and April of 2001.
 C. barred flagtail in October of 2001.
 D. combtooth blenny in January of 2001.
 Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: The graph shows the striated rockskipper’s counts as 0 in January, 0 in April, 5 in July, and 4 in October, so it was entirely absent in January and April of 2001. (The choice spells the species ‘rockshipper’ as printed.)
+Explanation: Choice B is correct. The graph shows the striated rockskipper’s counts as 0 in January, 0 in April, 5 in July, and 4 in October, so it was completely absent in January and April of 2001. Choices A and C are wrong because barred flagtails were seen in every month. Choice D is wrong because combtooth blennies were also seen in January.
 
 12.
 

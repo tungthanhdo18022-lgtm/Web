@@ -45,7 +45,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice A is correct. Tom looks over the fence and sees how big the job is (“Thirty yards of board fence nine feet high”), so “surveyed” means examined. He is unhappy, so he is not praising it, and he does not organize or convert it.
+Explanation: Choice A is correct. Tom looks over the fence and sees how big the job is (“Thirty yards of board fence nine feet high”). To “survey” something here means to look at it carefully, or examine it. Choice B, “promoted,” means helped to sell or grow. Choice C, “modified,” and Choice D, “organized,” mean to change or arrange it, but Tom has not started working yet.
 
 3.
 

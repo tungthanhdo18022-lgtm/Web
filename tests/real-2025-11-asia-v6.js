@@ -111,7 +111,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined clause names Barnes’s curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text.
+Explanation: Choice A is correct. The underlined part says that Barnes was curious about how the Lindy Hop is like the newer dance styles. This is the reason, or motivation, for mixing the dances, which the first sentence describes. Choice B is wrong because it does not say *how* the dances are alike. Choice C is wrong because the text does not say that the Lindy Hop is more important than the other dances. Choice D is wrong because it does not explain why people did not notice these connections.
 
 7.
 
@@ -269,7 +269,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Excluding grazing increased plant abundance regardless of livestock species or climate, so grazing negatively affects abundance across differing sites and climates.
+Explanation: Choice B is correct. There were more plants in places *without* livestock. This was true for all types of livestock and in all climates. So grazing harms plants in many different places. Choice A turns the result around: grazing goes together with *fewer* plants. Choice C is wrong because the text does not say that ecosystems adapt. Choice D is wrong because the effect was the same for every climate and every type of livestock.
 
 15.
 

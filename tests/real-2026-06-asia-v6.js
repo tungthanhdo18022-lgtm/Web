@@ -590,7 +590,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined clause names Barnes’s curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text.
+Explanation: The underlined clause names Barnes’s curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text. Choice A is wrong because no reason for overlooking these connections is given. Choice B is wrong because the text does not say that one dance has had more impact. Choice C is wrong because the clause says that there are similarities but does not name them.
 
 7.
 

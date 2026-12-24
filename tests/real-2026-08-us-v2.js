@@ -64,7 +64,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: The basking shark was classified as a full ectotherm (cold-blooded), but its body temperature stays above the ambient water temperature, which does not fit that classification — it is incongruous with it.
+Explanation: The basking shark was classified as a full ectotherm (cold-blooded), but its body temperature stays above the ambient water temperature, which does not fit that classification — it is incongruous with it. “Opportune for” means coming at a good time for. “Subordinate to” means less important than. “Indicative of” means a sign of, which is the opposite of what we need here.
 
 4.
 
@@ -80,7 +80,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Plants release JA only when attacked, because JA suppresses growth genes and deploying it without an immediate threat has no net advantage; they therefore do so reactively, in response to attack.
+Explanation: Plants release JA only when attacked, because JA suppresses growth genes and deploying it without an immediate threat has no net advantage; they therefore do so reactively, in response to attack. “Haphazardly” means without a plan. “Gratuitously” means without a good reason. “Unremittingly” means without stopping. All of these go against the idea that plants release JA only when there is a real threat.
 
 5.
 
@@ -112,7 +112,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The underlined sentence gives one example of a nonhuman animal using tools (boxer crabs using anemones), supporting the claim that tool use is not unique to humans.
+Explanation: The underlined sentence gives one example of a nonhuman animal using tools (boxer crabs using anemones), supporting the claim that tool use is not unique to humans. Choice A is wrong because the text does not compare how smart the animals are. Choice C is wrong because the sentence is about crabs, not humans. Choice D is wrong because the text does not say how *often* each animal uses tools.
 
 7.
 
@@ -128,7 +128,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The text presents Pearce's study of melody complexity from 1950 to 2023 and its conclusion that main melodies in US popular music became less complex over time.
+Explanation: The text presents Pearce's study of melody complexity from 1950 to 2023 and its conclusion that main melodies in US popular music became less complex over time. Choice A is wrong because the method is only a small part; the main point is the result. Choice B is wrong because the two songs are only examples. Choice C is wrong because the charts are only the place where the researchers found the songs.
 
 8.
 
@@ -144,7 +144,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined clause names Barnes's curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text.
+Explanation: The underlined clause names Barnes's curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text. Choice A is wrong because no reason for overlooking these connections is given. Choice B is wrong because the text does not say that one dance has had more impact. Choice D is wrong because the clause says that there are similarities but does not name them.
 
 9.
 
@@ -191,7 +191,7 @@ Myoglobin (Mb) is a protein that primarily aids in oxygen storage and diffusion 
 
 Which choice most effectively uses data from the table to support Macqueen et al.’s conclusion?
 
-A. On average, A. anguilla had higher Mb levels in their cardiac tissue than B.coracoideus and P buchholzi had.
+A. On average, A. anguilla had higher Mb levels in their cardiac tissue than B. coracoideus and P. buchholzi had.
 B. Less variation in Mb levels was observed among P. buchholzi individuals than among A. anguilla and B. coracoideus individuals.
 C. P. buchholzi had very low Mb levels in their cardiac tissue.
 D. Greater average Mb levels in a certain species were associated with greater variance in Mb levels among individuals of that species.
@@ -199,7 +199,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: P. buchholzi had an average Mb level of 0.02 — essentially zero — showing that for some teleost species, oxygen storage and diffusion can occur with negligible assistance from Mb.
+Explanation: P. buchholzi had an average Mb level of 0.02 — essentially zero — showing that for some teleost species, oxygen storage and diffusion can occur with negligible assistance from Mb. Choices A, B, and D give true facts from the table, but they compare species or talk about variation. They do not show that a fish can live with almost no Mb, which is the point of the conclusion.
 
 12.
 
@@ -215,7 +215,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: If increased attention is usually accompanied by an increase in pupil size, but the lullaby decreased pupil size, then the attention explanation for the decreased heart rate is weakened.
+Explanation: If increased attention is usually accompanied by an increase in pupil size, but the lullaby decreased pupil size, then the attention explanation for the decreased heart rate is weakened. Choice A is wrong because the critic’s claim is about the infants, not about what the parents liked. Choice C does not help us decide between relaxation and attention. Choice D is wrong because the study did not measure blinking.
 
 13.
 
@@ -231,7 +231,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: If some wild-type mice showed reward responsiveness very similar to the knockout mice despite a wide variety of Cartpt expression levels, then differences in responsiveness cannot be solely attributable to Cartpt expression.
+Explanation: If some wild-type mice showed reward responsiveness very similar to the knockout mice despite a wide variety of Cartpt expression levels, then differences in responsiveness cannot be solely attributable to Cartpt expression. Choices A and B make the conclusion *stronger*, because they suggest that only Cartpt makes the difference. Choice C also fits the conclusion: if Cartpt levels differ in nature, they could cause the differences in behavior.
 
 14.
 
@@ -247,7 +247,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Studies of captive primates show significantly greater right-handedness than studies of wild primates, raising the possibility that the captive gorillas' greater exposure to humans induced them to acquire more right-handed behaviors.
+Explanation: Studies of captive primates show significantly greater right-handedness than studies of wild primates, raising the possibility that the captive gorillas' greater exposure to humans induced them to acquire more right-handed behaviors. Choices B and D are wrong because the text never says that the studies had too few animals. Choice C is wrong because it talks about different criteria, but the text points to a different cause: life in captivity.
 
 15.
 
@@ -279,7 +279,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: By 1913, the artists had already grown tired of staid realism, so the past perfect “had grown” is required; the Armory Show was the result of that earlier change.
+Explanation: By 1913, the artists had already grown tired of staid realism, so the past perfect “had grown” is required; the Armory Show was the result of that earlier change. The words “By this time” with a past date tell us that the change was already finished in the past. Choice A (“will have grown”) is in the future. Choices B (“grow”) and C (“are growing”) are in the present.
 
 17.
 
@@ -311,7 +311,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The blank needs a subject and verb that fit “known as femtochemistry when he devised…”; only “chemist Ahmed Zewail expanded the limits of measurability and introduced a new scientific discipline” makes the sentence grammatical.
+Explanation: Choice A is correct. The words “A recipient of the Nobel Prize” must describe the noun right after the comma. Who received the prize? A person: chemist Ahmed Zewail. In Choices B, C, and D, the nouns after the comma are “the result,” “the limits,” and “the introduction,” but these things cannot win a Nobel Prize.
 
 19.
 
@@ -359,7 +359,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: “Transpiration” completes the first sentence, and “For instance, while in the soybean plant, drought triggers…” begins a new sentence illustrating the mechanism.
+Explanation: Choice B is correct. “For instance” belongs to the example of the Osage orange plant, so it needs a comma before it and after it. Then “while” joins the second example (the soybean plant) and shows the contrast between the two. Choice A begins a new sentence with “while,” but this sentence has no main part, so it is not complete. Choice C makes “for instance” introduce only the soybean plant, and it does not show the contrast. Choice D has no joining word, so it is a comma splice.
 
 22.
 
@@ -472,7 +472,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The timelines for the months of the two calendars don't match; for example, the fourth month of the French Republican calendar begins during December, the twelfth month of the Gregorian calendar.
+Explanation: The timelines for the months of the two calendars don't match; for example, the fourth month of the French Republican calendar begins during December, the twelfth month of the Gregorian calendar. Choices A and B are only about the French Republican calendar. Choice D is only about the Gregorian calendar. To show a difference, we must talk about both.
 
 ## Reading and Writing Module 2 | 32
 
@@ -538,7 +538,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The sentence contrasts popular microhistories with traditional ones, then says both are guided by the same idea; “Reconciling” (bringing the two approaches together) fits.
+Explanation: Choice B is correct. The sentence says that bringing these two approaches together “may seem unlikely, but both are guided by” the same idea. To “reconcile” two things means to show that they can go together. Choice A, “instituting,” means starting something, like a rule. Choice C, “contrasting,” means showing the differences, but it would be easy to contrast such different approaches, so this would not “seem unlikely.” Choice D, “supplanting,” means replacing.
 
 5.
 
@@ -572,7 +572,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined sentence emphasizes that history is concerned only with saying everything is dead — a characteristic of the discipline that Williams condemns.
+Explanation: The underlined sentence emphasizes that history is concerned only with saying everything is dead — a characteristic of the discipline that Williams condemns. Choice A is wrong because the sentence is about history as a subject, not about human nature. Choice C is wrong because no argument among historians is mentioned. Choice D is wrong because Williams is sure of this opinion; the sentence is not a question.
 
 7.
 
@@ -594,7 +594,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Text 2's author would note that Squire and team's daytime-only observations (11 a.m. to 4 p.m.) might miss an important category of interactions: nocturnal moth pollination.
+Explanation: Text 2's author would note that Squire and team's daytime-only observations (11 a.m. to 4 p.m.) might miss an important category of interactions: nocturnal moth pollination. Choice A is wrong because Text 2 does not say anything about other plants. Choice C is wrong because Squire’s team did not mix up day and night visits; it watched only in the daytime. Choice D is wrong because both texts are about insects, not vertebrates.
 
 8.
 
@@ -610,7 +610,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Goats inhabit harsh landscapes that can no longer support other livestock, so blaming them for the damage confuses an effect (goats living in degraded landscapes) for a cause.
+Explanation: Goats inhabit harsh landscapes that can no longer support other livestock, so blaming them for the damage confuses an effect (goats living in degraded landscapes) for a cause. Choice B is wrong because the text does not talk about single events. Choice C, “hearsay,” means things that people say without proof, but the problem here is a mistake in thinking about cause and effect. Choice D is the opposite of the argument, because the text defends the goats.
 
 9.
 
@@ -626,7 +626,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Since visit frequencies were not influenced by nectar traits but by bill-corolla compatibility, a floral trait can lead hummingbirds to visit low-nectar flowers over high-nectar ones.
+Explanation: Since visit frequencies were not influenced by nectar traits but by bill-corolla compatibility, a floral trait can lead hummingbirds to visit low-nectar flowers over high-nectar ones. Choice A goes too far: the birds do not look for *low* nectar; nectar just does not matter. Choice B is wrong because nectar did not influence the visits at all, so it is not even a “secondary factor.” Choice D is wrong because the text does not say that the birds are uncertain.
 
 10.
 
@@ -675,7 +675,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Resistance to xylem embolisms tends to increase with decreasing elevation and rainforest occupancy, but Hedycarya parvifolia is an exception to this trend, so the hypothesis is only moderately supported.
+Explanation: Resistance to xylem embolisms tends to increase with decreasing elevation and rainforest occupancy, but Hedycarya parvifolia is an exception to this trend, so the hypothesis is only moderately supported. Remember: a lower P50 means more resistance. Choice A is wrong because the table does show a pattern. Choice B turns the pattern around: resistant species are found at *lower* elevations. Choice C uses only two of the five species, so “strongly supported” is too strong.
 
 12.
 
@@ -691,7 +691,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: If biochemical interactions between plant roots and adjacent soil can considerably alter soil chemistry, including soil pH, then the reported soil pH may not reflect the rhizosphere pH, explaining the missing correlation.
+Explanation: If biochemical interactions between plant roots and adjacent soil can considerably alter soil chemistry, including soil pH, then the reported soil pH may not reflect the rhizosphere pH, explaining the missing correlation. Choice A is about different metals, not about where the pH was measured. Choice B says that pH is not very important, but the researchers’ explanation still depends on pH. Choice D is about how deep the roots go, not about how the soil next to the roots is different.
 
 13.
 
@@ -707,7 +707,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Fines were widely announced when levied against high-profile offenders, and such announcements could signal the offenders' wealth and status — placing enforcement in conflict with the laws' intent to limit status display.
+Explanation: Fines were widely announced when levied against high-profile offenders, and such announcements could signal the offenders' wealth and status — placing enforcement in conflict with the laws' intent to limit status display. Choice A is about fines that were too small, but this would not explain why *less* enforcement protects the laws. Choice C is wrong because the text does not mention less-affluent people who obeyed the laws. Choice D explains whom the authorities chose, not why they enforced the laws so little.
 
 14.
 
@@ -723,7 +723,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: The shift to gypsum-only deposits indicates an arid environment, so the higher groundwater reservoir levels after 60,000 years ago were not due to increased local precipitation.
+Explanation: The shift to gypsum-only deposits indicates an arid environment, so the higher groundwater reservoir levels after 60,000 years ago were not due to increased local precipitation. Choice A is wrong because plants are needed for *calcite*, not gypsum. Choice C says that the area became less dry, but gypsum forms in dry places. Choice D is wrong because the text talks about minerals in caves, not in groundwater.
 
 15.
 
@@ -897,7 +897,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The Illinois River Road was chosen for its significant natural features, while the Country Music Highway was selected for its cultural features — why each road was selected.
+Explanation: The Illinois River Road was chosen for its significant natural features, while the Country Music Highway was selected for its cultural features — why each road was selected. Choice B is wrong because the bluffs, wetlands, and prairies belong only to the Illinois road. Choice C gives the reason for only one of the two roads. Choice D is also about only one road.
 
 25.
 
@@ -920,7 +920,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Nkrumah reorganized the IAS in the early 1960s to reflect an interdisciplinary, African-centered vision, aligning with the broader post-1945 movement to challenge colonial systems in Africa.
+Explanation: Nkrumah reorganized the IAS in the early 1960s to reflect an interdisciplinary, African-centered vision, aligning with the broader post-1945 movement to challenge colonial systems in Africa. Choice A is wrong because the British models had a *narrow* focus, not an interdisciplinary one. Choice B is wrong because Nkrumah did not choose the linguistic and cultural focus. Choice D tells about the opinions of the faculty but does not give the wider history.
 
 26.
 
@@ -965,7 +965,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Although the butchered mammoth bones found at Shaffert are older than the stone tools found at Saltville, both clearly predate the Clovis, who arrived around 13,000 years ago.
+Explanation: Although the butchered mammoth bones found at Shaffert are older than the stone tools found at Saltville, both clearly predate the Clovis, who arrived around 13,000 years ago. Choice A shows a difference in age, not a similarity. Choice B only lists the two finds. Choice D explains the hypothesis and does not mention the items.
 
 ## Math Module 1 | 35
 

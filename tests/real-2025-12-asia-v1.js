@@ -28,7 +28,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice C is correct. Tom looks over the fence and sees how big the job is (“Thirty yards of board fence nine feet high”), so “surveyed” means examined. He is unhappy, so he is not praising it, and he does not organize or convert it.
+Explanation: Choice C is correct. Tom looks over the fence and sees how big the job is (“Thirty yards of board fence nine feet high”). To “survey” something here means to look at it carefully, or examine it. Choice A, “transformed,” and Choice B, “organized,” mean to change or arrange it, but Tom has not started working yet. Choice D, “guaranteed,” means promised.
 
 2.
 
@@ -130,7 +130,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Choice C is correct. After describing how the NEC was founded, the underlined sentence stresses the company’s lasting importance as a forum for Black playwrights since 1967.
+Explanation: Choice C is correct. After describing how the NEC was founded, the underlined sentence stresses the company’s lasting importance as a forum for Black playwrights since 1967. Choice A is wrong because the sentence is about the theater company, not about a play. Choice B is wrong because its main point is not one person. Choice D is wrong because the reasons for starting the company come earlier, in the sentences about Ward and Hooks.
 
 8.
 

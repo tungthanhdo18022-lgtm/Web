@@ -474,7 +474,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Choice A is correct. To concede a disadvantage of proof of stake, the sentence should mention its weakness: vulnerability to collusion. Choice A does this while noting its advantage over proof of work.
+Explanation: Choice A is correct. To concede a disadvantage of proof of stake, the sentence should mention its weakness: vulnerability to collusion. Choice A does this while noting its advantage over proof of work. Choice B is false: the notes say that proof of *work* is seen as more secure. Choice C is false too, because large amounts of energy and resources are the problem of proof of *work*. Choice D gives the wrong reason: the notes connect the risk to the people who vote, not to the algorithm.
 
 27.
 

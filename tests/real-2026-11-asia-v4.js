@@ -142,7 +142,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: If isolates are remnants of families whose other members vanished, they were once part of families — so the isolate/nonisolate distinction may not have applied in the distant past.
+Explanation: If isolates are remnants of families whose other members vanished, they were once part of families — so the isolate/nonisolate distinction may not have applied in the distant past. Choice B is wrong because the sentence does not say that the record shows too much of one type. Choice C turns the idea around: the isolates’ relatives were the ones that disappeared. Choice D is wrong because the relatives vanished; the sentence does not say that another language changed Kootenai and Tunica.
 
 8.
 
@@ -750,7 +750,7 @@ Choices B, C, and D all use Sweden, which had 6 women in both 2009 and 2013. Swe
 
 14.
 
-Artificial intelligence (AI) technology is increasingly prevalent in online marketing, largely in the form of autonomously operating algorithms make use of extensive collections of data about individuals’ behavior to generate highly personalized advertisements in real time. In a recent survey of college students’ attitudes toward AI marketing, researchers found that respondents expressed little concern about AI marketing technology in general but expressed a high degree of concern about the collection and use of personal data (be it their own or other people’s). Since machine learning on immense troves of such data is intrinsic to the functionality of AI marketing tools, this discrepancy suggests that ______
+Artificial intelligence (AI) technology is increasingly prevalent in online marketing, largely in the form of autonomously operating algorithms that make use of extensive collections of data about individuals’ behavior to generate highly personalized advertisements in real time. In a recent survey of college students’ attitudes toward AI marketing, researchers found that respondents expressed little concern about AI marketing technology in general but expressed a high degree of concern about the collection and use of personal data (be it their own or other people’s). Since machine learning on immense troves of such data is intrinsic to the functionality of AI marketing tools, this discrepancy suggests that ______
 
 Which choice most logically completes the text?
 
@@ -762,7 +762,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Respondents were unconcerned about AI marketing in general yet highly concerned about personal data collection, even though data use is intrinsic to the technology — suggesting they may not understand how it works.
+Explanation: Respondents were unconcerned about AI marketing in general yet highly concerned about personal data collection, even though data use is intrinsic to the technology — suggesting they may not understand how it works. Choice A is wrong because the text talks only about the students, not about other people. Choice C is wrong because the students worried about other people’s data too. Choice D is wrong because the students had *little* concern about AI marketing in general.
 
 15.
 

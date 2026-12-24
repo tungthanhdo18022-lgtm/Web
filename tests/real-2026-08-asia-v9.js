@@ -153,7 +153,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Fines were widely announced when levied against high-profile offenders, and such announcements could signal the offenders’ wealth and status — placing enforcement in conflict with the laws’ intent to limit status display.
+Explanation: Fines were widely announced when levied against high-profile offenders, and such announcements could signal the offenders’ wealth and status — placing enforcement in conflict with the laws’ intent to limit status display. Choice B is about fines that were too small, but this would not explain why *less* enforcement protects the laws. Choice A is wrong because the text does not mention less-affluent people who obeyed the laws. Choice C explains whom the authorities chose, not why they enforced the laws so little.
 
 9.
 
@@ -606,7 +606,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined clause names Barnes’s curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text.
+Explanation: The underlined clause names Barnes’s curiosity about the similarities between the Lindy Hop and the other dance styles — the motivation for the choreographic approach described earlier in the text. Choice B is wrong because the clause says that there are similarities but does not name them. Choice C is wrong because the text does not say that one dance has had more impact. Choice D is wrong because no reason for overlooking these connections is given.
 
 6.
 
@@ -700,7 +700,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Fines were widely announced when levied against high-profile offenders, and such announcements could signal the offenders’ wealth and status — placing enforcement in conflict with the laws’ intent to limit status display.
+Explanation: Fines were widely announced when levied against high-profile offenders, and such announcements could signal the offenders’ wealth and status — placing enforcement in conflict with the laws’ intent to limit status display. Choice C is about fines that were too small, but this would not explain why *less* enforcement protects the laws. Choice A is wrong because the text does not mention less-affluent people who obeyed the laws. Choice B explains whom the authorities chose, not why they enforced the laws so little.
 
 11.
 

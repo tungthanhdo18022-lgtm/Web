@@ -25,7 +25,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The sentence describes art initiatives improving public spaces and encouraging shopping — that is, benefiting their communities. “Enrich” is the only choice meaning to improve or benefit.
+Explanation: The sentence describes art initiatives improving public spaces and encouraging shopping — that is, benefiting their communities. “Enrich” is the only choice meaning to improve or benefit. “Avoid” means to stay away from. “Deny” means to refuse or say that something is not true. “Predict” means to say what will happen. None of these fits with better public spaces and more shopping.
 
 2.
 
@@ -41,7 +41,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Because external conditions can affect cargo temperatures, drivers need equipment that monitors and adjusts refrigeration — the conditions make such equipment necessary. “Necessitating” fits.
+Explanation: Because external conditions can affect cargo temperatures, drivers need equipment that monitors and adjusts refrigeration — the conditions make such equipment necessary. “Necessitating” fits. “Obviating” means making something *not* necessary, which is the opposite. “Rescinding” means canceling. “Extolling” means praising.
 
 3.
 
@@ -51,13 +51,13 @@ There is a <u>fair</u> behaviour in thee, Captain; And though that nature with a
 
 A. Honorable, pleasing
 B. Light, lawful
-C. Impartial. ample
+C. Impartial, ample
 D. Satisfactory, evenhanded
 Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Viola says she believes the Captain has a mind matching his outward appearance: the first “fair” describes his honorable character, the second his pleasing looks. “Honorable, pleasing” captures both.
+Explanation: Viola says she believes the Captain has a mind matching his outward appearance: the first “fair” describes his honorable character, the second his pleasing looks. “Honorable, pleasing” captures both. Choice B is wrong because “light” would describe color, and “lawful” does not describe how someone looks. Choice C is wrong because “ample” means enough or large. Choice D is wrong because “evenhanded” means treating people equally, which does not describe an “outward” look.
 
 4.
 
@@ -107,7 +107,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The text first gives an overview of the exhibition and then explains what makes it unusual for the Nasher Museum — it features borrowed works rather than the permanent collection.
+Explanation: The text first gives an overview of the exhibition and then explains what makes it unusual for the Nasher Museum — it features borrowed works rather than the permanent collection. Choice A is wrong because the text does not judge if the show was a success. Choice B is wrong because the text does not explain why these types of art were chosen. Choice D is wrong because the difference comes at the end, and the text does not discuss why it is important.
 
 7.
 
@@ -163,7 +163,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Winnemucca creates suspense by emphasizing her physical response — her heart jumping and beating. The quotation about her heart jumping when she heard a noise illustrates that claim.
+Explanation: Winnemucca creates suspense by emphasizing her physical response — her heart jumping and beating. The quotation about her heart jumping when she heard a noise illustrates that claim. Choices A, B, and D only tell what happened (a trip, a feast, some news). They do not describe what she felt in her body, and they are not exciting.
 
 10.
 
@@ -187,7 +187,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: In the table, the Latino population share exceeds the LOB share for every area except Miami–Fort Lauderdale–West Palm Beach, where the LOB share (47.0%) is larger than the population share (43.3%).
+Explanation: In the table, the Latino population share exceeds the LOB share for every area except Miami–Fort Lauderdale–West Palm Beach, where the LOB share (47.0%) is larger than the population share (43.3%). For the areas in the other choices, the population share is larger: Houston has 36.4% and 27.2%, Los Angeles has 45.1% and 26.5%, and Phoenix has 30.1% and 16.0%.
 
 11.
 
@@ -205,7 +205,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Chile’s export growth was about 26% before CLFTA but only about 10% after it, so joining the FTA did not increase its growth rate — this weakens the claim.
+Explanation: Chile’s export growth was about 26% before CLFTA but only about 10% after it, so joining the FTA did not increase its growth rate — this weakens the claim. Choices A and D show growth that got better after the agreement, so they support the claim. Choice B talks only about the years after joining, so we cannot compare them with the years before.
 
 12.
 
@@ -221,7 +221,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Jansson “committed to the role she found herself in” — she embraced being a children’s author. Responding personally to thousands of letters from Moomin fans illustrates that commitment.
+Explanation: Jansson “committed to the role she found herself in” — she embraced being a children’s author. Responding personally to thousands of letters from Moomin fans illustrates that commitment. Choice A is about her childhood, before the Moomins. Choice B shows the opposite, because she *stopped* making the comic strip. Choice C is about her political cartoons, not about her role as a children’s author.
 
 13.
 
@@ -237,7 +237,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: The CTD profiler recorded depths around 420 meters but could not confirm the bottom, so another measurement approach is likely needed to ascertain the maximum depth.
+Explanation: The CTD profiler recorded depths around 420 meters but could not confirm the bottom, so another measurement approach is likely needed to ascertain the maximum depth. Choice A is wrong because the profiler already reached about 420 meters, so the bottom must be *deeper* than that. Choice B is wrong because the two tools gave very different results. Choice C is wrong because the first method stopped at only 274 meters, so it was not more accurate.
 
 14.
 
@@ -253,7 +253,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Because interventions work only for certain customers, products, and stores, stores would benefit most from gathering information about localized customer preferences to deploy tactics more strategically.
+Explanation: Because interventions work only for certain customers, products, and stores, stores would benefit most from gathering information about localized customer preferences to deploy tactics more strategically. Choice A is wrong because price reductions worked only for some customers. Choice B is wrong because in-store messages also worked only for some customers. Choice C uses the same plan for every store, but the results were different from store to store.
 
 15.
 
@@ -333,7 +333,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The participial phrase “Containing almost 30,000 entries” must modify “the dictionary”: only “the dictionary preserved knowledge…” has “the dictionary” as the subject.
+Explanation: The participial phrase “Containing almost 30,000 entries” must modify “the dictionary”: only “the dictionary preserved knowledge…” has “the dictionary” as the subject. In Choice A, the subject is “knowledge,” in Choice B, it is “preservation,” and in Choice D, it is “lexicographers.” None of these can contain 30,000 entries.
 
 20.
 
@@ -349,7 +349,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: The first sentence ends after “butterflies”; the participial phrase “Belonging to the Papilionidae family” then modifies “the Paris peacock” in a new sentence.
+Explanation: The first sentence ends after “butterflies”; the participial phrase “Belonging to the Papilionidae family” then modifies “the Paris peacock” in a new sentence. Choice C uses only a comma between two complete sentences, which is a comma splice. Choice B has no punctuation, so the two sentences run together. Choice A uses “and belonging,” which does not match the verb “counted.”
 
 21.
 
@@ -413,7 +413,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: “In reality” contrasts the assumption that the scene existed only in the artist’s imagination with the fact that such competitions were regular occurrences.
+Explanation: “In reality” contrasts the assumption that the scene existed only in the artist’s imagination with the fact that such competitions were regular occurrences. Choice A, “In other words,” says the same idea again, but the second sentence says the opposite. Choice C, “As a result,” is wrong because the painting did not cause the fights. Choice D, “Similarly,” is for two things that are alike.
 
 25.
 
@@ -569,7 +569,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The underlined sentence describes the material following a narrow arc back to the Sun — a phenomenon the rest of the text then explains (gravity and the magnetic field pull it back).
+Explanation: The underlined sentence describes the material following a narrow arc back to the Sun — a phenomenon the rest of the text then explains (gravity and the magnetic field pull it back). Choices A and B are wrong because the sentence describes the pattern itself; it does not go against it. Choice D is wrong because the text goes on to explain the *cause* of this movement, not what it leads to.
 
 7.
 
@@ -609,7 +609,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: In both texts palm trees evoke natural beauty, but only Tagore’s author expresses a close sense of identification with them (“my own consciousness seems to stream through each blade of grass”).
+Explanation: In both texts palm trees evoke natural beauty, but only Tagore’s author expresses a close sense of identification with them (“my own consciousness seems to stream through each blade of grass”). Choice A is wrong because Text 1 does not mention the work of growing palms. Choice D is wrong because Text 2 is about how close the author feels to nature, not about how palms are connected with other plants. Choice B is wrong because in Text 1 the palms are *not* home; they are the opposite of the home scene.
 
 9.
 
@@ -625,7 +625,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: The team’s older origin (8,120 YBP) contradicts the steppe hypothesis, but their hypothesis still gives the Pontic-Caspian Steppe a key role in the spread of Indo-European.
+Explanation: The team’s older origin (8,120 YBP) contradicts the steppe hypothesis, but their hypothesis still gives the Pontic-Caspian Steppe a key role in the spread of Indo-European. Choice A is wrong because the team does not say that any branch *began* on the steppe; it says that a branch traveled there. Choice C is wrong because the text does not discuss other popular hypotheses. Choice D is wrong because the text does not say that the older methods are less reliable.
 
 10.
 
@@ -707,7 +707,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The business sector’s share fell, but its total employees rose from 220,700 to 232,300 — so the decline did not result from an overall contraction of the sector.
+Explanation: The business sector’s share fell, but its total employees rose from 220,700 to 232,300 — so the decline did not result from an overall contraction of the sector. Choice C is wrong because the number of workers in the business sector went *up*, so the table does not show thousands of people leaving it. Choice A is wrong because the leisure share went *down* (55.3% to 54.2%). Choice D is wrong because the share of “other” businesses went up a little (5.0% to 5.1%).
 
 14.
 
@@ -723,7 +723,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: The researchers assume the attitude–purchase relationship found for homes in Malaysia applies to a skin-care product in Turkey — that is, that the relationship is not substantially affected by the type of good.
+Explanation: The researchers assume the attitude–purchase relationship found for homes in Malaysia applies to a skin-care product in Turkey — that is, that the relationship is not substantially affected by the type of good. Choice A is wrong because the text does not ask if the goods are *really* sustainable. Choice B is wrong because the step from attitude to buying is the question, not where the attitude comes from. Choice D is wrong because the researchers did not need to compare parents in the two countries; they had their own survey in Turkey.
 
 15.
 
@@ -899,7 +899,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Hard
-Explanation: “Still, the serial version is important to an understanding of the novel’s historical context” concedes the book version’s authority while insisting on the serial version’s importance.
+Explanation: “Still, the serial version is important to an understanding of the novel’s historical context” concedes the book version’s authority while insisting on the serial version’s importance. Choice A begins with “Accordingly,” and Choice C begins with “Consequently.” Both introduce a result, but we need a contrast here. Choice B is wrong because the quotation is about the *readers*, not about what Gaskell wanted.
 
 26.
 
@@ -921,7 +921,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Dichloromethane is a hydrochlorocarbon (hydrogen, chlorine, carbon); tetradecafluorohexane is a perfluorocarbon (fluorine and carbon) — the contrast is in their composition.
+Explanation: Dichloromethane is a hydrochlorocarbon (hydrogen, chlorine, carbon); tetradecafluorohexane is a perfluorocarbon (fluorine and carbon) — the contrast is in their composition. Choices A and C tell what the two chemicals have in common: both are refrigerants. Choice D talks about only one of them.
 
 27.
 

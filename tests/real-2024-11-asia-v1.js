@@ -73,7 +73,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice D is correct. The next sentence says the pika’s disappearance “likely affected several other species,” so its decline had consequences for (effects on) the larger ecosystem. Similarities, precedents and sources do not describe effects on other species.
+Explanation: Choice D is correct. The next sentence says that the ibis’s disappearance “likely affected several other species,” so its decline had “consequences for” (effects on) the larger ecosystem. Choice A, “similarities to,” is about things that are alike. Choice B, “precedents in,” is about earlier examples. Choice C, “sources in,” is about causes, but the sentence is about effects.
 
 5.
 
