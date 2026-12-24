@@ -111,7 +111,7 @@
           return '<button type="button" class="rt-card" data-month="' + k + '">' +
             '<span class="rt-banner">' + V.BANNER_SVG + (newest ? '<span class="rt-new">NEW</span>' : '') + '</span>' +
             '<span class="rt-name">' + U.esc(monthLabel(k)) + '</span>' +
-            '<span class="rt-meta">' + by[k].length + (by[k].length === 1 ? ' test' : ' tests') + ' · Full-length</span></button>';
+            '<span class="rt-meta">' + by[k].length + (by[k].length === 1 ? ' test' : ' tests') + (by[k].every(function (e) { return V.sectionMeta(e.card).both; }) ? ' · Full-length' : '') + '</span></button>';
         }).join('');
       }
       root.innerHTML = '<div class="studio studio-real"><h1>Real Tests</h1><div class="scrollbar" id="rtYearBar"></div><div class="rt-grid" id="rtMonths">' +
@@ -205,9 +205,7 @@
       } else {
         if (st.state === 'done') h += '<div class="rt-state">Best score: ' + st.best.correct + '/' + st.best.total + ' · est. ' + V.estText(st.best) + ' · <a class="link-btn" href="#/results/' + st.best.id + '">View results</a></div>';
         h += '<div class="rt-sections">' +
-          V.sectionOptHtml('full', 'Full test', meta.full, selSection) +
-          V.sectionOptHtml('rw', 'Reading &amp; Writing only', meta.rw, selSection) +
-          V.sectionOptHtml('math', 'Math only', meta.math, selSection) + '</div>' +
+          V.sectionOptsHtml(meta, selSection) + '</div>' +
           '<button type="button" class="rt-start" data-start ' + (selSection ? '' : 'disabled') + '>Start</button>';
       }
       return h + '</div>';
@@ -441,9 +439,7 @@
           (chTest._retryFailed ? '<p class="small muted" style="margin:10px 0 0">Still locked — check your connection and try again, or sign out and back in.</p>' : '');
       } else {
         h += '<div class="rt-sections">' +
-          V.sectionOptHtml('full', 'Full test', meta.full, chSection) +
-          V.sectionOptHtml('rw', 'Reading &amp; Writing only', meta.rw, chSection) +
-          V.sectionOptHtml('math', 'Math only', meta.math, chSection) + '</div>' +
+          V.sectionOptsHtml(meta, chSection) + '</div>' +
           '<button type="button" class="rt-start" data-start ' + (chSection ? '' : 'disabled') + '>Start</button>';
       }
       root.querySelector('#rtChooserBody').innerHTML = h;

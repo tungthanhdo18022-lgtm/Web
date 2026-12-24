@@ -228,6 +228,7 @@
       category: meta.category || '',
       section: normSection(meta.section),
       premium: yes(meta.premium),
+      noBank: /^(no|false|0)$/i.test(String(meta.bank || '').trim()), // "bank: no" keeps the test's questions out of the Question Bank
       source: /^curated/i.test(meta.source || '') ? 'curated' : 'real',
       time: meta.time ? +meta.time : null,
       meta: meta,

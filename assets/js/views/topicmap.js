@@ -307,6 +307,7 @@ function isStagedFree(id) { return !!STAGED_FREE_IDS[id]; }
       if (e.premium) return; // Premium test files are not part of the Question Bank (see poolFromIndex)
       if (e.locked) { if (e.card.subject === subject) locked[src] += e.card.count || 0; return; }
       if (!e.test) return;
+      if (e.test.noBank) return; // front matter "bank: no"
       if (sources.indexOf(src) < 0) return;
       if (subject === 'math' && CFG.mathPoolIds && CFG.mathPoolIds.indexOf(e.id) === -1) return;
       e.test.modules.forEach(function (m, mi) {

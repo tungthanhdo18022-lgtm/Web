@@ -53,7 +53,7 @@ manifest.forEach((m, fi) => {
   }
   files.push({ f: m.file, v: String(m.v || '1'), added: m.added || '', id });
   cards[id] = card;
-  if (!test || card.premium) return;
+  if (!test || card.premium || test.noBank) return; // "bank: no" tests never feed the Question Bank
   const curated = CURATED_IDS.indexOf(id) > -1 || card.source === 'curated';
   test.modules.forEach((mod, mi) => mod.questions.forEach((q) => {
     const subject = q.subject;

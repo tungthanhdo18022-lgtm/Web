@@ -232,5 +232,21 @@ SATLibrary.manifest([
   { file: 'premium/adv-rw-transitions-c.js', v: '1', added: '2026-12-19' },
   { file: 'premium/adv-rw-words-in-context-a.js', v: '1', added: '2026-12-19' },
   { file: 'premium/adv-rw-words-in-context-b.js', v: '1', added: '2026-12-19' },
-  { file: 'premium/adv-rw-words-in-context-c.js', v: '1', added: '2026-12-19' }
+  { file: 'premium/adv-rw-words-in-context-c.js', v: '1', added: '2026-12-19' },
+  { file: 'real-2025-03-asia-v2.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-03-asia-v3.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-03-us-v1.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-03-us-v2.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-05-asia-v1.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-05-us-v1.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-06-asia-v1.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-08-asia-v2.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-08-asia-v4.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-08-asia-v7.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-09-us-v2.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-09-us-v3.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-11-asia-v2.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2025-12-asia-v2.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2026-06-us-v1.js', v: '1', added: '2026-12-24' },
+
 ]);

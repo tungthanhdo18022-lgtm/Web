@@ -32,8 +32,19 @@
     return {
       full: c.minutes + ' min · ' + c.count + ' questions · ' + (mods.length || 4) + ' modules',
       rw: rw.min + ' min · ' + rw.n + ' questions · ' + rw.mods + ' modules',
-      math: math.min + ' min · ' + math.n + ' questions · ' + math.mods + ' modules'
+      math: math.min + ' min · ' + math.n + ' questions · ' + math.mods + ' modules',
+      both: rw.n > 0 && math.n > 0,
+      only: math.n > 0 ? 'Math test' : 'Reading &amp; Writing test'
     };
+  };
+
+  /* The section picker. A test with only one section (for example a
+     Reading and Writing-only release) gets a single option. */
+  V.sectionOptsHtml = function (meta, selected) {
+    if (!meta.both) return V.sectionOptHtml('full', meta.only, meta.full, selected);
+    return V.sectionOptHtml('full', 'Full test', meta.full, selected) +
+      V.sectionOptHtml('rw', 'Reading &amp; Writing only', meta.rw, selected) +
+      V.sectionOptHtml('math', 'Math only', meta.math, selected);
   };
 
   V.section = function (sec) { return L.all().filter(function (e) { return e.card.section === sec; }); };

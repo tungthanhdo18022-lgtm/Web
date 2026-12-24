@@ -61,9 +61,7 @@
       } else {
         var meta = V.sectionMeta(c);
         var picker = isSectioned ? '<div class="rt-sections" style="margin-bottom:12px">' +
-          V.sectionOptHtml('full', 'Full test', meta.full, selSection) +
-          V.sectionOptHtml('rw', 'Reading &amp; Writing only', meta.rw, selSection) +
-          V.sectionOptHtml('math', 'Math only', meta.math, selSection) + '</div>' : '';
+          V.sectionOptsHtml(meta, selSection) + '</div>' : '';
         action = picker + '<label class="switch"><input type="checkbox" data-timed checked>Timed (like the real test)</label>' +
           '<button type="button" class="btn btn-primary btn-block" data-start>Start Exam</button>' +
           (st.state === 'done' ? '<a class="link-btn" style="text-align:center" href="#/results/' + st.best.id + '">Best score: ' + st.best.correct + '/' + st.best.total + ' · est. ' + V.estText(st.best) + '</a>' : '');
@@ -72,7 +70,7 @@
         '<h1>' + U.esc(V.testDisplayTitle(e)) + '</h1>' + (c.description ? '<p>' + U.esc(c.description) + '</p>' : '') +
         '<div class="intro-meta"><span class="pill">' + c.count + ' total</span>' + (c.mcq ? '<span class="pill">' + c.mcq + ' MCQ</span>' : '') + (c.spr ? '<span class="pill">' + c.spr + ' SPR</span>' : '') +
         '<span class="pill">' + Math.round(c.minutes) + ' min</span>' + (c.difficulty ? '<span class="pill">' + c.difficulty + '</span>' : '') + (c.premium ? '<span class="pill is-premium">' + U.icon(e.locked ? 'lock' : 'star') + 'Premium</span>' : '') + '</div>' +
-        (mods ? '<ul class="mod-list">' + mods + '</ul>' : '') + '<h3 style="font-size:15px">In the testing room</h3>' + featuresHtml(isSectioned && selSection === 'full' ? '' : (isSectioned ? selSection : c.subject)) + '</section>' +
+        (mods ? '<ul class="mod-list">' + mods + '</ul>' : '') + '<h3 style="font-size:15px">In the testing room</h3>' + featuresHtml(isSectioned ? (selSection !== 'full' ? selSection : V.sectionMeta(c).both ? '' : c.subject) : c.subject) + '</section>' +
         '<aside class="card intro-start">' + action + '</aside></div>';
     }
     render();
