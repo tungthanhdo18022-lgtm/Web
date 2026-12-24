@@ -301,7 +301,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice C is correct. The subject “Henry’s careful construction” is singular, so the singular “becomes” is needed. Choices A, B and D are plural forms.
+Explanation: Choice C is correct. The subject of the verb is “construction,” which is singular: Henry’s careful *construction becomes* apparent. Do not look at “baskets” in the first sentence, because it is not the subject here. Choices A (“have become”), B (“are becoming”), and D (“become”) are plural.
 
 18.
 
@@ -679,7 +679,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice D is correct. Bear 122 is 3 years old, younger than bears 117 (6), 157 (7) and 123 (11). Choices A, B and C name older bears.
+Explanation: Choice D is correct. “The youngest” means the smallest number in the column “Age (years).” This is 3, and it is in the row for bear 122. Choice A (bear 123) is the oldest, at 11 years. Choice B (bear 157) is 7 years old, and Choice C (bear 117) is 6 years old.
 
 11.
 
@@ -1048,7 +1048,7 @@ Answer: 6
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The correct answer is 6. Substitute $x = 0$: $y = 6(1.85)^0 = 6 \cdot 1 = 6$.
+Explanation: The correct answer is 6. Substitute $x = 0$: $y = 6(1.85)^0 = 6 \cdot 1 = 6$. For every function of the form $y = a(b)^x$, the $y$-intercept is $(0, a)$. The number 1.85 is the growth factor, not the $y$-intercept.
 
 6.
 
@@ -1064,7 +1064,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice A is correct. In the figure, the line passes through $(0, -7)$ and $(6, -6)$, so the slope is $\frac{-6 - (-7)}{6 - 0} = \frac{1}{6}$.
+Explanation: Choice A is correct. In the figure, the line passes through $(0, -7)$ and $(6, -6)$, so the slope is $\frac{-6 - (-7)}{6 - 0} = \frac{1}{6}$. The line goes up slowly from left to right, so the slope is positive and small. Choice B, $-7$, is the $y$-intercept. Choice C has the wrong sign.
 
 7.
 
@@ -1074,7 +1074,7 @@ Answer: 31152
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 31152. Each mile is 1,760 yards, so $17.7 \cdot 1{,}760 = 31{,}152$ yards per hour.
+Explanation: The correct answer is 31152. Each mile is 1,760 yards, so $17.7 \cdot 1{,}760 = 31{,}152$ yards per hour. A yard is much shorter than a mile, so the number of yards must be much larger. This is why we multiply and do not divide.
 
 8.
 
@@ -1298,6 +1298,6 @@ Answer: B
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Hard
-Explanation: Dividing both sides by $2r$ gives $9qt - qs + 5st = 0$, so $s(q - 5t) = 9qt$. Since $\frac{q}{t} > 5$, $q - 5t > 0$, so $s = \frac{9qt}{q - 5t}$.
+Explanation: Choice B is correct. Every term has $2r$, so divide by it: $9qt - qs + 5st = 0$. Move the terms with $s$ to one side: $9qt = qs - 5st$. Take out $s$: $9qt = s(q - 5t)$. Then divide: $s = \frac{9qt}{q - 5t}$. We can divide by $q - 5t$ because $\frac{q}{t} > 5$ means that $q > 5t$. Choice A has the wrong sign: it would make $s$ negative.
 `
 });

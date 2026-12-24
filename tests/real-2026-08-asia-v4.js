@@ -1131,7 +1131,7 @@ Skill: Functions & Function Notation
 Difficulty: Easy
 Explanation: The correct answer is $12$. Put $3$ in place of $x$. Square first, then multiply:
 
-$f(3) = 3(3)^{2} - 5(3) = 3(9) - 15 = 27 - 15 = 12$
+$f(3) = 3(3)^{2} - 5(3) = 3(9) - 15 = 27 - 15 = 12$. Be careful: square 3 before you multiply. $3(3)^2$ is $3 \cdot 9$, not $9^2$.
 
 9.
 

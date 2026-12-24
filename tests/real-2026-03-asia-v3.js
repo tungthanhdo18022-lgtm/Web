@@ -145,7 +145,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Every sentence is about debut novels: the definition, an example, and why they interest critics and readers. The main topic is debut novels.
+Explanation: Choice A is correct. Every sentence is about debut novels. The text says what a debut novel is, gives an example, and explains why critics and readers like these books. Choice B is wrong because the text names no critics. Choice C is wrong because it does not say why reading is good for us. Choice D is wrong because it does not talk about jobs.
 
 10.
 
@@ -252,7 +252,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The sentence is a statement, not a question, so it ends with a period and keeps normal word order: 'the towns ... do have something in common.'
+Explanation: Choice D is correct. This sentence tells us something, so it is a statement, not a question. A statement has the normal word order, “the towns … *do have* something in common,” and it ends with a period. Choice A has a question mark at the end of a statement. Choices B and C use the word order of a question (“do they have”), which does not fit after the subject “the towns.”
 
 17.
 
@@ -267,7 +267,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The subject is 'this ongoing transfer of species,' which is singular, so the verb must be singular: 'is now known as the Columbian Exchange.'
+Explanation: Choice C is correct. The subject is “This ongoing transfer.” The words “of species between hemispheres” only describe it. “Transfer” is singular, so we need the singular verb “is.” Choices B (“are”) and D (“were”) are plural. Choice A (“being”) is not a full verb, so the sentence would have no main verb.
 
 18.
 
@@ -327,7 +327,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The 1930 World Cup example illustrates how much smaller and more limited the event used to be, so the transition must introduce an example: 'For example.'
+Explanation: Choice C is correct. The sentence before says that the World Cup used to be much smaller. The 1930 World Cup, with only 13 teams, is one case that shows this. So we need “For example.” Choice A, “In addition,” adds a new point. Choice B, “At last,” means “finally, after a long time.” Choice D, “However,” shows a contrast, but the two sentences agree.
 
 22.
 
@@ -706,7 +706,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The subject of the verb is the plural 'interactive features,' so the verb must be plural: 'reveal an impressive early vision of hypertext.'
+Explanation: Choice B is correct. The subject is “interactive features,” which is plural, so we need the plural verb “reveal.” The words between the two dashes only give an example, so we can skip them. Choices C (“reveals”) and D (“has revealed”) are singular. Choice A (“revealing”) is not a full verb, so the sentence would have no main verb.
 
 17.
 
@@ -811,7 +811,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The JWST is almost a million miles beyond Earth, while Hubble is only about 340 miles up. 'By contrast' signals the comparison between the two telescopes.
+Explanation: Choice C is correct. The JWST is almost one million miles away, but the Hubble Telescope is only about 340 miles above Earth. These are very different distances, so we need “By contrast.” Choice A, “Similarly,” is for things that are alike. Choice B, “Secondly,” is for the next point in a list. Choice D, “Therefore,” introduces a result.
 
 24.
 
@@ -826,7 +826,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The sentence gives a specific example of Nauruan being spoken in New York City (the Murray Hill neighborhood), so 'Specifically' introduces the detail.
+Explanation: Choice D is correct. The sentence before says that Nauruan is spoken in New York City. The next sentence gives the exact place: the Murray Hill neighborhood in Manhattan. “Specifically” introduces a more exact detail. Choice A, “Nonetheless,” shows a contrast. Choice B, “In addition,” adds a new point, but this is the same point with more detail. Choice C, “Meanwhile,” is for another thing at the same time.
 
 25.
 
@@ -896,7 +896,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The volume of a cube is the edge length cubed: $7^3=7\times 7\times 7=343$ cubic inches.
+Explanation: The volume of a cube is the edge length cubed: $7^3=7\times 7\times 7=343$ cubic inches. Choice B, 49, is the area of one face ($7^2$). Choice C, 294, is the area of all six faces.
 
 2.
 
@@ -942,7 +942,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is $\frac{1-17}{8-4}=-4$. Using $f(4)=17$: $17=-4(4)+b$, so $b=33$ and $f(x)=-4x+33$.
+Explanation: The slope is $\frac{1-17}{8-4}=-4$. Using $f(4)=17$: $17=-4(4)+b$, so $b=33$ and $f(x)=-4x+33$. Check the second point: $-4(8) + 33 = 1$. The value of $f$ goes down when $x$ goes up, so the slope must be negative, and Choice B is wrong. Choice A turns the slope upside down.
 
 4.
 
@@ -968,7 +968,7 @@ Answer: 7
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Multiply the first equation by 9: $9x+36y=306$. Subtract the second equation: $56y=306-(-86)=392$, so $y=7$.
+Explanation: Multiply the first equation by 9: $9x+36y=306$. Subtract the second equation: $56y=306-(-86)=392$, so $y=7$. We multiply by 9 so that both equations have $9x$, and then the $x$ terms cancel. Check: $x = 34 - 4(7) = 6$, and $9(6) - 20(7) = 54 - 140 = -86$.
 
 6.
 
@@ -994,7 +994,7 @@ Answer: 27
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: 180% of the initial 20 beetles is $1.80\times 20=36$ beetles. Moving 75% of them means moving $0.75\times 36=27$ beetles.
+Explanation: 180% of the initial 20 beetles is $1.80\times 20=36$ beetles. Moving 75% of them means moving $0.75\times 36=27$ beetles. Do the two steps one after the other. The $75\%$ is of the 36 beetles at that time, not of the 20 beetles at the start.
 
 8.
 
@@ -1007,7 +1007,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: A polynomial has a factor $(x-r)$ exactly when its graph passes through $(r,0)$. The graph passes through $(1,0)$, so $x-1$ must be a factor of $f(x)$.
+Explanation: A polynomial has a factor $(x-r)$ exactly when its graph passes through $(r,0)$. The graph passes through $(1,0)$, so $x-1$ must be a factor of $f(x)$. The signs change: the point $(1, 0)$ gives the factor $x - 1$. The other factors are $x + 3$ and $x - 7$, so Choices B and D have the wrong signs.
 
 9.
 
@@ -1020,7 +1020,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Simplify: $\frac{6x^{22}}{18x^5}=\frac{1}{3}x^{22-5}=\frac{1}{3}x^{17}$, so $b=17$.
+Explanation: Simplify: $\frac{6x^{22}}{18x^5}=\frac{1}{3}x^{22-5}=\frac{1}{3}x^{17}$, so $b=17$. When we divide powers with the same base, we subtract the exponents. Choice D adds them, and Choices A and B divide them.
 
 10.
 
@@ -1053,7 +1053,7 @@ Answer: 12.08
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Divide by 12 inches per foot: $145.0\div 12=12.083\ldots$ feet per second, which is 12.08 to two decimal places.
+Explanation: Divide by 12 inches per foot: $145.0\div 12=12.083\ldots$ feet per second, which is 12.08 to two decimal places. A foot is longer than an inch, so the number of feet must be smaller than the number of inches. This is why we divide and do not multiply.
 
 13.
 
@@ -1105,7 +1105,7 @@ Answer: 0.737
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: The probabilities of the two outcomes sum to 1, so the probability of a red marble is $1-\frac{5}{19}=\frac{14}{19}\approx 0.737$.
+Explanation: The probabilities of the two outcomes sum to 1, so the probability of a red marble is $1-\frac{5}{19}=\frac{14}{19}\approx 0.737$. The bag has only two colors, so if the marble is not yellow, it must be red. You can also enter the fraction $14/19$.
 
 17.
 
@@ -1118,7 +1118,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: 5% of 580 is $0.05\times 580=29$.
+Explanation: 5% of 580 is $0.05\times 580=29$. Another way: $10\%$ of 580 is 58, and $5\%$ is half of this, 29. Choice A subtracts 5 from 580. Choice B is $50\%$, and Choice C is $20\%$.
 
 18.
 
@@ -1131,7 +1131,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Substitute $x=3$: $f(3)=6(4)^3=6(64)=384$.
+Explanation: Substitute $x=3$: $f(3)=6(4)^3=6(64)=384$. Do the exponent first: $4^3 = 4 \cdot 4 \cdot 4 = 64$. Then multiply by 6. Choice A, 64, forgets to multiply by 6.
 
 19.
 
@@ -1140,7 +1140,7 @@ Answer: 50
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The inventory drops by 110 cups per day from 6,600. It reaches 1,100 after $6{,}600-1{,}100=5{,}500$ cups are used, which takes $5{,}500\div 110=50$ days.
+Explanation: The inventory drops by 110 cups per day from 6,600. It reaches 1,100 after $6{,}600-1{,}100=5{,}500$ cups are used, which takes $5{,}500\div 110=50$ days. Be careful: the question asks when 1,100 cups are *left*, not when there are no cups. Dividing 6,600 by 110 would give 60 days, when the cups are all gone.
 
 20.
 
@@ -1155,7 +1155,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The graph crosses the $y$-axis at 4 and the $x$-axis at 2, so the slope is $\frac{0-4}{2-0}=-2$. The equation is $f(x)=-2x+4$.
+Explanation: The graph crosses the $y$-axis at 4 and the $x$-axis at 2, so the slope is $\frac{0-4}{2-0}=-2$. The equation is $f(x)=-2x+4$. The line goes down from left to right, so the slope is negative, and Choices C and D are wrong. Choice B has the $y$-intercept $-4$, but the line crosses the $y$-axis above 0.
 
 21.
 
@@ -1170,7 +1170,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Factor: $x^2-40x=x(x-40)=0$, so $x=0$ or $x=40$. Of the choices, 40 is a solution.
+Explanation: Factor: $x^2-40x=x(x-40)=0$, so $x=0$ or $x=40$. Of the choices, 40 is a solution. Check: $40^2 - 40(40) = 1{,}600 - 1{,}600 = 0$. Choice C is half of 40, and Choice D would be a solution to $x^2 = 40$.
 
 22.
 
@@ -1183,7 +1183,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Let $u=x-9$. The equation becomes $4u-4=7u+4$, so $-8=3u$ and $u=-\frac{8}{3}$. Thus $x-9=-\frac{8}{3}$.
+Explanation: Let $u=x-9$. The equation becomes $4u-4=7u+4$, so $-8=3u$ and $u=-\frac{8}{3}$. Thus $x-9=-\frac{8}{3}$. You do not need to find $x$, because the question asks for the whole expression $x - 9$. Choice B turns the fraction upside down.
 
 ## Math Module 2 | 35
 
@@ -1199,7 +1199,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The product is $x(x-5)=104$, so $x^2-5x-104=0$, which factors as $(x-13)(x+8)=0$. The positive solution is $x=13$.
+Explanation: The product is $x(x-5)=104$, so $x^2-5x-104=0$, which factors as $(x-13)(x+8)=0$. The positive solution is $x=13$. Check: the other number is $13 - 5 = 8$, and $13 \cdot 8 = 104$. Choice C subtracts 5 from 104, and Choice D adds 5 to it.
 
 2.
 
@@ -1214,7 +1214,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: The graph has horizontal asymptote $y=10$ and passes through $(0,11)$, growing by a factor of 3 per unit $x$. This matches $y=3^x+10$.
+Explanation: The graph has horizontal asymptote $y=10$ and passes through $(0,11)$, growing by a factor of 3 per unit $x$. This matches $y=3^x+10$. On the left side, the graph gets closer and closer to $y = 10$, so 10 is added at the end. In Choice B, the graph would pass through $(0, 12)$. Choices A and C have $-x$ in the exponent, so their graphs go down from left to right.
 
 3.
 
@@ -1253,7 +1253,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The walkers are the registrants who are not runners: $255-210=45$ people.
+Explanation: The walkers are the registrants who are not runners: $255-210=45$ people. Check: $210 + 45 = 255$. Choice A adds 255 twice. Choices B and C are numbers from the question.
 
 6.
 
@@ -1268,7 +1268,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: The line of best fit runs from about $(0,54)$ to $(8{,}400,5)$. At an elevation of 4,000 feet, roughly halfway along, the line is at about $30^\circ$F.
+Explanation: The line of best fit runs from about $(0,54)$ to $(8{,}400,5)$. At an elevation of 4,000 feet, roughly halfway along, the line is at about $30^\circ$F. Be careful to read the line, not the points around it. Choice A, 54, is where the line starts, at an elevation of 0 feet.
 
 7.
 
@@ -1283,7 +1283,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: The solution is the point where the parabola and the line intersect. They meet at $(-3,2)$, the vertex of the parabola on the horizontal line $y=2$.
+Explanation: The solution is the point where the parabola and the line intersect. They meet at $(-3,2)$, the vertex of the parabola on the horizontal line $y=2$. The first number is the $x$-coordinate and the second is the $y$-coordinate. Choice D has both signs wrong. Choice A has the right $y$-value but not the right $x$-value.
 
 8.
 
@@ -1294,7 +1294,7 @@ Answer: 7
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Divide both sides by 5: $x=7$. (The positive solution is 7.)
+Explanation: The correct answer is $7$. The number 5 multiplies $x$, so we do the opposite and divide both sides by 5: $x = \frac{35}{5} = 7$. Check: $5(7) = 35$.
 
 9.
 
@@ -1307,7 +1307,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: There are 60 seconds in a minute, so 41 feet per second is $41\times 60=2{,}460$ feet per minute.
+Explanation: There are 60 seconds in a minute, so 41 feet per second is $41\times 60=2{,}460$ feet per minute. In one minute, the particle travels 41 feet 60 times, so we multiply. Choice B adds 41 and 60, and Choice C uses only 30 seconds.
 
 10.
 
@@ -1320,7 +1320,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The area of a rectangle is length times width: $100\times 400=40{,}000$ square centimeters.
+Explanation: The area of a rectangle is length times width: $100\times 400=40{,}000$ square centimeters. Choice B adds the two sides but should multiply them. Remember that the answer is in square centimeters because we multiply centimeters by centimeters.
 
 11.
 
@@ -1333,7 +1333,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Substitute $x=10$: $f(10)=10^2+79=100+79=179$.
+Explanation: Substitute $x=10$: $f(10)=10^2+79=100+79=179$. The square of a number is always positive, so 100 is positive, and the answer must be greater than 79. This means that only Choice D is possible.
 
 12.
 
@@ -1346,7 +1346,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: The $x$-intercept is where $y=0$. Setting $\frac{45-x}{ax+b}=0$ requires the numerator to be 0, so $x=45$ and the intercept is $(45,0)$.
+Explanation: The $x$-intercept is where $y=0$. Setting $\frac{45-x}{ax+b}=0$ requires the numerator to be 0, so $x=45$ and the intercept is $(45,0)$. An $x$-intercept always has $y = 0$, so its second number is 0. This means that Choices B and C are wrong. Choice A makes the *denominator* equal to 0, but there the function has no value.
 
 13.
 
@@ -1359,7 +1359,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Kayra bought $h+p=22$ books in total. The cost is $4h+3p=74$ dollars, since hardcovers cost \$4 each and paperbacks cost \$3 each.
+Explanation: Kayra bought $h+p=22$ books in total. The cost is $4h+3p=74$ dollars, since hardcovers cost \$4 each and paperbacks cost \$3 each. The number 22 counts books, and 74 counts dollars. Choice A switches the two prices. Choices C and D switch 22 and 74.
 
 14.
 
@@ -1372,7 +1372,7 @@ Answer: 8
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Substitute $y=6$ into $2x+7y=58$: $2x+42=58$, so $2x=16$ and $x=8$.
+Explanation: Substitute $y=6$ into $2x+7y=58$: $2x+42=58$, so $2x=16$ and $x=8$. Check: $2(8) + 7(6) = 16 + 42 = 58$. Be careful: the question asks for $x$, not for $y$.
 
 15.
 
@@ -1394,7 +1394,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Read the row for speeds of at least 30 mph but less than 35 mph: the table gives 12 pitchers.
+Explanation: Read the row for speeds of at least 30 mph but less than 35 mph: the table gives 12 pitchers. The other choices are the numbers for the other three groups. The 24 pitchers in the question are the total of the whole table.
 
 16.
 
@@ -1407,7 +1407,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Factor out the greatest common factor, 9: $18x^2+9x+9=9(2x^2+x+1)$.
+Explanation: Factor out the greatest common factor, 9: $18x^2+9x+9=9(2x^2+x+1)$. Remember to divide every term by 9: $18 \div 9 = 2$, $9 \div 9 = 1$, and $9 \div 9 = 1$. In Choice D, $3(x)$ gives only $3x$, but we need $9x$.
 
 17.
 
@@ -1416,7 +1416,7 @@ Answer: 10/3
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The price rose by $93-90=3$ dollars on a \$90 item, so $p=\frac{3}{90}\times 100=\frac{10}{3}$.
+Explanation: The price rose by $93-90=3$ dollars on a \$90 item, so $p=\frac{3}{90}\times 100=\frac{10}{3}$. For percent change, we always divide by the *old* price, \$90, not by the new one, \$93. The answer is about 3.33, and you can enter the fraction 10/3.
 
 18.
 
@@ -1429,7 +1429,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: From $6x=9$, $x=\frac{3}{2}$. Then $48x=48\cdot\frac{3}{2}=72$. (Equivalently, $48x=8(6x)=8(9)=72$.)
+Explanation: From $6x=9$, $x=\frac{3}{2}$. Then $48x=48\cdot\frac{3}{2}=72$. (Equivalently, $48x=8(6x)=8(9)=72$.) The quick way is to notice that 48 is 8 times 6. Choice B adds 8 to 9, but we should multiply.
 
 19.
 
@@ -1442,7 +1442,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The cell count doubles every 25 minutes, so the growth factor is 2 and the exponent is $x/25$. Starting from 530 cells, the model is $f(x)=530(2)^{x/25}$.
+Explanation: The cell count doubles every 25 minutes, so the growth factor is 2 and the exponent is $x/25$. Starting from 530 cells, the model is $f(x)=530(2)^{x/25}$. Check: after 25 minutes, the exponent is $\frac{25}{25} = 1$, so there are $530 \cdot 2$ cells. Choice B uses $\frac{1}{2}$, so the number would go down. Choice D means that the number triples.
 
 20.
 
@@ -1453,7 +1453,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The $y$-intercept is the value of $p(0)$: $p(0)=0^3+4(0)^2+9(0)+12=12$.
+Explanation: The $y$-intercept is the value of $p(0)$: $p(0)=0^3+4(0)^2+9(0)+12=12$. When $x = 0$, all the terms with $x$ disappear, so only the constant, 12, is left.
 
 21.
 
@@ -1472,7 +1472,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Test the table values in each equation. Only $h(x)=2^x+14$ gives $h(0)=15$, $h(1)=16$, and $h(2)=18$.
+Explanation: Test the table values in each equation. Only $h(x)=2^x+14$ gives $h(0)=15$, $h(1)=16$, and $h(2)=18$. A quick way is to use $x = 0$: $2^0 = 1$, so we need $1 + 14 = 15$. For $x = 0$, Choice B gives 14, Choice C gives 3, and Choice D gives 1.
 
 22.
 
@@ -1485,5 +1485,5 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: With slope $-5$ through $(2,-4)$: $y-(-4)=-5(x-2)$, so $y=-5x+6$ and $f(x)=-5x+6$.`
+Explanation: With slope $-5$ through $(2,-4)$: $y-(-4)=-5(x-2)$, so $y=-5x+6$ and $f(x)=-5x+6$. Check: $-5(2) + 6 = -4$. Choice B uses $-4$ as the $y$-intercept, but $-4$ is the value of $y$ when $x = 2$, not when $x = 0$.`
 });

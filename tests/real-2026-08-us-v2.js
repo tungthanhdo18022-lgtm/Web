@@ -160,7 +160,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: The text says that as regulations on carbon emissions increase, demand for methane falls, so the regulations are factors in the demand for methane.
+Explanation: Choice B is correct. The text says that “as government agencies increase regulations on carbon emissions, demand for methane falls.” So the regulations have an effect on the demand. Choice A is wrong because the companies have problems, not benefits, when demand falls. Choice C is wrong because the text does not talk about a cycle each year. Choice D is wrong because the pipelines become “liabilities” when demand falls, so the companies are affected.
 
 10.
 
@@ -168,7 +168,7 @@ Claudine at School is a 1900 novel by Colette, originally written in French. The
 
 Which quotation from a translation of Claudine at School most effectively illustrates the claim?
 
-A. “I heard a wolf once, at the beginning of winter, while I was picking up beech-nuts —those nice, oily little beech-nuts that tickle your throat and make you cough.”
+A. “I heard a wolf once, at the beginning of winter, while I was picking up beech-nuts—those nice, oily little beech-nuts that tickle your throat and make you cough.”
 B. “And then there are my favourites, the great woods that are sixteen and twenty years old. It makes my heart bleed to see one of those cut down.”
 C. “Green meadows make rifts in [the woods] here and there, so do little patches of cultivation. But these do not amount to much, for the magnificent woods devour everything. As a result, this lovely region is atrociously poor and its few scattered farms provide just the requisite number of red roofs to set off the velvety green of the woods.”
 D. “If I had a Mamma, I know very well that she would not have let me stay [in Montigny] twenty-four hours. But Papa—he doesn’t notice anything and doesn’t bother about me.”
@@ -176,7 +176,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: The narrator's strong emotional attachment to the forests is best illustrated by “It makes my heart bleed to see one of those cut down.”
+Explanation: Choice B is correct. The claim is about a strong *feeling* for the forests. In Choice B, she calls the great woods “my favourites” and says that it “makes my heart bleed” when one is cut down. This shows love and pain. Choice A is only a memory of a wolf and some nuts. Choice C describes how the area looks and how poor it is. Choice D is about her family, not about the forests.
 
 11.
 
@@ -263,7 +263,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Basing a decision on average effects is problematic because the effect on some individual bird species could be much more severe than the average effect.
+Explanation: Choice D is correct. An average hides the differences inside a group. Birds may be less affected *on average*, but some kinds of birds could be hurt much more than the average bird. So it is risky not to study the birds in this area. Choice A does not explain what is wrong with averages. Choice B would make the average for birds seem more reliable, not less. Choice C is about helping mammals, which is not the point here.
 
 16.
 
@@ -290,12 +290,12 @@ Which choice completes the text so that it conforms to the conventions of Standa
 A. English: on
 B. English, on
 C. English. On
-D. English — on
+D. English—on
 Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: “English, on the other hand” needs a comma after “English” to set off the introductory phrase; a colon, period, or dash would break the sentence.
+Explanation: Choice B is correct. The phrase “on the other hand” interrupts the sentence, so it needs a comma before it and a comma after it. The second comma is already there (“hand, often begin”), so we need the first one after “English.” Choice C uses a period, which leaves “Tales in English” alone as a piece of a sentence. Choices A and D use a colon and a dash, which do not match the comma after “hand.”
 
 18.
 
@@ -343,7 +343,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The song is singular, so the pronoun must be “it,” and the harmonic structure belongs to it, so the possessive must be “its”: “it borrows its.”
+Explanation: Choice B is correct. The pronouns refer to one song, “Boston Bernie,” so we need the singular “it.” The structure belongs to the song, so we need the possessive “its,” with no apostrophe. Choice C uses “it’s,” which means “it is.” Choices A and D use “they,” which is plural. Choice A also uses “they’re,” which means “they are.”
 
 21.
 
@@ -375,11 +375,11 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: “However,” marks the contrast: reverse osmosis is not the only way to desalinate water, since the Yanbu plant uses a different method.
+Explanation: Choice A is correct. The first sentence describes one method, reverse osmosis. The next sentence says that this is *not the only way*, and then the text gives a different method. “However” shows this change of direction. Choice B, “In other words,” says the same idea again. Choice C, “As a result,” introduces an effect. Choice D, “Likewise,” is for similar ideas.
 
 23.
 
-Within a given ecosystem, energy tends to transfer across what ecologists, such as Veronica Andreo, call trophic levels. ______ primary producers, like plants, at the first trophic level provide energy (i.e., food) for herbivores, like mosquito larvae, at the second level; those at the second level provide energy for carnivores and omnivores, like small birds, at the third; and so on, up the food chain
+Within a given ecosystem, energy tends to transfer across what ecologists, such as Veronica Andreo, call trophic levels. ______ primary producers, like plants, at the first trophic level provide energy (i.e., food) for herbivores, like mosquito larvae, at the second level; those at the second level provide energy for carnivores and omnivores, like small birds, at the third; and so on, up the food chain.
 
 Which choice completes the text with the most logical transition?
 
@@ -391,7 +391,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: “For example,” introduces the illustration of energy transferring across trophic levels, from producers to herbivores to carnivores and omnivores.
+Explanation: Choice A is correct. The first sentence gives a general idea: energy moves across trophic levels. The next sentence shows it with real cases: plants, mosquito larvae, and small birds. So we need “For example.” Choices B (“By contrast”) and C (“However”) show a contrast, but the two sentences agree. Choice D, “Likewise,” is for another idea that is similar, not for an example.
 
 24.
 
@@ -407,7 +407,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: “Later,” marks the time order: Wee Pals was syndicated in 1965, and the other strips by Black cartoonists followed in 1989 and 2008.
+Explanation: Choice A is correct. *Wee Pals* appeared in papers nationwide in 1965. The other strips came after that, in 1989 and 2008. “Later” shows this order in time. Choice D, “Previously,” means “before,” which is the opposite. Choice B, “That is,” explains the same idea again. Choice C, “For example,” is wrong because the later strips are not examples of the *first* comic.
 
 25.
 
@@ -429,7 +429,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Only choice A gives a brief overview of what happens in the play: a NASA astronaut named David aspires to be selected for a mission to the Moon.
+Explanation: Choice A is correct. The goal is to say *what happens* in the play. Choice A tells the story: David, an astronaut, hopes to go to the Moon. Choices B and D tell when and where the play was first shown, not what happens in it. Choice C has a mistake: the play tells the story of David, not of Christina Ying, who wrote it.
 
 26.
 
@@ -451,7 +451,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Both Sue and Doyle lived in the Late Cretaceous period — the similarity the student wants to emphasize.
+Explanation: Choice B is correct. The goal is to show a *similarity*. The word “Both” and the same time period, the Late Cretaceous, do this. Choice A is about only one fossil, Sue. Choice C shows a difference: the two fossils are in different cities. Choice D is about where fossils can be found and does not name Sue or Doyle.
 
 27.
 
@@ -490,7 +490,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The tightly spaced stitches give textiles resilience — they imbue the textiles with resilience; “belie,” “depict,” and “regale” do not fit.
+Explanation: Choice C is correct. The next sentence says that the stitches “reinforce worn cloth,” which means that they make it stronger. To “imbue” something with a quality means to fill it with that quality. Choice A, “belie,” means to give a false idea of something. Choice B, “depict,” means to show in a picture. Choice D, “regale,” means to entertain someone with stories.
 
 2.
 
@@ -506,7 +506,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The industry's growth is unlikely to worsen (exacerbate) water scarcity globally, though it could do so in South Korea.
+Explanation: Choice D is correct. This industry uses very little water, so it will probably not make the water problem worse in the whole world. But it could in South Korea, where there is already not enough water. “Exacerbate” means to make a problem worse. Choice A, “assuage,” is the opposite: to make something less bad. Choice B, “rescind,” means to cancel a rule. Choice C, “extricate,” means to free someone from a difficult place.
 
 3.
 
@@ -522,7 +522,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The effects of oil shocks on GDP are described as “fairly modest” and “only a slightly negative effect,” so they are merely nominal — small, in name only.
+Explanation: Choice C is correct. The words “it would be overstating the case” tell us that the real effect is small, but not *that* small. The text calls the effects “fairly modest” and “only a slightly negative effect.” “Nominal” means very small, almost nothing. Choice A, “detrimental,” means harmful. Choice B, “idiosyncratic,” means unusual or special to one case. Choice D, “derivative,” means copied from something else.
 
 4.
 
@@ -554,7 +554,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The text first gives an overview of positive expressive writing and its techniques, then states the research finding about their effects.
+Explanation: Choice A is correct. The text first explains what positive expressive writing is and gives two techniques. Then it reports what Hoult and colleagues found about its effects. Choice B is wrong because the text does not tell people to write every day. Choice C is wrong because it describes two techniques and does not say which are most useful. Choice D is wrong because it does not mention a new study in the future.
 
 6.
 
@@ -630,8 +630,8 @@ Explanation: Since visit frequencies were not influenced by nectar traits but by
 
 10.
 
-Defensive Behavior and Reproductive Traits of Select Bird Species
-| Species | Total leaf pairs examined | Pairs with opposite-side | Pairs with same-side | Ratio (0 to 1) |
+Leaf Orientation in Select Grapevine Species
+| Species | Total leaf pairs examined | Pairs with opposite-side | Pairs with same-side | Ratio of opposite-side to same-side (to 1) |
 | --- | --- | --- | --- | --- |
 | Vitis vulpina | 155 | 108 | 47 | 2.30 |
 | Vitis labrusca | 383 | 287 | 96 | 2.99 |
@@ -650,7 +650,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The highest ratio of opposite-side to same-side orientations in the table is 3.28 to 1 (Vitis riparia).
+Explanation: Choice C is correct. “As high as” means that we need the *highest* ratio. In the last column, the largest number is 3.28, for *Vitis riparia*. Choice B, 2.99, is the ratio for *Vitis labrusca*, which is lower. Choice A, 646, is the number of opposite-side pairs, and Choice D, 843, is the total number of leaf pairs. These are counts, not ratios.
 
 11.
 
@@ -732,14 +732,14 @@ South Carolina resident Joseph Rainey, sworn in as a member of the US House of R
 Which choice completes the text so that it conforms to the conventions of Standard English?
 
 A. Americans’ who won elections’
-B. American’ s who won elections
-C. Americans who won election’ s
+B. American’s who won elections
+C. Americans who won election’s
 D. Americans who won elections
 Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: “African Americans who won elections” needs no apostrophes: “Americans” is a plural, not a possessive, and “elections” is a plain plural.
+Explanation: Choice D is correct. “Americans” is a simple plural: many people. “Elections” is also a simple plural. Nothing belongs to them here, so we do not need any apostrophes. Choices A and B make “Americans” or “American” possessive, but there is no noun after it that belongs to it. Choice C puts an apostrophe in “elections,” but nothing belongs to the elections.
 
 16.
 
@@ -755,7 +755,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: “B. digitata. Identifying specific organisms…” — the period ends the first sentence, and “Identifying” begins a new sentence.
+Explanation: Choice D is correct. There are two complete sentences here. The first one ends after “*B. digitata*.” The second one has its own subject, “Identifying specific organisms …,” and its own verb, “is.” So we need a period between them. Choice A uses only a comma, which is a comma splice. Choice B has no punctuation. Choice C uses “and” without the comma that is needed between two complete sentences.
 
 17.
 
@@ -771,7 +771,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: “Goal: catching an in-person glimpse of all 10,000-plus species” — a colon introduces the definition of the ultimate goal.
+Explanation: Choice C is correct. The part before the blank is a complete sentence: “no birder has ever achieved the ultimate goal.” The part after it explains *what the goal is*. A colon introduces this explanation. Choice B uses a period, so the second part would stand alone, but it is not a complete sentence. Choice D uses a semicolon, which needs a complete sentence after it. Choice A has no punctuation, so the parts run together.
 
 18.
 
@@ -787,7 +787,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: “(EgSC). With RSC classification, for instance,” — the parenthetical closes, a period ends the sentence, and “for instance” begins the next sentence.
+Explanation: Choice A is correct. The first sentence ends after “(EgSC).” The words “With RSC classification, for instance,” introduce the example in the second sentence: a population of apes. So the period must come before “With,” and commas go around “for instance.” Choice B joins two sentences with only a comma. Choices C and D connect “with RSC classification” to the first sentence, but it belongs to the example that follows.
 
 19.
 
@@ -803,7 +803,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: “Compounds, propylene and thymol,” — commas set off the appositive naming the two gaseous compounds.
+Explanation: Choice C is correct. The names “propylene and thymol” tell us *which* gaseous compounds the sentence is about. We need this information, so there are no commas around it. Without the names, “The gaseous compounds” would not be clear. Choice B puts commas around the names, as if they were extra information. Choice A has only the first comma and Choice D has only the second one, so they separate the subject from its verb, “have.”
 
 20.
 
@@ -812,14 +812,14 @@ The Alpha Centauri meteor shower’s brightness typically surpasses that of the 
 Which choice completes the text so that it conforms to the conventions of Standard English?
 
 A. meteoroids, their
-B. meteoroids — their
+B. meteoroids—their
 C. meteoroids; their
 D. meteoroids. Their
 Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: “Meteoroids; their velocity upon entering Earth's mesosphere…” — a semicolon joins the two independent clauses.
+Explanation: Choice C is correct. After “namely,” there is a list of three factors: (1) the size and composition, (2) the velocity, and (3) atmospheric fluctuations. Some of the items already have commas inside them, so semicolons separate the items. There is already a semicolon before “and atmospheric fluctuations,” so we need the same mark after “meteoroids.” Choices A (comma), B (dash), and D (period) do not match this semicolon.
 
 21.
 
@@ -835,7 +835,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: “As such,” follows from D-2 steel being an air-hardening steel: it is properly quenched by heating and rapidly cooling in air.
+Explanation: Choice C is correct. The first sentence says what kind of steel D-2 is: an *air-hardening* steel. Because it is this kind of steel, it is cooled in air. “As such” means “because it is this.” Choice A, “Similarly,” is for two things that are alike. Choice B, “For example,” introduces one case of a general idea, but both sentences are about the same steel. Choice D, “Even so,” shows a contrast.
 
 22.
 
@@ -851,7 +851,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: “Indeed,” confirms and emphasizes Ternate's strategic location and its role in the trade network.
+Explanation: Choice B is correct. The first sentence says that Ternate became an important port city. The second sentence supports this and says it more strongly, with details about its trade. “Indeed” means “in fact” and does this job. Choice A, “However,” shows a contrast. Choice C, “Likewise,” is for a second, similar thing. Choice D, “As a result,” is wrong because the good location is not a result of being important; it is a reason.
 
 23.
 
@@ -874,7 +874,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Jazz became an NYT best seller in 1992, while The Crossover joined the list in 2017 — the different years the student wants to emphasize.
+Explanation: Choice D is correct. The goal is to show the *different years*. Choice D gives both: 1992 for *Jazz* and 2017 for *The Crossover*. Choice A tells what the two books have in common and gives no years. Choice B is about the authors and gives no years. Choice C shows a difference, but it is the kind of book, not the year.
 
 24.
 
@@ -943,7 +943,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Both Robert Frost and A.A. Milne are authors whose works recently entered the public domain — the similarity the student wants to emphasize.
+Explanation: Choice D is correct. The goal is to show a similarity between the two *authors*. Choice D says something that is true for both of them: their works recently entered the public domain. Choice A is about only one author. Choice B says that both books are in the public domain, but then it turns to a difference, and it does not name the authors. Choice C uses “unlike,” which shows a difference, not a similarity.
 
 27.
 
@@ -977,7 +977,7 @@ Answer: 18.9
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: 33,264 yards per hour divided by 1,760 yards per mile is 18.9 miles per hour.
+Explanation: 33,264 yards per hour divided by 1,760 yards per mile is 18.9 miles per hour. A mile is much longer than a yard, so the number of miles must be much smaller. This is why we divide and do not multiply.
 
 2.
 
@@ -991,7 +991,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Every recorded height is at least 46 feet and at most 57 feet, so $46 \leq t \leq 57$.
+Explanation: Every recorded height is at least 46 feet and at most 57 feet, so $46 \leq t \leq 57$. Choices A and B include heights that are too small or too large, such as 10 feet or 90 feet. Choice C adds 46 and 57, which has no meaning here.
 
 3.
 
@@ -1005,7 +1005,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: One cubic centimeter equals 1,000 cubic millimeters, so 2.23 cubic millimeters is $2.23 \div 1{,}000 = 0.00223$ cubic centimeters.
+Explanation: One cubic centimeter equals 1,000 cubic millimeters, so 2.23 cubic millimeters is $2.23 \div 1{,}000 = 0.00223$ cubic centimeters. Be careful: this is a volume, so we divide by 10 three times: $10 \cdot 10 \cdot 10 = 1{,}000$. Choice B divides by only 100. Choices C and D multiply, but a cubic centimeter is larger than a cubic millimeter.
 
 4.
 
@@ -1019,7 +1019,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The interior angles of a triangle sum to $180°$, so $x = 180 - 18 - 36 = 126$.
+Explanation: The interior angles of a triangle sum to $180°$, so $x = 180 - 18 - 36 = 126$. Choice B, 54, is the sum of the two given angles. We still need to subtract it from 180. Choice A is the difference between them.
 
 5.
 
@@ -1033,7 +1033,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: $10p - 11p = -p$, so $-p = 11$ and $p = -11$.
+Explanation: $10p - 11p = -p$, so $-p = 11$ and $p = -11$. Remember that $-p$ means $-1p$, so we divide both sides by $-1$. Check: $10(-11) - 11(-11) = -110 + 121 = 11$. Choice D has the wrong sign.
 
 6.
 
@@ -1047,7 +1047,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The area of square $X$ is $8^2 = 64$ square centimeters, so the total area is $64 + 14 = 78$ square centimeters.
+Explanation: The area of square $X$ is $8^2 = 64$ square centimeters, so the total area is $64 + 14 = 78$ square centimeters. Be careful: the 8 is the length of a side, so we must square it, but the 14 is already an area. Choice B is the area of the square alone.
 
 7.
 
@@ -1061,7 +1061,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: 26 is $d(0)$, the distance of the flag from the ground before it is lowered.
+Explanation: 26 is $d(0)$, the distance of the flag from the ground before it is lowered. At the start, no time has passed, so $t = 0$. The number 4 is the speed of the flag, so Choice D describes 4, not 26. Choice C would be the value of $t$ when $d(t) = 0$.
 
 8.
 
@@ -1075,7 +1075,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Setting $\frac{4}{5}x - \frac{7}{5} = 5$ gives $\frac{4}{5}x = \frac{32}{5}$, so $x = 8$.
+Explanation: Setting $\frac{4}{5}x - \frac{7}{5} = 5$ gives $\frac{4}{5}x = \frac{32}{5}$, so $x = 8$. To find $x$, multiply both sides by $\frac{5}{4}$: $\frac{32}{5} \cdot \frac{5}{4} = 8$. Choice B stops one step too early: $\frac{32}{5}$ is the value of $\frac{4}{5}x$. Choice A subtracts $\frac{7}{5}$ from 5 but should add it.
 
 9.
 
@@ -1089,7 +1089,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: When multiplying powers with the same base, add the exponents: $20 + 4 = 24$, so the expression is $x^{24}$.
+Explanation: When multiplying powers with the same base, add the exponents: $20 + 4 = 24$, so the expression is $x^{24}$. Choice D multiplies the exponents, but we do this only for a power of a power, such as $(x^{20})^4$. Choice B subtracts them, and Choice A divides them.
 
 10.
 
@@ -1107,7 +1107,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: The line falls from left to right with a $y$-intercept of about 10.71 and a slope of about $-1.56$, so its equation is $y = 10.71 - 1.56x$.
+Explanation: The line falls from left to right with a $y$-intercept of about 10.71 and a slope of about $-1.56$, so its equation is $y = 10.71 - 1.56x$. Choice A goes up from left to right, and Choice C is a horizontal line. Choice D passes through $(0, 0)$, but the line in the graph starts much higher.
 
 11.
 
@@ -1119,7 +1119,7 @@ Answer: 16
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: $(x - 6)^2 = 100$, so $x - 6 = 10$ (taking the positive root) and $x = 16$.
+Explanation: $(x - 6)^2 = 100$, so $x - 6 = 10$ (taking the positive root) and $x = 16$. First divide both sides by 8: $800 \div 8 = 100$. The other solution comes from $x - 6 = -10$, so $x = -4$, but the question asks for the positive one.
 
 12.
 
@@ -1127,15 +1127,15 @@ $$x^2 + 27x + 1 = 0$$
 
 What is one of the solutions to the given equation?
 
-A. $\frac{[−27 + \sqrt{(27)^2 − 4(27)(27)}]}{[2(27)]}$
-B. $\frac{[−27 + \sqrt{(27)^2 − 4(1)(1)}]}{[2(1)]}$
-C. $\frac{[−1 + \sqrt{(1)^2 − 4(1)(27)}]}{[2(1)]}$
-D. $\frac{[−1 + \sqrt{(1)^2 − 4(27)(1)}]}{[2(27)]}$
+A. $\frac{−27 + \sqrt{(27)^2 − 4(27)(27)}}{2(27)}$
+B. $\frac{−27 + \sqrt{(27)^2 − 4(1)(1)}}{2(1)}$
+C. $\frac{−1 + \sqrt{(1)^2 − 4(1)(27)}}{2(1)}$
+D. $\frac{−1 + \sqrt{(1)^2 − 4(27)(1)}}{2(27)}$
 Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: The quadratic formula with $a = 1$, $b = 27$, and $c = 1$ gives $x = \frac{-27 \pm \sqrt{27^2 - 4(1)(1)}}{2(1)}$.
+Explanation: The quadratic formula with $a = 1$, $b = 27$, and $c = 1$ gives $x = \frac{-27 \pm \sqrt{27^2 - 4(1)(1)}}{2(1)}$. In $x^2$, the number in front is 1, so $a = 1$. Choice A uses 27 for all three numbers. Choices C and D mix up $a$, $b$, and $c$. Remember that the formula begins with $-b$, which is $-27$.
 
 13.
 
@@ -1149,7 +1149,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: $y = g(x) + 5 = -\frac{x}{3} + 16$; setting $y = 0$ gives $\frac{x}{3} = 16$, so $x = 48$ and the intercept is $(48, 0)$.
+Explanation: $y = g(x) + 5 = -\frac{x}{3} + 16$; setting $y = 0$ gives $\frac{x}{3} = 16$, so $x = 48$ and the intercept is $(48, 0)$. Be careful: the graph is $y = g(x) + 5$, so we must add 5 first. Choice B, $(33, 0)$, is the $x$-intercept of $g$ itself. Choices C and D have the wrong sign.
 
 14.
 
@@ -1159,7 +1159,7 @@ Answer: 29
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Since triangles $FGH$ and $JKL$ are congruent, segment $JL$ corresponds to segment $FH$, whose length is 29.
+Explanation: Since triangles $FGH$ and $JKL$ are congruent, segment $JL$ corresponds to segment $FH$, whose length is 29. In triangle $FGH$, the long side $FG$ is 2 times $GH$. In triangle $JKL$, $JK$ is 2 times $KL$ in the same way. So $JK$ matches $FG$, $KL$ matches $GH$, and the third sides, $JL$ and $FH$, match.
 
 15.
 
@@ -1171,7 +1171,7 @@ Answer: 22
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Multiplying the second equation by 3 gives $24x - 27y = -546$; subtracting from the first equation gives $34y = 748$, so $y = 22$.
+Explanation: Multiplying the second equation by 3 gives $24x - 27y = -546$; subtracting from the first equation gives $34y = 748$, so $y = 22$. We multiply by 3 so that both equations have $24x$, and then the $x$ terms cancel. Check: $x = 2$, and $24(2) + 7(22) = 48 + 154 = 202$.
 
 16.
 
@@ -1187,7 +1187,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Completing the square gives $(x - 4)^2 + (y + 2)^2 = 49$, so the center is $(4, -2)$.
+Explanation: Completing the square gives $(x - 4)^2 + (y + 2)^2 = 49$, so the center is $(4, -2)$. To complete the square, take half of the number in front of $x$ and square it: half of $-8$ is $-4$, and $(-4)^2 = 16$. For $y$, half of 4 is 2. The signs change in the center, so Choice D has the wrong sign for $y$.
 
 17.
 
@@ -1201,7 +1201,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: $E = \frac{1}{2}(74)x^2 = 37x^2$.
+Explanation: $E = \frac{1}{2}(74)x^2 = 37x^2$. “Product” means that we multiply $\frac{1}{2}$, the spring constant (74), and $x^2$. Choices A and B multiply 74 by 2 but should take half of it. Choices A and C forget to square $x$.
 
 18.
 
@@ -1217,7 +1217,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: A solution is a point common to all three graphs; the two lines and the parabola meet at only one point, $(0, 3)$, so the system has 1 solution.
+Explanation: A solution is a point common to all three graphs; the two lines and the parabola meet at only one point, $(0, 3)$, so the system has 1 solution. A point is a solution only if it is on *all three* graphs at the same time. Other points where only two of the graphs meet do not count, so Choices B, C, and D are too large.
 
 19.
 
@@ -1231,7 +1231,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: $C = 9{,}000$ and $18{,}000 = 9{,}000(2)^{8r}$, so $2 = 2^{8r}$, giving $8r = 1$ and $r = \frac{1}{8}$.
+Explanation: $C = 9{,}000$ and $18{,}000 = 9{,}000(2)^{8r}$, so $2 = 2^{8r}$, giving $8r = 1$ and $r = \frac{1}{8}$. In other words, the number of bacteria doubles one time in 8 hours. So the exponent $rt$ must be 1 when $t = 8$. Choice C would mean that the number doubles 8 times every hour.
 
 20.
 
@@ -1241,7 +1241,7 @@ Answer: 1/2|0.5
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope of line $p$ is $\frac{-6 - 4}{2 - (-3)} = -2$; the slope of a perpendicular line is the negative reciprocal, $\frac{1}{2}$.
+Explanation: The slope of line $p$ is $\frac{-6 - 4}{2 - (-3)} = -2$; the slope of a perpendicular line is the negative reciprocal, $\frac{1}{2}$. “Negative reciprocal” means that we turn the fraction upside down and change the sign: $-\frac{2}{1}$ becomes $+\frac{1}{2}$.
 
 21.
 
@@ -1255,7 +1255,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: $a = \frac{0.0048}{0.008} = 0.6$ and $b = \frac{84}{3.5} = 24$, so $\frac{b}{a} = \frac{24}{0.6} = 40$, which is $4{,}000\%$ of $a$.
+Explanation: $a = \frac{0.0048}{0.008} = 0.6$ and $b = \frac{84}{3.5} = 24$, so $\frac{b}{a} = \frac{24}{0.6} = 40$, which is $4{,}000\%$ of $a$. Remember to change each percent to a decimal: $0.8\% = 0.008$ and $350\% = 3.5$. At the end, 40 means 40 times, which is $4{,}000\%$. Choice A, 40%, forgets this last step.
 
 22.
 
@@ -1281,7 +1281,7 @@ Answer: 7/2|3.5
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is $\frac{14 - 7}{5 - 3} = \frac{7}{2}$.
+Explanation: The slope is $\frac{14 - 7}{5 - 3} = \frac{7}{2}$. The slope is the change in $y$ divided by the change in $x$. Subtract the points in the same order on the top and on the bottom.
 
 2.
 
@@ -1331,7 +1331,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Let $u = 9 - 2x$; then $6u + 3 = 5u + 16$, so $u = 13$.
+Explanation: Let $u = 9 - 2x$; then $6u + 3 = 5u + 16$, so $u = 13$. The question asks for the whole expression $9 - 2x$, so you do not need $x$. Choice B, $-2$, is the value of $x$.
 
 5.
 
@@ -1347,7 +1347,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The curve meets the $x$-axis at the marked point $(-5, 0)$.
+Explanation: The curve meets the $x$-axis at the marked point $(-5, 0)$. An $x$-intercept always has $y = 0$. The point is on the left side of the $y$-axis, so its $x$-value is negative. Choice D is on the right side, so it cannot be correct.
 
 6.
 
@@ -1357,15 +1357,15 @@ The graph of the function $f$, where $y = f(x)$, gives the total cost $y$, in do
 
 What is the best interpretation of the slope of the graph in this context?
 
-A. Each game costs $17.
-B. The video game system costs $17.
-C. Each game costs $100.
-D. The video game system costs $100.
+A. Each game costs \$17.
+B. The video game system costs \$17.
+C. Each game costs \$100.
+D. The video game system costs \$100.
 Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: The slope is $\frac{270 - 100}{10 - 0} = 17$ dollars per game, so each game costs \$17.
+Explanation: The slope is $\frac{270 - 100}{10 - 0} = 17$ dollars per game, so each game costs \$17. The slope tells how much the cost goes up for one more game. The $y$-intercept, 100, is the cost with no games, so the system itself costs \$100. This means that Choices B and C mix up the two numbers.
 
 7.
 
@@ -1393,7 +1393,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: The original prices sum to 40, and after the discounts the towel costs $0.55t$ and the chair costs $0.75c$, summing to 28.
+Explanation: The original prices sum to 40, and after the discounts the towel costs $0.55t$ and the chair costs $0.75c$, summing to 28. After a $45\%$ discount, we still pay $100\% - 45\% = 55\%$ of the price. Choice A uses the discounts themselves, not the prices that we pay. Choice D switches the towel and the chair.
 
 9.
 
@@ -1430,7 +1430,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Multiplying by $a$ gives $2a^2 = 4b^2 - 47a^2$, so $49a^2 = 4b^2$ and, since $a$ and $b$ are positive, $a = \frac{2b}{7}$.
+Explanation: Multiplying by $a$ gives $2a^2 = 4b^2 - 47a^2$, so $49a^2 = 4b^2$ and, since $a$ and $b$ are positive, $a = \frac{2b}{7}$. To finish, take the square root of both sides of $49a^2 = 4b^2$: $7a = 2b$. Then divide by 7. Choice D forgets to take the square root. Choice C takes the square root of only $b^2$.
 
 11.
 
@@ -1484,7 +1484,7 @@ Answer: 81
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: $\frac{x + a}{x^2 - a^2} = \frac{1}{x - a}$; at $x = 6$, $\frac{1}{6 - a} = -\frac{2}{150} = -\frac{1}{75}$, so $6 - a = -75$ and $a = 81$.
+Explanation: $\frac{x + a}{x^2 - a^2} = \frac{1}{x - a}$; at $x = 6$, $\frac{1}{6 - a} = -\frac{2}{150} = -\frac{1}{75}$, so $6 - a = -75$ and $a = 81$. The bottom is a difference of squares: $x^2 - a^2 = (x + a)(x - a)$, so $(x + a)$ cancels. Two fractions with 1 on the top are equal when their bottoms are equal, so $6 - a = -75$.
 
 15.
 
@@ -1503,7 +1503,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: $\frac{x^{11}}{x^2} = x^9$ and $\frac{y^5}{y^{8/5}} = y^{17/5}$, so the expression equals $\frac{x^9 y^{17/5}}{5}$, which is neither I nor II.
+Explanation: $\frac{x^{11}}{x^2} = x^9$ and $\frac{y^5}{y^{8/5}} = y^{17/5}$, so the expression equals $\frac{x^9 y^{17/5}}{5}$, which is neither I nor II. Remember that $\sqrt[5]{y^8} = y^{8/5}$, and that we subtract exponents when we divide: $5 - \frac{8}{5} = \frac{17}{5}$. In both I and II, the exponent of $x$ is much smaller than 9, so neither can be equal to the given expression.
 
 16.
 
@@ -1517,7 +1517,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The initial speed is 23 mph and it decreases by 4.1 mph per second, so $f(x) = -4.1x + 23$.
+Explanation: The initial speed is 23 mph and it decreases by 4.1 mph per second, so $f(x) = -4.1x + 23$. The starting speed is the number that is added, and the change each second goes with $x$. “Decreases” tells us that the number in front of $x$ is negative. Choice D switches the two numbers.
 
 17.
 
@@ -1531,7 +1531,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: A larger random sample gives a smaller margin of error, so the margin of error for the larger sample is less than 2.37%.
+Explanation: A larger random sample gives a smaller margin of error, so the margin of error for the larger sample is less than 2.37%. This makes sense: when we ask more people, we know more about the whole state, so the estimate is more exact. The other choices make the margin of error the same or larger.
 
 18.
 
@@ -1557,7 +1557,7 @@ Answer: 16
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: $8(x - k)^2 = 2t - 33$; since $8(x - k)^2 \geq 0$, no real solution requires $2t - 33 < 0$, so $t < 16.5$ and the greatest integer value is 16.
+Explanation: $8(x - k)^2 = 2t - 33$; since $8(x - k)^2 \geq 0$, no real solution requires $2t - 33 < 0$, so $t < 16.5$ and the greatest integer value is 16. If $2t - 33$ were 0 or positive, we could take the square root and find a real solution. Check: $t = 16$ gives $32 - 33 = -1$, which is negative, but $t = 17$ gives $+1$.
 
 20.
 
@@ -1574,7 +1574,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Hard
-Explanation: The $y$-intercept is $f(0) = a(1 + 2.1^b)$. In I it appears as $a(1 + k)$ and in II as $a + m$ — in neither case as a single constant or coefficient.
+Explanation: The $y$-intercept is $f(0) = a(1 + 2.1^b)$. In I it appears as $a(1 + k)$ and in II as $a + m$ — in neither case as a single constant or coefficient. Be careful: $x = 0$ gives $2.1^0 = 1$, not 0. So the $y$-intercept is not $k$ or $m$ alone. We would still need to add something to find it.
 
 21.
 

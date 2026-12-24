@@ -932,7 +932,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The angles of a triangle sum to $180^\circ$: $180−55−81=44^\circ$ (B).
+Explanation: The angles of a triangle sum to $180^\circ$: $180−55−81=44^\circ$ (B). Choice C, $136^\circ$, is the sum of the two given angles. We still need to subtract it from $180^\circ$. Choice A is the difference between them.
 
 3.
 
@@ -941,7 +941,7 @@ Answer: 21
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The mixture volume is the sum of its parts: water $=31−10=21$ mL.
+Explanation: The mixture volume is the sum of its parts: water $=31−10=21$ mL. Check: $21 + 10 = 31$. Be careful: 31 mL is the whole mixture, not only the water.
 
 4.
 
@@ -954,7 +954,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: The total number of animals is $c+d$, and the service can care for at most 31, so $c+d\leq 31$ (A). 'At most' means less than or equal to.
+Explanation: The total number of animals is $c+d$, and the service can care for at most 31, so $c+d\leq 31$ (A). 'At most' means less than or equal to. Choice B would mean 31 animals *or more*. Choices C and D subtract the dogs from the cats, but we need the total number of animals.
 
 5.
 
@@ -967,7 +967,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Parallel lines have equal slopes. Line $c$ has slope 2, so line $d$ also has slope 2 (A).
+Explanation: Parallel lines have equal slopes. Line $c$ has slope 2, so line $d$ also has slope 2 (A). In $y = mx + b$, the slope is the number in front of $x$. Choice C, 9, is the $y$-intercept, and Choice D adds 2 and 9.
 
 6.
 
@@ -980,7 +980,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: From $5x−9=6$, $5x=15$. Then $5x+9=15+9=24$ (D).
+Explanation: From $5x−9=6$, $5x=15$. Then $5x+9=15+9=24$ (D). Another way: $5x + 9$ is 18 more than $5x - 9$, so it is $6 + 18 = 24$. Choice B is the value of $x$. You do not need to find it.
 
 7.
 
@@ -989,7 +989,7 @@ Answer: 130
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The ratio 4 to 20 simplifies to 1 to 5, so square B's side is $26\times 5=130$ inches.
+Explanation: The ratio 4 to 20 simplifies to 1 to 5, so square B's side is $26\times 5=130$ inches. Square $B$ goes with the larger number, 20, so its side must be longer than 26 inches.
 
 8.
 
@@ -1041,7 +1041,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Convert degrees to radians: $240^\circ\times\frac{\pi}{180}=\frac43\pi$ (B).
+Explanation: Convert degrees to radians: $240^\circ\times\frac{\pi}{180}=\frac43\pi$ (B). Since $180^\circ$ is $\pi$ radians, $240^\circ$ is a little more than $\pi$. Choice A is $120^\circ$, and Choices C and D are more than a full turn.
 
 12.
 
@@ -1054,7 +1054,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Similar triangles have equal corresponding angles, and angle $F$ corresponds to angle $J$, so $\sin(J)=\sin(F)=\frac{144}{145}$ (B).
+Explanation: Similar triangles have equal corresponding angles, and angle $F$ corresponds to angle $J$, so $\sin(J)=\sin(F)=\frac{144}{145}$ (B). The triangles may have different sizes, but sine depends only on the angle. Choice A is the cosine of angle $F$. Choices C and D are greater than 1, but a sine can never be greater than 1.
 
 13.
 
@@ -1069,7 +1069,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: $x^2−7x+12=(x−3)(x−4)$, which has two distinct real solutions, 3 and 4 (B).
+Explanation: $x^2−7x+12=(x−3)(x−4)$, which has two distinct real solutions, 3 and 4 (B). To factor, we look for two numbers that multiply to 12 and add up to $-7$: these are $-3$ and $-4$.
 
 14.
 
@@ -1106,7 +1106,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The other side is $\sqrt{34−25}=\sqrt9=3$ by the Pythagorean theorem. The perimeter is $2(5+3)=16$ (B).
+Explanation: The other side is $\sqrt{34−25}=\sqrt9=3$ by the Pythagorean theorem. The perimeter is $2(5+3)=16$ (B). The diagonal and two sides make a right triangle, and the diagonal is the hypotenuse. Choice C, 15, is the area, and Choice D, 8, adds only two of the four sides.
 
 17.
 
@@ -1125,7 +1125,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Slope $=\frac{\Delta y}{\Delta x}=\frac{(n+64)−(n+128)}{−5−(−10)}=\frac{−64}{5}$ (A). The constant $n$ cancels.
+Explanation: Slope $=\frac{\Delta y}{\Delta x}=\frac{(n+64)−(n+128)}{−5−(−10)}=\frac{−64}{5}$ (A). The constant $n$ cancels. Choice B turns the fraction upside down: the change in $y$ must be on the top.
 
 18.
 
@@ -1151,7 +1151,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: $g(c+1)=ab^{c+1}$ and $g(c)=ab^c$, so $\frac{g(c+1)}{g(c)}=b$. The value increases by 82%, so $b=1+0.82=1.82$ (C).
+Explanation: $g(c+1)=ab^{c+1}$ and $g(c)=ab^c$, so $\frac{g(c+1)}{g(c)}=b$. The value increases by 82%, so $b=1+0.82=1.82$ (C). “82% more” means the old $100\%$ and $82\%$ more, which is $182\%$. Choice B would mean that the new value is only $82\%$ of the old one. Choice A would be right for a *decrease* of $82\%$.
 
 20.
 
@@ -1175,7 +1175,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The machine makes $5n$ two-inch parts, $n$ seven-inch parts, and 4 eleven-inch parts, totaling 100: $5n+n+4=100$, i.e. $6n+4=100$ (D).
+Explanation: The machine makes $5n$ two-inch parts, $n$ seven-inch parts, and 4 eleven-inch parts, totaling 100: $5n+n+4=100$, i.e. $6n+4=100$ (D). The number 100 counts parts, not inches. Choice A multiplies by the lengths, 2, 7, and 11, so it gives the total number of inches. Choice C forgets the $n$ 7-inch parts.
 
 22.
 
@@ -1184,7 +1184,7 @@ Answer: 62951
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Drones are 15% of the non-queen bees: $11{,}109/0.15=74{,}060$ non-queen bees. Workers are 85% of those: $0.85\times 74{,}060=62{,}951$.
+Explanation: Drones are 15% of the non-queen bees: $11{,}109/0.15=74{,}060$ non-queen bees. Workers are 85% of those: $0.85\times 74{,}060=62{,}951$. Be careful: 11,109 is $15\%$, not $85\%$, because $100\% - 85\% = 15\%$ are drones. The queen is not counted in either group.
 
 ## Math Module 2 | 35
 
@@ -1195,7 +1195,7 @@ Answer: 10
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: $(4−2)^2+(c−10)^2=4$ gives $4+(c−10)^2=4$, so $(c−10)^2=0$ and $c=10$.
+Explanation: $(4−2)^2+(c−10)^2=4$ gives $4+(c−10)^2=4$, so $(c−10)^2=0$ and $c=10$. Here is why there is only one value: the point is 2 units to the right of the center $(2, 10)$, and the radius is 2. So it is the point at the far right of the circle, at the same height as the center.
 
 2.
 
@@ -1210,7 +1210,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Multiply both sides by $119x$: $119vx=−w$, so $w=−119vx$ (A).
+Explanation: Multiply both sides by $119x$: $119vx=−w$, so $w=−119vx$ (A). Do not lose the minus sign: Choice D has the right numbers but the wrong sign. Choice B divides by $x$, but we need to multiply by it, because $w$ is divided by $119x$.
 
 3.
 
@@ -1221,7 +1221,7 @@ Answer: 48
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Distribute: $3x+b−48=3x$. For this to hold for every $x$, $b−48=0$, so $b=48$.
+Explanation: Distribute: $3x+b−48=3x$. For this to hold for every $x$, $b−48=0$, so $b=48$. Multiply every term in the parentheses by 3: $3 \cdot \frac{b}{3} = b$ and $3 \cdot 16 = 48$. Both sides already have $3x$, so the other terms must add up to 0.
 
 4.
 
@@ -1249,7 +1249,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is $−7/2$. Using $(−2,5)$: $y−5=−\frac72(x+2)$, so $y=−\frac72x−2$ (A).
+Explanation: The slope is $−7/2$. Using $(−2,5)$: $y−5=−\frac72(x+2)$, so $y=−\frac72x−2$ (A). “Decreases” tells us that the slope is negative, so Choices C and D are wrong. Check Choice A: $-\frac{7}{2}(-2) - 2 = 7 - 2 = 5$.
 
 6.
 
@@ -1262,7 +1262,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: $f(x)=(x−3)+2=x−1$. Then $f(a)=a−1=7$ gives $a=8$, so $a+3=11$ (C).
+Explanation: $f(x)=(x−3)+2=x−1$. Then $f(a)=a−1=7$ gives $a=8$, so $a+3=11$ (C). Be careful: $a = 8$ is not the final answer, because the question asks for $a + 3$. Choice A, 5, is $a - 3$, and Choice B adds 3 to 7.
 
 7.
 
@@ -1339,7 +1339,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: A point satisfies both inequalities only if $2x+k<9−x$, i.e. $3x<9−k$, so $x<\frac{9−k}{3}$ (D).
+Explanation: A point satisfies both inequalities only if $2x+k<9−x$, i.e. $3x<9−k$, so $x<\frac{9−k}{3}$ (D). The value of $y$ must be greater than $2x + k$ and less than $9 - x$ at the same time. This is possible only when $2x + k$ is smaller than $9 - x$. Choice C has the sign in the wrong direction.
 
 12.
 
@@ -1352,7 +1352,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Hard
-Explanation: After both discounts, each sweater costs $44\left(1−\frac{n}{100}\right)−3$ dollars. For $n=30$: $44(0.70)−3=27.80$, and $30\times 27.80=834$ ✓ (C).
+Explanation: After both discounts, each sweater costs $44\left(1−\frac{n}{100}\right)−3$ dollars. For $n=30$: $44(0.70)−3=27.80$, and $30\times 27.80=834$ ✓ (C). Here $n$ is both the number of sweaters and the percent of the discount. The easiest way is to test each choice. For example, $n = 20$ gives $44(0.80) - 3 = 32.20$ and $20 \times 32.20 = 644$, which is too small.
 
 13.
 
@@ -1435,7 +1435,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: By Vieta's formulas, the product of the solutions is $\frac{ab}{51}$. Setting this equal to $kab$ gives $k=\frac{1}{51}$ (D).
+Explanation: By Vieta's formulas, the product of the solutions is $\frac{ab}{51}$. Setting this equal to $kab$ gives $k=\frac{1}{51}$ (D). For any quadratic equation $Ax^2 + Bx + C = 0$, the product of the solutions is $\frac{C}{A}$. Here $A = 51$ and $C = ab$. Choice A uses 51, but we divide by 51.
 
 18.
 
@@ -1453,7 +1453,7 @@ Answer: 60000
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Let B's mass be $m$. Then A's mass is $4.92m$, and C's mass is $4.92m/0.00820=600m$. So C's mass is $60{,}000\%$ of B's: $p=60{,}000$.
+Explanation: Let B's mass be $m$. Then A's mass is $4.92m$, and C's mass is $4.92m/0.00820=600m$. So C's mass is $60{,}000\%$ of B's: $p=60{,}000$. Remember to change a percent to a decimal: $0.820\% = 0.00820$. At the end, change the number 600 back to a percent: $600 \times 100\% = 60{,}000\%$.
 
 20.
 

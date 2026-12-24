@@ -1046,7 +1046,7 @@ Answer: 88
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $88$. Replace $x$ with $20$: $f(20) = \frac{7}{10}(20) + 74$. First multiply: $\frac{7}{10}(20) = 14$. Then add: $14 + 74 = 88$.
+Explanation: The correct answer is $88$. Replace $x$ with $20$: $f(20) = \frac{7}{10}(20) + 74$. First multiply: $\frac{7}{10}(20) = 14$. Then add: $14 + 74 = 88$. To multiply by $\frac{7}{10}$, divide 20 by 10 to get 2, and then multiply by 7 to get 14.
 
 5.
 

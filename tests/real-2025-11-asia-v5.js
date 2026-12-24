@@ -1068,7 +1068,7 @@ Skill: Percent/Ratio & Proportion
 Difficulty: Easy
 Explanation: The correct answer is $134$. The ratio of width to length is $1$ to $2$, so the length is $2$ times the width.
 
-$2 \cdot 67 = 134$ centimeters.
+$2 \cdot 67 = 134$ centimeters. The width goes with the 1 and the length goes with the 2, so the length must be larger than 67.
 
 5.
 
@@ -1598,7 +1598,7 @@ Skill: Probability
 Difficulty: Easy
 Explanation: The correct answer is $0.18$. There are $9$ people who chose a vegetarian entree, out of $50$ people in all.
 
-$\frac{9}{50} = 0.18$
+$\frac{9}{50} = 0.18$. The total number of people goes on the bottom of the fraction because any of them can be selected.
 
 12.
 

@@ -1058,7 +1058,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice B is correct. The product is 0 when $4x = 0$, $x - 3 = 0$ or $x + 9 = 0$, so the solutions are 0, 3 and $-9$. Of the choices, only 0 is a solution.
+Explanation: Choice B is correct. The product is 0 when $4x = 0$, $x - 3 = 0$ or $x + 9 = 0$, so the solutions are 0, 3 and $-9$. Of the choices, only 0 is a solution. The factor $(x - 3)$ gives $+3$, and $(x + 9)$ gives $-9$, so Choices A and D have the wrong signs. Choice C is the number in front of $x$, but $4x = 0$ gives $x = 0$, not 4.
 
 4.
 
@@ -1074,7 +1074,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Choice D is correct. Add the equations: the $x$ terms cancel, so $2y = 4 + 40 = 44$.
+Explanation: Choice D is correct. Add the equations: the $x$ terms cancel, so $2y = 4 + 40 = 44$. You do not need to find $x$. Choice B subtracts 4 from 40, but we add the equations, so we need $4 + 40$.
 
 5.
 
@@ -1403,7 +1403,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice A is correct. Substitute $x = 0$: every term with $x$ becomes 0, so $f(0) = -150$.
+Explanation: Choice A is correct. Substitute $x = 0$: every term with $x$ becomes 0, so $f(0) = -150$. The value of any polynomial at $x = 0$ is its constant, the number without $x$. Choice B is the number in front of $x$, and Choice D is the number in front of $x^2$.
 
 2.
 
@@ -1417,7 +1417,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice A is correct. Food costs $1.87c$ and treats cost $2.37t$. The total cannot be more than \$20: $1.87c + 2.37t \le 20$. Choice C swaps the prices.
+Explanation: Choice A is correct. Food costs $1.87c$ and treats cost $2.37t$. The total cannot be more than \$20: $1.87c + 2.37t \le 20$. Choice C swaps the prices. “Has \$20” means that the shopper can spend \$20 or less, so we need $\le$. Choices B and D would mean spending \$20 or more.
 
 3.
 
@@ -1485,7 +1485,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice C is correct. Set the right sides equal: $5x + 7 = -4x - 11$, so $9x = -18$ and $x = -2$. Then $y = 5(-2) + 7 = -3$.
+Explanation: Choice C is correct. Set the right sides equal: $5x + 7 = -4x - 11$, so $9x = -18$ and $x = -2$. Then $y = 5(-2) + 7 = -3$. Choice D, $-2$, is the value of $x$, but the question asks for $y$. Check: $-4(-2) - 11 = 8 - 11 = -3$.
 
 7.
 
@@ -1585,7 +1585,7 @@ Answer: 32
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: The correct answer is 32. $a = 37c$ and $c = 0.20b$, so $b = 5c$. Then $a - b = 37c - 5c = 32c$, so $w = 32$.
+Explanation: The correct answer is 32. $a = 37c$ and $c = 0.20b$, so $b = 5c$. Then $a - b = 37c - 5c = 32c$, so $w = 32$. Remember that $3{,}700\% = 37$ and $20\% = 0.20$. We write both $a$ and $b$ with $c$, so that $c$ is the only letter left on the right side.
 
 13.
 

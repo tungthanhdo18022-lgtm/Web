@@ -1002,7 +1002,7 @@ Answer: 17
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 17. Replace $x$ with $144$: $f(144) = 5 + \sqrt{144}$. Since $12 \times 12 = 144$, $\sqrt{144} = 12$. So $f(144) = 5 + 12 = 17$.
+Explanation: The correct answer is 17. Replace $x$ with $144$: $f(144) = 5 + \sqrt{144}$. Since $12 \times 12 = 144$, $\sqrt{144} = 12$. So $f(144) = 5 + 12 = 17$. Do the square root first, and then add 5. Do not add 5 to 144 under the root.
 
 3.
 
@@ -1016,7 +1016,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice C is correct. Weight = 160 pounds per cubic foot times the volume. Multiply each part of $12.7 < V < 15.7$ by 160: $160(12.7) < x < 160(15.7)$.
+Explanation: Choice C is correct. Weight = 160 pounds per cubic foot times the volume. Multiply each part of $12.7 < V < 15.7$ by 160: $160(12.7) < x < 160(15.7)$. The unit “pounds per cubic foot” tells us to multiply by the number of cubic feet. Choices A and B subtract and add, and Choice D divides.
 
 4.
 
@@ -1040,7 +1040,7 @@ Answer: 32
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The correct answer is 32. $\frac{k}{p} = \frac{4}{3}$, so when $p = 24$, $k = \frac{4}{3}\cdot 24 = 32$.
+Explanation: The correct answer is 32. $\frac{k}{p} = \frac{4}{3}$, so when $p = 24$, $k = \frac{4}{3}\cdot 24 = 32$. Another way: 24 is 8 times 3, so $k$ is also 8 times as large: $8 \cdot 4 = 32$.
 
 6.
 
@@ -1052,7 +1052,7 @@ Answer: 26
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 26. Put $x = 0$ into the function: $h(0) = 0 + b = b$. The question says that $h(0) = 26$, so $b = 26$.
+Explanation: The correct answer is 26. Put $x = 0$ into the function: $h(0) = 0 + b = b$. The question says that $h(0) = 26$, so $b = 26$. In a linear function, the constant $b$ is always the value of the function when $x = 0$. This is also the $y$-intercept.
 
 7.
 
@@ -1062,7 +1062,7 @@ Answer: 4.05
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: The retail price is $2.70(5.00) = 13.50$ dollars. Taking $70\%$ off leaves $30\%$ of the retail price: $0.30(13.50) = 4.05$ dollars.
+Explanation: The correct answer is $4.05$. First find the retail price. It is $270\%$ of $5.00$ dollars: $2.70(5.00) = 13.50$ dollars. Then take off $70\%$. This leaves $30\%$ of the retail price: $0.30(13.50) = 4.05$ dollars. Be careful: $70\%$ of $13.50$ is $9.45$, but this is the discount, not the new price.
 
 8.
 
@@ -1101,7 +1101,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice D is correct. $146r$ objects is 146 times as many as $r$ objects, so their mass is 146 times $t$: $146t$.
+Explanation: Choice D is correct. $146r$ objects is 146 times as many as $r$ objects, so their mass is 146 times $t$: $146t$. For example, if 1 object has a mass of 2 kilograms, then 146 objects have a mass of $146 \cdot 2$ kilograms. More objects means more mass, so we multiply. Choice B adds, and Choice C divides.
 
 11.
 
@@ -1116,7 +1116,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice C is correct. The product is 0 when $v - 8 = 0$, $v - 2 = 0$ or $v + 9 = 0$, so $v = 8$ is a solution.
+Explanation: Choice C is correct. The product is 0 when $v - 8 = 0$, $v - 2 = 0$ or $v + 9 = 0$, so $v = 8$ is a solution. The factor $(v - 8)$ gives $+8$, and $(v + 9)$ gives $-9$, so the signs change. The number $-5$ in front (Choice A) is never 0, so it does not give a solution. Choices B and D have the wrong signs.
 
 12.
 
@@ -1237,7 +1237,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Choice B is correct. $0.33x = x - 0.67x$, so $x$ has been decreased by $0.67 = 67\%$. Choice D is the percent that remains, not the decrease.
+Explanation: Choice B is correct. $0.33x = x - 0.67x$, so $x$ has been decreased by $0.67 = 67\%$. Choice D is the percent that remains, not the decrease. The original quantity is $100\%$. We have only $33\%$ left, so $100\% - 33\% = 67\%$ is gone. Choice C puts the decimal point in the wrong place.
 
 21.
 
@@ -1278,7 +1278,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice B is correct. Twice the value of $x$ is $2x$, and 8 more than that is $2x + 8$, so $y = 2x + 8$.
+Explanation: Choice B is correct. Twice the value of $x$ is $2x$, and 8 more than that is $2x + 8$, so $y = 2x + 8$. “Twice” goes with $x$, and “8 more than” means $+8$. Choice D switches the two numbers. Choices A and C add 8 and 2 to get 10.
 
 2.
 
@@ -1306,7 +1306,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. Line $j$ has the same slope as line $k$, 3, and $y$-intercept 1: $y = 3x + 1$.
+Explanation: Choice B is correct. Line $j$ has the same slope as line $k$, 3, and $y$-intercept 1: $y = 3x + 1$. Parallel lines never meet because they have the same slope. The point $(0, 1)$ gives the $y$-intercept directly. Choice D has the wrong sign for the slope, and Choices A and C use other slopes.
 
 4.
 
@@ -1320,7 +1320,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice A is correct. Subtract $5x$ from both sides: $3 = 0$, which is never true, so the equation has no solutions.
+Explanation: Choice A is correct. Subtract $5x$ from both sides: $3 = 0$, which is never true, so the equation has no solutions. Adding 3 to a number always changes it, so $5x + 3$ can never be equal to $5x$. There would be infinitely many solutions (Choice D) only if both sides were the same.
 
 5.
 
@@ -1334,7 +1334,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice D is correct. A 4% yearly increase multiplies by $1 + 0.04 = 1.04$ each year, starting from 5,000, so $p = 5{,}000(1.04)^x$.
+Explanation: Choice D is correct. A 4% yearly increase multiplies by $1 + 0.04 = 1.04$ each year, starting from 5,000, so $p = 5{,}000(1.04)^x$. The starting number goes in front, and the growth factor has the exponent. Choice C uses 0.96, which would be a 4% *decrease*. Choices A and B put the exponent on 5,000.
 
 6.
 
@@ -1377,7 +1377,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The volume is $\frac{1}{2}\cdot\frac{4}{3}\pi(83)^3=\frac{2}{3}\pi(83)^3\approx1{,}197{,}500$.
+Explanation: Choice D is correct. The volume of a sphere is $\frac{4}{3}\pi r^3$. A hemisphere is half of this: $\frac{1}{2} \cdot \frac{4}{3}\pi r^3 = \frac{2}{3}\pi r^3$. With $r = 83$, this is $\frac{2}{3}\pi(83)^3 \approx 1{,}197{,}500$ cubic inches. The other choices are too small. For example, Choice A is close to $\frac{2}{3}\pi(83)^2$, which squares the radius but should cube it.
 
 9.
 
@@ -1401,7 +1401,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Choice A is correct. $h(-6) = 0$ means $(-6 + p)(-10)(-18) = 0$, so $p = 6$. Then $h(0) = (0 + 6)(0 - 4)(0 - 6) = 6 \cdot (-4) \cdot (-6) = 144$.
+Explanation: Choice A is correct. $h(-6) = 0$ means $(-6 + p)(-10)(-18) = 0$, so $p = 6$. Then $h(0) = (0 + 6)(0 - 4)(0 - 6) = 6 \cdot (-4) \cdot (-6) = 144$. First we use the point to find $p$: only the factor $(x + p)$ can be 0 when $x = -6$. Remember that a negative number times a negative number is positive, so the answer is $+144$.
 
 11.
 
@@ -1441,7 +1441,7 @@ Answer: 63
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: The correct answer is 63. From $0.35h = 0.49j$, $h = \frac{0.49}{0.35}j = 1.4j$. Since $j = 0.45k$, $h = 1.4(0.45k) = 0.63k$, which is $63\%$ of $k$.
+Explanation: The correct answer is 63. From $0.35h = 0.49j$, $h = \frac{0.49}{0.35}j = 1.4j$. Since $j = 0.45k$, $h = 1.4(0.45k) = 0.63k$, which is $63\%$ of $k$. To make this easier, choose $k = 100$. Then $j = 45$, and $35\%$ of $h$ is $0.49(45) = 22.05$, so $h = \frac{22.05}{0.35} = 63$.
 
 14.
 

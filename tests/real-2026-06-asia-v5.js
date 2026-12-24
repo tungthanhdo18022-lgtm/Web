@@ -355,7 +355,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Choice A is correct. Factor out $p^{17}$: $p^{17}(49p^2 - 121)$. The difference of squares gives $p^{17}(7p - 11)(7p + 11)$, so $7p + 11$ is a factor.
+Explanation: Choice A is correct. Factor out $p^{17}$: $p^{17}(49p^2 - 121)$. The difference of squares gives $p^{17}(7p - 11)(7p + 11)$, so $7p + 11$ is a factor. The difference of squares works because $49p^2 = (7p)^2$ and $121 = 11^2$. Choice B has a plus sign, but we have $49p^2 - 121$. Choice C switches the two numbers. Choice D subtracts terms that are not alike.
 
 22.
 

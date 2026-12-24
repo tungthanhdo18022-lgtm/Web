@@ -1007,7 +1007,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Choice A is correct. $\angle C = 180^\circ - 159.5^\circ = 20.5^\circ$.
+Explanation: Choice A is correct. $\angle C = 180^\circ - 159.5^\circ = 20.5^\circ$. The three angles of any triangle add up to $180^\circ$. The other choices are too large. For example, $159.5^\circ + 90^\circ$ is already more than $180^\circ$.
 
 3.
 
@@ -1041,7 +1041,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. $y$ increases by 1 each time $x$ increases by 1, so the slope is 1, and $y = 8$ when $x = 0$: $y = x + 8$.
+Explanation: Choice D is correct. $y$ increases by 1 each time $x$ increases by 1, so the slope is 1, and $y = 8$ when $x = 0$: $y = x + 8$. Check with $x = 2$: $2 + 8 = 10$. Choice A gives $y = 0$ when $x = 0$, but the table shows 8. Choice B gives 2, and Choice C gives 0.
 
 5.
 
@@ -1051,7 +1051,7 @@ Answer: 3800
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 3800. $f(10) = 380 \cdot 10 = 3{,}800$.
+Explanation: The correct answer is 3800. $f(10) = 380 \cdot 10 = 3{,}800$. When you multiply by 10, you can simply add a zero to the end of the number: 380 becomes 3,800.
 
 6.
 
@@ -1191,7 +1191,7 @@ Answer: 28
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: The correct answer is 28. The circumference of a circle is $\pi$ times the diameter. Since $\pi d = 28\pi$, the diameter is $d = 28$ centimeters.
+Explanation: The correct answer is 28. The circumference of a circle is $\pi$ times the diameter. Since $\pi d = 28\pi$, the diameter is $d = 28$ centimeters. Be careful: the radius would be 14, but the question asks for the diameter.
 
 16.
 
@@ -1205,7 +1205,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice C is correct. Distribute: $5(7x - 5) = 35x - 25$, which is identical to the left side. The equation is true for every $x$.
+Explanation: Choice C is correct. Distribute: $5(7x - 5) = 35x - 25$, which is identical to the left side. The equation is true for every $x$. Infinitely many solutions means that the two sides are always equal. There would be zero solutions only if the constants were different.
 
 17.
 
@@ -1316,7 +1316,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. The one-time fee is the charge when $x = 0$ months: $y = 50 \cdot 0 + 120 = 120$ dollars. (50 is the monthly fee.)
+Explanation: Choice B is correct. The one-time fee is the charge when $x = 0$ months: $y = 50 \cdot 0 + 120 = 120$ dollars. (50 is the monthly fee.) “One-time” means that the fee does not change with the number of months, so it is the number without $x$. Choice A, 170, is the total for the first month.
 
 2.
 
@@ -1375,7 +1375,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D is correct. Multiply both sides of $R = \frac{0.36l}{A}$ by $A$: $AR = 0.36l$. Divide by 0.36: $l = \frac{AR}{0.36}$.
+Explanation: Choice D is correct. Multiply both sides of $R = \frac{0.36l}{A}$ by $A$: $AR = 0.36l$. Divide by 0.36: $l = \frac{AR}{0.36}$. Do the opposite of each step: $l$ is multiplied by 0.36 and divided by $A$, so we multiply by $A$ and divide by 0.36. Choices A and B subtract and add $A$, but $A$ divides, so we must multiply.
 
 6.
 
@@ -1417,7 +1417,7 @@ Answer: 36/13
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 36/13. Use the slope between $(-6, 0)$ and $(0, p)$: $\frac{p - 0}{0 - (-6)} = \frac{p}{6} = \frac{6}{13}$, so $p = \frac{36}{13}$.
+Explanation: The correct answer is 36/13. Use the slope between $(-6, 0)$ and $(0, p)$: $\frac{p - 0}{0 - (-6)} = \frac{p}{6} = \frac{6}{13}$, so $p = \frac{36}{13}$. To get $p$ alone, multiply both sides by 6: $p = 6 \cdot \frac{6}{13} = \frac{36}{13}$. Remember that 0 minus $-6$ is $+6$.
 
 9.
 
@@ -1461,7 +1461,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice D is correct. $\frac{x}{y} = \frac{4}{7}$, so $y = \frac{7x}{4} = \frac{7 \cdot 11t}{4} = \frac{77}{4}t$.
+Explanation: Choice D is correct. $\frac{x}{y} = \frac{4}{7}$, so $y = \frac{7x}{4} = \frac{7 \cdot 11t}{4} = \frac{77}{4}t$. Since 7 is greater than 4, $y$ must be greater than $x = 11t$. Only Choice D is greater than $11t$, because $\frac{77}{4} = 19.25$. Choice C, $\frac{44}{7}t$, uses the ratio upside down.
 
 12.
 
@@ -1563,7 +1563,7 @@ Answer: 10/3
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The correct answer is 10/3. Percent increase $= \frac{93 - 90}{90} \cdot 100 = \frac{3}{90} \cdot 100 = \frac{10}{3}$.
+Explanation: The correct answer is 10/3. Percent increase $= \frac{93 - 90}{90} \cdot 100 = \frac{3}{90} \cdot 100 = \frac{10}{3}$. For percent change, we always divide by the *old* price, \$90, not by the new one, \$93. The answer is about 3.33, and you can enter the fraction 10/3.
 
 18.
 

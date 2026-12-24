@@ -1586,7 +1586,7 @@ Answer: 301
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The correct answer is $301$. $86\%$ is $0.86$ as a decimal. Multiply: $0.86(350) = 301$. So $301$ watts of AC power result from the conversion.
+Explanation: The correct answer is $301$. $86\%$ is $0.86$ as a decimal. Multiply: $0.86(350) = 301$. So $301$ watts of AC power result from the conversion. The answer must be a little smaller than 350, because only a part of the power is converted. The other $14\%$ is lost.
 
 13.
 
@@ -1630,7 +1630,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice A is correct. The length is $x$, so the width is $x - 23$. Area: $x(x - 23) = 2{,}661$, so $x^2 - 23x = 2{,}661$, or $0 = x^2 - 23x - 2{,}661$.
+Explanation: Choice A is correct. The length is $x$, so the width is $x - 23$. Area: $x(x - 23) = 2{,}661$, so $x^2 - 23x = 2{,}661$, or $0 = x^2 - 23x - 2{,}661$. Here $x$ is the *length*, so the width is shorter: $x - 23$. Choice C would be right if $x$ were the width. Choice B has the wrong sign for 2,661.
 
 16.
 

@@ -1022,7 +1022,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice B is correct. In the figure, the horizontal line $y = 3$ crosses the other line at $(4, 3)$, so that is the solution.
+Explanation: Choice B is correct. In the figure, the horizontal line $y = 3$ crosses the other line at $(4, 3)$, so that is the solution. The solution of a system is the point that is on both lines. The other three points are on the horizontal line $y = 3$, but they are not on the second line.
 
 2.
 
@@ -1036,7 +1036,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Choice A is correct. Shortest side $= \frac{\text{area}}{\text{longest side}} = \frac{70}{14} = 5$ inches.
+Explanation: Choice A is correct. Shortest side $= \frac{\text{area}}{\text{longest side}} = \frac{70}{14} = 5$ inches. Check: $14 \cdot 5 = 70$. Choice B is the longest side. Choice D subtracts 14 from 70, but we should divide.
 
 3.
 
@@ -1074,7 +1074,7 @@ Answer: 13
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 13. In the row for 27°F, the column for 20 mph gives 13°F.
+Explanation: The correct answer is 13. In the row for 27°F, the column for 20 mph gives 13°F. Be careful with the columns: 6°F is for a wind speed of 60 mph. The row for 30°F gives 17°F, but this is a different air temperature.
 
 5.
 
@@ -1122,7 +1122,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Choice B is correct. $\frac{\sin X}{\cos Y} = 1$ means $\sin X = \cos 32°$. For acute angles, $\sin X = \cos Y$ when $X + Y = 90°$, so $X = 90 - 32 = 58$.
+Explanation: Choice B is correct. $\frac{\sin X}{\cos Y} = 1$ means $\sin X = \cos 32°$. For acute angles, $\sin X = \cos Y$ when $X + Y = 90°$, so $X = 90 - 32 = 58$. Two angles that add up to $90^\circ$ are called complementary. The sine of one of them is always equal to the cosine of the other. Choice D makes the two angles equal, but this is true only when both are $45^\circ$.
 
 8.
 
@@ -1313,7 +1313,7 @@ Answer: 28500
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 28500. One leuga is 7,500 pedes, so multiply the number of leugas by 7,500: $3.8 \times 7{,}500 = 28{,}500$ pedes.
+Explanation: The correct answer is 28500. One leuga is 7,500 pedes, so multiply the number of leugas by 7,500: $3.8 \times 7{,}500 = 28{,}500$ pedes. A leuga is much longer than a pes, so there are many more pedes. This is why we multiply and do not divide.
 
 20.
 
@@ -1666,7 +1666,7 @@ Answer: 17
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 17. Quadratic formula: $x = \frac{7 \pm \sqrt{(-7)^2 - 4(1)(8)}}{2} = \frac{7 \pm \sqrt{17}}{2}$, so $k = 17$.
+Explanation: The correct answer is 17. Quadratic formula: $x = \frac{7 \pm \sqrt{(-7)^2 - 4(1)(8)}}{2} = \frac{7 \pm \sqrt{17}}{2}$, so $k = 17$. Under the root, we have $b^2 - 4ac$. Here $a = 1$, $b = -7$, and $c = 8$, so $49 - 32 = 17$. Remember that $(-7)^2$ is positive.
 
 21.
 
@@ -1692,6 +1692,6 @@ Answer: 4.41
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 4.41. After 10 years the population is $4 + 0.041 \cdot 10 = 4 + 0.41 = 4.41$ million.
+Explanation: The correct answer is 4.41. After 10 years the population is $4 + 0.041 \cdot 10 = 4 + 0.41 = 4.41$ million. The population grows by the same amount every year, so we multiply this amount by the number of years and add it to the starting number. The answer is already in millions, so we do not need more zeros.
 `
 });

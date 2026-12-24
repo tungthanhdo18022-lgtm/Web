@@ -170,7 +170,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: In the graph, walnuts (the darkest bars) reach their lowest price in the 2018/19 season, below the 2016/17, 2017/18, and 2019/20 values.
+Explanation: Choice A is correct. First find the bars for walnuts in the graph (the darkest ones). Then compare their heights in the four seasons. “Lowest price” means the shortest bar, and this is in the 2018/19 season. The walnut bars in the 2019/20 (Choice B), 2016/17 (Choice C), and 2017/18 (Choice D) seasons are all taller.
 
 11.
 
@@ -262,7 +262,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The subject is 'Anahi Espindola,' singular, so the verb must be singular: 'works as a biologist.'
+Explanation: Choice A is correct. The subject is one person, Anahi Espindola, so we need the singular verb “works.” Be careful: the word “bees” is next to the blank, but it is only part of the extra information between the commas. Choices B (“are working”), C (“work”), and D (“have worked”) are plural.
 
 17.
 
@@ -277,7 +277,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The subject is the singular poem, so the verb must be singular: 'the poem ... contains the lines...'
+Explanation: Choice D is correct. The subject is “The poem,” and the sentence needs a main verb: the poem *contains* the lines. The words “written by bell hooks” only give extra information. Choice A adds “which,” so the sentence would have no main verb. Choices B (“containing”) and C (“to contain”) are not full verbs, so they have the same problem.
 
 18.
 
@@ -322,7 +322,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The subject is the singular word 'Creepier,' so the verb must be singular: 'couples with sleepier to form a closed rhyming pair.'
+Explanation: Choice C is correct. The subject is one word, “Creepier,” so we need the singular verb “couples.” Be careful: the plural words “dactyls,” “devious,” and “previous” are inside the extra information between the commas, so they are not the subject. Choices A (“are coupled”), B (“couple”), and D (“have coupled”) are plural.
 
 21.
 
@@ -367,7 +367,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The 2006 World Cup had 32 teams, while the 1938 World Cup had only 15, a contrast in size. 'In contrast' signals the comparison between the two events.
+Explanation: Choice B is correct. In 2006, there were 32 teams, but in 1938, there were only 15. This is a big difference, so we need “In contrast.” Choice A, “In other words,” says the same idea again. Choice C, “Therefore,” introduces a result. Choice D, “For instance,” introduces an example, but 15 teams is not an example of 32 teams.
 
 24.
 
@@ -758,7 +758,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The sentence's main verb is 'share,' so the blank needs a participial phrase: 'each NATO member pledging to defend the others if necessary.'
+Explanation: Choice B is correct. The sentence already has a complete main part: “Montenegro, Hungary, and the other member nations … share a commitment ….” After the comma, we need only a descriptive phrase, not a second complete sentence. “Each NATO member *pledging* to defend the others” is such a phrase. Choices A (“is pledging”), C (“has pledged”), and D (“pledges”) are full verbs, so they would make a comma splice.
 
 21.
 
@@ -898,7 +898,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Add 7 to both sides: $\frac{p}{2}=20$, so $p=40$.
+Explanation: Add 7 to both sides: $\frac{p}{2}=20$, so $p=40$. Check: $\frac{40}{2} - 7 = 20 - 7 = 13$. Choice A, 20, is the value of $\frac{p}{2}$, not of $p$. We still need to multiply by 2.
 
 2.
 
@@ -907,7 +907,7 @@ Answer: 509
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Substitute $x=100$: $f(100)=5(100)+9=509$.
+Explanation: Substitute $x=100$: $f(100)=5(100)+9=509$. Multiply first, and then add: 5 times 100 is 500, and 500 plus 9 is 509.
 
 3.
 
@@ -920,7 +920,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The angles of a triangle sum to $180^\circ$, so angle $A=180^\circ-34^\circ-26^\circ=120^\circ$.
+Explanation: The angles of a triangle sum to $180^\circ$, so angle $A=180^\circ-34^\circ-26^\circ=120^\circ$. Choice C, $60^{\circ}$, is the sum of the two given angles. We still need to subtract it from $180^{\circ}$. Choice A is the difference between them.
 
 4.
 
@@ -937,7 +937,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Setting $y=54$ in $y=6x^2$ gives $6x^2=54$, so $x^2=9$ and $x=3$ or $x=-3$. A possible value is 3.
+Explanation: Setting $y=54$ in $y=6x^2$ gives $6x^2=54$, so $x^2=9$ and $x=3$ or $x=-3$. A possible value is 3. Choice C, 9, is the value of $x^2$, not of $x$. Choice D is the value of $y$. Check: $6(3)^2 = 6 \cdot 9 = 54$.
 
 5.
 
@@ -950,7 +950,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Perpendicular lines have slopes that are negative reciprocals. Line $k$ has slope 5, so line $j$ has slope $-\frac{1}{5}$.
+Explanation: Perpendicular lines have slopes that are negative reciprocals. Line $k$ has slope 5, so line $j$ has slope $-\frac{1}{5}$. “Negative reciprocal” means that we turn the number upside down and change the sign: $5 = \frac{5}{1}$ becomes $-\frac{1}{5}$. The $y$-intercept, 16, does not matter here.
 
 6.
 
@@ -963,7 +963,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The area of a triangle is $\frac{1}{2}\times\text{base}\times\text{height}=\frac{1}{2}(4)(17)=34$ square inches.
+Explanation: The area of a triangle is $\frac{1}{2}\times\text{base}\times\text{height}=\frac{1}{2}(4)(17)=34$ square inches. Choice D, 68, forgets the $\frac{1}{2}$ in the formula. Choice A adds 4 and 17 but should multiply them.
 
 7.
 
@@ -978,7 +978,7 @@ Answer: 17
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The table already gives the $y$-intercept directly: when $x=0$, $y=17$, so the $y$-intercept is $(0,17)$ and its $y$-coordinate is 17.
+Explanation: The table already gives the $y$-intercept directly: when $x=0$, $y=17$, so the $y$-intercept is $(0,17)$ and its $y$-coordinate is 17. The numbers 25 and 33 are the $y$-values at other points. The slope of the line is 8, but the question does not ask for it.
 
 8.
 
@@ -1026,7 +1026,7 @@ Answer: 13
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The solutions are $x=0$ and $x=13$ (from $2x-26=0$), so their sum is $0+13=13$.
+Explanation: The solutions are $x=0$ and $x=13$ (from $2x-26=0$), so their sum is $0+13=13$. A product is 0 when one of its factors is 0. Do not forget the first factor: $7x = 0$ gives $x = 0$.
 
 11.
 
@@ -1039,7 +1039,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The $y$-intercept is $f(0)=90$, the value when $x=0$, i.e., before any candles are made. So Eli had approximately 90 ounces of wax when he began.
+Explanation: The $y$-intercept is $f(0)=90$, the value when $x=0$, i.e., before any candles are made. So Eli had approximately 90 ounces of wax when he began. The number $-9$ is the slope: Eli uses 9 ounces of wax for each candle. So Choice B is a true statement, but it describes the slope, not the $y$-intercept.
 
 12.
 
@@ -1052,7 +1052,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: From 1652 to 1752 is 100 years, or 4 doubling periods of 25 years. Working backward from 16,000, halving 4 times gives $16{,}000\div 16=1{,}000$.
+Explanation: From 1652 to 1752 is 100 years, or 4 doubling periods of 25 years. Working backward from 16,000, halving 4 times gives $16{,}000\div 16=1{,}000$. Check going forward: 1,000, then 2,000, 4,000, 8,000, and 16,000 after four doublings. Choice C goes back only one step. Choice D goes forward and doubles 16,000.
 
 13.
 
@@ -1065,7 +1065,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The ratio of children to adults is 1 to 20, so the number of adults is 20 times the number of children: $20x$.
+Explanation: The ratio of children to adults is 1 to 20, so the number of adults is 20 times the number of children: $20x$. Check with a number: 1 child goes with 20 adults, so 2 children go with 40 adults. Choice C adds 20, which gives only 22 adults for 2 children. Choice D gives fewer adults than children.
 
 14.
 
@@ -1084,7 +1084,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Group G sorted is 8, 15, 21, 21, 24, with median 21. Group H sorted is 15, 21, 21, 24, with median $\frac{21+21}{2}=21$. The medians are equal.
+Explanation: Group G sorted is 8, 15, 21, 21, 24, with median 21. Group H sorted is 15, 21, 21, 24, with median $\frac{21+21}{2}=21$. The medians are equal. When there is an even number of values, the median is the mean of the two in the middle. The extra value in group G, 8, is very low and changes the mean, but it does not change the median.
 
 15.
 
@@ -1097,7 +1097,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: The perimeter is $2\left((x+33)+x\right)=4x+66$. Since the perimeter is at least 540, the inequality is $4x+66\geq 540$.
+Explanation: The perimeter is $2\left((x+33)+x\right)=4x+66$. Since the perimeter is at least 540, the inequality is $4x+66\geq 540$. “At least” means “equal to or greater than,” so Choices B and D are wrong. Choice C adds only one length and one width, but a rectangle has two of each.
 
 16.
 
@@ -1110,7 +1110,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is $\frac{44.15-43.31}{15-11}=\frac{0.84}{4}=0.21$. Using $f(11)=43.31$: $43.31=0.21(11)+b$, so $b=41$ and $f(x)=0.21x+41$.
+Explanation: The slope is $\frac{44.15-43.31}{15-11}=\frac{0.84}{4}=0.21$. Using $f(11)=43.31$: $43.31=0.21(11)+b$, so $b=41$ and $f(x)=0.21x+41$. Choice A has a negative slope, but the temperature goes up. Choice C uses 43.31 as the start, but that is the temperature after 11 minutes. Choice D uses 0.84, which is the change in 4 minutes, not in 1 minute.
 
 17.
 
@@ -1130,7 +1130,7 @@ Explanation: In the right triangle, $AB=30$ is the hypotenuse, $BC=18$ is opposi
 $11v=mp$
 
 The given equation relates the quantities $m$, $p$, and $v$. Which equation correctly expresses $v$ in terms of $m$ and $p$?
-A. $v=mp11$
+A. $v=mp^{11}$
 B. $v=mp-11$
 C. $v=11mp$
 D. $v=\dfrac{mp}{11}$
@@ -1138,7 +1138,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Divide both sides of $11v=mp$ by 11 to isolate $v$: $v=\frac{mp}{11}$. (Choice A as printed, $v=mp11$, is missing the division.)
+Explanation: Choice D is correct. Here $v$ is multiplied by 11, so we do the opposite and divide both sides by 11: $v = \frac{mp}{11}$. Choice C multiplies by 11, and Choice B subtracts 11. Choice A uses 11 as an exponent, but an exponent has nothing to do with this equation.
 
 19.
 
@@ -1179,7 +1179,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Factor: $4x^2+19x-63=(4x-9)(x+7)$. So $4x-9$ (II) is a factor, while $x-7$ (I) is not.
+Explanation: Factor: $4x^2+19x-63=(4x-9)(x+7)$. So $4x-9$ (II) is a factor, while $x-7$ (I) is not. A quick way to check: put $x = 7$ into the expression. If $x - 7$ were a factor, the result would be 0, but $4(49) + 19(7) - 63 = 266$. For $4x - 9$, use $x = \frac{9}{4}$, and the result is 0.
 
 22.
 
@@ -1223,7 +1223,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Expand: $(3x^7+5)(x^7+10)=3x^{14}+30x^7+5x^7+50=3x^{14}+35x^7+50$.
+Explanation: Expand: $(3x^7+5)(x^7+10)=3x^{14}+30x^7+5x^7+50=3x^{14}+35x^7+50$. When we multiply powers with the same base, we add the exponents: $x^7 \cdot x^7 = x^{14}$. Choice C multiplies the exponents. Choice D adds 3 and 1 to get 4, but it should be $3 \cdot 1 = 3$.
 
 3.
 
@@ -1238,7 +1238,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: The line of best fit runs from about $(0,10)$ to $(9,0)$, so its slope is about $\frac{0-10}{9-0}\approx -1.1$, closest to $-1.2$.
+Explanation: The line of best fit runs from about $(0,10)$ to $(9,0)$, so its slope is about $\frac{0-10}{9-0}\approx -1.1$, closest to $-1.2$. The line goes down from left to right, so the slope must be negative, and Choices C and D are wrong. With a slope of $-3.5$ (Choice A), the line would go down much faster.
 
 4.
 
@@ -1251,7 +1251,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: In 2020 there are $1.53a$ advanced and $1.19b$ intermediate skaters, for a total of $44(1.32)$ skaters (a 32% increase on 44). So $1.53a+1.19b=44(1.32)$.
+Explanation: In 2020 there are $1.53a$ advanced and $1.19b$ intermediate skaters, for a total of $44(1.32)$ skaters (a 32% increase on 44). So $1.53a+1.19b=44(1.32)$. “Increased by 53%” means that we multiply by $1 + 0.53 = 1.53$. Match each percent with the right group: $53\%$ goes with $a$, $19\%$ goes with $b$, and $32\%$ goes with the total. The other choices mix them up.
 
 5.
 
@@ -1268,7 +1268,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Substitute $y=39-2x$ into the first equation: $39-2x=x^2-2x+3$, so $x^2=36$ and $x=6$ (taking $x>0$).
+Explanation: Substitute $y=39-2x$ into the first equation: $39-2x=x^2-2x+3$, so $x^2=36$ and $x=6$ (taking $x>0$). The $-2x$ is on both sides, so it cancels. Choice D, 36, is the value of $x^2$, not of $x$. Check: $36 - 12 + 3 = 27$ and $39 - 12 = 27$.
 
 6.
 
@@ -1277,7 +1277,7 @@ Answer: 6
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The function is $f(m)=42-6m$, so each movie reduces the balance by 6 dollars. The amount withdrawn per rental is 6 dollars.
+Explanation: The function is $f(m)=42-6m$, so each movie reduces the balance by 6 dollars. The amount withdrawn per rental is 6 dollars. The number 42 is the money in the account at the start. The minus sign shows that the money goes down.
 
 7.
 
@@ -1327,7 +1327,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Adding the two equations eliminates $y$: $x-\frac{1}{2}x=5+1$, so $\frac{1}{2}x=6$.
+Explanation: Adding the two equations eliminates $y$: $x-\frac{1}{2}x=5+1$, so $\frac{1}{2}x=6$. Here $11y$ and $-11y$ add up to 0. The question asks for $\frac{1}{2}x$, so you can stop here. Choice D, 11, is only the number in front of $y$.
 
 9.
 
@@ -1344,7 +1344,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Sorted, the speeds are 182, 182, 184, 207, 210. The median (middle value) is 184 km/h.
+Explanation: Sorted, the speeds are 182, 182, 184, 207, 210. The median (middle value) is 184 km/h. Always put the numbers in order first. Choice D is the mode (the value that appears two times), and Choice B is the mean ($965 \div 5$).
 
 10.
 
@@ -1383,7 +1383,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Since $f(x)=-2x-12+k$, the points give $t=k-8$ and $-t=k-22$. Adding: $0=2k-30$, so $k=15$.
+Explanation: Since $f(x)=-2x-12+k$, the points give $t=k-8$ and $-t=k-22$. Adding: $0=2k-30$, so $k=15$. Check: with $k = 15$, $f(-2) = -2(4) + 15 = 7$ and $f(5) = -2(11) + 15 = -7$. These are $t$ and $-t$. Choice A, 7, is the value of $t$, not of $k$.
 
 13.
 
@@ -1415,7 +1415,7 @@ Answer: 0.651
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Hard
-Explanation: Among grades 10 and 11 there are $352+325=677$ students, of whom $285+156=441$ stayed on campus. The probability is $\frac{441}{677}\approx 0.651$.
+Explanation: Among grades 10 and 11 there are $352+325=677$ students, of whom $285+156=441$ stayed on campus. The probability is $\frac{441}{677}\approx 0.651$. “Given that” tells us to use only the students in grades 10 and 11, so the bottom of the fraction is 677, not 1,353.
 
 15.
 
@@ -1426,7 +1426,7 @@ Answer: 17
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Substitute $z=-91$: $\frac{-85}{5r^2}-\frac{5}{-85}=0$, so $\frac{85}{5r^2}=\frac{5}{85}$, giving $r^2=289$ and $r=17$ (taking $r>0$).
+Explanation: Substitute $z=-91$: $\frac{-85}{5r^2}-\frac{5}{-85}=0$, so $\frac{85}{5r^2}=\frac{5}{85}$, giving $r^2=289$ and $r=17$ (taking $r>0$). Another way: cross multiply to get $(z + 6)^2 = 25r^2$. Then $(-85)^2 = (5r)^2$, so $5r = 85$ and $r = 17$.
 
 16.
 
@@ -1454,7 +1454,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Complete the square: $(x+6)^2-36+(y-5)^2-25=104$, so $(x+6)^2+(y-5)^2=165$. The radius is $\sqrt{165}$.
+Explanation: Complete the square: $(x+6)^2-36+(y-5)^2-25=104$, so $(x+6)^2+(y-5)^2=165$. The radius is $\sqrt{165}$. Remember to add 36 and 25 to the right side too: $104 + 36 + 25 = 165$. Choice A forgets to add them.
 
 18.
 

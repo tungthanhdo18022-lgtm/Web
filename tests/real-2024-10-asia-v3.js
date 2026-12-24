@@ -1403,11 +1403,7 @@ Answer: 3
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The correct answer is $3$. The area of a rectangle is the length times the width. So
-
-$14 \cdot w = 42$
-
-Divide by $14$: $w = 3$ inches.
+Explanation: The correct answer is $3$. The area of a rectangle is the length times the width, so $14 \cdot w = 42$. Divide both sides by $14$: $w = 3$ inches. Check: $14 \cdot 3 = 42$ square inches.
 
 2.
 
@@ -1619,7 +1615,7 @@ Answer: 12
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 12. From $2x + 5 = 9$, $2x = 4$ and $x = 2$. Then $8x - 4 = 16 - 4 = 12$.
+Explanation: The correct answer is 12. From $2x + 5 = 9$, $2x = 4$ and $x = 2$. Then $8x - 4 = 16 - 4 = 12$. Be careful: 2 is the value of $x$, but the question asks for $8x - 4$. So put 2 back into this expression.
 
 14.
 

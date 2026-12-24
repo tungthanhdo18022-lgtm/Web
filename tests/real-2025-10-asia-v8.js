@@ -1065,7 +1065,7 @@ Answer: 3
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The correct answer is $3$. At the $y$-intercept, $x = 0$. So $y = 3(1.43)^{0}$. Any positive number to the power $0$ is $1$, so $y = 3(1) = 3$.
+Explanation: The correct answer is $3$. At the $y$-intercept, $x = 0$. So $y = 3(1.43)^{0}$. Any positive number to the power $0$ is $1$, so $y = 3(1) = 3$. For every function of the form $y = a(b)^x$, the $y$-intercept is $(0, a)$. The number 1.43 is the growth factor, not the $y$-intercept.
 
 6.
 
@@ -1516,7 +1516,7 @@ Skill: Polynomials
 Difficulty: Medium
 Explanation: Choice B is correct. $f(x) = (2x - 5)^2 = 4x^2 - 20x + 25$ and $g(x) = 4x + 14$.
 
-Add: $4x^2 - 20x + 4x + 25 + 14 = 4x^2 - 16x + 39$.
+Add: $4x^2 - 20x + 4x + 25 + 14 = 4x^2 - 16x + 39$. Remember the middle term: $(2x - 5)^2$ is not just $4x^2 + 25$. We also need $2 \cdot 2x \cdot (-5) = -20x$. Choice A subtracts 14 from 25 but should add it.
 
 15.
 

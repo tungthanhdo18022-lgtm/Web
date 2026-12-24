@@ -393,7 +393,7 @@ Answer: 48
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $48$. $m(6) = 3(6) + 6 = 24$, and $p(6) = 6 - 6 = 0$. So $2m(6) - p(6) = 2(24) - 0 = 48$.
+Explanation: The correct answer is $48$. $m(6) = 3(6) + 6 = 24$, and $p(6) = 6 - 6 = 0$. So $2m(6) - p(6) = 2(24) - 0 = 48$. Do each function first. Remember to multiply $m(6)$ by 2 but not $p(6)$.
 
 4.
 

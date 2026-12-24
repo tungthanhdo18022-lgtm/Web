@@ -1375,7 +1375,7 @@ Answer: 131
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: The correct answer is 131. The angle $x^\circ$ (above $m$, right of $t$) is vertical to the $131^\circ$ angle (below $m$, left of $t$), so $x = 131$.
+Explanation: The correct answer is 131. The angle $x^\circ$ (above $m$, right of $t$) is vertical to the $131^\circ$ angle (below $m$, left of $t$), so $x = 131$. Vertical angles are across from each other where two lines cross, and they are always equal. The angle next to $131^\circ$ on the straight line would be $49^\circ$, so be careful not to use that one.
 
 ## Math Module 2 | 35
 1.
@@ -1390,7 +1390,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Choice D is correct. At $t = 0$, $P = C = 6{,}000$. At $t = 4$: $6{,}000 \cdot 2^{4r} = 12{,}000$, so $2^{4r} = 2$. Then $4r = 1$ and $r = \frac{1}{4}$.
+Explanation: Choice D is correct. At $t = 0$, $P = C = 6{,}000$. At $t = 4$: $6{,}000 \cdot 2^{4r} = 12{,}000$, so $2^{4r} = 2$. Then $4r = 1$ and $r = \frac{1}{4}$. In other words, the number of bacteria doubles one time in 4 hours. So the exponent $rt$ must be 1 when $t = 4$. Choice A would mean that the number doubles 4 times every hour.
 
 2.
 
@@ -1479,7 +1479,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Choice C is correct. Complete the square: $(x^2 - 8x + 16) + (y^2 + 4y + 4) = 29 + 16 + 4$, so $(x - 4)^2 + (y + 2)^2 = 49$. The center is $(4, -2)$.
+Explanation: Choice C is correct. Complete the square: $(x^2 - 8x + 16) + (y^2 + 4y + 4) = 29 + 16 + 4$, so $(x - 4)^2 + (y + 2)^2 = 49$. The center is $(4, -2)$. To complete the square, take half of the number in front of $x$ and square it: half of $-8$ is $-4$, and $(-4)^2 = 16$. For $y$, half of 4 is 2. The signs change in the center, so Choice D has the wrong sign for $y$.
 
 7.
 
@@ -1659,7 +1659,7 @@ Answer: 120
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: The correct answer is 120. The probability of room C is $1 - 0.42 - 0.18 = 0.40$, so the number of visitors in room C is $0.40 \cdot 300 = 120$.
+Explanation: The correct answer is 120. The probability of room C is $1 - 0.42 - 0.18 = 0.40$, so the number of visitors in room C is $0.40 \cdot 300 = 120$. The probabilities of all the rooms must add up to 1, because every visitor is in one of the three rooms.
 
 17.
 
@@ -1691,7 +1691,7 @@ Answer: 22
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: The correct answer is 22. Multiply the second equation by 3: $24x - 27y = -546$. Subtract it from the first: $34y = 202 - (-546) = 748$, so $y = 22$.
+Explanation: The correct answer is 22. Multiply the second equation by 3: $24x - 27y = -546$. Subtract it from the first: $34y = 202 - (-546) = 748$, so $y = 22$. We multiply by 3 so that both equations have $24x$, and then the $x$ terms cancel. Check: $x = 2$, and $24(2) + 7(22) = 48 + 154 = 202$.
 
 20.
 

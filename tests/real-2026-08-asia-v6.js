@@ -1574,7 +1574,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Choice C is correct. Since $PQ$ is a diameter, arc $PQ$ is a semicircle, half the circumference. So the circumference is $2 \cdot 52 = 104$ centimeters.
+Explanation: Choice C is correct. Since $PQ$ is a diameter, arc $PQ$ is a semicircle, half the circumference. So the circumference is $2 \cdot 52 = 104$ centimeters. Choice A divides 52 by 2, but the arc is already half of the circle, so we multiply. Choice D, 360, is the number of degrees in a circle.
 
 15.
 

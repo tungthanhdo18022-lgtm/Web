@@ -974,7 +974,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: Choice B is correct. In the table, the row for UV index 1 shows 9 days.
+Explanation: Choice B is correct. In the table, the row for UV index 1 shows 9 days. The first column is the UV index, and the second column is the number of days. Be careful: the row for UV index 4 is not the answer, and 49 is the total number of days.
 
 2.
 
@@ -988,7 +988,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D is correct. The left side, $17h + 45$, is the hourly charge plus the one-time fee, so 164 is the total charge in dollars.
+Explanation: Choice D is correct. The left side, $17h + 45$, is the hourly charge plus the one-time fee, so 164 is the total charge in dollars. Here $17h$ is the money for the hours worked, and 45 is the one-time fee. Choice A describes 45, Choice B describes $h$, and Choice C describes 17.
 
 3.
 
@@ -1002,7 +1002,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice A is correct. Every recorded temperature was at least the lowest (40°F) and at most the highest (90°F): $40 \le t \le 90$.
+Explanation: Choice A is correct. Every recorded temperature was at least the lowest (40°F) and at most the highest (90°F): $40 \le t \le 90$. Choices B and D include only temperatures at one end, such as 30 or 100, which were not recorded. Choice C, $t \le 50$, leaves out temperatures such as 90.
 
 4.
 
@@ -1016,7 +1016,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice A is correct. Set $6(2x + 4) = 48$. Divide by 6: $2x + 4 = 8$, so $2x = 4$ and $x = 2$.
+Explanation: Choice A is correct. Set $6(2x + 4) = 48$. Divide by 6: $2x + 4 = 8$, so $2x = 4$ and $x = 2$. Check: $6(2 \cdot 2 + 4) = 6(8) = 48$. Choice C is the value of $2x + 4$, not the value of $x$.
 
 5.
 
@@ -1026,7 +1026,7 @@ Answer: 40
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The correct answer is 40. Green : blue $= 5 : 2$, and $16 = 2\cdot 8$, so green $= 5\cdot 8 = 40$.
+Explanation: The correct answer is 40. Green : blue $= 5 : 2$, and $16 = 2\cdot 8$, so green $= 5\cdot 8 = 40$. In other words, there are 8 groups. Each group has 5 green tiles and 2 blue tiles, so 8 groups have $8 \cdot 5 = 40$ green tiles.
 
 6.
 
@@ -1056,7 +1056,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice D is correct. The percentage is the part divided by the whole, times $100$: $\frac{189}{900} \times 100 = 21\%$.
+Explanation: Choice D is correct. The percentage is the part divided by the whole, times $100$: $\frac{189}{900} \times 100 = 21\%$. Be careful: 189 is the number of grams, so Choice C ($18.9\%$) comes from dividing by 1,000, not by 900.
 
 8.
 
@@ -1094,7 +1094,7 @@ Answer: 1/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 1/3. Slope $= \frac{3 - 2}{3 - 0} = \frac{1}{3}$.
+Explanation: The correct answer is 1/3. Slope $= \frac{3 - 2}{3 - 0} = \frac{1}{3}$. The slope is the change in $y$ divided by the change in $x$. From the first point to the second, $y$ goes up by 1 while $x$ goes up by 3.
 
 11.
 
@@ -1104,7 +1104,7 @@ Answer: 0.084 | 21/250
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: The correct answer is .084 (or 21/250). Probability = pages with an illustration ÷ total pages $= \frac{21}{250} = 0.084$.
+Explanation: The correct answer is .084 (or 21/250). Probability = pages with an illustration ÷ total pages $= \frac{21}{250} = 0.084$. The total goes on the bottom of the fraction because any of the 250 pages can be selected. The 21 pages with an illustration go on the top.
 
 12.
 
@@ -1132,7 +1132,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Choice D is correct. The volume of a cylinder is $V = \pi r^2 h = \pi (18)^2(4) = \pi (324)(4) = 1{,}296\pi$ cubic meters.
+Explanation: Choice D is correct. The volume of a cylinder is $V = \pi r^2 h = \pi (18)^2(4) = \pi (324)(4) = 1{,}296\pi$ cubic meters. Remember to square the radius first and then multiply by the height. Choice C, $288\pi$, comes from $4 \cdot 18 \cdot 4$, which does not square 18.
 
 14.
 
@@ -1146,7 +1146,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. Substitute $x = 0$: $2y = 96$, so $y = 48$. The $y$-intercept is $(0, 48)$.
+Explanation: Choice D is correct. Substitute $x = 0$: $2y = 96$, so $y = 48$. The $y$-intercept is $(0, 48)$. Every point on the $y$-axis has $x = 0$, so we always put 0 in place of $x$. Choice C, 32, comes from $96 \div 3$, which gives the $x$-intercept.
 
 15.
 
@@ -1156,7 +1156,7 @@ Answer: 343
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: The correct answer is 343. Subtract 12: $\frac{6}{7}p = 42$. Multiply by $\frac{7}{6}$: $p = 49$. So $7p = 7 \cdot 49 = 343$.
+Explanation: The correct answer is 343. Subtract 12: $\frac{6}{7}p = 42$. Multiply by $\frac{7}{6}$: $p = 49$. So $7p = 7 \cdot 49 = 343$. Be careful: the question asks for $7p$, not for $p$, so 49 is not the final answer.
 
 16.
 
@@ -1170,7 +1170,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice C is correct. A 3% yearly increase multiplies the population by $1 + 0.03 = 1.03$ each year, starting from 1,340, so $N = 1{,}340(1.03)^t$.
+Explanation: Choice C is correct. A 3% yearly increase multiplies the population by $1 + 0.03 = 1.03$ each year, starting from 1,340, so $N = 1{,}340(1.03)^t$. The starting number (1,340) goes in front, and the growth factor (1.03) has the exponent. Choice B uses 0.03, which would mean that only 3% of the people stay each year.
 
 17.
 
@@ -1210,7 +1210,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice B is correct. The graph is a parabola opening down, so its maximum is at the vertex: $x = -\frac{b}{2a} = -\frac{2{,}400}{2(-100)} = 12$.
+Explanation: Choice B is correct. The graph is a parabola opening down, so its maximum is at the vertex: $x = -\frac{b}{2a} = -\frac{2{,}400}{2(-100)} = 12$. So the revenue is greatest when the ticket price goes up by \$12. Choice C, 24, comes from forgetting the 2 in the formula.
 
 20.
 
@@ -1263,7 +1263,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Choice D is correct. Multiply by 1.6 kilometers per mile: $49 \cdot 1.6 = 78.4$ kilometers per hour.
+Explanation: Choice D is correct. Multiply by 1.6 kilometers per mile: $49 \cdot 1.6 = 78.4$ kilometers per hour. One mile is longer than one kilometer, so the number of kilometers must be greater than 49. Choice A divides by 1.6, and Choice C adds 1.6.
 
 2.
 
@@ -1295,7 +1295,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice B is correct. Divide both sides by 5: $x + 1 = \frac{25}{5} = 5$.
+Explanation: Choice B is correct. Divide both sides by 5: $x + 1 = \frac{25}{5} = 5$. The question asks for $x + 1$, so you do not need to find $x$. Choice A, 4, is the value of $x$. Choice D subtracts 5 but should divide by 5.
 
 4.
 
@@ -1325,7 +1325,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice A is correct. Expand: $(x + 3)^2 = x^2 + 6x + 9 = 30$, so $x^2 + 6x = 30 - 9 = 21$.
+Explanation: Choice A is correct. Expand: $(x + 3)^2 = x^2 + 6x + 9 = 30$, so $x^2 + 6x = 30 - 9 = 21$. You do not need to find $x$. Choice B forgets to subtract 9, and Choice C adds 9 but should subtract it.
 
 6.
 
@@ -1341,7 +1341,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice A is correct. The lines have different slopes (5 and 2), so they intersect at exactly one point. The system has exactly one solution.
+Explanation: Choice A is correct. The lines have different slopes (5 and 2), so they intersect at exactly one point. The system has exactly one solution. You can also solve: $5x = 2x + 2$ gives $x = \frac{2}{3}$, which is one value. Parallel lines (same slope) would have zero solutions, and two identical lines would have infinitely many.
 
 7.
 
@@ -1375,7 +1375,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice A is correct. The $y$-intercept is where $x = 0$: $g(0) = 2(0 - 17) = -34$, so $y = -34 - 3 = -37$. Choice B forgets to subtract 3.
+Explanation: Choice A is correct. The $y$-intercept is where $x = 0$: $g(0) = 2(0 - 17) = -34$, so $y = -34 - 3 = -37$. Choice B forgets to subtract 3. Choice D uses only the number inside the parentheses, $-17$, without multiplying by 2.
 
 9.
 
@@ -1391,7 +1391,7 @@ Answer: 19/4
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 19/4. When $x$ increases by 4, $y$ increases by 19, so the slope is $\frac{19}{4}$.
+Explanation: The correct answer is 19/4. When $x$ increases by 4, $y$ increases by 19, so the slope is $\frac{19}{4}$. The slope is the change in $y$ divided by the change in $x$. The constant $n$ disappears: $(n + 19) - n = 19$. The next two rows give the same result.
 
 10.
 
@@ -1401,7 +1401,7 @@ Answer: 8
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 8. A quadratic has exactly one solution when its discriminant is 0: $24^2 - 4(18)(c) = 0$, so $576 = 72c$ and $c = 8$.
+Explanation: The correct answer is 8. A quadratic has exactly one solution when its discriminant is 0: $24^2 - 4(18)(c) = 0$, so $576 = 72c$ and $c = 8$. The discriminant is $b^2 - 4ac$. Here $a = 18$, $b = 24$, and the last number is $c$. Check: $18x^2 + 24x + 8 = 2(3x + 2)^2$, which has only one zero.
 
 11.
 
@@ -1413,7 +1413,7 @@ Answer: 2244
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: The correct answer is 2244. Add the two equations: the $8(y + 9)$ terms cancel, so $2(x - 3) = 129 + 432 = 561$. Then $8(x - 3) = 4 \cdot 561 = 2{,}244$.
+Explanation: The correct answer is 2244. Add the two equations: the $8(y + 9)$ terms cancel, so $2(x - 3) = 129 + 432 = 561$. Then $8(x - 3) = 4 \cdot 561 = 2{,}244$. You do not need to find $x$ or $y$. The question asks for $8(x - 3)$, which is 4 times $2(x - 3)$.
 
 12.
 

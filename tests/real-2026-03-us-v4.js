@@ -1027,7 +1027,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. Replace $x$ with $3$. Do the exponent first: $4^{3} = 64$. Then multiply by $2$: $2(64) = 128$. Choice A forgets to multiply by $2$.
+Explanation: Choice D is correct. Replace $x$ with $3$. Do the exponent first: $4^{3} = 64$. Then multiply by $2$: $2(64) = 128$. Choice A forgets to multiply by $2$. Remember that $4^3$ means $4 \cdot 4 \cdot 4$, not $4 \cdot 3$.
 
 5.
 
@@ -1039,7 +1039,7 @@ Answer: 13
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $13$. At the $y$-intercept, $x = 0$. Put this into the function: $p(0) = 0 + 0 + 0 + 13 = 13$. So the $y$-intercept is $(0, 13)$.
+Explanation: The correct answer is $13$. At the $y$-intercept, $x = 0$. Put this into the function: $p(0) = 0 + 0 + 0 + 13 = 13$. So the $y$-intercept is $(0, 13)$. For any polynomial, the $y$-intercept is the constant, the number without $x$.
 
 6.
 

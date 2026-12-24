@@ -1007,7 +1007,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice C is correct. The perimeter is $2(45) + 2x = 2x + 90$, and “at most 150” gives $2x + 90 \le 150$.
+Explanation: Choice C is correct. The perimeter is $2(45) + 2x = 2x + 90$, and “at most 150” gives $2x + 90 \le 150$. A rectangle has two lengths, so we need $2 \cdot 45 = 90$. Choices A and B use only one length. Choice D uses $\ge$, but “at most” means $\le$.
 
 2.
 
@@ -1035,7 +1035,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. Substitute $t = 2$: $d = 70 \cdot 2 = 140$ feet.
+Explanation: Choice D is correct. Substitute $t = 2$: $d = 70 \cdot 2 = 140$ feet. In general, distance is speed times time. Choice A is the distance after 3 seconds, Choice B is the distance after 1 second, and Choice C adds 70 and 2.
 
 4.
 
@@ -1050,7 +1050,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice A is correct. Both sides are the same expression, $x^2 - 51$, so the equation is true for every real $x$: infinitely many solutions.
+Explanation: Choice A is correct. Both sides are the same expression, $x^2 - 51$, so the equation is true for every real $x$: infinitely many solutions. The order of the terms does not matter in addition: $-51 + x^2$ is the same as $x^2 - 51$. There would be zero solutions only if the constants were different.
 
 5.
 
@@ -1179,7 +1179,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Choice B is correct. Factor by grouping: $9x^3 + 108x^2y + xy^2 + 12y^3 = 9x^2(x + 12y) + y^2(x + 12y) = (9x^2 + y^2)(x + 12y)$.
+Explanation: Choice B is correct. Factor by grouping: $9x^3 + 108x^2y + xy^2 + 12y^3 = 9x^2(x + 12y) + y^2(x + 12y) = (9x^2 + y^2)(x + 12y)$. You can check by multiplying: $9x^2 \cdot x + 9x^2 \cdot 12y + y^2 \cdot x + y^2 \cdot 12y$ gives the four terms we started with.
 
 13.
 
@@ -1207,7 +1207,7 @@ Answer: 1450
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 1450. Substitute $x = 700$: $C(700) = 950 + 5(700 - 600) = 950 + 5 \cdot 100 = 1{,}450$.
+Explanation: The correct answer is 1450. Substitute $x = 700$: $C(700) = 950 + 5(700 - 600) = 950 + 5 \cdot 100 = 1{,}450$. The part in the parentheses, $x - 600$, counts only the units after the first 600. Here there are 100 of them, and each costs \$5 more.
 
 15.
 
@@ -1221,7 +1221,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Choice B is correct. Plausible values are $62\% \pm 3.47\%$: from $62 - 3.47 = 58.53\%$ to $62 + 3.47 = 65.47\%$.
+Explanation: Choice B is correct. Plausible values are $62\% \pm 3.47\%$: from $62 - 3.47 = 58.53\%$ to $62 + 3.47 = 65.47\%$. The margin of error gives a range around 62%. Choice C gives the values outside this range, and Choices A and D use only one side of it.
 
 16.
 
@@ -1691,7 +1691,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice C is correct. The perimeter is $2(45) + 2x = 2x + 90$, and “at most 150” gives $2x + 90 \le 150$.
+Explanation: Choice C is correct. The perimeter is $2(45) + 2x = 2x + 90$, and “at most 150” gives $2x + 90 \le 150$. A rectangle has two lengths, so we need $2 \cdot 45 = 90$. Choices A and B use only one length. Choice D uses $\ge$, but “at most” means $\le$.
 
 21.
 

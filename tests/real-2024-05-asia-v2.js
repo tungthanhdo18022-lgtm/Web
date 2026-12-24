@@ -1240,7 +1240,7 @@ Answer: 73
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $73$. Replace $x$ with $2$. Do the exponent first: $2^{3} = 8$. Then multiply by $8$: $8(8) = 64$. Then add $9$: $64 + 9 = 73$.
+Explanation: The correct answer is $73$. Replace $x$ with $2$. Do the exponent first: $2^{3} = 8$. Then multiply by $8$: $8(8) = 64$. Then add $9$: $64 + 9 = 73$. Be careful: the exponent belongs only to $x$, so we do not multiply 8 by 2 first.
 
 20.
 
@@ -1375,7 +1375,7 @@ Answer: 20
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is $20$. At the $y$-intercept, $x = 0$. Put this into the equation: $y = 0^{2} + 20 = 20$. So the $y$-intercept is $(0, 20)$.
+Explanation: The correct answer is $20$. At the $y$-intercept, $x = 0$. Put this into the equation: $y = 0^{2} + 20 = 20$. So the $y$-intercept is $(0, 20)$. Every point on the $y$-axis has $x = 0$, so only the constant 20 is left.
 
 7.
 

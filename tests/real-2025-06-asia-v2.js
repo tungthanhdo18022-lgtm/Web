@@ -1027,7 +1027,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. Substitute $w = 10$: $d = 37 \cdot 10 + 100 = 370 + 100 = 470$.
+Explanation: Choice B is correct. Substitute $w = 10$: $d = 37 \cdot 10 + 100 = 370 + 100 = 470$. Each week adds \$37, so 10 weeks add \$370, and the equation adds \$100 more. Be careful to multiply before you add.
 
 3.
 
@@ -1041,7 +1041,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice A is correct. Subtract $2n$ and add 10: $7n = 35$, so $n = 5$.
+Explanation: Choice A is correct. Subtract $2n$ and add 10: $7n = 35$, so $n = 5$. Check: $9(5) - 10 = 35$ and $2(5) + 25 = 35$. Choice B, 7, is the number in front of $n$ after we subtract, so we must still divide 35 by 7.
 
 4.
 
@@ -1056,7 +1056,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice D is correct. Add 2 to both sides: $x^2 = 25$, so $x = 5$ or $x = -5$. Only 5 is a choice.
+Explanation: Choice D is correct. Add 2 to both sides: $x^2 = 25$, so $x = 5$ or $x = -5$. Only 5 is a choice. Check: $5^2 - 2 = 25 - 2 = 23$. Choice B comes from subtracting 23 from 2. The square of a number is never negative, but the number itself can be, so $-5$ is also a solution.
 
 5.
 
@@ -1080,7 +1080,7 @@ Answer: 76
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The correct answer is 76. A square’s perimeter is $4s$, and $4s = 4(76)$ means $s = 76$ units.
+Explanation: The correct answer is 76. A square’s perimeter is $4s$, and $4s = 4(76)$ means $s = 76$ units. A square has 4 equal sides, so the number that is multiplied by 4 is the length of one side. You do not need to calculate $4(76) = 304$.
 
 7.
 
@@ -1137,7 +1137,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Choice B is correct. Divide both sides by 7: $\frac{11m}{7} = n + p$. Subtract $p$: $n = \frac{11m}{7} - p$.
+Explanation: Choice B is correct. Divide both sides by 7: $\frac{11m}{7} = n + p$. Subtract $p$: $n = \frac{11m}{7} - p$. Choice C multiplies by 7 but should divide, and it also adds $p$ but should subtract it. Choice D subtracts 7, but 7 multiplies $(n + p)$, so we must divide by it.
 
 11.
 
@@ -1161,7 +1161,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Factoring out the greatest common factor $5xy$ gives $5xy(1 + 6x + 7y)$.
+Explanation: Choice B is correct. The greatest common factor of the three terms is $5xy$. Divide each term by it: $5xy \div 5xy = 1$, $30x^2y \div 5xy = 6x$, and $35xy^2 \div 5xy = 7y$. So the expression is $5xy(1 + 6x + 7y)$. Choice D forgets the $1$, so the term $5xy$ would disappear. Choices A and C take out 5 but do not divide 30 and 35 by it.
 
 13.
 
@@ -1175,7 +1175,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Choice A is correct. Plausible values are $40\% \pm 6\%$: from $34\%$ to $46\%$. Choice B treats one end of the interval as exact.
+Explanation: Choice A is correct. Plausible values are $40\% \pm 6\%$: from $34\%$ to $46\%$. Choice B treats one end of the interval as exact. The margin of error gives a range, not one exact value. Choice C gives the values outside the range. Choice D uses only values above the range.
 
 14.
 
@@ -1200,7 +1200,7 @@ Answer: 1
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: The correct answer is 1. Distribute the minus sign and combine like terms: $2x^2 + 3x - 3 - 7x^2 - 2x = -5x^2 + x - 3$, so $a = 1$.
+Explanation: The correct answer is 1. Distribute the minus sign and combine like terms: $2x^2 + 3x - 3 - 7x^2 - 2x = -5x^2 + x - 3$, so $a = 1$. The minus sign changes both terms in the second parentheses: $-7x^2 - 2x$. Remember that $x$ means $1x$, so $a = 1$.
 
 16.
 
@@ -1329,7 +1329,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. Write $g(x) = 3x + b$. Substitute $(2, 28)$: $6 + b = 28$, so $b = 22$. Thus $g(x) = 3x + 22$.
+Explanation: Choice D is correct. Write $g(x) = 3x + b$. Substitute $(2, 28)$: $6 + b = 28$, so $b = 22$. Thus $g(x) = 3x + 22$. Check: $3(2) + 22 = 28$. The slope, 3, must be in front of $x$, so Choices A and B, which have 22 there, are wrong. Choice C passes through $(2, 6)$, not $(2, 28)$.
 
 2.
 
@@ -1515,7 +1515,7 @@ Answer: -12/7
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: The correct answer is -12/7. Let $u = 1 - x$: $2 + \frac{u}{2} = -\frac{2u}{3}$. Multiply by 6: $12 + 3u = -4u$. Then $7u = -12$, so $u = -\frac{12}{7}$.
+Explanation: The correct answer is -12/7. Let $u = 1 - x$: $2 + \frac{u}{2} = -\frac{2u}{3}$. Multiply by 6: $12 + 3u = -4u$. Then $7u = -12$, so $u = -\frac{12}{7}$. The question asks for $1 - x$, which is $u$, so you do not need to find $x$. We multiply by 6 because it removes both denominators, 2 and 3.
 
 14.
 
@@ -1620,7 +1620,7 @@ Answer: -8/5 | -1.6
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Angle $AOB$ is in standard position with point $B$ on its terminal side, so $\tan w = \dfrac{8/\sqrt{89}}{-5/\sqrt{89}} = -\dfrac{8}{5}$.
+Explanation: The correct answer is $-\frac{8}{5}$ (or $-1.6$). On the unit circle, a point has the coordinates $(\cos w, \sin w)$, and $\tan w = \frac{\sin w}{\cos w} = \frac{y}{x}$. So for point $B$, $\tan w = \frac{8/\sqrt{89}}{-5/\sqrt{89}} = -\frac{8}{5}$. The $\sqrt{89}$ cancels. The answer is negative because point $B$ is on the left side, where $x$ is negative and $y$ is positive.
 
 22.
 

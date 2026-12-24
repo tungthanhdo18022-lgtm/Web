@@ -1063,7 +1063,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The volume is $\frac{1}{2}\cdot\frac{4}{3}\pi(83)^3=\frac{2}{3}\pi(83)^3\approx1,197,500$.
+Explanation: Choice D is correct. The volume of a sphere is $\frac{4}{3}\pi r^3$. A hemisphere is half of this: $\frac{1}{2} \cdot \frac{4}{3}\pi r^3 = \frac{2}{3}\pi r^3$. With $r = 83$, this is $\frac{2}{3}\pi(83)^3 \approx 1{,}197{,}500$ cubic inches. The other choices are too small. For example, Choice A is close to $\frac{2}{3}\pi(83)^2$, which squares the radius but should cube it.
 
 10.
 

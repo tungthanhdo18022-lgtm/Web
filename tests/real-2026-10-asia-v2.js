@@ -30,7 +30,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Perkins was chosen for his lifetime contributions to the arts — the fellowship honors artists for what they have given to their field.
+Explanation: Choice D is correct. The award honors “exceptional” artists. So Perkins must have done something good for the arts, and “contributions to” means things that a person gives to help. Choice A, “imitations of,” means copies. Choice B, “misunderstandings of,” and Choice C, “doubts about,” are negative ideas, and nobody gets an award for them.
 
 2.
 
@@ -48,11 +48,11 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The Otter struggles to hold on to the dream after waking, so “recall” here means to remember it.
+Explanation: Choice B is correct. A person wakes up from a beautiful dream and tries to bring it back to mind, but only “a dim sense of the beauty” is left. So “recall” means “remember.” Choice A, “initiate,” means to start something. Choice C, “remove,” means to take away. Choice D, “overlook,” means not to notice. A person who loves a dream does not want to remove or overlook it.
 
 3.
 
-Single-celled foraminifera inhabiting estuarine waters experience significant environmental salinity changes during tidal cycles. How, then, do they ______ internal salt levels? Some organisms maintain high concentrations of phosphates that allow them to affect the concentration of internal electrolytes —including salt—in response to external changes. It may be that estuarine foraminifera do the same.
+Single-celled foraminifera inhabiting estuarine waters experience significant environmental salinity changes during tidal cycles. How, then, do they ______ internal salt levels? Some organisms maintain high concentrations of phosphates that allow them to affect the concentration of internal electrolytes—including salt—in response to external changes. It may be that estuarine foraminifera do the same.
 
 Which choice completes the text with the most logical and precise word or phrase?
 
@@ -64,11 +64,11 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The foraminifera must control their internal salt levels despite changing external salinity — “regulate” fits.
+Explanation: Choice C is correct. The next sentence tells us about organisms that can “affect the concentration of internal electrolytes—including salt.” So they control how much salt is inside them, and “regulate” means to control. Choice A, “counteract,” means to act against something. Choice B, “tolerate,” means to accept something without changing it, but these organisms do change it. Choice D, “elude,” means to escape from something.
 
 4.
 
-Meilin Zhao et al. found that at extreme pressures, cubic boron arsenide's thermal conductivity — a measure of its ability to transfer heat — decreases as pressure increases. This finding ______ predictions under classical physics, namely that greater compression increases conductivity, but Zhao et al. indicate that this seemingly anomalous behavior is consistent with nonclassical theoretical frameworks.
+Meilin Zhao et al. found that at extreme pressures, cubic boron arsenide's thermal conductivity—a measure of its ability to transfer heat—decreases as pressure increases. This finding ______ predictions under classical physics, namely that greater compression increases conductivity, but Zhao et al. indicate that this seemingly anomalous behavior is consistent with nonclassical theoretical frameworks.
 
 Which choice completes the text with the most logical and precise word or phrase?
 
@@ -80,7 +80,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The finding contradicts classical predictions, so it deviates from them.
+Explanation: Choice B is correct. Classical physics says that conductivity goes *up* when the pressure goes up. But here it goes *down*. So the finding is different from the prediction, and “deviates from” means “is different from.” The word “anomalous” (unusual) also helps. Choice A, “extrapolates from,” means to use known facts to guess more. Choice C, “censures,” means to criticize strongly. Choice D, “depreciates,” means to lose value.
 
 5.
 
@@ -98,7 +98,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The drawbacks of her descent became clear and obvious over time, i.e., manifest — “evident.”
+Explanation: Choice C is correct. At first, Eleanor was happy to have a famous grandfather. Then, “as the years wore on,” she began to see the problems clearly. So “manifest” means “evident,” or easy to see. Choice A, “anticipated,” means expected, but she did not expect these problems. Choice B, “complex,” means complicated. Choice D, “particular,” means special. The text does not support these.
 
 6.
 
@@ -130,7 +130,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The text presents several detection methods, explains how some work, and describes how together they transformed understanding of planetary systems.
+Explanation: Choice B is correct. The text names several ways to find planets, and it explains two of them: the transit method and the radial velocity method. Then it says that together they “have transformed our understanding of planetary systems.” Choice A is wrong because the text does not talk about how planetary systems form. Choice C is wrong because it does not put planets into types. Choice D is wrong because the text is about many methods, not only the transit method.
 
 8.
 

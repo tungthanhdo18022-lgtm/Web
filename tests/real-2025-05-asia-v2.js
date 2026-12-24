@@ -1008,9 +1008,7 @@ Answer: 540
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $540$. Put $6$ in place of $x$:
-
-$f(6) = 85(6) + 30 = 510 + 30 = 540$
+Explanation: The correct answer is $540$. Put $6$ in place of $x$: $f(6) = 85(6) + 30$. Multiply first: $85(6) = 510$. Then add: $510 + 30 = 540$. Do not add $6 + 30$ first, because we always multiply before we add.
 
 2.
 

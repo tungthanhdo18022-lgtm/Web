@@ -1133,7 +1133,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: Choice C is correct. Multiply both sides by $(b + c)$: $a = 64(b + c)$.
+Explanation: Choice C is correct. Multiply both sides by $(b + c)$: $a = 64(b + c)$. Since $a$ is divided by $(b + c)$, we do the opposite and multiply. Choice D divides 64 by $(b + c)$, and Choice B subtracts.
 
 10.
 
@@ -1145,7 +1145,7 @@ Skill: Linear Functions
 Difficulty: Easy
 Explanation: The correct answer is $\frac{1}{7}$. Slope is the change in $y$ divided by the change in $x$:
 
-$\frac{7 - 6}{7 - 0} = \frac{1}{7}$
+$\frac{7 - 6}{7 - 0} = \frac{1}{7}$. When $x$ goes up by 7, $y$ goes up by only 1, so the slope is small. Be careful not to turn the fraction upside down.
 
 11.
 
@@ -1296,7 +1296,7 @@ Answer: 24000
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 24000. Each kilogram is 1,000 grams, so $24 \cdot 1{,}000 = 24{,}000$ grams.
+Explanation: The correct answer is 24000. Each kilogram is 1,000 grams, so $24 \cdot 1{,}000 = 24{,}000$ grams. A gram is much smaller than a kilogram, so we need many more grams. This is why we multiply and do not divide.
 
 20.
 
@@ -1388,7 +1388,7 @@ $34x + 79(2) = 260$
 
 $34x + 158 = 260$
 
-$34x = 102$, so $x = 3$ cubic feet.
+$34x = 102$, so $x = 3$ cubic feet. Check: $34(3) + 79(2) = 102 + 158 = 260$. Be careful: $x$ is the mulch and $y$ is the soil, so 2 goes in place of $y$.
 
 4.
 

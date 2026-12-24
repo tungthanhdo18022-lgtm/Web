@@ -1076,7 +1076,7 @@ Answer: 14
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is $14$. The question asks for $x - 6$, not for $x$. Multiply both sides by $2$: $x - 6 = 7(2) = 14$.
+Explanation: The correct answer is $14$. The question asks for $x - 6$, not for $x$. Multiply both sides by $2$: $x - 6 = 7(2) = 14$. Check: $\frac{14}{2} = 7$. The value of $x$ itself is 20, but that is not what the question asks for.
 
 6.
 
@@ -1428,7 +1428,7 @@ Answer: 16
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: The correct answer is $16$. Subtract $48$: $|x - 8| = 16$. So $x - 8 = 16$ or $x - 8 = -16$. This gives $x = 24$ or $x = -8$. The sum is $24 + (-8) = 16$.
+Explanation: The correct answer is $16$. Subtract $48$: $|x - 8| = 16$. So $x - 8 = 16$ or $x - 8 = -16$. This gives $x = 24$ or $x = -8$. The sum is $24 + (-8) = 16$. An absolute value equation usually has two solutions, so remember the negative case. Check: $|24 - 8| = 16$ and $|-8 - 8| = 16$.
 
 8.
 

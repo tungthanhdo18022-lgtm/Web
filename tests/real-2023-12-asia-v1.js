@@ -1107,7 +1107,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice C is correct. Replace $x$ with $8$: $b(8) = 6^{(8 + 1)} = 6^{9}$. Choice B forgets to add $1$, and Choice A subtracts $1$ instead.
+Explanation: Choice C is correct. Replace $x$ with $8$: $b(8) = 6^{(8 + 1)} = 6^{9}$. Choice B forgets to add $1$, and Choice A subtracts $1$ instead. Choice D, $6^{15}$, does not come from $8 + 1$. Always work out the exponent first.
 
 13.
 
@@ -1356,7 +1356,7 @@ Answer: -2.25
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is $-2.25$. The number $m$ is the slope: $m = \frac{20 - 29}{8 - 4} = \frac{-9}{4} = -2.25$. You can also enter $-9/4$.
+Explanation: The correct answer is $-2.25$. The number $m$ is the slope: $m = \frac{20 - 29}{8 - 4} = \frac{-9}{4} = -2.25$. You can also enter $-9/4$. Subtract the points in the same order on the top and on the bottom. The slope is negative because $y$ goes down when $x$ goes up.
 
 7.
 

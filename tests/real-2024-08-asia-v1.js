@@ -986,7 +986,7 @@ Answer: 130
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 130. Combine $7x - 6x = x$: $x + 130 = 260$, so $x = 130$.
+Explanation: The correct answer is 130. Combine $7x - 6x = x$: $x + 130 = 260$, so $x = 130$. Check: $7(130) - 6(130) + 130 = 130 + 130 = 260$. Be careful to subtract 130 at the end; the answer is not 260.
 
 2.
 
@@ -1000,7 +1000,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice D is correct. In the sample, $\frac{4}{20} = 0.2$ of the lawns contain fertilizer, so estimate $0.2 \cdot 260 = 52$ lawns in the town.
+Explanation: Choice D is correct. In the sample, $\frac{4}{20} = 0.2$ of the lawns contain fertilizer, so estimate $0.2 \cdot 260 = 52$ lawns in the town. Another way: 260 lawns are 13 times as many as 20 lawns, so we expect 13 times as many with fertilizer: $13 \cdot 4 = 52$. Choice C, 13, is only this multiplier.
 
 3.
 
@@ -1011,7 +1011,7 @@ Answer: 150
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 150. $f(12) = 12\cdot 12 + 6 = 144 + 6 = 150$.
+Explanation: The correct answer is 150. $f(12) = 12\cdot 12 + 6 = 144 + 6 = 150$. Replace $x$ with 12, multiply first, and then add 6. The 6 is the number of people who come no matter how many teachers there are.
 
 4.
 
@@ -1039,7 +1039,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. Substitute $x = 2$: $k(2) = 2^3 + 700 = 8 + 700 = 708$. Choice C uses $2 \cdot 3 = 6$ instead of $2^3 = 8$.
+Explanation: Choice D is correct. Substitute $x = 2$: $k(2) = 2^3 + 700 = 8 + 700 = 708$. Choice C uses $2 \cdot 3 = 6$ instead of $2^3 = 8$. The exponent 3 means that we multiply 2 by itself: $2 \cdot 2 \cdot 2 = 8$. Choice B adds $2 + 3 = 5$.
 
 6.
 
@@ -1135,7 +1135,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice C is correct. The height changes by $-0.16$ cm for each day, so 0.16 is the estimated change (decrease) in height per day. Choice A describes 36.
+Explanation: Choice C is correct. The height changes by $-0.16$ cm for each day, so 0.16 is the estimated change (decrease) in height per day. Choice A describes 36. In $f(x) = 36 - 0.16x$, the number in front of $x$ is the change for each day, and 36 is the height at the start. Choice D would be the value of $x$ when the height is 0.
 
 12.
 
@@ -1163,7 +1163,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice B is correct. $x(x + 5) = 104$, so $x^2 + 5x - 104 = 0$, which factors as $(x + 13)(x - 8) = 0$. Since $x$ is positive, $x = 8$.
+Explanation: Choice B is correct. $x(x + 5) = 104$, so $x^2 + 5x - 104 = 0$, which factors as $(x + 13)(x - 8) = 0$. Since $x$ is positive, $x = 8$. Check: the other number is $8 + 5 = 13$, and $8 \cdot 13 = 104$. Choice C, 13, is the larger number, not $x$.
 
 14.
 
@@ -1243,7 +1243,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: Choice B is correct. Distribute 15: $15 \cdot x + 15 \cdot 10 = 15x + 150$.
+Explanation: Choice B is correct. Distribute 15: $15 \cdot x + 15 \cdot 10 = 15x + 150$. We must multiply both terms by 15. Choice A multiplies only $x$, and Choice C adds 15 and 10 but should multiply them.
 
 19.
 
@@ -1315,7 +1315,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D is correct. The maximum depth adds the maximum increase: $78.7 + 3 = 81.7$ feet. Choice C adds the minimum increase.
+Explanation: Choice D is correct. The maximum depth adds the maximum increase: $78.7 + 3 = 81.7$ feet. Choice C adds the minimum increase. The water depth goes up, so the answer must be greater than 78.7. Choices A and B subtract, but the depth increases.
 
 2.
 
@@ -1330,7 +1330,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Choice D is correct. Let $u = y - 15$: $5u + 10 = 4u + 10$, so $u = 0$. Then $y - 15 = 0$ and $y = 15$.
+Explanation: Choice D is correct. Let $u = y - 15$: $5u + 10 = 4u + 10$, so $u = 0$. Then $y - 15 = 0$ and $y = 15$. Check: $5(0) + 10 = 10$ and $4(0) + 10 = 10$. Choice A, 0, is the value of $y - 15$, not the value of $y$.
 
 3.
 
@@ -1351,7 +1351,7 @@ Answer: 4
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: The correct answer is 4. Subtract the $y$-terms: $9y - 5y = 4y$ (and $9 - 7 = 2$), so the expression is $4y + 2$ and $b = 4$.
+Explanation: The correct answer is 4. Subtract the $y$-terms: $9y - 5y = 4y$ (and $9 - 7 = 2$), so the expression is $4y + 2$ and $b = 4$. Remember that the minus sign changes both terms in the second parentheses: $-5y - 7$. The question asks only for $b$, the number in front of $y$.
 
 5.
 
@@ -1403,7 +1403,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice B is correct. The question asks for the total amount eaten in the 6 days, which is given directly: $y = 25.8$. Choice C is the amount per day.
+Explanation: Choice B is correct. The question asks for the total amount eaten in the 6 days, which is given directly: $y = 25.8$. Choice C is the amount per day. In this question, $y$ is the total for all 6 days, not for one day. Choice A adds pounds and days, which has no meaning.
 
 9.
 
@@ -1470,7 +1470,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Choice A is correct. $g(x) = f(x - 3) = 240(2)^{x - 3} = 240 \cdot \frac{2^x}{2^3} = \frac{240}{8}(2)^x = 30(2)^x$.
+Explanation: Choice A is correct. $g(x) = f(x - 3) = 240(2)^{x - 3} = 240 \cdot \frac{2^x}{2^3} = \frac{240}{8}(2)^x = 30(2)^x$. Subtracting 3 in the exponent means dividing by $2^3 = 8$. Choice B divides by 3 but should divide by 8.
 
 14.
 

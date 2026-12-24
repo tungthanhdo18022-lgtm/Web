@@ -999,7 +999,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Choice D is correct. In the figure, $x^{\circ}$ and $165^{\circ}$ lie on the same side of line $q$ and together form a straight angle, so $x + 165 = 180$.
+Explanation: Choice D is correct. In the figure, $x^{\circ}$ and $165^{\circ}$ lie on the same side of line $q$ and together form a straight angle, so $x + 165 = 180$. This means that $x = 15$. You do not need the parallel lines here, because the two angles are next to each other on a straight line.
 
 3.
 
@@ -1009,7 +1009,7 @@ Answer: 18
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 18. At the $y$-intercept, $x = 0$: $y = 0^2 + 18 = 18$.
+Explanation: The correct answer is 18. At the $y$-intercept, $x = 0$: $y = 0^2 + 18 = 18$. Every point on the $y$-axis has $x = 0$, so only the constant 18 is left.
 
 4.
 
@@ -1023,7 +1023,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice A is correct. Each cut removes 36 cm$^2$, so $x$ cuts remove $36x$: $f(x) = 1{,}296 - 36x$.
+Explanation: Choice A is correct. Each cut removes 36 cm$^2$, so $x$ cuts remove $36x$: $f(x) = 1{,}296 - 36x$. The area becomes smaller, so we need a minus sign and the same amount, 36, for each cut. Choices B, C, and D multiply the whole area by $x$, but there is only one large square.
 
 5.
 
@@ -1039,7 +1039,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice D is correct. In the graph, the boundary is the horizontal line $y = 18$ and the shaded region is above it, so $y \ge 18$.
+Explanation: Choice D is correct. In the graph, the boundary is the horizontal line $y = 18$ and the shaded region is above it, so $y \ge 18$. Points above the line have $y$-values greater than 18. The variable is $y$ because the boundary is a horizontal line; Choices A and B would have a vertical line.
 
 6.
 
@@ -1053,7 +1053,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D is correct. Subtract $7x$: $5 = 8$, which is false, so there are no solutions.
+Explanation: Choice D is correct. Subtract $7x$: $5 = 8$, which is false, so there are no solutions. The two sides have the same number of $x$’s but different constants, so they can never be equal. If the constants were also the same, there would be infinitely many solutions.
 
 7.
 
@@ -1065,7 +1065,7 @@ Answer: 21
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is $21$. Substitute $0$ for $x$: $h(0) = 0 + b = b$. Since $h(0) = 21$, $b = 21$.
+Explanation: The correct answer is $21$. Substitute $0$ for $x$: $h(0) = 0 + b = b$. Since $h(0) = 21$, $b = 21$. In a linear function, the constant $b$ is always the value of the function when $x = 0$. This is also the $y$-intercept.
 
 8.
 
@@ -1075,7 +1075,7 @@ Answer: 113
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $113$. Set the function equal to $78$: $2x - 148 = 78$. Add $148$ to both sides: $2x = 226$. Divide by $2$: $x = 113$.
+Explanation: The correct answer is $113$. Set the function equal to $78$: $2x - 148 = 78$. Add $148$ to both sides: $2x = 226$. Divide by $2$: $x = 113$. Check: $2(113) - 148 = 226 - 148 = 78$. Be careful: 78 is the output, so we do not put it in place of $x$.
 
 9.
 
@@ -1089,7 +1089,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice C is correct. At $x = 0$ (start of the experiment), $y = 500$, so 500 is the rover’s distance from its target at the start. Choice B describes 145.
+Explanation: Choice C is correct. At $x = 0$ (start of the experiment), $y = 500$, so 500 is the rover’s distance from its target at the start. Choice B describes 145. The minus sign in front of $145x$ shows that the distance becomes smaller by 145 meters each hour, which is the speed. So Choices B and D describe 145, not 500.
 
 10.
 
@@ -1119,7 +1119,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice B is correct. The point $(3, 5)$ on the graph of $y = f(x)$ means that when $x = 3$, $y = 5$. So $f(3) = 5$.
+Explanation: Choice B is correct. The point $(3, 5)$ on the graph of $y = f(x)$ means that when $x = 3$, $y = 5$. So $f(3) = 5$. The first number in the point is the input, and the second is the output. Choice A is the input. Choices C and D add and multiply the two numbers.
 
 12.
 
@@ -1309,7 +1309,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice B is correct. Divide both sides by $7$: $x + 2 = 7$. This is exactly what the question asks for. Choice A is the value of $x$, not $x + 2$.
+Explanation: Choice B is correct. Divide both sides by $7$: $x + 2 = 7$. This is exactly what the question asks for. Choice A is the value of $x$, not $x + 2$. Choice D subtracts 7 from 49, but we should divide, because $7(x + 2)$ means 7 times $(x + 2)$.
 
 3.
 

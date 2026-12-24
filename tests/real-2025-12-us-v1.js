@@ -998,7 +998,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Choice D is correct. Divide by 1,760 to change yards to miles: $\frac{6{,}336}{1{,}760} = 3.6$ miles.
+Explanation: Choice D is correct. Divide by 1,760 to change yards to miles: $\frac{6{,}336}{1{,}760} = 3.6$ miles. A mile is much longer than a yard, so the number of miles must be much smaller. Choice A subtracts, Choice B adds, and Choice C divides the wrong way: $1{,}760 \div 6{,}336 \approx 0.3$.
 
 3.
 
@@ -1030,7 +1030,7 @@ Answer: 5
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 5. Divide by 3: $x^2 - 10x + 25 = 0$, so $(x - 5)^2 = 0$ and $x = 5$.
+Explanation: The correct answer is 5. Divide by 3: $x^2 - 10x + 25 = 0$, so $(x - 5)^2 = 0$ and $x = 5$. There is only one solution because the left side is a perfect square. Check: $3(5)^2 - 30(5) + 75 = 75 - 150 + 75 = 0$.
 
 5.
 
@@ -1172,7 +1172,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice C is correct. Distribute the minus sign: $9x^3 - 4x^2 + 17x - 7x = 9x^3 - 4x^2 + 10x$.
+Explanation: Choice C is correct. Distribute the minus sign: $9x^3 - 4x^2 + 17x - 7x = 9x^3 - 4x^2 + 10x$. The minus sign changes *both* terms in the second parentheses. Choice A adds $7x$ but should subtract it. Choices B and D have the wrong sign for $4x^2$.
 
 13.
 
@@ -1328,7 +1328,7 @@ Answer: 58
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The correct answer is 58. $\frac{174{,}000}{300{,}000} = 0.58 = 58\%$.
+Explanation: The correct answer is 58. $\frac{174{,}000}{300{,}000} = 0.58 = 58\%$. The part (people who voted) goes on the top, and the whole (all the people in the region) goes on the bottom. The number is a little more than half, so $58\%$ makes sense.
 
 22.
 
@@ -1338,7 +1338,7 @@ Answer: 2
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 2. $g(2) = \sqrt{(8 - 8)(8 + 8) + 4} = \sqrt{0 \cdot 16 + 4} = \sqrt{4} = 2$.
+Explanation: The correct answer is 2. $g(2) = \sqrt{(8 - 8)(8 + 8) + 4} = \sqrt{0 \cdot 16 + 4} = \sqrt{4} = 2$. The first factor becomes 0, so the whole product is 0, and only the 4 is left under the root. Remember to take the square root at the end.
 
 ## Math Module 2 | 35
 1.
@@ -1385,7 +1385,7 @@ Answer: 2/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 2/3. Solve for $y$: $-6y = -4x + 24$, so $y = \frac{2}{3}x - 4$. Line $k$ is parallel, so its slope is also $\frac{2}{3}$.
+Explanation: The correct answer is 2/3. Solve for $y$: $-6y = -4x + 24$, so $y = \frac{2}{3}x - 4$. Line $k$ is parallel, so its slope is also $\frac{2}{3}$. Parallel lines have the same slope but different $y$-intercepts. When we divide $-4x$ by $-6$, the two minus signs cancel, so the slope is positive.
 
 4.
 
@@ -1483,7 +1483,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice A is correct. The needed increase is $55.0 - 37.3 = 17.7$°F.
+Explanation: Choice A is correct. The needed increase is $55.0 - 37.3 = 17.7$°F. Check: $37.3 + 17.7 = 55.0$. The butterfly needs *at least* 55.0°F, so this is the smallest increase that works.
 
 10.
 
@@ -1543,7 +1543,7 @@ Answer: 95000
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 95000. Each centimeter is 10 millimeters, so $9{,}500 \cdot 10 = 95{,}000$ millimeters.
+Explanation: The correct answer is 95000. Each centimeter is 10 millimeters, so $9{,}500 \cdot 10 = 95{,}000$ millimeters. A millimeter is shorter than a centimeter, so the number of millimeters must be larger. This is why we multiply and do not divide.
 
 14.
 
@@ -1593,7 +1593,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice C is correct. The perimeter is $2(45) + 2x = 2x + 90$, and “at most 150” gives $2x + 90 \le 150$.
+Explanation: Choice C is correct. The perimeter is $2(45) + 2x = 2x + 90$, and “at most 150” gives $2x + 90 \le 150$. A rectangle has two lengths, so we need $2 \cdot 45 = 90$. Choices A and B use only one length. Choice D uses $\ge$, but “at most” means $\le$.
 
 17.
 
@@ -1671,7 +1671,7 @@ Answer: 1450
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 1450. Substitute $x = 700$: $C(700) = 950 + 5(700 - 600) = 950 + 5 \cdot 100 = 1{,}450$.
+Explanation: The correct answer is 1450. Substitute $x = 700$: $C(700) = 950 + 5(700 - 600) = 950 + 5 \cdot 100 = 1{,}450$. The part in the parentheses, $x - 600$, counts only the units after the first 600. Here there are 100 of them, and each costs \$5 more.
 
 22.
 
@@ -1685,6 +1685,6 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Choice B is correct. Plausible values are $62\% \pm 3.47\%$: from $62 - 3.47 = 58.53\%$ to $62 + 3.47 = 65.47\%$.
+Explanation: Choice B is correct. Plausible values are $62\% \pm 3.47\%$: from $62 - 3.47 = 58.53\%$ to $62 + 3.47 = 65.47\%$. The margin of error gives a range around 62%. Choice C gives the values outside this range, and Choices A and D use only one side of it.
 `
 });

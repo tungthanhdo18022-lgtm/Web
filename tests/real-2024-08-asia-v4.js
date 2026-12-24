@@ -993,7 +993,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Choice C is correct. Square both sides: $2x + 19 = 25$, so $2x = 6$ and $x = 3$.
+Explanation: Choice C is correct. Square both sides: $2x + 19 = 25$, so $2x = 6$ and $x = 3$. Check: $\sqrt{2(3) + 19} = \sqrt{25} = 5$. Choice D forgets to square 5: $2x + 19 = 5$ gives $x = -7$.
 
 2.
 
@@ -1085,7 +1085,7 @@ Answer: 1
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The correct answer is 1. The $y$-intercept is where $x = 0$. Put in $x = 0$: $y = 81.65^{0} = 1$. Any positive number to the power of $0$ equals $1$.
+Explanation: The correct answer is 1. The $y$-intercept is where $x = 0$. Put in $x = 0$: $y = 81.65^{0} = 1$. Any positive number to the power of $0$ equals $1$. The answer is not 0 and not 81.65. For every function of the form $y = b^x$, the $y$-intercept is $(0, 1)$.
 
 9.
 
@@ -1099,7 +1099,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Choice D is correct. $3.80n = 38$, so $n = \frac{38}{3.8} = 10$.
+Explanation: Choice D is correct. $3.80n = 38$, so $n = \frac{38}{3.8} = 10$. The percent is greater than $100\%$, so 38 must be larger than $n$. This means that only Choice D is possible. Remember that $380\% = 3.80$.
 
 10.
 
@@ -1109,7 +1109,7 @@ Answer: 2160
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 2160. Substitute $x = 14$: $f(14) = 180(14 - 2) = 180 \cdot 12 = 2{,}160$.
+Explanation: The correct answer is 2160. Substitute $x = 14$: $f(14) = 180(14 - 2) = 180 \cdot 12 = 2{,}160$. Subtract inside the parentheses first: $14 - 2 = 12$. Then multiply by 180.
 
 11.
 
@@ -1137,7 +1137,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice D is correct. The count starts at 72,000 and is multiplied by 2 each day, so $y = 72{,}000(2)^t$. Choice C would halve the count each day.
+Explanation: Choice D is correct. The count starts at 72,000 and is multiplied by 2 each day, so $y = 72{,}000(2)^t$. Choice C would halve the count each day. Choices A and B put the exponent on 72,000, but it is the 2 that is multiplied again and again.
 
 13.
 
@@ -1173,7 +1173,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice C is correct. $p(8) = 106$ means that when $x = 8$ days, $p(x) = 106$ sheets remain. (Check: $146 - 5\cdot 8 = 106$.)
+Explanation: Choice C is correct. $p(8) = 106$ means that when $x = 8$ days, $p(x) = 106$ sheets remain. (Check: $146 - 5\cdot 8 = 106$.) The number in the parentheses, 8, is the number of days, and 106 is the number of sheets. Choice B switches them. Choice D is wrong because 106 is what is left, not the decrease; the decrease is only 40.
 
 15.
 
@@ -1230,7 +1230,7 @@ Answer: 78
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: The correct answer is 78. Let $a$ be the April sales; March sales are $3a + 15$. So $a + (3a + 15) = 327$, which gives $4a = 312$ and $a = 78$.
+Explanation: The correct answer is 78. Let $a$ be the April sales; March sales are $3a + 15$. So $a + (3a + 15) = 327$, which gives $4a = 312$ and $a = 78$. Check: in March, there were $3(78) + 15 = 249$ sales, and $249 + 78 = 327$. The question asks for April, so the answer is 78, not 249.
 
 19.
 
@@ -1365,7 +1365,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice B is correct. $x = 1$ is 1 year after 2003, which is 2004, and $y = 4.24$ thousand is 4,240 people.
+Explanation: Choice B is correct. $x = 1$ is 1 year after 2003, which is 2004, and $y = 4.24$ thousand is 4,240 people. The first number, 1, counts years after 2003, so it is not the year 2003 itself (Choice A). The second number is in thousands, so we multiply 4.24 by 1,000.
 
 6.
 
@@ -1406,7 +1406,7 @@ Answer: 6
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: The correct answer is 6. Add the two equations: the $y$ terms cancel, so $2x = 2 + 4 = 6$.
+Explanation: The correct answer is 6. Add the two equations: the $y$ terms cancel, so $2x = 2 + 4 = 6$. The question asks for $2x$, so we can stop here. The value of $x$ is 3.
 
 9.
 
@@ -1462,7 +1462,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice D is correct. Infinitely many solutions means the second equation is the same line, so it has the same slope and the same $y$-intercept: $b = 7$.
+Explanation: Choice D is correct. Infinitely many solutions means the second equation is the same line, so it has the same slope and the same $y$-intercept: $b = 7$. If only the slopes were the same, the lines would be parallel and there would be no solution. For infinitely many solutions, both numbers must match, so $m = \frac{2}{5}$ and $b = 7$.
 
 13.
 
@@ -1538,7 +1538,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Choice C is correct. Multiply by 44: $11(x - 5) = 4(x - 5)$, so $7(x - 5) = 0$ and $x - 5 = 0$. Since 0 is between $-3$ and 3, the answer is C.
+Explanation: Choice C is correct. Multiply by 44: $11(x - 5) = 4(x - 5)$, so $7(x - 5) = 0$ and $x - 5 = 0$. Since 0 is between $-3$ and 3, the answer is C. If a number divided by 4 is the same as that number divided by 11, the number must be 0. Be careful: do not cancel $x - 5$ on both sides, because it could be 0.
 
 17.
 
@@ -1598,7 +1598,7 @@ Answer: 17
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The correct answer is 17. $V = \pi r^2 h$, so $2{,}448\pi = \pi (12)^2 h = 144\pi h$. Then $h = \frac{2{,}448}{144} = 17$ centimeters.
+Explanation: The correct answer is 17. $V = \pi r^2 h$, so $2{,}448\pi = \pi (12)^2 h = 144\pi h$. Then $h = \frac{2{,}448}{144} = 17$ centimeters. The $\pi$ on both sides cancels. Remember to square the radius: $12^2 = 144$. Check: $144 \cdot 17 = 2{,}448$.
 
 22.
 

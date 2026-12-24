@@ -805,7 +805,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice B is correct. The subject is the plural “books,” so it needs the plural verb “are.” Choices A, C and D are singular.
+Explanation: Choice B is correct. The subject of the verb is “books,” not “Millard Fillmore,” which is only part of the phrase “about Millard Fillmore.” “Books” is plural, so we need the plural verb “are.” Choices A (“is”), C (“has been”), and D (“was”) are singular, so they do not agree with “books.”
 
 18.
 
@@ -1005,7 +1005,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. Substitute $7$ for $x$: $f(7) = 10(7) + 4 = 74$. Choice A adds $10 + 7 + 4$ instead of multiplying $10$ by $7$.
+Explanation: Choice D is correct. Substitute $7$ for $x$: $f(7) = 10(7) + 4 = 74$. Choice A adds $10 + 7 + 4$ instead of multiplying $10$ by $7$. Choice C switches the two numbers: $10(4) + 7 = 47$. Always multiply by the input first, and then add $4$.
 
 2.
 
@@ -1015,7 +1015,7 @@ Answer: 156
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is $156$. Each fathom is $6$ feet, so multiply: $26 \times 6 = 156$ feet.
+Explanation: The correct answer is $156$. Each fathom is $6$ feet, so multiply: $26 \times 6 = 156$ feet. A foot is smaller than a fathom, so we need more feet than fathoms. This is why we multiply and do not divide.
 
 3.
 
@@ -1095,7 +1095,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Choice D is correct. The volume of a cube is $s^3 = 13^3 = 2{,}197$ cubic inches. Choice C is $13^2$, the area of one face.
+Explanation: Choice D is correct. The volume of a cube is $s^3 = 13^3 = 2{,}197$ cubic inches. Choice C is $13^2$, the area of one face. Choice A is $13 \cdot 3$, but $13^3$ means $13 \cdot 13 \cdot 13$. Choice B is $13 \cdot 6$.
 
 9.
 
@@ -1126,7 +1126,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice C is correct. Set each factor equal to 0: $2x - 4 = 0$ gives $x = 2$, and the others give $x = 8$ and $x = 9$. The sum is $2 + 8 + 9 = 19$.
+Explanation: Choice C is correct. Set each factor equal to 0: $2x - 4 = 0$ gives $x = 2$, and the others give $x = 8$ and $x = 9$. The sum is $2 + 8 + 9 = 19$. Be careful with the first factor: $2x - 4 = 0$ gives $x = 2$, not 4. If you use 4, you get 21 (Choice D). Choice B has the wrong sign.
 
 11.
 
@@ -1136,7 +1136,7 @@ Answer: 7/13
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 7/13. A negative exponent means a reciprocal: $13^{-1} = \frac{1}{13}$, so $g(13) = 7 \cdot \frac{1}{13} = \frac{7}{13}$.
+Explanation: The correct answer is 7/13. A negative exponent means a reciprocal: $13^{-1} = \frac{1}{13}$, so $g(13) = 7 \cdot \frac{1}{13} = \frac{7}{13}$. Only $x$ has the exponent $-1$, so 7 stays on the top. A negative exponent does not make the number negative.
 
 12.
 
@@ -1195,7 +1195,7 @@ Answer: 5.5
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 5.5. Let $u = x - 3$: $4u = 11 + 2u$. Subtract $2u$: $2u = 11$, so $u = 5.5$.
+Explanation: The correct answer is 5.5. Let $u = x - 3$: $4u = 11 + 2u$. Subtract $2u$: $2u = 11$, so $u = 5.5$. The question asks for $x - 3$, so we can stop here. The value of $x$ is 8.5, but that is not the answer.
 
 16.
 
@@ -1209,7 +1209,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice B is correct. $p = \frac{141}{125}\cdot 100 = 1.128\cdot 100 = 112.8$. Choice D is the percent increase, not the percent of the 1980 value.
+Explanation: Choice B is correct. $p = \frac{141}{125}\cdot 100 = 1.128\cdot 100 = 112.8$. Choice D is the percent increase, not the percent of the 1980 value. The year 1980 comes after “of,” so 125 goes on the bottom of the fraction. The value for 1990 is larger, so $p$ must be greater than 100. Choice C, 16.0, is only the difference, $141 - 125$.
 
 17.
 
@@ -1362,7 +1362,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. Line $k$ has slope 4. A perpendicular slope is the negative reciprocal: $-\frac{1}{4}$.
+Explanation: Choice B is correct. Line $k$ has slope 4. A perpendicular slope is the negative reciprocal: $-\frac{1}{4}$. “Negative reciprocal” means that we turn the fraction upside down and change the sign: $4 = \frac{4}{1}$ becomes $-\frac{1}{4}$. Choice D is the slope of a parallel line.
 
 6.
 
@@ -1541,7 +1541,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice D is correct. For $(6, 7)$: $6 > 3$ and $7 > 5$, so the point satisfies $x > 3$, $y > 5$.
+Explanation: Choice D is correct. For $(6, 7)$: $6 > 3$ and $7 > 5$, so the point satisfies $x > 3$, $y > 5$. The first number, 6, is $x$, and the second number, 7, is $y$. A point is a solution only when *both* inequalities are true. In Choices A and B, $6 < 3$ is false, and in Choice C, $7 < 5$ is false.
 
 18.
 

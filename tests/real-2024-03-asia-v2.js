@@ -1013,7 +1013,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. Substitute $x = -2$: $g(-2) = -7(-2) + 80 = 14 + 80 = 94$.
+Explanation: Choice D is correct. Substitute $x = -2$: $g(-2) = -7(-2) + 80 = 14 + 80 = 94$. Remember that a negative number times a negative number is positive. Choice B, 66, comes from $-14 + 80$, which has the wrong sign.
 
 3.
 
@@ -1027,7 +1027,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Choice A is correct. Only 1 of the 12 equally likely faces shows a 2, so the probability is $\frac{1}{12}$.
+Explanation: Choice A is correct. Only 1 of the 12 equally likely faces shows a 2, so the probability is $\frac{1}{12}$. Probability is the number of results that we want divided by the number of all possible results. Choice B confuses the number 2 on the face with the number of faces. Choice D is the probability of *not* rolling a 2.
 
 4.
 
@@ -1037,7 +1037,7 @@ Answer: 28
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 28. Both sides have $6x$, so the equation has infinitely many solutions only when the constants also match: $k = 28$.
+Explanation: The correct answer is 28. Both sides have $6x$, so the equation has infinitely many solutions only when the constants also match: $k = 28$. When $k = 28$, the two sides are exactly the same, so every value of $x$ works. If $k$ were any other number, the equation would have no solution.
 
 5.
 
@@ -1051,7 +1051,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice B is correct. To find $10\%$ of $490$, multiply: $490 \times 0.10 = 49$. Jasmin saved $49$ bean pods.
+Explanation: Choice B is correct. To find $10\%$ of $490$, multiply: $490 \times 0.10 = 49$. Jasmin saved $49$ bean pods. Another way: $10\%$ is one tenth, so divide 490 by 10.
 
 6.
 
@@ -1061,7 +1061,7 @@ Answer: 10.8
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 10.8. Divide by 1,760 yards per mile: $\frac{19{,}008}{1{,}760} = 10.8$ miles per hour.
+Explanation: The correct answer is 10.8. Divide by 1,760 yards per mile: $\frac{19{,}008}{1{,}760} = 10.8$ miles per hour. A mile is much longer than a yard, so the number of miles must be much smaller than the number of yards. This is why we divide and do not multiply.
 
 7.
 
@@ -1107,7 +1107,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice B is correct. Set the right sides equal: $3x + 4 = 2x + 9$, so $x = 5$.
+Explanation: Choice B is correct. Set the right sides equal: $3x + 4 = 2x + 9$, so $x = 5$. Check: $3(5) + 4 = 19$ and $2(5) + 9 = 19$. Choice D adds 4 and 9 but should subtract them.
 
 10.
 
@@ -1281,7 +1281,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Choice B is correct. $g(x) = f(x + 2) = 8(7)^{x + 2} = 8 \cdot 7^2 \cdot 7^x = 8 \cdot 49 \cdot 7^x = 392(7)^x$.
+Explanation: Choice B is correct. $g(x) = f(x + 2) = 8(7)^{x + 2} = 8 \cdot 7^2 \cdot 7^x = 8 \cdot 49 \cdot 7^x = 392(7)^x$. Remember that $7^{x+2} = 7^x \cdot 7^2$. Choice A multiplies 8 by 2, but the 2 is in the exponent, so we must multiply by $7^2 = 49$.
 
 ## Math Module 2 | 35
 1.
@@ -1342,7 +1342,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Choice B is correct. Factor: $x(6r - 3) = 54$. There is no solution when the coefficient of $x$ is 0 (then $0 = 54$): $6r - 3 = 0$, so $r = \frac{1}{2}$.
+Explanation: Choice B is correct. Factor: $x(6r - 3) = 54$. There is no solution when the coefficient of $x$ is 0 (then $0 = 54$): $6r - 3 = 0$, so $r = \frac{1}{2}$. In general, “number times $x$ = another number” has no solution only when the first number is 0 and the second is not. Choice C, 2, turns the fraction $\frac{3}{6}$ upside down.
 
 5.
 
@@ -1352,7 +1352,7 @@ Answer: 729
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: The correct answer is 729. Second webinar: $0.54\cdot 3{,}750 = 2{,}025$. All three: $0.36\cdot 2{,}025 = 729$.
+Explanation: The correct answer is 729. Second webinar: $0.54\cdot 3{,}750 = 2{,}025$. All three: $0.36\cdot 2{,}025 = 729$. The third percentage is of the 2,025 people in the second webinar, not of all 3,750. This is why we multiply one step at a time.
 
 6.
 
@@ -1394,7 +1394,7 @@ Answer: 22
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 22. Treat $13 - 5x$ as one quantity $u$: $-7u + 3 = -8u + 25$. Add $8u$ and subtract 3: $u = 22$.
+Explanation: The correct answer is 22. Treat $13 - 5x$ as one quantity $u$: $-7u + 3 = -8u + 25$. Add $8u$ and subtract 3: $u = 22$. You do not need to find $x$. The question asks for the whole expression $13 - 5x$, which is $u$.
 
 9.
 
@@ -1408,7 +1408,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice B is correct. “4 less than 8 times $n$“ is $8n - 4$. Since this is the minimum value of $x$, $x \ge 8n - 4$.
+Explanation: Choice B is correct. “4 less than 8 times $n$” means $8n - 4$: first take 8 times $n$, and then subtract 4. This is the *minimum* value, so $x$ can be equal to it or greater: $x \ge 8n - 4$. Choice A makes $8n - 4$ the maximum. Choices C and D subtract in the wrong order.
 
 10.
 

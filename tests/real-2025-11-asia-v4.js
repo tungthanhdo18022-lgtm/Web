@@ -1044,7 +1044,7 @@ Answer: 4500
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 4500. Each meter is 10 decimeters, so multiply by 10: $450 \times 10 = 4{,}500$ decimeters.
+Explanation: The correct answer is 4500. Each meter is 10 decimeters, so multiply by 10: $450 \times 10 = 4{,}500$ decimeters. A decimeter is shorter than a meter, so the number of decimeters must be larger. This is why we multiply and do not divide.
 
 4.
 
@@ -1054,7 +1054,7 @@ Answer: 15
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 15. Substitute $y = 14$: $58 = 2x + 28$, so $2x = 30$ and $x = 15$.
+Explanation: The correct answer is 15. Substitute $y = 14$: $58 = 2x + 28$, so $2x = 30$ and $x = 15$. Check: $2(15) + 2(14) = 30 + 28 = 58$. Remember that a rectangle has two lengths and two widths.
 
 5.
 
@@ -1120,7 +1120,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Choice B is correct. Square X has area $9^2 = 81$. The total is $81 + 32 = 113$ square centimeters. Choice D is the square alone.
+Explanation: Choice B is correct. Square X has area $9^2 = 81$. The total is $81 + 32 = 113$ square centimeters. Choice D is the square alone. Be careful: the 9 is the length of a side, so we must square it, but the 32 is already an area. Choice C, 82, does not add the area of the rectangle.
 
 10.
 
@@ -1168,7 +1168,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Subtracting $4c$ gives $b^2=7d−4c$, and taking the square root of both sides gives $b=\pm\sqrt{7d−4c}$.
+Explanation: Choice D is correct. First subtract $4c$ from both sides: $b^2 = 7d - 4c$. Then take the square root of both sides: $b = \pm\sqrt{7d - 4c}$. We need $\pm$ because both a positive and a negative number can have the same square. Choices A and B divide by 2, but the opposite of squaring is taking the square root. Choice C adds $4c$ but should subtract it.
 
 13.
 
@@ -1355,7 +1355,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice D is correct. Her total miles, $4 + x$, must be at least 16: $4 + x \ge 16$.
+Explanation: Choice D is correct. Her total miles, $4 + x$, must be at least 16: $4 + x \ge 16$. “At least” means “equal to or greater than,” so we need $\ge$. Choice B would mean 16 miles or fewer. Choices A and C subtract the new miles, but they should be added.
 
 2.
 
@@ -1422,7 +1422,7 @@ Answer: -2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is -2. Solve for $y$: $y = -2x + 11$, so the slope is $-2$.
+Explanation: The correct answer is -2. Solve for $y$: $y = -2x + 11$, so the slope is $-2$. We must first get $y$ alone. Be careful: the slope is $-2$, not $2$, because $2x$ moves to the other side and changes its sign.
 
 6.
 
@@ -1505,7 +1505,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice A is correct. An absolute value is never negative, so $|4x - 3|$ can never equal $-9$. The equation has no solution.
+Explanation: Choice A is correct. An absolute value is never negative, so $|4x - 3|$ can never equal $-9$. The equation has no solution. An absolute value is a distance from 0, so it is always 0 or positive. There would be two solutions (Choice C) if the right side were $+9$, and one solution (Choice B) if it were 0.
 
 11.
 

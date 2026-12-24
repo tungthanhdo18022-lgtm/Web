@@ -1302,7 +1302,7 @@ Answer: 7
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is $7$. Set the function equal to $140$: $20x = 140$. Divide both sides by 20: $x = 7$.
+Explanation: The correct answer is $7$. Set the function equal to $140$: $20x = 140$. Divide both sides by 20: $x = 7$. Check: $20(7) = 140$. Be careful: 140 is the value of the function, not the value of $x$, so we do not multiply 20 by 140.
 
 20.
 

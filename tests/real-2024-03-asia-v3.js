@@ -992,7 +992,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. The cat eats 31 calories for each of its $x$ pounds, which is $31x$, plus 14 more: $c = 31x + 14$. Choice A swaps the two numbers.
+Explanation: Choice B is correct. The cat eats 31 calories for each of its $x$ pounds, which is $31x$, plus 14 more: $c = 31x + 14$. Choice A swaps the two numbers. Choice C forgets the extra 14 calories, and Choice D adds 31 and 14, as if both were for each pound.
 
 2.
 
@@ -1006,7 +1006,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Choice A is correct. Multiply the side length by the scale factor: $13 \cdot 3 = 39$ inches.
+Explanation: Choice A is correct. Multiply the side length by the scale factor: $13 \cdot 3 = 39$ inches. A scale factor means that we multiply. Choice B adds 3, and Choice D subtracts 3.
 
 3.
 
@@ -1020,7 +1020,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Choice A is correct. $x = \frac{24}{100}y$. Multiply both sides by $\frac{100}{24}$: $y = \frac{100}{24}x$.
+Explanation: Choice A is correct. $x = \frac{24}{100}y$. Multiply both sides by $\frac{100}{24}$: $y = \frac{100}{24}x$. Since $x$ is only a small part of $y$, $y$ must be greater than $x$, and $\frac{100}{24}$ is greater than 1. Choice C forgets that $24\%$ means 24 out of 100. Choice D uses $100 - 24 = 76$.
 
 4.
 
@@ -1030,7 +1030,7 @@ Answer: 186
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 186. Each fathom is 6 feet, so $31 \cdot 6 = 186$ feet.
+Explanation: The correct answer is 186. Each fathom is 6 feet, so $31 \cdot 6 = 186$ feet. A foot is smaller than a fathom, so we need more feet than fathoms. This is why we multiply and do not divide.
 
 5.
 
@@ -1044,7 +1044,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice C is correct. Substitute $x = 10$: $g(10) = \sqrt{8 \cdot 10 + 1} = \sqrt{81} = 9$. Choice D forgets to take the square root.
+Explanation: Choice C is correct. Substitute $x = 10$: $g(10) = \sqrt{8 \cdot 10 + 1} = \sqrt{81} = 9$. Choice D forgets to take the square root. Do the part under the root first: multiply, add 1, and then take the square root. Choice B divides 81 by 8, which is not part of the function.
 
 6.
 
@@ -1058,7 +1058,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. Substitute $x = 8$: $f(8) = \frac{1}{2}(8 + 10) = \frac{1}{2}(18) = 9$. Choice C forgets to multiply by $\frac{1}{2}$.
+Explanation: Choice D is correct. Substitute $x = 8$: $f(8) = \frac{1}{2}(8 + 10) = \frac{1}{2}(18) = 9$. Choice C forgets to multiply by $\frac{1}{2}$. Choice A, 36, multiplies 18 by 2 but should divide by 2.
 
 7.
 
@@ -1088,7 +1088,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice A is correct. $f(5)$ is the predicted annual revenue 5 years after the company started selling online, and it is about 648,650 dollars.
+Explanation: Choice A is correct. $f(5)$ is the predicted annual revenue 5 years after the company started selling online, and it is about 648,650 dollars. The number in the parentheses, 5, is the time in years. The result is the revenue itself, not how much it increased, so Choice B is wrong. Choices C and D use 5 as a multiplier or a percent, but it is a number of years.
 
 9.
 
@@ -1102,7 +1102,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D is correct. Combine $4x + 3x = 7x$: $7x + 11 = 7x + 12$. Subtract $7x$: $11 = 12$, which is false, so there are no solutions.
+Explanation: Choice D is correct. Combine $4x + 3x = 7x$: $7x + 11 = 7x + 12$. Subtract $7x$: $11 = 12$, which is false, so there are no solutions. The two sides have the same number of $x$’s but different constants, so they can never be equal. If the constants were also the same, there would be infinitely many solutions.
 
 10.
 
@@ -1128,7 +1128,7 @@ Answer: 60
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 60. The bear must lose $322 - 280 = 42$ pounds. At 0.7 pound per day, that takes $\frac{42}{0.7} = 60$ days.
+Explanation: The correct answer is 60. The bear must lose $322 - 280 = 42$ pounds. At 0.7 pound per day, that takes $\frac{42}{0.7} = 60$ days. First find how much weight the bear lost, and then divide by the weight lost each day. Check: $60 \cdot 0.7 = 42$ and $322 - 42 = 280$.
 
 12.
 
@@ -1144,7 +1144,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice B is correct. $x = 1$ is 1 year after 2004, which is 2005, and $y = 3.21$ thousand is 3,210 people.
+Explanation: Choice B is correct. $x = 1$ is 1 year after 2004, which is 2005, and $y = 3.21$ thousand is 3,210 people. The first number, 1, counts years after 2004, so it is not the year 2004 itself (Choice A). The second number is in thousands, so we multiply 3.21 by 1,000.
 
 13.
 
@@ -1162,7 +1162,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Choice C is correct. In the figure, the base $AC$ is 10 cm. Area $= \frac{1}{2}bh$, so $60 = \frac{1}{2}(10)h = 5h$, which gives $h = 12$ cm.
+Explanation: Choice C is correct. In the figure, the base $AC$ is 10 cm. Area $= \frac{1}{2}bh$, so $60 = \frac{1}{2}(10)h = 5h$, which gives $h = 12$ cm. Choice A, 6, comes from $60 \div 10$, which forgets the $\frac{1}{2}$ in the formula. Check: $\frac{1}{2}(10)(12) = 60$.
 
 14.
 
@@ -1224,7 +1224,7 @@ Answer: 16
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: The correct answer is 16. Circle A has radius $\sqrt{4} = 2$, so circle B has radius 4 and $k = 4^2 = 16$.
+Explanation: The correct answer is 16. Circle A has radius $\sqrt{4} = 2$, so circle B has radius 4 and $k = 4^2 = 16$. In a circle’s equation, the number on the right is the radius *squared*. So do not simply double 4; first double the radius, and then square it.
 
 19.
 
@@ -1234,7 +1234,7 @@ Answer: 23
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The correct answer is 23. Since $V = Bh$, $115 = 5B$, so $B = \frac{115}{5} = 23$ square centimeters.
+Explanation: The correct answer is 23. Since $V = Bh$, $115 = 5B$, so $B = \frac{115}{5} = 23$ square centimeters. Check: $23 \cdot 5 = 115$ cubic centimeters, which is the given volume.
 
 20.
 
@@ -1291,7 +1291,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: Choice A is correct. The tallest bar is Plot 3, which reaches 80 trees.
+Explanation: Choice A is correct. The tallest bar is Plot 3, which reaches 80 trees. “Maximum” means the largest value, so look for the tallest bar and read its height on the vertical axis. The other choices are smaller than 80.
 
 2.
 
@@ -1305,7 +1305,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice B is correct. The channel starts with 67 subscribers and the number is multiplied by 2 each day, so after $d$ days $n = 67(2)^d$.
+Explanation: Choice B is correct. The channel starts with 67 subscribers and the number is multiplied by 2 each day, so after $d$ days $n = 67(2)^d$. “Doubled” means multiplied by 2, and this happens $d$ times, so 2 has the exponent $d$. Choice C divides by 2 each day, so the number would go down.
 
 3.
 
@@ -1359,7 +1359,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. Write $f(x) = \frac{2}{3}x + b$. Substitute $(15, 14)$: $\frac{2}{3}\cdot 15 + b = 14$, so $10 + b = 14$ and $b = 4$.
+Explanation: Choice D is correct. Write $f(x) = \frac{2}{3}x + b$. Substitute $(15, 14)$: $\frac{2}{3}\cdot 15 + b = 14$, so $10 + b = 14$ and $b = 4$. Choice C uses 14 as the $y$-intercept, but 14 is the value of $y$ when $x = 15$, not when $x = 0$.
 
 6.
 
@@ -1375,7 +1375,7 @@ Skill: Functions & Function Notation
 Difficulty: Easy
 Explanation: Choice C is correct. Simplify: $g(x) = (7x - 5) - (5x - 2) = 2x - 3$.
 
-The $x$-intercept is where $g(x) = 0$: $2x - 3 = 0$, so $x = \frac{3}{2}$.
+The $x$-intercept is where $g(x) = 0$: $2x - 3 = 0$, so $x = \frac{3}{2}$. Be careful with the signs: subtracting $(5x - 2)$ changes $-2$ into $+2$. Choice D forgets this and uses $2x - 7$.
 
 7.
 
@@ -1389,7 +1389,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: Choice B is correct. Divide both sides by $4(b + 3)$: $a = \frac{x}{4(b + 3)}$.
+Explanation: Choice B is correct. Divide both sides by $4(b + 3)$: $a = \frac{x}{4(b + 3)}$. Here 4 and $(b + 3)$ both multiply $a$, so we divide by both of them. Choice A subtracts $(b + 3)$ but should divide by it. Choice C has the fraction upside down.
 
 8.
 
@@ -1549,7 +1549,7 @@ Answer: 3
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 3. Set $8x = 24$ and divide both sides by 8: $x = 3$.
+Explanation: The correct answer is 3. Set $8x = 24$ and divide both sides by 8: $x = 3$. Be careful: 24 is the value of $g(x)$, the output. We need the input $x$. Check: $8(3) = 24$.
 
 19.
 

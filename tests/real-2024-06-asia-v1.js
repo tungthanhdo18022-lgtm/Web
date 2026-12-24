@@ -995,7 +995,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. Substitute $w = 10$: $d = 29\cdot 10 + 100 = 390$.
+Explanation: Choice B is correct. Substitute $w = 10$: $d = 29\cdot 10 + 100 = 390$. Choice C adds 150 but should add 100. Each week adds \$29, so 10 weeks add \$290, and the equation adds \$100 more.
 
 2.
 
@@ -1009,7 +1009,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice A is correct. Carrie has 3 times as much as Marjani: $c = 3m$. Together they have \$28: $c + m = 28$. Choice B reverses who has more.
+Explanation: Choice A is correct. Carrie has 3 times as much as Marjani: $c = 3m$. Together they have \$28: $c + m = 28$. Choice B reverses who has more. To check, try the numbers: Marjani has \$7 and Carrie has \$21. Then $21 = 3 \cdot 7$ and $21 + 7 = 28$. Choices C and D mix up 3 and 28.
 
 3.
 
@@ -1020,7 +1020,7 @@ Answer: 29
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 29. $x^2 = 29^2$, so $x = 29$ or $x = -29$. The positive solution is 29.
+Explanation: The correct answer is 29. $x^2 = 29^2$, so $x = 29$ or $x = -29$. The positive solution is 29. You do not need to multiply $29 \cdot 29$. If you do, you must take the square root again: $\sqrt{841} = 29$.
 
 4.
 
@@ -1060,7 +1060,7 @@ Answer: 50
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 50. Substitute $x = 2$: $f(2) = 2^2 + 2 + 44 = 4 + 2 + 44 = 50$.
+Explanation: The correct answer is 50. Substitute $x = 2$: $f(2) = 2^2 + 2 + 44 = 4 + 2 + 44 = 50$. Replace every $x$ with 2, not only the first one. Do the exponent first: $2^2 = 4$.
 
 7.
 
@@ -1090,7 +1090,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice B is correct. To find $10\%$ of $490$, multiply: $490 \times 0.10 = 49$. Jasmin saved $49$ bean pods.
+Explanation: Choice B is correct. To find $10\%$ of $490$, multiply: $490 \times 0.10 = 49$. Jasmin saved $49$ bean pods. Another way: $10\%$ is one tenth, so divide 490 by 10.
 
 9.
 
@@ -1105,7 +1105,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice B is correct. Divide both sides by 6: $3x - 4 = \frac{42}{6} = 7$.
+Explanation: Choice B is correct. Divide both sides by 6: $3x - 4 = \frac{42}{6} = 7$. Choice A subtracts 6 from 42 but should divide by 6. Choice C is the result of multiplying: $6 \cdot 4 = 24$, but then $3x$ should also be multiplied by 6, which gives $18x - 24 = 42$.
 
 10.
 
@@ -1119,7 +1119,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice C is correct. $y = 0$ when $x = -8$, 11 or $-12$, so $(11, 0)$ is an $x$-intercept. Choices B and D are on the $y$-axis, not the $x$-axis.
+Explanation: Choice C is correct. $y = 0$ when $x = -8$, 11 or $-12$, so $(11, 0)$ is an $x$-intercept. Choices B and D are on the $y$-axis, not the $x$-axis. An $x$-intercept always has $y = 0$, so its second number is 0. Choice A has $x = 1$, but then $y = (9)(-10)(13)$, which is not 0.
 
 11.
 
@@ -1133,7 +1133,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Choice D is correct. The sides get longer only if the scale factor is greater than 1. Of the choices, only $\frac{44}{43}$ is greater than 1.
+Explanation: Choice D is correct. The sides get longer only if the scale factor is greater than 1. Of the choices, only $\frac{44}{43}$ is greater than 1. If $k = 1$, the sides stay the same (Choice C). If $k$ is smaller than 1, as in Choice B, the sides get shorter. If $k = 0$, there is no triangle.
 
 12.
 
@@ -1173,7 +1173,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. $y$ is the number of visits and each visit earns 6 points, so $6y$ is the total points from visits. Choice B describes $y$, not $6y$.
+Explanation: Choice D is correct. $y$ is the number of visits and each visit earns 6 points, so $6y$ is the total points from visits. Choice B describes $y$, not $6y$. In the same way, $2x$ is the points from calls (Choice C), and $x$ is the number of calls (Choice A).
 
 15.
 
@@ -1189,7 +1189,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice D is correct. Infinitely many solutions means the second equation is the same line, so it has the same slope and the same $y$-intercept: $b = 7$.
+Explanation: Choice D is correct. Infinitely many solutions means the second equation is the same line, so it has the same slope and the same $y$-intercept: $b = 7$. If only the slopes were the same, the lines would be parallel and there would be no solution. For infinitely many solutions, both numbers must match, so $m = \frac{2}{5}$ and $b = 7$.
 
 16.
 
@@ -1237,7 +1237,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice A is correct. From $x = -2$ to $x = 0$, $y$ goes from $n + 71$ to $n$. Slope $= \frac{n - (n + 71)}{0 - (-2)} = \frac{-71}{2} = -\frac{71}{2}$.
+Explanation: Choice A is correct. From $x = -2$ to $x = 0$, $y$ goes from $n + 71$ to $n$. Slope $= \frac{n - (n + 71)}{0 - (-2)} = \frac{-71}{2} = -\frac{71}{2}$. The constant $n$ cancels, so it cannot be in the answer. Choice B turns the fraction upside down: the change in $y$ must be on the top.
 
 19.
 
@@ -1247,7 +1247,7 @@ Answer: 36864
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The correct answer is 36864. When side lengths are multiplied by 192, the area is multiplied by $192^2 = 36{,}864$, so $k = 36{,}864$.
+Explanation: The correct answer is 36864. When side lengths are multiplied by 192, the area is multiplied by $192^2 = 36{,}864$, so $k = 36{,}864$. Area is length times width, and both of them become 192 times as long. So the area is multiplied by 192 two times, not one time.
 
 20.
 
@@ -1318,7 +1318,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice B is correct. At the $y$-intercept, $x = 0$: $y = 6(0)^2 + 3(0) + 4 = 4$, so the intercept is $(0, 4)$.
+Explanation: Choice B is correct. At the $y$-intercept, $x = 0$: $y = 6(0)^2 + 3(0) + 4 = 4$, so the intercept is $(0, 4)$. The $y$-intercept is always the constant, the number without $x$. Choice A uses the number in front of $x$, and Choice C uses the number in front of $x^2$.
 
 3.
 
@@ -1328,7 +1328,7 @@ Answer: 12
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 12. From $2x + 5 = 9$, $2x = 4$ and $x = 2$. Then $8x - 4 = 16 - 4 = 12$.
+Explanation: The correct answer is 12. From $2x + 5 = 9$, $2x = 4$ and $x = 2$. Then $8x - 4 = 16 - 4 = 12$. Be careful: 2 is the value of $x$, but the question asks for $8x - 4$. So put 2 back into this expression.
 
 4.
 
@@ -1374,7 +1374,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Choice B is correct. Exterior angle $PRS$ equals the sum of the remote interior angles: $158 = 114 + \angle QPR$, so $\angle QPR = 44^\circ$.
+Explanation: Choice B is correct. Exterior angle $PRS$ equals the sum of the remote interior angles: $158 = 114 + \angle QPR$, so $\angle QPR = 44^\circ$. Another way: angle $PRQ$ is $180^\circ - 158^\circ = 22^\circ$, so angle $QPR$ is $180^\circ - 114^\circ - 22^\circ = 44^\circ$. Choice D stops at $22^\circ$. Choice A is $180^\circ - 114^\circ$.
 
 7.
 
@@ -1388,7 +1388,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice C is correct. The $y$-intercept is $f(0) = 60$: before making any candles, Sarah had about 60 ounces of wax. Choice A describes the slope.
+Explanation: Choice C is correct. The $y$-intercept is $f(0) = 60$: before making any candles, Sarah had about 60 ounces of wax. Choice A describes the slope. The slope is $-12$, so she used 12 ounces for each candle. Choice B mixes up the two numbers, and so does Choice D.
 
 8.
 
@@ -1403,7 +1403,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Choice D is correct. Multiply both sides by $\frac{11}{b}$: $\frac{11ak}{b} = 14 + m$. Subtract 14: $m = \frac{11ak}{b} - 14$.
+Explanation: Choice D is correct. Multiply both sides by $\frac{11}{b}$: $\frac{11ak}{b} = 14 + m$. Subtract 14: $m = \frac{11ak}{b} - 14$. Choice A subtracts 14 too early: $\frac{11}{b}$ should multiply only $ak$, and 14 is subtracted after that. Choice C forgets to divide by $\frac{b}{11}$.
 
 9.
 
@@ -1417,7 +1417,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Choice C is correct. $10{,}000 = 10^4$, so $3x - 7 = 4$. Then $3x = 11$ and $x = \frac{11}{3}$.
+Explanation: Choice C is correct. $10{,}000 = 10^4$, so $3x - 7 = 4$. Then $3x = 11$ and $x = \frac{11}{3}$. When two powers have the same base, the exponents must be equal. Choice A, 3, comes from using $10^2$, and Choice D uses 4, which is the exponent, not $x$.
 
 10.
 

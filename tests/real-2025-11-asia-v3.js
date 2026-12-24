@@ -1433,7 +1433,7 @@ Answer: 0.3
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is $0.3$. Subtract $2.5$ from both sides: $x = 2.8 - 2.5 = 0.3$. (You can also enter $3/10$.)
+Explanation: The correct answer is $0.3$. Subtract $2.5$ from both sides: $x = 2.8 - 2.5 = 0.3$. (You can also enter $3/10$.) Check: $2.5 + 0.3 = 2.8$.
 
 6.
 

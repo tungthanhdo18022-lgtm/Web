@@ -1146,7 +1146,7 @@ Answer: 13
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: The correct answer is 13. The $x$-intercepts are where $y = 0$: $x = 13$, $x = -7$ and $x = -4$. The greatest is 13.
+Explanation: The correct answer is 13. The $x$-intercepts are where $y = 0$: $x = 13$, $x = -7$ and $x = -4$. The greatest is 13. The signs change: $(x - 13)$ gives $+13$, but $(x + 7)$ and $(x + 4)$ give negative numbers. The 2 in front does not give an intercept.
 
 12.
 
@@ -1363,7 +1363,7 @@ Answer: 28500
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 28500. One leuga is 7,500 pedes, so multiply the number of leugas by 7,500: $3.8 \times 7{,}500 = 28{,}500$ pedes.
+Explanation: The correct answer is 28500. One leuga is 7,500 pedes, so multiply the number of leugas by 7,500: $3.8 \times 7{,}500 = 28{,}500$ pedes. A leuga is much longer than a pes, so there are many more pedes. This is why we multiply and do not divide.
 
 6.
 
@@ -1411,7 +1411,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. The slope of line $q$ is $-\frac{1}{7}$. A perpendicular slope is the negative reciprocal: $7$.
+Explanation: Choice B is correct. The slope of line $q$ is $-\frac{1}{7}$. A perpendicular slope is the negative reciprocal: $7$. “Negative reciprocal” means that we turn the fraction upside down and change the sign: $-\frac{1}{7}$ becomes $+7$. Choice C comes from $-\frac{1}{4}$, but this is the $y$-intercept, not the slope.
 
 9.
 
@@ -1443,7 +1443,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice B is correct. Set each factor equal to 0: $x - 12 = 0$ gives $x = 12$ (the other solution is 7).
+Explanation: Choice B is correct. Set each factor equal to 0: $x - 12 = 0$ gives $x = 12$ (the other solution is 7). Check: $(12 - 12)(12 - 7) = 0 \cdot 5 = 0$. Choice C adds 12 and 7, and Choice D multiplies them. Choice A gives $(-12)(-7) = 84$, not 0.
 
 11.
 
@@ -1467,7 +1467,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Choice D is correct. With center $(7, 1)$ and radius 5, the equation is $(x - 7)^2 + (y - 1)^2 = 5^2 = 25$. Choice B uses $r$ instead of $r^2$.
+Explanation: Choice D is correct. With center $(7, 1)$ and radius 5, the equation is $(x - 7)^2 + (y - 1)^2 = 5^2 = 25$. Choice B uses $r$ instead of $r^2$. The signs in the parentheses are the opposite of the signs in the center. Choices A and C would have the center $(-7, -1)$.
 
 13.
 

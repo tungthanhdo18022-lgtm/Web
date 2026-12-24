@@ -278,7 +278,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The subject is the singular 'border,' so the verb must be singular: 'is' (A). 'Were,' 'are,' and 'have been' are plural.
+Explanation: Choice A is correct. The word “which” refers to “This invisible border,” and “border” is singular. So we need the singular verb “is”: the border *is created* by the solar wind. Choices B (“were”), C (“are”), and D (“have been”) are plural, so they do not agree with “border.”
 
 18.
 
@@ -963,7 +963,7 @@ Answer: 255
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The width is 5 cm, so the length is $8(5)+11=51$ cm. Area $=51\times 5=255$ square centimeters.
+Explanation: The width is 5 cm, so the length is $8(5)+11=51$ cm. Area $=51\times 5=255$ square centimeters. First find the length, and then multiply it by the width. Be careful to multiply before you add: 8 times 5 is 40, and then $40 + 11 = 51$.
 
 7.
 
@@ -1064,7 +1064,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: From $y−8x=0$, $y=8x$. Substituting: $x^2+64x^2=3{,}185$, so $65x^2=3{,}185$, $x^2=49$, and $x<0$ gives $x=−7$; then $y=8(−7)=−56$ (B).
+Explanation: From $y−8x=0$, $y=8x$. Substituting: $x^2+64x^2=3{,}185$, so $65x^2=3{,}185$, $x^2=49$, and $x<0$ gives $x=−7$; then $y=8(−7)=−56$ (B). The condition $x < 0$ tells us to use $-7$, not $7$. Choice D, $-7$, is the value of $x$, but the question asks for $y$.
 
 14.
 
@@ -1077,7 +1077,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The first 3 hours cost 1,050 dollars; the remaining $10−3=7$ hours cost $250$ each: $1{,}050+7(250)=1{,}050+1{,}750=2{,}800$ dollars (B).
+Explanation: The first 3 hours cost 1,050 dollars; the remaining $10−3=7$ hours cost $250$ each: $1{,}050+7(250)=1{,}050+1{,}750=2{,}800$ dollars (B). The first price already covers 3 hours, so we pay extra for only 7 hours. Choice C pays \$250 for all 10 hours. Choice A is only the price of the extra hours.
 
 15.
 
@@ -1220,7 +1220,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is the change per unit of $x$: $g(x+1)−g(x)=2$, so $g(x)=2x+b$. Using $g(9)=11$: $18+b=11$, so $b=−7$ and $g(x)=2x−7$ (D).
+Explanation: The slope is the change per unit of $x$: $g(x+1)−g(x)=2$, so $g(x)=2x+b$. Using $g(9)=11$: $18+b=11$, so $b=−7$ and $g(x)=2x−7$ (D). Check: $2(9) - 7 = 11$. Choices A and B use 9 as the slope, but 9 is an input. Choice C has the right slope, but $2(9) - 18 = 0$, not 11.
 
 2.
 
@@ -1304,7 +1304,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Hard
-Explanation: Multiply out: $46wxy=w−23y+z$. Collect $y$ terms: $46wxy+23y=w+z$, so $y(46wx+23)=w+z$ and $y=\frac{w+z}{23(2wx+1)}$ (D).
+Explanation: Multiply out: $46wxy=w−23y+z$. Collect $y$ terms: $46wxy+23y=w+z$, so $y(46wx+23)=w+z$ and $y=\frac{w+z}{23(2wx+1)}$ (D). The main idea is to bring every term with $y$ to one side and then take $y$ out. Choice C forgets the term $23y$, so the 1 in the denominator is missing. Choices A and B are negative, but all the variables are positive.
 
 8.
 
@@ -1319,7 +1319,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: For the points $(3,5)$, $(7,7)$, and $(12,−5)$, the shoelace formula gives area $=\frac12|3(7−(−5))+7(−5−5)+12(5−7)|=\frac12|36−70−24|=29$ (A).
+Explanation: For the points $(3,5)$, $(7,7)$, and $(12,−5)$, the shoelace formula gives area $=\frac12|3(7−(−5))+7(−5−5)+12(5−7)|=\frac12|36−70−24|=29$ (A). Another way is to draw a rectangle around the triangle. It is 9 units wide and 12 units high, so its area is 108. Then subtract the three right triangles in the corners: $108 - 4 - 30 - 45 = 29$. Choice C, 108, is the area of the whole rectangle.
 
 9.
 
@@ -1375,7 +1375,7 @@ Answer: 72
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Bottled calcium is $0.48\times 36=17.28$ mg/L. That is 24% of the mineral-water concentration, so mineral $=17.28/0.24=72$ mg/L.
+Explanation: Bottled calcium is $0.48\times 36=17.28$ mg/L. That is 24% of the mineral-water concentration, so mineral $=17.28/0.24=72$ mg/L. A quick check: $48\%$ is two times $24\%$, so the mineral water must have two times as much calcium as the tap water: $2 \cdot 36 = 72$.
 
 13.
 
@@ -1388,7 +1388,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Multiply $\frac{k(x+4)}{12}+\frac{x+4}{15}=5$ by 60: $5k(x+4)+4(x+4)=300$, i.e. $(5k+4)(x+4)=300$ (B).
+Explanation: Multiply $\frac{k(x+4)}{12}+\frac{x+4}{15}=5$ by 60: $5k(x+4)+4(x+4)=300$, i.e. $(5k+4)(x+4)=300$ (B). We choose 60 because it is the smallest number that both 12 and 15 divide. First, move $-1$ to the right side: $4 + 1 = 5$, and then $5 \cdot 60 = 300$. You do not need to find $x$ or $k$.
 
 14.
 
@@ -1438,7 +1438,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Increasing $m$ by 1 multiplies $r(m)$ by $(1.037)^4\approx 1.15642$, an increase of about 15.642% (C).
+Explanation: Increasing $m$ by 1 multiplies $r(m)$ by $(1.037)^4\approx 1.15642$, an increase of about 15.642% (C). In one unit of $m$, the exponent $4m$ goes up by 4, so the growth of $3.7\%$ happens 4 times. Choice B, 3.7, counts it only one time.
 
 18.
 
@@ -1453,7 +1453,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: The equation rearranges to $9x^2+45x−r=0$. Its discriminant is $45^2−4(9)(−r)=2{,}025+36r>0$ since $r>0$, so there are two distinct real solutions (C).
+Explanation: The equation rearranges to $9x^2+45x−r=0$. Its discriminant is $45^2−4(9)(−r)=2{,}025+36r>0$ since $r>0$, so there are two distinct real solutions (C). If the discriminant is positive, there are two solutions. If it is 0, there is one, and if it is negative, there are none. Here both $2{,}025$ and $36r$ are positive, so the sum is always positive.
 
 19.
 

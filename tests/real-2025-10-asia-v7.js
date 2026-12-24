@@ -1149,7 +1149,7 @@ Answer: 112
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is $112$. The profit is $300$ dollars, so $5x - 260 = 300$. Add $260$: $5x = 560$. Divide by $5$: $x = 112$ stickers.
+Explanation: The correct answer is $112$. The profit is $300$ dollars, so $5x - 260 = 300$. Add $260$: $5x = 560$. Divide by $5$: $x = 112$ stickers. Check: $5(112) - 260 = 560 - 260 = 300$. Be careful: 300 is the profit, which is $p(x)$, so we do not put it in place of $x$.
 
 10.
 

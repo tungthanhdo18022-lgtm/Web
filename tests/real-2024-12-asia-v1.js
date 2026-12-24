@@ -1430,7 +1430,7 @@ Skill: Functions & Function Notation
 Difficulty: Easy
 Explanation: The correct answer is $3$. The graph passes through $(5, 3)$. In this point, $x = 5$ and $y = 3$.
 
-$f(5)$ is the $y$-value when $x = 5$, so $f(5) = 3$.
+$f(5)$ is the $y$-value when $x = 5$, so $f(5) = 3$. Be careful with the order: the first number in a point is always the input, and the second is always the output.
 
 3.
 

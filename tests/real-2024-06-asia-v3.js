@@ -1016,7 +1016,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice D is correct. Distribute: $6xy \cdot 2x^2 = 12x^3y$ and $6xy \cdot 5y = 30xy^2$.
+Explanation: Choice D is correct. Distribute: $6xy \cdot 2x^2 = 12x^3y$ and $6xy \cdot 5y = 30xy^2$. When we multiply powers of $x$, we add the exponents: $x \cdot x^2 = x^3$. Choices B and C forget to add the exponents. Choice A adds the numbers but should multiply them.
 
 2.
 
@@ -1030,7 +1030,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice B is correct. Every term has a factor of $x^4$: $7x^6 - 2x^5 + 9x^4 = x^4(7x^2 - 2x + 9)$.
+Explanation: Choice B is correct. Every term has a factor of $x^4$: $7x^6 - 2x^5 + 9x^4 = x^4(7x^2 - 2x + 9)$. Take out the smallest power of $x$, which is $x^4$. In Choice A, the term $9x^4$ is lost. In Choice C, 9 is not a factor of 7 or 2.
 
 3.
 
@@ -1044,7 +1044,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice D is correct. The height is $y$, so $y = 61$. The length $x$ is 3 times the height, so $x = 3y$.
+Explanation: Choice D is correct. The height is $y$, so $y = 61$. The length $x$ is 3 times the height, so $x = 3y$. Check: the length is $3 \cdot 61 = 183$ inches, which is longer than the height. Choices A and B make the height 3 times the length. Choice C makes the length 61.
 
 4.
 
@@ -1058,7 +1058,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice A is correct. Slope $-54$ and $y$-intercept 0 give $f(x) = -54x$.
+Explanation: Choice A is correct. Slope $-54$ and $y$-intercept 0 give $f(x) = -54x$. In $f(x) = mx + b$, the slope is $m$, the number in front of $x$. The line passes through $(0, 0)$, so nothing is added at the end. The other choices have different slopes.
 
 5.
 
@@ -1072,7 +1072,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice C is correct. Substitute $x = 18$: $g(18) = \frac{5}{9}(18) - \frac{7}{9} = 10 - \frac{7}{9} = \frac{90}{9} - \frac{7}{9} = \frac{83}{9}$.
+Explanation: Choice C is correct. Substitute $x = 18$: $g(18) = \frac{5}{9}(18) - \frac{7}{9} = 10 - \frac{7}{9} = \frac{90}{9} - \frac{7}{9} = \frac{83}{9}$. Remember to change 10 into ninths before you subtract. Choice D, $\frac{97}{9}$, adds $\frac{7}{9}$ but should subtract it.
 
 6.
 
@@ -1082,7 +1082,7 @@ Answer: 67
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 67. Substitute $x = 2$: $f(2) = 2^2 + 2 + 61 = 4 + 2 + 61 = 67$.
+Explanation: The correct answer is 67. Substitute $x = 2$: $f(2) = 2^2 + 2 + 61 = 4 + 2 + 61 = 67$. Replace every $x$ with 2, not only the first one. Do the exponent first: $2^2 = 4$.
 
 7.
 
@@ -1108,7 +1108,7 @@ Answer: 7
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 7. Line $k$ is $y = 5x - 35$. Set $y = 0$: $5x = 35$, so $x = 7$.
+Explanation: The correct answer is 7. Line $k$ is $y = 5x - 35$. Set $y = 0$: $5x = 35$, so $x = 7$. Be careful: $-35$ is the $y$-intercept, where $x = 0$. For the $x$-intercept, we need $y = 0$. Check: $5(7) - 35 = 0$.
 
 9.
 
@@ -1118,7 +1118,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: The correct answer is 9. Since $k > -6$, $k + 6 \ne 0$, so the factor $(k + 6)$ cancels: $\frac{27}{3} = 9$.
+Explanation: The correct answer is 9. Since $k > -6$, $k + 6 \ne 0$, so the factor $(k + 6)$ cancels: $\frac{27}{3} = 9$. A factor that is on both the top and the bottom can be canceled, because it divides to 1. The number $k$ does not change the answer.
 
 10.
 
@@ -1181,7 +1181,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Choice A is correct. In $(x - h)^2 + (y - k)^2 = r^2$, the center is $(h, k)$. Here the center is $(14, k)$, and $r^2 = 36$, so $r = 6$.
+Explanation: Choice A is correct. In $(x - h)^2 + (y - k)^2 = r^2$, the center is $(h, k)$. Here the center is $(14, k)$, and $r^2 = 36$, so $r = 6$. The signs change: $(x - 14)$ gives $+14$. Choices C and D use 36 as the radius, but 36 is the radius squared. Choice B switches the two coordinates.
 
 14.
 
@@ -1253,7 +1253,7 @@ Answer: 26
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 26. $x(x - 15) = 286$, so $x^2 - 15x - 286 = 0$, which factors as $(x - 26)(x + 11) = 0$. Since $x$ is positive, $x = 26$.
+Explanation: The correct answer is 26. $x(x - 15) = 286$, so $x^2 - 15x - 286 = 0$, which factors as $(x - 26)(x + 11) = 0$. Since $x$ is positive, $x = 26$. Check: the other number is $26 - 15 = 11$, and $26 \cdot 11 = 286$. The second solution, $-11$, is not positive, so we do not use it.
 
 19.
 
@@ -1285,7 +1285,7 @@ Answer: 24
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: The correct answer is 24. $a = 28c$ and $c = 0.25b$, so $b = 4c$. Then $a - b = 28c - 4c = 24c$, so $w = 24$.
+Explanation: The correct answer is 24. $a = 28c$ and $c = 0.25b$, so $b = 4c$. Then $a - b = 28c - 4c = 24c$, so $w = 24$. Remember that $2{,}800\% = 28$ and $25\% = 0.25$. We write both $a$ and $b$ with $c$, so that $c$ is the only letter left on the right side.
 
 21.
 
@@ -1376,7 +1376,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Choice A is correct. Density is mass divided by volume: $\frac{308}{28} = 11$ grams per cubic centimeter.
+Explanation: Choice A is correct. Density is mass divided by volume: $\frac{308}{28} = 11$ grams per cubic centimeter. The unit “grams per cubic centimeter” tells us what to do: grams divided by cubic centimeters. Choice B subtracts, Choice C adds, and Choice D multiplies the two numbers.
 
 5.
 
@@ -1451,7 +1451,7 @@ Answer: 3
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The correct answer is 3. $c^6 = 9c^4$. Divide both sides by $c^4$: $c^2 = 9$, so $c = 3$ (since $c > 1$).
+Explanation: The correct answer is 3. $c^6 = 9c^4$. Divide both sides by $c^4$: $c^2 = 9$, so $c = 3$ (since $c > 1$). When we divide powers with the same base, we subtract the exponents: $6 - 4 = 2$. The number $-3$ also gives $c^2 = 9$, but $c$ must be greater than 1.
 
 10.
 
@@ -1469,7 +1469,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Choice C is correct. In the figure, the side opposite the angle $x^\circ$ is 63 and the hypotenuse is 73. So $\sin x^\circ = \frac{63}{73}$.
+Explanation: Choice C is correct. In the figure, the side opposite the angle $x^\circ$ is 63 and the hypotenuse is 73. So $\sin x^\circ = \frac{63}{73}$. Remember: sine is opposite over hypotenuse. A sine value can never be greater than 1, so Choice D is not possible.
 
 11.
 
@@ -1605,7 +1605,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Choice A is correct. A $676\%$ increase adds $6.76k$ to the original $k$: $k + 6.76k = 7.76k$. Choice B is only the increase, not the new mass.
+Explanation: Choice A is correct. A $676\%$ increase adds $6.76k$ to the original $k$: $k + 6.76k = 7.76k$. Choice B is only the increase, not the new mass. A $676\%$ increase means that the kangaroo keeps the old mass ($100\%$) and gains $676\%$ more, which is $776\%$ in total. Choice D would make it much lighter.
 
 20.
 

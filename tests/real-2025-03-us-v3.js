@@ -29,7 +29,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice A is correct. The narrator sets the keys down “on the bowl,” so “place” means put. Unfold, remove and rank do not describe setting keys down.
+Explanation: Choice A is correct. The narrator comes home, drops the bag, and puts the keys down “on the bowl.” So here “place” means “put.” Choice B, “remove,” is the opposite, because it means to take something away. Choice C, “rank,” means to give something a position in an order, which is another meaning of “place” but does not fit keys. Choice D, “unfold,” means to open something that is folded.
 
 2.
 
@@ -993,7 +993,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice C is correct. Substitute $(-2, 0)$: $0 < -2(-2) + 14 = 18$ is true. The others fail: $15 < 14$, $17 < 16$, and $-1 < -2$ are all false.
+Explanation: Choice C is correct. Substitute $(-2, 0)$: $0 < -2(-2) + 14 = 18$ is true. The others fail: $15 < 14$, $17 < 16$, and $-1 < -2$ are all false. To check a point, put the first number in place of $x$ and the second in place of $y$. Be careful with Choice D: $-1$ is greater than $-2$, so this point is not a solution.
 
 4.
 
@@ -1004,7 +1004,7 @@ Answer: 70
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 70. $x - 35 = 1$ or $x - 35 = -1$, so $x = 36$ or $x = 34$. The sum is $36 + 34 = 70$.
+Explanation: The correct answer is 70. $x - 35 = 1$ or $x - 35 = -1$, so $x = 36$ or $x = 34$. The sum is $36 + 34 = 70$. Remember that both $1^2$ and $(-1)^2$ are 1, so there are two solutions. They are the same distance from 35, so the sum is $2 \cdot 35 = 70$.
 
 5.
 
@@ -1187,7 +1187,7 @@ Answer: 36
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 36. $m(3) = 5 \cdot 3 + 3 = 18$ and $p(3) = 3 - 3 = 0$, so $2m(3) - p(3) = 2 \cdot 18 - 0 = 36$.
+Explanation: The correct answer is 36. $m(3) = 5 \cdot 3 + 3 = 18$ and $p(3) = 3 - 3 = 0$, so $2m(3) - p(3) = 2 \cdot 18 - 0 = 36$. Do each function first. Remember to multiply $m(3)$ by 2 but not $p(3)$.
 
 17.
 
@@ -1274,7 +1274,7 @@ Answer: 64
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: The correct answer is 64. Circle F has radius $\sqrt{36} = 6$, so circle G has radius $6 + 2 = 8$ and $p = 8^2 = 64$.
+Explanation: The correct answer is 64. Circle F has radius $\sqrt{36} = 6$, so circle G has radius $6 + 2 = 8$ and $p = 8^2 = 64$. In a circle’s equation, the number on the right is the radius *squared*. So we cannot just add 2 to 36; first find the radius, add 2, and then square it.
 
 2.
 
@@ -1547,7 +1547,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Choice D is correct. Green items are $25\%$ of the total: $0.25T = 40$, so $T = 160$. Blue items: $0.35\cdot 160 = 56$.
+Explanation: Choice D is correct. Green items are $25\%$ of the total: $0.25T = 40$, so $T = 160$. Blue items: $0.35\cdot 160 = 56$. Another way: green is $25\%$ and blue is $35\%$, so blue is $\frac{35}{25} = 1.4$ times green, and $1.4 \cdot 40 = 56$. Choice A, 14, is $35\%$ of 40.
 
 20.
 

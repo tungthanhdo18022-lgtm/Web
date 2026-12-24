@@ -1416,7 +1416,7 @@ Skill: Linear Functions
 Difficulty: Easy
 Explanation: The correct answer is $-22$. The slope is $m = \frac{10 - 6}{8 - 7} = 4$.
 
-Put the point $(7, 6)$ in $y = 4x + b$: $6 = 28 + b$. So $b = -22$.
+Put the point $(7, 6)$ in $y = 4x + b$: $6 = 28 + b$. So $b = -22$. Check with the other point: $4(8) - 22 = 32 - 22 = 10$. Here $b$ is the $y$-intercept.
 
 ## Math Module 2 | 35
 1.

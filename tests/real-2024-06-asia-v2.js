@@ -1012,7 +1012,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice D is correct. The speed was never below 125 and never above 135 miles per hour: $125 \le s \le 135$.
+Explanation: Choice D is correct. The speed was never below 125 and never above 135 miles per hour: $125 \le s \le 135$. “Between” needs two limits. Choices B and C give only an upper limit, so they would allow very low speeds, such as 50. Choice A is the difference, $135 - 125$, which is not a speed limit.
 
 3.
 
@@ -1026,7 +1026,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D is correct. Notice that $40x$ is $8$ times $5x$. Multiply both sides of $5x = 4$ by $8$: $40x = 32$.
+Explanation: Choice D is correct. Notice that $40x$ is $8$ times $5x$. Multiply both sides of $5x = 4$ by $8$: $40x = 32$. You do not need to find $x$. Choice B adds 8 to 4, but we should multiply: $8 \cdot 4 = 32$.
 
 4.
 
@@ -1040,7 +1040,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice A is correct. $5(x^2 + 8) = 5x^2 + 40$, and $4x^2 + 5x^2 = 9x^2$, so the sum is $x^3 + 9x^2 - 3x + 40$.
+Explanation: Choice A is correct. $5(x^2 + 8) = 5x^2 + 40$, and $4x^2 + 5x^2 = 9x^2$, so the sum is $x^3 + 9x^2 - 3x + 40$. Only like terms can be added: $4x^2$ and $5x^2$ both have $x^2$. Choice B forgets to add $5x^2$.
 
 5.
 
@@ -1050,7 +1050,7 @@ Answer: 22
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 22. Replace $x$ with $2$: $f(2) = 2^{3} + 14 = 8 + 14 = 22$.
+Explanation: The correct answer is 22. Replace $x$ with $2$: $f(2) = 2^{3} + 14 = 8 + 14 = 22$. Be careful: $2^3$ means $2 \cdot 2 \cdot 2 = 8$, not $2 \cdot 3 = 6$.
 
 6.
 
@@ -1060,7 +1060,7 @@ Answer: 1248
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 1248. Set $\frac{x}{2} = 624$, so $x = 2 \cdot 624 = 1{,}248$.
+Explanation: The correct answer is 1248. Set $\frac{x}{2} = 624$, so $x = 2 \cdot 624 = 1{,}248$. Be careful: 624 is the output $g(x)$, not the input $x$. Since $x$ was divided by 2, we multiply by 2 to go back. Check: $\frac{1{,}248}{2} = 624$.
 
 7.
 
@@ -1108,7 +1108,7 @@ Answer: 35
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 35. The total volume is the water plus the isopropanol: $w + 10 = 45$. Subtract $10$ from both sides: $w = 35$ mL.
+Explanation: The correct answer is 35. The total volume is the water plus the isopropanol: $w + 10 = 45$. Subtract $10$ from both sides: $w = 35$ mL. Be careful: 45 is the volume of the whole mixture, not the volume of the water. Check: $35 + 10 = 45$.
 
 10.
 
@@ -1124,7 +1124,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice B is correct. Set the right sides equal: $-\frac{1}{7}x = \frac{1}{11}x$. Then $\left(\frac{1}{11} + \frac{1}{7}\right)x = 0$, so $x = 0$.
+Explanation: Choice B is correct. Set the right sides equal: $-\frac{1}{7}x = \frac{1}{11}x$. Then $\left(\frac{1}{11} + \frac{1}{7}\right)x = 0$, so $x = 0$. Both lines pass through the origin, $(0, 0)$, and they have different slopes. So they meet only at the origin. Choices A and D use the numbers from the denominators.
 
 11.
 
@@ -1138,7 +1138,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice B is correct. A 5% increase each month multiplies by $1 + 0.05 = 1.05$, starting from 1,600, so $c = 1{,}600(1.05)^m$. Choice C uses 50%, not 5%.
+Explanation: Choice B is correct. A 5% increase each month multiplies by $1 + 0.05 = 1.05$, starting from 1,600, so $c = 1{,}600(1.05)^m$. Choice C uses 50%, not 5%. Choice A uses 0.05, which would keep only 5% of the customers each month. Choice D would make the number 5 times as large each month.
 
 12.
 
@@ -1164,7 +1164,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice C is correct. Infinitely many solutions means both equations describe the same line, so the second equation has the same slope, $\frac{5}{7}$.
+Explanation: Choice C is correct. Infinitely many solutions means both equations describe the same line, so the second equation has the same slope, $\frac{5}{7}$. Choice A is the slope of a perpendicular line, which would meet the first line at only one point. Choices B and D would also give a different line.
 
 14.
 
@@ -1178,7 +1178,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice D is correct. Divide both sides by 4: $x^2 - 3x - 6 = 0$, so $x^2 - 3x = 6$.
+Explanation: Choice D is correct. Divide both sides by 4: $x^2 - 3x - 6 = 0$, so $x^2 - 3x = 6$. You do not need to find $x$. The left side becomes $x^2 - 3x$ after we divide by 4, because $12 \div 4 = 3$ and $24 \div 4 = 6$.
 
 15.
 
@@ -1202,7 +1202,7 @@ Answer: 18
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 18. Let $p$ be the price of one shirt: $9p - 54 = 108$. Then $9p = 162$ and $p = 18$.
+Explanation: The correct answer is 18. Let $p$ be the price of one shirt: $9p - 54 = 108$. Then $9p = 162$ and $p = 18$. The coupon is used one time for the whole purchase, so we subtract 54 only once. Check: $9 \cdot 18 = 162$ and $162 - 54 = 108$.
 
 17.
 
@@ -1222,7 +1222,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice A is correct. From $x = -2$ to $x = 0$, $y$ goes from $n + 71$ to $n$. Slope $= \frac{n - (n + 71)}{0 - (-2)} = \frac{-71}{2} = -\frac{71}{2}$.
+Explanation: Choice A is correct. From $x = -2$ to $x = 0$, $y$ goes from $n + 71$ to $n$. Slope $= \frac{n - (n + 71)}{0 - (-2)} = \frac{-71}{2} = -\frac{71}{2}$. The constant $n$ cancels, so it cannot be in the answer. Choice B turns the fraction upside down: the change in $y$ must be on the top.
 
 18.
 
@@ -1265,7 +1265,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice C is correct. $(x - 4)^2 \ge 0$, and it equals 0 when $x = 4$. So the minimum value of $f$ is $0 + 11 = 11$.
+Explanation: Choice C is correct. $(x - 4)^2 \ge 0$, and it equals 0 when $x = 4$. So the minimum value of $f$ is $0 + 11 = 11$. Choice A, 4, is the value of $x$ where the minimum happens, not the minimum value itself. Choice D adds 4 and 11.
 
 21.
 
@@ -1292,7 +1292,7 @@ Answer: 11
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 11. Put $x = 0$ into the function: $f(0) = 8(0) + b = b$. Since $f(0) = 11$, $b = 11$.
+Explanation: The correct answer is 11. Put $x = 0$ into the function: $f(0) = 8(0) + b = b$. Since $f(0) = 11$, $b = 11$. In $f(x) = mx + b$, the constant $b$ is always the value of the function when $x = 0$.
 
 2.
 
@@ -1323,7 +1323,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Choice A is correct. Plausible values are $0.2 \pm 0.08$, that is, from $0.2 - 0.08 = 0.12$ to $0.2 + 0.08 = 0.28$.
+Explanation: Choice A is correct. Plausible values are $0.2 \pm 0.08$, that is, from $0.2 - 0.08 = 0.12$ to $0.2 + 0.08 = 0.28$. The margin of error gives a range of likely values, not one exact value, so Choice C is wrong. Choices B and D give values outside this range.
 
 4.
 
@@ -1425,7 +1425,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice B is correct. $\frac{p}{t} = \frac{2{,}340}{3{,}120} = 0.75$, so $p = 0.75\cdot 2{,}496 = 1{,}872$.
+Explanation: Choice B is correct. $\frac{p}{t} = \frac{2{,}340}{3{,}120} = 0.75$, so $p = 0.75\cdot 2{,}496 = 1{,}872$. “Proportional” means that $\frac{p}{t}$ is always the same number. Since $t$ becomes smaller, $p$ must also become smaller than 2,340. Choice A subtracts the change in $t$ (624) but should multiply.
 
 10.
 
@@ -1506,7 +1506,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. Substitute $x = 11$: $f(11) = 4(11)^2 = 4 \cdot 121 = 484$. Choice A computes $4 \cdot 11$ without squaring.
+Explanation: Choice D is correct. Substitute $x = 11$: $f(11) = 4(11)^2 = 4 \cdot 121 = 484$. Choice A computes $4 \cdot 11$ without squaring. The exponent belongs only to $x$, so square 11 first and then multiply by 4. Choice C comes from $4 \cdot 11 \cdot 2$, but $11^2$ is not $11 \cdot 2$.
 
 16.
 
@@ -1585,7 +1585,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. For $x$ days, the cost is \$230 for the first day plus \$115 for each of the other $x - 1$ days: $y = 230 + 115(x - 1) = 115x + 115$.
+Explanation: Choice D is correct. For $x$ days, the cost is \$230 for the first day plus \$115 for each of the other $x - 1$ days: $y = 230 + 115(x - 1) = 115x + 115$. Check with $x = 1$: $115(1) + 115 = 230$, which is right for one day. Choice C gives \$345 for one day, because it charges the extra price for the first day too.
 
 21.
 

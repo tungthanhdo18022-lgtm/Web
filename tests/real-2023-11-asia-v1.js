@@ -971,7 +971,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. In the figure, the line crosses the $y$-axis at $y = -6$, so the $y$-intercept is $(0, -6)$.
+Explanation: Choice D is correct. In the figure, the line crosses the $y$-axis at $y = -6$, so the $y$-intercept is $(0, -6)$. On the $y$-axis, $x$ is always 0, so the first number is 0. Choice A has the wrong sign: $(0, 6)$ is above the $x$-axis, but this point is below it.
 
 2.
 
@@ -991,7 +991,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Choice A is correct. There are 10 igneous rocks out of 70 rocks, so the probability is $\frac{10}{70}$.
+Explanation: Choice A is correct. There are 10 igneous rocks out of 70 rocks, so the probability is $\frac{10}{70}$. The total number of rocks goes on the bottom. Choice B leaves the 10 igneous rocks out of the total. Choices C and D compare igneous rocks with only one other group.
 
 3.
 
@@ -1005,7 +1005,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Choice D is correct. Multiply the side length by the scale factor: $13 \cdot 3 = 39$ inches.
+Explanation: Choice D is correct. Multiply the side length by the scale factor: $13 \cdot 3 = 39$ inches. A scale factor means that we multiply. Choice C adds 3, and Choice A subtracts 3.
 
 4.
 
@@ -1033,7 +1033,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D is correct. Notice that $21x$ is $7$ times $3x$. So multiply both sides of $3x = 8$ by $7$: $21x = 56$.
+Explanation: Choice D is correct. Notice that $21x$ is $7$ times $3x$. So multiply both sides of $3x = 8$ by $7$: $21x = 56$. You do not need to find $x$. Choice B adds 7 to 8, but we should multiply: $7 \cdot 8 = 56$.
 
 6.
 
@@ -1047,7 +1047,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice C is correct. “At least 25” means $x \ge 25$ and “no more than 50” means $x \le 50$. Together: $25 \le x \le 50$.
+Explanation: Choice C is correct. “At least 25” means $x \ge 25$ and “no more than 50” means $x \le 50$. Together: $25 \le x \le 50$. Choice A gives only the lowest speed, so it would allow 100 miles per hour. Choice D adds 25 and 50, which has no meaning here.
 
 7.
 
@@ -1065,7 +1065,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: Choice C is correct. The sum is $10 + 14 + 22 + 6 + 24 + 26 + 14 + 8 + 8 + 8 = 140$, so the mean is $\frac{140}{10} = 14$.
+Explanation: Choice C is correct. The sum is $10 + 14 + 22 + 6 + 24 + 26 + 14 + 8 + 8 + 8 = 140$, so the mean is $\frac{140}{10} = 14$. The mean is the sum of the values divided by how many values there are. Choice A, 8, is the number that appears most often (the mode). Choice B, 12, is the median.
 
 8.
 
@@ -1093,7 +1093,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Choice B is correct. Group and factor: $2x^3 + 8x^2y + xy^2 + 4y^3 = 2x^2(x + 4y) + y^2(x + 4y) = (2x^2 + y^2)(x + 4y)$.
+Explanation: Choice B is correct. Group and factor: $2x^3 + 8x^2y + xy^2 + 4y^3 = 2x^2(x + 4y) + y^2(x + 4y) = (2x^2 + y^2)(x + 4y)$. You can check by multiplying: $2x^2 \cdot x + 2x^2 \cdot 4y + y^2 \cdot x + y^2 \cdot 4y$ gives the four terms we started with.
 
 10.
 
@@ -1103,7 +1103,7 @@ Answer: 17
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 17. A point with $x$-coordinate 0 gives $b = f(0) = 0^3 + 8 \cdot 0 + 17 = 17$.
+Explanation: The correct answer is 17. A point with $x$-coordinate 0 gives $b = f(0) = 0^3 + 8 \cdot 0 + 17 = 17$. So $b$ is the $y$-coordinate of the $y$-intercept. In any polynomial, this is the number without $x$, because every term with $x$ becomes 0.
 
 11.
 
@@ -1117,7 +1117,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. Substitute $x = 35$: $y = 0.67\cdot 35 + 2.6 = 23.45 + 2.6 = 26.05$, which is closest to 26.
+Explanation: Choice D is correct. Substitute $x = 35$: $y = 0.67\cdot 35 + 2.6 = 23.45 + 2.6 = 26.05$, which is closest to 26. The number of worker ants is $x$, so 35 goes in place of $x$. Choice C, 38, comes from adding $35 + 2.6$ without multiplying by 0.67.
 
 12.
 
@@ -1149,7 +1149,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice D is correct. Add the equations: $0 = 12x - 6$, so $12x = 6$. Then $24x = 2 \cdot 6 = 12$.
+Explanation: Choice D is correct. Add the equations: $0 = 12x - 6$, so $12x = 6$. Then $24x = 2 \cdot 6 = 12$. You do not need to find $y$, because $2y$ and $-2y$ cancel. Choice C is $12x$, but the question asks for $24x$.
 
 14.
 
@@ -1175,7 +1175,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice D is correct. $f(7)$ is the predicted value 7 years after purchase, and it equals about 72 dollars.
+Explanation: Choice D is correct. $f(7)$ is the predicted value 7 years after purchase, and it equals about 72 dollars. The number in the parentheses, 7, is the time in years. The result, 72, is the value of the card. Choice C is wrong because 72 is the value itself, not how much it increased; it increased by only about $72 - 55 = 17$ dollars.
 
 16.
 
@@ -1189,7 +1189,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice B is correct. The parabola opens up, so the minimum is at the vertex: $x = -\frac{b}{2a} = -\frac{18}{2(1)} = -9$.
+Explanation: Choice B is correct. The parabola opens up, so the minimum is at the vertex: $x = -\frac{b}{2a} = -\frac{18}{2(1)} = -9$. Choice C has the wrong sign. Choice D, 18, is only the number $b$, and Choice A is the constant, which gives the $y$-intercept.
 
 17.
 
@@ -1213,7 +1213,7 @@ Answer: 4700
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 4700. $47 \cdot 100 = 4{,}700$ centimeters.
+Explanation: The correct answer is 4700. $47 \cdot 100 = 4{,}700$ centimeters. Each meter has 100 centimeters, so we multiply. A centimeter is smaller than a meter, so the number of centimeters must be larger than 47.
 
 19.
 
@@ -1223,7 +1223,7 @@ Answer: 2025
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The correct answer is 2025. The ratio of the radii is $\frac{135x}{3x} = 45$, so the ratio of the areas is $45^2 = 2{,}025$.
+Explanation: The correct answer is 2025. The ratio of the radii is $\frac{135x}{3x} = 45$, so the ratio of the areas is $45^2 = 2{,}025$. Area uses the radius squared, so we must square the ratio of the radii. You can check: $\frac{\pi(135x)^2}{\pi(3x)^2} = \frac{18{,}225}{9} = 2{,}025$.
 
 20.
 
@@ -1257,7 +1257,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Choice A is correct. For acute angles, $\cos Q = \sin R$ means $Q + R = 90$. So $(x + 61) + (4x + 4) = 90$, giving $5x = 25$ and $x = 5$.
+Explanation: Choice A is correct. For acute angles, $\cos Q = \sin R$ means $Q + R = 90$. So $(x + 61) + (4x + 4) = 90$, giving $5x = 25$ and $x = 5$. Check: the angles are $66^\circ$ and $24^\circ$, and $66 + 24 = 90$. Choice B, 19, comes from making the two angles equal: $x + 61 = 4x + 4$.
 
 ## Math Module 2 | 35
 1.
@@ -1272,7 +1272,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: Choice A is correct. Distribute 14: $14 \cdot x^2 - 14 \cdot 6 = 14x^2 - 84$.
+Explanation: Choice A is correct. Distribute 14: $14 \cdot x^2 - 14 \cdot 6 = 14x^2 - 84$. We must multiply both terms by 14. Choice C multiplies only the $x^2$ term. Choices B and D add or subtract 14 and 6, but we should multiply them.
 
 2.
 
@@ -1286,7 +1286,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice D is correct. The percentage is the part divided by the whole, times $100$: $\frac{189}{900} \times 100 = 21\%$.
+Explanation: Choice D is correct. The percentage is the part divided by the whole, times $100$: $\frac{189}{900} \times 100 = 21\%$. Be careful: 189 is the number of grams, so Choice C ($18.9\%$) comes from dividing by 1,000, not by 900.
 
 3.
 
@@ -1326,7 +1326,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice C is correct. Subtract $4(x + 4)$ from both sides: $x + 4 = 58$.
+Explanation: Choice C is correct. Subtract $4(x + 4)$ from both sides: $x + 4 = 58$. Think of $x + 4$ as one thing: 5 of them equal 4 of them plus 58, so one of them is 58. Choice B, 54, is the value of $x$, but the question asks for $x + 4$.
 
 6.
 
@@ -1340,7 +1340,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Choice D is correct. Circle $N$ has area $\pi(6)^2 = 36\pi$. Total: $36\pi + 121\pi = 157\pi$.
+Explanation: Choice D is correct. Circle $N$ has area $\pi(6)^2 = 36\pi$. Total: $36\pi + 121\pi = 157\pi$. Choice B uses $2 \cdot 6 = 12$ for the area of circle $N$. The area formula is $\pi r^2$, so we must square the radius.
 
 7.
 
@@ -1368,7 +1368,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice A is correct. Set $\frac{a + 16}{5} = -19$. Multiply by 5: $a + 16 = -95$, so $a = -111$.
+Explanation: Choice A is correct. Set $\frac{a + 16}{5} = -19$. Multiply by 5: $a + 16 = -95$, so $a = -111$. Check: $\frac{-111 + 16}{5} = \frac{-95}{5} = -19$. Choice D puts $-19$ in place of $x$, but $-19$ is the output, not the input. Choice B adds 16 but should subtract it.
 
 9.
 
@@ -1420,7 +1420,7 @@ Answer: 8
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 8. A quadratic has exactly one solution when its discriminant is 0: $24^2 - 4(18)(c) = 0$, so $576 = 72c$ and $c = 8$.
+Explanation: The correct answer is 8. A quadratic has exactly one solution when its discriminant is 0: $24^2 - 4(18)(c) = 0$, so $576 = 72c$ and $c = 8$. The discriminant is $b^2 - 4ac$. Here $a = 18$, $b = 24$, and the last number is $c$. Check: $18x^2 + 24x + 8 = 2(3x + 2)^2$, which has only one zero.
 
 12.
 
@@ -1484,7 +1484,7 @@ Answer: 26
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The correct answer is 26. Since $V = Bh$, $234 = 9B$, so $B = \frac{234}{9} = 26$ square centimeters.
+Explanation: The correct answer is 26. Since $V = Bh$, $234 = 9B$, so $B = \frac{234}{9} = 26$ square centimeters. Check: $26 \cdot 9 = 234$ cubic centimeters, which is the given volume.
 
 17.
 

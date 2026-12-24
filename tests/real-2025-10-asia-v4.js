@@ -270,7 +270,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice D is correct. “That” refers to “nematodes,” which is plural, so the plural verb “come” is needed. Choices A, B and C are singular forms.
+Explanation: Choice D is correct. The verb goes with “nematodes,” because “that” refers to this word: nematodes *that come* in contact with the toxin. “Nematodes” is plural, so we need the plural verb “come.” Choices A (“has come”), B (“comes”), and C (“is coming”) are singular, so they do not agree with “nematodes.”
 
 17.
 

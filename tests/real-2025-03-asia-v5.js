@@ -1209,7 +1209,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice B is correct. The total signatures, $30 + s$, must be at least 190: $s + 30 \ge 190$.
+Explanation: Choice B is correct. The total signatures, $30 + s$, must be at least 190: $s + 30 \ge 190$. “At least” means “equal to or greater than,” so we need $\ge$. Choice A would mean 190 signatures or fewer. Choices C and D subtract the 30 signatures but should add them.
 
 14.
 
@@ -1316,7 +1316,7 @@ Answer: 20
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The correct answer is 20. Put the numbers in the formula $V = Bh$: $60 = B \cdot 3$. So $B = \frac{60}{3} = 20$ square centimeters.
+Explanation: The correct answer is 20. Put the numbers in the formula $V = Bh$: $60 = B \cdot 3$. So $B = \frac{60}{3} = 20$ square centimeters. Check: $20 \cdot 3 = 60$ cubic centimeters, which is the given volume.
 
 21.
 

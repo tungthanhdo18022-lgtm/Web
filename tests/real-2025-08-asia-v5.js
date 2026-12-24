@@ -1060,7 +1060,7 @@ Answer: 62
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 62. Replace $x$ with $2$: $f(2) = 7(2)^{3} + 6$. Do the power first: $2^{3} = 8$. Then $7 \times 8 + 6 = 56 + 6 = 62$.
+Explanation: The correct answer is 62. Replace $x$ with $2$: $f(2) = 7(2)^{3} + 6$. Do the power first: $2^{3} = 8$. Then $7 \times 8 + 6 = 56 + 6 = 62$. The exponent belongs only to $2$, so do not multiply by 7 before you cube.
 
 6.
 
@@ -1074,7 +1074,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. Substitute $x = 2$: $f(2) = -30 \cdot 2 + 310 = -60 + 310 = 250$.
+Explanation: Choice B is correct. Substitute $x = 2$: $f(2) = -30 \cdot 2 + 310 = -60 + 310 = 250$. The airplane starts at 310 feet and goes down 30 feet each minute. Choice C is the height after only 1 minute. Choice D adds 60 but should subtract it.
 
 7.
 
@@ -1162,7 +1162,7 @@ Answer: 89
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: The correct answer is 89. Circumference $= \pi d$, so $\pi d = 89\pi$ and $d = 89$ centimeters.
+Explanation: The correct answer is 89. Circumference $= \pi d$, so $\pi d = 89\pi$ and $d = 89$ centimeters. The formula $2\pi r$ gives the same result, because $2r = d$. Be careful: the radius would be half of 89, but the question asks for the diameter.
 
 14.
 
@@ -1186,7 +1186,7 @@ Answer: 49
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: The correct answer is 49. $\sqrt[a]{r^{42}} = r^{\frac{42}{a}}$, so $\frac{42}{a} = \frac{6}{7}$. Then $6a = 294$ and $a = 49$.
+Explanation: The correct answer is 49. $\sqrt[a]{r^{42}} = r^{\frac{42}{a}}$, so $\frac{42}{a} = \frac{6}{7}$. Then $6a = 294$ and $a = 49$. Remember: the exponent inside goes on the top of the fraction, and the root goes on the bottom. Check: $\frac{42}{49} = \frac{6}{7}$.
 
 16.
 
@@ -1307,7 +1307,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice B is correct. Replace $x$ with $4$: $g(4) = 19 - 4 = 15$. Choice D adds $4$ instead of subtracting it.
+Explanation: Choice B is correct. Replace $x$ with $4$: $g(4) = 19 - 4 = 15$. Choice D adds $4$ instead of subtracting it. Choice C is the number before we subtract, and Choice A is the input.
 
 2.
 
@@ -1335,7 +1335,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Choice A is correct. Convert: $\frac{\pi}{10}\cdot\frac{180}{\pi} = 18$ degrees. So $9n = 18$ and $n = 2$.
+Explanation: Choice A is correct. Convert: $\frac{\pi}{10}\cdot\frac{180}{\pi} = 18$ degrees. So $9n = 18$ and $n = 2$. To change radians to degrees, multiply by $\frac{180}{\pi}$. Choice D, 18, is the measure of the angle in degrees, but $n$ is this number divided by 9.
 
 4.
 
@@ -1378,7 +1378,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: Choice D is correct. Multiply both sides by $A$: $AR = 0.43\ell$. Divide by 0.43: $\ell = \frac{AR}{0.43}$.
+Explanation: Choice D is correct. Multiply both sides by $A$: $AR = 0.43\ell$. Divide by 0.43: $\ell = \frac{AR}{0.43}$. Do the opposite of each step: $\ell$ is multiplied by 0.43 and divided by $A$, so we multiply by $A$ and divide by 0.43. Choices A and B subtract and add $A$, but $A$ divides, so we must multiply.
 
 7.
 
@@ -1396,7 +1396,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: For $x = 3$, $-3x + 7 = -2$ and $x - 5 = -2$. Since $-5 < -2$, inequality I is satisfied, but $-5 > -2$ is false, so inequality II is not satisfied.
+Explanation: Choice A is correct. Put the coordinates of $P$, $x = 3$ and $y = -5$, into each inequality. For I: $-3(3) + 7 = -2$, and $-5 < -2$ is true. For II: $3 - 5 = -2$, and $-5 > -2$ is false, because $-5$ is less than $-2$. So $P$ satisfies only inequality I.
 
 8.
 
@@ -1412,7 +1412,7 @@ Answer: 24/5
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 24/5. When $x$ increases by 5 (from 0 to 5), $y$ increases by $(n + 24) - n = 24$. The slope is $\frac{24}{5}$.
+Explanation: The correct answer is 24/5. When $x$ increases by 5 (from 0 to 5), $y$ increases by $(n + 24) - n = 24$. The slope is $\frac{24}{5}$. The constant $n$ cancels, so we do not need to know it. The next two rows give the same slope: $\frac{(n + 48) - (n + 24)}{10 - 5} = \frac{24}{5}$.
 
 9.
 
@@ -1450,7 +1450,7 @@ Answer: 19.6
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: The pasture is $100\% - 48.0\% = 52.0\%$ of the plot, so $p = 0.480(23.5) + 0.520(16.0) = 11.28 + 8.32 = 19.6$.
+Explanation: The pasture is $100\% - 48.0\% = 52.0\%$ of the plot, so $p = 0.480(23.5) + 0.520(16.0) = 11.28 + 8.32 = 19.6$. To make this easier, think of 100 square feet. Then 48 are farmland and 52 are pasture, and the buildings cover $11.28 + 8.32 = 19.6$ of them. We cannot simply take the average of 23.5 and 16.0, because the two parts do not have the same size.
 
 12.
 

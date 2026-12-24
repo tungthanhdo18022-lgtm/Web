@@ -1192,7 +1192,7 @@ Answer: 6
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: The correct answer is 6. The bar for data value 2 reaches a frequency of 6.
+Explanation: The correct answer is 6. The bar for data value 2 reaches a frequency of 6. “Frequency” means how many times a value appears. So first find 2 on the horizontal axis, and then read the height of its bar on the vertical axis.
 
 13.
 
@@ -1313,7 +1313,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice A is correct. Expand: $17x - 272 = -16x - 272$. Add $16x + 272$ to both sides: $33x = 0$, so $x = 0$ is the only solution.
+Explanation: Choice A is correct. Expand: $17x - 272 = -16x - 272$. Add $16x + 272$ to both sides: $33x = 0$, so $x = 0$ is the only solution. The numbers in front of $x$ are different on the two sides (17 and $-16$), so there is always exactly one solution. Check: $17(0 - 16) = -272$ and $-16(0 + 17) = -272$.
 
 20.
 
@@ -1402,7 +1402,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Choice D is correct. $(x^2 + 11)^2 = x^4 + 22x^2 + 121$ and $(x - 8)(x + 8) = x^2 - 64$. Sum: $x^4 + 23x^2 + 57$.
+Explanation: Choice D is correct. $(x^2 + 11)^2 = x^4 + 22x^2 + 121$ and $(x - 8)(x + 8) = x^2 - 64$. Sum: $x^4 + 23x^2 + 57$. Choice C forgets to square 11 and gets $11 - 64 = -53$. Remember the middle term: $(x^2 + 11)^2$ has $2 \cdot 11 \cdot x^2 = 22x^2$, and one more $x^2$ gives $23x^2$. Choice B leaves out $-64$.
 
 3.
 
@@ -1432,7 +1432,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice C is correct. Substitute $x = 0$: $y = 12(5)^{0+2} = 12 \cdot 25 = 300$, so the $y$-intercept is $(0, 300)$.
+Explanation: Choice C is correct. Substitute $x = 0$: $y = 12(5)^{0+2} = 12 \cdot 25 = 300$, so the $y$-intercept is $(0, 300)$. Do the exponent first: $5^2 = 25$. Choice B multiplies $12 \cdot 5 \cdot 2$, but $5^2$ is not $5 \cdot 2$. Choice D multiplies 12 and 5 before squaring. Choice A forgets the $+2$ in the exponent.
 
 5.
 
@@ -1536,7 +1536,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Choice C is correct. Complete the square: $x^2 + 2x + 1 = 72 + 1$, so $(x + 1)^2 = 73$ and $x = -1 \pm \sqrt{73}$. One solution is $-1 + \sqrt{73}$.
+Explanation: Choice C is correct. Complete the square: $x^2 + 2x + 1 = 72 + 1$, so $(x + 1)^2 = 73$ and $x = -1 \pm \sqrt{73}$. One solution is $-1 + \sqrt{73}$. We add 1 because half of 2 is 1, and $1^2 = 1$. Choice A has the wrong sign in front of 1, and Choice D subtracts 1 from 72 but should add it.
 
 10.
 
@@ -1570,7 +1570,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Choice D is correct. $\frac{5}{x} = \frac{y}{8}$. Cross-multiply: $xy = 40$, so $x = \frac{40}{y}$.
+Explanation: Choice D is correct. $\frac{5}{x} = \frac{y}{8}$. Cross-multiply: $xy = 40$, so $x = \frac{40}{y}$. For example, if $y = 4$, then $5 : x = 4 : 8$, so $x = 10$, and $\frac{40}{4} = 10$. Choices A and B put $y$ on the top, but $x$ becomes smaller when $y$ becomes larger.
 
 12.
 

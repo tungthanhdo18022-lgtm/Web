@@ -562,7 +562,7 @@ Answer: 18.49
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: The correct answer is $18.49$. The area of a circle is $\pi r^{2}$: $\pi(4.3)^{2} = 18.49\pi$. This equals $b\pi$, so $b = 18.49$.
+Explanation: The correct answer is $18.49$. The area of a circle is $\pi r^{2}$: $\pi(4.3)^{2} = 18.49\pi$. This equals $b\pi$, so $b = 18.49$. Remember to square the radius: $4.3 \cdot 4.3 = 18.49$. The formula $2\pi r$ is for the circumference, not for the area.
 
 17.
 

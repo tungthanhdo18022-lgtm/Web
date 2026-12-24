@@ -1330,7 +1330,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D is correct. $2(25) = 50$, so $x + 25 = 50$ and $x = 25$. Choice B is the right side, not $x$.
+Explanation: Choice D is correct. $2(25) = 50$, so $x + 25 = 50$ and $x = 25$. Choice B is the right side, not $x$. Another way: $2(25)$ means $25 + 25$. So $x + 25 = 25 + 25$, and $x$ must be 25.
 
 18.
 
@@ -1426,7 +1426,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice A is correct. Both sides are the same expression, $x^2 - 51$, so the equation is true for every real $x$: infinitely many solutions.
+Explanation: Choice A is correct. Both sides are the same expression, $x^2 - 51$, so the equation is true for every real $x$: infinitely many solutions. The order of the terms does not matter in addition: $-51 + x^2$ is the same as $x^2 - 51$. There would be zero solutions only if the constants were different.
 
 ## Math Module 2 | 35
 1.
@@ -1445,7 +1445,7 @@ Skill: Linear Equations
 Difficulty: Easy
 Explanation: Choice A is correct. Subtract 61 from both sides: $p = 66 - 61 = 5$.
 
-Choice D comes from adding 61 and 66 instead of subtracting.
+Choice D comes from adding 61 and 66 instead of subtracting. Check: $5 + 61 = 66$. Choice C is just the number on the right side.
 
 2.
 
@@ -1457,7 +1457,7 @@ Answer: 16
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 16. In the graph, the point above $x = 44$ is at $y = 16$, so a cricket makes about 16 chirps per minute at 44°F.
+Explanation: The correct answer is 16. In the graph, the point above $x = 44$ is at $y = 16$, so a cricket makes about 16 chirps per minute at 44°F. To read the graph, find 44 on the horizontal axis, go up to the line, and then go left to the vertical axis.
 
 3.
 
@@ -1467,7 +1467,7 @@ Answer: 648
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The correct answer is 648. To go from 2 to 72, multiply by 36. Do the same with the other part of the ratio: $18 \cdot 36 = 648$. So $m = 648$.
+Explanation: The correct answer is 648. To go from 2 to 72, multiply by 36. Do the same with the other part of the ratio: $18 \cdot 36 = 648$. So $m = 648$. Another way: 18 is 9 times 2, so $m$ is 9 times 72, which is also 648.
 
 4.
 
@@ -1495,7 +1495,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice C is correct. The perimeter is $2(45) + 2x = 2x + 90$, and “at most 150” gives $2x + 90 \le 150$.
+Explanation: Choice C is correct. The perimeter is $2(45) + 2x = 2x + 90$, and “at most 150” gives $2x + 90 \le 150$. A rectangle has two lengths, so we need $2 \cdot 45 = 90$. Choices A and B use only one length. Choice D uses $\ge$, but “at most” means $\le$.
 
 6.
 
@@ -1511,7 +1511,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: Choice A is correct. Range $=$ maximum $-$ minimum $= 38 - 5 = 33$.
+Explanation: Choice A is correct. Range $=$ maximum $-$ minimum $= 38 - 5 = 33$. Choice B, 20, is the mean ($100 \div 5$). Choice C, 14, is the median. Choice D, 100, is the sum of the values.
 
 7.
 
@@ -1545,7 +1545,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Choice B is correct. The angle $x^\circ$ (above $t$, right of $r$) corresponds to the $54^\circ$ angle above $t$, right of $s$, so $x = 54$.
+Explanation: Choice B is correct. The angle $x^\circ$ (above $t$, right of $r$) corresponds to the $54^\circ$ angle above $t$, right of $s$, so $x = 54$. When a line crosses two parallel lines, the corresponding angles are equal. Choice D adds $180$ to $54$, which is not possible for an angle here.
 
 9.
 
@@ -1661,7 +1661,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice D is correct. In the figure, the graphs meet at $(1, 5)$. Check: $\frac{5}{1} = 5$ and $5(1) = 5$, so $(1, 5)$ satisfies both equations.
+Explanation: Choice D is correct. In the figure, the graphs meet at $(1, 5)$. Check: $\frac{5}{1} = 5$ and $5(1) = 5$, so $(1, 5)$ satisfies both equations. Choice A fails because $\frac{5}{5} = 1$, not 5. Choices B and C have $x = 0$, but we cannot divide 5 by 0.
 
 16.
 
@@ -1733,7 +1733,7 @@ Skill: Linear Functions
 Difficulty: Easy
 Explanation: Choice B is correct. Put 3 in place of $t$: $d = 30(3) = 90$ feet.
 
-Choice A adds 30 and 3, and Choice D is the distance after only 1 second.
+Choice A adds 30 and 3, and Choice D is the distance after only 1 second. In general, distance is speed times time. The speed is 30 feet per second, so the train goes 30 feet in each of the 3 seconds.
 
 21.
 

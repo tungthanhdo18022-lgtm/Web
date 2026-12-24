@@ -878,7 +878,7 @@ Answer: 4
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The volume of a right square prism is $s^2h$, where $s$ is the length of an edge of the base. So $160 = 10s^2$, giving $s^2 = 16$ and $s = 4$.
+Explanation: The volume of a right square prism is $s^2h$, where $s$ is the length of an edge of the base. So $160 = 10s^2$, giving $s^2 = 16$ and $s = 4$. “Right square prism” means that the base is a square. Be careful: 16 is the area of the base, so we still need its square root.
 
 2.
 
@@ -891,7 +891,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Since $9x+3=34$, doubling both sides gives $2(9x+3)=2(34)=68$.
+Explanation: Since $9x+3=34$, doubling both sides gives $2(9x+3)=2(34)=68$. You do not need to find $x$, because the question uses the same expression, $9x + 3$. Choice D is 3 times 34, but we need 2 times 34.
 
 3.
 
@@ -900,7 +900,7 @@ Answer: 54
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Substituting $x=6$ gives $f(6)=2(6)^2−3(6)=72−18=54$.
+Explanation: Substituting $x=6$ gives $f(6)=2(6)^2−3(6)=72−18=54$. Do the exponent first: $6^2 = 36$. Then multiply: $2 \cdot 36 = 72$ and $3 \cdot 6 = 18$. Subtract at the end.
 
 4.
 
@@ -909,7 +909,7 @@ Answer: 17
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: The equation is in the form $(x−h)^2+(y−k)^2=r^2$, with $r^2=289$, so $r=17$.
+Explanation: The equation is in the form $(x−h)^2+(y−k)^2=r^2$, with $r^2=289$, so $r=17$. Be careful: 289 is the radius squared. We need its square root, and $17 \cdot 17 = 289$.
 
 5.
 
@@ -922,7 +922,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Setting the two expressions for $y$ equal gives $9=−2x+7$, so $2x=−2$ and $x=−1$. The intersection point is $(−1, 9)$.
+Explanation: Setting the two expressions for $y$ equal gives $9=−2x+7$, so $2x=−2$ and $x=−1$. The intersection point is $(−1, 9)$. Check: $-2(-1) + 7 = 2 + 7 = 9$. The first number is $x$ and the second is $y$. Since $y = 9$, the second number must be 9, so Choices A and D are wrong. For Choice C, $-2(9) + 7 = -11$, not 9.
 
 6.
 
@@ -931,7 +931,7 @@ Answer: 3
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Distributing the subtraction gives $8y+6−5y−1=3y+5$, so $b=3$.
+Explanation: Distributing the subtraction gives $8y+6−5y−1=3y+5$, so $b=3$. The minus sign changes both terms in the second parentheses: $-5y - 1$. The question asks only for $b$, the number in front of $y$.
 
 7.
 
@@ -948,7 +948,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: The graph crosses the $x$-axis at $x=6$, so $f(6)=0$.
+Explanation: The graph crosses the $x$-axis at $x=6$, so $f(6)=0$. $f(6)$ is the $y$-value of the graph when $x = 6$. Every point on the $x$-axis has $y = 0$. Choice A is the input, not the output.
 
 8.
 
@@ -965,7 +965,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The graph crosses the $x$-axis at $x=−1$ and $x=6$. Of the choices, 6 is a value where $f(x)=0$.
+Explanation: The graph crosses the $x$-axis at $x=−1$ and $x=6$. Of the choices, 6 is a value where $f(x)=0$. “$f(x) = 0$” means that the $y$-value is 0, so we look for the points where the graph touches or crosses the $x$-axis. Choice D has the wrong sign.
 
 9.
 
@@ -978,7 +978,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Substituting $x=230$ gives $g=12−230/23=12−10=2$.
+Explanation: Substituting $x=230$ gives $g=12−230/23=12−10=2$. The number 12 is the amount of gas at the start, and the car uses 1 gallon for every 23 miles. Choice D is the amount before the car is driven. Choice A would be the amount after 276 miles.
 
 10.
 
@@ -991,7 +991,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: A linear function with the same value at two different inputs is constant, so $f(x)=6$.
+Explanation: A linear function with the same value at two different inputs is constant, so $f(x)=6$. The graph is a horizontal line at $y = 6$. Choice B uses 7, which is an input. Choice D gives $f(7) = 13$, not 6.
 
 11.
 
@@ -1004,7 +1004,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The fraction of midfielders is $72/180=0.40$, or 40%.
+Explanation: The fraction of midfielders is $72/180=0.40$, or 40%. The part (midfielders) goes on the top, and the whole (all the players) goes on the bottom. Choice A would be right only if there were 100 players. Choice D forgets to change the decimal to a percent.
 
 12.
 
@@ -1017,7 +1017,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Combining like terms gives $7x^3−9x^2+(4x+6x)+(−5+3)=7x^3−9x^2+10x−2$.
+Explanation: Combining like terms gives $7x^3−9x^2+(4x+6x)+(−5+3)=7x^3−9x^2+10x−2$. Only like terms can be combined, so $7x^3$ and $-9x^2$ must stay separate. Choices C and D combine them. Choice B subtracts $6x$ and 3 but should add them.
 
 13.
 
@@ -1030,7 +1030,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: The right angle is at $S$, since $280^2+96^2=296^2$. Angle $T$ corresponds to angle $W$, so $\tan W=\tan T=RS/ST=280/96=35/12$.
+Explanation: The right angle is at $S$, since $280^2+96^2=296^2$. Angle $T$ corresponds to angle $W$, so $\tan W=\tan T=RS/ST=280/96=35/12$. To find $\frac{280}{96}$ in lowest terms, divide both numbers by 8. Remember: tangent is opposite over adjacent. Choice B turns the fraction upside down, so it is the tangent of the other acute angle.
 
 14.
 
@@ -1043,7 +1043,7 @@ Answer: 64
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: In the right triangle, $\sin Q=PR/PQ=32/PQ$. Setting this equal to $1/2$ gives $PQ=64$.
+Explanation: In the right triangle, $\sin Q=PR/PQ=32/PQ$. Setting this equal to $1/2$ gives $PQ=64$. Remember: sine is opposite over hypotenuse. A sine of $\frac{1}{2}$ means that the hypotenuse is two times as long as the opposite side: $2 \cdot 32 = 64$.
 
 15.
 
@@ -1052,7 +1052,7 @@ Answer: −31
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is $m=(11−5)/(7−6)=6$. Using $(6, 5)$, $5=6(6)+b$, so $b=5−36=−31$.
+Explanation: The slope is $m=(11−5)/(7−6)=6$. Using $(6, 5)$, $5=6(6)+b$, so $b=5−36=−31$. Check with the other point: $6(7) - 31 = 42 - 31 = 11$. Here $b$ is the $y$-intercept.
 
 16.
 
@@ -1065,7 +1065,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: $S(3)=315$ means that when the input $x$, the scale factor, is 3, the output, the resulting area, is 315 square centimeters.
+Explanation: $S(3)=315$ means that when the input $x$, the scale factor, is 3, the output, the resulting area, is 315 square centimeters. Check: $(7 \cdot 3)(5 \cdot 3) = 21 \cdot 15 = 315$. Choice D switches the input and the output.
 
 17.
 
@@ -1078,7 +1078,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: In vertex form, the vertex of the parabola is $(p, 6)$. The graph's vertex is at $(9, 6)$, so $p=9$.
+Explanation: In vertex form, the vertex of the parabola is $(p, 6)$. The graph's vertex is at $(9, 6)$, so $p=9$. The minus sign in $(x - p)$ means that $p$ is $+9$, not $-9$. The vertex is the highest point of this parabola.
 
 18.
 
@@ -1091,7 +1091,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The $x$ bags cost $0.06x$ dollars and the $y$ boxes cost $0.38y$ dollars, so the total cost is $0.06x+0.38y=524.72$.
+Explanation: The $x$ bags cost $0.06x$ dollars and the $y$ boxes cost $0.38y$ dollars, so the total cost is $0.06x+0.38y=524.72$. Match each price with the right variable: $x$ is the number of bags, so it goes with \$0.06. Choice B switches the two prices. Choices A and D subtract, but a total cost needs addition.
 
 19.
 
@@ -1107,7 +1107,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: At $x=2$ minutes, the graph is at a depth of about 170 meters, so B is closest.
+Explanation: At $x=2$ minutes, the graph is at a depth of about 170 meters, so B is closest. To read the graph, find 2 on the horizontal axis, go to the curve, and then go across to the vertical axis. Choice A, 0, is the depth at the start of the dive.
 
 20.
 
@@ -1126,7 +1126,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: The sandwiches that are not ham are the $a$ turkey and $c$ veggie sandwiches, out of 156 total, so the probability is $(a+c)/156$.
+Explanation: The sandwiches that are not ham are the $a$ turkey and $c$ veggie sandwiches, out of 156 total, so the probability is $(a+c)/156$. Another way: “not ham” means that we take away the $b$ ham sandwiches from the total. Choice B includes all three types, so it is equal to 1. Choices C and D include $b$, which is ham.
 
 21.
 
@@ -1139,7 +1139,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: The area of circle $K$ is $\pi(4)^2=16\pi$ mm$^2$. Adding circle $L$'s area gives $16\pi+81\pi=97\pi$ mm$^2$.
+Explanation: The area of circle $K$ is $\pi(4)^2=16\pi$ mm$^2$. Adding circle $L$'s area gives $16\pi+81\pi=97\pi$ mm$^2$. Remember to square the radius of circle $K$. Choice C adds 4 and 9, which is the radius of circle $L$, but we need to add areas, not radii.
 
 22.
 
@@ -1163,7 +1163,7 @@ Answer: 17.7
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Dividing by 1,760 yards per mile gives $31,152/1,760=17.7$ miles per hour.
+Explanation: Dividing by 1,760 yards per mile gives $31,152/1,760=17.7$ miles per hour. A mile is much longer than a yard, so the number of miles must be much smaller. This is why we divide and do not multiply.
 
 2.
 
@@ -1176,7 +1176,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Let $u=8−3x$. The inequality becomes $4u+5\geq 3u+19$, so $u\geq 14$. Only 14 satisfies this.
+Explanation: Let $u=8−3x$. The inequality becomes $4u+5\geq 3u+19$, so $u\geq 14$. Only 14 satisfies this. You do not need to find $x$, because the question asks for the whole expression $8 - 3x$. The value 14 works because $\geq$ also means “equal to.”
 
 3.
 
@@ -1189,7 +1189,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: From $0.0036=0.006a$, $a=0.6$; from $108=4.5b$, $b=24$. Then $b/a=24/0.6=40$, which is 4,000%.
+Explanation: From $0.0036=0.006a$, $a=0.6$; from $108=4.5b$, $b=24$. Then $b/a=24/0.6=40$, which is 4,000%. Remember to change each percent to a decimal: $0.6\% = 0.006$ and $450\% = 4.5$. At the end, 40 means 40 times, which is $4{,}000\%$. Choice A, 40%, forgets this last step.
 
 4.
 
@@ -1202,7 +1202,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: An increase of 2,400% multiplies the mass by 25, and an increase of 280% multiplies it by 3.8. The ratio at the end is $25/3.8\approx 6.58$.
+Explanation: An increase of 2,400% multiplies the mass by 25, and an increase of 280% multiplies it by 3.8. The ratio at the end is $25/3.8\approx 6.58$. An *increase* of $2{,}400\%$ means the old $100\%$ and $2{,}400\%$ more, which is $2{,}500\%$, or 25 times. Choice D uses $\frac{2{,}400}{280}$ and forgets the old $100\%$ in both numbers. Choice A subtracts 3.8 from 25 but should divide.
 
 5.
 
@@ -1217,7 +1217,7 @@ Answer: 40
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Since $f(x)=(x+2)g(x)$, the table gives $f(−1)=36$, $f(0)=40$, and $f(2)=48$. The $y$-intercept is $f(0)=40$.
+Explanation: Since $f(x)=(x+2)g(x)$, the table gives $f(−1)=36$, $f(0)=40$, and $f(2)=48$. The $y$-intercept is $f(0)=40$. At $x = 0$, the denominator is $0 + 2 = 2$, so $f(0) = 2 \cdot 20 = 40$. Be careful: 20 is $g(0)$, not $f(0)$.
 
 6.
 
@@ -1230,7 +1230,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: With the common denominator $(x−8)^2$, the sum is $\frac{5(x−8)+5}{(x−8)^2}=\frac{5x−35}{(x−8)^2}$.
+Explanation: With the common denominator $(x−8)^2$, the sum is $\frac{5(x−8)+5}{(x−8)^2}=\frac{5x−35}{(x−8)^2}$. To get the common denominator, we multiply the top and the bottom of the first fraction by $(x - 8)$. Then $5(x - 8) + 5 = 5x - 40 + 5 = 5x - 35$. Choice A subtracts the last 5 but should add it.
 
 7.
 
@@ -1243,7 +1243,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Converting gives $3.6\cdot\frac{3600}{1609}\approx 8.05$, which rounds to 8.1 miles per minute squared.
+Explanation: Converting gives $3.6\cdot\frac{3600}{1609}\approx 8.05$, which rounds to 8.1 miles per minute squared. One minute is 60 seconds, and “per minute squared” means that we multiply by 60 two times: $60 \cdot 60 = 3{,}600$. Choice A multiplies by 60 only one time.
 
 8.
 
@@ -1258,7 +1258,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Expanding gives $tv−49t+t=w$, or $tv=w+48t$. Dividing by $t$ gives $v=w/t+48$.
+Explanation: Expanding gives $tv−49t+t=w$, or $tv=w+48t$. Dividing by $t$ gives $v=w/t+48$. Check: $-49t + t = -48t$, so we add $48t$ to both sides. Choice B forgets the extra $t$ on the left side. Choice A has an extra $-t$, which makes the answer 1 too small.
 
 9.
 
@@ -1284,7 +1284,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Her 2014 earnings were $1.11\cdot 1.06=1.1766$ times her 2012 earnings, so her 2012 earnings were $1/1.1766\approx 0.8499$ times her 2014 earnings.
+Explanation: Her 2014 earnings were $1.11\cdot 1.06=1.1766$ times her 2012 earnings, so her 2012 earnings were $1/1.1766\approx 0.8499$ times her 2014 earnings. Be careful with the direction: she earned *less* in 2012, so $y$ must be less than 1. Choice D, 1.1766, compares the years the other way around.
 
 11.
 
@@ -1310,7 +1310,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: For the equation to have no solution, the coefficients of $x$ must be equal while the constants differ, so $3r=12$ and $r=4$.
+Explanation: For the equation to have no solution, the coefficients of $x$ must be equal while the constants differ, so $3r=12$ and $r=4$. When $r = 4$, the equation is $12x + 5 = 12x + 9$, so $5 = 9$, which is false. For any other value of $r$, there would be exactly one solution.
 
 13.
 
@@ -1323,7 +1323,7 @@ Answer: 168
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: From $\frac{4}{3}\pi r_B^3=288\pi$, $r_B^3=216$, so $r_B=6$ and $r_A=13\cdot 6=78$. Since $P$ lies on $\overline{MN}$, $MN=2r_A+2r_B=156+12=168$.
+Explanation: From $\frac{4}{3}\pi r_B^3=288\pi$, $r_B^3=216$, so $r_B=6$ and $r_A=13\cdot 6=78$. Since $P$ lies on $\overline{MN}$, $MN=2r_A+2r_B=156+12=168$. Be careful: the ratio 13 is for the radii, not for the volumes. Also, the question asks for the two *diameters* together, so we double each radius.
 
 14.
 
@@ -1383,7 +1383,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Each 4 seconds the points are multiplied by $1−0.15=0.85$. After $x$ seconds there have been $x/4$ such periods, so $f(x)=300(0.85)^{x/4}$.
+Explanation: Each 4 seconds the points are multiplied by $1−0.15=0.85$. After $x$ seconds there have been $x/4$ such periods, so $f(x)=300(0.85)^{x/4}$. If $15\%$ is lost, $85\%$ is left, so we multiply by 0.85. Choices A and D use 0.15, which would keep only $15\%$ of the points. Choice B uses $4x$, but the number of periods is $\frac{x}{4}$: for example, 8 seconds is 2 periods.
 
 19.
 
@@ -1396,7 +1396,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Factoring gives $\frac{(x−14)(x−5)}{(x−5)(x+5)}$, and cancelling $x−5$ leaves $\frac{x−14}{x+5}$.
+Explanation: Factoring gives $\frac{(x−14)(x−5)}{(x−5)(x+5)}$, and cancelling $x−5$ leaves $\frac{x−14}{x+5}$. To factor the top, we look for two numbers that multiply to 70 and add up to $-19$: these are $-14$ and $-5$. The bottom is a difference of squares. Choice C cancels the wrong factor.
 
 20.
 

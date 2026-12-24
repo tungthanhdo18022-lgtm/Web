@@ -981,7 +981,7 @@ Answer: 3
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 3. Add $x$ to both sides: $14x = 42$, so $x = 3$.
+Explanation: The correct answer is 3. Add $x$ to both sides: $14x = 42$, so $x = 3$. Remember that $x$ means $1x$, so $13x + x = 14x$. Check: $13(3) = 39$ and $42 - 3 = 39$.
 
 2.
 
@@ -1007,7 +1007,7 @@ Answer: 27
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 27. At the $y$-intercept, $x = 0$: $y = 2(0)^2 + 27 = 27$.
+Explanation: The correct answer is 27. At the $y$-intercept, $x = 0$: $y = 2(0)^2 + 27 = 27$. Every point on the $y$-axis has $x = 0$. So the term $2x^2$ disappears, and only the constant 27 is left.
 
 4.
 
@@ -1039,7 +1039,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice A is correct. $f(7) = 5\cdot 7 + b = 35 + b = 35$, so $b = 0$.
+Explanation: Choice A is correct. $f(7) = 5\cdot 7 + b = 35 + b = 35$, so $b = 0$. Choice D, 7, is the input of the function, and Choice C, 5, is the slope. Neither of them is $b$.
 
 6.
 
@@ -1094,7 +1094,7 @@ Answer: 3610
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Medium
-Explanation: The correct answer is 3610. The sum is $3{,}910 + 3{,}910 + 3{,}130 + 3{,}950 + 3{,}150 = 18{,}050$, so the mean is $\frac{18{,}050}{5} = 3{,}610$ grams.
+Explanation: The correct answer is 3610. The sum is $3{,}910 + 3{,}910 + 3{,}130 + 3{,}950 + 3{,}150 = 18{,}050$, so the mean is $\frac{18{,}050}{5} = 3{,}610$ grams. The mean is the sum of all the values divided by how many values there are. Remember to count 3,910 two times, because two lemurs have this mass.
 
 9.
 
@@ -1161,7 +1161,7 @@ Answer: 26
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: The correct answer is 26. Add the two equations: the $x$ terms cancel, so $2y = 19 + 7 = 26$.
+Explanation: The correct answer is 26. Add the two equations: the $x$ terms cancel, so $2y = 19 + 7 = 26$. Adding works well here because $9x$ and $-9x$ are opposites. The question asks for $2y$, so we can stop there and do not need $y = 13$.
 
 13.
 
@@ -1199,7 +1199,7 @@ Answer: 18
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 18. Let $p$ be the price of one shirt: $9p - 54 = 108$. Then $9p = 162$ and $p = 18$.
+Explanation: The correct answer is 18. Let $p$ be the price of one shirt: $9p - 54 = 108$. Then $9p = 162$ and $p = 18$. The coupon is used one time for the whole purchase, so we subtract 54 only once. Check: $9 \cdot 18 = 162$ and $162 - 54 = 108$.
 
 16.
 
@@ -1364,7 +1364,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice A is correct. $T(5) = 21$ means that when $x = 5$ (5 hours after 10 a.m.), the estimated temperature is 21°F.
+Explanation: Choice A is correct. $T(5) = 21$ means that when $x = 5$ (5 hours after 10 a.m.), the estimated temperature is 21°F. The result, 21, is the temperature itself, not the change in temperature, so Choice C is wrong. Choices B and D say “before 10 a.m.,” but $x$ counts the hours *after* 10 a.m.
 
 4.
 
@@ -1434,7 +1434,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice D is correct. The count starts at 72,000 and is multiplied by 2 each day, so $y = 72{,}000(2)^t$. Choice C would halve the count each day.
+Explanation: Choice D is correct. The count starts at 72,000 and is multiplied by 2 each day, so $y = 72{,}000(2)^t$. Choice C would halve the count each day. Choices A and B put the exponent on 72,000, but it is the 2 that is multiplied again and again.
 
 8.
 

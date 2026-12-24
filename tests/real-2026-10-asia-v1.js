@@ -62,7 +62,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The contrast is with training that “cannot provide enough protection” now: basic training was once thought to be enough, i.e., “sufficient.”
+Explanation: Choice C is correct. The word “While” shows a contrast between the past and today. Today, basic training “cannot provide enough protection.” So in the past, it *was* enough, and “sufficient” means “enough.” Choice A, “superficial,” means not deep, which does not make a contrast. Choice B, “uncommon,” and Choice D, “affordable,” are about how many people used it and how much it cost, but the text does not talk about these.
 
 4.
 
@@ -78,7 +78,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: A mandatory retirement age imposed even though Kuhn’s capabilities had not changed is a policy based on no relevant reason — it was entirely “arbitrary.”
+Explanation: Choice D is correct. Kuhn could do her job just as well at sixty-five as before. So there was no good reason for the rule. “Arbitrary” describes a rule that is not based on a good reason. Choice A, “convoluted,” means too complicated, but the rule is simple. Choice B, “derivative,” means copied from something else. Choice C, “inadvertent,” means not done on purpose, but the organization made this rule on purpose.
 
 5.
 
@@ -112,7 +112,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The text surveys forestry careers — arborists, technicians, ecologists — and how they integrate scientific knowledge with hands-on work.
+Explanation: Choice B is correct. The first sentence gives the main idea: forestry has many careers that mix “scientific knowledge with hands-on environmental work.” The next sentences give examples: arborists, technicians, and ecologists. Choice A is wrong because the text does not talk about new technology. Choice C is wrong because it does not talk about job security. Choice D is wrong because the environmental challenges appear only in the last sentence.
 
 7.
 
@@ -144,7 +144,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Olo can only be seen by activating the medium cones alone, using targeted laser technology to stimulate just those cells.
+Explanation: Choice A is correct. The text says that olo “can only be seen by activating the medium cones alone.” “Alone” means without the other two types. Choice B is wrong because it activates all three types of cones. Choice C names the long cones, and Choice D names the long and short cones, but the text says that we need only the medium ones.
 
 9.
 
@@ -176,7 +176,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: The claim is that Graves’s father never tried to influence his writing style; only B shows the father never once trying to teach him to write.
+Explanation: Choice B is correct. The claim is that the father did *not* try to influence how Graves wrote. In Choice B, he “never once tried to teach me how to write,” which says the same thing. Choice A is about selling the rights to a work, not about style. Choice C is about singing his father’s songs. Choice D is about how Graves feels about poets.
 
 11.
 
@@ -194,7 +194,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: The graph shows Guatemala with 5 volcanoes active since 1960 and Eritrea with 1, so Guatemala has more volcanoes active since 1960 than Eritrea has.
+Explanation: Choice A is correct. Compare the bars for volcanoes active since 1960: Guatemala has 5, and Eritrea has 1. So Guatemala has more. Choice C says the opposite. Choice B is wrong because the two countries do not have the same number since 1800. Choice D is wrong because a volcano that has been active since 1960 has also been active since 1800, so the number for Guatemala cannot be zero.
 
 12.
 
@@ -228,7 +228,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Clara’s reply — “I should never expect the least consideration from you” — shows the other characters consider Pawnie thoughtless.
+Explanation: Choice A is correct. The claim is that *other characters* think that Pawnie is thoughtless. In Choice A, Clara says to Pawnie, “I should never expect the least consideration from you.” “Consideration” means thinking about other people. In Choices B and C, the characters talk about a lampshade and decorations. In Choice D, Pawnie talks only about Pawnie, but no *other* character gives an opinion about this.
 
 14.
 
@@ -284,7 +284,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The sentence looks to the future (“As nanotechnology evolves”), so “will likely continue” is the correct verb form.
+Explanation: Choice B is correct. The words “As nanotechnology evolves” talk about a change that is happening now and will go on. So the result is in the future: paint production “will likely continue” to evolve. Choices A and C use the past perfect (“had …”), which is for something that happened before another past event. Choice D, “would likely have continued,” is for something that did not really happen.
 
 17.
 
@@ -300,7 +300,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The phrase beginning “adding a stiffened leather sole” is parenthetical and opened with an em dash, so it must close with an em dash after “box.”
+Explanation: Choice B is correct. The words from “adding” to “toe box” give extra information about the changes she made. This extra part begins with a dash after “made,” so it must also end with a dash. Then the main sentence goes on: “The modifications she made … began the modernization.” Choices A (colon) and C (comma) do not match the first dash. Choice D has no punctuation at the end of the extra part.
 
 18.
 
@@ -316,7 +316,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The singular subject “Variation theory’s approach” requires the singular verb “allows.”
+Explanation: Choice A is correct. The subject is “approach,” which is singular, so we need the singular verb “allows.” Be careful: the plural words “dialogues” and “interpretations” are inside the extra information between the commas. Choices B (“have allowed”) and C (“allow”) are plural. Choice D (“allowing”) is not a full verb, so the sentence would have no main verb.
 
 19.
 
@@ -332,7 +332,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: “Certain approaches focusing on quantum collective phenomena” is a participial phrase modifying “approaches”; the other forms break the sentence.
+Explanation: Choice A is correct. The sentence already has a main verb: “Certain approaches … *are likely* to face significant challenges.” So the blank must only describe the approaches: approaches *focusing* on quantum phenomena. Choices B (“are focused”), C (“focus”), and D (“have focused”) are full verbs, so the sentence would have two main verbs with nothing to join them.
 
 20.
 
@@ -348,7 +348,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: A colon after “age” introduces the clause that explains the claim about the site’s age.
+Explanation: Choice B is correct. The part before the blank is a complete sentence, and it talks about a hypothesis about the site’s age. The part after it explains this: the city was built nearly 5,000 years ago. A colon introduces an explanation like this. Choice A uses only a comma between two complete sentences, which is a comma splice. Choices C and D have no punctuation, so the two sentences run together.
 
 21.
 
@@ -364,7 +364,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The sequence is First, then Next, then Finally, so “Next,” is the logical transition.
+Explanation: Choice C is correct. The text gives the steps in order: “First,” the ground releases heat; then the air cools; then water drops form; “Finally,” there is fog. The blank is in the middle of these steps, so we need “Next.” Choice A, “Lastly,” is for the last step, but “Finally” comes after it. Choice B, “Instead,” shows that one thing takes the place of another. Choice D, “Similarly,” is for two things that are alike.
 
 22.
 
@@ -380,7 +380,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The marble seawall in Zadar is an example of public art on display, so “for instance,” fits.
+Explanation: Choice B is correct. The first sentence gives a general idea: many cities show public art. The seawall in Zadar is one case of this, so we need “for instance.” Choices A (“nevertheless”) and D (“however”) show a contrast, but the seawall agrees with the first sentence. Choice C, “finally,” is for the last item in a list.
 
 23.
 
@@ -396,7 +396,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The Comac jet is an example of a sleek vehicle, so “for example,” fits.
+Explanation: Choice B is correct. The first sentence gives a general rule: sleek vehicles are more aerodynamic than bulky ones. The jet and the pickup truck are cases that show this rule, so we need “for example.” Choice A, “additionally,” adds a new point. Choice C, “meanwhile,” is for another thing at the same time. Choice D, “however,” shows a contrast, but the jet agrees with the rule.
 
 24.
 
@@ -455,7 +455,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The student wants an example of one of Catlett’s sculptures; only D names one, the 2003 sculpture Rejecting Injustice.
+Explanation: Choice D is correct. The goal is to give an example of a *sculpture*. Choice D names one: *Rejecting Injustice*. Choice A talks about her sculptures in general but does not name one. Choice B is only about the artist and her birth year. Choice C names *Survivor*, but this is a print, not a sculpture.
 
 27.
 
@@ -478,7 +478,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is the 2020 population of Tlahuiltepa: 9,086 people, stated directly in A.
+Explanation: Choice A is correct. The goal is to show the population in 2020, and Choice A gives this number: 9,086. Choice B gives the population in 2010, which is a different year. Choice C talks about the population but gives no number. Choice D uses the year 2020, but its number, 84, is the number of municipalities.
 
 ## Reading and Writing Module 2 | 32
 
@@ -496,7 +496,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The many variables affect each other, and it is this interaction — the “interplay” of factors — that makes farm management challenging.
+Explanation: Choice A is correct. The text says that farmers must think about all these things and “how they may affect each other.” “Interplay” means the way in which things affect each other. Choice B, “resolution,” is the end of a problem. Choice C, “neglect,” means not giving enough care. Choice D, “misinterpretation,” means understanding something in the wrong way. The text does not talk about these.
 
 2.
 
@@ -512,7 +512,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Scheduling and staging that move goods through a center quickly maximize its throughput — the rate at which goods pass through.
+Explanation: Choice A is correct. The centers move goods “immediately” to the trucks and fill them “in a matter of minutes.” So they want as many goods as possible to pass through quickly. “Throughput” is the amount that passes through a system in a certain time. Choice B, “liability,” is legal responsibility. Choice C, “overhead,” is the regular cost of a business, which a company wants to keep low. Choice D, “staffing,” is about workers.
 
 3.
 
@@ -528,7 +528,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: The unflattering portrayals of powerful female superheroes serve as warnings — “admonitions” — about the pitfalls of possessing great power.
+Explanation: Choice B is correct. After the colon, there is an example: Talisman loses control and turns on her friends, which shows “the pitfalls of possessing great power.” So the story is a warning, and “admonitions” means warnings. Choice A, “obfuscations,” means making things hard to understand. Choice C, “venerations,” means showing great respect, but these portrayals are “unflattering.” Choice D, “exonerations,” means saying that someone is not guilty.
 
 4.
 
@@ -544,7 +544,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The underlined sentence describes the phenomenon — expelled material arcing back to the Sun — that the rest of the text then explains.
+Explanation: Choice C is correct. The underlined sentence says *what happens*: the material goes up and then comes back to the Sun in an arc. The last sentence explains *why*: the material is not fast enough to escape the Sun’s gravity and magnetic field. Choice A is wrong because the text later explains the cause, not the consequences. Choice B is wrong because the sentence describes the pattern itself, not an exception. Choice D is wrong because it does not challenge the first sentence.
 
 5.
 
@@ -560,7 +560,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The text defines blue holes, describes their appearance and formation, and ends with information about the deepest known one.
+Explanation: Choice B is correct. The text first says what blue holes are and how they look. Then it says how they form. At the end, it gives information about the deepest one, the Taam Ja’ Blue Hole. Choice A is wrong because the text does not compare how two sinkholes formed. Choice C is wrong for the same reason, and the text does not say that Carrillo’s team *discovered* the hole. Choice D is wrong because the text is about blue holes in general, not one particular sinkhole.
 
 6.
 
@@ -582,7 +582,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Both texts state that elderberry bushes shade chia flowers and protect them from heat and light, so the authors would agree on that point.
+Explanation: Choice A is correct. Text 1 says that elderberry bushes “provide shade for chia flowers” and protect them from “the harshest heat and light.” Text 2 says that chia is planted in the shade of elderberry bushes “for protection from the sun and heat.” So both authors agree on this. Choice B is wrong because Text 1 does not talk about Nabhan’s team. Choice C is wrong because the bushes are “sun-hardy” and it is the chia flowers that need shade. Choice D is wrong because neither text says that Nabhan’s method gives no seeds.
 
 7.
 
@@ -622,7 +622,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Since Nahuatl’s s replaced Castilian’s and Mexican Spanish’s s uses greater tension, Nahuatl’s s requires greater tension than Castilian’s.
+Explanation: Choice C is correct. Put the two facts together. First, the *s* in Mexican Spanish has more tension in the tongue than the *s* in Castilian. Second, this Mexican *s* came from Nahuatl. So the *s* in Nahuatl also has more tension than in Castilian. Choice A is wrong because the text does not say how often the sound is used. Choice B is wrong because the text does not call this the *main* difference. Choice D turns the direction around: Nahuatl changed Mexican Spanish.
 
 9.
 
@@ -686,7 +686,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Song rate (p = 0.03) and song duration (p = 0.002) are both below 0.05, so recording position had a statistically significant effect on both.
+Explanation: Choice B is correct. “Carryover effects cannot be excluded” means that the position of a recording may matter. A p-value below 0.05 shows this. Song rate (0.03) and song duration (0.002) are both below 0.05. Choice A is wrong because 0.4 is *above* 0.05, so the effect on peak frequency is not significant. Choice C is wrong because the table does not show other factors. Choice D is wrong because $-3.2$ is a t-value, not a number of seconds, and the negative sign means shorter songs.
 
 12.
 
@@ -766,7 +766,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: A colon after “threefold” introduces the list of purposes that follows.
+Explanation: Choice C is correct. “Threefold” means that there are three parts. The part before the blank is a complete sentence, and the three purposes come after it: to provide entertainment, to reflect beliefs, and to develop thinking skills. A colon introduces this list. Choice A has no punctuation, so the parts run together. Choices B (period) and D (semicolon) need a complete sentence after them, but the list is not a complete sentence.
 
 17.
 
@@ -798,7 +798,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: A semicolon after “target” joins the two independent clauses of the list item.
+Explanation: Choice D is correct. The sentence gives a list of three skills: standing on the wing and shooting; maintaining perfect balance; and walking across the wing. The second item has a comma inside it, so semicolons separate the items. There is already a semicolon after “vertical loops,” so we need the same mark after “target.” Choice C uses a comma, which does not match. Choice A uses a period, which breaks the list. Choice B has no punctuation.
 
 19.
 
@@ -814,7 +814,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: “Archaeologists seeking an explanation … analyzed several sites” — the present participle “seeking” is required.
+Explanation: Choice C is correct. The sentence already has a main verb: “archaeologists … *analyzed* several sites.” So the blank must only describe the archaeologists: archaeologists *seeking* an explanation. Choices A (“sought”), B (“had sought”), and D (“were seeking”) are full verbs, so the sentence would have two main verbs with nothing to join them.
 
 20.
 
@@ -830,7 +830,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The closing quotation mark is followed by an em dash that introduces the explanatory phrase “a technique that …”.
+Explanation: Choice A is correct. The part before the blank is a complete sentence about what Vidler did. The part after it, “a technique that … creates … and subverts …,” gives more information about this. A dash can introduce it. We also need a comma after “that,” because “by inserting … framework” is an extra part, and there is already a comma at its end. Choice C does not have this comma. Choices B (semicolon) and D (period) need a complete sentence after them, but “a technique that …” is not complete.
 
 21.
 
@@ -846,7 +846,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The parenthetical closes after “star”, and “Occurring” begins a new sentence.
+Explanation: Choice A is correct. The first sentence is complete after “(the explosion of a massive star).” The words “Occurring in the constellation Camelopardalis …” describe “the transient yet powerful blast,” which is the subject of the second sentence. So we need a period between them. Choice D uses only a comma between two complete sentences, which is a comma splice. Choices B and C do not separate the two sentences correctly.
 
 22.
 
@@ -862,7 +862,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The classification follows from the example just given, so “Thus,” is the logical transition.
+Explanation: Choice B is correct. The text gives a reason: the garmon makes sound when air vibrates inside it, and the system groups instruments by how they make sound. So the result is that the garmon is an aerophone (“aero” means air). “Thus” introduces a result. Choice A, “Instead,” shows that one thing takes the place of another. Choice C, “Furthermore,” adds a new point. Choice D, “Similarly,” is for two things that are alike.
 
 23.
 
@@ -878,7 +878,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The sentence specifies how the endophytes help — by fighting diseases and boosting immunity — so “Specifically,” fits.
+Explanation: Choice C is correct. The sentence before says in a general way that endophytes are “a defense mechanism.” The next sentence tells exactly *how*: they fight diseases and help the immune system. “Specifically” introduces exact details. Choice A, “In conclusion,” is for a final summary. Choice B, “Alternatively,” is for another possibility. Choice D, “Nevertheless,” shows a contrast, but the two sentences agree.
 
 24.
 
@@ -894,7 +894,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: The sentence confirms the point: the Apollo 14 parade was indeed one of 10 honoring astronauts, so “Indeed,” fits.
+Explanation: Choice D is correct. The sentence before says that “a number” of the parades were for the US space program. The next sentence supports this with an exact number: 10 parades honored astronauts. “Indeed” means “in fact” and makes a statement stronger. Choice A, “Therefore,” introduces a result. Choice B, “Nevertheless,” shows a contrast. Choice C, “In addition,” adds a new point, but this is the same point with more detail.
 
 25.
 
@@ -910,7 +910,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Despite the serial version being regarded as less authoritative, it remains important to understanding the novel’s historical context, so “Still,” fits.
+Explanation: Choice C is correct. Scholars usually trust the book version more. But the quotation gives a good point about the *serial* version: readers of that time saw themselves in it. So we need a contrast that says why the serial version matters, and “Still, the serial version is important” does this. Choice A begins with “Accordingly” (a result), and Choice B with “Consequently,” but the quotation goes against the sentence before. Choice D shows a contrast, but the quotation is not about what the author wanted.
 
 26.
 
@@ -968,7 +968,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: $f(6) = 100(6) + 2 = 602$.
+Explanation: $f(6) = 100(6) + 2 = 602$. Choice C, 600, forgets to add 2. Choice A adds 100, 6, and 2, but $100x$ means 100 *times* $x$.
 
 2.
 
@@ -995,7 +995,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The equation is in slope-intercept form $y = mx + b$, so the slope is the coefficient of $x$, $\frac{1}{8}$.
+Explanation: The equation is in slope-intercept form $y = mx + b$, so the slope is the coefficient of $x$, $\frac{1}{8}$. Choice D, 15, is the $y$-intercept, not the slope. Choice B turns the fraction upside down and changes its sign.
 
 4.
 
@@ -1009,7 +1009,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Divide both sides by 2: $x - 10 = 60$.
+Explanation: Divide both sides by 2: $x - 10 = 60$. You do not need to find $x$, because the question asks for the whole expression $x - 10$. Choice A, 120, is the value of $2(x - 10)$.
 
 5.
 
@@ -1020,7 +1020,7 @@ Answer: 2100
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: At $x = 0$ hours, $y = 2{,}100(a)^0 = 2{,}100$, so the predicted number of bacteria initially measured was 2,100.
+Explanation: At $x = 0$ hours, $y = 2{,}100(a)^0 = 2{,}100$, so the predicted number of bacteria initially measured was 2,100. “Initially” means at the start, when no time has passed. Any positive number to the power 0 is 1.
 
 6.
 
@@ -1034,7 +1034,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Set $y = 0$: $x^2 - 169 = 0$, so $x^2 = 169$ and $x = \pm 13$. The point $(13, 0)$ is an $x$-intercept.
+Explanation: Set $y = 0$: $x^2 - 169 = 0$, so $x^2 = 169$ and $x = \pm 13$. The point $(13, 0)$ is an $x$-intercept. An $x$-intercept has $y = 0$, so we look for a number whose square is 169. Choice C is $2 \cdot 13$, and Choice D forgets to take the square root.
 
 7.
 
@@ -1064,7 +1064,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Corresponding sides are proportional: $\frac{XY}{AB} = \frac{YZ}{BC}$, so $XY = 120 \cdot \frac{70}{600} = 14$.
+Explanation: Corresponding sides are proportional: $\frac{XY}{AB} = \frac{YZ}{BC}$, so $XY = 120 \cdot \frac{70}{600} = 14$. The letters show which sides match: $AB$ goes with $XY$, and $BC$ goes with $YZ$. Another way: $AB$ is $\frac{1}{5}$ of $BC$, so $XY$ is $\frac{1}{5}$ of 70, which is 14.
 
 9.
 
@@ -1078,7 +1078,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: $\frac{cx}{4y} = \frac{c}{4} \cdot \frac{x}{y} = \frac{c}{4} \cdot 52 = 52$, so $\frac{c}{4} = 1$ and $c = 4$.
+Explanation: $\frac{cx}{4y} = \frac{c}{4} \cdot \frac{x}{y} = \frac{c}{4} \cdot 52 = 52$, so $\frac{c}{4} = 1$ and $c = 4$. The second fraction must be equal to the first one, so the 4 on the bottom must cancel with $c$ on the top. Choice B, 13, is $52 \div 4$.
 
 10.
 
@@ -1110,7 +1110,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: $g(x) = 0$ when $x = 18$ or $x = -9$; the vertex of the parabola is at the midpoint, $x = \frac{18 + (-9)}{2} = 4.5$.
+Explanation: $g(x) = 0$ when $x = 18$ or $x = -9$; the vertex of the parabola is at the midpoint, $x = \frac{18 + (-9)}{2} = 4.5$. The graph opens down, so its highest point is halfway between the two zeros. Remember to find the middle point, $4.5$, by adding the two zeros and dividing by 2. Choice C, $13.5$, subtracts them first: $\frac{18 - (-9)}{2}$.
 
 12.
 
@@ -1126,7 +1126,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Multiply both sides by $v^2$ and divide by 67: $v^2 = \frac{2K}{67}$. Since $v$ is positive, $v = \sqrt{\frac{2K}{67}}$.
+Explanation: Multiply both sides by $v^2$ and divide by 67: $v^2 = \frac{2K}{67}$. Since $v$ is positive, $v = \sqrt{\frac{2K}{67}}$. To remove a square, take the square root of both sides. Choices A and B square 67 but do not take a square root. Choice C turns the fraction upside down.
 
 13.
 
@@ -1140,7 +1140,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The intercepts are 7 and 5, so the line is $\frac{x}{7} + \frac{y}{5} = 1$, or $5x + 7y = 35$.
+Explanation: The intercepts are 7 and 5, so the line is $\frac{x}{7} + \frac{y}{5} = 1$, or $5x + 7y = 35$. Check: for $(7, 0)$, $5(7) + 7(0) = 35$. For $(0, 5)$, $5(0) + 7(5) = 35$. For Choice B, $(7, 0)$ gives 49. For Choices C and D, the point $(0, 5)$ gives a negative number.
 
 14.
 
@@ -1186,7 +1186,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: The cost is \$125 for the first hour plus \$60 for each of the remaining $x - 1$ hours, plus parts: $y = 125 + 60(x - 1) + z = 60x + z + 65$.
+Explanation: The cost is \$125 for the first hour plus \$60 for each of the remaining $x - 1$ hours, plus parts: $y = 125 + 60(x - 1) + z = 60x + z + 65$. The first hour is already paid with \$125, so only $x - 1$ hours cost \$60. Check with $x = 1$ and no parts: $60 + 65 = 125$. Choice C charges \$125 for every hour. Choice A gives only \$60 for the first hour.
 
 16.
 
@@ -1203,7 +1203,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: $a - b + c = x(x + 66) - x(x + 33) + x(x - 33) = (x^2 + 66x) - (x^2 + 33x) + (x^2 - 33x) = x^2$.
+Explanation: $a - b + c = x(x + 66) - x(x + 33) + x(x - 33) = (x^2 + 66x) - (x^2 + 33x) + (x^2 - 33x) = x^2$. The minus sign changes both terms of $b$. Then add the $x$ terms: $66x - 33x - 33x = 0$, so only $x^2$ is left.
 
 17.
 
@@ -1217,7 +1217,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: $\frac{\pi}{10}$ radians is $\frac{180}{10} = 18$ degrees, so $9n = 18$ and $n = 2$.
+Explanation: $\frac{\pi}{10}$ radians is $\frac{180}{10} = 18$ degrees, so $9n = 18$ and $n = 2$. Remember that $\pi$ radians is $180^\circ$. Choice D, 18, is the number of degrees, but the question asks for $n$.
 
 18.
 
@@ -1243,7 +1243,7 @@ Answer: 12
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The base area is $\frac{2{,}880}{20} = 144$ square units, so each base edge is $\sqrt{144} = 12$ units.
+Explanation: The base area is $\frac{2{,}880}{20} = 144$ square units, so each base edge is $\sqrt{144} = 12$ units. The base is a square, so its area is the edge multiplied by itself: $12 \cdot 12 = 144$.
 
 20.
 
@@ -1259,7 +1259,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Let $u = x - 1$. Then $u = 14u^2 - 15$, so $14u^2 - u - 15 = 0$, which factors as $(14u - 15)(u + 1) = 0$. Thus $u = -1$ is one possible value.
+Explanation: Let $u = x - 1$. Then $u = 14u^2 - 15$, so $14u^2 - u - 15 = 0$, which factors as $(14u - 15)(u + 1) = 0$. Thus $u = -1$ is one possible value. Check: $14(-1)^2 - 15 = 14 - 15 = -1$. The other possible value is $\frac{15}{14}$, so Choice B has the wrong sign.
 
 21.
 
@@ -1303,7 +1303,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: $x$ and $y$ are supplementary, so $x + y = 180$ and $y = 180 - x$. Since $x > 166$, $y < 14$.
+Explanation: $x$ and $y$ are supplementary, so $x + y = 180$ and $y = 180 - x$. Since $x > 166$, $y < 14$. When $x$ gets larger, $y$ gets smaller, because their sum is always 180. This is why the direction of the sign changes. Choices C and D are wrong because the sum is exactly 180.
 
 2.
 
@@ -1324,7 +1324,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: $\frac{4{,}896}{2{,}720} = 1.8$, and the same ratio holds for the other rows, so $f(x) = 1.8x$.
+Explanation: $\frac{4{,}896}{2{,}720} = 1.8$, and the same ratio holds for the other rows, so $f(x) = 1.8x$. Choice C, 2,448, is the change in the amount of water from one row to the next. Choice D uses only the water in the first row. Check another row: $1.8(4{,}080) = 7{,}344$.
 
 3.
 
@@ -1350,7 +1350,7 @@ Answer: 17
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: $n(n + 3) = 340$, so $n^2 + 3n - 340 = 0$, which factors as $(n + 20)(n - 17) = 0$. Since $n$ is a length, $n = 17$.
+Explanation: $n(n + 3) = 340$, so $n^2 + 3n - 340 = 0$, which factors as $(n + 20)(n - 17) = 0$. Since $n$ is a length, $n = 17$. Check: the length is $17 + 3 = 20$, and $17 \cdot 20 = 340$.
 
 5.
 
@@ -1366,7 +1366,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Set the expressions equal: $-\frac{1}{9}x = \frac{1}{3}x$, so $\frac{4}{9}x = 0$ and $x = 0$.
+Explanation: Set the expressions equal: $-\frac{1}{9}x = \frac{1}{3}x$, so $\frac{4}{9}x = 0$ and $x = 0$. Both lines pass through $(0, 0)$, and they have different slopes, so this is the only point where they meet.
 
 6.
 
@@ -1380,7 +1380,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: A 3.5% yearly increase multiplies the value by $1 + 0.035 = 1.035$ each year, so $f(x) = 172{,}000(1.035)^x$.
+Explanation: A 3.5% yearly increase multiplies the value by $1 + 0.035 = 1.035$ each year, so $f(x) = 172{,}000(1.035)^x$. Remember that $3.5\% = 0.035$, not $0.35$. Choice D would be an increase of $35\%$. Choice A would keep only $3.5\%$ of the value each year.
 
 7.
 
@@ -1394,7 +1394,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Expanding gives $x^2 + (n + 11)x + 11n$, so $11n = 77$ gives $n = 7$, and $k = n + 11 = 18$.
+Explanation: Expanding gives $x^2 + (n + 11)x + 11n$, so $11n = 77$ gives $n = 7$, and $k = n + 11 = 18$. Be careful: Choice B, 7, is the value of $n$, but the question asks for $k$. Choice A subtracts 7 from 11 but should add them.
 
 8.
 
@@ -1408,7 +1408,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: $\frac{1}{5}h + \frac{2}{7}w = 3{,}230$. Multiplying by 35 gives $7h + 10w = 113{,}050$.
+Explanation: $\frac{1}{5}h + \frac{2}{7}w = 3{,}230$. Multiplying by 35 gives $7h + 10w = 113{,}050$. We multiply by 35 because it is the smallest number that both 5 and 7 divide. Then $35 \cdot \frac{1}{5} = 7$, $35 \cdot \frac{2}{7} = 10$, and $35 \cdot 3{,}230 = 113{,}050$. Choice C switches the two numbers.
 
 9.
 
@@ -1434,7 +1434,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Factoring out the greatest common factor $5xy$ gives $5xy(1 + 6x + 7y)$.
+Explanation: Choice B is correct. The greatest common factor of the three terms is $5xy$. Divide each term by it: $5xy \div 5xy = 1$, $30x^2y \div 5xy = 6x$, and $35xy^2 \div 5xy = 7y$. So the expression is $5xy(1 + 6x + 7y)$. Choice D forgets the $1$, so the term $5xy$ would disappear. Choices A and C take out 5 but do not divide 30 and 35 by it.
 
 11.
 
@@ -1475,7 +1475,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: One square mile is $5{,}280^2 = 27{,}878{,}400$ square feet, so the area is $\frac{379{,}146{,}240}{27{,}878{,}400} = 13.6$ square miles.
+Explanation: One square mile is $5{,}280^2 = 27{,}878{,}400$ square feet, so the area is $\frac{379{,}146{,}240}{27{,}878{,}400} = 13.6$ square miles. For an area, we must divide by 5,280 two times. Choice D, 71,808, divides only once.
 
 14.
 
@@ -1489,7 +1489,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: The starting value is 54 and each year it is multiplied by $1 + \frac{14}{100}$, so $y = 54\left(1 + \frac{14}{100}\right)^x$.
+Explanation: The starting value is 54 and each year it is multiplied by $1 + \frac{14}{100}$, so $y = 54\left(1 + \frac{14}{100}\right)^x$. Choices A and C switch the starting value and the percent. Choice D adds 14, but $14\%$ is $\frac{14}{100}$, so the value would grow much too fast.
 
 15.
 
@@ -1537,7 +1537,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Random assignment to the magnesium supplement or the placebo is what allows a causal conclusion: the groups differ only by the treatment they received.
+Explanation: Random assignment to the magnesium supplement or the placebo is what allows a causal conclusion: the groups differ only by the treatment they received. Choice B is also a good feature, but it does a different job: selecting people at random lets us use the result for all the adults at the center. It does not show cause and effect.
 
 18.
 
@@ -1551,7 +1551,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: The integers are $x$, $x + 2$, and $x + 4$, so $3x + 6 < 135$, giving $3x < 129$ and $x < 43$. The greatest even integer less than 43 is 42.
+Explanation: The integers are $x$, $x + 2$, and $x + 4$, so $3x + 6 < 135$, giving $3x < 129$ and $x < 43$. The greatest even integer less than 43 is 42. Check: $42 + 44 + 46 = 132$, which is less than 135. The next even number gives $44 + 46 + 48 = 138$, which is too large. Choices A and C are odd, but $x$ must be even.
 
 19.
 
@@ -1601,7 +1601,7 @@ Answer: 600
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Let the mass of B be $m$. Then A is $4.38m$, and $4.38m = 0.00073 \times C$, so $C = 6{,}000m$, meaning $p = 600{,}000$ and $\frac{p}{1{,}000} = 600$.
+Explanation: Let the mass of B be $m$. Then A is $4.38m$, and $4.38m = 0.00073 \times C$, so $C = 6{,}000m$, meaning $p = 600{,}000$ and $\frac{p}{1{,}000} = 600$. Remember to change each percent to a decimal: $438\% = 4.38$ and $0.073\% = 0.00073$. Then 6,000 times means $600{,}000\%$. Do not forget the last step: divide $p$ by 1,000.
 
 `
 });

@@ -1008,7 +1008,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D is correct. Notice that $50x + 20$ is $10$ times $5x + 2$. So $50x + 20 = 10(32) = 320$. Choice A is the value of $x$.
+Explanation: Choice D is correct. Notice that $50x + 20$ is $10$ times $5x + 2$. So $50x + 20 = 10(32) = 320$. Choice A is the value of $x$. Choice B, 60, is 10 times the value of $x$, but $50x + 20$ is 10 times $5x + 2$. The quick way works because $50 = 10 \cdot 5$ and $20 = 10 \cdot 2$.
 
 3.
 
@@ -1036,7 +1036,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Choice A is correct. $20\%$ is the same as $0.20$. Multiply: $0.20 \times 430 = 86$ blue marbles.
+Explanation: Choice A is correct. $20\%$ is the same as $0.20$. Multiply: $0.20 \times 430 = 86$ blue marbles. Choice B is $40\%$ of 430, and Choice C is $50\%$ of 430. Choice D subtracts 20 from 430, but $20\%$ does not mean 20 marbles.
 
 5.
 
@@ -1064,7 +1064,7 @@ Answer: 20
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: The correct answer is 20. Subtract the first equation from the second: $(x + y + y) - (x + y) = 185 - 165$, so $y = 20$.
+Explanation: The correct answer is 20. Subtract the first equation from the second: $(x + y + y) - (x + y) = 185 - 165$, so $y = 20$. The second equation is the first one with one more $y$. So this extra $y$ must be the difference between the two totals, which is 20.
 
 7.
 
@@ -1097,7 +1097,7 @@ Answer: 0.18
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: The correct answer is 0.18. 9 of the 50 people chose vegetarian, so the probability is $\frac{9}{50} = 0.18$.
+Explanation: The correct answer is 0.18. 9 of the 50 people chose vegetarian, so the probability is $\frac{9}{50} = 0.18$. The total number of people goes on the bottom of the fraction because any of them can be selected. Do not use the number of other people, 41, on the bottom.
 
 9.
 
@@ -1127,7 +1127,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice C is correct. Set $2x = x^2 - 35$: $x^2 - 2x - 35 = 0$, so $(x - 7)(x + 5) = 0$ and $x = 7$ or $x = -5$. The sum is $7 + (-5) = 2$.
+Explanation: Choice C is correct. Set $2x = x^2 - 35$: $x^2 - 2x - 35 = 0$, so $(x - 7)(x + 5) = 0$ and $x = 7$ or $x = -5$. The sum is $7 + (-5) = 2$. Choice D, 7, is only one of the two solutions, and Choice B, $-5$, is the other one. Remember that the question asks for their sum.
 
 11.
 
@@ -1343,7 +1343,7 @@ Answer: 3/2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 3/2. Slope $= \frac{28 - 7}{18 - 4} = \frac{21}{14} = \frac{3}{2}$.
+Explanation: The correct answer is 3/2. Slope $= \frac{28 - 7}{18 - 4} = \frac{21}{14} = \frac{3}{2}$. Subtract the points in the same order on the top and on the bottom. Be careful not to turn the fraction upside down: the change in $y$ goes on the top.
 
 3.
 
@@ -1383,7 +1383,7 @@ Answer: -9
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is $-9$. Solve for $y$: $y = -9x + 16$. In the form $y = mx + b$, the slope is $m$, so the slope is $-9$.
+Explanation: The correct answer is $-9$. Solve for $y$: $y = -9x + 16$. In the form $y = mx + b$, the slope is $m$, so the slope is $-9$. We must first get $y$ alone. Be careful: the slope is $-9$, not $9$, because $9x$ moves to the other side and changes its sign.
 
 6.
 

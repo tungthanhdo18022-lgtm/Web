@@ -981,7 +981,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Choice B is correct. Each mile is 1.6 kilometers, so $1{,}950 \cdot 1.6 = 3{,}120$ kilometers.
+Explanation: Choice B is correct. Each mile is 1.6 kilometers, so $1{,}950 \cdot 1.6 = 3{,}120$ kilometers. The 39 gallons are the same in both sentences, so we do not need this number. One kilometer is shorter than one mile, so the answer must be a little larger than 1,950. Choices C and D have too many zeros.
 
 2.
 
@@ -995,7 +995,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. Replace $x$ with $-3$: $h(-3) = 4(-3) - 9 = -12 - 9 = -21$. Choice A comes from losing the negative sign.
+Explanation: Choice D is correct. Replace $x$ with $-3$: $h(-3) = 4(-3) - 9 = -12 - 9 = -21$. Choice A comes from losing the negative sign. A positive number times a negative number is negative, so $4(-3) = -12$. Then we subtract 9 more, so the answer is even smaller.
 
 3.
 
@@ -1071,7 +1071,7 @@ Answer: 1/10
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: The correct answer is 1/10. There are 5 blank tiles out of 50, so the probability is $\frac{5}{50} = \frac{1}{10}$ (or 0.1).
+Explanation: The correct answer is 1/10. There are 5 blank tiles out of 50, so the probability is $\frac{5}{50} = \frac{1}{10}$ (or 0.1). The total, 50, goes on the bottom, because any of the 50 tiles can be selected. Do not use 45 on the bottom, because this is only the number of tiles with a letter.
 
 8.
 
@@ -1085,7 +1085,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Choice D is correct. Angles $E$ and $F$ together must be $180^\circ - 114^\circ = 66^\circ$, so angle $E$ must be less than $66^\circ$. Only 65 works.
+Explanation: Choice D is correct. Angles $E$ and $F$ together must be $180^\circ - 114^\circ = 66^\circ$, so angle $E$ must be less than $66^\circ$. Only 65 works. Angle $F$ must also be greater than $0^\circ$. If angle $E$ were $67^\circ$, the sum $114^\circ + 67^\circ = 181^\circ$ would already be too large. Choices A and B are even larger.
 
 9.
 
@@ -1115,7 +1115,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: Choice B is correct. Combine the $x^2$ terms: $20x^2 + 5x^2 = 25x^2$. The result is $25x^2 + 3$; adding like terms does not change the exponent.
+Explanation: Choice B is correct. Combine the $x^2$ terms: $20x^2 + 5x^2 = 25x^2$. The result is $25x^2 + 3$; adding like terms does not change the exponent. Choice A adds the exponents, which we do only when we multiply. Choices C and D add 3 to 25, but 3 has no $x^2$, so it is not a like term.
 
 11.
 
@@ -1143,7 +1143,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice C is correct. Substitute $x = 0$: $y = 14^0 = 1$, so the $y$-intercept is $(0, 1)$.
+Explanation: Choice C is correct. Substitute $x = 0$: $y = 14^0 = 1$, so the $y$-intercept is $(0, 1)$. Any positive number to the power 0 is 1. Choice B, 14, is the value when $x = 1$. Choice A adds 1 to 14.
 
 13.
 
@@ -1153,7 +1153,7 @@ Answer: -8
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is -8. Substitute $x = 7$: $2 \cdot 7 + b = 6$, so $14 + b = 6$ and $b = -8$.
+Explanation: The correct answer is -8. Substitute $x = 7$: $2 \cdot 7 + b = 6$, so $14 + b = 6$ and $b = -8$. Check: $2(7) + (-8) = 14 - 8 = 6$.
 
 14.
 
@@ -1167,7 +1167,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Choice B is correct. “$120\%$ greater” means $f = g + 1.2g = 2.2g$. “$90\%$ less” means $h = f - 0.9f = 0.1f$. So $h = 0.1(2.2g) = 0.22g$.
+Explanation: Choice B is correct. “$120\%$ greater” means $f = g + 1.2g = 2.2g$. “$90\%$ less” means $h = f - 0.9f = 0.1f$. So $h = 0.1(2.2g) = 0.22g$. To make this easier, choose $g = 100$. Then $f = 220$ and $h = 22$, which is $0.22$ times 100. Choice A forgets the original $100\%$: it uses $f = 1.2g$. Choice D takes $90\%$ of $f$, but $90\%$ is what we lose.
 
 15.
 
@@ -1195,7 +1195,7 @@ Answer: 28
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: The correct answer is 28. A translation does not change the radius, so circle B has the same $r^2$ as circle A: $a = 7$. Then $4a = 4 \cdot 7 = 28$.
+Explanation: The correct answer is 28. A translation does not change the radius, so circle B has the same $r^2$ as circle A: $a = 7$. Then $4a = 4 \cdot 7 = 28$. Be careful: $a$ is the radius squared, so it is 7, not $\sqrt{7}$. The number 91 changes only $h$, the $x$-coordinate of the center.
 
 17.
 
@@ -1291,7 +1291,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice C is correct. Substitute $x = 300$: $f(300) = 24 \cdot 300 + 1{,}000 = 7{,}200 + 1{,}000 = 8{,}200$, or \$8,200.
+Explanation: Choice C is correct. Substitute $x = 300$: $f(300) = 24 \cdot 300 + 1{,}000 = 7{,}200 + 1{,}000 = 8{,}200$, or \$8,200. The payment is made 24 times, so \$300 is multiplied by 24, and then the one-time \$1,000 is added. Choice A subtracts \$1,000 but should add it.
 
 2.
 
@@ -1335,7 +1335,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Choice A is correct. “No more than 244 total shrubs” gives $h + w \le 244$. “Hydrangeas at most three times the winter hazels” gives $h \le 3w$.
+Explanation: Choice A is correct. “No more than 244 total shrubs” gives $h + w \le 244$. “Hydrangeas at most three times the winter hazels” gives $h \le 3w$. “No more than” and “at most” both mean $\le$. Choices C and D use $\ge$ for the total. Choice B puts the 3 with $h$, but it is the number of winter hazels that is multiplied by 3.
 
 5.
 
@@ -1466,7 +1466,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Choice A is correct. The radius is the distance from the center $(28, 5)$ to $(0, -16)$: $\sqrt{28^2 + 21^2} = \sqrt{784 + 441} = \sqrt{1{,}225} = 35$.
+Explanation: Choice A is correct. The radius is the distance from the center $(28, 5)$ to $(0, -16)$: $\sqrt{28^2 + 21^2} = \sqrt{784 + 441} = \sqrt{1{,}225} = 35$. Another way: the center is at height 5, which is in the middle of $-16$ and 26. So the vertical distance is 21 and the horizontal distance is 28. Choice C, 21, is only the vertical part.
 
 13.
 
@@ -1558,7 +1558,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Choice A is correct. Factor out $p^{17}$: $p^{17}(49p^2 - 121)$. The difference of squares gives $p^{17}(7p - 11)(7p + 11)$, so $7p + 11$ is a factor.
+Explanation: Choice A is correct. Factor out $p^{17}$: $p^{17}(49p^2 - 121)$. The difference of squares gives $p^{17}(7p - 11)(7p + 11)$, so $7p + 11$ is a factor. The difference of squares works because $49p^2 = (7p)^2$ and $121 = 11^2$. Choice B has a plus sign, but we have $49p^2 - 121$. Choice C switches the two numbers. Choice D subtracts terms that are not alike.
 
 19.
 

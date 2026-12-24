@@ -1251,7 +1251,7 @@ Answer: 8
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: The correct answer is 8. In the histogram, the bar for 51 to 53 in has a frequency of 3 and the bar for 53 to 55 in has a frequency of 5, so $3 + 5 = 8$.
+Explanation: The correct answer is 8. In the histogram, the bar for 51 to 53 in has a frequency of 3 and the bar for 53 to 55 in has a frequency of 5, so $3 + 5 = 8$. Heights from 51 to 55 inches cover two bars, so we need to add both of them. The next bar begins at 55 inches, so we do not count it.
 
 15.
 
@@ -1279,7 +1279,7 @@ Answer: 15
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is $15$. Put $y = 12$ into the equation: $54 = 2x + 2(12) = 2x + 24$. Subtract 24: $30 = 2x$. So $x = 15$, and the length is $15$ feet.
+Explanation: The correct answer is $15$. Put $y = 12$ into the equation: $54 = 2x + 2(12) = 2x + 24$. Subtract 24: $30 = 2x$. So $x = 15$, and the length is $15$ feet. Check: $2(15) + 2(12) = 30 + 24 = 54$. Remember that a rectangle has two lengths and two widths.
 
 17.
 
@@ -1633,7 +1633,7 @@ Answer: 80
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: The correct answer is $80$. Subtract the first equation from the second: $(x + 2y) - (x + y) = 185 - 105$. This gives $y = 80$. (Then $x = 25$.)
+Explanation: The correct answer is $80$. Subtract the first equation from the second: $(x + 2y) - (x + y) = 185 - 105$. This gives $y = 80$. (Then $x = 25$.) When we subtract, the two $x$ terms cancel, and only one $y$ is left. Check: $25 + 2(80) = 185$.
 
 17.
 

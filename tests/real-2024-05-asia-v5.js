@@ -989,7 +989,7 @@ Answer: 11
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is $11$. Add $x$ to both sides: $12x = 132$. Divide both sides by $12$: $x = 11$. Check: $11(11) = 121$ and $132 - 11 = 121$. ✓
+Explanation: The correct answer is $11$. Add $x$ to both sides: $12x = 132$. Divide both sides by $12$: $x = 11$. Check: $11(11) = 121$ and $132 - 11 = 121$. ✓. Remember that $x$ means $1x$, so $11x + x = 12x$, not $11x^2$ or $10x$.
 
 2.
 
@@ -1027,7 +1027,7 @@ Answer: 55
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is $55$. At the $y$-intercept, $x = 0$. Put this into the equation: $y = 2(0)^{2} + 55 = 55$. So the $y$-intercept is $(0, 55)$.
+Explanation: The correct answer is $55$. At the $y$-intercept, $x = 0$. Put this into the equation: $y = 2(0)^{2} + 55 = 55$. So the $y$-intercept is $(0, 55)$. Every point on the $y$-axis has $x = 0$, so only the constant 55 is left. The number 2 changes how wide the parabola is, but it does not change this point.
 
 5.
 
@@ -1057,7 +1057,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Choice A is correct. Since $R + S = 90^\circ$, the sine of one angle equals the cosine of the other: $\cos S = \sin R = \frac{\sqrt{11}}{6}$.
+Explanation: Choice A is correct. Since $R + S = 90^\circ$, the sine of one angle equals the cosine of the other: $\cos S = \sin R = \frac{\sqrt{11}}{6}$. In a right triangle, the side opposite $R$ is the same side that is next to $S$. This is why the two values are equal. Choice D is $\frac{1}{\sin(R)}$, which is the fraction turned upside down.
 
 7.
 

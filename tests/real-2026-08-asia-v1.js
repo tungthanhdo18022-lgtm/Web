@@ -39,7 +39,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The fictitious entries were hoaxes perpetrated as jokes, so they were recognized as pranks. They were not revelations, analyses, or enhancements.
+Explanation: Choice A is correct. The sentence is about “hoaxes” that people made “as jokes.” The fake articles about Velocitron and Lena Carroway were such jokes, and “pranks” means jokes that trick people. Choice B, “revelations,” are surprising facts that become known. Choice C, “analyses,” are careful studies. Choice D, “enhancements,” are improvements. Wikipedia would not delete these.
 
 3.
 
@@ -54,7 +54,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The design makes room for future changes, so it “accommodates” that possibility. It does not prove, measure, or go beyond the possibility.
+Explanation: Choice A is correct. The next sentence explains the idea: extra-large conduits and easy-to-reach boxes “will allow future modifications.” So the design leaves room for change. “Accommodates” means to make room for something. Choice B, “substantiates,” means to prove. Choice C, “quantifies,” means to measure. Choice D, “transcends,” means to go beyond. The design does not do these things to a possibility.
 
 4.
 
@@ -263,7 +263,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The singular demonstrative “This” refers to the singular analysis just described. “All” and “Those” do not fit, and “These” is plural.
+Explanation: Choice A is correct. The word after the blank, “analysis,” is singular, so we need the singular word “This.” It points back to the study in the first sentence. Choices C (“Those”) and D (“These”) go only with plural nouns, such as “analyses.” Choice B (“All”) would mean every analysis, but the text is about only one.
 
 17.
 
@@ -907,7 +907,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The 25 packages of stickers cost $25 \times 3 = 75$ dollars, leaving $145 − 75 = 70$ dollars for granola bars. At $\$1$ each, that buys 70 granola bars.
+Explanation: The 25 packages of stickers cost $25 \times 3 = 75$ dollars, leaving $145 − 75 = 70$ dollars for granola bars. At $\$1$ each, that buys 70 granola bars. Check: $25(3) + 70(1) = 75 + 70 = 145$. Choice B, 75, is the money spent on stickers. Choice D subtracts 25 from 145 and forgets that each package costs \$3.
 
 2.
 
@@ -920,7 +920,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: From $7 + x = 1$, $x = −6$. Then $−22 − 2x = −22 − 2(−6) = −22 + 12 = −10$.
+Explanation: From $7 + x = 1$, $x = −6$. Then $−22 − 2x = −22 − 2(−6) = −22 + 12 = −10$. Be careful with the signs: $-2$ times $-6$ is $+12$. So we add 12 to $-22$. If you subtract 12, you get $-34$, which is wrong.
 
 3.
 
@@ -928,12 +928,12 @@ The length of each side of a square is 68 inches. Which expression gives the are
 A. $\frac{68}{68}$ square inches
 B. $68 + 68$ square inches
 C. $68 \cdot 68$ square inches
-D. $18068$ square inches
+D. $180 \cdot 68$ square inches
 Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The area of a square is the side length squared, $68 \cdot 68$ square inches.
+Explanation: The area of a square is the side length squared, $68 \cdot 68$ square inches. Choice B adds the two sides but should multiply them. Choice A is equal to 1. Choice D uses 180, which is for angles, not for area.
 
 4.
 
@@ -946,7 +946,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The interior angles of a triangle sum to $180°$, so $x = 180 − 34 − 58 = 88$.
+Explanation: The interior angles of a triangle sum to $180°$, so $x = 180 − 34 − 58 = 88$. Choice A, 92, is the sum of the two given angles. We still need to subtract it from 180.
 
 5.
 
@@ -959,7 +959,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Substituting $x = 9$ gives $f(9) = 3(9) − 8 = 27 − 8 = 19$.
+Explanation: Substituting $x = 9$ gives $f(9) = 3(9) − 8 = 27 − 8 = 19$. Choice A, 27, forgets to subtract 8. Choice C adds 8 but should subtract it. Choice B multiplies 9 by $-8$.
 
 6.
 
@@ -983,7 +983,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The fraction of midfielders is $72/180 = 0.40$, or 40%.
+Explanation: The fraction of midfielders is $72/180 = 0.40$, or 40%. The part (midfielders) goes on the top, and the whole (all the players) goes on the bottom. Choice A would be right only if there were 100 players. Choice D forgets to change the decimal to a percent.
 
 8.
 
@@ -996,7 +996,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: $S(3) = 315$ means that when the input $x$, the scale factor, is 3, the output, the resulting area, is 315 square centimeters.
+Explanation: $S(3) = 315$ means that when the input $x$, the scale factor, is 3, the output, the resulting area, is 315 square centimeters. Check: $(7 \cdot 3)(5 \cdot 3) = 21 \cdot 15 = 315$. Choice D switches the input and the output.
 
 9.
 
@@ -1009,11 +1009,11 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Combining like terms gives $7x^3 − 9x^2 + (4x + 6x) + (−5 + 3) = 7x^3 − 9x^2 + 10x − 2$.
+Explanation: Combining like terms gives $7x^3 − 9x^2 + (4x + 6x) + (−5 + 3) = 7x^3 − 9x^2 + 10x − 2$. Only like terms can be combined, so $7x^3$ and $-9x^2$ must stay separate. Choices C and D combine them. Choice B subtracts $6x$ and 3 but should add them.
 
 10.
 
-points $A$ and $B$ lie on a circle with center $C$. The length of segment $AC$ is 86 millimeters. What is the length, in millimeters, of segment $BC$?
+Points $A$ and $B$ lie on a circle with center $C$. The length of segment $AC$ is 86 millimeters. What is the length, in millimeters, of segment $BC$?
 A. 172
 B. 43
 C. 86
@@ -1022,7 +1022,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: $AC$ and $BC$ are both radii of the same circle, so $BC = AC = 86$ millimeters.
+Explanation: $AC$ and $BC$ are both radii of the same circle, so $BC = AC = 86$ millimeters. Every point on a circle is the same distance from the center. Choice A, 172, is the diameter ($2 \cdot 86$), and Choice B is half of the radius.
 
 11.
 
@@ -1037,7 +1037,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Adding 18 to both sides gives $49x^2 = 25$, so $x^2 = 25/49$ and $x = 5/7$ (or $−5/7$).
+Explanation: Adding 18 to both sides gives $49x^2 = 25$, so $x^2 = 25/49$ and $x = 5/7$ (or $−5/7$). Remember to take the square root of both the top and the bottom. Choice A is the value of $x^2$, not $x$. Choice B takes the square root of only the top.
 
 12.
 
@@ -1059,7 +1059,7 @@ Answer: 7
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The line is $y = 4x − 28$. Setting $y = 0$ gives $4x = 28$, so $x = 7$.
+Explanation: The line is $y = 4x − 28$. Setting $y = 0$ gives $4x = 28$, so $x = 7$. Be careful: $-28$ is the $y$-intercept, where $x = 0$. For the $x$-intercept, we need $y = 0$.
 
 14.
 
@@ -1072,7 +1072,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: In vertex form, the vertex of the parabola is $(p, 6)$. The graph's vertex is at $(9, 6)$, so $p = 9$.
+Explanation: In vertex form, the vertex of the parabola is $(p, 6)$. The graph's vertex is at $(9, 6)$, so $p = 9$. The minus sign in $(x - p)$ means that $p$ is $+9$, not $-9$. The vertex is the highest point of this parabola.
 
 15.
 
@@ -1085,7 +1085,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Sofia's charge is $10 + 10.75x$ and Jamal's is $18 + 8.75x$. The inequality $10 + 10.75x > 18 + 8.75x$ simplifies to $2x > 8$, or $x > 4$.
+Explanation: Sofia's charge is $10 + 10.75x$ and Jamal's is $18 + 8.75x$. The inequality $10 + 10.75x > 18 + 8.75x$ simplifies to $2x > 8$, or $x > 4$. This makes sense: Sofia’s fee at the start is lower, but she charges \$2 more per hour. After 4 hours, they charge the same amount, and after that, Sofia costs more. Choice A gives times when Sofia costs *less*.
 
 16.
 
@@ -1102,7 +1102,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: At $x = 5$, the data point has $y = 6$ while the line of best fit predicts $y = 10$. The predicted value is $10 − 6 = 4$ units greater.
+Explanation: At $x = 5$, the data point has $y = 6$ while the line of best fit predicts $y = 10$. The predicted value is $10 − 6 = 4$ units greater. “Predicted” means the line, and “actual” means the dot. Choices C and D are the two $y$-values, 6 and 10, but the question asks for the difference between them.
 
 17.
 
@@ -1115,7 +1115,7 @@ Answer: 64
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: In the right triangle, $\sin Q = PR/PQ = 32/PQ$. Setting this equal to $1/2$ gives $PQ = 64$.
+Explanation: In the right triangle, $\sin Q = PR/PQ = 32/PQ$. Setting this equal to $1/2$ gives $PQ = 64$. Remember: sine is opposite over hypotenuse. A sine of $\frac{1}{2}$ means that the hypotenuse is two times as long as the opposite side: $2 \cdot 32 = 64$.
 
 18.
 
@@ -1128,7 +1128,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Each 4 seconds the points are multiplied by $1 − 0.15 = 0.85$. After $x$ seconds there have been $x/4$ such periods, so $f(x) = 300(0.85)^{x/4}$.
+Explanation: Each 4 seconds the points are multiplied by $1 − 0.15 = 0.85$. After $x$ seconds there have been $x/4$ such periods, so $f(x) = 300(0.85)^{x/4}$. If $15\%$ is lost, $85\%$ is left, so we multiply by 0.85. Choices A and D use 0.15, which would keep only $15\%$ of the points. Choice B uses $4x$, but the number of periods is $\frac{x}{4}$: for example, 8 seconds is 2 periods.
 
 19.
 
@@ -1143,7 +1143,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Since $a = 5x + 4y$ and $b = 6x + 5y$, $5b − 6a = 5(6x + 5y) − 6(5x + 4y) = y$. The intersection point has $y = 4$, so $5b − 6a = 4$.
+Explanation: Since $a = 5x + 4y$ and $b = 6x + 5y$, $5b − 6a = 5(6x + 5y) − 6(5x + 4y) = y$. The intersection point has $y = 4$, so $5b − 6a = 4$. The $x$ terms cancel, because $5 \cdot 6x = 30x$ and $6 \cdot 5x = 30x$. For $y$, we have $25y - 24y = y$. So we do not need to know $x$.
 
 20.
 
@@ -1152,7 +1152,7 @@ Answer: 408
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Since the graph passes through $(24, 0)$, $g(24) = (41)(t − 24) = 0$, so $t = 24$. Then $g(0) = (17)(24) = 408$.
+Explanation: Since the graph passes through $(24, 0)$, $g(24) = (41)(t − 24) = 0$, so $t = 24$. Then $g(0) = (17)(24) = 408$. The factor $(x + 17)$ is 41 when $x = 24$, so it is not 0. This is why the other factor, $(t - x)$, must be 0.
 
 21.
 
@@ -1167,7 +1167,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Expanding gives $tv − 49t + t = w$, or $tv = w + 48t$. Dividing by $t$ gives $v = w/t + 48$.
+Explanation: Expanding gives $tv − 49t + t = w$, or $tv = w + 48t$. Dividing by $t$ gives $v = w/t + 48$. Another way: subtract $t$ from both sides and divide by $t$: $v - 49 = \frac{w}{t} - 1$, so $v = \frac{w}{t} + 48$. Choice A has an extra $-t$, which makes the answer 1 too small.
 
 22.
 
@@ -1207,7 +1207,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: In the table, the frequency 27 appears in the row with data value 24.
+Explanation: In the table, the frequency 27 appears in the row with data value 24. Be careful with the two columns: the question gives the frequency and asks for the data value. The other data values have frequencies of 16, 9, and 13.
 
 2.
 
@@ -1222,7 +1222,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Dividing by 3 gives $|x| = 15$, so $x = 15$ (or $x = −15$). Among the choices, 15 is a solution.
+Explanation: Dividing by 3 gives $|x| = 15$, so $x = 15$ (or $x = −15$). Among the choices, 15 is a solution. Check: $3|15| = 45$. Choice A subtracts 3 from 45, Choice C adds 3, and Choice D multiplies by 3, but we should divide by 3.
 
 3.
 
@@ -1235,7 +1235,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The $x$ bags cost $0.06x$ dollars and the $y$ boxes cost $0.38y$ dollars, so $0.06x + 0.38y = 524.72$.
+Explanation: The $x$ bags cost $0.06x$ dollars and the $y$ boxes cost $0.38y$ dollars, so $0.06x + 0.38y = 524.72$. Match each price with the right variable: $x$ is the number of bags, so it goes with \$0.06. Choice B switches the two prices. Choices A and D subtract, but a total cost needs addition.
 
 4.
 
@@ -1250,7 +1250,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Simplifying gives $p + 13 = 11$, so $p = −2$.
+Explanation: Simplifying gives $p + 13 = 11$, so $p = −2$. Check: $(-2 + 7) + 6 = 5 + 6 = 11$. Choice C adds 13 and 11 but should subtract 13. Choice A, 13, is only $7 + 6$.
 
 5.
 
@@ -1263,7 +1263,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Substituting $t = 6$ gives $d = 40(6) = 240$ feet.
+Explanation: Substituting $t = 6$ gives $d = 40(6) = 240$ feet. In general, distance is speed times time. Choice A adds 40 and 6. Choice C is the distance after only 1 second, and Choice D is the distance after 7 seconds.
 
 6.
 
@@ -1276,7 +1276,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The 6 chicken wings cost $6 \times 1.25 = 7.50$ dollars, so the salad costs $15.30 − 7.50 = 7.80$ dollars.
+Explanation: The 6 chicken wings cost $6 \times 1.25 = 7.50$ dollars, so the salad costs $15.30 − 7.50 = 7.80$ dollars. Choice A, 7.50, is the cost of the wings, not of the salad. Choice B subtracts the cost of only one wing.
 
 7.
 
@@ -1285,7 +1285,7 @@ Answer: 192
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: At 16 meters per second for 12 seconds, the shark swims $16 \times 12 = 192$ meters.
+Explanation: At 16 meters per second for 12 seconds, the shark swims $16 \times 12 = 192$ meters. The shark swims 16 meters in each second, so in 12 seconds it swims this distance 12 times.
 
 8.
 
@@ -1302,7 +1302,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: At $x = 2$ minutes, the graph is at a depth of about 170 meters, which is closest to 170 among the choices.
+Explanation: At $x = 2$ minutes, the graph is at a depth of about 170 meters, which is closest to 170 among the choices. To read the graph, find 2 on the horizontal axis, go to the curve, and then go across to the vertical axis. Choice A, 0, is the depth at the start of the dive.
 
 9.
 
@@ -1315,7 +1315,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Factoring out the greatest common factor 8 gives $240x^2 + 56 = 8(30x^2 + 7)$.
+Explanation: Factoring out the greatest common factor 8 gives $240x^2 + 56 = 8(30x^2 + 7)$. Check by multiplying back: $8 \cdot 30x^2 = 240x^2$ and $8 \cdot 7 = 56$. Choice D adds $240x^2$ and 56, but these are not like terms.
 
 10.
 
@@ -1328,7 +1328,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Since $5 − 3x = 48$, $\left(\frac{1}{6}\right)(5 − 3x) = \frac{48}{6} = 8$.
+Explanation: Since $5 − 3x = 48$, $\left(\frac{1}{6}\right)(5 − 3x) = \frac{48}{6} = 8$. You do not need to find $x$, because the question uses the same expression, $5 - 3x$. Choice D multiplies 48 by 6 but should divide.
 
 11.
 
@@ -1341,7 +1341,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Shifting a graph up 24 units adds 24 to the function value, giving $y = \frac{1}{x} + 24$.
+Explanation: Shifting a graph up 24 units adds 24 to the function value, giving $y = \frac{1}{x} + 24$. “Up” changes the $y$-values, so the 24 is added outside the fraction. Choice B moves the graph down. Choices A and C move it to the left and to the right.
 
 12.
 
@@ -1354,7 +1354,7 @@ Answer: 131
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: The angle marked $x°$ and the $131°$ angle at line $m$ are vertical angles, so $x = 131$.
+Explanation: The angle marked $x°$ and the $131°$ angle at line $m$ are vertical angles, so $x = 131$. Vertical angles are across from each other where two lines cross, and they are always equal. The angle next to $131^\circ$ on the straight line would be $49^\circ$, so be careful not to use that one.
 
 13.
 
@@ -1385,7 +1385,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: The inequality requires $x > 55$. Only in choice B are all the $x$-values (56, 57, and 58) greater than 55.
+Explanation: The inequality requires $x > 55$. Only in choice B are all the $x$-values (56, 57, and 58) greater than 55. The value of $y$ does not matter here, because the inequality has only $x$. In Choices A, C, and D, all the $x$-values are less than 55.
 
 14.
 
@@ -1406,7 +1406,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: The sandwiches that are not ham are the $a$ turkey and $c$ veggie sandwiches, out of 156 total, so the probability is $(a + c)/156$.
+Explanation: The sandwiches that are not ham are the $a$ turkey and $c$ veggie sandwiches, out of 156 total, so the probability is $(a + c)/156$. Another way: “not ham” means that we take away the $b$ ham sandwiches from the total. Choice B includes all three types, so it is equal to 1. Choices C and D include $b$, which is ham.
 
 15.
 
@@ -1415,7 +1415,7 @@ Answer: 8/11
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Substituting $x = 4$ gives $h(4) = 8/(2 \cdot 4 + 3) = 8/11$.
+Explanation: Substituting $x = 4$ gives $h(4) = 8/(2 \cdot 4 + 3) = 8/11$. First do the bottom of the fraction: multiply $2 \cdot 4 = 8$, and then add 3. The answer can stay as a fraction, because 8 and 11 have no common factor.
 
 16.
 
@@ -1424,7 +1424,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Parallel lines have the same slope, so line $k$ has slope 4, the same as line $j$.
+Explanation: Parallel lines have the same slope, so line $k$ has slope 4, the same as line $j$. The number $-5$ is the $y$-intercept. It does not change the slope.
 
 17.
 
@@ -1439,7 +1439,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: The $x^{15}$ terms in the product come from $12x^{10} \cdot 9x^5 = 108x^{15}$ and $5x^8 \cdot (−14x^7) = −70x^{15}$. The coefficient is $108 − 70 = 38$.
+Explanation: The $x^{15}$ terms in the product come from $12x^{10} \cdot 9x^5 = 108x^{15}$ and $5x^8 \cdot (−14x^7) = −70x^{15}$. The coefficient is $108 − 70 = 38$. When we multiply powers, we add the exponents, so we look for pairs of exponents that add up to 15: $10 + 5$ and $8 + 7$. Choice A uses only the first pair. Choice D uses only the second pair and loses the minus sign.
 
 18.
 
@@ -1456,7 +1456,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: The line crosses the $y$-axis at about 3.8 and falls with a slope of about $−1$, so $y = −x + 3.8$ best represents it.
+Explanation: The line crosses the $y$-axis at about 3.8 and falls with a slope of about $−1$, so $y = −x + 3.8$ best represents it. The line goes down from left to right, so the slope must be negative, and Choices A and C are wrong. Choice B has a $y$-intercept of 17.4, which is much too high.
 
 19.
 
@@ -1469,7 +1469,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: The area of circle $K$ is $\pi \cdot 4^2 = 16\pi$ mm$^2$. Adding circle $L$'s area gives $16\pi + 81\pi = 97\pi$ mm$^2$.
+Explanation: The area of circle $K$ is $\pi \cdot 4^2 = 16\pi$ mm$^2$. Adding circle $L$'s area gives $16\pi + 81\pi = 97\pi$ mm$^2$. Remember to square the radius of circle $K$. Choice C adds 4 and 9, which is the radius of circle $L$, but we need to add areas, not radii.
 
 20.
 

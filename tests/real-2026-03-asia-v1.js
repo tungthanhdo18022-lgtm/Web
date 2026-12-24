@@ -149,7 +149,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Every sentence is about debut novels: the definition, an example, and why they interest critics and readers. The main topic is debut novels.
+Explanation: Choice C is correct. Every sentence is about debut novels. The text says what a debut novel is, gives an example, and explains why critics and readers like these books. Choice A is wrong because the text does not say why reading is good for us. Choice B is wrong because it names no critics. Choice D is wrong because it does not talk about jobs.
 
 10.
 
@@ -173,7 +173,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: In the table, bear 122 is listed as male, 3 years old, and approximately 200 pounds. Only choice C reports all three facts correctly.
+Explanation: Choice C is correct. Find the row for bear 122, and then read the other columns: male, 3 years old, and 200 pounds. Choice A describes bear 103, Choice B describes bear 173, and Choice D describes bear 117.
 
 11.
 
@@ -310,7 +310,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The subject is 'this ongoing transfer of species,' which is singular, so the verb must be singular: 'is now known as the Columbian Exchange.'
+Explanation: Choice C is correct. The subject is “This ongoing transfer.” The words “of species between hemispheres” only describe it. “Transfer” is singular, so we need the singular verb “is.” Choices A (“were”) and D (“are”) are plural. Choice B (“being”) is not a full verb, so the sentence would have no main verb.
 
 20.
 
@@ -325,7 +325,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The subject of the verb is the plural 'interactive features,' so the verb must be plural: 'reveal an impressive early vision of hypertext.'
+Explanation: Choice D is correct. The subject is “interactive features,” which is plural, so we need the plural verb “reveal.” The words between the two dashes only give an example, so we can skip them. Choices B (“has revealed”) and C (“reveals”) are singular. Choice A (“revealing”) is not a full verb, so the sentence would have no main verb.
 
 21.
 
@@ -767,7 +767,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The subject is 'Distinguishing... commodities,' a gerund phrase, which is singular, so the verb must be singular: 'was among their primary aims.'
+Explanation: Choice A is correct. The subject is “Distinguishing” (the act of telling two things apart). This is one activity, so it is singular and needs the singular verb “was.” Be careful: the plural words “commodities” and “metals” are not the subject. Choice B (“were”) is plural. Choices C and D (“having been” and “being”) are not full verbs, so the sentence would have no main verb.
 
 21.
 
@@ -812,7 +812,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: The tower was first criticized but eventually earned adoration, a change over time. 'Ultimately' marks that eventual outcome.
+Explanation: Choice A is correct. At first, people criticized the tower. In the end, they loved it. “Ultimately” means “in the end,” so it fits this change over time. Choice B, “For example,” introduces an example, but this is not an example of criticism. Choice C, “Thus,” introduces a result, but the criticism did not cause the love. Choice D, “Similarly,” joins two similar ideas, but these are opposite.
 
 24.
 
@@ -827,7 +827,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The JWST is almost a million miles beyond Earth, while Hubble is only about 340 miles up. 'By contrast' signals the comparison between the two telescopes.
+Explanation: Choice A is correct. The JWST is almost one million miles away, but the Hubble Telescope is only about 340 miles above Earth. These are very different distances, so we need “By contrast.” Choice B, “Secondly,” is for the next point in a list. Choice C, “Similarly,” is for things that are alike. Choice D, “Therefore,” introduces a result.
 
 25.
 
@@ -857,7 +857,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: The sentence gives a specific example of Loke being spoken in New York City (the Allerton neighborhood), so 'Specifically' introduces the detail.
+Explanation: Choice C is correct. The sentence before says that Loke is spoken in New York City. The next sentence gives the exact place: the Allerton neighborhood in the Bronx. “Specifically” introduces a more exact detail. Choice A, “In addition,” adds a new point, but this is the same point with more detail. Choice B, “Nonetheless,” shows a contrast. Choice D, “Meanwhile,” is for another thing at the same time.
 
 27.
 
@@ -889,7 +889,7 @@ Answer: 560
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: From $6+x=70$, subtract 6 to get $x=64$. Then $48+8x=48+8(64)=48+512=560$.
+Explanation: From $6+x=70$, subtract 6 to get $x=64$. Then $48+8x=48+8(64)=48+512=560$. Another way: $48 + 8x$ is 8 times $6 + x$, so it is $8(70) = 560$.
 
 2.
 
@@ -910,7 +910,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: The table shows 7 people chose a vegetarian entree out of 50 people total, so the probability is $7/50$.
+Explanation: The table shows 7 people chose a vegetarian entree out of 50 people total, so the probability is $7/50$. The total number of people goes on the bottom because any of them can be selected. Choice C, $\frac{1}{4}$, would be right only if the 4 entrees were chosen by the same number of people.
 
 3.
 
@@ -925,7 +925,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Substitute $y=550$ into $y=30x+100$: $550=30x+100$, so $30x=450$ and $x=15$. The business can produce 15 shirts.
+Explanation: Substitute $y=550$ into $y=30x+100$: $550=30x+100$, so $30x=450$ and $x=15$. The business can produce 15 shirts. The \$100 is a cost that does not change, so we subtract it first and then divide by \$30 for each shirt. Choice C divides 550 by 30 and forgets to subtract 100.
 
 4.
 
@@ -947,7 +947,7 @@ Answer: 5900
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: There are 10 decimeters in 1 meter, so 590 meters is $590\times 10=5{,}900$ decimeters.
+Explanation: There are 10 decimeters in 1 meter, so 590 meters is $590\times 10=5{,}900$ decimeters. A decimeter is shorter than a meter, so the number of decimeters must be larger. This is why we multiply and do not divide.
 
 6.
 
@@ -956,7 +956,7 @@ Answer: 1.2
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The object travels 0.20 meters every 4.0 seconds, a rate of $0.20/4.0=0.05$ meters per second. In 24 seconds it travels $24\times 0.05=1.2$ meters.
+Explanation: The object travels 0.20 meters every 4.0 seconds, a rate of $0.20/4.0=0.05$ meters per second. In 24 seconds it travels $24\times 0.05=1.2$ meters. Another way: 24 seconds is 6 times 4 seconds, so the object travels 6 times 0.20 meters, which is 1.2 meters.
 
 7.
 
@@ -969,7 +969,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Substitute $x=3$: $f(3)=6(4)^3=6(64)=384$.
+Explanation: Substitute $x=3$: $f(3)=6(4)^3=6(64)=384$. Do the exponent first: $4^3 = 4 \cdot 4 \cdot 4 = 64$. Then multiply by 6. Choice A, 64, forgets to multiply by 6.
 
 8.
 
@@ -982,7 +982,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The cell count doubles every 25 minutes, so the growth factor is 2 and the exponent is $x/25$. Starting from 980 cells, the model is $f(x)=980(2)^{x/25}$.
+Explanation: The cell count doubles every 25 minutes, so the growth factor is 2 and the exponent is $x/25$. Starting from 980 cells, the model is $f(x)=980(2)^{x/25}$. Check: after 25 minutes, the exponent is $\frac{25}{25} = 1$, so there are $980 \cdot 2$ cells. Choice A uses $\frac{1}{2}$, so the number would go down. Choice D means that the number triples.
 
 9.
 
@@ -991,7 +991,7 @@ Answer: 208
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: In $f(x)=a+bx$, the constant $a$ is the value of $f(0)$, the predicted weight at birth. The model says the calf weighed 208 pounds at birth, so $a=208$.
+Explanation: In $f(x)=a+bx$, the constant $a$ is the value of $f(0)$, the predicted weight at birth. The model says the calf weighed 208 pounds at birth, so $a=208$. The calf gains 3 pounds each day, so $b = 3$. Be careful not to mix up $a$ (the start) and $b$ (the change each day).
 
 10.
 
@@ -1000,7 +1000,7 @@ Answer: 15
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Combine like terms: $13x^3+19x^3-17x^3=(13+19-17)x^3=15x^3$, so $b=15$.
+Explanation: Combine like terms: $13x^3+19x^3-17x^3=(13+19-17)x^3=15x^3$, so $b=15$. We add and subtract only the numbers in front. The exponent 3 stays the same.
 
 11.
 
@@ -1015,7 +1015,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Factor: $x^2-20x=x(x-20)=0$, so $x=0$ or $x=20$. Of the choices, 20 is a solution.
+Explanation: Factor: $x^2-20x=x(x-20)=0$, so $x=0$ or $x=20$. Of the choices, 20 is a solution. Check: $20^2 - 20(20) = 400 - 400 = 0$. Choice C is half of 20, and Choice D would be a solution to $x^2 = 20$.
 
 12.
 
@@ -1064,7 +1064,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: A polynomial has a factor $(x-r)$ exactly when its graph passes through $(r,0)$. The graph passes through $(3,0)$, so $x-3$ must be a factor of $f(x)$.
+Explanation: A polynomial has a factor $(x-r)$ exactly when its graph passes through $(r,0)$. The graph passes through $(3,0)$, so $x-3$ must be a factor of $f(x)$. The signs change: the point $(3, 0)$ gives the factor $x - 3$. The other factors are $x + 5$ and $x - 4$, so Choices B and D have the wrong signs.
 
 15.
 
@@ -1077,7 +1077,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The line passes through $(0,12)$, so its equation is $y=-\frac{4}{7}x+12$. Setting $y=0$ gives $x=21$, so the $x$-intercept is $(21,0)$.
+Explanation: The line passes through $(0,12)$, so its equation is $y=-\frac{4}{7}x+12$. Setting $y=0$ gives $x=21$, so the $x$-intercept is $(21,0)$. To solve $0 = -\frac{4}{7}x + 12$, we write $\frac{4}{7}x = 12$ and multiply by $\frac{7}{4}$: $x = 21$. The line goes down from $(0, 12)$, so it must cross the $x$-axis on the right side, and Choices A and B are wrong.
 
 16.
 
@@ -1086,7 +1086,7 @@ Answer: 10
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: The circumference is $C=\pi d$, so $10\pi=\pi d$ and the diameter is $d=10$ centimeters.
+Explanation: The circumference is $C=\pi d$, so $10\pi=\pi d$ and the diameter is $d=10$ centimeters. Be careful: the radius would be 5, but the question asks for the diameter.
 
 17.
 
@@ -1112,7 +1112,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Circle $A$ has radius $\sqrt{16}=4$. Circle $B$ has the same center and twice the radius, $8$, so its equation is $(x-5)^2+(y-7)^2=8^2=64$.
+Explanation: Circle $A$ has radius $\sqrt{16}=4$. Circle $B$ has the same center and twice the radius, $8$, so its equation is $(x-5)^2+(y-7)^2=8^2=64$. The number on the right is the radius squared. Choice A doubles 16, but we must double the radius first and then square it.
 
 19.
 
@@ -1144,7 +1144,7 @@ Answer: 485
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Hard
-Explanation: From $q=30\%$ of $q+r$, $0.7q=0.3(1{,}358)$, so $q=582$ and $q+r=1{,}940$. From $m=20\%$ of $m+q+r$, $0.8m=0.2(1{,}940)=388$, so $m=485$.
+Explanation: From $q=30\%$ of $q+r$, $0.7q=0.3(1{,}358)$, so $q=582$ and $q+r=1{,}940$. From $m=20\%$ of $m+q+r$, $0.8m=0.2(1{,}940)=388$, so $m=485$. It helps to look at what is left: if $q$ is $30\%$ of $q + r$, then $r$ is the other $70\%$. So $q + r = \frac{1{,}358}{0.7} = 1{,}940$. In the same way, 1,940 is $80\%$ of the total.
 
 21.
 
@@ -1190,7 +1190,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The candle loses $18-8=10$ ounces of wax. At 1 ounce every 4 hours, burning 10 ounces takes $10\times 4=40$ hours.
+Explanation: The candle loses $18-8=10$ ounces of wax. At 1 ounce every 4 hours, burning 10 ounces takes $10\times 4=40$ hours. First find how much wax has burned, not how much is left. Choice C, 32, uses the 8 ounces that are left: $8 \times 4 = 32$.
 
 2.
 
@@ -1236,7 +1236,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Evaluate $q(x)=12(2^x)$: $q(-1)=12(2^{-1})=6$, $q(0)=12(2^0)=12$, and $q(1)=12(2^1)=24$. Only choice D gives $q(x)$ values 6, 12, 24 for $x=-1,0,1$.
+Explanation: Evaluate $q(x)=12(2^x)$: $q(-1)=12(2^{-1})=6$, $q(0)=12(2^0)=12$, and $q(1)=12(2^1)=24$. Only choice D gives $q(x)$ values 6, 12, 24 for $x=-1,0,1$. Remember that a negative exponent means “1 over”: $2^{-1} = \frac{1}{2}$, so $12 \cdot \frac{1}{2} = 6$. Also, $2^0 = 1$, not 0, so $q(0)$ is 12.
 
 4.
 
@@ -1245,7 +1245,7 @@ Answer: 26
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The value doubles for every increase of 2 in $x$, so $g(7)=2\cdot g(5)=2(13)=26$.
+Explanation: The value doubles for every increase of 2 in $x$, so $g(7)=2\cdot g(5)=2(13)=26$. From $x = 5$ to $x = 7$ is exactly one increase of 2, so we double the value only once.
 
 5.
 
@@ -1258,7 +1258,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: By the Pythagorean theorem, the other side is $\sqrt{(\sqrt{34})^2-5^2}=\sqrt{34-25}=3$. The perimeter is $2(5+3)=16$.
+Explanation: By the Pythagorean theorem, the other side is $\sqrt{(\sqrt{34})^2-5^2}=\sqrt{34-25}=3$. The perimeter is $2(5+3)=16$. The diagonal and two sides make a right triangle, and the diagonal is the hypotenuse. Choice C, 15, is the area ($5 \cdot 3$), and Choice D, 8, adds only two of the four sides.
 
 6.
 
@@ -1275,7 +1275,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Subtract the second equation from the first: $(2x+12y)-(x+8y)=6-1$, which simplifies directly to $x+4y=5$.
+Explanation: Subtract the second equation from the first: $(2x+12y)-(x+8y)=6-1$, which simplifies directly to $x+4y=5$. You do not need to find $x$ and $y$. Choice B, 7, adds 6 and 1 but should subtract them.
 
 7.
 
@@ -1288,7 +1288,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Simplify: $\frac{6x^{24}}{18x^7}=\frac{1}{3}x^{24-7}=\frac{1}{3}x^{17}$, so $b=17$.
+Explanation: Simplify: $\frac{6x^{24}}{18x^7}=\frac{1}{3}x^{24-7}=\frac{1}{3}x^{17}$, so $b=17$. When we divide powers with the same base, we subtract the exponents. Choice D adds them, and Choices A and B divide them.
 
 8.
 
@@ -1297,7 +1297,7 @@ Answer: 11
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The object was kicked at $t=0$, so its height then is $h=-4.9(0)^2+8(0)+11=11$ meters.
+Explanation: The object was kicked at $t=0$, so its height then is $h=-4.9(0)^2+8(0)+11=11$ meters. “From which the object was kicked” means the height at the start, before any time has passed. In this kind of equation, it is always the constant, the number without $t$.
 
 9.
 
@@ -1316,7 +1316,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: The slope is $\frac{271-139}{6-3}=44$ passengers per car. Using $(3,139)$: $p-139=44(c-3)$, so $p=44c+7$, or $44c-p=-7$.
+Explanation: The slope is $\frac{271-139}{6-3}=44$ passengers per car. Using $(3,139)$: $p-139=44(c-3)$, so $p=44c+7$, or $44c-p=-7$. Check with another row: $44(6) - 271 = 264 - 271 = -7$. Choice B has the wrong sign. Choices C and D put 44 with $p$, but 44 must go with the number of cars, $c$.
 
 10.
 
@@ -1331,7 +1331,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Expand to $x^2+3x-1=0$ and use the quadratic formula: $x=\frac{-3\pm\sqrt{3^2-4(1)(-1)}}{2}=\frac{-3\pm\sqrt{13}}{2}$.
+Explanation: Expand to $x^2+3x-1=0$ and use the quadratic formula: $x=\frac{-3\pm\sqrt{3^2-4(1)(-1)}}{2}=\frac{-3\pm\sqrt{13}}{2}$. Be careful with the signs: $-4(1)(-1) = +4$, so we have $9 + 4 = 13$ under the root. Choice B uses $9 - 4 = 5$. Choices C and D have $+3$, but the formula begins with $-b = -3$.
 
 11.
 
@@ -1348,7 +1348,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Test $(8,0)$: $0\leq 8+14$ is true and $0\geq -3(8)-14=-38$ is true, so $(8,0)$ satisfies both inequalities. The other points fail at least one.
+Explanation: Choice D is correct. Put $x = 8$ and $y = 0$ into both inequalities: $0 \le 8 + 14 = 22$ is true, and $0 \ge -3(8) - 14 = -38$ is true. Choice A fails the second one, because $-15 \ge -14$ is false. Choice B fails the first one, because $15 \le 14$ is false. Choice C fails the second one, because $0 \ge -3(-8) - 14 = 10$ is false.
 
 12.
 
@@ -1406,7 +1406,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: The $x$-intercepts are the values of $x$ where $y=0$. Factoring $y=2x^2-24x+54=2(x-9)(x-3)$ displays the intercepts 9 and 3 directly as constants.
+Explanation: The $x$-intercepts are the values of $x$ where $y=0$. Factoring $y=2x^2-24x+54=2(x-9)(x-3)$ displays the intercepts 9 and 3 directly as constants. All four equations give the same parabola, but each shows something different. Choice C shows the vertex, $(6, -18)$. Choices A and B do not show the $x$-intercepts directly.
 
 16.
 
@@ -1438,7 +1438,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: $g(x)=f(x+2)=12(7)^{x+2}=12\cdot 7^2\cdot 7^x=588(7)^x$.
+Explanation: $g(x)=f(x+2)=12(7)^{x+2}=12\cdot 7^2\cdot 7^x=588(7)^x$. Adding 2 in the exponent means multiplying by $7^2 = 49$. Choice A multiplies 12 by 2 but should multiply it by 49.
 
 18.
 
@@ -1491,7 +1491,7 @@ Answer: 275
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The areas are in ratio $11{,}000/440=25$, so the linear scale factor is $\sqrt{25}=5$. Since $AB=55$ corresponds to $EF$, $EF=55\times 5=275$ inches.
+Explanation: The areas are in ratio $11{,}000/440=25$, so the linear scale factor is $\sqrt{25}=5$. Since $AB=55$ corresponds to $EF$, $EF=55\times 5=275$ inches. Be careful: the area grows by the scale factor *squared*, so we need the square root of 25 for the sides. Multiplying 55 by 25 would be wrong.
 
 22.
 

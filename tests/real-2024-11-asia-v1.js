@@ -1062,7 +1062,7 @@ Explanation: Choice C is correct. Add the two equations. The $y$ terms disappear
 
 $2x = 12$, so $x = 6$.
 
-Choice D (12) is $2x$, not $x$.
+Choice D (12) is $2x$, not $x$. Check: if $x = 6$, then $5y = -1$, and $6 - (-1) = 7$.
 
 5.
 
@@ -1076,7 +1076,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: Choice B is correct. Distribute $6x$: $6x \cdot x + 6x \cdot 3 = 6x^2 + 18x$.
+Explanation: Choice B is correct. Distribute $6x$: $6x \cdot x + 6x \cdot 3 = 6x^2 + 18x$. Choice A multiplies only $x$ by $6x$ and leaves 3 as it is. Choices C and D add 6 and 1 to get 7, but we should multiply.
 
 6.
 
@@ -1090,7 +1090,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice A is correct. Shifting a graph up 9 units adds 9 to every output: $g(x) = f(x) + 9 = 3x^5 + 9$. Choice B shifts it down instead.
+Explanation: Choice A is correct. Shifting a graph up 9 units adds 9 to every output: $g(x) = f(x) + 9 = 3x^5 + 9$. Choice B shifts it down instead. “Up” changes only the $y$-values, so 9 is added at the end. Choice C multiplies the exponent by 9, and Choice D multiplies the whole function by 9.
 
 7.
 
@@ -1104,7 +1104,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. A linear function is $f(x) = mx + b$, where $m$ is the slope and $b = f(0)$. Here $m = 69$ and $b = 3$, so $f(x) = 69x + 3$.
+Explanation: Choice D is correct. A linear function is $f(x) = mx + b$, where $m$ is the slope and $b = f(0)$. Here $m = 69$ and $b = 3$, so $f(x) = 69x + 3$. Choice C forgets the $y$-intercept, so it gives $f(0) = 0$. Choices A and B use 3 as the slope.
 
 8.
 
@@ -1169,7 +1169,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice C is correct. Add the equations: the $y$ terms cancel, so $2x = 19 + 9 = 28$ and $x = 14$.
+Explanation: Choice C is correct. Add the equations: the $y$ terms cancel, so $2x = 19 + 9 = 28$ and $x = 14$. Check: if $x = 14$, then $y = 5$, and $14 + 5 = 19$ and $14 - 5 = 9$. Choice B, 10, is $19 - 9$, which is $2y$.
 
 12.
 
@@ -1255,7 +1255,7 @@ Answer: 1/17
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is 1/17. Divide by 3 to change feet to yards: $\frac{3}{17} \div 3 = \frac{1}{17}$ yard per second.
+Explanation: The correct answer is 1/17. Divide by 3 to change feet to yards: $\frac{3}{17} \div 3 = \frac{1}{17}$ yard per second. A yard is longer than a foot, so the number of yards must be smaller than the number of feet. This is why we divide.
 
 17.
 
@@ -1302,7 +1302,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Choice A is correct. $18\pi$ is 9 full turns, so it ends at the same point as angle 0 on the unit circle, $(1, 0)$. So $\sin 18\pi = 0$.
+Explanation: Choice A is correct. $18\pi$ is 9 full turns, so it ends at the same point as angle 0 on the unit circle, $(1, 0)$. So $\sin 18\pi = 0$. One full turn is $2\pi$, and $18\pi \div 2\pi = 9$. Sine is the $y$-coordinate of the point $(1, 0)$, which is 0. Choice D is the cosine.
 
 20.
 
@@ -1537,7 +1537,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 9. The $y$-intercept is where $x = 0$: $f(0) = -9(0) + 9 = 9$. So the $y$-coordinate is 9.
+Explanation: The correct answer is 9. The $y$-intercept is where $x = 0$: $f(0) = -9(0) + 9 = 9$. So the $y$-coordinate is 9. In $y = mx + b$, the $y$-intercept is always $b$, the number without $x$. The slope here is $-9$, so be careful not to mix them up.
 
 11.
 
@@ -1721,7 +1721,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice D is correct. The count starts at 66,000 and is multiplied by 2 each hour, so $y = 66{,}000(2)^t$. Choice C would halve the count each hour.
+Explanation: Choice D is correct. The count starts at 66,000 and is multiplied by 2 each hour, so $y = 66{,}000(2)^t$. Choice C would halve the count each hour. Choices A and B put the exponent on 66,000, but it is the 2 that is multiplied again and again.
 
 20.
 

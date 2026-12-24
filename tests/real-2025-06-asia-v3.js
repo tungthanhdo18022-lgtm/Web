@@ -1020,9 +1020,7 @@ Answer: 1
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $1$. Put $\frac{4}{7}$ in place of $x$:
-
-$f\left(\frac{4}{7}\right) = \frac{4}{7} + \frac{3}{7} = \frac{7}{7} = 1$
+Explanation: The correct answer is $1$. Put $\frac{4}{7}$ in place of $x$: $f\left(\frac{4}{7}\right) = \frac{4}{7} + \frac{3}{7} = \frac{7}{7} = 1$. The denominators are the same, so we add only the numbers on the top.
 
 3.
 

@@ -994,7 +994,7 @@ Answer: 556
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $556$. Replace $x$ with $80$: $f(80) = 7(80) - 4 = 560 - 4 = 556$.
+Explanation: The correct answer is $556$. Replace $x$ with $80$: $f(80) = 7(80) - 4 = 560 - 4 = 556$. Multiply first, and then subtract: 7 times 80 is 560, and 560 minus 4 is 556.
 
 3.
 
@@ -1080,7 +1080,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice A is correct. At the $y$-intercept, $x = 0$. $24^{0} = 1$, so $y = 156(1) = 156$. Choice B is the value of $y$ at $x = 1$.
+Explanation: Choice A is correct. At the $y$-intercept, $x = 0$. $24^{0} = 1$, so $y = 156(1) = 156$. Choice B is the value of $y$ at $x = 1$. Any positive number to the power 0 is 1. Choice C, 24, is the growth factor. Choice D is only the value of $24^0$, but we still need to multiply by 156.
 
 9.
 
@@ -1126,7 +1126,7 @@ Answer: 63
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: The correct answer is $63$. To change radians to degrees, multiply by $\frac{180}{\pi}$: $\frac{7\pi}{20}\cdot \frac{180}{\pi} = 7(9) = 63$ degrees.
+Explanation: The correct answer is $63$. To change radians to degrees, multiply by $\frac{180}{\pi}$: $\frac{7\pi}{20}\cdot \frac{180}{\pi} = 7(9) = 63$ degrees. This works because $\pi$ radians is $180^\circ$. The $\pi$ cancels, and $180 \div 20 = 9$.
 
 13.
 

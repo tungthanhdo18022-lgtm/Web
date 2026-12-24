@@ -41,7 +41,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The plane is speeding up as it takes off, so “gather speed” means to gain speed. Argue, allow, and doubt do not fit the context of a plane accelerating.
+Explanation: Choice C is correct. The plane is about to leave the ground, so it goes faster and faster. “To gather speed” means “to gain speed,” which is to get more of it. Choice A, “argue,” is about people who do not agree. Choice B, “allow,” means to let something happen. Choice D, “doubt,” means not to be sure. None of these is something that a plane does with speed.
 
 3.
 
@@ -137,7 +137,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: The text directly states that Jessica Murray’s study of canopy soil was from 2023.
+Explanation: Choice A is correct. The question asks for a year that is given in the text. The third sentence begins to talk about Murray’s work: “Scientist Jessica Murray’s 2023 study of canopy soil.” So the study is from 2023. The years 2021, 2020, and 2022 (Choices B, C, and D) are not in the text.
 
 9.
 
@@ -160,7 +160,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: In the ridership column, Mexico’s 4.37 million rides is higher than France’s 3.70, Germany’s 3.59, and the Netherlands’ 1.48.
+Explanation: Choice B is correct. “Annual ridership” is in the last column. The largest number there is 4.37, and it is in the row for Mexico. Be careful: France (Choice C) has the most metro systems and stations, but its ridership is only 3.70. Germany (Choice A) has 3.59, and the Netherlands (Choice D) has 1.48.
 
 10.
 
@@ -478,7 +478,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The algorithms sorted the recorded vocalizations by type, so “categorize” fits. Collapse, suppress, and extend do not describe sorting sounds into types.
+Explanation: Choice B is correct. The researchers put the sounds into groups “according to type,” such as snorts and squeals. “Categorize” means to put things into groups. Choice A, “collapse,” means to fall down or to push together. Choice C, “suppress,” means to stop or hide something. Choice D, “extend,” means to make something longer. None of these fits with “according to type.”
 
 2.
 
@@ -914,7 +914,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: The bar above 78 raspberries reaches a frequency of 10, so 10 cartons contain exactly 78 raspberries.
+Explanation: The bar above 78 raspberries reaches a frequency of 10, so 10 cartons contain exactly 78 raspberries. The numbers on the horizontal axis are the raspberries in one carton, and the height of the bar is the number of cartons. Choice C, 27, is the total number of cartons, and Choice D, 78, is the number of raspberries.
 
 2.
 
@@ -929,7 +929,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The vertex is the lowest point of the parabola, marked with a dot at $(2,−1)$.
+Explanation: The vertex is the lowest point of the parabola, marked with a dot at $(2,−1)$. Read the $x$-coordinate first and then the $y$-coordinate. The point is to the right of the $y$-axis, so $x$ is positive, and it is below the $x$-axis, so $y$ is negative.
 
 3.
 
@@ -942,7 +942,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Multiply by the conversion factor: $40 \times 3 = 120$ feet per second.
+Explanation: Multiply by the conversion factor: $40 \times 3 = 120$ feet per second. A foot is shorter than a yard, so the number of feet must be larger. Choice A subtracts 3, and Choice B adds 3, but we should multiply.
 
 4.
 
@@ -955,7 +955,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The length starts at 156 cm and grows 4.8 cm per month, so $y=4.8x+156$.
+Explanation: The length starts at 156 cm and grows 4.8 cm per month, so $y=4.8x+156$. The starting length is the number that is added, and the change each month goes with $x$. Choices A and B would mean that the whale grows 156 cm each month. Choice C starts at only 4.8 cm.
 
 5.
 
@@ -970,7 +970,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Dividing by 3 gives the single solution $x=9$, so the equation has exactly one solution.
+Explanation: Dividing by 3 gives the single solution $x=9$, so the equation has exactly one solution. An equation of this kind, a number times $x$ equal to another number, always has one solution when the number in front of $x$ is not 0.
 
 6.
 
@@ -983,7 +983,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The angles of a triangle sum to $180^{\circ}$, so the measure of $\angle R$ is $180−37−93=50$ degrees.
+Explanation: The angles of a triangle sum to $180^{\circ}$, so the measure of $\angle R$ is $180−37−93=50$ degrees. Choice D, $130^{\circ}$, is the sum of the two given angles. We still need to subtract it from $180^{\circ}$. Choice B is the difference between them.
 
 7.
 
@@ -998,7 +998,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: A product is zero when one of its factors is zero, so $w+16=0$ or $w+2=0$, giving $w=−16$ or $w=−2$.
+Explanation: A product is zero when one of its factors is zero, so $w+16=0$ or $w+2=0$, giving $w=−16$ or $w=−2$. The signs change: $(w + 16)$ gives $-16$, and $(w + 2)$ gives $-2$. Check: $(-16 + 16) = 0$ and $(-2 + 2) = 0$. The other choices have at least one wrong sign.
 
 8.
 
@@ -1020,7 +1020,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Factoring out the greatest common factor 10 gives $40x^2−50=10(4x^2−5)$.
+Explanation: Factoring out the greatest common factor 10 gives $40x^2−50=10(4x^2−5)$. Check by multiplying back: $10 \cdot 4x^2 = 40x^2$ and $10 \cdot 5 = 50$. Choice C gives $300x^2 - 400$. Choices A and B also give numbers that are much too large.
 
 10.
 
@@ -1029,7 +1029,7 @@ Answer: 30
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Substituting $x=1$ gives $f(1)=6(1)+24=30$.
+Explanation: Substituting $x=1$ gives $f(1)=6(1)+24=30$. Replace $x$ with 1, multiply first, and then add 24.
 
 11.
 
@@ -1044,7 +1044,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Substituting $3y=13$ into the first equation gives $x+13=24$, so $x=11$.
+Explanation: Substituting $3y=13$ into the first equation gives $x+13=24$, so $x=11$. You do not need to find $y$, because $3y$ is in both equations. Choice D adds 13 to 24 but should subtract it. Choice A has the wrong sign.
 
 12.
 
@@ -1057,7 +1057,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Squaring both sides gives $x−5=8^2=64$.
+Explanation: Squaring both sides gives $x−5=8^2=64$. The question asks for the whole expression $x - 5$, so do not add 5 at the end. Choice A, 8, is the square root of it, and Choice D doubles 64.
 
 13.
 
@@ -1072,7 +1072,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The perimeter of a rectangle is twice the length plus twice the width, so $134=2\ell+2w$.
+Explanation: The perimeter of a rectangle is twice the length plus twice the width, so $134=2\ell+2w$. A rectangle has two lengths and two widths. Choice C counts each of them only once. Choices B and D subtract the width, but we need to add all four sides.
 
 14.
 
@@ -1085,7 +1085,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Combining like terms gives $70y+80y=150y$.
+Explanation: Combining like terms gives $70y+80y=150y$. Think of it as 70 apples plus 80 apples, which is 150 apples. Choices A and C change $y$ into $y^2$, which happens only when we multiply $y$ by $y$.
 
 15.
 
@@ -1094,7 +1094,7 @@ Answer: 343
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The volume of a cube is the edge length cubed: $7^3=343$ cubic inches.
+Explanation: The volume of a cube is the edge length cubed: $7^3=343$ cubic inches. This means $7 \cdot 7 \cdot 7 = 49 \cdot 7 = 343$. Be careful: $7^3$ is not $7 \cdot 3$.
 
 16.
 
@@ -1107,7 +1107,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: The total score is $4f+9s$ points, and winning requires at least 20 points, so $4f+9s\geq 20$.
+Explanation: The total score is $4f+9s$ points, and winning requires at least 20 points, so $4f+9s\geq 20$. “At least” means “equal to or greater than,” so we need $\geq$. Choices A and D use the wrong direction. Choice C uses 9 points for the first round and only 1 point for the second.
 
 17.
 
@@ -1126,7 +1126,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Each increase of 1 in $x$ increases $y$ by 10, so the slope is 10, and when $x=0$, $y=75$, so the equation is $y=10x+75$.
+Explanation: Each increase of 1 in $x$ increases $y$ by 10, so the slope is 10, and when $x=0$, $y=75$, so the equation is $y=10x+75$. Check with $x = 2$: $10(2) + 75 = 95$. Choices B and C use a slope of 1, and Choice A gives $y = 0$ when $x = 0$.
 
 18.
 
@@ -1137,7 +1137,7 @@ Answer: 71
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Before the acorn fell, $x=0$, so its height is $f(0)=−16(0)^2+71=71$ feet.
+Explanation: Before the acorn fell, $x=0$, so its height is $f(0)=−16(0)^2+71=71$ feet. The number 71 is the starting height. The term $-16x^2$ shows how the height goes down after the acorn starts to fall.
 
 19.
 
@@ -1150,7 +1150,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: An $x$-intercept of $(−3,0)$ means the point $(−3,0)$ is on the graph, so $f(−3)=0$.
+Explanation: An $x$-intercept of $(−3,0)$ means the point $(−3,0)$ is on the graph, so $f(−3)=0$. The first number of a point is $x$, and the second is $f(x)$. The other intercept, $(4, 0)$, means that $f(4) = 0$, so Choice B is false. Choice A uses $-3$ as an output, but it is an input.
 
 20.
 
@@ -1161,7 +1161,7 @@ Answer: 6
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: In the standard form $(x−h)^2+(y−k)^2=r^2$, the radius squared is 36, so the radius is $\sqrt{36}=6$.
+Explanation: In the standard form $(x−h)^2+(y−k)^2=r^2$, the radius squared is 36, so the radius is $\sqrt{36}=6$. Be careful: 36 is the radius squared, not the radius.
 
 21.
 
@@ -1176,7 +1176,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Setting the two expressions for $y$ equal gives $x^2+19x+10=x+10$, so $x^2+18x=0$ and $x(x+18)=0$. Thus $x=0$ or $x=−18$; $−18$ is among the choices.
+Explanation: Setting the two expressions for $y$ equal gives $x^2+19x+10=x+10$, so $x^2+18x=0$ and $x(x+18)=0$. Thus $x=0$ or $x=−18$; $−18$ is among the choices. Be careful not to divide both sides by $x$, because then you lose the solution $x = 0$. Check $-18$: $324 - 342 + 10 = -8$, and $-18 + 10 = -8$.
 
 22.
 
@@ -1185,13 +1185,13 @@ Answer: 11
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: The product is $x(x+3)=154$, so $x^2+3x−154=0$. Factoring gives $(x+14)(x−11)=0$, so $x=−14$ or $x=11$. Since $x$ is positive, $x=11$.
+Explanation: The product is $x(x+3)=154$, so $x^2+3x−154=0$. Factoring gives $(x+14)(x−11)=0$, so $x=−14$ or $x=11$. Since $x$ is positive, $x=11$. Check: the other number is $11 + 3 = 14$, and $11 \cdot 14 = 154$.
 
 ## Math Module 2 | 35
 
 1.
 
-The price to rent an event space is \$1,050 dollars for the first 3 hours and \$250 dollars for each additional hour. What is the total price, in dollars, to rent the event space for 10 hours?
+The price to rent an event space is \$1,050 for the first 3 hours and \$250 for each additional hour. What is the total price, in dollars, to rent the event space for 10 hours?
 A. 1,750
 B. 2,800
 C. 3,550
@@ -1200,7 +1200,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Ten hours is 3 hours plus 7 additional hours, so the total price is $1,050+7(250)=1,050+1,750=2,800$ dollars.
+Explanation: Ten hours is 3 hours plus 7 additional hours, so the total price is $1,050+7(250)=1,050+1,750=2,800$ dollars. The first price already covers 3 hours, so we pay extra for only 7 hours. Choice C pays \$250 for all 10 hours. Choice A is only the price of the extra hours.
 
 2.
 
@@ -1209,7 +1209,7 @@ Answer: 19.2
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Dividing by the conversion factor gives $33,792 \div 1,760 = 19.2$ miles per hour.
+Explanation: Dividing by the conversion factor gives $33,792 \div 1,760 = 19.2$ miles per hour. A mile is much longer than a yard, so the number of miles must be much smaller. This is why we divide and do not multiply.
 
 3.
 
@@ -1222,7 +1222,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: From $5x+4=34$, $5x=30$, so $x=6$. Then $50x+40=50(6)+40=340$. (Equivalently, $50x+40$ is 10 times $5x+4$, and $10 \times 34=340$.)
+Explanation: From $5x+4=34$, $5x=30$, so $x=6$. Then $50x+40=50(6)+40=340$. (Equivalently, $50x+40$ is 10 times $5x+4$, and $10 \times 34=340$.) Choice D is the value of $x$, and Choice C is $10x$. To get the same expression, we must multiply the whole equation by 10.
 
 4.
 
@@ -1239,7 +1239,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: The angle marked $x^{\circ}$ and the $50^{\circ}$ angle are vertical angles formed by lines $p$ and $t$, so they are equal and $x=50$.
+Explanation: The angle marked $x^{\circ}$ and the $50^{\circ}$ angle are vertical angles formed by lines $p$ and $t$, so they are equal and $x=50$. Vertical angles are across from each other where two lines cross, and they are always equal. Choice C, 180, is a straight angle. Choice D adds 180 and 50.
 
 5.
 
@@ -1252,7 +1252,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Distributing gives $6xy \cdot 2x^2 + 6xy \cdot 7y = 12x^3y+42xy^2$.
+Explanation: Distributing gives $6xy \cdot 2x^2 + 6xy \cdot 7y = 12x^3y+42xy^2$. When we multiply powers of $x$, we add the exponents: $x \cdot x^2 = x^3$. Choices B and C forget to add the exponents. Choice A adds the numbers but should multiply them.
 
 6.
 
@@ -1271,7 +1271,7 @@ Answer: 3/50
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Of the 50 people, 3 chose a vegetarian entree, so the probability is $\frac{3}{50}$.
+Explanation: Of the 50 people, 3 chose a vegetarian entree, so the probability is $\frac{3}{50}$. The total number of people goes on the bottom because any of them can be selected. You can also enter 0.06.
 
 7.
 
@@ -1301,7 +1301,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The area of square $X$ is $8^2=64$ square centimeters, and $64+45=109$ square centimeters in total.
+Explanation: The area of square $X$ is $8^2=64$ square centimeters, and $64+45=109$ square centimeters in total. Be careful: the 8 is the length of a side, so we must square it, but the 45 is already an area. Choice D is the area of the square alone.
 
 9.
 
@@ -1340,7 +1340,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The fraction is $\frac{76}{1,000}=0.076$, which is 7.6%.
+Explanation: The fraction is $\frac{76}{1,000}=0.076$, which is 7.6%. To change a decimal to a percent, multiply by 100. Choice C, 76%, would be right only if the farm had 100 acres.
 
 12.
 
@@ -1374,7 +1374,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Subtracting $4c$ gives $b^2=7d−4c$, and taking the square root of both sides gives $b=\pm\sqrt{7d−4c}$.
+Explanation: Choice D is correct. First subtract $4c$ from both sides: $b^2 = 7d - 4c$. Then take the square root of both sides: $b = \pm\sqrt{7d - 4c}$. We need $\pm$ because both a positive and a negative number can have the same square. Choices A and B divide by 2, but the opposite of squaring is taking the square root. Choice C adds $4c$ but should subtract it.
 
 14.
 
@@ -1383,7 +1383,7 @@ Answer: −4
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Solving for $y$ gives $y=−4x+19$, so the slope is $−4$.
+Explanation: Solving for $y$ gives $y=−4x+19$, so the slope is $−4$. We must first get $y$ alone. Be careful: the slope is $-4$, not $4$, because $4x$ moves to the other side and changes its sign.
 
 15.
 
@@ -1396,7 +1396,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Setting $\frac{a+17}{5}=−19$ gives $a+17=−95$, so $a=−112$.
+Explanation: Setting $\frac{a+17}{5}=−19$ gives $a+17=−95$, so $a=−112$. Check: $\frac{-112 + 17}{5} = \frac{-95}{5} = -19$. Choice D puts $-19$ in place of $x$, but $-19$ is the output, not the input. Choice B adds 17 but should subtract it.
 
 16.
 
@@ -1405,7 +1405,7 @@ Answer: 2
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is the change in the output over the change in the input: $a=\frac{8−(−6)}{3−(−4)}=\frac{14}{7}=2$.
+Explanation: The slope is the change in the output over the change in the input: $a=\frac{8−(−6)}{3−(−4)}=\frac{14}{7}=2$. Remember that subtracting a negative number is the same as adding: $8 - (-6) = 14$ and $3 - (-4) = 7$.
 
 17.
 
@@ -1431,7 +1431,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Multiplying by 6 gives $|3x−54|+3=54$, so $|3x−54|=51$. Then $3x−54=51$ gives $x=35$, and $3x−54=−51$ gives $x=1$. The sum of the solutions is $35+1=36$.
+Explanation: Multiplying by 6 gives $|3x−54|+3=54$, so $|3x−54|=51$. Then $3x−54=51$ gives $x=35$, and $3x−54=−51$ gives $x=1$. The sum of the solutions is $35+1=36$. First get the absolute value alone, and then write two equations. Choices A and B are the two solutions, 1 and 35, but the question asks for their sum.
 
 19.
 
@@ -1459,7 +1459,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: In the right triangle, $\sin Q=\frac{\text{opposite}}{\text{hypotenuse}}=\frac{RS}{QS}=\frac{22}{QS}$, so $QS=\frac{22}{\sin Q}$.
+Explanation: In the right triangle, $\sin Q=\frac{\text{opposite}}{\text{hypotenuse}}=\frac{RS}{QS}=\frac{22}{QS}$, so $QS=\frac{22}{\sin Q}$. Sine uses the opposite side, and cosine uses the adjacent side. The side of length 22 is across from angle $Q$, so we need sine. Choice B would make the hypotenuse shorter than 22, which is not possible.
 
 21.
 

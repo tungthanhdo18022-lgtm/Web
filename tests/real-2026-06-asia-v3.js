@@ -312,7 +312,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The subject is the plural 'Coaches,' so the verb must be plural: 'use' (D). 'Has used,' 'uses,' and 'is using' are all singular.
+Explanation: Choice D is correct. The subject is “Coaches,” not “IWBF,” which is only part of the phrase “in the IWBF.” “Coaches” is plural, so we need the plural verb “use.” Choices A (“has used”), B (“uses”), and C (“is using”) are singular, so they do not agree with “Coaches.”
 
 20.
 
@@ -925,7 +925,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Area $=$ length $\times$ width: $60=15\times w$, so the shortest side is $w=4$ inches (A).
+Explanation: Area $=$ length $\times$ width: $60=15\times w$, so the shortest side is $w=4$ inches (A). Check: $15 \cdot 4 = 60$. Choice B is the longest side. Choice D subtracts 15 from 60, but we should divide.
 
 3.
 
@@ -942,7 +942,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Count the points lying above the line of best fit: 5 of the 9 points are above the line (B).
+Explanation: Count the points lying above the line of best fit: 5 of the 9 points are above the line (B). “Actual” means the dot, and “predicted” means the line. So we count only the dots that are *above* the line and do not count the dots that are below it.
 
 4.
 
@@ -963,7 +963,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: There are 10 igneous rocks out of 80 rocks total, so the probability is $\frac{10}{80}$ (A).
+Explanation: There are 10 igneous rocks out of 80 rocks total, so the probability is $\frac{10}{80}$ (A). The total number of rocks goes on the bottom. Choice B leaves the 10 igneous rocks out of the total. Choices C and D compare igneous rocks with only one other group.
 
 5.
 
@@ -980,7 +980,7 @@ Answer: 29
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Reading the table row for an air temperature of 38°F, the wind chill temperature at a wind speed of 15 mph is 29°F.
+Explanation: Reading the table row for an air temperature of 38°F, the wind chill temperature at a wind speed of 15 mph is 29°F. Be careful with the columns: 23°F is for a wind speed of 45 mph. The other rows are for different air temperatures.
 
 6.
 
@@ -997,7 +997,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Multiply both sides by 7: $j=7(k+15m)$ (C). Choice B wrongly distributes the 7 only to $k$.
+Explanation: Multiply both sides by 7: $j=7(k+15m)$ (C). Choice B wrongly distributes the 7 only to $k$. Choice A divides by 7, but $j$ is already divided by 7, so we must multiply. Choice D multiplies only $15m$ by 7 and forgets $k$.
 
 7.
 
@@ -1010,7 +1010,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: $h(−5)=8|−5|=8\times 5=40$ (D).
+Explanation: $h(−5)=8|−5|=8\times 5=40$ (D). An absolute value is never negative, so the answer cannot be $-40$ (Choice A). Choice C adds 8 and 5 but should multiply them.
 
 8.
 
@@ -1019,7 +1019,7 @@ Answer: 202
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Set $p(x)=800$: $5x−210=800$, so $5x=1{,}010$ and $x=202$ stickers.
+Explanation: Set $p(x)=800$: $5x−210=800$, so $5x=1{,}010$ and $x=202$ stickers. Check: $5(202) - 210 = 1{,}010 - 210 = 800$. Be careful: 800 is the profit, which is $p(x)$, so we do not put it in place of $x$.
 
 9.
 
@@ -1028,7 +1028,7 @@ Answer: 174
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Charles saves $\frac25\times 145=58$ dollars per week. Over 3 weeks he saves $3\times 58=174$ dollars.
+Explanation: Charles saves $\frac25\times 145=58$ dollars per week. Over 3 weeks he saves $3\times 58=174$ dollars. To find $\frac{2}{5}$ of 145, divide 145 by 5 to get 29, and then multiply by 2 to get 58.
 
 10.
 
@@ -1069,7 +1069,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Let $u=8−3x$. The equation becomes $9u+2=8u+19$, so $u=17$ (D).
+Explanation: Let $u=8−3x$. The equation becomes $9u+2=8u+19$, so $u=17$ (D). Subtract $8u$ from both sides to get $u + 2 = 19$. The question asks for the whole expression $8 - 3x$, so you do not need $x$. Choice B, $-3$, is the value of $x$.
 
 13.
 
@@ -1101,7 +1101,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The ratio $t/d$ is constant: $8/0.32=25$, $12/0.48=25$, $19/0.76=25$. So $t=25d$ (B).
+Explanation: The ratio $t/d$ is constant: $8/0.32=25$, $12/0.48=25$, $19/0.76=25$. So $t=25d$ (B). The time is always 25 times the distance, so the 25 must be multiplied by $d$. Choice C has the ratio upside down: for 0.32 miles, it gives much less than 1 minute.
 
 15.
 
@@ -1118,7 +1118,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: With $\tan L=3/4$ and hypotenuse 35, the triangle is a 3-4-5 triangle scaled by 7: the side opposite angle $L$ is $JK=3\times 7=21$ (C).
+Explanation: With $\tan L=3/4$ and hypotenuse 35, the triangle is a 3-4-5 triangle scaled by 7: the side opposite angle $L$ is $JK=3\times 7=21$ (C). Remember: tangent is opposite over adjacent, so the two legs are $3k$ and $4k$, and the hypotenuse is $5k$. Since $5k = 35$, $k = 7$. Choice D, 28, is the other leg, $KL$.
 
 16.
 
@@ -1135,7 +1135,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The vertex of $f(x)=x^2−12x+12$ is at $x=6$; $f(6)=36−72+12=−24$, the minimum value (A).
+Explanation: The vertex of $f(x)=x^2−12x+12$ is at $x=6$; $f(6)=36−72+12=−24$, the minimum value (A). To find $x = 6$, use $x = -\frac{b}{2a} = \frac{12}{2}$. Choice C, 6, is this value of $x$, not the minimum value. Choice D is the $y$-intercept.
 
 17.
 
@@ -1148,7 +1148,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is the change per unit of $x$: $g(x+1)−g(x)=2$, so $g(x)=2x+b$. Using $g(9)=11$: $18+b=11$, so $b=−7$ and $g(x)=2x−7$ (D).
+Explanation: The slope is the change per unit of $x$: $g(x+1)−g(x)=2$, so $g(x)=2x+b$. Using $g(9)=11$: $18+b=11$, so $b=−7$ and $g(x)=2x−7$ (D). Check: $2(9) - 7 = 11$. Choices A and B use 9 as the slope, but 9 is an input. Choice C has the right slope, but $2(9) - 18 = 0$, not 11.
 
 18.
 
@@ -1180,7 +1180,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Use the quadratic formula on $x^2+11x−15=0$: $x=\frac{−11\pm\sqrt{121−4(1)(−15)}}{2}=\frac{−11\pm\sqrt{181}}{2}$ (D).
+Explanation: Use the quadratic formula on $x^2+11x−15=0$: $x=\frac{−11\pm\sqrt{121−4(1)(−15)}}{2}=\frac{−11\pm\sqrt{181}}{2}$ (D). Be careful with the signs: $-4(1)(-15) = +60$, so we have $121 + 60 = 181$ under the root. Choice C uses $121 - 60 = 61$. Choices A and B have $+11$, but the formula begins with $-b = -11$.
 
 20.
 
@@ -1193,7 +1193,7 @@ Answer: 1
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: $2|4x−2|=5$ gives $|4x−2|=2.5$, so $4x−2=2.5$ or $4x−2=−2.5$, i.e. $x=1.125$ or $x=−0.125$. The sum of the solutions is $1.125+(−0.125)=1$.
+Explanation: $2|4x−2|=5$ gives $|4x−2|=2.5$, so $4x−2=2.5$ or $4x−2=−2.5$, i.e. $x=1.125$ or $x=−0.125$. The sum of the solutions is $1.125+(−0.125)=1$. A shortcut: the two solutions are the same distance from the point where $4x - 2 = 0$, which is $x = 0.5$. So their sum is $2(0.5) = 1$.
 
 21.
 
@@ -1206,7 +1206,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: $a=2.2b$ and $a=0.7c$, so $c=\frac{2.2}{0.7}b\approx 3.143b$; $c$ is about $314\%$ of $b$ (D).
+Explanation: $a=2.2b$ and $a=0.7c$, so $c=\frac{2.2}{0.7}b\approx 3.143b$; $c$ is about $314\%$ of $b$ (D). To make this easier, choose $b = 100$. Then $a = 220$, and $c = \frac{220}{0.7} \approx 314$. Choice A takes $70\%$ of 220, but it is $a$ that is $70\%$ of $c$, so $c$ must be larger than $a$.
 
 22.
 
@@ -1219,7 +1219,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: The model starts at 53.12 and grows by 128% every 6 units of $x$, i.e. is multiplied by $1+1.28=2.28$ per 6 units: $A=53.12(2.28)^{x/6}$ (C).
+Explanation: The model starts at 53.12 and grows by 128% every 6 units of $x$, i.e. is multiplied by $1+1.28=2.28$ per 6 units: $A=53.12(2.28)^{x/6}$ (C). To find the start, go back three periods, because $18 \div 6 = 3$: $\frac{629.60}{(2.28)^3} \approx 53.12$. “128% greater” means $100\% + 128\% = 228\%$, so Choices A and D, which use 1.28, are wrong.
 
 ## Math Module 2 | 35
 
@@ -1242,7 +1242,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Check $(0,3)$: $3=7(0)+3$ ✓ and $3=7(0)^2+3$ ✓. It satisfies both equations (B). $(0,0)$ fails both, and the $(6,\cdot)$ choices fail the first equation.
+Explanation: Check $(0,3)$: $3=7(0)+3$ ✓ and $3=7(0)^2+3$ ✓. It satisfies both equations (B). $(0,0)$ fails both, and the $(6,\cdot)$ choices fail the first equation. Another way: set the two equations equal: $7x + 3 = 7x^2 + 3$, so $x = x^2$. This is true only for $x = 0$ and $x = 1$.
 
 2.
 
@@ -1255,7 +1255,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Set $y=0$: $x^2−169=0$, so $x=\pm 13$. An $x$-intercept is $(13,0)$ (B).
+Explanation: Set $y=0$: $x^2−169=0$, so $x=\pm 13$. An $x$-intercept is $(13,0)$ (B). An $x$-intercept has $y = 0$, so we look for a number whose square is 169. Choice C is $2 \cdot 13$, and Choice D forgets to take the square root.
 
 3.
 
@@ -1264,7 +1264,7 @@ Answer: 20
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Volume $=\frac13(\text{base area})(\text{height})$: $125=\frac13 s^2(15)=5s^2$, so $s^2=25$ and $s=5$. The base perimeter is $4\times 5=20$ inches.
+Explanation: Volume $=\frac13(\text{base area})(\text{height})$: $125=\frac13 s^2(15)=5s^2$, so $s^2=25$ and $s=5$. The base perimeter is $4\times 5=20$ inches. Remember the $\frac{1}{3}$ in the volume of a pyramid. The question asks for the perimeter, so 5 and 25 are only steps on the way to the answer.
 
 4.
 
@@ -1277,7 +1277,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is $\frac{8−0}{40−0}=\frac15$, and $f(0)=0$, so $f(x)=\frac{x}{5}$ (B).
+Explanation: The slope is $\frac{8−0}{40−0}=\frac15$, and $f(0)=0$, so $f(x)=\frac{x}{5}$ (B). Check: $\frac{40}{5} = 8$. Choice A gives $f(40) = 5$, not 8. Choices C and D do not give $f(0) = 0$.
 
 5.
 
@@ -1286,7 +1286,7 @@ Answer: 1458
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: $g(3)=18a^3=486$ gives $a^3=27$, so $a=3$. Then $g(4)=18\cdot 3^4=18\cdot 81=1{,}458$.
+Explanation: $g(3)=18a^3=486$ gives $a^3=27$, so $a=3$. Then $g(4)=18\cdot 3^4=18\cdot 81=1{,}458$. Another way: from $x = 3$ to $x = 4$, we multiply by $a$ one more time, so $g(4) = 486 \cdot 3 = 1{,}458$.
 
 6.
 
@@ -1324,7 +1324,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: With $y=38$, the first inequality holds ($38>15$). The second requires $3x+38<19$, i.e. $x<−6.33$; only $−7$ (D) qualifies.
+Explanation: With $y=38$, the first inequality holds ($38>15$). The second requires $3x+38<19$, i.e. $x<−6.33$; only $−7$ (D) qualifies. Check: $3(-7) + 38 = 17$, and $17 < 19$ is true. For Choice C, $3(-3) + 38 = 29$, which is not less than 19.
 
 8.
 
@@ -1337,7 +1337,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: $f(5)$ is the value 5 years after the end of 1953, i.e. at the end of 1958, and it is approximately 263 dollars (B).
+Explanation: $f(5)$ is the value 5 years after the end of 1953, i.e. at the end of 1958, and it is approximately 263 dollars (B). The number in the parentheses, 5, is the number of years, and $1953 + 5 = 1958$. The result, 263, is the value itself. So Choice D is wrong, because 263 is not an increase, and Choices A and C use 5 as an amount of money or a multiplier.
 
 9.
 
@@ -1404,7 +1404,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Set $f(x)=2a$: $−\frac14(x−9)+4=2a$, so $−\frac14(x−9)=2a−4$, $x−9=−8a+16$, and $x=−8a+25$ (A).
+Explanation: Set $f(x)=2a$: $−\frac14(x−9)+4=2a$, so $−\frac14(x−9)=2a−4$, $x−9=−8a+16$, and $x=−8a+25$ (A). To remove $-\frac{1}{4}$, multiply both sides by $-4$. This changes the signs: $-4(2a - 4) = -8a + 16$. Then add 9. Choice B subtracts 16 but should add it.
 
 12.
 
@@ -1417,7 +1417,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Squaring both sides: $x−5=8^2=64$ (C).
+Explanation: Squaring both sides: $x−5=8^2=64$ (C). The question asks for the whole expression $x - 5$, so do not add 5 at the end. Choice A, 8, is the square root of it, and Choice D doubles 64.
 
 13.
 
@@ -1438,7 +1438,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Adding the two equations gives $84y=42$, so $y=0.5$; subtracting them gives $32x=0$, so $x=0$. Then $8x+6y=0+3=3$ (C).
+Explanation: Adding the two equations gives $84y=42$, so $y=0.5$; subtracting them gives $32x=0$, so $x=0$. Then $8x+6y=0+3=3$ (C). Remember that $6y = 6(0.5) = 3$. Choice A, 0.5, is only the value of $y$.
 
 14.
 
@@ -1485,7 +1485,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: The zeros $−2$, $−7$, and 3 give $g(x)=(x+2)(x+7)(x−3)=x^3+6x^2−13x−42$. Comparing with $x^3+ax^2+bx+c$ gives $a=6$ (C).
+Explanation: The zeros $−2$, $−7$, and 3 give $g(x)=(x+2)(x+7)(x−3)=x^3+6x^2−13x−42$. Comparing with $x^3+ax^2+bx+c$ gives $a=6$ (C). A shortcut: in this kind of polynomial, $a$ is the opposite of the sum of the zeros. The sum is $-2 - 7 + 3 = -6$, so $a = 6$. Choice A, $-42$, is the value of $c$.
 
 17.
 
@@ -1524,7 +1524,7 @@ Answer: -4
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: The circle is $(x+4)^2+(y−4)^2=36$, i.e. $x^2+y^2+8x−8y−4=0$. Comparing with $x^2+y^2+ax+by+c=0$ gives $c=−4$.
+Explanation: The circle is $(x+4)^2+(y−4)^2=36$, i.e. $x^2+y^2+8x−8y−4=0$. Comparing with $x^2+y^2+ax+by+c=0$ gives $c=−4$. The number $c$ is $4^2 + 4^2 - 36 = 32 - 36 = -4$. Remember to move 36 to the left side.
 
 20.
 

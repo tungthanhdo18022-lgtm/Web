@@ -1088,7 +1088,7 @@ Answer: 4320
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $4320$. The polygon has $26$ sides, so replace $x$ with $26$: $f(26) = 180(26 - 2) = 180(24) = 4{,}320$ degrees.
+Explanation: The correct answer is $4320$. The polygon has $26$ sides, so replace $x$ with $26$: $f(26) = 180(26 - 2) = 180(24) = 4{,}320$ degrees. Subtract inside the parentheses first: $26 - 2 = 24$. Then multiply by 180.
 
 8.
 
@@ -1156,7 +1156,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: The correct answer is 12. $n(n + 5) = 204$, so $n^2 + 5n - 204 = 0$, which factors as $(n - 12)(n + 17) = 0$. A width must be positive, so $n = 12$.
+Explanation: The correct answer is 12. $n(n + 5) = 204$, so $n^2 + 5n - 204 = 0$, which factors as $(n - 12)(n + 17) = 0$. A width must be positive, so $n = 12$. Check: the length is $12 + 5 = 17$ yards, and the area is $12 \cdot 17 = 204$ square yards. The other solution, $-17$, cannot be a width.
 
 13.
 
@@ -1396,7 +1396,7 @@ Answer: 15
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The correct answer is $15$. Use the formula: volume $= Bh$. So $90 = B(6)$. Divide by $6$: $B = 15$ square centimeters.
+Explanation: The correct answer is $15$. Use the formula: volume $= Bh$. So $90 = B(6)$. Divide by $6$: $B = 15$ square centimeters. Check: a base of 15 square centimeters and a height of 6 centimeters give $15 \cdot 6 = 90$ cubic centimeters.
 
 8.
 

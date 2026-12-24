@@ -188,7 +188,7 @@ Total Areas of Five Tribal Nations around the United States
 | Tohono O’odham Nation | Arizona | 4,453 |
 | Yakama Nation | Washington | 2,188 |
 
-In terms of total area, the Choctaw Nation is one of the largest tribal nations in the United States. It covers 10,864 square miles in what is now southeastern Oklahoma. In comparison, the total area of the Jicarilla Apache Nation in Oregon is only ______
+In terms of total area, the Choctaw Nation is one of the largest tribal nations in the United States. It covers 10,864 square miles in what is now southeastern Oklahoma. In comparison, the total area of the Jicarilla Apache Nation in New Mexico is only ______
 
 Which choice most effectively uses data from the table to complete the comparison?
 
@@ -200,7 +200,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice B is correct. The table lists the Jicarilla Apache Nation’s area as 1,374 square miles. The other figures belong to other tribal nations.
+Explanation: Choice B is correct. Find the row “Jicarilla Apache Nation” in the table, and then read the column “Area.” The number is 1,374 square miles. Choice A is the area of the Tohono O’odham Nation, Choice C is the area of the Yakama Nation, and Choice D is the area of the Crow Tribe.
 
 12.
 
@@ -288,7 +288,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice D is correct. “That” refers to “nematodes,” which is plural, so the plural verb “come” is needed. Choices A, B and C are singular forms.
+Explanation: Choice D is correct. The verb goes with “nematodes,” because “that” refers to this word: nematodes *that come* in contact with the toxin. “Nematodes” is plural, so we need the plural verb “come.” Choices A (“has come”), B (“comes”), and C (“is coming”) are singular, so they do not agree with “nematodes.”
 
 17.
 
@@ -654,7 +654,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice C is correct. The table lists the Nohoch Mul Pyramid’s height as 42 meters. The other heights belong to other pyramids.
+Explanation: Choice C is correct. Find the row “The Nohoch Mul Pyramid,” and then read the column “Height (meters).” The number is 42. Choice A is the height of the Great Pyramid, Choice B is the height of the Bent Pyramid, and Choice D is the height of the Pyramid of Hawara.
 
 10.
 
@@ -1013,7 +1013,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Choice B is correct. The angles of a triangle add to 180°, so $\angle R = 180^{\circ} - 77^{\circ} - 53^{\circ} = 50^{\circ}$.
+Explanation: Choice B is correct. The angles of a triangle add to 180°, so $\angle R = 180^{\circ} - 77^{\circ} - 53^{\circ} = 50^{\circ}$. Choice D, $130^\circ$, is the sum of the two given angles, but we still need to subtract it from $180^\circ$. Choice A is the difference between the two given angles.
 
 2.
 
@@ -1043,7 +1043,7 @@ Answer: 20
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 20. Substitute $x = 5$: $f(5) = 2(5)^2 - 6(5) = 50 - 30 = 20$.
+Explanation: The correct answer is 20. Substitute $x = 5$: $f(5) = 2(5)^2 - 6(5) = 50 - 30 = 20$. Do the exponent first: $5^2 = 25$. Then multiply: $2 \cdot 25 = 50$ and $6 \cdot 5 = 30$. Subtract at the end.
 
 4.
 
@@ -1057,7 +1057,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice A is correct. Slope $-6$ and $y$-intercept 12 give $y = -6x + 12$.
+Explanation: Choice A is correct. Slope $-6$ and $y$-intercept 12 give $y = -6x + 12$. In $y = mx + b$, the number $m$ in front of $x$ is the slope, and $b$ is the $y$-intercept. Choice B has the wrong sign for the slope, and Choices C and D put 12 in the place of the slope.
 
 5.
 
@@ -1101,7 +1101,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. $150\%$ of $x$ is $f(x) = 1.5x$, a linear function with positive slope 1.5, so it is increasing linear.
+Explanation: Choice D is correct. $150\%$ of $x$ is $f(x) = 1.5x$, a linear function with positive slope 1.5, so it is increasing linear. Every time $x$ goes up by 1, $f(x)$ goes up by the same amount, 1.5. An exponential function would be multiplied by the same number each time, so $x$ would be in the exponent.
 
 8.
 
@@ -1171,7 +1171,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice D is correct. Each term has a factor of $12x$: $12x^{10} - 12x^9 + 84x = 12x(x^9 - x^8 + 7)$.
+Explanation: Choice D is correct. Each term has a factor of $12x$: $12x^{10} - 12x^9 + 84x = 12x(x^9 - x^8 + 7)$. Check by multiplying back: $12x \cdot x^9 = 12x^{10}$, $12x \cdot x^8 = 12x^9$, and $12x \cdot 7 = 84x$. In Choices B and C, the powers of $x$ inside the parentheses are too large.
 
 13.
 
@@ -1185,7 +1185,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Choice D is correct. $\frac{3\pi}{4}$ is in Quadrant II with reference angle $\frac{\pi}{4}$. Sine is positive there, so $\sin F = \frac{\sqrt{2}}{2}$.
+Explanation: Choice D is correct. $\frac{3\pi}{4}$ is in Quadrant II with reference angle $\frac{\pi}{4}$. Sine is positive there, so $\sin F = \frac{\sqrt{2}}{2}$. This angle is $135^\circ$, and its reference angle is $45^\circ$. Choice B has the wrong sign: cosine is negative in Quadrant II, but sine is not.
 
 14.
 
@@ -1265,7 +1265,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice C is correct. The number 38 more than $x$ is $x + 38$, so $f(x) = x(x + 38) = x^2 + 38x$.
+Explanation: Choice C is correct. The number 38 more than $x$ is $x + 38$, so $f(x) = x(x + 38) = x^2 + 38x$. “Product” means that we multiply. Choice A adds $x^2$ and $x + 38$, and Choice B multiplies only $x$ by $x$ and then adds 38.
 
 20.
 
@@ -1320,7 +1320,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice C is correct. Substitute $x = 2$: $f(2) = 15(2) + 30 = 30 + 30 = 60$.
+Explanation: Choice C is correct. Substitute $x = 2$: $f(2) = 15(2) + 30 = 30 + 30 = 60$. Choice A, 30, is only the first part, $15(2)$; we still need to add 30. Choice B adds $15 + 2 + 30$ but should multiply 15 by 2.
 
 2.
 
@@ -1334,7 +1334,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: Choice D is correct. Combine like terms: $70y + 40y = (70 + 40)y = 110y$. Adding like terms does not change the exponent.
+Explanation: Choice D is correct. Combine like terms: $70y + 40y = (70 + 40)y = 110y$. Adding like terms does not change the exponent. Think of it as 70 apples plus 40 apples, which is 110 apples. Choices A and C change $y$ into $y^2$, which happens only when we multiply $y$ by $y$.
 
 3.
 
@@ -1356,7 +1356,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: Choice A is correct. The total time is $7 + 3 + 16 + 12 + 12 = 50$ minutes, so the mean is $\frac{50}{5} = 10$ minutes.
+Explanation: Choice A is correct. The total time is $7 + 3 + 16 + 12 + 12 = 50$ minutes, so the mean is $\frac{50}{5} = 10$ minutes. Choice B, 12, is the median and also the mode, not the mean. Choice D is the longest time.
 
 4.
 
@@ -1366,7 +1366,7 @@ Answer: 28
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is 28. The $y$-intercept is $f(0) = -12\cdot 0 + 28 = 28$.
+Explanation: The correct answer is 28. The $y$-intercept is $f(0) = -12\cdot 0 + 28 = 28$. At the $y$-intercept, $x$ is 0, so the term with $x$ disappears. In $y = mx + b$, the $y$-intercept is always $b$, the number without $x$.
 
 5.
 
@@ -1380,7 +1380,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice B is correct. Divide both sides by 9: $x + 4 = \frac{81}{9} = 9$.
+Explanation: Choice B is correct. Divide both sides by 9: $x + 4 = \frac{81}{9} = 9$. The question asks for $x + 4$, so you do not need to find $x$. Choice A, 5, is the value of $x$. Choice D subtracts 9 but should divide by 9.
 
 6.
 
@@ -1394,7 +1394,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice C is correct. An $x$-intercept $(-9, 0)$ means the graph passes through that point, so $f(-9) = 0$.
+Explanation: Choice C is correct. An $x$-intercept $(-9, 0)$ means the graph passes through that point, so $f(-9) = 0$. The first number of a point is $x$, and the second is $f(x)$. The other intercept, $(6, 0)$, means that $f(6) = 0$, so Choice B is false. Choice A uses $-9$ as an output, but it is an input.
 
 7.
 
@@ -1441,7 +1441,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice A is correct. Write $h(x) = -2x + b$. Since $h(7) = 3$: $-14 + b = 3$, so $b = 17$ and $h(x) = -2x + 17$.
+Explanation: Choice A is correct. Write $h(x) = -2x + b$. Since $h(7) = 3$: $-14 + b = 3$, so $b = 17$ and $h(x) = -2x + 17$. Check: $-2(7) + 17 = 3$. Choice B uses 3 as the $y$-intercept, but 3 is the value of $h$ when $x = 7$, not when $x = 0$. Choice D subtracts 14 from 3 but should add it.
 
 9.
 
@@ -1469,7 +1469,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Choice D is correct. Add the first equation to 2 times the second: $\left(\frac{7}{2} + 3\right)x + (5 + 10)y = 32 + 56$, so $\frac{13}{2}x + 15y = 88$.
+Explanation: Choice D is correct. Add the first equation to 2 times the second: $\left(\frac{7}{2} + 3\right)x + (5 + 10)y = 32 + 56$, so $\frac{13}{2}x + 15y = 88$. To find these numbers, look at $y$: we need $15y$, and $5y + 2(5y) = 15y$. Choice C adds the two equations only once: $32 + 28 = 60$.
 
 11.
 
@@ -1509,7 +1509,7 @@ Answer: .0024
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: The correct answer is .0024. $0.001\% = \frac{0.001}{100} = 0.00001$, so the maximum mass is $0.00001\cdot 240 = 0.0024$ grams.
+Explanation: The correct answer is .0024. $0.001\% = \frac{0.001}{100} = 0.00001$, so the maximum mass is $0.00001\cdot 240 = 0.0024$ grams. To change a percent to a decimal, divide by 100 (move the decimal point two places to the left). Here $0.001\%$ is a very small part, so the answer must be much smaller than 1 gram.
 
 14.
 
@@ -1519,7 +1519,7 @@ Answer: 6500
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: The correct answer is 6500. Let $a$ be the number who voted against; then $6a$ voted in favor. So $6a - a = 32{,}500$, $5a = 32{,}500$ and $a = 6{,}500$.
+Explanation: The correct answer is 6500. Let $a$ be the number who voted against; then $6a$ voted in favor. So $6a - a = 32{,}500$, $5a = 32{,}500$ and $a = 6{,}500$. Check: 6 times 6,500 is 39,000, and $39{,}000 - 6{,}500 = 32{,}500$. Be careful: the question asks for the number who voted *against* the proposal.
 
 15.
 
@@ -1543,7 +1543,7 @@ Answer: -121
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: The correct answer is -121. The $y$-intercept gives $f(0) = a^0 + b = 1 + b = -120$, so $b = -121$. (The $x$-intercept is not needed for $b$.)
+Explanation: The correct answer is -121. The $y$-intercept gives $f(0) = a^0 + b = 1 + b = -120$, so $b = -121$. (The $x$-intercept is not needed for $b$.) Remember that any positive number to the power 0 is 1, so $a^0 = 1$, not 0. This is why $b$ is $-121$, not $-120$.
 
 17.
 
@@ -1614,7 +1614,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. For $x$ days, the cost is \$330 for the first day plus \$165 for each of the other $x - 1$ days: $y = 330 + 165(x - 1) = 165x + 165$.
+Explanation: Choice D is correct. For $x$ days, the cost is \$330 for the first day plus \$165 for each of the other $x - 1$ days: $y = 330 + 165(x - 1) = 165x + 165$. Check with $x = 1$: $165(1) + 165 = 330$, which is right for one day. Choice B gives \$495 for one day, because it charges the extra price for the first day too.
 
 22.
 

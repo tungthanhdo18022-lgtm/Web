@@ -1100,7 +1100,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Choice C is correct. In the figure, 8 and $b$ are the legs and 20 is the hypotenuse, so the Pythagorean theorem gives $8^2 + b^2 = 20^2$.
+Explanation: Choice C is correct. In the figure, 8 and $b$ are the legs and 20 is the hypotenuse, so the Pythagorean theorem gives $8^2 + b^2 = 20^2$. In the Pythagorean theorem, the hypotenuse (the longest side, across from the right angle) stands alone on one side. Choice D subtracts, but we add the squares of the legs. Choices A and B do not use squares.
 
 3.
 
@@ -1138,7 +1138,7 @@ Answer: 33
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 33. Take away the part we know: $113 - 47 = 66$ cm. The other two parts are equal, so each one is $\frac{66}{2} = 33$ cm.
+Explanation: The correct answer is 33. Take away the part we know: $113 - 47 = 66$ cm. The other two parts are equal, so each one is $\frac{66}{2} = 33$ cm. Check: $47 + 33 + 33 = 113$ cm. Remember to divide by 2, because there are two equal parts.
 
 6.
 
@@ -1164,7 +1164,7 @@ Answer: 8
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: The correct answer is 8. All three terms are like terms: $7 + 9 - 8 = 8$, so the expression is $8x^6$.
+Explanation: The correct answer is 8. All three terms are like terms: $7 + 9 - 8 = 8$, so the expression is $8x^6$. We add and subtract only the numbers in front. The exponent 6 stays the same.
 
 8.
 
@@ -1178,7 +1178,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice C is correct. Set the right sides equal: $5x + 8 = 6x - 2$, so $x = 10$. Then $y = 5(10) + 8 = 58$. The point is $(10, 58)$.
+Explanation: Choice C is correct. Set the right sides equal: $5x + 8 = 6x - 2$, so $x = 10$. Then $y = 5(10) + 8 = 58$. The point is $(10, 58)$. Check in the second equation: $6(10) - 2 = 58$. Choice D switches the two coordinates. Choices A and B use only the slopes, 5 and 6.
 
 9.
 
@@ -1225,7 +1225,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. $f(x) = 29$ is a constant function: $f(x) = 29$ for every $x$, so $f(0) = f(1) = f(2) = 29$.
+Explanation: Choice B is correct. $f(x) = 29$ is a constant function: $f(x) = 29$ for every $x$, so $f(0) = f(1) = f(2) = 29$. The graph of this function is a horizontal line, so the output never changes. Choice C is the table for $f(x) = 29x$, and Choice D is the table for $f(x) = 29 - 29x$.
 
 11.
 
@@ -1315,7 +1315,7 @@ Answer: 6.75
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: The correct answer is 6.75. The cube’s volume is $3^3 = 27$ cubic centimeters. Mass $=$ density $\cdot$ volume $= 0.25 \cdot 27 = 6.75$ grams.
+Explanation: The correct answer is 6.75. The cube’s volume is $3^3 = 27$ cubic centimeters. Mass $=$ density $\cdot$ volume $= 0.25 \cdot 27 = 6.75$ grams. The unit “grams per cubic centimeter” tells us to multiply by the number of cubic centimeters. Remember that the volume of a cube is the edge times itself three times: $3 \cdot 3 \cdot 3$.
 
 16.
 

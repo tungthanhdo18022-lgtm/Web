@@ -1415,7 +1415,7 @@ Skill: Linear Functions
 Difficulty: Easy
 Explanation: The correct answer is $-7$. Put $x = 4$ in the function: $f(4) = 2(4) + b = 8 + b$.
 
-We know that $f(4) = 1$, so $8 + b = 1$ and $b = -7$.
+We know that $f(4) = 1$, so $8 + b = 1$ and $b = -7$. Check: $2(4) + (-7) = 8 - 7 = 1$.
 
 3.
 
@@ -1730,7 +1730,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Choice A is correct. Convert: $\frac{\pi}{10}\cdot\frac{180}{\pi} = 18$ degrees. So $9n = 18$ and $n = 2$.
+Explanation: Choice A is correct. Convert: $\frac{\pi}{10}\cdot\frac{180}{\pi} = 18$ degrees. So $9n = 18$ and $n = 2$. To change radians to degrees, multiply by $\frac{180}{\pi}$. Choice D, 18, is the measure of the angle in degrees, but $n$ is this number divided by 9.
 
 20.
 

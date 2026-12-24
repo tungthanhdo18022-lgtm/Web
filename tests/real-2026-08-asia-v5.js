@@ -1163,7 +1163,7 @@ Answer: 31500
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: The correct answer is $31{,}500$. One leuga equals $7{,}500$ pedes, so multiply the number of leugas by $7{,}500$: $4.2(7{,}500) = 31{,}500$ pedes.
+Explanation: The correct answer is $31{,}500$. One leuga equals $7{,}500$ pedes, so multiply the number of leugas by $7{,}500$: $4.2(7{,}500) = 31{,}500$ pedes. A leuga is much longer than a pes, so there are many more pedes. This is why we multiply and do not divide.
 
 11.
 

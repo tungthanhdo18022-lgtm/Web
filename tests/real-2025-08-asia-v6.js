@@ -1020,7 +1020,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice C is correct. Substitute $x = -4$: $f(-4) = 5|-4 - 4| - 25 = 5|-8| - 25 = 5 \cdot 8 - 25 = 15$. Choice A uses $-8$ instead of the absolute value 8.
+Explanation: Choice C is correct. Substitute $x = -4$: $f(-4) = 5|-4 - 4| - 25 = 5|-8| - 25 = 5 \cdot 8 - 25 = 15$. Choice A uses $-8$ instead of the absolute value 8. An absolute value is never negative. Choice B gives only the number that is subtracted; this is the value of $f$ when $x = 4$. Choice D adds 25 but should subtract it.
 
 4.
 
@@ -1140,7 +1140,7 @@ Answer: 33
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: The correct answer is 33. Substitute $(0, 0)$: $0^2 + (0 + 6)^2 = p + 3$, so $36 = p + 3$ and $p = 33$.
+Explanation: The correct answer is 33. Substitute $(0, 0)$: $0^2 + (0 + 6)^2 = p + 3$, so $36 = p + 3$ and $p = 33$. A point lies on a circle only if its coordinates make the equation true. This is why we can put 0 in place of both $x$ and $y$.
 
 12.
 
@@ -1243,7 +1243,7 @@ Answer: 8
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 8. In the form $y = a(x - p)^2 + 4$, the vertex is $(p, 4)$. In the graph, the vertex is at $(8, 4)$, so $p = 8$.
+Explanation: The correct answer is 8. In the form $y = a(x - p)^2 + 4$, the vertex is $(p, 4)$. In the graph, the vertex is at $(8, 4)$, so $p = 8$. The vertex is the highest point of this parabola, because the number in front, $-\frac{1}{4}$, is negative. The minus sign in $(x - p)$ means that $p$ is $+8$, not $-8$.
 
 18.
 
@@ -1449,7 +1449,7 @@ Answer: 91035
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Substituting gives $9{,}528.75 = 900a(2.75)^2 = 6{,}806.25a$, so $a = 1.4$ and $y = 1{,}260x^2$. When $x = 8.50$, $y = 1{,}260(72.25) = 91{,}035$ pounds.
+Explanation: Substituting gives $9{,}528.75 = 900a(2.75)^2 = 6{,}806.25a$, so $a = 1.4$ and $y = 1{,}260x^2$. When $x = 8.50$, $y = 1{,}260(72.25) = 91{,}035$ pounds. In short, we first use the rope that we know to find $a$, and then we use the same equation for the new rope. Remember to square the circumference both times.
 
 7.
 
@@ -1545,7 +1545,7 @@ Answer: 91035
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Substituting gives $9{,}528.75 = 900a(2.75)^2 = 6{,}806.25a$, so $a = 1.4$ and $y = 1{,}260x^2$. When $x = 8.50$, $y = 1{,}260(72.25) = 91{,}035$ pounds.
+Explanation: Substituting gives $9{,}528.75 = 900a(2.75)^2 = 6{,}806.25a$, so $a = 1.4$ and $y = 1{,}260x^2$. When $x = 8.50$, $y = 1{,}260(72.25) = 91{,}035$ pounds. In short, we first use the rope that we know to find $a$, and then we use the same equation for the new rope. Remember to square the circumference both times.
 
 13.
 

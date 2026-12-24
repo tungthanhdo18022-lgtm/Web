@@ -994,7 +994,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice D is correct. Put $t = 5$ into the equation: $s = 50 + 4(5) = 50 + 20 = 70$ miles per hour. Choice C adds $5$ without multiplying it by $4$.
+Explanation: Choice D is correct. Put $t = 5$ into the equation: $s = 50 + 4(5) = 50 + 20 = 70$ miles per hour. Choice C adds $5$ without multiplying it by $4$. The number 50 is the speed at the start, and the car gets 4 miles per hour faster each second. Choice B adds the increase for only 1 second.
 
 2.
 
@@ -1008,7 +1008,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. Substitute $x = 2$: $f(2) = 2^2 + 15 = 4 + 15 = 19$.
+Explanation: Choice D is correct. Substitute $x = 2$: $f(2) = 2^2 + 15 = 4 + 15 = 19$. Do the exponent first: $2^2 = 4$. Choice C, 17, comes from adding 2 without squaring it. Choice B leaves out $x^2$.
 
 3.
 
@@ -1023,7 +1023,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Choice D is correct. Subtract 34: $\sqrt{w} = 6$. Square both sides: $w = 36$.
+Explanation: Choice D is correct. Subtract 34: $\sqrt{w} = 6$. Square both sides: $w = 36$. Check: $\sqrt{36} + 34 = 6 + 34 = 40$. Choice C multiplies 6 by 2, but the opposite of a square root is squaring, so we need $6 \cdot 6$.
 
 4.
 
@@ -1037,7 +1037,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice A is correct. The small tanks hold $1 \cdot s$ fish and the large tanks $2b$ fish, so $s + 2b = 37$.
+Explanation: Choice A is correct. The small tanks hold $1 \cdot s$ fish and the large tanks $2b$ fish, so $s + 2b = 37$. The total 37 counts fish, not tanks. Choice B adds the numbers of tanks, and Choice C puts the 2 with the small tanks.
 
 5.
 
@@ -1065,7 +1065,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice B is correct. First-round points are $2f$ and second-round points are $5s$. “At least 100” total means $2f + 5s \ge 100$.
+Explanation: Choice B is correct. First-round points are $2f$ and second-round points are $5s$. “At least 100” total means $2f + 5s \ge 100$. “At least” means “equal to or greater than,” so we need $\ge$. Choice A counts correct responses, not points, and has the sign in the wrong direction. Choice C uses 5 points for the first round and only 1 point for the second.
 
 7.
 
@@ -1076,7 +1076,7 @@ Answer: 60
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 60. The term $2x$ is the time spent watering $x$ plants, so the constant 60 is the time to mow the grass (the time when $x = 0$).
+Explanation: The correct answer is 60. The term $2x$ is the time spent watering $x$ plants, so the constant 60 is the time to mow the grass (the time when $x = 0$). Each plant takes 2 minutes. If there are no plants, $W(0) = 60$, and the gardener only mows the grass.
 
 8.
 
@@ -1086,7 +1086,7 @@ Answer: 45
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The correct answer is 45. $P$ corresponds to $J$, and corresponding angles of congruent triangles are equal, so angle $P = 45^\circ$.
+Explanation: The correct answer is 45. $P$ corresponds to $J$, and corresponding angles of congruent triangles are equal, so angle $P = 45^\circ$. The order of the letters shows which angles match: $J$ with $P$, $K$ with $Q$, and $L$ with $R$. So the other two angles are $Q = 10^\circ$ and $R = 125^\circ$.
 
 9.
 
@@ -1102,7 +1102,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice A is correct. Both lines have slope 5 but different $y$-intercepts (10 and $-2$), so they are parallel and never intersect.
+Explanation: Choice A is correct. Both lines have slope 5 but different $y$-intercepts (10 and $-2$), so they are parallel and never intersect. You can also check with algebra: $5x + 10 = 5x - 2$ gives $10 = -2$, which is false. If the slopes were different, the lines would meet at exactly one point (Choice B).
 
 10.
 
@@ -1122,7 +1122,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice B is correct. Substitute $x = 3$: $a = 4(2)^3 + 5 = 4 \cdot 8 + 5 = 37$.
+Explanation: Choice B is correct. Substitute $x = 3$: $a = 4(2)^3 + 5 = 4 \cdot 8 + 5 = 37$. Do the exponent first: $2^3 = 8$. Choice C, 32, forgets to add 5. Choice D, 29, uses $2 \cdot 3 = 6$ in place of $2^3$: $4 \cdot 6 + 5 = 29$.
 
 11.
 
@@ -1146,7 +1146,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: The correct answer is 12. $n(n + 5) = 204$, so $n^2 + 5n - 204 = 0$, which factors as $(n - 12)(n + 17) = 0$. A width must be positive, so $n = 12$.
+Explanation: The correct answer is 12. $n(n + 5) = 204$, so $n^2 + 5n - 204 = 0$, which factors as $(n - 12)(n + 17) = 0$. A width must be positive, so $n = 12$. Check: the length is $12 + 5 = 17$ yards, and the area is $12 \cdot 17 = 204$ square yards. The other solution, $-17$, cannot be a width.
 
 13.
 
@@ -1204,7 +1204,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice B is correct. Add the equations: the $y$ terms cancel, so $2x = 8$ and $x = 4$.
+Explanation: Choice B is correct. Add the equations: the $y$ terms cancel, so $2x = 8$ and $x = 4$. Choice D, 8, is the value of $2x$, not $x$. Check: if $x = 4$, then $y = 0.2$, and $4 + 5(0.2) = 5$.
 
 17.
 
@@ -1306,7 +1306,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice C is correct. Translating a graph 6 units down subtracts 6 from the output: $y = 3^x - 6$. Choices B and D shift the graph left or right, not down.
+Explanation: Choice C is correct. Translating a graph 6 units down subtracts 6 from the output: $y = 3^x - 6$. Choices B and D shift the graph left or right, not down. “Down” changes the $y$-values, so the 6 goes outside the exponent. Choice A multiplies by $-6$, which turns the graph upside down and stretches it.
 
 2.
 
@@ -1320,7 +1320,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. Slope $= \frac{-3 - 2}{1 - 0} = -5$, and the $y$-intercept is 2, so $y = -5x + 2$.
+Explanation: Choice B is correct. Slope $= \frac{-3 - 2}{1 - 0} = -5$, and the $y$-intercept is 2, so $y = -5x + 2$. When $x$ goes up by 1, $y$ goes down from 2 to $-3$, so the slope must be negative. Choice A has the wrong sign. Choice D uses a slope of only $-1$.
 
 3.
 
@@ -1334,7 +1334,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice D is correct. $f(4) = 4 + 3 = 7$ and $g(4) = 3 \cdot 4 = 12$, so $7f(4) - g(4) = 7 \cdot 7 - 12 = 49 - 12 = 37$.
+Explanation: Choice D is correct. $f(4) = 4 + 3 = 7$ and $g(4) = 3 \cdot 4 = 12$, so $7f(4) - g(4) = 7 \cdot 7 - 12 = 49 - 12 = 37$. Do each function first, and then put the values together. Remember to multiply $f(4)$ by 7 but not $g(4)$.
 
 4.
 
@@ -1358,7 +1358,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Choice B is correct. Divide the coefficients and subtract the exponents: $\frac{6}{18}v^{12 - 3} = \frac{1}{3}v^9 = \frac{v^9}{3}$.
+Explanation: Choice B is correct. Divide the coefficients and subtract the exponents: $\frac{6}{18}v^{12 - 3} = \frac{1}{3}v^9 = \frac{v^9}{3}$. Choice A divides the exponents ($12 \div 3 = 4$), but we should subtract them. Choices C and D turn $\frac{6}{18}$ upside down: $\frac{6}{18} = \frac{1}{3}$, not 3.
 
 6.
 
@@ -1439,7 +1439,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Choice C is correct. Add the equations: the $x$ terms cancel, so $2y = 6$ and $y = 3$.
+Explanation: Choice C is correct. Add the equations: the $x$ terms cancel, so $2y = 6$ and $y = 3$. Choice B, 6, is the value of $2y$, not $y$. Check: $y = 3$ gives $x = -6.5$, and $-2(-6.5) - 10 = 3$.
 
 11.
 
@@ -1465,7 +1465,7 @@ Skill: Linear Equations
 Difficulty: Medium
 Explanation: The correct answer is 3. Let $u = 4 - 5x$: $5u + 4u + 9 = 8u + 6$, so $9u + 9 = 8u + 6$ and $u = -3$.
 
-Since $5x - 4 = -(4 - 5x) = -u$, the value is $3$.
+Since $5x - 4 = -(4 - 5x) = -u$, the value is $3$. Be careful: $5x - 4$ and $4 - 5x$ are opposites, so the answer is $3$, not $-3$.
 
 13.
 
@@ -1560,7 +1560,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice C is correct. For $n$ people, the charge is \$9 for the first person plus \$6 for each of the other $n - 1$ people: $g(n) = 9 + 6(n - 1) = 6n + 3$.
+Explanation: Choice C is correct. For $n$ people, the charge is \$9 for the first person plus \$6 for each of the other $n - 1$ people: $g(n) = 9 + 6(n - 1) = 6n + 3$. The number of “additional” people is $n - 1$, because the first person is not counted again. Choice D uses $6n + 9$, which charges the first person twice. Check with $n = 5$: $9 + 4 \cdot 6 = 33$ and $6(5) + 3 = 33$.
 
 17.
 
@@ -1598,7 +1598,7 @@ Answer: 0.18
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The correct answer is 0.18. Rearrange: $f(n) = f(n - 1) - 0.82f(n - 1) = 0.18f(n - 1)$. Each increase of 1 in $x$ multiplies $f$ by $b$, so $b = 0.18$.
+Explanation: The correct answer is 0.18. Rearrange: $f(n) = f(n - 1) - 0.82f(n - 1) = 0.18f(n - 1)$. Each increase of 1 in $x$ multiplies $f$ by $b$, so $b = 0.18$. In other words, each new value is $100\% - 82\% = 18\%$ of the value before it. So the function goes down, and $b$ is less than 1.
 
 20.
 

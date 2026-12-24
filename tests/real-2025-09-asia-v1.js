@@ -1028,7 +1028,7 @@ Answer: 154
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The correct answer is $154$. $20\%$ is $0.20$ as a decimal. Multiply: $0.20(770) = 154$. So $154$ buttons are red.
+Explanation: The correct answer is $154$. $20\%$ is $0.20$ as a decimal. Multiply: $0.20(770) = 154$. So $154$ buttons are red. Another way: $10\%$ of 770 is 77, so $20\%$ is $2 \cdot 77 = 154$.
 
 4.
 
@@ -1450,7 +1450,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Choice B is correct. Area of X $= 16(7.5) = 120$. So the area of Y is $\frac{120}{3} = 40$: $\frac{1}{2}(20)h = 40$, so $h = 4$.
+Explanation: Choice B is correct. Area of X $= 16(7.5) = 120$. So the area of Y is $\frac{120}{3} = 40$: $\frac{1}{2}(20)h = 40$, so $h = 4$. Remember the $\frac{1}{2}$ in the area of a triangle. Choice A forgets it: $\frac{40}{20} = 2$. Choice D uses 120 as the area of the triangle and forgets to divide by 3.
 
 7.
 

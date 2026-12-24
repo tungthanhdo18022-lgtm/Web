@@ -991,7 +991,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice B is correct. Substitute $10$ for $w$: $d = 33(10) + 100 = 330 + 100 = 430$. James plans to save $\$430$ in total.
+Explanation: Choice B is correct. Substitute $10$ for $w$: $d = 33(10) + 100 = 330 + 100 = 430$. James plans to save $\$430$ in total. Each week adds \$33, so 10 weeks add \$330, and the equation adds \$100 more. Be careful to multiply before you add.
 
 2.
 
@@ -1005,7 +1005,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Choice C is correct. Slope $-2$ and $y$-intercept $-19$ give $f(x) = -2x - 19$.
+Explanation: Choice C is correct. Slope $-2$ and $y$-intercept $-19$ give $f(x) = -2x - 19$. In $y = mx + b$, the slope $m$ goes in front of $x$. Choice A puts the $y$-intercept in the place of the slope, Choice B forgets $-19$, and Choice D has both signs wrong.
 
 3.
 
@@ -1019,7 +1019,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Expressions
 Difficulty: Easy
-Explanation: Choice B is correct. $(7x)(9x) = 63x^2$. Choice C gives $63x^4$, and choice D gives $63x^3$.
+Explanation: Choice B is correct. $(7x)(9x) = 63x^2$. Choice C gives $63x^4$, and choice D gives $63x^3$. To multiply, multiply the numbers ($7 \cdot 9 = 63$) and then the variables ($x \cdot x = x^2$). Choice A gives $63 + 63x^2$, which has an extra 63.
 
 4.
 
@@ -1029,7 +1029,7 @@ Answer: 26
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: The correct answer is 26. The confetti cost $10 \cdot 3 = 30$ dollars, so the balloons cost $56 - 30 = 26$ dollars. At \$1 each, she bought 26 balloons.
+Explanation: The correct answer is 26. The confetti cost $10 \cdot 3 = 30$ dollars, so the balloons cost $56 - 30 = 26$ dollars. At \$1 each, she bought 26 balloons. Check: $10(3) + 26(1) = 30 + 26 = 56$ dollars.
 
 5.
 
@@ -1043,7 +1043,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Choice B is correct. $\angle H = 180^\circ - 39^\circ - 39^\circ = 102^\circ$.
+Explanation: Choice B is correct. $\angle H = 180^\circ - 39^\circ - 39^\circ = 102^\circ$. The three angles of any triangle add up to $180^\circ$. Choice A, $78^\circ$, is the sum of the two given angles. Choice D subtracts only one of them.
 
 6.
 
@@ -1067,7 +1067,7 @@ Answer: 6
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is $6$. In $y = 6x - 8$, the slope is $6$. Parallel lines have the same slope, so the slope of line $s$ is also $6$.
+Explanation: The correct answer is $6$. In $y = 6x - 8$, the slope is $6$. Parallel lines have the same slope, so the slope of line $s$ is also $6$. The number $-8$ is the $y$-intercept. It does not change the slope.
 
 8.
 
@@ -1084,7 +1084,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Choice B is correct. The line goes from $(0, 7.5)$ to $(10, 0.5)$, so its slope is $\frac{0.5 - 7.5}{10 - 0} = \frac{-7}{10} = -0.7$.
+Explanation: Choice B is correct. The line goes from $(0, 7.5)$ to $(10, 0.5)$, so its slope is $\frac{0.5 - 7.5}{10 - 0} = \frac{-7}{10} = -0.7$. The line goes down from left to right, so the slope must be negative. This means that Choices C and D are wrong. Choice A, $-7$, is the total change in $y$, but we must divide it by 10.
 
 9.
 
@@ -1120,7 +1120,7 @@ Answer: 99
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is $99$. Before the acorn fell, no time had passed, so $x = 0$. Then $f(0) = -16(0)^2 + 99 = 99$ feet.
+Explanation: The correct answer is $99$. Before the acorn fell, no time had passed, so $x = 0$. Then $f(0) = -16(0)^2 + 99 = 99$ feet. The number 99 is the starting height. The term $-16x^2$ shows how the height goes down after the acorn starts to fall.
 
 11.
 
@@ -1130,7 +1130,7 @@ Answer: -9
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is -9. Substitute $x = 0$: $2y = -18$, so $y = -9$.
+Explanation: The correct answer is -9. Substitute $x = 0$: $2y = -18$, so $y = -9$. Every point on the $y$-axis has $x = 0$, so the term $5x$ disappears. Keep the minus sign: $-18 \div 2 = -9$.
 
 12.
 
@@ -1156,7 +1156,7 @@ Answer: 17
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The correct answer is 17. $x^2 - 15x - 34 = 0$ factors as $(x - 17)(x + 2) = 0$, so $x = 17$ or $x = -2$. The positive solution is 17.
+Explanation: The correct answer is 17. $x^2 - 15x - 34 = 0$ factors as $(x - 17)(x + 2) = 0$, so $x = 17$ or $x = -2$. The positive solution is 17. Check: $17(17 - 15) = 17(2) = 34$. Be careful: we can use factors only when one side is 0, so first move 34 to the left side.
 
 14.
 
@@ -1319,7 +1319,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Choice C is correct. $x^2 = 100$, so $x = 10$ or $x = -10$: exactly two distinct real solutions.
+Explanation: Choice C is correct. $x^2 = 100$, so $x = 10$ or $x = -10$: exactly two distinct real solutions. Do not forget the negative solution: $(-10)^2$ is also 100. Choice B counts only $x = 10$. There would be zero solutions only if $x^2$ were equal to a negative number.
 
 3.
 
@@ -1413,7 +1413,7 @@ Answer: 450
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: The correct answer is 450. Substitute $x = 50$: $0.10(50) + 0.20y = 0.19(50 + y)$, so $5 + 0.20y = 9.5 + 0.19y$. Then $0.01y = 4.5$ and $y = 450$ gallons.
+Explanation: The correct answer is 450. Substitute $x = 50$: $0.10(50) + 0.20y = 0.19(50 + y)$, so $5 + 0.20y = 9.5 + 0.19y$. Then $0.01y = 4.5$ and $y = 450$ gallons. This makes sense: $19\%$ is very close to $20\%$, so we need much more of the $20\%$ solution than of the $10\%$ solution.
 
 9.
 

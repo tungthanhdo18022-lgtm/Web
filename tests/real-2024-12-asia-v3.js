@@ -1010,7 +1010,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Choice B is correct. Set $-18 - 9x = -216$. Add 18: $-9x = -198$. Divide by $-9$: $x = 22$.
+Explanation: Choice B is correct. Set $-18 - 9x = -216$. Add 18: $-9x = -198$. Divide by $-9$: $x = 22$. Check: $-18 - 9(22) = -18 - 198 = -216$. Choice C subtracts 18 from $-216$ but should add it, so it gets $\frac{-234}{-9} = 26$.
 
 2.
 
@@ -1084,7 +1084,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice B is correct. Add $7x$ and 19 to both sides: $14x = 38$, so $x = \frac{19}{7}$, exactly one solution.
+Explanation: Choice B is correct. Add $7x$ and 19 to both sides: $14x = 38$, so $x = \frac{19}{7}$, exactly one solution. The numbers in front of $x$ are different ($7$ and $-7$), so there is exactly one solution. The two sides look alike, but they are opposites, not the same.
 
 7.
 
@@ -1522,7 +1522,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Choice C is correct. Expand both sides: $64x - 80 = -80 + 64x$. The two sides are identical, so every $x$ is a solution.
+Explanation: Choice C is correct. Expand both sides: $64x - 80 = -80 + 64x$. The two sides are identical, so every $x$ is a solution. Infinitely many solutions means that the two sides are always equal. There would be zero solutions only if the constants were different, and exactly one solution if the numbers in front of $x$ were different.
 
 13.
 

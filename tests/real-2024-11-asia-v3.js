@@ -1045,7 +1045,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Choice C is correct. Cristina must attend at least 21 meetings, so $x \ge 21$, and there are only 27 meetings, so $x \le 27$. Together: $21 \le x \le 27$.
+Explanation: Choice C is correct. Cristina must attend at least 21 meetings, so $x \ge 21$, and there are only 27 meetings, so $x \le 27$. Together: $21 \le x \le 27$. Choice A uses the wrong direction: “at least 21” does not mean 21 or fewer. Choices B and D use 48, which is $21 + 27$ and has no meaning here.
 
 3.
 
@@ -1227,7 +1227,7 @@ Skill: Functions & Function Notation
 Difficulty: Easy
 Explanation: The correct answer is $4$. Set the function equal to $12$: $3x = 12$. Divide both sides by $3$: $x = 4$.
 
-Check: $g(4) = 3(4) = 12$.
+Check: $g(4) = 3(4) = 12$. Be careful: 12 is the output of the function, not the input, so we do not calculate $3(12)$.
 
 14.
 
@@ -1466,7 +1466,7 @@ Skill: Functions & Function Notation
 Difficulty: Easy
 Explanation: The correct answer is $3$. Set the function equal to $150$: $50x = 150$. Divide both sides by $50$: $x = 3$.
 
-Check: $f(3) = 50(3) = 150$.
+Check: $f(3) = 50(3) = 150$. Be careful: 150 is the output of the function, not the input, so we do not calculate $50(150)$.
 
 6.
 
