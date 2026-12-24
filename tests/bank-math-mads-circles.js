@@ -21,7 +21,9 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A point is inside if (x + 3)² + (y − 1)² < 25. (3, 2): 36 + 1 = 37 > 25, so it is outside.
+
+(−7, 3): 16 + 4 = 20. (−3, 1): 0. (0, 0): 9 + 1 = 10. All are inside.
 
 
 2.
@@ -37,7 +39,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Arc ADC has central angle 100°, so 5π is 100/360 of the circumference: C = 18π. Arc ABC = 18π − 5π = 13π.
 
 
 3.
@@ -53,7 +55,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. OA = 1 and angle AOC = 30°, so AC = tan 30° ≈ 0.577 and AD = 3 − 0.577 ≈ 2.423. B is opposite A, so AB = 2 and AB ⊥ AD. BD = √(2² + 2.423²) ≈ √9.87 ≈ 3.14.
 
 
 4.
@@ -67,7 +69,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Center (−10, −2) moves to (−7, −4). The radius 6 becomes 6√2, so r² = 72: (x + 7)² + (y + 4)² = 72.
 
 
 5.
@@ -83,7 +85,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Sector AOB: (θ/360)π(8²) = 12.8π, so θ = 72°. The inscribed angle ACB is half the central angle: 36°.
 
 
 6.
@@ -97,7 +99,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. r² = (7 − 1)² + (5 + 3)² = 36 + 64 = 100. Equation: (x − 1)² + (y + 3)² = 100.
 
 
 7.
@@ -112,7 +114,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Complete the square: (x + 1)² + (y − 3)² = 6 + 1 + 9 = 16, so r = 4. Circumference = 2π(4) = 8π.
 
 
 8.
@@ -126,7 +128,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Complete the square: (x + 10)² + (y + 10)² = 100. Center (−10, −10), radius 10, so it touches the axes at (−10, 0) and (0, −10). The line through them: y = −x − 10.
 
 
 9.
@@ -142,7 +144,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Radii r and 2r: πr² + 4πr² = 180π, so r = 6 and 2r = 12. AB spans both diameters: 12 + 24 = 36.
 
 
 10.

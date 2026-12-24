@@ -927,7 +927,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the figure, DC = 9, AC = 8, and CB = 12. AB ∥ DE, so triangle EDC is similar to triangle ABC, with D matching B and E matching A. Scale: DC/BC = 9/12 = 3/4, so CE = (3/4)(8) = 6. AE ⊥ BD, so the angle at C is right. Area of DCE = (1/2)(9)(6) = 27.
 
 
 42.
@@ -944,7 +944,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7.5. From the figure, AC = 6, CE = 4, BD = 5. BC ∥ DE, so AB/AD = AC/AE = 6/10. AB = 0.6(AB + 5), so 0.4AB = 3 and AB = 7.5.
 
 
 43.
@@ -969,7 +969,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. DE is parallel to BC (both are perpendicular to AC), so triangle ADE is similar to triangle ACB. AD is half of CD, so AD = AC/3. Then DE = BC/3 = 5/3.
 
 
 44.
@@ -986,7 +986,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. The dashed line is the hypotenuse: x² + 12² = 13², so x² = 25 and x = 5.
 
 
 45.
@@ -1009,7 +1009,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 180 − 90 − 34 = 56°.
 
 
 46.
@@ -1032,7 +1032,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. √(61² − 11²) = √(3,721 − 121) = √3,600 = 60.
 
 
 47.
@@ -1047,6 +1047,6 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 64. A square's diagonal is side × √2, so the side is 16. Perimeter: 4 × 16 = 64.
 
 `});

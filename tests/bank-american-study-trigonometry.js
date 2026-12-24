@@ -34,7 +34,7 @@ Skill: Trigonometry
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x + y = 0.8π + 0.5π = 1.3π. The full circle is 2π, so the other angle BAD is 2π − 1.3π = 0.7π, which is the smaller one.
 
 
 2.
@@ -59,7 +59,7 @@ Skill: Trigonometry
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The leg next to A is √(13² − 12²) = 5. cos A = adjacent/hypotenuse = 5/13.
 
 
 3.
@@ -84,7 +84,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A line from C that splits the area in half must hit the midpoint H of AB. In an equilateral triangle that median also bisects the 60° angle at C, so angle ACH = 30° = π/6.
 
 
 4.
@@ -107,7 +107,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 51 is the hypotenuse, so the right angle is at N. R matches O. tan O = opposite/adjacent = MN/NO = 24/45 = 8/15.
 
 
 5.
@@ -130,7 +130,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. D is the right angle, so E and F are complementary and sin F = cos E. With sin E = 60/75, the other leg is 45, so cos E = 45/75.
 
 
 6.
@@ -153,7 +153,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In right triangle STU, S and U are complementary, so sin U = cos S = cos P = 144/156.
 
 
 7.
@@ -176,7 +176,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. cos x = sin(90° − x), so cos 72° = sin 18°.
 
 
 8.
@@ -193,7 +193,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5/13. Similar triangles have equal angles, so sin R = sin F. From the figure, the side opposite F is 5 and the hypotenuse is 13: sin F = 5/13.
 
 
 9.
@@ -208,7 +208,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24/25. R is the right angle, so sin Q = cos P. With sin P = 7/25, the other leg is 24, so cos P = 24/25.
 
 
 10.
@@ -225,7 +225,7 @@ Skill: Trigonometry
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 84. The hypotenuse is 10 and sin θ = 2/5, so the opposite side is 4. AC = √(10² − 4²) = √84, so n = 84.
 
 
 11.
@@ -252,7 +252,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the figure, AB = 5 and BC = 3, with a right angle at C, so AC = 4. Angle B ≅ angle E and the angles at C are vertical, so triangle ABC is similar to triangle DEC, with D matching A. sin D = sin A = BC/AB = 3/5.
 
 
 12.
@@ -277,7 +277,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. AD = 8 and CD = 5 with a right angle at D, so AC = √89. BE is perpendicular to AC, so angle AEB = 90° − A = angle ACD. cos(ACD) = CD/AC = 5/√89.
 
 
 13.
@@ -294,7 +294,7 @@ Skill: Trigonometry
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. cos x° = √3/2 means x = 30. BC = 8 is the hypotenuse, and AB is opposite the 30° angle: AB = 8/2 = 4.
 
 
 14.
@@ -309,7 +309,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. 180° = π radians, so 540° = 3π. x = 3.
 
 
 15.
@@ -324,7 +324,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/4. 135 × π/180 = 3π/4. a = 3/4.
 
 
 16.
@@ -347,7 +347,7 @@ Skill: Trigonometry
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. cos A = sin B when A + B = 90°. B = 90 − 38 = 52°.
 
 
 17.
@@ -372,7 +372,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x and 45° form a straight line, so x = 180 − 45 = 135° = 3π/4 radians.
 
 
 18.
@@ -395,7 +395,7 @@ Skill: Trigonometry
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. π radians = 180°.
 
 
 19.
@@ -420,7 +420,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The triangle has a right angle, so x and y are complementary: cos y° = sin x° = 8/13.
 
 
 20.
@@ -445,7 +445,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. tan A = opposite/adjacent = 2/8 = 1/4. tan D = 4/8 = 1/2. So tan A = (1/2) tan D.
 
 
 21.
@@ -462,7 +462,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/4. Using the right triangle in the figure, angle C equals the angle whose opposite side is BD = 6 and adjacent side is AD = 8, so tan C = 6/8 = 3/4.
 
 
 22.
@@ -487,7 +487,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. B = 30°, and sin 30° = 1/2.
 
 
 23.
@@ -502,7 +502,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.73. E is the right angle, so D and F are complementary: cos F = sin D = 0.73.
 
 
 24.
@@ -519,7 +519,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5/13. Similar triangles have equal angles, so sin R = sin F. From the figure, the side opposite F is 5 and the hypotenuse is 13: sin F = 5/13.
 
 
 25.
@@ -542,7 +542,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A is the right angle, so B and C are complementary: sin C = cos B = 0.8.
 
 
 26.
@@ -565,7 +565,7 @@ Skill: Trigonometry
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. sin A = cos B when A + B = 90°. B = 90 − 36 = 54°.
 
 
 27.
@@ -582,7 +582,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. From the figure, angle AOB is 105° (the angle from the positive x-axis to OB). 105° × π/180 = 7π/12, so n = 7.
 
 
 28.
@@ -597,7 +597,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 70. sin X = cos(90° − X), so 90 − X = 20 and X = 70°.
 
 
 29.
@@ -620,7 +620,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. cos(90° − x) = sin x and sin(90° − x) = cos x, so their ratio is sin x / cos x = tan x.
 
 
 30.
@@ -637,7 +637,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. The radius is 10/π. The inscribed angle BAD = π/5, so central angle BOD = 2π/5 and angle AOD = π − 2π/5 = 3π/5. Arc AD = radius × angle = (10/π)(3π/5) = 6.
 
 
 31.
@@ -660,7 +660,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. tan(π − x) = −tan x = −k.
 
 
 32.
@@ -675,7 +675,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. sin(4c°) = √3/2, so the smallest positive 4c is 60. c = 15.
 
 
 33.
@@ -692,7 +692,7 @@ Skill: Trigonometry
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 25/6. sin x° = √3/2, so x = 60. OB is perpendicular to the tangent AC, so triangle OBC is a right triangle with tan 60° = BC/OB: OB = 5√3/√3 = 5. The shaded sector has radius 5 and angle 60°: (60/360)π(25) = 25π/6. k = 25/6.
 
 
 34.
@@ -711,7 +711,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.8. The radius is 8 (A and C are 8 from O), and D is on the negative y-axis. Arc BCD = 8 × angle BOD, so angle BOD = (60π − 32)/40 = 1.5π − 0.8. Angle COD is π/2, so angle BOC = π − 0.8. Then angle AOB = π − (π − 0.8) = 0.8.
 
 
 35.
@@ -734,7 +734,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. cos x = 4/5 gives a 3-4-5 triangle, so sin x = 3/5 and tan x = 3/4.
 
 
 36.
@@ -759,7 +759,7 @@ Skill: Trigonometry
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. tan A = 4/3 gives a 3-4-5 triangle with the side next to A equal to 3 parts. sin B = cos A = 3/5.
 
 
 37.
@@ -774,7 +774,7 @@ Skill: Trigonometry
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12/37. C is the right angle, so sin B = cos A. With sin A = 35/37, the other leg is √(37² − 35²) = 12, so cos A = 12/37.
 
 
 38.
@@ -789,7 +789,7 @@ Skill: Trigonometry
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 80. (4π/9) × (180/π) = 80°.
 
 
 39.
@@ -804,7 +804,7 @@ Skill: Trigonometry
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.551. cos 58° = sin(90° − 58°) = sin 32° = 0.551.
 
 
 40.
@@ -827,6 +827,6 @@ Skill: Trigonometry
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. sin a = cos b when a + b = 90°: 3x + x + 10 = 90, so x = 20.
 
 `});

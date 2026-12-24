@@ -32,7 +32,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 20 ÷ 8 = 2.5 cups.
 
 
 2.
@@ -55,7 +55,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 12 years = 12 × 365 × 24 ≈ 105,120 hours. 4,900,000,000 ÷ 105,120 ≈ 46,600, closest to 47,000 km per hour.
 
 
 3.
@@ -81,7 +81,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 6 decaliters = 60 liters = 60 × 1,000 = 60,000 mL.
 
 
 4.
@@ -104,7 +104,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 21 × 7 = 147 ounces.
 
 
 5.
@@ -127,7 +127,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 88 ÷ 2.2 = 40 kg.
 
 
 6.
@@ -152,7 +152,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The total distance is 4 miles. 4 × 1.61 = 6.44 km.
 
 
 7.
@@ -177,7 +177,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 20 × 0.90 = 18.00 euros.
 
 
 8.
@@ -192,7 +192,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2400. 66 lb ÷ 2.2 = 30 kg. Each dose: 8 × 30 = 240 mg. 2 doses a day for 5 days is 10 doses: 2,400 mg.
 
 
 9.
@@ -215,7 +215,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. E = 1 − 293/473 ≈ 0.38. Motion energy ≈ 0.38 × 40,000,000 ≈ 15,200,000 joules.
 
 
 10.
@@ -238,7 +238,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. One day has 24 × 60 × 60 = 86,400 seconds, so 86,400 cubic feet.
 
 
 11.
@@ -253,7 +253,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 160. 10 gallons = 1,280 fluid ounces. 1,280 ÷ 8 = 160 cups.
 
 
 12.
@@ -276,7 +276,7 @@ Skill: Unit Conversion
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 2 hours = 7,200 seconds. 15 × 7,200 = 108,000 feet. 108,000 ÷ 5,280 ≈ 20.5 miles.
 
 
 13.
@@ -299,7 +299,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 5 gallons = 20 quarts. At 1 quart per minute: 20 minutes.
 
 
 14.
@@ -322,7 +322,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 3 tanks = 45 gallons. 45 × 30 = 1,350 miles.
 
 
 15.
@@ -345,7 +345,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (1.20 × 10²²)/(6.02 × 10²³) ≈ 0.020 moles.
 
 
 16.
@@ -360,7 +360,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. The timeouts added 72 − 60 = 12 minutes = 720 seconds. 720 ÷ 90 = 8 timeouts.
 
 
 17.
@@ -375,7 +375,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 216. 3 cars per hour × 24 hours × 3 days = 216 cars.
 
 
 18.
@@ -398,7 +398,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 1 g/mm³ = 1,000 g/cm³, so 1 g/cm³ = 1/1,000 g/mm³ = 0.001.
 
 
 19.
@@ -413,7 +413,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.48. 2.01 × 0.239 ≈ 0.480, so 0.48.
 
 
 20.
@@ -436,7 +436,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 800 × 1.34 = 1,072.
 
 
 21.
@@ -459,7 +459,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 1 m³ = 100³ cm³ = 1,000,000 cm³. 16 × 1,000,000 = 16,000,000.
 
 
 22.
@@ -482,7 +482,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 8 × 201 = 1,608 meters.
 
 
 23.
@@ -505,7 +505,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 1 square mile = 1,760² = 3,097,600 square yards. 3 × 3,097,600 = 9,292,800.
 
 
 24.
@@ -538,7 +538,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Malta is 350 km². 350 × 0.39 = 136.5 square miles.
 
 
 25.
@@ -561,7 +561,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 1 cubic yard = 3³ = 27 cubic feet, so 54 cubic feet = 2 cubic yards. 2 × 30 = 60 dollars.
 
 
 26.
@@ -584,7 +584,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 100 × (11/15) ≈ 73.3, about 73 pounds.
 
 
 27.
@@ -599,7 +599,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 160. 34 cups = 34 × 16 = 544 tablespoons. Blue is 5 of 12 + 5 = 17 parts: (5/17) × 544 = 160.
 
 
 28.
@@ -610,9 +610,9 @@ A. d = 2.2p + 40
 
 B. d = 2.2(40p)
 
-C. d = $\frac{22p}{40}$.
+C. d = $\frac{2.2p}{40}$.
 
-D. d = $\frac{40p}{22}$.
+D. d = $\frac{40p}{2.2}$.
 
 Answer: D
 
@@ -622,7 +622,7 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. p pounds = p/2.2 kilograms. At 40 mg per kilogram: d = 40p/2.2.
 
 
 29.
@@ -645,7 +645,7 @@ Skill: Unit Conversion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 3 years = 36 months. 36 × 100 = 3,600 bags now.
 
 
 30.
@@ -668,6 +668,6 @@ Skill: Unit Conversion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 15 feet = 180 inches gives 18 pieces. 5 feet = 60 inches gives 6 pieces. 18 − 6 = 12.
 
 `});
