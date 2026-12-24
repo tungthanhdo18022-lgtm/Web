@@ -199,7 +199,7 @@ SATLibrary.manifest([
   { file: 'bank-rw-vachuyende-form-structure-and-sense.js', v: '3', added: '2026-11-08' },
   { file: 'bank-rw-vachuyende-inferences.js', v: '5', added: '2026-11-08' },
   { file: 'bank-rw-vachuyende-rhetorical-synthesis.js', v: '5', added: '2026-11-08' },
-  { file: 'bank-rw-vachuyende-text-structure-and-purpose.js', v: '1', added: '2026-11-08' },
+  { file: 'bank-rw-vachuyende-text-structure-and-purpose.js', v: '2', added: '2026-11-08' },
   { file: 'bank-rw-vachuyende-transitions.js', v: '2', added: '2026-11-08' },
   { file: 'bank-rw-vachuyende-words-in-context.js', v: '2', added: '2026-11-08' },
   { file: 'premium/verbal-november-2026.js', v: '4', added: '2026-11-09' },
