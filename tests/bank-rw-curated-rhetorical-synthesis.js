@@ -2855,9 +2855,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Choice B is correct. The goal is to stress a concern about false information. This choice states that false content is extremely common and explains why that is worrying: the average person spends four hours a day on social media, so people are heavily exposed to it.
+Explanation: Choice B is correct. The goal has two parts: show that false information is extensive and show why it is a concern. Choice B does both. It says false content is “extremely common” (how extensive it is) and calls it “a serious concern” because people spend four hours a day on social media (why it matters).
 
-Choice A claims false content increased after the election, which the notes do not say. Choice C states as fact that Marcos used false content to win, which the notes do not support. Choice D presents the election effect as more certain than the notes, which say only that it “may have swayed” some votes.
+Choice A says false content “has increased” since 2022, which the notes never say. Choice C states as fact that Marcos used false content to win, but the notes say only that false information “may have swayed some of the votes.” Choice D raises a concern but never says that false content is common, so it does not stress how extensive the problem is.
 
 120.
 
@@ -3019,9 +3019,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Choice A is correct. The goal is the study’s aim. This choice says the study was designed to find which treatment led to the lowest pain rating.
+Explanation: Choice A is correct. The aim of a study is what it is trying to find out. The study gave three groups three different treatments and compared their pain ratings, so its aim was to find which treatment lowered perceived back pain the most. Choice A states that purpose directly: “The study was designed to show which treatment…”
 
-Choices B and D describe the method. Choice C is about what the school published, not the study’s purpose.
+Choices B and D only describe how the study was run (the treatments, the groups, the ratings), not why it was done. Choice C talks about what the school wanted to show, which mixes up the study with the newspaper article that reported it.
 
 127.
 
@@ -3277,9 +3277,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Choice D is correct. The goal is to introduce Zwillich and her prize-winning symphony to new readers. This choice says who she is (an American composer) and describes how she wrote the Pulitzer Prize-winning piece.
+Explanation: Choice D is correct. An audience that does not know Zwillich needs to learn who she is and something about the piece. Choice D gives both: she is “an American composer,” and her “Pulitzer Prize-winning composition” is built from the music at its beginning.
 
-Choice A is about her other symphonies. Choices B and C do not describe the prize-winning work.
+Choice A is about her four other symphonies, not Symphony No. 1. Choice B mentions the prize but says nothing about the piece itself. Choice C lists two of her “firsts” but never mentions the symphony.
 
 138.
 
@@ -3484,13 +3484,13 @@ A. Both da Vinci and Michelangelo were pivotal figures during the Renaissance, w
 B. Leonardo da Vinci combined art and science in his anatomical sketches, while Michelangelo’s main contribution was his work in the Sistine Chapel.
 C. Although da Vinci and Michelangelo were both recognized figures during the Renaissance, da Vinci was known more for his interdisciplinary works while Michelangelo is remembered primarily for his art.
 D. Da Vinci's detailed anatomical sketches highlight his scientific pursuits during the Renaissance, while Michelangelo’s Sistine Chapel showcases his unparalleled artistry.
-Answer: B
+Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Choice B is correct. The goal is to compare their contributions. This choice names a specific contribution for each: da Vinci’s anatomical sketches that combined art and science, and Michelangelo’s Sistine Chapel work.
+Explanation: Choice C is correct. To compare the two men’s contributions, a sentence should describe each one accurately and show how they differ. Choice C does this. The notes say da Vinci worked in “art, science, and anatomy” and “often merged science and art,” so he is known for interdisciplinary work. They say Michelangelo was “primarily recognized for his sculpture and painting,” so he is remembered mainly for art. The words “Although” and “while” make the comparison clear.
 
-Choice A oversimplifies da Vinci as only scientific. Choices C and D are less directly tied to specific contributions in the notes.
+Choice A calls da Vinci known only for “scientific works,” which ignores his art. Choice B calls the Sistine Chapel Michelangelo’s “main contribution,” but the notes say he was known mainly for sculpture and painting in general. Choice D says da Vinci’s sketches show his “scientific pursuits,” leaving out the art, and calls Michelangelo’s artistry “unparalleled,” which the notes do not say.
 
 147.
 
@@ -3575,9 +3575,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Choice D is correct. The goal is the diversity of life. This choice lists the many animals in the park.
+Explanation: Choice D is correct. The goal is to emphasize the diversity of life in the park. Choice D keeps the focus on that by listing the different kinds of animals that live there: elk, moose, bison, and grizzly bears. The detail about Wyoming is only background.
 
-Choices A and B do not mention wildlife. Choice C mixes in hikers and scenery, which distracts from the focus on life.
+Choices A and B describe the park’s size, peaks, and visitors and never mention wildlife. Choice C does name the animals, but its main point is what the park “offers hikers and outdoor enthusiasts,” so the emphasis shifts to visitors and scenery instead of the variety of life.
 
 151.
 
@@ -4336,13 +4336,13 @@ A. Alice Paul and Lucy Burns established the National Women's Party to promote v
 B. Alice Paul and Lucy Burns wanted to form the National Women’s Party to advocate for women’s voting rights and created protest tactics.
 C. Alice Paul and Lucy Burns were united in their goal to organize votes for women in the US, although Paul was focused on the amendment while Burns was on the protests.
 D. Alice Paul and Lucy Burns both worked to promote voting rights for women, with Paul specialized in pushing for an amendment and Burns in protesting the White House.
-Answer: A
+Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Choice A is correct. The goal is to contrast each activist’s main objective. This choice uses “respectively” to show that Paul focused on the amendment and Burns on protests.
+Explanation: Choice C is correct. The goal is to emphasize a contrast between the two activists’ main objectives. Choice C first states what they shared (organizing votes for women) and then uses “although” and “while” to set their different focuses against each other: Paul on the constitutional amendment, Burns on the protests. Those contrast words make the difference stand out.
 
-Choice B does not separate their roles. Choices C and D are similar but begin by stressing their shared goal, so the contrast is less sharp.
+Choice A lists the two focuses with “respectively,” which simply matches each person to a task without stressing a contrast. Choice D also uses “both” and “with,” which presents the roles side by side rather than in contrast. Choice B blends their roles together and does not separate what each one did.
 
 185.
 
@@ -5076,9 +5076,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Choice A is correct. The goal is body language in wolf communication. This choice states that wolves use physical signals, along with vocal ones, when they interact.
+Explanation: Choice A is correct. The goal is to present body language as important in how wolves communicate. Choice A says that wolves use “physical” signals (body language), along with vocal ones, when they interact, which is supported by the notes about tail position and vocalizations.
 
-Choice B mentions ears, which are not in the notes. Choice C is about how observers see wolves. Choice D is about smell.
+Choice B mentions a wolf’s ears, but the notes say nothing about ears, so this goes beyond the notes. Choice C is about how observers misread play, not about how wolves communicate. Choice D is about smell and hunting, which is not body language.
 
 219.
 

@@ -4208,13 +4208,13 @@ A. To suggest that a longstanding hypothesis about dinosaurs may be incorrect.
 B. To introduce a study and raise some questions about the validity of its findings.
 C. It describes a dinosaur species in order to illustrate a puzzling trend.
 D. It presents an emerging mystery and discusses an attempt to solve it.
-Answer: A
+Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Choice A is correct. The skull of Pachycephalosaurus “seems made for butting,” but the text gives reasons this idea may be wrong: it would be useless against T. rex, some skulls were thin, and the spikes were blunt.
+Explanation: Choice C is correct. The text opens with a trend: dinosaurs became bonier and spikier over time, yet the advantage of these features “is hardly self-evident.” It then uses one species, Pachycephalosaurus, as an example. Its domed skull “seems made for butting,” but the text shows why that does not make sense: the skull would be useless against T. rex, some skulls were thin, and the spikes were blunt. So the species is described to illustrate how puzzling the trend is.
 
-Choice B is wrong; no study is introduced. Choice C is close, but the text mainly questions the butting explanation. Choice D is wrong; no attempt to solve the mystery succeeds.
+Choice A is wrong because the text does not present a “longstanding hypothesis”; it only notes what the skull “seems” made for while raising questions. Choice B is wrong because no study is introduced. Choice D is wrong because the text never describes an attempt to solve the puzzle; it only raises questions.
 
 219.
 

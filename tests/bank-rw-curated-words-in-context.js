@@ -2208,13 +2208,13 @@ A. Regard women as human beings
 B. Notice women
 C. Take women seriously
 D. Have women as friends
-Answer: C
+Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Choice C is correct. The men were not misogynists, but they thought of the artistic world as only male. They did not really “take women seriously” as creators.
+Explanation: Choice B is correct. The author says the men “were not misogynists,” so they did not dislike women; they simply “didn’t really see women.” She calls this a “blind spot” and then speaks of “our invisibility.” Both words point to not noticing women at all. So “see women” means notice women, or be aware of them, especially as writers and artists.
 
-Choice A is too extreme, because they were not misogynists. Choice B is too literal. Choice D does not fit.
+Choice A would mean the men did not treat women as people, which is too harsh, since the text says they were not misogynists. Choice C means they noticed women but dismissed them, which does not fit “blind spot” and “invisibility.” Choice D, having women as friends, is not discussed.
 
 123.
 
@@ -2302,9 +2302,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Choice C is correct. Du Bois explains that this “second-sight” only lets him see himself “through the eyes of others.” It is the white world’s view.
+Explanation: Choice C is correct. Du Bois says this “second-sight” gives no true self-consciousness but “only lets him see himself through the revelation of the other world,” and he calls it “looking at one’s self through the eyes of others.” The “other world” is white America. So “second-sight” here is seeing through the white world’s view, which is closest to Choice C.
 
-Choices A and D are literal or mystical meanings. Choice B is not what the text describes.
+Choices A and D use the literal, magical sense of second sight (seeing the future or seeing reality directly). The text says the opposite: it gives no “true” self-consciousness. Choice B is about awareness of injustice; the text does mention contempt and pity, but “second-sight” describes how he sees himself through others’ eyes, not an awareness of unfair treatment.
 
 128.
 
@@ -2446,9 +2446,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice D is correct. These incentives keep leading to bad resource use, such as no property rights. “Perverse” here means persisting in an error.
+Explanation: Choice D is correct. The text says unsustainable resource use comes from “perverse” incentives, such as having no property rights or no other resources to use. These are rules or conditions that keep pushing people toward the wrong result. One meaning of “perverse” is “obstinately persisting in an error,” and that fits: the incentives keep leading to the same bad outcome.
 
-Choices A, B, and C are not supported.
+Choice A, “convoluted,” means complicated, but the text is about incentives leading to bad results, not about complexity. Choice B, “corrupt,” suggests dishonesty, and Choice C suggests selfish motives; the examples given (missing property rights, few alternatives) are about how the system is set up, not about anyone being dishonest or selfish.
 
 136.
 
