@@ -1598,7 +1598,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Theaters avoid risks, so they are reluctant to stage unknown writers. \"Hesitant\" means unwilling to act.
+
+A is close but describes a manner, not reluctance to do something. C and D don't fit.
 
 62.
 
@@ -1622,7 +1624,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Scientists struggle to clearly distinguish and order the stages. \"Discerning\" means making out or recognizing clearly.
+
+A, C, and D don't fit.
 
 63.
 
@@ -1646,7 +1650,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The added data reduced the original weakness. \"Mitigate\" means lessen.
+
+A means worsen. C means confirm. D means hold back.
 
 64.
 
@@ -1670,7 +1676,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. His films often focus on social justice, which shows a natural talent for it. \"Knack for\" fits.
+
+B, C, and D are negative.
 
 65.
 
@@ -1694,7 +1702,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Despite the complexity, every child learns a first language in a few years. \"Successfully\" fits.
+
+A, C, and D don't fit.
 
 66.
 
@@ -1718,7 +1728,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Corals push out the zooxanthellae and turn white. \"Expel\" means drive out.
+
+A, C, and D don't fit.
 
 67.
 
@@ -1742,7 +1754,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The quiet street felt like Sundays and holidays always stayed there. \"Abide\" means remain.
+
+A, B, and D don't fit.
 
 68.
 
@@ -1766,7 +1780,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The study is uncovering how meta-memory works. \"Revealing\" fits.
+
+A, B, and D don't fit.
 
 69.
 
@@ -1790,7 +1806,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Biosensors record body data. \"Monitoring\" means tracking.
+
+A, B, and C suggest pursuit.
 
 70.
 
@@ -1814,7 +1832,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The rations had to be made \"more palatable,\" so their smells were unpleasant. \"Unsavory\" fits.
+
+A doesn't apply to smells. B is the opposite. D is too strong.
 
 71.
 
@@ -1838,7 +1858,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The passage describes a glorious sunset. \"Splendor\" fits.
+
+A, B, and C contradict the beauty.
 
 72.
 
@@ -1862,7 +1884,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. His views were shaped by his background. \"Tempered\" means influenced or moderated.
+
+B, C, and D don't fit.
 
 73.
 
@@ -1886,7 +1910,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. An elitist trend favors a privileged few, which is against democratic ideals.
+
+A is too narrow. B and D don't fit.
 
 74.
 
@@ -1910,7 +1936,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Franklin's personal hard work matches his commercial interests and his rise through effort. \"Diligence\" fits.
+
+A and B aren't Franklin's focus. C is already listed.
 
 75.
 
@@ -1934,7 +1962,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Frothy\" entertainment is light and shallow. \"Superficial\" fits.
+
+B is literal. C and D don't fit.
 
 76.
 
@@ -1958,7 +1988,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Many dialects reflect the variety of speech. \"Heterogeneity\" means diversity.
+
+A, C, and D don't fit.
 
 77.
 
@@ -1982,7 +2014,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Propriety\" means proper behavior, such as marrying suitably.
+
+B, C, and D don't fit.
 
 78.
 
@@ -2006,7 +2040,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The greedy person falls into the swindler's trap, so he is the con man's victim. \"Prey\" fits.
+
+A, B, and D don't fit.
 
 79.
 
@@ -2030,7 +2066,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Promoting Indigenous photographers demonstrates the mission. \"Shows\" fits.
+
+A, B, and D don't fit.
 
 80.
 
@@ -2054,7 +2092,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The paintings move people emotionally. \"Affecting\" fits.
+
+A, B, and C don't relate to emotion.
 
 81.
 
@@ -2078,7 +2118,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Optimism helps short-term gains. \"Beneficial\" fits.
+
+B, C, and D contradict \"exuberant.\"
 
 82.
 
@@ -2102,7 +2144,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Less developed economies lack this infrastructure. \"Absent\" fits.
+
+B, C, and D don't fit.
 
 83.
 
@@ -2126,7 +2170,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The oscillations seem small and unimportant. \"Trivial\" fits.
+
+B and D are opposites. C means having no effect at all, which goes further than \"seem small.\"
 
 84.
 
@@ -2150,7 +2196,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Rising prices fueled demand. \"Surged\" means rose sharply.
+
+B is the opposite. C and D don't fit.
 
 85.
 
@@ -2174,7 +2222,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"But\" contrasts seeming unimportant with being valuable. \"Trivial\" fits.
+
+A and C are positive. D means powerless.
 
 86.
 
@@ -2198,7 +2248,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A helpful person should be helpful often, not only occasionally. \"Sporadically\" fits.
+
+A is what we expect. B and C don't contrast with \"frequently.\"
 
 87.
 
@@ -2222,7 +2274,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The research added to our understanding. \"Augment\" means increase.
+
+B, C, and D don't fit.
 
 88.
 
@@ -2246,7 +2300,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Spotting patterns in a confused mass of data. \"Welter\" means a jumble.
+
+A and C suggest order. D is neutral.
 
 89.
 
@@ -2270,7 +2326,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Planned obsolescence contrasts with goods made to last. \"Durable\" fits.
+
+A, C, and D don't fit.
 
 90.
 
@@ -2294,7 +2352,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Ominous\" signals bleak prospects. \"Dismal\" fits.
+
+A is too extreme. B and C don't fit.
 
 91.
 
@@ -2318,7 +2378,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A poor economy means few families can afford vacations. \"Dearth\" means lack.
+
+B is the opposite. C refers to hardship. D means merging.
 
 92.
 
@@ -2342,7 +2404,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Monk explores complex motivations, unlike simplistic portrayals. \"Nuanced\" fits.
+
+A, B, and C don't fit.
 
 93.
 
@@ -2366,7 +2430,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. People anticipate other views and work harder, so they prepare more carefully. \"Thoroughly\" fits.
+
+B, C, and D don't fit.
 
 94.
 
@@ -2390,7 +2456,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Rising to the highest \"round\" of success means a ladder step. \"Rung\" fits.
+
+A, B, and D don't fit.
 
 95.
 
@@ -2414,7 +2482,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Many cultures have this dream. \"Shared by\" fits.
+
+A, B, and C don't fit.
 
 96.
 
@@ -2438,7 +2508,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. She is in tears and sad. \"Low in spirits\" means gloomy.
+
+A, C, and D don't fit.
 
 97.
 
@@ -2462,7 +2534,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The evidence indicated a collision. \"Suggested\" fits.
+
+B, C, and D don't fit.
 
 98.
 
@@ -2486,7 +2560,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. With 500,000 bodies, naming each is nearly impossible. \"Insurmountable\" fits.
+
+A is the opposite. C and D don't fit.
 
 99.
 
@@ -2510,7 +2586,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Although... heterogeneous\" contrasts with connections across works. \"Continuity\" fits.
+
+A, B, and C don't contrast.
 
 100.
 
@@ -2534,7 +2612,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"No mere ___ but a curated effort\" means it wasn't chance. \"Coincidence\" fits.
+
+B, C, and D don't fit.
 
 101.
 
@@ -2560,7 +2640,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tom looks over the fence and feels gloomy. \"Surveyed\" means looked at.
+
+A, B, and C don't fit.
 
 102.
 
@@ -2584,7 +2666,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text points out a difference between a public square and the internet. \"Imperfect\" fits.
+
+B and D are positive. C means overused.
 
 103.
 
@@ -2608,7 +2692,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The book won an honor, so readers liked and praised it.
+
+A, B, and D don't fit.
 
 104.
 
@@ -2632,7 +2718,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Houses placed \"haphazard,\" some straying off, are spread out. \"Scattered\" fits.
+
+A, B, and D don't fit.
 
 105.
 
@@ -2656,7 +2744,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. All life gets its energy from the sun. \"Obtains\" fits.
+
+B, C, and D don't fit.
 
 106.
 
@@ -2680,7 +2770,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. She felt blessed with a home that was missing nothing. \"Lacked\" fits.
+
+A, C, and D don't fit.
 
 107.
 
@@ -2704,7 +2796,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The flowers are contaminated by pesticides. \"Affected\" fits.
+
+A, C, and D don't fit.
 
 108.
 
@@ -2728,7 +2822,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker wants women on an equal level with men.
+
+A, C, and D don't fit.
 
 109.
 
@@ -2752,7 +2848,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Our reaction depends on the heartbeat. \"Hang on\" means depend on.
+
+A, B, and D don't fit.
 
 110.
 
@@ -2776,7 +2874,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The architect examines the site. \"Probes\" means investigates.
+
+A, B, and D don't fit.
 
 111.
 
@@ -2800,7 +2900,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Seeing media as a mouthpiece for owners shows distrust of corporations. \"Mistrust of\" fits.
+
+B is close but weaker than active distrust. C and D don't fit.
 
 112.
 
@@ -2824,7 +2926,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A vocal liberal was targeted in a time dominated by conservatives.
+
+A and B don't fit. D contradicts.
 
 113.
 
@@ -2848,7 +2952,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Genetic research uncovered the ancestor. \"Revealed\" fits.
+
+A, B, and D don't fit.
 
 114.
 
@@ -2872,7 +2978,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. When work belongs to several people, the prize is shared. \"Jointly\" fits.
+
+A, C, and D don't fit.
 
 115.
 
