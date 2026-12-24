@@ -648,7 +648,7 @@ Explanation: Choice B is correct. The underlined portion says that conserving gl
 
 Examples of Hoards Found in Ireland and Northern Ireland
 | Hoard name | Date of contents | Year of discovery | Description |
-|—|—|—|—|
+| --- | --- | --- | --- |
 | Derrinboy Hoard | 14th–13th century BCE | 1957–1958 | gold jewelry |
 | Armagh City Hoard | 14th century CE | 1998 | silver coins |
 | Ardagh Hoard | 10th century CE | 1868 | silver and bronze pieces |

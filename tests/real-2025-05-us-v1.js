@@ -210,7 +210,7 @@ Choice A is wrong because the text says nothing about audiences failing to enjoy
 
 Total Areas of Five Pueblo Nations in New Mexico
 | Tribal nation | Area (square miles) |
-|—|—|
+| --- | --- |
 | Pueblo of Acoma | 595.7 |
 | Taos Pueblo | 156.2 |
 | Pueblo of Sandia | 38.9 |
@@ -235,7 +235,7 @@ Explanation: Choice C is correct. Find the row for Pueblo de Cochiti and read ac
 
 Volcanoes in Ecuador
 | Name of volcano | Year of last eruption | Volcano type |
-|—|—|—|
+| --- | --- | --- |
 | Chacana | 1773 CE | caldera |
 | Imbabura | 5550 BCE | compound |
 | Chimborazo | 550 BCE | stratovolcano |

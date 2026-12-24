@@ -236,7 +236,7 @@ Explanation: Choice D is correct. Winnemucca says she will “stop writing about
 
 Average Ratings of Perceived Personality Traits of Dogs and Human Willingness to Keep or Interact with Them
 | Image ID number | Irises | Not friendly (0)–Friendly (5) | Immature (0)–Mature (5) | Would not keep (0)–Would keep (3) | Would not interact with (0)–Would interact with (3) |
-|—|—|—|—|—|—|
+| --- | --- | --- | --- | --- | --- |
 | 20 | light | 2.08 | 4.06 | 1.5 | 1.75 |
 | 14 | light | 2.11 | 3.27 | 1.55 | 1.85 |
 | 11 | dark | 3.18 | 2.94 | 1.85 | 2.05 |
@@ -683,7 +683,7 @@ Explanation: Choice D is correct. The highest 1986 value in the graph is 166 for
 
 Studies of Cougar Population Density
 | Study authors | Location | Methods | Study area (square kilometers) | Maximum density (cougars per 100 square kilometers) |
-|—|—|—|—|—|
+| --- | --- | --- | --- | --- |
 | Linda L. Sweanor et al. | New Mexico (United States) | radio-collar tracking | 2,059 | 2.00 |
 | Juan I. Zanón-Martínez et al. | Argentina | regular camera trapping | 1,179 | 4.90 |
 | Gregory A. Davidson et al. | Oregon (United States) | scat-detecting dogs | 1,225 | 5.50 |

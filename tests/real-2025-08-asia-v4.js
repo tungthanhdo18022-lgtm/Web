@@ -633,7 +633,7 @@ Explanation: Choice A is correct. Vanya tells the professor that after twenty-fi
 
 Highest-Grossing Films in a Language Other than English at US Box Office
 | Title | Lifetime gross earnings | Opening weekend box office gross earnings | US release date | Director | Oscar nominated? |
-|—|—|—|—|—|—|
+| --- | --- | --- | --- | --- | --- |
 | *Eat Drink Man Woman* | \$7,294,403 | \$155,512 | August 3, 1994 | Ang Lee | Yes |
 | *Huevos: Little Rooster’s Egg-cellent Adventure* | \$9,080,818 | \$3,424,702 | September 4, 2015 | Gabriel Riva Palacio Alatriste and Rodolfo Riva Palacio Alatriste | No |
 | *Instructions Not Included* | \$44,467,206 | \$7,846,426 | August 30, 2013 | Eugenio Derbez | No |

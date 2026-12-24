@@ -640,7 +640,7 @@ Explanation: Choice D is correct. The whole text is about how Crowley’s work h
 
 Minimum and Maximum Depths of Stony Coral Species in Caribbean and Indo-Pacific Waters
 | Species | Minimum depth (meters) | Maximum depth (meters) |
-|—|—|—|
+| --- | --- | --- |
 | *Agaricia grahamae* | 20 | 115 |
 | *Acropora striata* | 10 | 25 |
 | *Danafungia scruposa* | 1 | 27 |

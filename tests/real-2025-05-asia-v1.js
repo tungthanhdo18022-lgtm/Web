@@ -184,7 +184,7 @@ Explanation: Towers “think[s] how they all were in his power,—how he could s
 
 Effect of Neighboring Species on Pollinator Visits to Target Species
 | Neighboring species | Target species | Effect value |
-|—|—|—|
+| --- | --- | --- |
 | sticky catchfly | common cow-wheat | 0.2379 |
 | prickly pear | jagged lavender | 0.1292 |
 | viper’s-bugloss | butterfly flower | −0.3312 |
@@ -207,7 +207,7 @@ Explanation: Choice C is correct. In the table, prickly pear (the neighbor of ja
 
 Impact of Four Key Industries on Oklahoma Economy in 2017
 | Industry | Approximate total contribution by industry | Number of people employed by industry | Average contribution per employee by industry |
-|—|—|—|—|
+| --- | --- | --- | --- |
 | Accommodation/food services | \$5,242,100,000 | 150,373 | \$34,861 |
 | Tribal economic activity | \$7,312,400,000 | 51,674 | \$141,510 |
 | Health care | \$13,727,300,000 | 193,514 | \$70,937 |
@@ -633,7 +633,7 @@ Explanation: Choice B is correct. The whole text is about what happens when an a
 
 Copper Mining Production (1995 vs. 2020)
 | Country | 1995 | 2020 |
-|—|—|—|
+| --- | --- | --- |
 | United States | 1.85 | 1.20 |
 | Chile | 2.49 | 5.73 |
 | Zambia | 0.33 | 0.85 |
@@ -657,7 +657,7 @@ Explanation: Choice A is correct. The United States mined 1.85 million metric to
 
 Examples of Hoards Found in Ireland and Northern Ireland
 | Hoard name | Date of contents | Year of discovery | Description |
-|—|—|—|—|
+| --- | --- | --- | --- |
 | Coleraine Hoard | 5th century CE | 1854 | silver pieces |
 | Derrynaflan Hoard | 10th century CE | 1980 | silver and bronze pieces |
 | Dooyork Hoard | 3rd century BCE–2nd century CE | 2001 | gold, bronze, and beads |

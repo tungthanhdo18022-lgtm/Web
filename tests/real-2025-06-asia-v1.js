@@ -172,7 +172,7 @@ Choice B is wrong because Bakhtin says meaning comes partly from interaction, no
 
 Partial List of Candidate Species for De-extinction
 | Common name | Scientific name | Became extinct |
-|—|—|—|
+| --- | --- | --- |
 | Huia | *Heteralocha acutirostris* | 1907 |
 | Caribbean monk seal | *Monachus tropicalis* | 1952 |
 | Passenger pigeon | *Ectopistes migratorius* | 1914 |
@@ -213,7 +213,7 @@ Explanation: Choice C is correct. The narrator says she is “quite fond of the 
 
 Land Area Covered by Native Flowering Plants at a Site in Antarctica
 | Species | Area covered in 2009 (in square meters) | Area covered in 2018 (in square meters) | Percent increase in area covered from 2009 to 2018 |
-|—|—|—|—|
+| --- | --- | --- | --- |
 | *Deschampsia antarctica* | 1,230 | 1,576 | 28% |
 | *Colobanthus quitensis* | 6.9 | 10.7 | 55% |
 
@@ -637,7 +637,7 @@ Explanation: Choice D is correct. The text says that the marsquakes “all start
 
 Annual Car Production in the United States, 1910–1925
 | Year | Number of cars produced | Number of companies producing cars |
-|—|—|—|
+| --- | --- | --- |
 | 1910 | 123,990 | 320 |
 | 1915 | 548,139 | 224 |
 | 1920 | 1,651,625 | 197 |
@@ -677,7 +677,7 @@ Explanation: Choice D is correct. The banker’s “tears and emotion” keep hi
 
 Dated Ages of Lunar Samples from Select Missions
 | Mission name | Year | Landing site | Approximate age of lunar samples (billions of years) |
-|—|—|—|—|
+| --- | --- | --- | --- |
 | Apollo 11 | 1969 | Mare Tranquillitatis | 3.6 |
 | Apollo 15 | 1971 | Mare Imbrium | 3.3 |
 | Apollo 17 | 1972 | Mare Serenitatis | 3.8 |

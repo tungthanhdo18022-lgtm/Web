@@ -199,7 +199,7 @@ Explanation: Choice C is correct. The student’s point has two parts: a country
 
 Percent Change in Average Global Market Prices by Commodity in Two Agricultural Trade-Reform Scenarios
 | Commodity | Percent change in TFA scenario | Percent change in tariff-removal scenario |
-|—|—|—|
+| --- | --- | --- |
 | Maize | −1.38 | +1.39 |
 | Oilseeds | −1.67 | +1.26 |
 | Processed foods | −1.76 | −1.00 |
@@ -223,7 +223,7 @@ Explanation: Choice A is correct. Consumers benefit from lower prices. Under the
 
 Monthly Temperatures and Wing Centroid Sizes of Fruit Fly Specimens
 | Month | Average high (°F) | Average low (°F) | Average male wing centroid size (mm) | Average female wing centroid size (mm) |
-|—|—|—|—|—|
+| --- | --- | --- | --- | --- |
 | September | 80 | 54 | 1.98 | 2.27 |
 | May | 73 | 50 | 1.98 | 2.27 |
 | October | 67 | 44 | 1.98 | 2.29 |
@@ -730,7 +730,7 @@ Explanation: Choice D is correct. The conclusion is that some fish can store and
 
 Persistence of Settlements and Compound Average Annual Population Growth Rate in the Yautepec Valley
 | Period | Total number of preexisting and newly established settlements | Backward continuity | Forward continuity | Compound average annual population growth rate |
-|—|—|—|—|—|
+| --- | --- | --- | --- | --- |
 | Terminal Formative (100 BCE–200 CE) | 145 | 37.9% | 94.5% | 0.32% |
 | Early Classic (200 CE–300 CE) | 222 | 61.7% | 91.0% | −0.07% |
 | Middle Classic (300 CE–450 CE) | 210 | 96.2% | 55.7% | −0.94% |

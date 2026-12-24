@@ -626,7 +626,7 @@ Explanation: Choice D is correct. The theory says that foraging reflects trade-o
 
 Ranking of Environmental and Sociocultural Benefits of Urban Agriculture (scale of 1 to 25; 1 = highest)
 | Social or ecological service | Project leaders | Stakeholders | General public |
-|—|—|—|—|
+| --- | --- | --- | --- |
 | improvement of social cohesion | 10 | 10 | 9 |
 | prevention of soil erosion | 13 | 11 | 23 |
 | conservation of genetic variability | 5 | 18 | 16 |
@@ -653,7 +653,7 @@ Choice A is false: project leaders ranked genetic variability 5, which is higher
 
 Percentages of New Year’s Resolution Makers Who Make Certain Kinds of Resolutions
 | Type of resolution | Age 18–29 | Age 30–49 | Age 50–64 | Age 65+ |
-|—|—|—|—|—|
+| --- | --- | --- | --- | --- |
 | Health and exercise | 79 | 80 | 79 | 76 |
 | Finances | 68 | 63 | 56 | 47 |
 | Personal relationships | 63 | 53 | 58 | 52 |
