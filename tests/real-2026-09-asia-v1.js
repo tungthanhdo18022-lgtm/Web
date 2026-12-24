@@ -180,10 +180,10 @@ Explanation: Choice B is correct. The claim is that the speaker wants to create 
 11.
 
 Average Total Agricultural Export Growth Rate, Five Years Pre- and Post-FTA with the United States
-| Export growth | Canada (NAFTA) | Costa Rica (CAFTA-DR) | Mexico (NAFTA) |
+| Export growth (%) | Costa Rica (CAFTA-DR) | Mexico (NAFTA) | Morocco (MAFTA) |
 | --- | --- | --- | --- |
-| Pre-FTA | 4.7 | 10 | −1.7 |
-| Post-FTA | 3.1 | 13.4 | 13.5 |
+| Pre-FTA | 9.9 | −1.5 | 19.6 |
+| Post-FTA | 13.5 | 13.6 | 4.9 |
 
 To measure whether countries in free trade agreements (FTAs)—agreements among nations to reduce tariffs, duties, and other trade barriers—experience changes in total agricultural exports, economist Kayode Ajewole and colleagues calculated average export growth rates for several countries over the five years before and the five years after entering an FTA with the United States. The table shows the results for three countries in the study. Consulting the table, a student claims that joining an FTA increases the rate of growth of a country’s total agricultural exports.
 
@@ -191,13 +191,13 @@ Which choice best describes data from the table that weaken the student’s clai
 
 A. Although agricultural exports from Mexico decreased over the five years before NAFTA, a reversal in this trend was observed over the five years after Mexico joined NAFTA.
 B. All the countries shown had positive growth in agricultural exports over the five years after joining their respective FTAs, but their rates of export growth varied.
-C. Although agricultural exports from Morocco grew over the five years after Morocco joined NAFTA, their growth rate was even higher in the five years before NAFTA.
+C. Although agricultural exports from Morocco grew over the five years after Morocco joined MAFTA, their growth rate was even higher in the five years before MAFTA.
 D. Over the five years after Costa Rica joined CAFTA-DR, agricultural exports from Costa Rica grew at a rate of about 13.5 percent, which is higher than the rate over the five years before Costa Rica joined the agreement.
 Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice C is correct. The student claims joining an FTA increases the growth rate of agricultural exports. Morocco’s growth rate fell from 4.7 before NAFTA to 3.1 after, the opposite of the claim. Choices A and D describe Mexico and Costa Rica, whose growth rates rose, which supports the claim, and Choice B does not compare rates before and after joining.
+Explanation: Choice C is correct. The student claims joining an FTA increases the growth rate of agricultural exports. Morocco’s growth rate fell from 19.6 percent before MAFTA to 4.9 percent after it, which is the opposite of the claim. Choices A and D describe Mexico and Costa Rica, whose growth rates rose, which supports the claim, and Choice B does not compare rates before and after joining.
 
 12.
 

@@ -728,7 +728,7 @@ Certain species, such as Hay’s Spring amphipods (*Stygobromus hayi*), lack fun
 
 Which additional finding from Yuan and colleagues’ study, if true, would best support the researchers’ conclusion?
 
-A. When body segments other than the centipedes’ antennae were monitored, the temperature of these body segments were found to increase in the presence of sunlight.
+A. When body segments other than the centipedes’ antennae were monitored, the temperature of these body segments was found to increase in the presence of sunlight.
 B. The centipedes showed the same tendency to move to container 2 when simulated sunlight was accompanied by artificially reduced temperatures.
 C. Chinese red-headed centipedes are more proficient at detecting light than other centipede species are.
 D. When their antennae were covered with a reflective material, the centipedes remained exposed in container 1 for longer durations.

@@ -1089,9 +1089,7 @@ For example, $1:9$ becomes $30:270$, and $270 = 9(30)$. Choices B and D subtract
 
 5.
 
-![Triangle|360](tests/images/bank-math-trigonometry/fig-3261.svg)
-
-Note: Figure not drawn to scale.
+![Right triangle XYZ with the right angle at Z, YZ = 168, XZ = 224, and XY = 280|260](tests/images/real-2025-10-asia-v6/w13xyz.svg)
 
 What is the value of $\tan X$ in the triangle shown?
 
@@ -1103,7 +1101,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Choice C is correct. The right angle is at $Z$. The side opposite $X$ is $YZ = 204$ and the adjacent leg is $XZ = 272$, so $\tan X = \frac{204}{272} = \frac{3}{4}$. Choice A is $\tan Y$.
+Explanation: Choice C is correct. The right angle is at $Z$. The side opposite $X$ is $YZ = 168$ and the leg next to $X$ is $XZ = 224$. Tangent is opposite over adjacent, so $\tan X = \frac{168}{224} = \frac{3}{4}$.⏎⏎Choice A is $\tan Y$. Choice B is $\cos X$ and Choice D is $\sin X$, because both of them use the hypotenuse, $280$.
 
 6.
 

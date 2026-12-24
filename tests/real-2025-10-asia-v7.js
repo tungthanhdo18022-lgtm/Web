@@ -683,10 +683,10 @@ Choice A is about prices only and says “most locations,” but the table shows
 Fracture Toughness Values for CrMnFeCoNi and CrCoNi at Various Temperatures
 | Temperature (kelvins) | CrCoNi initiation toughness | CrCoNi propagation toughness | CrMnFeCoNi initiation toughness | CrMnFeCoNi propagation toughness |
 | --- | --- | --- | --- | --- |
-| 20 | 545 | 383 | 263 | 460 |
-| 77 | 458 | 310 | 222 | 280 |
-| 198 | 455 | 322 | 220 | 278 |
-| 293 | 400 | 303 | 218 | 215 |
+| 20 | 460 | 545 | 263 | 383 |
+| 77 | 280 | 458 | 222 | 310 |
+| 198 | 278 | 455 | 220 | 322 |
+| 293 | 215 | 400 | 218 | 303 |
 
 High entropy alloys (HEAs) typically combine five or more elements in roughly equal proportions, and medium entropy alloys (MEAs) typically combine three or four elements in similar proportions. HEAs and MEAs are known for withstanding cracking at extremely low (cryogenic) temperatures relatively well, though their fracture toughness generally falls as temperature does. Dong Liu et al. investigated the fracture toughness (both the initiation and propagation toughness) of the HEA CrMnFeCoNi and its MEA derivative CrCoNi and concluded that the alloys’ toughness performance differs from that of most HEAs and MEAs.
 
@@ -700,7 +700,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice D is correct. Most HEAs and MEAs lose toughness as temperature falls, so Liu et al.’s alloys differ if they are tougher at colder temperatures. Both alloys’ initiation and propagation toughness are lower at 293 kelvins than at 20 kelvins (CrCoNi 400 vs. 545 and 303 vs. 383; CrMnFeCoNi 218 vs. 263 and 215 vs. 460). Choice C compares the two alloys rather than showing how temperature affects them, Choice B is false (CrCoNi’s propagation toughness is always lower than its initiation toughness), and Choice A describes the size of the changes, not whether toughness rises as temperature falls.
+Explanation: Choice D is correct. Most HEAs and MEAs lose toughness as temperature falls, so Liu et al.’s alloys differ if they are tougher at colder temperatures. Both alloys’ initiation and propagation toughness are lower at 293 kelvins than at 20 kelvins (CrCoNi 215 vs. 460 and 400 vs. 545; CrMnFeCoNi 218 vs. 263 and 303 vs. 383). So the colder alloys are tougher.⏎⏎Choice C compares the two alloys with each other and does not show how temperature affects them. Choice B is true, but it compares two kinds of toughness, not two temperatures. Choice A describes the size of the changes, not whether toughness rises as temperature falls.
 
 12.
 

@@ -1419,7 +1419,7 @@ We know that $f(4) = 1$, so $8 + b = 1$ and $b = -7$.
 
 3.
 
-![Graph in the xy-plane|420](tests/images/bank-math-polynomials/fig-964.svg)
+![Curve that falls from the upper left, crosses the x-axis at about −2, 1.4, and 2.5, and falls to the lower right|330](tests/images/real-2025-12-asia-v3/w14cub.svg)
 
 The graph of $y = f(x)$ is shown, where the function $f$ is defined by $f(x) = ax^3 + bx^2 + cx + d$ and $a$, $b$, $c$, and $d$ are constants. For how many values of $x$ does $f(x) = 0$?
 
@@ -1431,7 +1431,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Choice C is correct. $f(x) = 0$ where the graph meets the $x$-axis. In the figure, the graph crosses the $x$-axis three times: once between $-1$ and 0, once between 1 and 2, and once between 2 and 3.
+Explanation: Choice C is correct. $f(x) = 0$ where the graph meets the $x$-axis. In the figure, the graph crosses the $x$-axis three times: once near $x = -2$, once between 1 and 2, and once between 2 and 3. So there are three values of $x$ for which $f(x) = 0$.
 
 4.
 

@@ -167,9 +167,9 @@ Explanation: Choice A is correct. The musical presents Hamilton simply as a self
 
 10.
 
-The US Department of Agriculture’s *Fruit and Tree Nuts Outlook* is a document that covers a variety of subjects, from the influence of changing retail prices for strawberries and grapes to the forecast for yields of apple crops. A student studying agricultural economics is consulting a graph in the document that shows the prices for which several types of nuts have been sold by growers in the United States over four growing seasons from 2016 to 2020. The student wishes to determine in which season walnuts reached their lowest price. Consulting the graph, the student finds that this season was the ______
+![Bar graph of the prices per pound of pecans, almonds, and walnuts in four seasons from 2016/17 to 2019/20|440](tests/images/real-2025-09-asia-v1/w14nut.svg)
 
-![Prices of Nuts Sold by Growers in the United States, 2016/17 to 2019/20 Seasons|360](tests/images/real-2026-09-us-v1/rw1-q10.svg)
+The US Department of Agriculture’s *Fruit and Tree Nuts Outlook* is a document that covers a variety of subjects, from the influence of changing retail prices for strawberries and grapes to the forecast for yields of apple crops. A student studying agricultural economics is consulting a graph in the document that shows the prices for which several types of nuts have been sold by growers in the United States over four growing seasons from 2016 to 2020. The student wishes to determine in which season walnuts reached their lowest price. Consulting the graph, the student finds that this season was the ______
 
 Which choice most effectively uses data from the graph to complete the statement?
 

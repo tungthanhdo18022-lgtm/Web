@@ -1038,7 +1038,7 @@ The school cannot buy part of a tablet, so round down to $257$. (If you round up
 
 5.
 
-![Diagram|360](tests/images/bank-math-exponential-functions/fig-757.svg)
+![Curve that stays just below y = −5 on the left, passes through (0, −6), and falls quickly on the right|330](tests/images/real-2025-03-asia-v6/w14exp.svg)
 
 The graph of $y = f(x)$ is shown, where $f(x) = ab^x + c$, and $a$, $b$, and $c$ are constants. For how many values of $x$ does $f(x) = 0$?
 
@@ -1050,7 +1050,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Choice D is correct. In the graph, the curve levels off near $y = -7$ on the left and decreases as $x$ increases, so it stays below the $x$-axis everywhere. It never crosses $y = 0$, so $f(x) = 0$ has zero solutions.
+Explanation: Choice D is correct. In the graph, the curve levels off near $y = -5$ on the left and decreases as $x$ increases, so it stays below the $x$-axis everywhere. It never crosses $y = 0$, so $f(x) = 0$ has zero solutions.
 
 6.
 
@@ -1578,7 +1578,7 @@ The probability is $\frac{78}{130} = 0.6$ (or $\frac{3}{5}$).
 
 14.
 
-![Two dot plots on number lines from 10 to 16, each labeled Value. Data set A has 1, 4, 2, 3, 2, 4, and 1 dots at the values 10 through 16, respectively; data set B has 2, 4, 2, 1, 2, 4, and 2 dots at those values.](tests/images/august-2025/q12.svg)
+![Two dot plots with values from 8 to 14. Data set A has 1, 3, 4, 5, 4, 3, and 1 dots; data set B has 2, 3, 4, 3, 4, 3, and 2 dots|500](tests/images/real-2025-03-asia-v6/w14dot.svg)
 
 The dot plots represent the distributions of values in data sets A and B. Which of the following statements must be true?
 
@@ -1596,9 +1596,9 @@ Skill: Mean/Median/Mode & Range
 Difficulty: Medium
 Explanation: Choice B is correct.
 
-Statement I: each data set has $17$ values, so the median is the 9th value in order. In both data sets, the 9th value is $13$. So the medians are equal, and statement I is true.
+Statement I: each data set has $21$ values, so the median is the 11th value in order. In both data sets, the 11th value is $11$. So the medians are equal, and statement I is true.
 
-Statement II: the standard deviation tells how far the values are spread out from the mean. Both data sets have their center at $13$. But data set B has more dots at the ends ($10$ and $16$) and fewer dots in the middle. So data set B has a greater standard deviation, and statement II is false.
+Statement II: the standard deviation tells how far the values are spread out from the mean. Both data sets have their center at $11$. But data set B has more dots at the ends ($8$ and $14$) and fewer dots in the middle. So data set B has a greater standard deviation, and statement II is false.
 
 15.
 

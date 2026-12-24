@@ -1377,7 +1377,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The volume is $\frac{1}{2}\cdot\frac{4}{3}\pi(83)^3=\frac{2}{3}\pi(83)^3\approx1,197,500$.
+Explanation: The volume is $\frac{1}{2}\cdot\frac{4}{3}\pi(83)^3=\frac{2}{3}\pi(83)^3\approx1{,}197{,}500$.
 
 9.
 

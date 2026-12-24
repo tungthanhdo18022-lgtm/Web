@@ -1501,7 +1501,7 @@ Explanation: Multiplying the first equation by 7 gives $42x + 7y = 133$, exactly
 
 6.
 
-![Graph in the xy-plane|420](tests/images/bank-math-linear-functions/fig-1888.svg)
+![Graph of distance against time: rises from (0, 0) to (1, 20), stays at 20 until 5 hours, and falls to (6, 0)|320](tests/images/real-2026-11-asia-v4/w14dis.svg)
 
 Mohammed drove his car on a straight road to a certain location. The graph models Mohammed’s distance, in miles, from his home as a function of time, in hours. Which of the following could the model describe?
 
@@ -1513,7 +1513,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Choice B is correct. In the graph, the distance rises in a straight line from 0 to 50 miles during the first hour (constant speed away from home), stays at 50 miles from hour 1 to hour 5 (4 hours at the location), and then falls in a straight line back to 0 from hour 5 to hour 6 (constant speed back home).
+Explanation: Choice B is correct. In the graph, the distance rises in a straight line from 0 to 20 miles during the first hour (constant speed away from home), stays at 20 miles from hour 1 to hour 5 (4 hours at the location), and then falls in a straight line back to 0 from hour 5 to hour 6 (constant speed back home).
 
 Choice A is wrong because the distance decreases at the end; choices C and D are wrong because straight segments mean constant, not changing, speed.
 
@@ -1655,7 +1655,7 @@ Choice A subtracts $24$ instead of adding it. Choice C has the wrong sign for $3
 
 15.
 
-![Graph for this question|260](tests/images/real-2026-11-asia-v1/math-m2-hard-q10.svg)
+![Line that falls from about (0, 116) to about (138, 0)|320](tests/images/real-2026-11-asia-v4/w14sta.svg)
 
 A certain open star cluster contains M-type stars and K-type stars. The estimated total mass of M-type and K-type stars in this open star cluster is 111,143 quettagrams. The graph shown models the possible combinations of the number of M-type stars, $x$, and K-type stars, $y$, that could be in this open star cluster if all the M-type stars have the same estimated mass and all the K-type stars have the same estimated mass. Based on the graph, which of the following is closest to the estimated mass, in quettagrams, of each M-type star in this cluster?
 
@@ -1667,9 +1667,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Choice D is correct. If there are no K-type stars, then $y = 0$, and all of the mass comes from M-type stars. This is the $x$-intercept of the line. In the graph, the line meets the $x$-axis at about $140$. So about $140$ M-type stars have a mass of $111{,}143$ quettagrams:
+Explanation: Choice D is correct. If there are no K-type stars, then $y = 0$, and all of the mass comes from M-type stars. This is the $x$-intercept of the line. In the graph, the line meets the $x$-axis a little before $140$, at about $138$. So about $138$ M-type stars have a mass of $111{,}143$ quettagrams:
 
-$\frac{111{,}143}{140} \approx 794$, which is closest to $807$
+$\frac{111{,}143}{138} \approx 805$, which is closest to $807$.
 
 Choice C uses the $y$-intercept, so it is the mass of each K-type star. Choices A and B are far too large: only two or three such stars would be more than the total mass.
 
