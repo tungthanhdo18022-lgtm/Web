@@ -495,7 +495,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tribal activity contributed \$141,510 per employee: less than transportation/warehousing (\$234,720) but more than manufacturing (\$130,403) and retail (\$59,924).
+
+A, B, and C misread the table.
 
 27.
 
@@ -510,7 +512,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Vanya says he was once proud of the professor, but now sees he was \"basely deceived.\" This shows his opinion changed.
+
+B is the professor speaking. C and D are complaints with no sign of a change in opinion.
 
 28.
 
@@ -525,7 +529,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The conclusion compares a female and a male sample by oxygen-18. That only works if sex doesn't affect oxygen-18 uptake.
+
+A and B suggest sex affects the results, which weakens the conclusion. C is general and doesn't compare the samples.
 
 29.
 
@@ -542,7 +548,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Within one species, the Indo-Pacific sergeant ranged from 2 to 28 individuals.
+
+A compares two species. C names a species not in the graph. D gives no numbers.
 
 30.
 
@@ -557,7 +565,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If sea stars stop climbing right below the fresh water but climb freely in seawater only, the fresh-water layer acts as a barrier.
+
+A shows the opposite. B and D don't show a barrier.
 
 31.
 
@@ -572,7 +582,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If the mutation exists in a 53,000-year-old ancestor, it predates human breeding (12,000 years ago).
+
+A, B, and D don't address timing.
 
 32.
 
@@ -587,7 +599,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If the finer grid gives different results from the coarser grid, coarse models miss landscape effects.
+
+A and B show the same results at both resolutions. D says net CO2 was identical.
 
 33.
 
@@ -604,7 +618,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lake Kallavesi went from about 175 to about 137 days of ice, a decline.
+
+A shows an increase. C gives one year only. D contradicts the claim.
 
 34.
 
@@ -627,7 +643,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. La Cage aux Folles, an Oscar nominee, had a much smaller opening weekend than Padmaavat but higher lifetime earnings.
+
+A, C, and D don't show the effect of an Oscar nomination despite a modest opening.
 
 35.
 
@@ -642,7 +660,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The quote fears Cuba Street would lose its unusual character.
+
+A is about consultation. B is about business. D is about noise and pollution.
 
 36.
 
@@ -665,7 +685,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Italy's decrease (18%) was smaller than Norway's (33%) and the UK's (24%) but larger than Mexico's (7%).
+
+A and C misread the table. B gets the comparison wrong.
 
 37.
 
@@ -680,7 +702,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Helena urges Vanya to make peace with the professor, which shows her easing tensions.
+
+A, C, and D don't show her calming the conflict.
 
 38.
 
@@ -695,7 +719,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Net CO2 rises if plants absorb less and soil microbes release more. A describes both.
+
+B lowers net CO2. C lowers both. D gives no direction.
 
 39.
 
@@ -710,7 +736,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. She addresses the reader and says she knows what she's talking about, which establishes her authority.
+
+A, B, and C address the reader but don't establish credibility.
 
 40.
 
@@ -725,7 +753,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If neither bacterium triggers colony formation, neither likely played a role in the development of multicellularity.
+
+B, C, and D show at least one causing colonies.
 
 41.
 
@@ -740,7 +770,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If more midges went to the calls-only trap, carbon dioxide didn't attract extra midges.
+
+A, B, and C suggest carbon dioxide does attract midges.
 
 42.
 
@@ -755,7 +787,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Yupno point based on the slope of the hill, not on their own body, so they don't use an egocentric frame.
+
+A and B still use left and right. D uses left and right head shakes.
 
 43.
 
@@ -777,7 +811,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. For all three measures, the placebo-aware group rated higher (5.0 vs 3.9, 92 vs 46, 11.4 vs 5.4).
+
+A, B, and C misread the table.
 
 44.
 
@@ -792,7 +828,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrow-headed fish bumped into obstructions more than the intermediate-headed fish, which supports the hypothesis.
+
+A shows no difference. B has no comparison. D compares within one species.
 
 45.
 
@@ -815,7 +853,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The females (6 and 1) directed a lower proportion of peering at immigrants than the males (17 and 10). This matches the hypothesis.
+
+A compares within each sex. B and C don't compare the sexes.
 
 46.
 
@@ -830,7 +870,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If neither bacterium causes colonies, neither likely played a role.
+
+A, B, and C show at least one causing colonies.
 
 47.
 
@@ -845,7 +887,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Juchipila \"arose in the distance, white, bathed in sunlight, shining\" shows it as striking from afar.
+
+A and D describe the landscape. B is inside the town.
 
 48.
 
@@ -860,7 +904,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Latina authors saying the book inspired them to write about their adolescence supports the claim directly.
+
+B is about non-Latina authors. C is about sales. D is about comparisons by others.
 
 49.
 
@@ -875,7 +921,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If participants found fewer iridescent wings, iridescence made the beetles harder to see.
+
+B shows the opposite. C and D don't compare iridescent wings.
 
 50.
 
@@ -890,7 +938,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If open-nest species have larger ranges, domed nests don't give larger ranges.
+
+A, B, and C don't address range size.
 
 51.
 
@@ -905,7 +955,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If both groups started with equal cognitive abilities, the difference likely came from the sweetener.
+
+A, B, and C don't link the result to the sweetener.
 
 52.
 
@@ -920,7 +972,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Smoke concentrating in valleys and causing poor air quality shows a real health risk, which supports regulation.
+
+A, B, and C weaken or don't support the argument.
 
 53.
 
@@ -935,7 +989,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Fish still reproduce where the temperature range stays wide. This supports the role of large temperature changes.
+
+B and D offer other explanations. C doesn't address reproduction.
 
 54.
 
@@ -950,7 +1006,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If phalaropes don't spin when food is at the surface, spinning is for reaching deeper food.
+
+A, B, and C don't support the purpose.
 
 55.
 
@@ -965,7 +1023,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Farmers citing Sanders as an influence on going organic shows her work promoted adoption.
+
+A doesn't link the trend to her. C is about book sales. D shows results, not her goal.
 
 56.
 
@@ -980,7 +1040,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If some lab tests identify the cause regardless of over-the-counter drugs, diagnosis isn't so hard.
+
+A is vaguer. C and D don't address diagnosis.
 
 57.
 
@@ -995,7 +1057,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Technology saves premature and low-weight babies. So fewer deaths may reflect medical care, not healthier births.
+
+A, B, and D don't explain the decline.
 
 58.
 
