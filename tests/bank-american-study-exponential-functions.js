@@ -32,7 +32,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A 0.1% decrease each year leaves 100% − 0.1% = 99.9% of the height, so the factor is 1 − 0.001. The model is M(1 − 0.001)^x.
+
+Choices A and D keep only 0.1% or 0.001 of the height each year. Choice B uses 0.1 as the factor, which is a 90% decrease.
 
 
 2.
@@ -57,7 +59,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. y days = 24y hours, so substitute x = 24y: the exponent becomes 24y/6 = 4y. So f = 2,260(1.05)^(4y).
+
+Choice C keeps the exponent for hours. Choices A and D multiply by 24 in the wrong place.
 
 
 3.
@@ -82,7 +86,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. When x increases by 12, the exponent x/12 increases by 1, so the pressure is multiplied by 0.98. That makes 0.98 the ratio (pressure 12 hours later) ÷ (pressure now).
+
+Choice B is the reciprocal ratio. The rate of decrease would be 2%, not 0.98 (A, C).
 
 
 4.
@@ -107,7 +113,9 @@ Skill: Exponential Functions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. p(t) = 80(1 + a)^t with 0 < a < 1 is exponential growth with a growth factor of 1 + a. The population grows by 100a percent each year.
+
+Choice D describes decay, but 1 + a > 1. Choices A and B misread the constants.
 
 
 5.
@@ -138,7 +146,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Start value l = 800 at t = 0. Each hour, 960 ÷ 800 = 1.2 and 1,152 ÷ 960 = 1.2, so the growth is 20% per hour: l = 800(1.20)^t.
+
+Choice B leaves out the starting value. Choices A and C swap the roles of 800 and 0.20.
 
 
 6.
@@ -154,7 +164,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5730. The amount is half the original when (0.5)^(t/5,730) = 0.5, so t/5,730 = 1 and t = 5,730 years (the half-life).
 
 
 7.
@@ -177,7 +187,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At t = 0 (the year 2000), P(0) = 40,000(1.04)^0 = 40,000. So 40,000 is the population in 2000.
+
+The yearly growth rate comes from 1.04, not from 40,000 (B).
 
 
 8.
@@ -200,7 +212,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Growth of 3.5% per year gives a factor of 1 + 0.035 = 1.035, so p(t) = 215,000(1.035)^t.
+
+Choice A would shrink the population. Choices C and D use 35% and 350% growth.
 
 
 9.
@@ -215,7 +229,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0. 100(1.05)^t = 100 gives (1.05)^t = 1, so t = 0.
 
 
 10.
@@ -238,7 +252,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Losing the same percent of the value each year means multiplying by 0.906 each year. That is a decreasing exponential.
+
+A linear model would lose the same dollar amount each year.
 
 
 11.
@@ -263,7 +279,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At t = 0, V(0) = 25(0.88)^0 = 25. So 25 million dollars is the value when the equipment is new.
+
+Choice B would be V(1), which is less than 25.
 
 
 12.
@@ -286,7 +304,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. An increase of 125% means each year’s number is 100% + 125% = 225% of the previous year’s, so the factor is 2.25. H(t) = 20(2.25)^t.
+
+Choice B is only a 25% increase.
 
 
 13.
@@ -303,7 +323,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. y = 3^x − 5 + 7 = 3^x + 2. At x = 0: y = 1 + 2 = 3.
 
 
 14.
@@ -328,7 +348,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The graph rises from left to right, so the base must be greater than 1 (1.3). It crosses the y-axis below 5, near 3, so y = 3(1.3)^x.
+
+Choices A and C use 0.7, which gives a decreasing graph. Choice B has a y-intercept of 5.
 
 
 15.
@@ -351,7 +373,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Start at 100 and multiply by 1/2 every 8 days. The number of halvings after t days is t/8, so y = 100(1/2)^(t/8).
+
+Choice B halves the amount 8 times each day.
 
 
 16.
@@ -374,7 +398,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (5^b)^(3a) = 5^(3ab) = 25 = 5², so 3ab = 2 and ab = 2/3. Then 36ab = 24.
 
 
 17.
@@ -399,7 +423,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(0) = 3(4)^0 = 3, so the y-intercept is (0, 3).
+
+Choice A forgets the coefficient. Choice D is f(1).
 
 
 18.
@@ -422,7 +448,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Halving each round means multiplying by the same factor, 1/2. That is a decreasing exponential.
 
 
 19.
@@ -445,7 +471,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 27^x = 3 means 3^(3x) = 3^1, so x = 1/3. 4^(x+y) = 16 = 4² gives x + y = 2, so y = 2 − 1/3 = 5/3.
 
 
 20.
@@ -470,7 +496,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Linear model: 2,000 + 5(30) = 2,150. Exponential model: 2,000(1.01)^5 ≈ 2,102. The difference is about 48.
 
 
 21.
@@ -495,7 +521,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At t = 0 (1990), w = 15.61(1.17)^0 = 15.61. So it is the average number per person in 1990.
+
+The yearly percent change comes from 1.17 (17%), not 15.61 (B, D).
 
 
 22.
@@ -518,7 +546,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A factor of 1.025 = 1 + 0.025 means a 2.5% increase each year.
+
+Choice D would need a factor of 2.25. Choices A and B describe linear changes.
 
 
 23.
@@ -541,7 +571,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A flat fee plus a fixed amount per day is linear: y = 1,000 + 200x. That has the form y = a + bx.
+
+Choices B and C are exponential.
 
 
 24.
@@ -564,7 +596,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The exponent t/2 increases by 1 every 2 days, and each time the number is multiplied by 3. So it triples every two days.
 
 
 25.
@@ -589,7 +621,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. At x = 5: exponential 500(2^5) = 16,000 and linear 2,000(5) = 10,000. 16,000 − 10,000 = 6,000.
+
+Choice D is just the exponential value.
 
 
 26.
@@ -614,7 +648,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 2(5^x) is always positive, so the graph never reaches y = 0. It has no x-intercepts.
 
 
 27.
@@ -637,7 +671,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A factor of 0.88 keeps 88% each year, so the value falls by 100% − 88% = 12% per year.
+
+Choice C is the percent that remains, not the percent lost.
 
 
 28.
@@ -660,7 +696,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Start at 24 and multiply by 1.162 each year (a 16.2% increase): p(t) = 24(1.162)^t.
+
+Choice A swaps the start value and the base.
 
 
 29.
@@ -683,7 +721,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The graph of g(x) = 4^x always curves upward, so a straight line can meet it at most twice. A, B, and C are all possible (for example y = −1, y = 1, and the line through (0, 1) and (1, 4)). Exactly three points is impossible.
 
 
 30.
@@ -706,7 +744,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A 1% monthly decrease multiplies the price by 0.99 each month: y = 1.65(0.99)^x.
+
+Choices A and B are linear. Choice D is a 1% increase.
 
 
 31.
@@ -731,7 +771,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. g(m) = 0 means (m, 0) is where the graph crosses the x-axis. From the graph, that happens at x = 3.
 
 
 32.
@@ -746,7 +786,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3200. From day 1 to day 6 there are 5 doublings: 100 × 2^5 = 3,200.
 
 
 33.
@@ -771,7 +811,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 1.02 = 1 + 0.02, so enrollment grows by about 2% each year.
+
+A factor greater than 1 means growth, not decay (B, D). 102% growth would need a factor of 2.02 (C).
 
 
 34.
@@ -788,7 +830,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4.5. k is the half-life. From the graph, the amount falls from 200 to 100 grams at x = 4.5 billion years, so k = 4.5.
 
 
 35.
@@ -811,7 +853,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. g(2) = 2^(2+3) = 2^5 = 32.
+
+Choice B is 2 × 5. Choice C is 5².
 
 
 36.
@@ -836,7 +880,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. An increasing exponential curve bends upward, so between its two intersections with a line, x = 2 and x = 7, the curve lies below the line (r < t). Of the choices, only 4 is between 2 and 7.
+
+For x < 2 or x > 7, the curve is above the line.
 
 
 37.
@@ -862,7 +908,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Compare at x = 1, 2, 3, 4: linear 15, 25, 35, 45 and exponential 8, 16, 32, 64. The linear model is larger only for x = 1, 2, 3, which is x < 4.
+
+At x = 4 the values are 45 and 64, so they are not equal (D).
 
 
 38.
@@ -885,7 +933,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each year the budget is 99% of the year before, which is a constant factor less than 1. That is a decreasing exponential.
 
 
 39.
@@ -908,7 +956,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A 20% drop keeps 80% each period. Each period is 6 months, so after m months there are m/6 periods: 6,500(0.8)^(m/6).
+
+Choices A and B keep only 20%. Choice D has 6m periods instead of m/6.
 
 
 40.
@@ -929,7 +979,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.6. f(0) = a(b)^0 = a, and the table gives f(0) = 1.6.
 
 
 41.
@@ -954,7 +1004,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(0) is the y-value where the graph crosses the y-axis. From the graph, it is −3.
 
 
 42.
@@ -984,7 +1034,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(0) = 5, and each step multiplies by 3 (15/5 = 45/15 = 3). So f(x) = 5(3^x).
+
+Choice A gives f(0) = 1. Choices C and D grow much faster.
 
 
 43.
@@ -1009,7 +1061,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph decreases toward the horizontal asymptote y = 3 on the left and crosses the y-axis at y = 2. y = −(0.5)^(−x) + 3 = −2^x + 3 has asymptote 3, y-intercept −1 + 3 = 2, and decreases.
+
+Choice A has the same shape but its y-intercept is also 2 with base 3; check another point: at x = 1, the graph is at 1 (−2 + 3), not 0 (−3 + 3). Choices C and D increase.
 
 
 44.
@@ -1032,7 +1086,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A 60% decrease keeps 40% every 5 meters, and P(0) = 100%. So P(x) = 100(0.4)^(x/5).
+
+Choice B keeps 60%, which is a 40% decrease.
 
 
 45.
@@ -1055,7 +1111,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Exponential decay means losing the same percent of the current value each year. That is 7% of the prior year’s value.
+
+A fixed dollar amount (A, B) or a percent of the original value (D) gives a linear decrease.
 
 
 46.
@@ -1078,7 +1136,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. d(0) = 10(2)^0 = 10, so there are 10 fragments at t = 0.
 
 
 47.
@@ -1101,7 +1159,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. t years = 10d, so substitute t = 10d: f = 25(1.09)^(10d).
+
+Choice C divides by 10 instead of multiplying.
 
 
 48.
@@ -1116,7 +1176,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. Left side: 8^(x²) × 4^(2x) = 2^(3x²) × 2^(4x) = 2^(3x² + 4x). Right side: (2^(ax + b))^x = 2^(ax² + bx). Matching the x² terms gives a = 3.
 
 
 49.
@@ -1141,7 +1201,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The curve increases from left to right, so the base is greater than 1 (1.3). Its y-intercept is about 3, not 5, so y = 3(1.3)^x.
+
+Choices A and C decrease. Choice B starts at 5.
 
 
 50.
@@ -1164,7 +1226,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The exponent t/14 increases by 1 every 14 days (two weeks), and each time the population is multiplied by 3. So it triples every two weeks.
+
+Choice A is 2,034. Choice C describes linear growth.
 
 
 51.
@@ -1189,7 +1253,9 @@ Skill: Exponential Functions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph decreases and levels off at y = 1, and it crosses the y-axis at 2. y = (1/4)^x + 1 decreases (base < 1), has asymptote y = 1, and gives 1 + 1 = 2 at x = 0.
+
+Choice A has its asymptote at y = 0. Choices C and D increase.
 
 
 52.
@@ -1212,7 +1278,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (√8)^a = 2^(3a/2) and 4^(b/3) = 2^(2b/3). So 3a/2 = 2b/3, which gives 9a = 4b and a/b = 4/9.
 
 
 53.
@@ -1227,7 +1293,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 95. After 1 block, H(1) = 1,000(0.95) = 950, which is 95% of 1,000. So p = 95.
 
 
 54.
@@ -1252,7 +1318,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The graph levels off at y = −4 on the left, so the shift is −4 and a = 4. Check: at x = 0, y = 1 − 4 = −3, the y-intercept shown.
 
 
 55.
@@ -1275,7 +1341,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 1.11 is the growth factor: each day the number of beetles is multiplied by about 1.11 (an 11% increase).
+
+Choice B describes adding 1.11 each day, which is linear. Choice A is 100.
 
 
 56.
@@ -1290,7 +1358,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. √(x³) = x^(3/2), so (x^(3/2))^a = x^(3a/2) = x^6. 3a/2 = 6, so a = 4.
 
 
 57.
@@ -1313,7 +1381,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Exponential decay means the value is the same percent smaller each year, here 8% less than the previous year.
+
+Choices A and B are linear. Choice C is growth.
 
 
 58.
@@ -1336,7 +1406,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A 5% decrease each hour keeps 95%, starting from 30 minutes: T = 30(0.95)^x.
+
+Choice A keeps only 5%.
 
 
 59.
@@ -1359,7 +1431,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(x) = −3^x is the graph of 3^x flipped over the x-axis. It passes through (0, −1), stays below the x-axis, approaches 0 on the left, and falls steeply on the right. Graph C shows this.
 
 
 60.
@@ -1376,7 +1448,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. The graph levels off at y = 5 on the left (its asymptote), and it crosses the y-axis at 1 + 5 = 6. So k = 5.
 
 
 61.
@@ -1391,7 +1463,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3888. g(4) = 3(6^4) = 3(1,296) = 3,888.
 
 
 62.
@@ -1416,7 +1488,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. c is the number of feet over which the pressure halves. From the graph, the pressure falls to about half every 14,500 ft or so, for example from about 3.5 at 35,000 ft to about 1.7 at 50,000 ft. With c = 14,500, 18.5(1/2)^(35,000/14,500) ≈ 3.5, which matches the graph.
+
+The other values give pressures that are far from the plotted points.
 
 
 63.
@@ -1447,7 +1521,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. y = 3^x passes through (0, 1) and (1, 3), increases, and approaches 0 on the left. Graph A shows this.
 
 
 64.
@@ -1472,7 +1546,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(x) = 0 where the graph crosses the x-axis. From the graph, that happens at x = 3.
 
 
 65.
@@ -1495,7 +1569,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Gaining the same 2 pounds each day is a constant rate of increase, so it is increasing linear.
 
 
 66.
@@ -1518,7 +1592,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Moving 1 to the right multiplies y by 1/2, so the base is 1/2. Only f(x) = (1/2)(1/2)^x has base 1/2.
+
+Choice B multiplies by 1/3. Choices C and D grow.
 
 
 67.
@@ -1543,7 +1619,9 @@ Skill: Exponential Functions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The graph decreases from left to right and passes through (0, 1), so the base is between 0 and 1. That is y = 0.5^x.
+
+y = 1^x is a flat line (B). Choices C and D increase.
 
 
 68.
@@ -1559,7 +1637,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 34. Every 12 months the value is multiplied by 0.66, keeping 66% of it. The yearly decrease is 100% − 66% = 34%.
 
 
 69.
@@ -1574,7 +1652,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 115. 1977 is 2 years after 1975: 136(0.92)² = 136 × 0.8464 ≈ 115.1, so about 115 thousand.
 
 
 70.
@@ -1597,7 +1675,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At t = 0, E = 4(1.2)^0 = 4. So 4 is the number of employees when the business opened.
+
+The 20% yearly increase comes from 1.2 (A, D).
 
 
 71.
@@ -1612,7 +1692,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.96. Withdrawing 4% each year leaves 96%, so r = 0.96.
 
 
 72.
@@ -1635,7 +1715,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 3^a ÷ 27^b = 3^a ÷ 3^(3b) = 3^(a − 3b) = 3^5.
 
 
 73.
@@ -1658,7 +1738,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (8/m)² = (2³ ÷ 2^k)² = (2^(3 − k))² = 2^(6 − 2k).
+
+Choice B has the sign reversed.
 
 
 74.
@@ -1690,7 +1772,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Every 2 hours the number is divided by 10, the same factor each time. So it is a decreasing exponential.
+
+The amount lost is not constant (900,000, then 90,000, ...), so it is not linear.
 
 
 75.
@@ -1713,7 +1797,9 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Every 4 tests multiplies the score by 1.2 = 1 + 0.20, a 20% increase. So a = 20.
+
+Choice B is the factor, not the percent.
 
 
 76.
@@ -1738,7 +1824,9 @@ Skill: Exponential Functions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The curve rises from left to right, so the base is greater than 1 (1.3). It crosses the y-axis near 3, so y = 3(1.3)^x.
+
+Choices A and C decrease. Choice B starts at 5.
 
 
 77.
@@ -1753,7 +1841,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. At x = 0: y = 300^0 + 5 = 1 + 5 = 6.
 
 
 78.
@@ -1778,7 +1866,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The graph starts at 400 and decreases, so the coefficient is 400 and the base is less than 1: 400(0.97)^(0.2x).
+
+Choice A would increase. Choices B and C start at 180.
 
 
 79.
@@ -1801,7 +1891,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Doubling each week multiplies by the same factor, 2. That is exponential growth.
 
 
 80.
@@ -1824,7 +1914,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 27^(x−1) ÷ 81^y = 3^(3x − 3) ÷ 3^(4y) = 3^(3x − 3 − 4y) = 3². So 3x − 4y = 5, and 6x − 8y = 2(5) = 10.
 
 
 81.
@@ -1847,6 +1937,8 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. m months is m/12 years, so substitute t = m/12: p = 1.23(1.32)^(m/12).
+
+Choice A multiplies by 12 instead of dividing.
 
 `});
