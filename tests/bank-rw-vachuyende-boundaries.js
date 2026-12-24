@@ -257,13 +257,13 @@ A. acknowledged for
 B. acknowledged for:
 C. acknowledged: for
 D. acknowledged for,
-Answer: A
+Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice A is correct. \"What the enzyme is acknowledged for\" flows directly into the appositive. No punctuation is needed before \"its role\" except as given.
+Explanation: Choice B is correct. \"What the enzyme is fundamentally acknowledged for\" is complete, so a colon introduces the explanation: \"its role in the phosphorylation of glucose.\"
 
-B, C, and D add punctuation that breaks the phrase.
+A runs \"for its role\" together, which makes \"what\" ungrammatical. C splits \"acknowledged\" from \"for.\" D's comma doesn't introduce the explanation correctly.
 
 16.
 
@@ -869,11 +869,11 @@ A. known for
 B. known for:
 C. known: for
 D. known for,
-Answer: A
+Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice A is correct. \"What the area is well known for\" flows into the appositive with no added punctuation.
+Explanation: Choice B is correct. \"What the area is well known for\" is complete, so a colon introduces the explanation: \"its geographical position in the center of the island.\"
 
-B, C, and D add punctuation that breaks the phrase.
+A runs \"for its\" together, which makes \"what\" ungrammatical. C splits \"known\" from \"for.\" D's comma doesn't introduce the explanation correctly.
 `});
