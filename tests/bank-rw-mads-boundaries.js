@@ -32,7 +32,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. John has more than one sister, so \"who divorced last year\" is essential: it tells which sister. Essential clauses take no commas. The comma after \"last year\" comes before \"and,\" which joins two independent clauses.
+
+B and D treat the clause as extra information. C leaves out the comma needed before \"and.\"
 
 2.
 
@@ -56,7 +58,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Sarah prepared a delicious meal for her family\" is a complete sentence, and so is \"having cooked the dinner, she set the table...\" A semicolon correctly joins them.
+
+A and D create a run-on or comma splice; C's dash doesn't fit two separate sentences here.
 
 3.
 
@@ -80,7 +84,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After the semicolon, \"a prosecutor stands opposite them\" is the main clause. The two absolute phrases \"one hand gesturing emphatically\" and \"the other holding...\" are each set off with commas.
+
+C leaves out the comma between the two phrases. A and B misuse a colon.
 
 4.
 
@@ -104,7 +110,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Tribes, environmentalists, and anglers\" is a list of three, and the whole introductory phrase \"Under pressure from...\" ends with a comma before the main clause.
 
 5.
 
@@ -120,7 +126,7 @@ C. Christmas; with
 
 D. Christmas; with,
 
-Answer: B
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -128,7 +134,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Many parts of the world sweltered through the hottest-ever Christmas\" is a complete sentence, and so is \"with the new year approaching, monthly temperature records were still being beaten...\" A semicolon joins the two.
+
+A and B create a run-on and a comma splice. D puts a comma after \"with,\" splitting the phrase.
 
 6.
 
@@ -152,7 +160,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"PacifiCorp\" is an interruption that begins with a dash after \"owner,\" so it must close with a matching dash.
 
 7.
 
@@ -176,7 +184,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 8.
 
@@ -200,7 +208,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 9.
 
@@ -216,7 +224,7 @@ C. Gaza where
 
 D. Gaza; where
 
-Answer: A
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -224,7 +232,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The extra information \"where more than 14,000 Palestinians have been killed... offensive\" ends with a dash, so it must begin with a matching dash after \"Gaza.\"
+
+A, C, and D don't match the closing dash.
 
 10.
 
@@ -248,7 +258,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"The lion, the antelope, and the wild donkey are all sand-colored\" is a complete sentence, so it ends with a period. The new quoted sentence begins with \"Indeed,\" and the comma goes inside the quotation marks before \"says.\"
 
 11.
 
@@ -272,7 +282,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Mexican Gothic\" is the title, an essential appositive that identifies which novel, so no punctuation goes between \"novel\" and the title.
 
 12.
 
@@ -296,7 +306,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Drive their cars across France\" is a verb and its object; no punctuation should separate them.
 
 13.
 
@@ -320,7 +330,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A comma before \"but\" joins the two independent clauses, and the dependent clause \"as good nature had always the ascendant in his mind\" is set off by a comma after \"but.\"
 
 14.
 
@@ -344,7 +354,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Suggests that...\" is a verb followed by its that-clause; no comma should separate them.
+
+A, B, and C put punctuation between the verb and its object.
 
 15.
 
@@ -368,7 +380,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The list has three parallel noun phrases: \"a shake roof, deep eaves, and a sprawling front porch.\"
+
+A and D insert clauses that aren't parallel; C makes \"deep\" an item by itself.
 
 16.
 
@@ -392,7 +406,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"The Great Salt Desert... is an arid desert\" and \"for example, it is one of the largest...\" are both independent clauses. A semicolon joins them, and \"for example\" is followed by a comma.
 
 17.
 
@@ -416,7 +430,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"From 102.3 kPa at noon\" is a prepositional phrase that flows directly from \"decrease in pressure\"; no punctuation goes inside it.
 
 18.
 
@@ -440,7 +454,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The items in this long list are already separated by semicolons, so the last item, \"and might possibly be fond of...,\" also follows a semicolon.
 
 19.
 
@@ -464,7 +478,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Such as having too many or too few chromosomes\" is extra information set off with a pair of commas: one before \"such as\" and one after \"chromosomes.\"
 
 20.
 
@@ -480,7 +494,7 @@ C. Holmes; having plunged,
 
 D. Holmes having plunged
 
-Answer: B
+Answer: A
 
 Domain: Standard English Conventions
 
@@ -488,7 +502,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The phrase \"having plunged from a waterfall... Moriarty\" interrupts the subject \"Holmes\" and the verb \"was.\" It is set off by a comma before \"having\" and the comma after \"Moriarty.\"
+
+B puts a comma between \"plunged\" and \"from,\" which splits the phrase. C's semicolon needs a full clause before it.
 
 21.
 
@@ -512,7 +528,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The list ends with \"hormones,\" and the nonessential clause \"which can be painstakingly traced...\" follows a comma.
+
+D puts a comma between \"be\" and \"painstakingly traced.\"
 
 22.
 
@@ -536,7 +554,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase \"Spanning five centuries of art...\" must describe the exhibition, so \"the exhibition\" must come right after it. The present tense \"explores\" matches the current exhibit.
 
 23.
 
@@ -560,7 +578,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The colon introduces the specific challenge: designing shading systems. The clause before the colon is complete.
 
 24.
 
@@ -584,7 +602,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The colon follows a complete clause and introduces what the area is known for: \"the lush greenery.\"
 
 25.
 
@@ -608,7 +626,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. This is a statement, so it ends with a period, and nothing should separate the subject \"her books\" from the verb \"are.\"
 
 26.
 
@@ -632,7 +650,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The interruption \"including the Javanese and Bikol... respectively\" ends with a dash, so it must begin with a dash.
 
 27.
 
@@ -656,7 +674,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"The guide soon grew in scope and influence\" and \"its modest French eateries were replaced...\" are independent clauses, so they need a comma plus \"and.\"
 
 28.
 
@@ -678,7 +696,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A colon after the complete clause \"the water in Lake 227 turned bright green\" introduces the explanation: it was thick with algae.
 
 29.
 
@@ -702,7 +720,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The descriptive phrase \"mostly banal, and occasionally wrenchingly beautiful\" follows the noun it describes, set off by a comma.
+
+B's semicolon needs a full clause after it; C runs the phrase into the noun.
 
 30.
 
@@ -726,7 +746,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Rising and falling\" is a pair joined by \"and\"; no comma is needed between two items, and none between \"soft\" and \"voice.\"
 
 31.
 
@@ -750,7 +770,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Mom's eyes\" (one mom) and \"both of my uncles' laughter\" (two uncles) need singular and plural possessive apostrophes.
 
 32.
 
@@ -774,7 +794,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Expert calligrapher and senior curator of the museum\" is a nonessential appositive describing Zhang, so it's set off by a pair of commas.
 
 33.
 
@@ -798,7 +818,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Japanese biologist Kazuaki Yamaguchi\" is a title + name (no commas), and \"and colleagues\" completes the subject, which goes straight to the verb \"found.\"
 
 34.
 
@@ -814,7 +834,7 @@ C. him Alberto
 
 D. him; Alberto
 
-Answer: B
+Answer: A
 
 Domain: Standard English Conventions
 
@@ -822,7 +842,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The clause before the blank is complete, and what follows names the painting. A colon introduces that explanation.
+
+B's comma would make \"Alberto Valdés's 1965 work\" rename \"him,\" which is wrong. C and D are incorrect.
 
 35.
 
@@ -846,7 +868,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The colon follows a complete clause (\"the antibody worked splendidly\") and introduces the evidence that explains it.
 
 36.
 
@@ -870,7 +892,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The parentheses set off the extra salary detail inside the introductory phrase \"although well compensated,\" keeping it out of the main clause \"PAs cost...\"
+
+A runs the phrases together; D's colon follows an incomplete clause.
 
 37.
 
@@ -894,7 +918,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A colon after a complete clause introduces the solution itself: the team removed the wall.
+
+C is a comma splice; D adds \"and\" after a semicolon.
 
 38.
 
@@ -918,7 +944,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The days belong to the single camel experiment, so \"experiment's\" is singular possessive, and \"days\" is a simple plural.
 
 39.
 
@@ -942,7 +968,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A comma before \"and\" joins two independent clauses.
 
 40.
 
@@ -958,7 +984,7 @@ C. which by the way are all external and superficial, is just
 
 D. which by the way, are all external and superficial is just
 
-Answer: A
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -966,7 +992,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The relative clause \"which by the way are all external and superficial\" ends with a comma before the main verb \"is.\" Without a comma after \"which,\" \"by the way\" simply sits inside the clause.
+
+A puts a comma after \"which\" but none after \"way,\" leaving an unpaired comma that splits the clause. B leaves out the comma before \"is.\"
 
 41.
 
@@ -982,7 +1010,7 @@ C. nation, Denmark.
 
 D. nation: Denmark.
 
-Answer: B
+Answer: A
 
 Domain: Standard English Conventions
 
@@ -990,7 +1018,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Denmark\" identifies which member nation; it is an essential appositive, so no punctuation goes between \"nation\" and \"Denmark.\"
 
 42.
 
@@ -1014,7 +1042,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 43.
 
@@ -1038,7 +1066,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Though\" is an interrupting word here, set off by a pair of commas.
 
 44.
 
@@ -1062,7 +1090,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A colon after the complete clause introduces the solution: job sharing.
 
 45.
 
@@ -1086,7 +1114,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subordinate clause \"When scientists cracked open... and scraped...\" contains a nonessential \"which...1969\" clause set off by commas, and the whole subordinate clause ends with a comma before the main clause \"they discovered.\"
 
 46.
 
@@ -1102,7 +1130,7 @@ C. tasteless and harmless, because
 
 D. tasteless, harmless and because,
 
-Answer: C
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -1110,7 +1138,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"It's odorless, tasteless, and harmless\" is one clause; \"and because it's so cold..., it boils...\" is another joined with a comma and \"and.\"
+
+C makes a comma splice: \"It's... harmless, because it's so cold..., it boils.\"
 
 47.
 
@@ -1134,7 +1164,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Disarmingly\" modifies \"cute,\" so no comma follows it, and \"cute\" and \"bronze\" are not coordinate adjectives, so no comma separates them.
 
 48.
 
@@ -1158,7 +1188,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The interruption \"watching calmly from the window\" closes with a dash, so it opens with a dash after \"I.\"
 
 49.
 
@@ -1182,7 +1212,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Whereas\" begins a dependent clause, which is joined to the main clause with a comma.
 
 50.
 
@@ -1206,7 +1236,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"The impact... is threefold\" is complete, and the colon introduces the three ways.
 
 51.
 
@@ -1230,7 +1260,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both clauses are independent and closely related, so a semicolon joins them: \"others said it was the effective communication of ideas.\"
 
 52.
 
@@ -1254,7 +1284,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The list is \"local recipes, cooking practices, and chef and...,\" so commas separate the items, with \"and\" before the last.
 
 53.
 
@@ -1278,7 +1308,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Movies, commercials, Broadway musicals, and more\" is a list of four items separated by commas.
 
 54.
 
@@ -1294,7 +1324,7 @@ C. Gothic (2020)
 
 D. Gothic, (2020),
 
-Answer: B
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -1302,7 +1332,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Her novel Mexican Gothic (2020) earning a spot\" is the object of \"due to,\" so no comma should cut it off.
+
+B's comma separates \"novel\" from what it's doing. A and D misplace the comma.
 
 55.
 
@@ -1326,7 +1358,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Best known\" is followed directly by the adverb \"especially...\"; no punctuation is needed.
 
 56.
 
@@ -1350,7 +1382,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"To proclaim its purposes or to take positions\" is a pair joined by \"or,\" so no comma is needed.
 
 57.
 
@@ -1366,7 +1398,7 @@ C. device (using
 
 D. device using
 
-Answer: A
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -1374,7 +1406,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"The reductions inspired an air-cooling device\" is a complete sentence, and so is \"using approximately 400 grams of mushrooms, the team's prototype lowered...\" A semicolon joins them.
+
+A creates a comma splice; C opens a parenthesis that never closes; D runs the clauses together.
 
 58.
 
@@ -1398,7 +1432,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The relative clause \"which... is nevertheless... practiced\" is nonessential (comma before \"which\"), and \"although more than once condemned by the Church\" interrupts it, so it's set off with commas.
 
 59.
 
@@ -1422,7 +1456,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 60.
 
@@ -1446,7 +1480,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Gossiping away in the evening of life\" describes how they tottered about; a comma attaches the phrase, and no punctuation goes before \"in.\"
 
 61.
 
@@ -1470,7 +1504,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"By regulating water flow in streams\" is an introductory phrase, so a comma separates it from the main clause \"dams have ripple effects.\"
 
 62.
 
@@ -1494,7 +1528,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The definition \"an arrangement in which... employees\" ends with a dash, so it must begin with a dash.
 
 63.
 
@@ -1518,7 +1552,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Stages\" is a simple plural, and \"its\" is the possessive pronoun (no apostrophe).
 
 64.
 
@@ -1542,7 +1576,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Which is about 0.38 miles long\" is nonessential and needs commas on both sides.
 
 65.
 
@@ -1566,7 +1600,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The comparison is between two things businesses rely on: consumer spending and government subsidies. \"Than on government subsidies\" keeps the parallel structure.
+
+A, B, D add an awkward or incorrect second verb.
 
 66.
 
@@ -1590,7 +1626,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The interruption beginning with a dash after \"beaches\" must close with a dash before the verb \"have attracted.\"
 
 67.
 
@@ -1614,7 +1650,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The dash introduces a final phrase that sums up the list: \"the person that makes them feel at ease.\"
 
 68.
 
@@ -1638,7 +1674,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A comma before \"and\" joins two independent clauses, and \"throbbing, perplexing\" are coordinate adjectives separated by a comma.
 
 69.
 
@@ -1662,7 +1698,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A comma before \"and\" joins the two independent clauses.
 
 70.
 
@@ -1678,7 +1714,7 @@ C. needs including
 
 D. needs, including
 
-Answer: D
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -1686,7 +1722,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second part, \"including a range of colorful fruits and vegetables... can provide you with...,\" is a complete sentence with a gerund-phrase subject, so a semicolon is needed after \"needs.\"
+
+A, C, and D attach it as if it were a list, leaving \"can provide\" without a proper clause boundary.
 
 71.
 
@@ -1710,7 +1748,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After the semicolon, \"an officer stands beside him\" is the main clause, and the two absolute phrases (\"one arm with a gun, the other...\") are set off with commas.
 
 72.
 
@@ -1734,7 +1772,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Two independent clauses: semicolon before \"however\" and a comma after it.
 
 73.
 
@@ -1750,7 +1788,7 @@ C. researchers: while
 
 D. researchers.
 
-Answer: A
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -1758,7 +1796,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The colon follows a complete clause and introduces an explanation, which is itself a complete sentence (\"while Takahashi is listed first, Costa... made contributions\").
+
+A and D create a comma splice in the second part; B joins two independent clauses with only a comma.
 
 74.
 
@@ -1782,7 +1822,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Anatomist G.B. Duchenne\" is title + name with no comma between them, and a comma comes before the nonessential clause \"who first studied...\"
 
 75.
 
@@ -1806,7 +1846,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Limits\" is plural, not possessive; the imaginations belong to many scientists: \"scientists'.\"
 
 76.
 
@@ -1830,7 +1870,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 77.
 
@@ -1854,7 +1894,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. John has more than one sister, so \"who divorced last year\" is essential and needs no commas. The comma after \"year\" precedes \"and,\" which joins two independent clauses.
 
 78.
 
@@ -1878,7 +1918,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Most notably observed in their foraging patterns...\" is a descriptive phrase attached with a comma.
+
+B and C use a semicolon without a full clause; A adds \"is,\" creating a comma splice.
 
 79.
 
@@ -1902,7 +1944,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Where myriad species coexist...\" is a nonessential clause about French Guiana, set off by a comma.
 
 80.
 
@@ -1926,7 +1968,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Labeled Burial 12 by the archaeologists who uncovered her bones\" is nonessential, set off by commas before the verb \"showed.\"
 
 81.
 
@@ -1950,7 +1992,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. There's only one Chinese partner, so his name is a nonessential appositive set off by a pair of commas.
 
 82.
 
@@ -1974,7 +2016,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Within this semicolon-separated list, \"during the weekend\" is set off by commas inside the first item, which continues with \"displayed at the central plaza.\"
 
 83.
 
@@ -1998,7 +2040,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The interruption \"through community involvement and scientific study\" opens with a dash, so it closes with a dash.
 
 84.
 
@@ -2022,7 +2064,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Siltnose and Ginger\" identifies which lions, an essential appositive, so no commas.
 
 85.
 
@@ -2038,7 +2080,7 @@ C. indiscriminate — with
 
 D. indiscriminate with
 
-Answer: A
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -2046,7 +2088,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"There are widely held concerns that... has been indiscriminate\" is complete, and \"with close to 20,000 people dead..., the US is facing questions...\" is another complete sentence. A semicolon joins them.
+
+A and D create a comma splice or run-on; C's dash doesn't join two independent clauses properly.
 
 86.
 
@@ -2070,7 +2114,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. China has one leader, so his name is a nonessential appositive set off by a pair of commas.
 
 87.
 
@@ -2094,7 +2138,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A direct question uses question word order (\"What could be the reason\") and a question mark.
 
 88.
 
@@ -2118,7 +2162,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Scientists have been perplexed... by the pace of change\" and \"The new Brazilian scientific module... measured...\" are separate sentences.
 
 89.
 
@@ -2142,7 +2186,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Among them is...\" begins a new independent clause, so a semicolon goes after \"worldwide.\"
 
 90.
 
@@ -2166,7 +2210,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The blank ends one independent clause and begins the next with the transition \"though\": a semicolon before it and a comma after it.
 
 91.
 
@@ -2190,7 +2234,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Two independent clauses joined by a semicolon, with \"accordingly\" starting the second.
 
 92.
 
@@ -2214,7 +2258,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 93.
 
@@ -2238,7 +2282,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 94.
 
@@ -2262,7 +2306,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 95.
 
@@ -2286,7 +2330,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 96.
 
@@ -2310,7 +2354,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 97.
 
@@ -2334,7 +2378,7 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 98.
 
@@ -2358,7 +2402,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 99.
 
@@ -2382,7 +2426,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 100.
 
@@ -2406,7 +2450,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 101.
 
@@ -2430,7 +2474,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 102.
 
@@ -2454,7 +2498,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 103.
 
@@ -2478,7 +2522,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 104.
 
@@ -2502,7 +2546,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 105.
 
@@ -2526,7 +2570,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 106.
 
@@ -2550,7 +2594,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The two independent clauses are separated by a period, and \"Instead\" is followed by a comma.
 
 107.
 
@@ -2574,7 +2618,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 108.
 
@@ -2598,7 +2642,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 109.
 
@@ -2622,7 +2666,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Two independent clauses are separated by a period, and the transition \"That said\" is followed by a comma.
 
 110.
 
@@ -2646,7 +2690,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 111.
 
@@ -2670,7 +2714,7 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 112.
 
@@ -2694,7 +2738,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Both parts are independent clauses, so they need a semicolon (or period) between them, and the transition that begins the second clause is followed by a comma.
 
 113.
 
@@ -2718,7 +2762,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The interruption ends with a dash after \"history,\" so it must begin with a dash.
 
 114.
 
@@ -2742,7 +2786,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Within this semicolon-separated list, \"discussing contemporary fiction\" is attached to its item with a comma.
 
 115.
 
@@ -2766,7 +2810,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The long \"when...\" clause is introductory, so a comma separates it from the main clause \"he or they practically reduce him to slavery.\"
 
 116.
 
@@ -2790,7 +2834,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The parenthesis closes, and then a comma separates this list item from the next one, \"the tortoises of San Cristobal.\"
 
 117.
 
@@ -2814,7 +2858,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In \"Nairobi, Kenya,\" the country is set off by commas on both sides.
 
 118.
 
@@ -2838,7 +2882,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The colon follows the complete clause and introduces the ability: problem-solving skills.
 
 119.
 
@@ -2862,7 +2906,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Including Africa and many developing countries\" is nonessential; it ends with a comma, so a comma must also come before it.
 
 120.
 
@@ -2886,7 +2930,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The list interruption opens with a dash after \"disciplines,\" so it closes with a dash.
 
 121.
 
@@ -2902,7 +2946,7 @@ C. proud,
 
 D. proud
 
-Answer: C
+Answer: A
 
 Domain: Standard English Conventions
 
@@ -2910,7 +2954,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"A majestic oak tree stands tall and proud\" and \"its branches reach out in all directions\" are both independent clauses, so a semicolon joins them.
+
+C's comma creates a comma splice. D runs them together.
 
 122.
 
@@ -2934,7 +2980,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Flowers bloom in riotous colors\" and \"butterflies dance around them\" are both independent clauses, so a semicolon joins them.
 
 123.
 
@@ -2958,7 +3004,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Including neurological disorders\" is a supplementary phrase set off with a comma, and no colon follows \"including.\"
 
 124.
 
@@ -2982,7 +3028,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In American style, the comma goes inside the closing quotation mark before the speaker tag \"Baylin remarked.\"
 
 125.
 
@@ -3006,7 +3052,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The abbreviation goes in parentheses, and the nonessential appositive \"a receptor tyrosine kinase (RTK) oncogene\" needs a comma before it.
 
 126.
 
@@ -3030,7 +3076,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A comma comes before a quotation that is introduced after a complete dependent clause (\"Although weight loss is often a positive for his patients\").
 
 127.
 
@@ -3054,7 +3100,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"The researchers turned to TriNetX...\" and \"among patients..., the rate... was 0.43%\" are independent clauses joined by a semicolon.
 
 128.
 
@@ -3078,7 +3124,7 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Along with other colleagues\" is nonessential and ends with a comma, so it needs a comma before it too.
 
 129.
 
@@ -3102,6 +3148,6 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The abbreviation in parentheses comes right after the term, and the noun phrase continues with \"agonists\" without punctuation.
 
 `});
