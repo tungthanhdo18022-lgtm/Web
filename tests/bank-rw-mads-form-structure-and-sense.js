@@ -2190,7 +2190,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is \"forms\" (plural), so the verb is \"include.\"
+
+A and D are singular. C isn't a main verb.
 
 85.
 
@@ -2214,7 +2216,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The list is parallel: \"by serving as a catalyst..., creating jobs, and showing humanity its place.\"
+
+A, C, and D break the -ing pattern.
 
 86.
 
@@ -2238,7 +2242,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The person jostling is the narrator, so the subject after the comma should be his own: \"my eyes read the dreadful words.\" A is the only active, clear choice.
+
+B, C, and D are awkward and make the words the subject.
 
 87.
 
@@ -2262,7 +2268,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Sticks\" is plural, so \"have softened\"; the present perfect fits a recipe step that must be finished first.
+
+B and D are singular. C shifts to the past.
 
 88.
 
@@ -2286,7 +2294,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"They are all heaped together\" gives the cookie cutters a full verb in the present tense.
+
+A suggests they heap things. B and C lack a proper verb.
 
 89.
 
@@ -2302,7 +2312,7 @@ C. those of the average humans –
 
 D. the average human –
 
-Answer: A
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -2310,7 +2320,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dog's capabilities are compared with the human's, so the possessive \"the average human's\" is needed. A dash then sets off the added detail \"up to 100,000 times more.\"
+
+A (the old key) uses singular \"that\" for plural capabilities and has no punctuation before \"up to.\" C uses a plural \"humans.\" D compares capabilities with a person.
 
 90.
 
@@ -2334,7 +2346,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. This question asks which choice is NOT acceptable. A semicolon must join two complete clauses, and \"teaching that...\" isn't one.
+
+A, B, and D are all acceptable: a period with a new sentence, a dash, or a comma with a participle phrase.
 
 91.
 
@@ -2358,7 +2372,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is \"relationship\" (singular), and the passage is in the present, so \"forms.\"
+
+A is plural. B isn't a main verb. D shifts to the past.
 
 92.
 
@@ -2382,7 +2398,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Which 20 years ago... middle England\" is a nonessential clause, so it closes with a comma. The subject \"backers\" is plural, so \"are.\"
+
+B lacks the closing comma. C and D are singular.
 
 93.
 
@@ -2406,7 +2424,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The council belongs to \"the trust,\" an organization (singular, not a person), so \"its.\"
+
+A and B are plural. D refers to a man.
 
 94.
 
@@ -2430,7 +2450,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The list is parallel: \"enabling personalized learning... and facilitating access.\"
+
+B, C, and D break the -ing pattern.
 
 95.
 
@@ -2454,7 +2476,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The area is still a region of New Mexico today, so the present \"is\" fits.
+
+A and C put it only in the past. D is future perfect.
 
 96.
 
@@ -2478,7 +2502,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The new ways changed \"the old ways,\" plural, so \"them.\"
+
+A is singular. C is reflexive. D refers to a man.
 
 97.
 
@@ -2502,7 +2528,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Items in a list that already contain commas are separated with semicolons: \"strong, bold lines; simple, somewhat abstract recurring form; and a limited palette.\"
+
+A has an incorrect possessive. B mixes commas and semicolons. D makes a fragment.
 
 98.
 
@@ -2526,7 +2554,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The comparison is between two people: the most active writer and \"the person in the number-two slot.\"
+
+A isn't a single person. B and D compare a person with a thing or possession.
 
 99.
 
@@ -2550,7 +2580,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The conductor belongs to \"a jazz orchestra,\" singular, so \"its\" is needed.
+
+A means \"it is.\" B is a place word. C means \"they are.\"
 
 100.
 
@@ -2574,7 +2606,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Allowing the greenhouse to create a subnivium\" is a participle phrase that describes the roof opening, so a comma joins it.
+
+A makes a fragment. C is a comma splice. D puts a phrase after a semicolon.
 
 101.
 
@@ -2598,7 +2632,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"They\" refers to \"the crystals,\" plural, and matches the plural verb \"end.\"
+
+A is singular. B refers to a man. D pairs a plural noun with \"ends.\"
 
 102.
 
@@ -2622,7 +2658,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is \"the new information\" (singular), and the passage is in the present, so \"opens.\"
+
+B is plural. C and D aren't main verbs.
 
 103.
 
@@ -2646,7 +2684,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject of the clause is \"collaboration\" (singular), so \"includes.\"
+
+A and D are plural. C isn't a main verb.
 
 104.
 
@@ -2670,7 +2710,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is \"Documenting...\", a gerund, which is singular. The events are in the past, so \"was.\"
+
+A and B are plural. C is present tense.
 
 105.
 
@@ -2694,11 +2736,13 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The next sentence (\"This debut legitimized\") is in the past, so \"featured.\"
+
+A and B are present. D isn't a main verb.
 
 106.
 
-The clock, then, represents for Einstein the “epitome of our experiences.” It can describe our shared experience, but it can go no further. He states that he is “convinced that the philosophers have had a harmful effect upon the progress of scientific thinking in removing certain fundamental concepts from the domain of empiricism.” Granted, by philosophizing, we lose ______ and in front of our faces. We rationalize what we find and apply it to our lives.
+The clock, then, represents for Einstein the “epitome of our experiences.” It can describe our shared experience, but it can go no further. He states that he is “convinced that the philosophers have had a harmful effect upon the progress of scientific thinking in removing certain fundamental concepts from the domain of empiricism.” Granted, by philosophizing, we lose ______ real and in front of our faces. We rationalize what we find and apply it to our lives.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
 
@@ -2718,7 +2762,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"What's\" is the contraction of \"what is\": \"we lose what's real and in front of our faces.\"
+
+A and B are misspelled. C (\"what's being real\") is wordy and awkward.
 
 107.
 
@@ -2742,7 +2788,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is \"human influences\" (plural); the phrase between dashes is extra. So \"have.\"
+
+A is singular. C shifts tense. D isn't a main verb.
 
 108.
 
@@ -2766,7 +2814,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Measuring about 1,500 sq km\" is a nonessential phrase about the iceberg, set off by commas on both sides.
+
+A uses the plural \"measure.\" C lacks the opening comma. D (\"measured\") changes the meaning.
 
 109.
 
@@ -2790,7 +2840,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Having trained rigorously for months...\" is a participle phrase, so a comma attaches it after \"Oxford.\"
+
+A and D lack the needed comma. B puts a phrase after a semicolon.
 
 110.
 
@@ -2814,7 +2866,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Two independent clauses are joined by a semicolon, and the transition \"however\" is followed by a comma.
+
+B is a comma splice. C is a run-on. D is a comma splice even with \"however.\"
 
 111.
 
@@ -2838,7 +2892,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Ann Greely\" is singular and lived in the 1800s, so \"was.\"
+
+B, C, and D are plural or the wrong tense.
 
 112.
 
@@ -2862,7 +2918,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The whales \"eat\" (plural verb in the clause). The main subject \"The way\" is singular, so \"was discovered,\" and the discovery came \"through\" observation.
+
+A and C use \"eats\" with plural whales. D uses plural \"were\" for \"the way.\"
 
 113.
 
@@ -2886,7 +2944,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Intrigued by the new rules\" must describe the coach, so \"the coach\" must come right after the comma.
+
+A, B, and C put the decision, \"it,\" or the athletes in that position.
 
 114.
 
@@ -2910,7 +2970,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Featuring the works by artists from over twenty countries\" describes the exhibition and is joined with a comma.
+
+A and D lack the comma. B makes \"Featuring...\" start a new sentence that dangles into the next clause.
 
 115.
 
@@ -2934,7 +2996,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Butterflies belonging to the Nymphalidae family\" is an essential description, so no comma is needed.
+
+B adds an unnecessary comma. C adds \"and\" for no reason. D makes a fragment.
 
 116.
 
@@ -2958,7 +3022,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is \"research\" (singular), and the events are in the 1960s, so \"was.\"
+
+A and C are plural. B is present tense.
 
 117.
 
@@ -2982,7 +3048,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject \"any individual or combination of individuals\" is joined by \"or,\" so the verb matches the nearer singular noun: \"undertakes.\"
+
+B is plural. C isn't a main verb. D shifts to past.
 
 118.
 
@@ -3006,7 +3074,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"With experts highlighting the need\" is the standard \"with + noun + -ing\" phrase.
+
+A, B, and D create an extra main verb after \"with.\"
 
 119.
 
@@ -3030,7 +3100,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject \"Smart laboratory instruments\" is plural, and the passage is in the present, so \"are.\"
+
+B and C are singular. D is past tense.
 
 120.
 
@@ -3054,7 +3126,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"A decision immediately sparking protests\" uses a participle to describe the decision.
+
+B adds a main verb without a link. C and D have \"that\" with no proper verb.
 
 121.
 
@@ -3078,7 +3152,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After \"when,\" an -ing form shows an ongoing action: \"when using these viruses.\"
+
+A is the wrong form. C and D are not correct after \"when\" here.
 
 122.
 
@@ -3102,7 +3178,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Which corresponded to an increase\" gives the clause a past-tense verb that matches \"was common.\"
+
+B and D aren't main verbs. C is plural.
 
 123.
 
@@ -3126,7 +3204,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject of the clause is \"a network that,\" singular, so \"aggregates and deidentifies.\"
+
+B isn't a main verb. C is plural. D shifts to the past.
 
 124.
 
@@ -3150,7 +3230,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is \"Jianzhi Zhang\" (singular); \"along with Mary Cooper\" doesn't make it plural. So \"counters.\"
+
+B and D are plural. C isn't a main verb.
 
 125.
 
@@ -3174,7 +3256,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker is Masatsura Igami, a man, so \"he says.\"
+
+A is plural. B refers to a thing. D is a general pronoun.
 
 126.
 
@@ -3198,7 +3282,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The government is a single entity, so \"it.\"
+
+B and D are plural. C refers to a man.
 
 127.
 
@@ -3222,7 +3308,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Like all treatments\" compares the drugs to treatments, so \"these drugs\" must come right after the comma.
+
+A and C put side effects or \"there\" after the comma. B has no main verb.
 
 128.
 
@@ -3246,7 +3334,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is \"research\" (singular); a general fact uses the present: \"typically sparks.\"
+
+A isn't a main verb. C and D are plural.
 
 129.
 
@@ -3270,7 +3360,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is \"Tripoli\" (singular); the phrase between commas doesn't change that. So \"is.\"
+
+B, C, and D are plural.
 
 130.
 
@@ -3294,7 +3386,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The collection belongs to the museum, so the possessive \"its.\"
+
+A means \"it is.\" C is plural. D refers to the artist.
 
 131.
 
@@ -3318,7 +3412,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The eyes of baby rabbits are compared with the eyes of baby hares, so \"longer than those of baby hares.\"
+
+A compares eyes with hares. B is ungrammatical. D says they take the same time.
 
 132.
 
@@ -3342,7 +3438,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The section was designed by someone else and before 1918, so the past perfect passive \"had been designed.\"
+
+B and C make the section the designer. D is present.
 
 133.
 
@@ -3366,7 +3464,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Growing to about one inch long\" describes the crabs, so \"these crabs\" must come right after the comma.
+
+A, B, and D make the tank, \"it,\" or the requirements the thing that grows.
 
 134.
 
@@ -3390,7 +3490,9 @@ Skill: Form Structure and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The durability belongs to \"earthenware\" (singular), so \"its.\"
+
+B means \"it is.\" C is plural. D means \"they are.\"
 135.
 
 One cause of age-related infertility is the increased likelihood of 'mitosis errors,' in which the genetic material in a fertilized egg or embryonic cell ______ to distribute itself evenly to daughter cells. (Mitosis is the process by which cells divide to form new cells.)
@@ -3413,5 +3515,7 @@ Skill: Form Structure and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is \"the genetic material\" (singular), and the description is general, so \"fails.\"
+
+B is past. C and D are plural.
 `});
