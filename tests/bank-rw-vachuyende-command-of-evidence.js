@@ -23,7 +23,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If caterpillars make these sounds more often when no threat is present, the sounds probably aren't aimed mainly at predators. This weakens the claim.
+
+A, B, and D don't address who the sounds are aimed at.
 
 2.
 
@@ -38,7 +40,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is that lullabies inherently soothe infants. If heart rates didn't change during the lullaby but dropped during the chant, the lullaby showed no special soothing effect.
+
+A partly weakens it but doesn't show the chant soothed more. B is about parents' preference. D supports the claim.
 
 3.
 
@@ -53,7 +57,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that clothing makes her feel better about herself. B says the stockings and gloves \"had given her a feeling of assurance.\"
+
+A, C, and D describe actions or past purchases, not improved self-feeling.
 
 4.
 
@@ -68,7 +74,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Net CO2 rises if absorption falls and output rises. B says early melt reduces plant growth (less absorption) and raises respiration (more output).
+
+A lowers both. C raises absorption. D doesn't say which effect wins.
 
 5.
 
@@ -83,7 +91,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The student says small breeds share a gene version that represses IGF-1. If large Great Danes share the same version as toy poodles, that version can't explain small size.
+
+A, B, and C don't directly test the claim.
 
 6.
 
@@ -107,7 +117,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For the general public, medicinal plants ranked 5, better than the other four services (6, 8, 10, 12). This supports emphasizing medicinal plants.
+
+B compares a different group. C is false (12 is lower than 5). D is about aesthetics.
 
 7.
 
@@ -122,7 +134,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If closely related animals (bears, ferrets) have only the C allele, C is likely the older, shared form. So T emerged later.
+
+A, B, and D don't show which allele is older.
 
 8.
 
@@ -137,7 +151,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The conclusion is that latitude affects the trait across all orders. D shows prevalence rising with latitude (34% to 60%) across the orders.
+
+A lacks prevalence data. B and C show patterns that depend on order, which contradicts \"independent of avian order.\"
 
 9.
 
@@ -152,7 +168,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If higher similarity ratings go with bigger increases in purchase probability, similarity does predict purchases.
+
+A, C, and D don't show this link.
 
 10.
 
@@ -167,7 +185,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The 7th-century Hohokam system used principles engineers still use, so modern methods have a long lineage.
+
+B, C, and D are about recent times.
 
 11.
 
@@ -190,7 +210,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Astreopora expansa reaches only 15 meters, the farthest from the 30-meter mesophotic boundary.
+
+A reaches 25 m. B reaches 27 m. D already reaches 92 m.
 
 12.
 
@@ -205,7 +227,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A painter, a photographer, and a mixed-media artist show a range of disciplines, unlike a photography-only show.
+
+A, B, and D don't show breadth of disciplines.
 
 13.
 
@@ -220,7 +244,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis says gleaners rely on other species. If many gleaners are found alone or in single-species flocks, that challenges it.
+
+A and D support it. C is irrelevant.
 
 14.
 
@@ -242,7 +268,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Only Switzerland has more insects (78) than fungi (43). Austria and Ireland have more fungi than insects.
+
+A and D don't compare insects and fungi in each country. B misreads the table.
 
 15.
 
@@ -257,7 +285,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The site with more hardening and less development (Magothy) had lower scores than the site with more development and less hardening (Back River). So hardening is worse.
+
+B and D change both factors together. C doesn't compare them.
 
 16.
 
@@ -274,7 +304,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The graph shows that for P6 the model's predictions correlated differently with the two styles. If P6 rated both styles the same, the model's predicted ratings for the two styles must have differed.
+
+B and D add a direction the graph doesn't show. C contradicts the different correlations.
 
 17.
 
@@ -289,7 +321,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The quote says \"the habit of masculine solidarity made him accept their doctrine,\" which shows he follows their conventions.
+
+B, C, and D don't show him following others.
 
 18.
 
@@ -304,7 +338,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"May herself could not understand [Newland's] obscure reluctance\" shows her puzzlement at his lack of enthusiasm.
+
+A, B, and D don't show this.
 
 19.
 
@@ -321,7 +357,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In 2010, each country had 3 women, more than 2, which completes the example of growth.
+
+B, C, and D don't show all countries above 2.
 
 20.
 
@@ -336,7 +374,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The gleaner C. lineatus joins multispecies flocks, while the sallying C. gutturalis doesn't. This supports reliance on others.
+
+A shows the opposite. C is irrelevant. D says other gleaners don't do so.
 
 21.
 
@@ -353,7 +393,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The graph shows zero striated rockskippers in January and April 2001.
+
+A, B, and C show species that were present at those times.
 
 22.
 
@@ -368,7 +410,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Newland Archer felt himself distinctly the superior... he had probably read more, thought more...\" compares his intellect favorably.
+
+A says they were inferior singly but he accepted their views. C and D are about the opera.
 
 23.
 
@@ -385,7 +429,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. New York's delay was always higher than Boise's, but both rose over the decade. This supports the claim exactly.
+
+A, B, and D don't show worsening in both large and small areas.
 
 24.
 
@@ -400,7 +446,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"The question of investment was one that occupied her greatly\" shows she was absorbed in deciding how to spend.
+
+A and C describe her habits. D describes a feeling of importance.
 
 25.
 
@@ -422,7 +470,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Kitusjarvi is at a higher latitude than Mirror Lake and typically had more ice days. This supports the claim.
+
+B and C describe one lake over time. D contradicts the data and the claim.
 
 26.
 
