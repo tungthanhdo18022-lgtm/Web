@@ -355,5 +355,7 @@ SATLibrary.manifest([
   { file: 'real-2026-06-asia-v5.js', v: '1', added: '2026-12-24' },
   { file: 'real-2026-11-us-v1.js', v: '1', added: '2026-12-24' },
   { file: 'real-2026-11-us-v2.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2026-05-asia-v1.js', v: '1', added: '2026-12-24' },
+  { file: 'real-2026-05-asia-v2.js', v: '1', added: '2026-12-24' },
 
 ]);
