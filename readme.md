@@ -38,7 +38,6 @@ Trên localhost có nút **"Use a local test account"** để đăng nhập th�
 ## Thêm đề
 - Đề miễn phí: file `tests/<id>.js` (xem cú pháp trong trang **Help**), thêm vào `tests/manifest.js` `{ file: '<id>.js', v: '1', added: 'YYYY-MM-DD' }`.
 - Đề Premium: thêm `premium: yes` vào front matter rồi chạy `node tools/premium/encrypt.mjs` (tự mã hóa vào `tests/premium/` và sửa manifest).
-- **Prediction Tests**: front matter `section: prediction`, `premium: yes`, `date: YYYY-MM` (tháng thi), một file chứa đủ 4 module (`## RW Module 1 | 32`, `## RW Module 2 | 32`, `## Math Module 1 | 35`, `## Math Module 2 | 35`), mỗi câu có `Skill:`. Chạy `node tools/premium/encrypt.mjs`, rồi `node tools/index-add.mjs` (thêm đề vào `tests/index.js` để web vẫn tải nhanh; thiếu bước này web chạy chế độ dự phòng, tải mọi file đề). Hình đặt ở `tests/images/<id>/`.
 - Hoặc dùng trang **#/admin → New test**: soạn có preview, bấm **Export .zip**, giải nén vào thư mục web.
 - Đề cũ (định dạng `SATLibrary.register({ id, source: String.raw\`...\` })`) chép thẳng vào `tests/`. Đề Premium cũ đã mã hóa bằng key cũ thì cần giải mã bằng key cũ rồi mã hóa lại bằng key mới.
 - **Xóa các đề mẫu** (`sample-*.js`, `words-in-context-1.js`, `algebra-a.js`, `tests/premium/*`) khi đã có đề thật.

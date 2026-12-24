@@ -485,13 +485,13 @@
         ? '<div class="pr-hero-price"><b>' + U.money(p1.price) + '</b><span>/month</span></div>' +
           '<p class="pr-hero-price2">or ' + U.money(p3.price) + ' for ' + p3.months + ' months</p>'
         : '';
-      var checksHtml = ['Real Question Bank', 'Advanced Tests', 'Full Practice Tests', 'Monthly Prediction Tests', 'Fresh tests right after each SAT'].map(function (c) {
+      var checksHtml = ['Real Question Bank', 'Advanced Tests', 'Full Practice Tests', 'Fresh tests right after each SAT'].map(function (c) {
         return '<li><span class="pr-hero-check">✓</span><span>' + U.esc(c) + '</span></li>';
       }).join('');
       return '<section class="pr-hero"><div class="pr-hero-eyebrow"><span class="pr-hero-star">☆</span>PREMIUM</div>' +
         '<h3>Unlock everything</h3>' +
         '<ul class="pr-hero-checks">' + checksHtml + '</ul>' +
-        '<p class="pr-hero-short">Question Bank, Advanced, Full &amp; Prediction Tests</p>' +
+        '<p class="pr-hero-short">Question Bank, Advanced &amp; Full Practice Tests</p>' +
         priceHtml +
         '<button type="button" class="pr-hero-upgrade" data-premium-pay>Upgrade to Premium</button>' +
         '<div class="pr-hero-compare"><button type="button" class="link-btn" data-premium-code>Unlock with a code</button>' +

@@ -13,7 +13,8 @@
     { re: /^\/challenge\/?$/, redirect: '#/real' },
     { re: /^\/elite\/?$/, redirect: '#/real' },
     { re: /^\/advanced\/?$/, view: 'advanced', nav: 'advanced' },
-    { re: /^\/prediction\/?$/, view: 'prediction', nav: 'prediction' },
+    /* Prediction Tests were removed 2026-12-24; old links go home. */
+    { re: /^\/prediction\/?$/, redirect: '#/' },
     { re: /^\/test\/([^/]+)$/, view: 'intro', nav: '', params: function (m) { return { id: decodeURIComponent(m[1]) }; } },
     { re: /^\/full\/([^/]+)$/, view: 'full', nav: 'practice', params: function (m) { return { key: decodeURIComponent(m[1]) }; } },
     { re: /^\/exam\/([^/]+)$/, view: 'exam', nav: '', params: function (m) { return { id: m[1] }; } },
@@ -27,14 +28,12 @@
     { re: /^\/builder(\/.*)?$/, redirect: function (m) { return '#/admin/builder' + (m[1] || ''); } }
   ];
 
-  /* Question Bank (drill builder) sits below Prediction Tests in the sidebar,
-     with a green star (user 2026-11-07: renamed from "Topic Tests"; position
-     moved twice — first to the top, then below Prediction Tests). */
+  /* Question Bank (drill builder) sits below Advanced Tests in the sidebar,
+     with a green star (user 2026-11-07: renamed from "Topic Tests"). */
   var NAV = [
     { id: 'practice', href: '#/', icon: 'book', label: 'Practice Tests' },
     { id: 'real', href: '#/real', icon: 'trophy', label: 'Real Tests' },
     { id: 'advanced', href: '#/advanced', icon: 'layers', label: 'Advanced Tests' },
-    { id: 'prediction', href: '#/prediction', icon: 'sparkles', label: 'Prediction Tests' },
     { id: 'topic', href: '#/topic', icon: 'bank', label: 'Question Bank' },
     { id: 'results', href: '#/results', icon: 'chart', label: 'My Results' },
     { id: 'help', href: '#/help', icon: 'help', label: 'Help' }
@@ -68,7 +67,6 @@
       ['Real Question Bank', false, true, '<span class="cmp-tag">7,000+ QUESTIONS</span>'],
       ['Advanced Tests', false, true, ''],
       ['2026 Practice Tests', false, true, ''],
-      ['Monthly Prediction Tests', false, true, ''],
       ['Fastest test updates', false, true, '<span class="cmp-tag is-new">NEW</span><small>Added as soon as each exam ends</small>']
     ];
     return rows.map(function (r) {
@@ -96,12 +94,11 @@
       '<li><span class="cmp-check">' + U.icon('check') + '</span><span>Real Question Bank<small>7,000+ questions</small></span></li>' +
       '<li><span class="cmp-check">' + U.icon('check') + '</span><span>Advanced Tests</span></li>' +
       '<li><span class="cmp-check">' + U.icon('check') + '</span><span>2026 Practice Tests</span></li>' +
-      '<li><span class="cmp-check">' + U.icon('check') + '</span><span>Monthly Prediction Tests</span></li>' +
       '<li><span class="cmp-check">' + U.icon('check') + '</span><span>Fastest test updates<small>Added as soon as each exam ends</small></span></li>' +
       '</ul></div>' +
       '<div class="cmp-right"><div class="cmp-eyebrow">FREE VS PREMIUM</div>' +
       '<h3>Practice like it&rsquo;s test day.</h3>' +
-      '<p class="cmp-sub">Real questions, harder tests and monthly predictions, all in one upgrade.</p>' +
+      '<p class="cmp-sub">Real questions, harder tests and the newest practice tests, all in one upgrade.</p>' +
       '<div class="cmp-table"><div class="cmp-head"><span>WHAT YOU GET</span>' +
       '<span class="cmp-col">FREE<br><b>0₫</b><small>Included with every account</small></span>' +
       '<span class="cmp-col is-prem">PREMIUM <span class="cmp-tag is-light">FULL ACCESS</span><br>' + priceHtml + '</span></div>' +
