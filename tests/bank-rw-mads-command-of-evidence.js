@@ -5099,7 +5099,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In the third graph (a human reading in a monotone), most listeners at the 20-minute mark judged the voice to be non-human, so they misidentified a human source.
+
+B and C don't match the chatbot graphs. D isn't supported across all three graphs.
 
 185.
 
@@ -5125,7 +5127,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that most musicians earn money in multiple ways. The tallest bars are two streams (1,594) and three streams (1,400), and hundreds more report four or more.
+
+A and B compare single bars without supporting \"multiple ways.\" C is about the top end only.
 
 186.
 
@@ -5161,7 +5165,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says arts events boost local economies, especially through visitors from away. Nonlocal attendees spent far more on lodging ($10.39 vs $0.29), gifts, and transportation.
+
+A is about child care, a tiny amount. B swaps the numbers. D is false: $13.14 is more than half of $24.60.
 
 187.
 
@@ -5194,7 +5200,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The theory uses the matched neutrino event to point to a source. Row 34 matches a cosmic ray detected in England with the potential source NGC 7679.
+
+A, C, and D mismatch the rows (for example, event 17 is 231 million ergs in Japan).
 
 188.
 
@@ -5238,7 +5246,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The proposal is that debates strongly affect voters. In 2000, support for the incumbent party fell by 3.52 points over the debate period, the largest change in the table.
+
+A and B compare small changes. D misstates the 1998 data.
 
 189.
 
@@ -5264,7 +5274,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that beavers protect wetlands during drought. Ponds with beavers grew from 15 to 165 hectares of open water, much more than ponds without them (10 to 80).
+
+B is true but less direct. C reverses the data. D isn't shown.
 
 190.
 
@@ -5290,7 +5302,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sierra Negra deforms 2.85 cm per month. Only Pacaya (3.35) is higher.
+
+Fernandina (0.55), Alcedo (0.25), and Maule (1.8) are all lower.
 
 191.
 
@@ -5320,7 +5334,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Cow milk has 3.6 g fat and 3.3 g protein. Camel milk (3.5 and 3.5) is the closest on both.
+
+Sheep and buffalo have much more fat. Goat has 4.5 g fat.
 
 192.
 
@@ -5344,7 +5360,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that the bird's song reaches beyond time and death. A: \"Thou wast not born for death, immortal Bird!\" heard in ancient days too.
+
+B and D are about death and sorrow. C describes the dark garden.
 
 193.
 
@@ -5383,7 +5401,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The blank needs another highly rated factor. Target customer and current fashion trends each received 3.20.
+
+B, C, and D mention lower-rated factors or claims the table doesn't show.
 
 194.
 
@@ -5407,7 +5427,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is about self-doubt and anxiety. \"Do I dare?\" repeated, and his worry about a bald spot, show both.
+
+A, C, and D describe streets, routine, or smoke.
 
 195.
 
@@ -5431,7 +5453,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the population is declining and its future is in doubt. Successful reintroductions creating self-sustaining groups weaken that concern.
+
+A, B, and C make the outlook worse.
 
 196.
 
@@ -5455,7 +5479,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis links navigation to magnetic sensing. Birds unable to navigate when the magnetic field was changed shows they depend on it.
+
+B shows no effect. A is about smell. D is a different species.
 
 197.
 
@@ -5479,7 +5505,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The theme is how choices shape a life. \"I took the one less traveled by, / And that has made all the difference\" shows a choice and its impact.
+
+A and B set the scene. C hints at reflection but not the impact.
 
 198.
 
@@ -5503,7 +5531,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The theme is nature lifting the spirit. The remembered daffodils \"flash upon that inward eye / Which is the bliss of solitude.\"
+
+A and D describe loneliness or a vacant mood. B is the first sighting.
 
 199.
 
@@ -5527,7 +5557,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim stresses lasting love after her death. Nothing \"can ever dissever my soul from the soul\" of Annabel Lee.
+
+A, B, and C express love or grief but not unbreakable devotion.
 
 200.
 
@@ -5551,7 +5583,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is about deceptive beauty and ancient, still-powerful temptation. A: \"Gaze not upon her till thou dream her fair... Adept in arts grown old yet ever new.\"
+
+B and C show her cruelty. D shows her downfall.
 
 201.
 
@@ -5575,7 +5609,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The theme is making beauty last through poetry. \"So long lives this, and this gives life to thee\": the poem keeps the beloved alive.
+
+A and D describe summer. B promises lasting beauty without saying the poem causes it.
 
 202.
 
@@ -5599,7 +5635,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that time is a relentless force but as natural as the sea. D: time \"drills me, drives through bone and vein, / So water bends the seaweeds.\"
+
+A and B show time but not its natural inevitability so fully. C shows only the tide.
 
 203.
 
@@ -5623,7 +5661,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The theme is inner turmoil and indecision. \"Do I dare / Disturb the universe?\" shows him unable to act.
+
+A, C, and D set a scene or describe routine.
 
 204.
 
@@ -5647,7 +5687,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is about the soul longing for a higher, eternal place. The dead \"arise from their graves and aspire\" to where the sun-flower wants to go.
+
+A and D show weariness and seeking but not rising to a higher place. B is about earthly loss.
 
 205.
 
@@ -5671,7 +5713,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined part stresses strength and self-mastery. \"I am the master of my fate, / I am the captain of my soul.\"
+
+A sets the darkness. B and C show resilience, but D states self-mastery most directly.
 
 206.
 
@@ -5695,7 +5739,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is about numbness and uniform reactions after pain. \"A formal feeling comes / The Nerves sit ceremonious, like Tombs.\"
+
+A shows confusion. C and D describe later stages.
 
 207.
 
@@ -5719,7 +5765,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The theme is despair and the supernatural. His soul, under the raven's shadow, \"shall be lifted—nevermore!\"
+
+A and C set the mood. B is the raven's word but doesn't show his despair.
 
 208.
 
@@ -5743,7 +5791,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Chen predicts technology both creates and destroys jobs across sectors. Rivera found job creation and Kumar found jobs made obsolete: both effects.
+
+B, C, and D don't show both creation and loss.
 
 209.
 
@@ -5767,7 +5817,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lee predicts wind investment reduces fossil fuel imports. Heavy investors seeing a steady decline in imports supports it.
+
+A shows no change. C and D bring in other factors.
 
 210.
 
@@ -5791,7 +5843,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis links song complexity to high rank. A whale with very complex songs at the center of the group and followed by others fits that.
+
+A and B contradict it. D is about juveniles.
 
 211.
 
@@ -5815,7 +5869,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The theory says coaching adds to weight loss. Coached participants losing more weight on average supports it.
+
+A and D show no difference. B is about motivation.
 
 212.
 
@@ -5839,7 +5895,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The theory is that patient-centered care improves outcomes. Quicker recovery and fewer complications are better outcomes.
+
+A and C are satisfaction and visits. D is about tests.
 
 213.
 
@@ -5863,7 +5921,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Cheng says mammoths lived in the high Arctic. Isotopes showing an Arctic plant diet supports that.
+
+A points the other way. C and D don't show Arctic living.
 
 214.
 
@@ -5887,7 +5947,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Zhou concluded dinosaur diversity was large. Fragments with features of many distinct species show diversity.
+
+B suggests few species. C and D are about age or distribution.
 
 215.
 
@@ -5911,7 +5973,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis says broad-field birds are less disoriented by city light. The narrow-field sparrow hit lit buildings more often than the broad-field warbler.
+
+A shows the warbler struggling. C and D don't compare disorientation.
 
 216.
 
@@ -5935,7 +5999,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Longer sleep signals relaxation. Babies in the lavender nursery had longer uninterrupted sleep.
+
+A suggests restlessness. B is the nurses' opinion. D is a control.
 
 217.
 
@@ -5959,7 +6025,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Chase doubts that raw pounds show which diet works better. If relative loss differs once starting weight is considered, the 10 vs 5 pounds comparison is misleading.
+
+A, B, and D raise other issues, not the overlooked factor in comparing the averages.
 
 218.
 
@@ -5992,7 +6060,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The example must be a Southern California nation under 50 square miles. The Cahuilla Band covers 28.93 square miles.
+
+A and D belong to other tribes. C (53.68) is another tribe and over 50.
 
 219.
 
@@ -6018,7 +6088,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Natural regrowth means forest cover increased. All classes gained forest area from 1979 to 2000.
+
+C shows loss. B and D compare classes without showing regrowth.
 
 220.
 
@@ -6049,7 +6121,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Taurine's only alternate source is synthetic supplements, and taurine is needed for bile production. A vegan who avoids man-made supplements could lack bile.
+
+B12 also comes from enriched grains and yeast, DHA from microalgae, so A, C, and D have non-synthetic options.
 
 221.
 
@@ -6073,7 +6147,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that this exhibit stands out for its range of disciplines. A painter, a photographer, and a mixed-media artist show that range.
+
+D shows the other exhibit was all photography but not this one's range. A and C are unrelated.
 
 222.
 
@@ -6105,5 +6181,7 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The table lists La Iglesia as built 1,100 to 1,500 years ago.
+
+The other choices belong to other pyramids.
 `});
