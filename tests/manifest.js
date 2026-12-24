@@ -194,7 +194,7 @@ SATLibrary.manifest([
   { file: 'bank-rw-mads-words-in-context.js', v: '10', added: '2026-11-08' },
   { file: 'bank-rw-vachuyende-boundaries.js', v: '5', added: '2026-11-08' },
   { file: 'bank-rw-vachuyende-central-ideas-and-details.js', v: '4', added: '2026-11-08' },
-  { file: 'bank-rw-vachuyende-command-of-evidence.js', v: '6', added: '2026-11-08' },
+  { file: 'bank-rw-vachuyende-command-of-evidence.js', v: '7', added: '2026-11-08' },
   { file: 'bank-rw-vachuyende-cross-text-connections.js', v: '2', added: '2026-11-08' },
   { file: 'bank-rw-vachuyende-form-structure-and-sense.js', v: '2', added: '2026-11-08' },
   { file: 'bank-rw-vachuyende-inferences.js', v: '3', added: '2026-11-08' },
