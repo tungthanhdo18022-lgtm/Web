@@ -1209,13 +1209,20 @@ Explanation: The slope of line $q$ is $-\frac{1}{8}$, so a perpendicular line ha
 
 18.
 
-An object is launched into the air from the top of a building with a height of 72 feet. According to a quadratic model, 3 seconds after it is launched, it reaches its maximum height of 216 feet above ground level. Write an equation for its height $h(t)$, in feet, above ground level $t$ seconds after launch.
+An object is launched into the air from the top of a building with a height of 72 feet. According to a quadratic model, 3 seconds after it is launched, it reaches its maximum height of 216 feet above ground level. Which equation gives its height $h(t)$, in feet, above ground level $t$ seconds after launch?
 
-Answer: $h(t) = -16t^2 + 96t + 72$
+A. $h(t) = -16t^2 + 72$
+B. $h(t) = -16t^2 + 96t + 72$
+C. $h(t) = -16t^2 + 96t + 216$
+D. $h(t) = -16t^2 - 96t + 72$
+
+Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: The vertex form is $h(t) = a(t - 3)^2 + 216$ with $h(0) = 72$, so $9a + 216 = 72$ and $a = -16$; thus $h(t) = -16(t - 3)^2 + 216 = -16t^2 + 96t + 72$. In the vertex form, 3 is the time of the highest point and 216 is the greatest height. The height at the start, 72, helps us find $a$. Check: $h(3) = -144 + 288 + 72 = 216$.
+Explanation: Choice B is correct. The highest point is at 3 seconds and 216 feet, so write $h(t) = a(t - 3)^2 + 216$. The start height is 72, so $h(0) = 72$: $9a + 216 = 72$, and $a = -16$. Then $h(t) = -16(t - 3)^2 + 216 = -16t^2 + 96t + 72$. Check: $h(3) = -144 + 288 + 72 = 216$.
+
+A quick way: $h(0)$ must be 72, so Choice C is wrong. Then test $h(3) = 216$: Choice A gives $-72$ and Choice D gives $-360$, so only Choice B works.
 
 19.
 
@@ -1239,13 +1246,20 @@ Explanation: $|18 - 2x| = 54$ gives $18 - 2x = 54$ or $18 - 2x = -54$, so $x = -
 
 21.
 
-For the linear function $f$, $f(5) = 26$ and $f(10) = 1$. Write an equation defining $f$?
+For the linear function $f$, $f(5) = 26$ and $f(10) = 1$. Which equation defines $f$?
 
-Answer: $f(x) = -5x + 51$
+A. $f(x) = -5x + 26$
+B. $f(x) = -\frac{1}{5}x + 27$
+C. $f(x) = 5x + 1$
+D. $f(x) = -5x + 51$
+
+Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: The slope is $\frac{1 - 26}{10 - 5} = -5$, so $f(x) = -5x + b$ with $26 = -25 + b$, giving $b = 51$; thus $f(x) = -5x + 51$. Check both points: $-5(5) + 51 = 26$ and $-5(10) + 51 = 1$.
+Explanation: Choice D is correct. The slope is $\frac{1 - 26}{10 - 5} = -5$, so $f(x) = -5x + b$. Use $f(5) = 26$: $-25 + b = 26$, so $b = 51$ and $f(x) = -5x + 51$. Check: $-5(5) + 51 = 26$ and $-5(10) + 51 = 1$.
+
+Choice A uses 26 as $b$, but 26 is the value at $x = 5$, not at $x = 0$. Choice B works for $x = 5$ but gives 25, not 1, for $x = 10$. Choice C has the wrong sign for the slope.
 
 22.
 
@@ -1461,13 +1475,20 @@ Explanation: The organization earns $\$55 - \$19 = \$36$ per person after food, 
 
 14.
 
-The cost of renting a piece of equipment is \$34n for the first day and \$17n for each additional day, where $n$ is a positive integer. Write a function giving the cost $C(x)$ of renting this equipment for $x$ days?
+The cost of renting a piece of equipment is \$34n for the first day and \$17n for each additional day, where $n$ is a positive integer. Which function gives the cost $C(x)$, in dollars, of renting this equipment for $x$ days?
 
-Answer: $C(x) = 17nx + 17n$
+A. $C(x) = 17nx$
+B. $C(x) = 17nx + 34n$
+C. $C(x) = 17nx + 17n$
+D. $C(x) = 34nx - 17n$
+
+Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: For $x$ days the cost is $\$34n + \$17n(x - 1) = 17nx + 17n$ dollars, so $C(x) = 17nx + 17n$. The first day is already paid with $34n$, so only $x - 1$ days cost $17n$. Check with $x = 1$: $17n + 17n = 34n$.
+Explanation: Choice C is correct. The first day costs $34n$ dollars. The other $x - 1$ days cost $17n$ dollars each. So $C(x) = 34n + 17n(x - 1) = 17nx + 17n$. Check: 1 day costs $17n + 17n = 34n$, and 2 days cost $34n + 17n = 51n$.
+
+Choice A gives only $17n$ for 1 day. Choice B counts the first day twice, so 1 day costs $51n$. Choice D gives $17n$ for 1 day.
 
 15.
 
@@ -1549,13 +1570,18 @@ Explanation: At $x = -7$, $y^2 = 64 - 49 = 15$, and $y < 0$ gives $y = -\sqrt{15
 
 $h(x) = a(x + 68)(x + r)(x + s)$
 
-The polynomial function $h$ is defined by the given equation, where $a$, $r$, and $s$ are positive constants. The graph of $y = h(x)$ intersects the $x$-axis at exactly three points. Can the information given determine whether $r$ is greater than $s$?
+The polynomial function $h$ is defined by the given equation, where $a$, $r$, and $s$ are positive constants. The graph of $y = h(x)$ intersects the $x$-axis at exactly three points. Which statement about $r$ and $s$ must be true?
 
-Answer: No
+A. $r$ is greater than $s$.
+B. $r$ is less than $s$.
+C. $r$ is equal to $s$.
+D. There is not enough information to tell whether $r$ is greater than $s$.
+
+Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: The three $x$-intercepts are $-68$, $-r$, and $-s$, but nothing in the given information compares $r$ and $s$, so the answer is No. For example, $r = 1$ and $s = 2$ is possible, but $r = 2$ and $s = 1$ is possible too. Both give the same graph, so we cannot know which one is greater.
+Explanation: Choice D is correct. The graph crosses the $x$-axis at $-68$, $-r$, and $-s$. Three different points means that $r$ and $s$ are different numbers, so Choice C is wrong. But nothing tells us which one is greater. For example, $r = 1$ and $s = 2$ works, and $r = 2$ and $s = 1$ works too; both give the same graph. So Choices A and B do not have to be true.
 
 21.
 

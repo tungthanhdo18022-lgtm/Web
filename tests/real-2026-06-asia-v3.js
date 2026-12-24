@@ -774,11 +774,13 @@ A. Belgravia, published
 B. Belgravia published
 C. Belgravia; published
 D. Belgravia. Published
-Answer: A
+Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The magazine name 'Belgravia' is followed by the participial phrase 'published from 1866 to 1899...' — an appositive set off by a comma: 'Belgravia, published' (A). No punctuation runs the phrases together, a semicolon wrongly splits the sentence, and a period creates a fragment.
+Explanation: Choice D is correct. The first sentence is complete: Gabriele “tracks the … dissemination of works … via the magazine Belgravia.” The next sentence starts with a describing phrase, “Published from 1866 to 1899 and distributed …,” and its subject and verb are “this magazine helped.” A period separates the two sentences.
+
+Choices A and B join two complete sentences with only a comma or with nothing. Choice C uses a semicolon, but a long list with semicolons comes right after it, so the sentence would be confusing; a period is the clear choice.
 
 21.
 
@@ -789,11 +791,13 @@ A. 1906—roughly six weeks earlier. Page’s
 B. 1906. Roughly six weeks earlier, Page’s
 C. 1906 roughly six weeks earlier, Page’s
 D. 1906—roughly six weeks earlier—Page’s
-Answer: D
+Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The printed key is D: '1906—roughly six weeks earlier—Page's.' The date needs an em-dash pair to set off 'roughly six weeks earlier' as a parenthetical between '1906' and the possessive 'Page's,' whose model was destroyed. This is a strong-change (a) candidate: the blind solve prefers A ('1906—roughly six weeks earlier. Page's'); the key is published as printed.
+Explanation: Choice A is correct. The first sentence ends with the date of the patent, and the dash adds a comment about it: April 10, 1906, was “roughly six weeks earlier” than May 22, 1906. Then a period ends the sentence, and a new one starts: “Page’s only model had been suspiciously destroyed ….”
+
+Choice D uses two dashes, so nothing separates the two complete sentences. Choice B says that the model was destroyed six weeks earlier, but the text says this happened on the way to the 1904 World’s Fair. Choice C has the same wrong meaning and also joins two sentences with no correct punctuation.
 
 22.
 
@@ -1163,7 +1167,7 @@ Answer: 507
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: The slope is $r=\frac{−156−78}{9−(−9)}=\frac{−234}{18}=−13$. From $f(−9)=78$: $78=−13(−9)+s$, so $s=−39$. Then $rs=(−13)(−39)=507$. NOTE: the bank gives 432 for this question, which is wrong (or a different variant) — the printed key 507 is verified by the table and is published as printed.
+Explanation: The slope is $r=\frac{−156−78}{9−(−9)}=\frac{−234}{18}=−13$. From $f(−9)=78$: $78=−13(−9)+s$, so $s=−39$. Then $rs=(−13)(−39)=507$.
 
 19.
 

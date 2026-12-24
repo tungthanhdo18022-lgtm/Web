@@ -923,13 +923,13 @@ A. in other words;
 B. regardless;
 C. for instance;
 D. however;
-Answer: A
+Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Choice A is correct. The first clause says the researchers “did not perform this analysis on all such ungulates.” The second clause states the same limit in more exact terms: they “focused exclusively on elk in Wyoming.” “In other words” signals that the second clause restates and clarifies the first.
+Explanation: Choice D is correct. Look at the semicolon: the transition stays with the part before it, so it links that part to the sentence before. The first sentence makes it sound as if the study was about North American ungulates in general. The next one limits this: the researchers did not study all of them. “However” marks this contrast. After the semicolon, the text explains what they studied instead.
 
-Choice C (“for instance”) would introduce one example of the first clause, but focusing only on elk is not an example; it is the whole scope of the study. Choice B (“regardless”) means “despite that,” but nothing is being set aside. Choice D (“however”) signals a contrast, but the second clause confirms the first rather than going against it.
+Choice A (“in other words”) looks right because the two parts of this sentence are close in meaning, but the semicolon would attach it to the first part, which does not restate the sentence before. Choice C (“for instance”) needs an example, and Choice B (“regardless”) means “no matter what”; neither fits.
 
 25.
 

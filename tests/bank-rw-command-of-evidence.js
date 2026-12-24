@@ -14195,11 +14195,13 @@ A. The Chromis latus, with the widest head and mouth, successfully evades half o
 B. Some Narrowface Chromis angustus exhibited a lower success rate at avoiding obstacles than other Chromis angustus.
 C. Despite their low sensitivity to water pressure, some Broadface Chromis latus successfully circumvented all of the obstacles.
 D. The Mediumface Chromis mediocris and the Broadface Chromis latus showed similar rates of collisions with obstacles, both struggling to avoid obstructions.
-Answer: C
+Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice C is correct. The hypothesis is that fish more sensitive to water pressure will avoid obstacles better, which predicts that the Broadface Chromis, the least sensitive species, should do worst. Broadface fish avoiding every obstacle despite their “low sensitivity” runs directly against that prediction. Choice A gives a moderate result with no comparison, Choice B describes variation within one species, and Choice D shows the two less sensitive species both struggling, which does not contradict the idea that sensitivity helps.
+Explanation: Choice D is correct. The hypothesis is that fish that sense water pressure better will also avoid obstacles better. The Mediumface fish are more sensitive than the Broadface fish, so the hypothesis predicts that they should hit fewer obstacles. In Choice D, the two species hit obstacles at similar rates and both had trouble. This means that better sensitivity did not help, which challenges the hypothesis.
+
+Choice A gives the result for only one species, so there is nothing to compare it with. Choice B compares fish within the same species. Choice C says only that “some” Broadface fish did well; a few successful fish do not show how the species does overall compared with the others.
 
 36.
 

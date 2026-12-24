@@ -23,7 +23,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Choice C is correct. \"Strength and ingenuity\" pairs physical effort with cleverness. Ingenuity here means inventiveness: finding clever ways through the crowd.
+Explanation: Choice C is correct. “Strength and ingenuity” pairs physical effort with cleverness. Ingenuity here means inventiveness: finding clever ways through the crowd.
 
 A and D mean general intelligence. B means physical skill with the hands, which doesn't match ingenuity's meaning of cleverness.
 
@@ -74,7 +74,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Choice B is correct. The example tests how common \"receive\" is. Ubiquity means being widespread.
+Explanation: Choice B is correct. The example tests how common “receive” is. Ubiquity means being widespread.
 
 A, C, and D don't mean frequency.
 
@@ -210,7 +210,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice C is correct. \"Did not exhibit great skill\" means the tailoring wasn't impressive or praiseworthy.
+Explanation: Choice C is correct. “Did not exhibit great skill” means the tailoring wasn't impressive or praiseworthy.
 
 A, B, and D refer to physical size.
 
@@ -263,7 +263,7 @@ Skill: Words in Context
 Difficulty: Easy
 Explanation: Choice D is correct. Wind songs are flowing and keep going, unlike the fixed bird song. Fluent here means continuous, or flowing.
 
-A and B don't fit. C overlaps with \"unguided,\" which the poem lists separately.
+A and B don't fit. C overlaps with “unguided,” which the poem lists separately.
 
 16.
 
@@ -329,7 +329,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice D is correct. The source \"does not inherently impact\" the truth of a claim, so it is immaterial (irrelevant).
+Explanation: Choice D is correct. The source “does not inherently impact” the truth of a claim, so it is immaterial (irrelevant).
 
 A, B, and C don't mean irrelevant.
 
@@ -365,7 +365,7 @@ Skill: Words in Context
 Difficulty: Hard
 Explanation: Choice C is correct. The exchange focuses on domestic firms, so it reflects conditions peculiar to (specific to) Morocco.
 
-A means unrelated. B and D don't fit \"unique local scenarios.\"
+A means unrelated. B and D don't fit “unique local scenarios.”
 
 22.
 
@@ -414,9 +414,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Choice D is correct. \"Intergeneric\" works blur categories, so they are hard to define: indefinable.
+Explanation: Choice D is correct. “Intergeneric” works blur categories, so they are hard to define: indefinable.
 
-A, B, and C contradict \"elusive.\"
+A, B, and C contradict “elusive.”
 
 25.
 
@@ -465,7 +465,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice B is correct. Our understanding is \"simply speculative,\" so their original view remains obscure (unclear).
+Explanation: Choice B is correct. Our understanding is “simply speculative,” so their original view remains obscure (unclear).
 
 A and C mean certain or fixed. D describes people, not perceptions.
 
@@ -688,7 +688,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice C is correct. \"This trait\" refers to his restless way of moving, a characteristic or attribute.
+Explanation: Choice C is correct. “This trait” refers to his restless way of moving, a characteristic or attribute.
 
 A, B, and D don't fit.
 
@@ -909,7 +909,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Choice B is correct. The warnings were \"foresightful,\" so they were prophetic (they predicted the crisis).
+Explanation: Choice B is correct. The warnings were “foresightful,” so they were prophetic (they predicted the crisis).
 
 A, C, and D don't mean predictive.
 
@@ -943,7 +943,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Choice A is correct. \"This consistency\" means that on a global scale nature is reliable.
+Explanation: Choice A is correct. “This consistency” means that on a global scale nature is reliable.
 
 B, C, and D don't mean consistency.
 
@@ -1098,7 +1098,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Choice C is correct. The study showed that up to half of hunters were women, which disproves the belief that their involvement was trifling (minor).
 
-A, B, and D don't contrast with \"half.\"
+A, B, and D don't contrast with “half.”
 
 65.
 
@@ -1132,7 +1132,7 @@ Skill: Words in Context
 Difficulty: Medium
 Explanation: Choice A is correct. Collectors who once focused on one era now want broad, comprehensive collections.
 
-B, C, and D don't contrast with \"specific eras.\"
+B, C, and D don't contrast with “specific eras.”
 
 67.
 
@@ -1164,7 +1164,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Choice C is correct. \"Captivating\" signals something attractive: the allure of many interpretations.
+Explanation: Choice C is correct. “Captivating” signals something attractive: the allure of many interpretations.
 
 A, B, and D are negative.
 
@@ -1181,7 +1181,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Choice B is correct. \"Nevertheless\" contrasts with the earlier muddle, so the text becomes clearer: intelligible.
+Explanation: Choice B is correct. “Nevertheless” contrasts with the earlier muddle, so the text becomes clearer: intelligible.
 
 A, C, and D don't contrast with muddled.
 
@@ -1198,7 +1198,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Choice C is correct. \"Undergone a great deal\" means experienced a lot of hardship.
+Explanation: Choice C is correct. “Undergone a great deal” means experienced a lot of hardship.
 
 A, B, and D don't fit.
 

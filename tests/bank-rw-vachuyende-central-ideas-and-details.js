@@ -42,7 +42,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Choice C is correct. The text says each method has benefits, and conflicting results mean at least one study missed a factor. So each method has limits that can affect reliability.
 
-A favors one method. B says results are irreconcilable. D says both studies are flawed, but the text says \"at least one.\"
+A favors one method. B says results are irreconcilable. D says both studies are flawed, but the text says “at least one.”
 
 3.
 
@@ -110,7 +110,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Choice D is correct. Styles is rich and involved in politics, and the Governor \"brightened at once\" when Styles came. He is influential and reassuring.
+Explanation: Choice D is correct. Styles is rich and involved in politics, and the Governor “brightened at once” when Styles came. He is influential and reassuring.
 
 A, B, and C aren't supported.
 
@@ -307,7 +307,7 @@ Skill: Central Ideas and Details
 Difficulty: Hard
 Explanation: Choice A is correct. The problem is too much contradictory evidence, so strong cases exist for both authors.
 
-B and D aren't stated. C contradicts \"not from a lack of evidence.\"
+B and D aren't stated. C contradicts “not from a lack of evidence.”
 
 18.
 
@@ -543,7 +543,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Choice D is correct. Whig materials said women's attendance \"elevated the moral stature of the party.\"
+Explanation: Choice D is correct. Whig materials said women's attendance “elevated the moral stature of the party.”
 
 A, B, and C overstate or misstate the claims.
 
@@ -681,7 +681,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Choice B is correct. It is \"easier to make up your mind that your neighbour is good for nothing\" than to revise that opinion.
+Explanation: Choice B is correct. It is “easier to make up your mind that your neighbour is good for nothing” than to revise that opinion.
 
 A, C, and D aren't supported.
 
@@ -732,7 +732,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Choice B is correct. \"Cocoa\" traces to Nahuatl, \"alpaca\" to Quechua.
+Explanation: Choice B is correct. “Cocoa” traces to Nahuatl, “alpaca” to Quechua.
 
 A, C, and D aren't stated.
 
@@ -946,7 +946,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Choice C is correct. Past the viaduct, the Seine spreads out \"as though it had regained space and liberty\" and becomes peaceful, so it was confined in Paris.
+Explanation: Choice C is correct. Past the viaduct, the Seine spreads out “as though it had regained space and liberty” and becomes peaceful, so it was confined in Paris.
 
 A, B, and D aren't stated.
 

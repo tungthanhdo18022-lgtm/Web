@@ -4160,11 +4160,11 @@ Explanation: Choice C is correct. In the graph, the line starts at 13 ounces and
 48.
 
 Line $k$ contains the points $(−3, −60)$, $(v, 0)$, and $(5, 76)$. What is the value of $v$?
-Answer: 0.529
+Answer: 9/17
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: The correct answer is 0.529. Slope from $(-3, -60)$ and $(5, 76)$: $\frac{76 - (-60)}{5 - (-3)} = \frac{136}{8} = 17$.
+Explanation: The correct answer is 9/17. Slope from $(-3, -60)$ and $(5, 76)$: $\frac{76 - (-60)}{5 - (-3)} = \frac{136}{8} = 17$.
 
 Using $(-3, -60)$ and $(v, 0)$: $\frac{0 - (-60)}{v - (-3)} = 17$, so $v + 3 = \frac{60}{17}$.
 

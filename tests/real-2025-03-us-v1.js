@@ -692,7 +692,7 @@ A. Professor Serebryakov asks Vanya to leave the room, saying, “For the sake o
 B. Vanya says to Professor Serebryakov, “For twenty-five years I have managed [the country estate], and have sent you the returns from it like the most honest of servants, and you have never given me one single word of thanks for my work, not once—neither in my youth nor now.”
 C. Vanya says of Professor Serebryakov, “He is everlastingly whining about his hard lot, though, as a matter of fact, he is extraordinarily lucky.”
 D. Professor Serebryakov says to Helena, “It is funny that everybody listens to [Vanya] and his old idiot of a mother, but the moment I open my lips you all begin to feel ill-treated.”
-Answer: B
+Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium

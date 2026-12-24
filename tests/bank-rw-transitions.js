@@ -3167,13 +3167,13 @@ A. regardless;
 B. in other words;
 C. for instance;
 D. however;
-Answer: B
+Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Choice B is correct. The first clause says the researchers “did not perform this analysis on all such ungulates.” The second clause says the same thing in a more specific, positive way: they “focused exclusively on pronghorns and wild horses in New Mexico.” “In other words” signals this restatement.
+Explanation: Choice D is correct. Look at the semicolon: the transition stays with the part before it, so it links that part to the sentence before. The first sentence makes it sound as if the study was about North American ungulates in general. The next one limits this: the researchers did not study all of them. “However” marks this contrast. After the semicolon, the text explains what they studied instead.
 
-Choice A (“regardless”) would mean the second clause holds despite the first, but there is nothing to disregard. Choice C (“for instance”) is wrong because focusing on two species is not an example of not analyzing all ungulates; it is a clarification of it. Choice D (“however”) signals a contrast, but the two clauses agree.
+Choice B (“in other words”) looks right because the two parts of this sentence are close in meaning, but the semicolon would attach it to the first part, which does not restate the sentence before. Choice C (“for instance”) needs an example, and Choice A (“regardless”) means “no matter what”; neither fits.
 
 26.
 
@@ -3699,13 +3699,13 @@ A. for instance;
 B. regardless;
 C. however;
 D. in other words;
-Answer: D
+Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Choice D is correct. The first clause says the researchers “did not perform this analysis on all such ungulates.” The second clause states the same limit in more exact terms: they “focused exclusively on elk in Wyoming.” “In other words” signals that the second clause restates and clarifies the first.
+Explanation: Choice C is correct. Look at the semicolon: the transition stays with the part before it, so it links that part to the sentence before. The first sentence makes it sound as if the study was about North American ungulates in general. The next one limits this: the researchers did not study all of them. “However” marks this contrast. After the semicolon, the text explains what they studied instead.
 
-Choice A (“for instance”) would introduce one example of the first clause, but focusing only on elk is not an example; it is the whole scope of the study. Choice B (“regardless”) means “despite that,” but nothing is being set aside. Choice C (“however”) signals a contrast, but the second clause confirms the first rather than going against it.
+Choice D (“in other words”) looks right because the two parts of this sentence are close in meaning, but the semicolon would attach it to the first part, which does not restate the sentence before. Choice A (“for instance”) needs an example, and Choice B (“regardless”) means “no matter what”; neither fits.
 
 60.
 
@@ -4411,11 +4411,13 @@ A. however;
 B. regardless;
 C. in other words;
 D. for instance;
-Answer: C
+Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Choice C is correct. Saying the researchers “did not perform this analysis on all such ungulates” and saying they “focused exclusively on wild horses” express the same idea in two ways, the second more specifically. “In other words” signals this restatement. “However” and “regardless” signal contrast, and “for instance” would introduce one example among several, but the wild horses were the only animals studied.
+Explanation: Choice A is correct. Look at the semicolon: the transition stays with the part before it, so it links that part to the sentence before. The first sentence makes it sound as if the study was about North American ungulates in general. The next one limits this: the researchers did not study all of them. “However” marks this contrast. After the semicolon, the text explains what they studied instead.
+
+Choice C (“in other words”) looks right because the two parts of this sentence are close in meaning, but the semicolon would attach it to the first part, which does not restate the sentence before. Choice D (“for instance”) needs an example, and Choice B (“regardless”) means “no matter what”; neither fits.
 
 106.
 
@@ -6617,15 +6619,13 @@ A. Granted,
 B. Again and again,
 C. Specifically,
 D. To that end,
-Answer: A
+Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Choice A is correct. The first sentence says the prime meridian was “originally determined using astronomically derived coordinates.” The next sentence admits a point that might seem to weaken that original placement (later calculations revealed “increasingly precise coordinates”) and then counters it with “yet the prime meridian remained unchanged” until the 1980s.
+Explanation: Choice B is correct. The text says that “as decades passed, new calculations would reveal increasingly precise coordinates.” This happened many times over many years, so “Again and again” fits.
 
-“Granted” is the transition that concedes a point before a counterpoint, and it pairs naturally with “yet” in this sentence.
-
-Choice B (“Again and again”) suggests repeating an action from the first sentence, but the first sentence describes a single original determination. Choice C (“Specifically”) would introduce a detail about how the coordinates were originally derived, which this sentence does not give. Choice D (“To that end”) signals an action taken toward a goal, but the first sentence states no goal that the later calculations served.
+Choice A (“Granted”) looks possible because “yet” comes later, but “granted” is used to admit something against a point that the writer has just made, and the first sentence only tells how the meridian was first set. Choice C (“Specifically”) would give a detail about the first method, but the text moves on to later years. Choice D (“To that end”) needs a goal, and no goal is given.
 
 90.
 

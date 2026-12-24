@@ -1027,11 +1027,11 @@ Explanation: Simplify: $\frac{6x^{22}}{18x^5}=\frac{1}{3}x^{22-5}=\frac{1}{3}x^{
 $C(t)=220\left(\dfrac{52}{51}\right)^{2t-12}+8$
 
 The function $C$ gives the estimated number of cephalopods, a class of marine animal, in a certain area, where $t$ is the number of months since a study began. How many months after the study began was the number of cephalopods in the area estimated to be 228?
-Answer: 12
+Answer: 6
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: Setting $C(t)=228$ gives $220\left(\frac{52}{51}\right)^{2t-12}+8=228$, so $\left(\frac{52}{51}\right)^{2t-12}=1$. A power equals 1 only when its exponent is 0, so $2t-12=0$ and $t=6$. Note: the printed answer key for this test gives 12; this question is flagged in the audit as a possible key error (proposed answer 6).
+Explanation: The correct answer is 6. Set $C(t)=228$: $220\left(\frac{52}{51}\right)^{2t-12}+8=228$. Subtract 8 and divide by 220: $\left(\frac{52}{51}\right)^{2t-12}=1$. A power of this number equals 1 only when the exponent is 0, so $2t-12=0$ and $t=6$. Watch out: 12 is the number in the exponent, not the number of months.
 
 11.
 

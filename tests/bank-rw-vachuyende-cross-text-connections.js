@@ -395,7 +395,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Choice D is correct. Text 1 resists the \"historical fiction\" label because it implies shallowness. Text 2 says that view of the genre is a misunderstanding.
+Explanation: Choice D is correct. Text 1 resists the “historical fiction” label because it implies shallowness. Text 2 says that view of the genre is a misunderstanding.
 
 A and B aren't Text 2's concern. C contradicts Text 2's defense of the genre.
 
@@ -416,7 +416,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Choice D is correct. Text 1 resists the \"historical fiction\" label as too limited. Text 2 argues the genre can be deep, so that dissatisfaction misunderstands the genre.
+Explanation: Choice D is correct. Text 1 resists the “historical fiction” label as too limited. Text 2 argues the genre can be deep, so that dissatisfaction misunderstands the genre.
 
 A, B, and C aren't Text 2's point.
 

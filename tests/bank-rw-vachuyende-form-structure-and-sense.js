@@ -23,9 +23,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Choice B is correct. The subject \"John Fox\" needs a main verb. \"Stressed\" gives one: \"John Fox... stressed the importance...\"
+Explanation: Choice B is correct. The subject “John Fox” needs a main verb. “Stressed” gives one: “John Fox... stressed the importance...”
 
-A (who stressed) and C (stressing) leave no main verb. D adds \"and\" with nothing to join.
+A (who stressed) and C (stressing) leave no main verb. D adds “and” with nothing to join.
 
 2.
 
@@ -40,7 +40,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Choice C is correct. The second clause, \"Doris Kearns Goodwin... defended Kushner's script,\" needs a finite verb after \"and.\"
+Explanation: Choice C is correct. The second clause, “Doris Kearns Goodwin... defended Kushner's script,” needs a finite verb after “and.”
 
 A, B, and D leave the clause without a main verb.
 
@@ -57,7 +57,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Choice D is correct. \"The survey results\" needs a main verb: \"The survey results make clear...\"
+Explanation: Choice D is correct. “The survey results” needs a main verb: “The survey results make clear...”
 
 A, B, and C produce a fragment with no main verb.
 
@@ -74,9 +74,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice D is correct. The subject \"Managers who have received this training\" needs the main verb \"pass\"; \"then\" just shows sequence.
+Explanation: Choice D is correct. The subject “Managers who have received this training” needs the main verb “pass”; “then” just shows sequence.
 
-A and B use \"and,\" which joins \"pass\" to the relative clause and leaves no main verb. C uses a participle.
+A and B use “and,” which joins “pass” to the relative clause and leaves no main verb. C uses a participle.
 
 5.
 
@@ -91,7 +91,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Choice D is correct. \"More than 60 percent... came from...\" needs a finite verb.
+Explanation: Choice D is correct. “More than 60 percent... came from...” needs a finite verb.
 
 A, B, and C leave the sentence without a main verb.
 
@@ -108,7 +108,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Choice B is correct. The sentence needs a subject and a verb: \"these consumers spend \$1.60...\"
+Explanation: Choice B is correct. The sentence needs a subject and a verb: “these consumers spend \$1.60...”
 
 A, C, and D leave a fragment.
 
@@ -125,9 +125,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Choice D is correct. Subject \"Coubertin's pentathlon\" + nonessential clause + main verb \"was.\" Nothing goes before \"was.\"
+Explanation: Choice D is correct. Subject “Coubertin's pentathlon” + nonessential clause + main verb “was.” Nothing goes before “was.”
 
-A and C add \"and,\" which leaves no main verb. B makes another clause.
+A and C add “and,” which leaves no main verb. B makes another clause.
 
 8.
 
@@ -142,7 +142,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Choice B is correct. The \"because\" clause needs a finite verb: \"Because philosophy teaches...\"
+Explanation: Choice B is correct. The “because” clause needs a finite verb: “Because philosophy teaches...”
 
 A, C, and D lack a finite verb.
 
@@ -159,7 +159,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice B is correct. Plural subject \"polar bears\" + a present-tense general fact = \"develop.\"
+Explanation: Choice B is correct. Plural subject “polar bears” + a present-tense general fact = “develop.”
 
 A is singular. C and D shift the tense or meaning unnecessarily.
 
@@ -176,9 +176,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice B is correct. \"Yesterday\" signals a finished past action, so use the simple past: \"announced.\"
+Explanation: Choice B is correct. “Yesterday” signals a finished past action, so use the simple past: “announced.”
 
-A, C, and D don't fit \"yesterday.\"
+A, C, and D don't fit “yesterday.”
 
 11.
 
@@ -193,7 +193,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice A is correct. The text describes the artist's ongoing practice in the present tense: \"employs.\"
+Explanation: Choice A is correct. The text describes the artist's ongoing practice in the present tense: “employs.”
 
 B and C shift the time. D is less natural for an ongoing habit.
 
@@ -210,9 +210,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice A is correct. \"After months of negotiations... finally\" is a completed past event: \"reached.\"
+Explanation: Choice A is correct. “After months of negotiations... finally” is a completed past event: “reached.”
 
-B and C are the wrong time. D is singular, but \"companies\" is plural.
+B and C are the wrong time. D is singular, but “companies” is plural.
 
 13.
 
@@ -227,7 +227,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: Choice C is correct. A recent discovery with present relevance (the findings will be published soon) takes the present perfect: \"has discovered.\"
+Explanation: Choice C is correct. A recent discovery with present relevance (the findings will be published soon) takes the present perfect: “has discovered.”
 
 A is possible but weaker. B and D don't fit the timeline.
 
@@ -244,7 +244,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice B is correct. \"By the time the storm abated, the region had already experienced...\" The past perfect is in the main clause, so the time clause takes the simple past.
+Explanation: Choice B is correct. “By the time the storm abated, the region had already experienced...” The past perfect is in the main clause, so the time clause takes the simple past.
 
 A and D are the wrong tense. C doubles up the past perfect.
 
@@ -261,7 +261,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice C is correct. Plural subject + an action continuing up to now (the competition is upcoming) = \"have practiced.\"
+Explanation: Choice C is correct. Plural subject + an action continuing up to now (the competition is upcoming) = “have practiced.”
 
 A is singular. B is simple present. D's past perfect doesn't match the present context.
 
@@ -278,9 +278,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice A is correct. \"Since the destruction... began\" requires the present perfect: \"have disappeared.\"
+Explanation: Choice A is correct. “Since the destruction... began” requires the present perfect: “have disappeared.”
 
-B is singular present. C doesn't fit \"since.\" D isn't a finite verb.
+B is singular present. C doesn't fit “since.” D isn't a finite verb.
 
 17.
 
@@ -295,7 +295,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice C is correct. Before a past event (the eruption occurred), use the past perfect: \"had filled.\"
+Explanation: Choice C is correct. Before a past event (the eruption occurred), use the past perfect: “had filled.”
 
 A, B, and D don't show the earlier past.
 
@@ -312,7 +312,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice C is correct. The collapse happened before the pollution sources were identified (past), so use the past perfect: \"had collapsed.\"
+Explanation: Choice C is correct. The collapse happened before the pollution sources were identified (past), so use the past perfect: “had collapsed.”
 
 A, B, and D don't show the order.
 
@@ -329,7 +329,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice A is correct. An ongoing study with present results calls for the present perfect: \"have altered.\"
+Explanation: Choice A is correct. An ongoing study with present results calls for the present perfect: “have altered.”
 
 B, C, and D fit the context less well.
 
@@ -346,7 +346,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice C is correct. A past situation before coal took over = \"was used.\"
+Explanation: Choice C is correct. A past situation before coal took over = “was used.”
 
 A, B, and D are the wrong tense.
 
@@ -363,7 +363,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice B is correct. A general scientific fact takes the simple present: gases \"play\" a role.
+Explanation: Choice B is correct. A general scientific fact takes the simple present: gases “play” a role.
 
 A, C, and D don't fit a general truth.
 
@@ -380,7 +380,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice B is correct. A general scientific fact takes the simple present: acidification \"impairs\" the coral's ability.
+Explanation: Choice B is correct. A general scientific fact takes the simple present: acidification “impairs” the coral's ability.
 
 A, C, and D are less fitting.
 
@@ -397,7 +397,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice B is correct. A completed past event (Hubble's observations) = \"confirmed.\"
+Explanation: Choice B is correct. A completed past event (Hubble's observations) = “confirmed.”
 
 A, C, and D don't fit the timeline.
 
@@ -414,7 +414,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice C is correct. \"Operating\" starts a modifier between the subject and the main verb \"remains.\"
+Explanation: Choice C is correct. “Operating” starts a modifier between the subject and the main verb “remains.”
 
 A, B, and D add a second verb and break the sentence.
 
@@ -431,7 +431,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice D is correct. The opening modifier \"A sculpture by... Henry Moore\" must describe the subject right after the comma: Reclining Figure.
+Explanation: Choice D is correct. The opening modifier “A sculpture by... Henry Moore” must describe the subject right after the comma: Reclining Figure.
 
 A, B, and C put another noun after the comma (a dangling modifier).
 
@@ -448,7 +448,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice B is correct. After a complete clause and a comma, \"each Quad nation committing...\" forms an absolute phrase.
+Explanation: Choice B is correct. After a complete clause and a comma, “each Quad nation committing...” forms an absolute phrase.
 
 A, C, and D add a finite verb after the comma, which creates a comma splice.
 
@@ -465,7 +465,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice A is correct. \"Established by Maria Sanchez\" is a past participle phrase describing the cafe, which was established by her.
+Explanation: Choice A is correct. “Established by Maria Sanchez” is a past participle phrase describing the cafe, which was established by her.
 
 B and D are finite verbs. C is active, but the cafe didn't do the establishing.
 
@@ -482,7 +482,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice B is correct. \"Interactions happening inside quantum systems\" uses a participle to modify \"interactions.\"
+Explanation: Choice B is correct. “Interactions happening inside quantum systems” uses a participle to modify “interactions.”
 
 A, C, and D create an extra finite verb.
 
@@ -499,7 +499,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice A is correct. The opening modifier describes things crafted from bamboo, so the subject must be \"the geometric sculptures.\"
+Explanation: Choice A is correct. The opening modifier describes things crafted from bamboo, so the subject must be “the geometric sculptures.”
 
 B, C, and D make the artist the subject (a dangling modifier).
 
@@ -516,7 +516,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice C is correct. \"Bourgeois, intending her works..., arranges...\" \"Intending\" starts a modifier between commas; \"arranges\" is the main verb.
+Explanation: Choice C is correct. “Bourgeois, intending her works..., arranges...” “Intending” starts a modifier between commas; “arranges” is the main verb.
 
 A and B add a second verb. D puts a comma between the subject and its verb.
 
@@ -533,7 +533,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice B is correct. The subject \"these associations\" needs a main verb: \"form.\"
+Explanation: Choice B is correct. The subject “these associations” needs a main verb: “form.”
 
 A, C, and D aren't finite verbs.
 
@@ -550,7 +550,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice A is correct. The plural subject \"political scientists\" needs the main verb \"assert.\"
+Explanation: Choice A is correct. The plural subject “political scientists” needs the main verb “assert.”
 
 B, C, and D aren't finite verbs.
 
@@ -567,9 +567,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice A is correct. \"Functioning\" starts a participle phrase that modifies \"substance.\"
+Explanation: Choice A is correct. “Functioning” starts a participle phrase that modifies “substance.”
 
-B disagrees in number with \"substance.\" C and D add a second verb.
+B disagrees in number with “substance.” C and D add a second verb.
 
 34.
 
@@ -584,7 +584,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice B is correct. \"Enacted in 2005 and containing five...\" pairs two participle phrases that modify \"constitution.\"
+Explanation: Choice B is correct. “Enacted in 2005 and containing five...” pairs two participle phrases that modify “constitution.”
 
 A, C, and D break the parallel modifiers.
 
@@ -601,7 +601,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: Choice C is correct. \"This\" agrees with the singular \"the first time.\"
+Explanation: Choice C is correct. “This” agrees with the singular “the first time.”
 
 A and B are plural. D doesn't fit.
 
@@ -618,7 +618,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice C is correct. \"Functioning\" starts a modifier before the main verb \"is.\"
+Explanation: Choice C is correct. “Functioning” starts a modifier before the main verb “is.”
 
 A, B, and D add a second verb.
 
@@ -635,7 +635,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice C is correct. Plural \"works,\" and \"writers\" is a plural noun. No apostrophes are needed.
+Explanation: Choice C is correct. Plural “works,” and “writers” is a plural noun. No apostrophes are needed.
 
 A, B, and D add incorrect apostrophes.
 
@@ -652,7 +652,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: Choice C is correct. \"Müller, intending..., arranges...\" \"Intending\" starts a modifier; \"arranges\" is the main verb.
+Explanation: Choice C is correct. “Müller, intending..., arranges...” “Intending” starts a modifier; “arranges” is the main verb.
 
 A and D add a second verb. B separates the subject from its verb with a comma.
 

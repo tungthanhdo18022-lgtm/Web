@@ -787,11 +787,13 @@ A. Minimum when
 B. Minimum—when
 C. Minimum, when
 D. Minimum: when
-Answer: C
+Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: “When sunspots were notably scarce” is a nonrestrictive clause modifying the named period, so it follows a comma: “the Maunder Minimum, when sunspots were notably scarce …” No punctuation runs the clauses together, an em dash is not used for this relative clause, and a colon is incorrect here.
+Explanation: Choice B is correct. There is an extra part inside the sentence: “now known as the Maunder Minimum.” It starts with a dash (“1715—now known as …”), so it must also end with a dash. After it, “when sunspots were notably scarce” describes the period from 1645 to 1715.
+
+The other choices end this extra part with a comma, a colon, or no mark, which does not match the first dash.
 
 22.
 

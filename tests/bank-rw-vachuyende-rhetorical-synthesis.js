@@ -673,7 +673,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Choice C is correct. Goal: how long the partnership has lasted. C says \"since 1990.\"
+Explanation: Choice C is correct. Goal: how long the partnership has lasted. C says “since 1990.”
 
 A is general. B doesn't give a duration. D gives the year without emphasizing duration.
 

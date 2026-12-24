@@ -93,10 +93,12 @@ A. Intermittent or unpredictable electrical supply undermines the efficacy of wi
 B. The near-constant kinetic vibration of a spacecraft makes it possible to power its wireless communication devices using only non-CFRP piezoelectric harvesters.
 C. The CFRP electrode is incompatible with most wireless communication devices.
 D. The high conductivity of the CFRP is what makes the energy output from a piezoelectric harvester sufficient for wireless communication devices.
-Answer: D
+Answer: A
 Domain: Information and Ideas
 Difficulty: Medium
-Explanation: The claim is that steady energy during resonance is an "absolute prerequisite" for wireless devices to be powered piezoelectrically. D supports it by tying the CFRP electrode's high conductivity to energy output sufficient for wireless devices. A is the strongest distractor: it explains why steadiness matters but never connects the CFRP harvester to wireless devices.
+Explanation: Choice A is correct. The text claims that a steady energy supply is an “absolute prerequisite” for wireless communication devices. In other words, these devices need steady power. Choice A supports this: if the power supply stops and starts, the devices do not work well.
+
+Choice B is about spacecraft and harvesters without CFRP, not about why steady power is needed. Choice C says CFRP does not work with these devices, which would not support the text. Choice D is about how much energy there is (“sufficient”), but the claim is about energy being steady.
 
 6.
 
@@ -209,10 +211,12 @@ A. even when they were substantial, known inter-regional differences in characte
 B. the observed relationship is heavily influenced by urban characteristics that were particular to medieval Western Europe, making it unlikely that a similarly strong relationship between area and population density would be found for medieval settlements in other regions.
 C. the effects of variations in political and economic interests on agglomeration patterns were less evident in comparisons between medieval settlements within a region than in comparisons between groups of settlements across regions of Western Europe.
 D. despite regional differences in their political and economic systems, medieval Western European settlements shared common spatial constraints that encouraged high population density in core urban areas.
-Answer: D
+Answer: A
 Domain: Expression of Ideas
 Difficulty: Hard
-Explanation: Despite different political and economic systems — aristocratic, merchant, wool-trading, fair towns — the same trend held: larger settled area meant denser cores. The implication is that common spatial constraints drove density everywhere. D states this. A is the strongest distractor, but it only says regional differences had "limited effect" without identifying the shared cause.
+Explanation: Choice A is correct. The researchers looked at regions that were very different in politics, economy, and space. But they found the same trend everywhere: a bigger settled area went with a denser center. So even large differences between regions had only a small effect on the pattern.
+
+Choice B is wrong because the text does not compare Western Europe with other parts of the world. Choice C is wrong because the text does not say that patterns differed more across regions; the trend was the same. Choice D is wrong because the text says that the regions had different spatial constraints, not shared ones.
 
 14.
 

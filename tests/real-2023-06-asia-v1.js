@@ -1068,7 +1068,7 @@ A. $-\frac{1}{5}$
 B. $-\frac{1}{6}$
 C. 5
 D. 6
-Answer: A
+Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium

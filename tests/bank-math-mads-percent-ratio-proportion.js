@@ -100,12 +100,12 @@ Explanation: Choice D is correct. Highest 4, lowest 2.5. (4 − 2.5)/2.5 = 0.6 =
 
 8.
 
-A property agent receives a 2% commission on the first \$35,000 and 1.8% on the remaining selling price of every piece of property that he sells. He sells a property and receives a commission of \$9,790. Find the selling price of the property.
-Answer: 540000
+A property agent receives a 2% commission on the first \$35,000 and 1.8% on the remaining selling price of every piece of property that he sells. He sells a property and receives a commission of \$9,790. Find the selling price of the property, in thousands of dollars. (For example, enter 300 for \$300,000.)
+Answer: 540
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: The correct answer is 540000. 2% of 35,000 = 700. The rest: 9,790 − 700 = 9,090 = 0.018(P − 35,000). P − 35,000 = 505,000, so P = 540,000.
+Explanation: The correct answer is 540. 2% of 35,000 = 700. The rest: 9,790 − 700 = 9,090 = 0.018(P − 35,000). P − 35,000 = 505,000, so P = 540,000. In thousands of dollars, this is 540.
 
 
 9.
@@ -502,11 +502,11 @@ Explanation: The correct answer is 56. 35 × 1.6 = 56.
 
 40.
 
-A property agent receives a 3% commission on the first \$25,000 and 2% on the remaining selling price of every piece of property that he sells. He sells a property and receives a commission of \$10,288. Find the selling price of the property.
-Answer: 501900
+A property agent receives a 3% commission on the first \$25,000 and 2% on the remaining selling price of every piece of property that he sells. He sells a property and receives a commission of \$10,288. Find the selling price of the property, in thousands of dollars. (For example, enter 300 for \$300,000.)
+Answer: 501.9
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: The correct answer is 501900. 3% of 25,000 = 750. The rest: 10,288 − 750 = 9,538 = 0.02(P − 25,000). P − 25,000 = 476,900, so P = 501,900.
+Explanation: The correct answer is 501.9. 3% of 25,000 = 750. The rest: 10,288 − 750 = 9,538 = 0.02(P − 25,000). P − 25,000 = 476,900, so P = 501,900. In thousands of dollars, this is 501.9.
 
 `});

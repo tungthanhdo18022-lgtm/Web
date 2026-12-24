@@ -292,11 +292,11 @@ Explanation: Choice C is correct. (x − 3)² + (y − 6)² = 36 + 9 + 36 = 81, 
 
 ![Circle figure|260](tests/images/bank-math-mads-circles/fig-6.svg)
 
-The diagram shows a cross-section of the Earth. Two cities, $X$ and $Y$, lie on the same longitude. Given that the radius of the Earth is 6371 km, calculate the distance, $XY$, between the two cities. Give your answer correct to one decimal place.
-Answer: 13343.4
+The diagram shows a cross-section of the Earth. Two cities, $X$ and $Y$, lie on the same longitude. Given that the radius of the Earth is 6371 km, calculate the distance, $XY$, between the two cities. Round your answer to the nearest kilometer.
+Answer: 13343
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: The correct answer is 13343.4. XY is the arc for a 120° central angle: (120/360) × 2π × 6,371 ≈ 13,343.4 km.
+Explanation: The correct answer is 13343. XY is the arc for a 120° central angle: (120/360) × 2π × 6,371 ≈ 13,343.4 km, which rounds to 13,343 km.
 
 `});

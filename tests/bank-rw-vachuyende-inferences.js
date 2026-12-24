@@ -176,7 +176,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Choice C is correct. In the analogy, candy \"dulls one's taste for better fare.\" So Jones's books dull a child's appetite for better, more challenging literature.
+Explanation: Choice C is correct. In the analogy, candy “dulls one's taste for better fare.” So Jones's books dull a child's appetite for better, more challenging literature.
 
 A takes the analogy literally. B and D aren't in the analogy.
 

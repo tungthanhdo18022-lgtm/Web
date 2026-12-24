@@ -847,14 +847,14 @@ Which choice completes the text so that it conforms to the conventions of Standa
 A. songs, for instance,
 B. songs. For instance, while
 C. songs; for instance,
-D. songs; for instance, while
-Answer: C
+D. songs, for instance, while
+Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice C is correct. “Esmail’s 2013 violin and piano composition Jhula-Jhule intertwines the melodies of two Indian folk songs” is a complete clause. “In TaReKiTa, a 2016 choral composition, Esmail features onomatopoeic notes …” is another independent clause, giving a second example of Indian elements in her work. A semicolon correctly joins the two clauses, and “for instance” is followed by a comma.
+Explanation: Choice D is correct. The first sentence says that Esmail uses Indian musical elements. *Jhula-Jhule* is one example, so “for instance” belongs to it and needs a comma before it and after it. Then “while” joins the second example, *TaReKiTa*.
 
-Choice A joins the two independent clauses with only a comma, a comma splice. Choices B and D add “while,” which makes the rest of the text a dependent clause; with no main clause after it, the sentence becomes a fragment.
+Choice C makes “for instance” introduce only *TaReKiTa*, although both pieces are examples. Choice B begins a new sentence with “while,” but this sentence has no main part, so it is not complete. Choice A has no joining word, so it is a comma splice.
 
 21.
 

@@ -32,7 +32,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. The underlined sentence gives the meteorologists' main point, that advance notice saves lives. The next sentence (\"However, some critics...\") challenges it.
+Explanation: Choice D is correct. The underlined sentence gives the meteorologists' main point, that advance notice saves lives. The next sentence (“However, some critics...”) challenges it.
 
 A calls it a prediction supported later; it's challenged. B calls it evidence. C confuses it with the critics' counterargument.
 
@@ -164,7 +164,7 @@ Difficulty: Medium
 
 Explanation: Choice A is correct. The underlined question challenges the planners' view by asking whether subways are the best use of money, and the text then mentions alternatives.
 
-B reverses its purpose. C calls it a new topic. D overstates (\"unanimous\").
+B reverses its purpose. C calls it a new topic. D overstates (“unanimous”).
 
 7.
 
@@ -370,7 +370,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The speaker says \"I know what the caged bird feels,\" lists the beauty it misses, and returns to its longing and pain.
+Explanation: Choice A is correct. The speaker says “I know what the caged bird feels,” lists the beauty it misses, and returns to its longing and pain.
 
 B and D start with nature celebrated for its own sake. C invents a comparison.
 
@@ -918,7 +918,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. \"Was much lower than\" says Mexico City residents live farther from parks, yet use them more. That relationship supports the conclusion that proximity alone can't explain the difference.
+Explanation: Choice D is correct. “Was much lower than” says Mexico City residents live farther from parks, yet use them more. That relationship supports the conclusion that proximity alone can't explain the difference.
 
 A, B, and C misdescribe its role.
 
@@ -944,7 +944,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. \"Called the hyoid bone\" names the term used throughout the comparison.
+Explanation: Choice A is correct. “Called the hyoid bone” names the term used throughout the comparison.
 
 B, C, and D aren't its function.
 
@@ -1010,7 +1010,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Choice C is correct. The boar calls revolutionaries \"dogs\" who are \"drunk with talk,\" portraying them as foolish.
+Explanation: Choice C is correct. The boar calls revolutionaries “dogs” who are “drunk with talk,” portraying them as foolish.
 
 A, B, and D misread the boar's point.
 
@@ -1088,7 +1088,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. \"Similarly\" introduces pumpkins as another crop first domesticated in Central America, like tomatoes.
+Explanation: Choice B is correct. “Similarly” introduces pumpkins as another crop first domesticated in Central America, like tomatoes.
 
 A, C, and D misdescribe the function.
 
@@ -1194,7 +1194,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. \"Riches unfolded\" shows Frank's delight as the movie begins.
+Explanation: Choice B is correct. “Riches unfolded” shows Frank's delight as the movie begins.
 
 A, C, and D aren't its function.
 
@@ -1526,7 +1526,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Choice A is correct. The underlined part gives Roebuck's view that free speech is enough. Arnold then disagrees (\"But the aspirations of culture... are not satisfied\").
+Explanation: Choice A is correct. The underlined part gives Roebuck's view that free speech is enough. Arnold then disagrees (“But the aspirations of culture... are not satisfied”).
 
 B and C say Arnold agrees. D calls it a universal principle.
 
@@ -1580,7 +1580,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. The underlined sentence gives the Times's view that everyone should do as he likes. Arnold disagrees (\"But culture...\").
+Explanation: Choice D is correct. The underlined sentence gives the Times's view that everyone should do as he likes. Arnold disagrees (“But culture...”).
 
 A, B, and C misread the sentence's role.
 
@@ -1684,7 +1684,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Choice A is correct. \"Ignored,\" \"distant,\" and \"lone\" create a feeling of being alone and unseen, matching her fear that no one will read her work.
+Explanation: Choice A is correct. “Ignored,” “distant,” and “lone” create a feeling of being alone and unseen, matching her fear that no one will read her work.
 
 B, C, and D aren't suggested.
 
@@ -1736,7 +1736,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. \"While the decision was unanimous\" grants that all the judges agreed, then the text adds another point: one judge hoped Spain would return the painting.
+Explanation: Choice D is correct. “While the decision was unanimous” grants that all the judges agreed, then the text adds another point: one judge hoped Spain would return the painting.
 
 A, B, and C misdescribe the relationship.
 
@@ -1930,7 +1930,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. Repeating \"We are told\" stresses that these ideas are widely accepted, before the text questions what holds atoms together.
+Explanation: Choice A is correct. Repeating “We are told” stresses that these ideas are widely accepted, before the text questions what holds atoms together.
 
 B, C, and D aren't suggested.
 
@@ -2639,7 +2639,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The author calls art \"the child of its age\" (a family metaphor) and says copying past art produces soulless imitation, like a monkey with a book.
+Explanation: Choice B is correct. The author calls art “the child of its age” (a family metaphor) and says copying past art produces soulless imitation, like a monkey with a book.
 
 A, C, and D misdescribe the argument.
 
@@ -2771,7 +2771,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. \"For instance\" introduces an example of the models' coarse resolution, and the text then explains the problem further.
+Explanation: Choice B is correct. “For instance” introduces an example of the models' coarse resolution, and the text then explains the problem further.
 
 A, C, and D misdescribe the relationship.
 
@@ -2875,7 +2875,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. \"The elusive nature of dark matter remains\" moves the text from gravitational lensing to the search in particle physics.
+Explanation: Choice B is correct. “The elusive nature of dark matter remains” moves the text from gravitational lensing to the search in particle physics.
 
 A, C, and D misdescribe the shift.
 
@@ -2927,7 +2927,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. Calling the opinion page \"that mythic place\" where Colombians judge their public figures shows how central it is to national life.
+Explanation: Choice B is correct. Calling the opinion page “that mythic place” where Colombians judge their public figures shows how central it is to national life.
 
 A, C, and D aren't suggested.
 
@@ -3239,7 +3239,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The speaker says his love was born of \"Despair upon Impossibility,\" which stresses both despair and rarity.
+Explanation: Choice D is correct. The speaker says his love was born of “Despair upon Impossibility,” which stresses both despair and rarity.
 
 A, B, and C misread the poem.
 

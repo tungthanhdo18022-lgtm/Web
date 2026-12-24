@@ -852,9 +852,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Choice C is correct. Chen’s research did two things. First, it recorded the damage that acid in the ocean does to corals. Then it did one more thing: it challenged the idea that corals could change quickly enough. “Moreover” adds a second important point.
+Explanation: Choice A is correct. Chen’s research showed that acid in the ocean badly harms corals. Because of this evidence, her findings went against the idea that corals could adapt quickly. The second sentence is a result of the first, so “Consequently” (as a result) fits.
 
-Choice A (“Consequently”) would mean that the second point is a result of the first one. Choice B (“Specifically”) would mean that the second sentence gives details of the first, but it makes a new point. Choice D (“Otherwise”) means “if not,” which does not fit.
+Choice B (“Specifically”) would give a detail of the first sentence, but the second sentence tells its effect. Choice C (“Moreover”) would only add a separate point and would miss the link between the evidence and the challenge. Choice D (“Otherwise”) means “if not,” which does not fit.
 
 21.
 

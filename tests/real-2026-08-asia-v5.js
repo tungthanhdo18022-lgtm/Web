@@ -301,17 +301,17 @@ The four-minute mile had long seemed an unbreakable barrier in middle-distance r
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
 
-A. race; for instance, while
+A. race, for instance, while
 B. race; for instance,
 C. race. For instance, while
 D. race, for instance,
-Answer: B
+Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. “Marcus Hale lowered the mark … race” and “Nolan Price broke Hale’s record … in 1957” are both independent clauses. A semicolon correctly joins them, and “for instance,” followed by a comma, introduces the second clause as another example of Carter’s achievement being quickly surpassed.
+Explanation: Choice A is correct. The text says that others quickly beat Carter’s time. Marcus Hale is one example, so “for instance” belongs to him and needs a comma before it and after it. Then “while” joins the second example, Nolan Price.
 
-Choice A adds “while,” so the part after the semicolon is a dependent clause with no main clause, a fragment. Choice C has the same problem as a separate sentence: “For instance, while Nolan Price broke Hale’s record … in 1957” is a fragment. Choice D joins two independent clauses with only commas, a comma splice.
+Choice B makes “for instance” introduce only Price, although both runners are examples. Choice C begins a new sentence with “while,” but this sentence has no main part, so it is not complete. Choice D has no joining word, so it is a comma splice.
 
 18.
 

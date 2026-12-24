@@ -57,7 +57,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice B is correct. The claim is that clothing makes her feel better about herself. B says the stockings and gloves \"had given her a feeling of assurance.\"
+Explanation: Choice B is correct. The claim is that clothing makes her feel better about herself. B says the stockings and gloves “had given her a feeling of assurance.”
 
 A, C, and D describe actions or past purchases, not improved self-feeling.
 
@@ -153,7 +153,7 @@ Skill: Command of Evidence
 Difficulty: Hard
 Explanation: Choice D is correct. The conclusion is that latitude affects the trait across all orders. D shows prevalence rising with latitude (34% to 60%) across the orders.
 
-A lacks prevalence data. B and C show patterns that depend on order, which contradicts \"independent of avian order.\"
+A lacks prevalence data. B and C show patterns that depend on order, which contradicts “independent of avian order.”
 
 9.
 
@@ -321,7 +321,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice A is correct. The quote says \"the habit of masculine solidarity made him accept their doctrine,\" which shows he follows their conventions.
+Explanation: Choice A is correct. The quote says “the habit of masculine solidarity made him accept their doctrine,” which shows he follows their conventions.
 
 B, C, and D don't show him following others.
 
@@ -338,7 +338,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice C is correct. \"May herself could not understand [Newland's] obscure reluctance\" shows her puzzlement at his lack of enthusiasm.
+Explanation: Choice C is correct. “May herself could not understand [Newland's] obscure reluctance” shows her puzzlement at his lack of enthusiasm.
 
 A, B, and D don't show this.
 
@@ -410,7 +410,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice B is correct. \"Newland Archer felt himself distinctly the superior... he had probably read more, thought more...\" compares his intellect favorably.
+Explanation: Choice B is correct. “Newland Archer felt himself distinctly the superior... he had probably read more, thought more...” compares his intellect favorably.
 
 A says they were inferior singly but he accepted their views. C and D are about the opera.
 
@@ -446,7 +446,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice B is correct. \"The question of investment was one that occupied her greatly\" shows she was absorbed in deciding how to spend.
+Explanation: Choice B is correct. “The question of investment was one that occupied her greatly” shows she was absorbed in deciding how to spend.
 
 A and C describe her habits. D describes a feeling of importance.
 
@@ -512,7 +512,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice A is correct. Vanya says he was once proud of the professor, but now sees he was \"basely deceived.\" This shows his opinion changed.
+Explanation: Choice A is correct. Vanya says he was once proud of the professor, but now sees he was “basely deceived.” This shows his opinion changed.
 
 B is the professor speaking. C and D are complaints with no sign of a change in opinion.
 
@@ -887,7 +887,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice C is correct. Juchipila \"arose in the distance, white, bathed in sunlight, shining\" shows it as striking from afar.
+Explanation: Choice C is correct. Juchipila “arose in the distance, white, bathed in sunlight, shining” shows it as striking from afar.
 
 A and D describe the landscape. B is inside the town.
 
@@ -1193,7 +1193,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice D is correct. Chapters before breaks or finales are mostly \"red,\" while resuming chapters are \"blue\" or \"yellow.\" This matches the claim.
+Explanation: Choice D is correct. Chapters before breaks or finales are mostly “red,” while resuming chapters are “blue” or “yellow.” This matches the claim.
 
 A is about other language. B is within chapters. C doesn't compare chapters before breaks.
 
@@ -1414,7 +1414,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice D is correct. Basil says \"we shall all suffer for what the gods have given us,\" meaning gifted people suffer.
+Explanation: Choice D is correct. Basil says “we shall all suffer for what the gods have given us,” meaning gifted people suffer.
 
 A, B, and C don't express this view.
 
@@ -1431,7 +1431,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice A is correct. He walks \"as if he were passing under his own triumphal arch,\" which shows an inflated sense of importance through his appearance.
+Explanation: Choice A is correct. He walks “as if he were passing under his own triumphal arch,” which shows an inflated sense of importance through his appearance.
 
 B and C describe clothes only. D is about his voice.
 
@@ -2064,7 +2064,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice B is correct. He misses his library and colleagues and calls the estate a \"wilderness,\" which shows he can't adjust.
+Explanation: Choice B is correct. He misses his library and colleagues and calls the estate a “wilderness,” which shows he can't adjust.
 
 A is about practical affairs. C is about age. D is Vanya's view of him.
 
@@ -2098,7 +2098,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Choice A is correct. \"The question of investment was one that occupied her greatly\" shows she's absorbed in the decision.
+Explanation: Choice A is correct. “The question of investment was one that occupied her greatly” shows she's absorbed in the decision.
 
 B, C, and D describe other moments.
 
@@ -2111,13 +2111,13 @@ A. Several nonisolate languages in the US Southeast, such as Miccosukee, are als
 B. Northern Paiute, a language in the Uto-Aztecan family, was originally spoken in a vast expanse of Idaho, Nevada, and Oregon—a region whose mountainousness rivals that of the homeland of the Chimariko people.
 C. In mountainous regions of the western US, isolate-speaking peoples historically relied on foraging, hunting, and fishing, while peoples who speak languages in the Uto-Aztecan family historically practiced intensive farming.
 D. The isolates spoken in California and the surrounding region, such as Chimariko, possess similarities to neighboring nonisolate languages at the level of vocabulary, suggesting that isolates can easily acquire words from unrelated languages through cultural exchange.
-Answer: C
+Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice C is correct. A difference in ways of life (foraging versus farming) is a non-geographic factor that could explain where languages spread.
+Explanation: Choice B is correct. The underlined sentence says that something other than geographical barriers also influenced where languages were spoken. The text says that mountains usually keep language families from spreading. But Northern Paiute belongs to a language family, and it spread over a huge region that is just as mountainous as the Chimariko homeland. The mountains did not stop it, so some other factor must have mattered.
 
-A and B are still about terrain. D is about borrowing words, not about where language families spread.
+Choice A is still about difficult land. Choice C is about how people got their food, not about where languages spread. Choice D is about shared words, not about where languages were spoken.
 
 117.
 

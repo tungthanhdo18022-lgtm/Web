@@ -778,11 +778,13 @@ A. has highlighted
 B. highlighting
 C. is highlighting
 D. highlights
-Answer: D
+Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The singular subject is 'work' (Matthews's work), and the sentence is in the present tense, so the verb is 'highlights' (D). 'Has highlighted' and 'is highlighting' shift the tense, and 'highlighting' leaves no main verb.
+Explanation: Choice B is correct. The part “whose work …” already has a main verb: “whose work … encourages a broader rethinking.” So the blank must not add a second main verb. “Highlighting” starts a phrase that describes the work: “work highlighting the richness of Smith’s poems ….”
+
+Choices A, C, and D are all main verbs. Each one would give “work” two verbs (“highlights … encourages”) with no word like “and” to join them.
 
 22.
 
@@ -970,13 +972,13 @@ Explanation: The width is 5 cm, so the length is $8(5)+11=51$ cm. Area $=51\time
 Which expression is equivalent to $\left(\sqrt[4]{p^{17}}\right)^{−1}$, where $p > 1$?
 A. $−p^{\frac{17}{4}}$
 B. $\dfrac{1}{p^{\frac{17}{4}}}$
-C. $p^{−\frac{17}{4}}$
+C. $p^{−\frac{4}{17}}$
 D. $p^{\frac{4}{17}}$
 Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: First $\sqrt[4]{p^{17}}=p^{17/4}$, then the $−1$ exponent takes the reciprocal: $\frac{1}{p^{17/4}}$ (B). Note the printed key is B; choice C, $p^{−17/4}$, is the same value written differently — a print defect — and the key is published as printed.
+Explanation: Choice B is correct. A fourth root means dividing the exponent by 4, so $\sqrt[4]{p^{17}}=p^{\frac{17}{4}}$. The exponent $−1$ means “1 over,” so the answer is $\dfrac{1}{p^{\frac{17}{4}}}$. Choice A only changes the sign. Choices C and D turn the fraction $\frac{17}{4}$ upside down.
 
 8.
 
@@ -1231,11 +1233,11 @@ A. $−4$
 B. $0$
 C. $1$
 D. $4$
-Answer: C
+Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The graph's lower branch crosses the $x$-axis at $x=4$, so $f(4)=0$ and the correct answer is D. NOTE: the printed answer key gives C, and the key table marks this question 'under adjudication' — a strong-change (a) candidate. The key is published as printed (C).
+Explanation: Choice D is correct. $f(x)=0$ means that the graph touches or crosses the $x$-axis. The graph crosses the $x$-axis at $x=4$, so $f(4)=0$. Choice B ($0$) is wrong because at $x=0$ the graph is at $y=-1$, below the $x$-axis.
 
 3.
 
@@ -1362,11 +1364,11 @@ $f(a)=(a^2+12a+36)(a+1)$
 $g(b)=b(b+4)(b−2)^2$
 
 The functions $f$ and $g$ are defined by the given equations. If $f(3)=c$, where $c$ is a constant, what is the value of $c$?
-Answer: 960
+Answer: 324
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: $f(3)=(3^2+12\cdot 3+36)(3+1)=(9+36+36)(4)=81\cdot 4=324$. NOTE: the printed answer key gives 960 — which is $g(6)$, not $f(3)$ — a strong-change (a) candidate. The key is published as printed (960).
+Explanation: The correct answer is 324. Put $3$ in place of $a$ in $f$: $f(3)=(3^2+12\cdot 3+36)(3+1)=(9+36+36)(4)=81\cdot 4=324$. So $c=324$. The function $g$ is not needed for this question.
 
 12.
 

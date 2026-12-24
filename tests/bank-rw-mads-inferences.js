@@ -94,7 +94,7 @@ Difficulty: Easy
 
 Explanation: Choice A is correct. Industrial catalysts are built for specific, high-rate processes, while rubisco is slow. So industrial reactions are more efficient and faster.
 
-B contradicts \"slow and inefficient.\" C and D aren't supported.
+B contradicts “slow and inefficient.” C and D aren't supported.
 
 4.
 
@@ -120,7 +120,7 @@ Difficulty: Easy
 
 Explanation: Choice A is correct. Pruning by giraffes keeps acacias healthy and encourages new growth. With fewer giraffes, there's less pruning, so the acacias decline.
 
-B says \"only recently,\" which isn't stated. C and D are too extreme.
+B says “only recently,” which isn't stated. C and D are too extreme.
 
 5.
 
@@ -172,7 +172,7 @@ Difficulty: Medium
 
 Explanation: Choice D is correct. The text says dark matter is detected by its gravity on visible matter, as in the galaxy rotation problem. Flat rotation curves at large radii, which show more mass than is visible, fit this.
 
-A contradicts the support for dark matter. B isn't discussed. C contradicts \"undetectable\" directly.
+A contradicts the support for dark matter. B isn't discussed. C contradicts “undetectable” directly.
 
 7.
 
@@ -352,7 +352,7 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The author says sampling \"works well\" for simple questions but \"falls apart\" for subgroups. It's useful, but only for some questions.
+Explanation: Choice B is correct. The author says sampling “works well” for simple questions but “falls apart” for subgroups. It's useful, but only for some questions.
 
 A and D are too negative. C is too positive.
 
@@ -456,9 +456,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Choice A is correct. \"Similarly\" signals the same result as with the spruces: neighboring species also showed the distinctive carbon, meaning it was shared through the fungal network.
+Explanation: Choice A is correct. “Similarly” signals the same result as with the spruces: neighboring species also showed the distinctive carbon, meaning it was shared through the fungal network.
 
-B and C contradict \"similarly.\" D describes method, not a result.
+B and C contradict “similarly.” D describes method, not a result.
 
 18.
 
@@ -562,7 +562,7 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. \"Apocryphal\" means doubtful or fake. Enfield thought the check was likely forged, so he stayed with the man until the bank opened. He didn't trust him.
+Explanation: Choice D is correct. “Apocryphal” means doubtful or fake. Enfield thought the check was likely forged, so he stayed with the man until the bank opened. He didn't trust him.
 
 A, B, and C are about other parts of the story.
 
@@ -616,7 +616,7 @@ Difficulty: Medium
 
 Explanation: Choice B is correct. The scarlet tanager weighs about 45 g and can eat up to 30% of that, about 13.5 g. The woodpecker eats as much as 90 g. So the woodpecker eats more.
 
-A is wrong by the numbers. C and D contradict \"all forest-dwelling birds\" feeding on insects.
+A is wrong by the numbers. C and D contradict “all forest-dwelling birds” feeding on insects.
 
 24.
 
@@ -819,7 +819,7 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. Some papers found by searching \"Twitter\" were about tractor engine sounds, which means the word can also mean a type of noise.
+Explanation: Choice C is correct. Some papers found by searching “Twitter” were about tractor engine sounds, which means the word can also mean a type of noise.
 
 A, B, and D don't explain the unrelated results.
 
@@ -845,7 +845,7 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. Women were given roles \"previously restricted to men,\" so before the war men held most of those jobs.
+Explanation: Choice C is correct. Women were given roles “previously restricted to men,” so before the war men held most of those jobs.
 
 A, B, and D aren't supported.
 
@@ -873,7 +873,7 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Choice B is correct. The author mentions both promise (\"key to a disease-free future\") and risk (\"Pandora's Box\"), and says the outcome won't be known \"today.\" The response is mixed: ambivalence.
+Explanation: Choice B is correct. The author mentions both promise (“key to a disease-free future”) and risk (“Pandora's Box”), and says the outcome won't be known “today.” The response is mixed: ambivalence.
 
 A and D show only one side. C misreads the graph, which shows testing spreading.
 
@@ -899,7 +899,7 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Choice A is correct. \"Thought to be\" and \"suggested\" show that Lucy's age and sex weren't certain at the time.
+Explanation: Choice A is correct. “Thought to be” and “suggested” show that Lucy's age and sex weren't certain at the time.
 
 B, C, and D bring in public doubt, unseriousness, or critics, which aren't mentioned.
 
@@ -1237,7 +1237,7 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The Ch'a Ching \"forever\" linked tea to spirituality, and Yeisei saw tea used for meditation. So some people still drink tea for spiritual, not just physical, reasons.
+Explanation: Choice B is correct. The Ch'a Ching “forever” linked tea to spirituality, and Yeisei saw tea used for meditation. So some people still drink tea for spiritual, not just physical, reasons.
 
 A, C, and D go beyond what the text says.
 
@@ -1289,9 +1289,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The text says rituals give us a feeling of control over things that mystify us, but superstitions can also block real understanding. \"However\" leads to the point that feeling in control isn't the same as understanding.
+Explanation: Choice A is correct. The text says rituals give us a feeling of control over things that mystify us, but superstitions can also block real understanding. “However” leads to the point that feeling in control isn't the same as understanding.
 
-B and D praise rituals, which doesn't follow \"However.\" C is off topic.
+B and D praise rituals, which doesn't follow “However.” C is off topic.
 
 50.
 
@@ -1317,7 +1317,7 @@ Difficulty: Easy
 
 Explanation: Choice A is correct. MegaTek spent about $8 million a year for five years (about $40 million) and earned only $8 million last year, its best year. The product line isn't becoming profitable fast enough to justify more investment.
 
-B says \"totally a loss,\" too extreme. C and D bring in numbers the text doesn't give.
+B says “totally a loss,” too extreme. C and D bring in numbers the text doesn't give.
 
 51.
 
@@ -1471,7 +1471,7 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. Frozen eggs \"do not seem to be as susceptible to degradation.\" Their promise is stopping the egg's decline.
+Explanation: Choice C is correct. Frozen eggs “do not seem to be as susceptible to degradation.” Their promise is stopping the egg's decline.
 
 A, B, and D aren't mentioned.
 
@@ -1549,7 +1549,7 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. Emerson says whoever sees his garden can tell he must have \"some other garden,\" meaning his real garden is poor. He lacks gardening skill.
+Explanation: Choice D is correct. Emerson says whoever sees his garden can tell he must have “some other garden,” meaning his real garden is poor. He lacks gardening skill.
 
 A, B, and C misread the joke.
 
@@ -1757,7 +1757,7 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The narrator says \"I was young and ignorant\" and pokes fun at the grandeur of the job. He looks back critically on his past views.
+Explanation: Choice A is correct. The narrator says “I was young and ignorant” and pokes fun at the grandeur of the job. He looks back critically on his past views.
 
 B is too neutral. C and D don't fit the humorous tone.
 
@@ -2199,7 +2199,7 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The Ch'a Ching \"forever\" linked tea to spirituality. So some people still drink tea for reasons beyond physical benefits.
+Explanation: Choice B is correct. The Ch'a Ching “forever” linked tea to spirituality. So some people still drink tea for reasons beyond physical benefits.
 
 A, C, and D go beyond the text.
 
@@ -2695,9 +2695,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. Lincoln says the war \"still absorbs the attention\" of the nation, and every part of it has already been discussed publicly. So there's little new to say.
+Explanation: Choice A is correct. Lincoln says the war “still absorbs the attention” of the nation, and every part of it has already been discussed publicly. So there's little new to say.
 
-B contradicts his \"high hope.\" C and D aren't supported.
+B contradicts his “high hope.” C and D aren't supported.
 
 104.
 
@@ -3293,7 +3293,7 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. \"Global warming\" covers many topics, from ice caps to economics, so searching it returns more than bird studies.
+Explanation: Choice C is correct. “Global warming” covers many topics, from ice caps to economics, so searching it returns more than bird studies.
 
 A, B, and D aren't supported.
 
@@ -3321,7 +3321,7 @@ Difficulty: Medium
 
 Explanation: Choice C is correct. Speakers usually don't vote except to break a tie. Colfax voted anyway, which shows how strongly he supported the amendment.
 
-A contradicts \"except in the case of a tie.\" B and D aren't supported.
+A contradicts “except in the case of a tie.” B and D aren't supported.
 
 128.
 
@@ -3371,7 +3371,7 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. Therese \"was not consulted\" and always showed \"passive obedience.\" Her family sees her as docile and doesn't ask her views.
+Explanation: Choice A is correct. Therese “was not consulted” and always showed “passive obedience.” Her family sees her as docile and doesn't ask her views.
 
 B, C, and D aren't supported.
 
@@ -3449,7 +3449,7 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Choice B is correct. Neutrinos come from powerful cosmic events and carry \"new kinds of information about the most extreme environments in the universe.\"
+Explanation: Choice B is correct. Neutrinos come from powerful cosmic events and carry “new kinds of information about the most extreme environments in the universe.”
 
-A is slightly wrong (\"just shy of\"). C and D aren't supported.
+A is slightly wrong (“just shy of”). C and D aren't supported.
 `});

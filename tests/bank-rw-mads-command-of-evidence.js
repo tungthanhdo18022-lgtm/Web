@@ -84,7 +84,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The claim is about characters changing because of the war. In D, Pierre realizes that contentment comes from simple things, not from \"the frenzy of battle\": a change in outlook caused by the war.
+Explanation: Choice D is correct. The claim is about characters changing because of the war. In D, Pierre realizes that contentment comes from simple things, not from “the frenzy of battle”: a change in outlook caused by the war.
 
 A is about love; B and C are general statements with no personal change.
 
@@ -162,7 +162,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. The claim stresses vivid descriptions of the garden's flora and the fleeting beauty of life. C describes light on a pebble, a snail shell, and a raindrop so intense \"one expected them to burst and disappear\": vivid and fleeting.
+Explanation: Choice C is correct. The claim stresses vivid descriptions of the garden's flora and the fleeting beauty of life. C describes light on a pebble, a snail shell, and a raindrop so intense “one expected them to burst and disappear”: vivid and fleeting.
 
 A, B, and D are about wind, the city, or voices, not the garden's details and impermanence.
 
@@ -214,7 +214,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The claim is about fear and fascination. \"It is dangerous\" shows fear, and \"I can't keep away from it\" shows fascination.
+Explanation: Choice A is correct. The claim is about fear and fascination. “It is dangerous” shows fear, and “I can't keep away from it” shows fascination.
 
 B, C, and D describe the bees or the speaker's plans but don't show both feelings together.
 
@@ -292,7 +292,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The planner claims the paths reduce traffic and \"significantly improve community health.\" More physical activity and less obesity-related illness supports the health part.
+Explanation: Choice B is correct. The planner claims the paths reduce traffic and “significantly improve community health.” More physical activity and less obesity-related illness supports the health part.
 
 A and C are about money and tourism. D is about public transport.
 
@@ -344,7 +344,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim stresses hope, resistance, and the certainty of change. \"All these walls oppression builds / Will have to go!\" shows all three.
+Explanation: Choice B is correct. The claim stresses hope, resistance, and the certainty of change. “All these walls oppression builds / Will have to go!” shows all three.
 
 A shows oppression without hope. C and D express hope or action but not the inevitable end of oppression.
 
@@ -407,7 +407,7 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Choice A is correct. The trend viewed \"most negatively by far\" has the highest Negative value: fewer children raised by two married parents, at 49%.
+Explanation: Choice A is correct. The trend viewed “most negatively by far” has the highest Negative value: fewer children raised by two married parents, at 49%.
 
 The other trends have 36%, 29%, and 9% negative.
 
@@ -440,7 +440,7 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. Optimistic is 26% and \"neither\" is 29%: nearly equal. C states this correctly.
+Explanation: Choice C is correct. Optimistic is 26% and “neither” is 29%: nearly equal. C states this correctly.
 
 A says 40% were hopeful, but 40% were pessimistic. B says nearly half were hopeful. D says the rest split evenly into halves.
 
@@ -578,7 +578,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. The claim is about the father's dedication and care for the lawn. \"Shaving this lawn as if it were a priest's chin\" and working on it all season show that care.
+Explanation: Choice C is correct. The claim is about the father's dedication and care for the lawn. “Shaving this lawn as if it were a priest's chin” and working on it all season show that care.
 
 A and B describe mowing without showing care. D is about Jim.
 
@@ -684,7 +684,7 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Choice B is correct. The blank must show that home brings no relief. The father eats stale food alone and his \"sullen children\" won't share with him: he is lonely even at home.
+Explanation: Choice B is correct. The blank must show that home brings no relief. The father eats stale food alone and his “sullen children” won't share with him: he is lonely even at home.
 
 A mentions a wife, who isn't in the poem. C and D go beyond the lines.
 
@@ -828,7 +828,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is about the narrator's emotional attachment to the forests. \"My favourites... It makes my heart bleed to see one of those cut down\" shows that attachment.
+Explanation: Choice B is correct. The claim is about the narrator's emotional attachment to the forests. “My favourites... It makes my heart bleed to see one of those cut down” shows that attachment.
 
 A is about her family. C describes the region without personal feeling. D is about fires.
 
@@ -921,7 +921,7 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. The claim is that discoveries continued \"into the 2000s.\" The Dooyork Hoard was discovered in 2001.
+Explanation: Choice A is correct. The claim is that discoveries continued “into the 2000s.” The Dooyork Hoard was discovered in 2001.
 
 C is false (1868 and 1945). B and D don't show a 2000s discovery.
 
@@ -947,7 +947,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. Chen found the move is stressful at first but leads to community and satisfaction. B: the journey \"can be jarring, but it's where growth and understanding blossom.\"
+Explanation: Choice B is correct. Chen found the move is stressful at first but leads to community and satisfaction. B: the journey “can be jarring, but it's where growth and understanding blossom.”
 
 A focuses on missing the city. C and D don't mention the hard start.
 
@@ -1058,7 +1058,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The claim is about adjusting to a new environment. The speaker used to libraries and lecture halls now feels \"thrown into this wild land.\"
+Explanation: Choice A is correct. The claim is about adjusting to a new environment. The speaker used to libraries and lecture halls now feels “thrown into this wild land.”
 
 B, C, and D are about friendship, destruction, and endurance.
 
@@ -1140,7 +1140,7 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. The paragraph says Whitney uses color as the subject itself, not as decoration. C: he needed color in the right scale and space \"so the color didn't just stay decorative.\"
+Explanation: Choice C is correct. The paragraph says Whitney uses color as the subject itself, not as decoration. C: he needed color in the right scale and space “so the color didn't just stay decorative.”
 
 A is about shape; B is about New York; D is about music.
 
@@ -1218,7 +1218,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The text says Isolde's identity and powers are tied to the lunar cycles. D: each phase holds \"echoes of my own essence; its cycles chart... my innermost powers.\"
+Explanation: Choice D is correct. The text says Isolde's identity and powers are tied to the lunar cycles. D: each phase holds “echoes of my own essence; its cycles chart... my innermost powers.”
 
 A, B, and C each mention one phase without tying her identity to the full cycle.
 
@@ -1305,7 +1305,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The claim is that harsh conditions affected the soldiers' collective mood. D: the sun \"dulled their minds and bodies and presently they were silent.\"
+Explanation: Choice D is correct. The claim is that harsh conditions affected the soldiers' collective mood. D: the sun “dulled their minds and bodies and presently they were silent.”
 
 A describes scenery; B and C describe travel but not mood.
 
@@ -1730,7 +1730,7 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. The last sentence says the speaker wants the land to fight back. A tells the country to die \"clawing and striking... cursing your captor.\"
+Explanation: Choice A is correct. The last sentence says the speaker wants the land to fight back. A tells the country to die “clawing and striking... cursing your captor.”
 
 B and C ask it to suffer or stay blind. D is about humans poisoning themselves.
 
@@ -1782,7 +1782,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is about a deep, sincere connection to the forests. Calling the woods what she \"cherish[es] most\" and saying their felling causes \"unbearable pain\" shows it most strongly.
+Explanation: Choice B is correct. The claim is about a deep, sincere connection to the forests. Calling the woods what she “cherish[es] most” and saying their felling causes “unbearable pain” shows it most strongly.
 
 A, C, and D express fondness but not the same depth of attachment.
 
@@ -1870,7 +1870,7 @@ Difficulty: Easy
 
 Explanation: Choice A is correct. The hypothesis is that artificial light disrupts the moth's natural night activity. A shows a clear drop in nighttime pollination under bright light.
 
-B is about the low-light group only. C is a weaker \"could indicate.\" D is about larval growth.
+B is about the low-light group only. C is a weaker “could indicate.” D is about larval growth.
 
 67.
 
@@ -1894,7 +1894,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The challenge is crediting a feature to one substrate when several are similar. \"Ste\" resembles Hawaiian noho, but Portuguese ficar and Spanish estar are similar too, so its source is unclear.
+Explanation: Choice A is correct. The challenge is crediting a feature to one substrate when several are similar. “Ste” resembles Hawaiian noho, but Portuguese ficar and Spanish estar are similar too, so its source is unclear.
 
 C and D each credit a feature to a single source. B is about code-switching.
 
@@ -2230,7 +2230,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The student says Aristotle wants near-absolute obedience and no ignored minor infractions. B: \"Transgression creeps in unperceived,\" like small expenses that drain a fortune.
+Explanation: Choice B is correct. The student says Aristotle wants near-absolute obedience and no ignored minor infractions. B: “Transgression creeps in unperceived,” like small expenses that drain a fortune.
 
 A, C, and D are about oligarchies, rivals, and corruption.
 
@@ -2348,7 +2348,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is about trusting that what you love will return. \"Though flown... will return\" shows that faith.
+Explanation: Choice B is correct. The claim is about trusting that what you love will return. “Though flown... will return” shows that faith.
 
 A describes the bird leaving. C and D express faith but not the return.
 
@@ -2506,7 +2506,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. Sawayama \"incorporates pop melodies into the hyperpop sound\": different from the typical style but still hyperpop.
+Explanation: Choice B is correct. Sawayama “incorporates pop melodies into the hyperpop sound”: different from the typical style but still hyperpop.
 
 C says she rejects it outright. A and D aren't stated.
 
@@ -2646,7 +2646,7 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. The father's advice is to fight often. B: \"Fight duels at the drop of a hat.\"
+Explanation: Choice B is correct. The father's advice is to fight often. B: “Fight duels at the drop of a hat.”
 
 A, C, and D aren't the father's advice.
 
@@ -2672,7 +2672,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The claim: by day she fights her thoughts, but her desire surfaces. D: with the first dream \"I run, I run, I am gathered to thy heart.\"
+Explanation: Choice D is correct. The claim: by day she fights her thoughts, but her desire surfaces. D: with the first dream “I run, I run, I am gathered to thy heart.”
 
 A is the daytime struggle. B and C set up the night but don't show the desire.
 
@@ -2863,7 +2863,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is that she shifts the focus of her story. B: \"I will now stop writing about myself... and tell about the wars.\"
+Explanation: Choice B is correct. The claim is that she shifts the focus of her story. B: “I will now stop writing about myself... and tell about the wars.”
 
 A, C, and D tell parts of the story without changing focus.
 
@@ -2943,7 +2943,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The last sentence says the speaker finds love in an ordinary place. D repeats \"Somebody\" caring for the doily, plant, and cans, ending \"Somebody loves us all.\"
+Explanation: Choice D is correct. The last sentence says the speaker finds love in an ordinary place. D repeats “Somebody” caring for the doily, plant, and cans, ending “Somebody loves us all.”
 
 A, B, and C describe the dirt and objects but not the realization about love.
 
@@ -3021,7 +3021,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. The text says hDNA \"offers unique benefits, such as the ability to ascertain the biogeographical origins of organisms.\"
+Explanation: Choice C is correct. The text says hDNA “offers unique benefits, such as the ability to ascertain the biogeographical origins of organisms.”
 
 A and B aren't stated. D: the text says hDNA is degraded but doesn't compare it with other DNA.
 
@@ -3039,7 +3039,7 @@ C. “Although Polish folklore clearly informs the style and occasionally antire
 
 D. “The logic of the realistic plot of Primeval and Other Times is repeatedly and productively disrupted by the presence of imagery and situations drawn from Polish folklore.”
 
-Answer: A
+Answer: D
 
 Domain: Information and Ideas
 
@@ -3047,9 +3047,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. The claim is that the novel resembles magical realism by mixing realism with Polish folklore. A links the novel to the magical realist tradition and to antirealistic elements of Polish folklore.
+Explanation: Choice D is correct. The claim has two parts: the novel mixes realism with folklore, and the folklore is Polish. Choice D has both: a “realistic plot” is often “disrupted” by images “drawn from Polish folklore.”
 
-B, C, and D mention folklore but don't connect it to how the novel resembles magical realism.
+Choice A talks about Polish folklore but says nothing about realism. Choice B says that the novel goes back and forth between realistic and antirealistic parts, but it does not connect the folklore to this mix (“nevertheless”). Choice C is about Latin American influence, not about mixing realism with folklore.
 
 110.
 
@@ -3099,7 +3099,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. The claim is that humanity must realize its potential. C: \"we are the possible / We are the miraculous.\"
+Explanation: Choice C is correct. The claim is that humanity must realize its potential. C: “we are the possible / We are the miraculous.”
 
 A and B describe peace. D describes humanity's power to harm and heal.
 
@@ -3342,7 +3342,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The blank describes a \"surreal imagined vehicle\" carrying opposite emotions. A \"marriage hearse\" joins a wedding (joy) and a funeral (grief).
+Explanation: Choice D is correct. The blank describes a “surreal imagined vehicle” carrying opposite emotions. A “marriage hearse” joins a wedding (joy) and a funeral (grief).
 
 A, B, and C describe sounds or marks, not a vehicle.
 
@@ -3516,7 +3516,7 @@ Difficulty: Medium
 
 Explanation: Choice A is correct. The hypothesis predicted that HSAM people would form false memories more than ordinary people. The critical-lure bars are close (0.72 vs 0.68), so HSAM subjects formed about as many false memories as everyone else. That is the surprising result: their superior memory didn't protect them.
 
-D calls the lure result an \"ability,\" but recognizing words that weren't shown is an error, and 0.72 vs 0.68 isn't \"much better.\" C reverses which group remembered more real words.
+D calls the lure result an “ability,” but recognizing words that weren't shown is an error, and 0.72 vs 0.68 isn't “much better.” C reverses which group remembered more real words.
 
 126.
 
@@ -3600,7 +3600,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is that even men now mourn the problems they caused. B: man \"stands appalled at the results of his own excesses, and mourns.\"
+Explanation: Choice B is correct. The claim is that even men now mourn the problems they caused. B: man “stands appalled at the results of his own excesses, and mourns.”
 
 A criticizes men but doesn't show them mourning. C and D state the movement's goals.
 
@@ -3688,7 +3688,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The previous sentence says writing about nature felt wrong in times of violence. B: \"a conversation about trees is almost a crime.\"
+Explanation: Choice B is correct. The previous sentence says writing about nature felt wrong in times of violence. B: “a conversation about trees is almost a crime.”
 
 A, C, and D describe dark times or guilt but not poetry about nature.
 
@@ -3714,7 +3714,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The latter point is that nature brings happiness. D: remembering the daffodils fills the speaker's heart \"with pleasure.\"
+Explanation: Choice D is correct. The latter point is that nature brings happiness. D: remembering the daffodils fills the speaker's heart “with pleasure.”
 
 A and B describe the flowers. C hints at their value but doesn't show the joy itself.
 
@@ -3820,7 +3820,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The claim is that the rock means to confront and limit the sea. D: \"I am set to encounter thee... to limit thy power.\"
+Explanation: Choice D is correct. The claim is that the rock means to confront and limit the sea. D: “I am set to encounter thee... to limit thy power.”
 
 A shows the rock under attack. B and C are the sea speaking.
 
@@ -4299,7 +4299,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is about insecurity, indecision, and time. \"Do I dare / Disturb the universe?\" and decisions reversed \"in a minute\" show all three.
+Explanation: Choice B is correct. The claim is about insecurity, indecision, and time. “Do I dare / Disturb the universe?” and decisions reversed “in a minute” show all three.
 
 A describes the evening. C shows time passing but not indecision. D shows only part of the struggle.
 
@@ -4325,7 +4325,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is about reality and its interpretation. The swapping of \"tree\" and \"shadow\" makes the reader question which is real and which is the image.
+Explanation: Choice B is correct. The claim is about reality and its interpretation. The swapping of “tree” and “shadow” makes the reader question which is real and which is the image.
 
 A is about the body. C and D describe trees literally.
 
@@ -4377,7 +4377,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is about the gap between online persona and real self. B: each post adds to \"a persona I no longer recognized as myself.\"
+Explanation: Choice B is correct. The claim is about the gap between online persona and real self. B: each post adds to “a persona I no longer recognized as myself.”
 
 A and C describe pressure or shadows. D asks which is real but doesn't show building the persona.
 
@@ -4403,7 +4403,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The claim is about losing real human connection to technology. A: young people glued to screens, their laughter \"never quite reached their eyes.\"
+Explanation: Choice A is correct. The claim is about losing real human connection to technology. A: young people glued to screens, their laughter “never quite reached their eyes.”
 
 B is about his voice fading. C is about his craft. D is about memories.
 
@@ -4533,7 +4533,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The claim is about Jane's independence in love. D: \"I am a free human being with an independent will, which I now exert to leave you.\"
+Explanation: Choice D is correct. The claim is about Jane's independence in love. D: “I am a free human being with an independent will, which I now exert to leave you.”
 
 A is about action in general. B asserts her feelings but not independence. C shows love overpowering her.
 
@@ -4611,7 +4611,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. The claim is about self-discovery and independence. C: \"I must stand quite alone, if I am to understand myself.\"
+Explanation: Choice C is correct. The claim is about self-discovery and independence. C: “I must stand quite alone, if I am to understand myself.”
 
 A and B describe her marriage. D is about saving her husband.
 
@@ -4958,7 +4958,7 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. \"Better explained\" methodology means a higher traceability rating, which rates clear descriptions of procedures.
+Explanation: Choice C is correct. “Better explained” methodology means a higher traceability rating, which rates clear descriptions of procedures.
 
 A and D describe one study only. B is about consistency.
 
@@ -5129,7 +5129,7 @@ Difficulty: Medium
 
 Explanation: Choice D is correct. The claim is that most musicians earn money in multiple ways. The tallest bars are two streams (1,594) and three streams (1,400), and hundreds more report four or more.
 
-A and B compare single bars without supporting \"multiple ways.\" C is about the top end only.
+A and B compare single bars without supporting “multiple ways.” C is about the top end only.
 
 186.
 
@@ -5360,7 +5360,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The claim is that the bird's song reaches beyond time and death. A: \"Thou wast not born for death, immortal Bird!\" heard in ancient days too.
+Explanation: Choice A is correct. The claim is that the bird's song reaches beyond time and death. A: “Thou wast not born for death, immortal Bird!” heard in ancient days too.
 
 B and D are about death and sorrow. C describes the dark garden.
 
@@ -5427,7 +5427,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is about self-doubt and anxiety. \"Do I dare?\" repeated, and his worry about a bald spot, show both.
+Explanation: Choice B is correct. The claim is about self-doubt and anxiety. “Do I dare?” repeated, and his worry about a bald spot, show both.
 
 A, C, and D describe streets, routine, or smoke.
 
@@ -5505,7 +5505,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The theme is how choices shape a life. \"I took the one less traveled by, / And that has made all the difference\" shows a choice and its impact.
+Explanation: Choice D is correct. The theme is how choices shape a life. “I took the one less traveled by, / And that has made all the difference” shows a choice and its impact.
 
 A and B set the scene. C hints at reflection but not the impact.
 
@@ -5531,7 +5531,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. The theme is nature lifting the spirit. The remembered daffodils \"flash upon that inward eye / Which is the bliss of solitude.\"
+Explanation: Choice C is correct. The theme is nature lifting the spirit. The remembered daffodils “flash upon that inward eye / Which is the bliss of solitude.”
 
 A and D describe loneliness or a vacant mood. B is the first sighting.
 
@@ -5557,7 +5557,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The claim stresses lasting love after her death. Nothing \"can ever dissever my soul from the soul\" of Annabel Lee.
+Explanation: Choice D is correct. The claim stresses lasting love after her death. Nothing “can ever dissever my soul from the soul” of Annabel Lee.
 
 A, B, and C express love or grief but not unbreakable devotion.
 
@@ -5583,7 +5583,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The claim is about deceptive beauty and ancient, still-powerful temptation. A: \"Gaze not upon her till thou dream her fair... Adept in arts grown old yet ever new.\"
+Explanation: Choice A is correct. The claim is about deceptive beauty and ancient, still-powerful temptation. A: “Gaze not upon her till thou dream her fair... Adept in arts grown old yet ever new.”
 
 B and C show her cruelty. D shows her downfall.
 
@@ -5609,7 +5609,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. The theme is making beauty last through poetry. \"So long lives this, and this gives life to thee\": the poem keeps the beloved alive.
+Explanation: Choice C is correct. The theme is making beauty last through poetry. “So long lives this, and this gives life to thee”: the poem keeps the beloved alive.
 
 A and D describe summer. B promises lasting beauty without saying the poem causes it.
 
@@ -5635,7 +5635,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The claim is that time is a relentless force but as natural as the sea. D: time \"drills me, drives through bone and vein, / So water bends the seaweeds.\"
+Explanation: Choice D is correct. The claim is that time is a relentless force but as natural as the sea. D: time “drills me, drives through bone and vein, / So water bends the seaweeds.”
 
 A and B show time but not its natural inevitability so fully. C shows only the tide.
 
@@ -5661,7 +5661,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The theme is inner turmoil and indecision. \"Do I dare / Disturb the universe?\" shows him unable to act.
+Explanation: Choice B is correct. The theme is inner turmoil and indecision. “Do I dare / Disturb the universe?” shows him unable to act.
 
 A, C, and D set a scene or describe routine.
 
@@ -5687,7 +5687,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. The claim is about the soul longing for a higher, eternal place. The dead \"arise from their graves and aspire\" to where the sun-flower wants to go.
+Explanation: Choice C is correct. The claim is about the soul longing for a higher, eternal place. The dead “arise from their graves and aspire” to where the sun-flower wants to go.
 
 A and D show weariness and seeking but not rising to a higher place. B is about earthly loss.
 
@@ -5713,7 +5713,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The underlined part stresses strength and self-mastery. \"I am the master of my fate, / I am the captain of my soul.\"
+Explanation: Choice D is correct. The underlined part stresses strength and self-mastery. “I am the master of my fate, / I am the captain of my soul.”
 
 A sets the darkness. B and C show resilience, but D states self-mastery most directly.
 
@@ -5739,7 +5739,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. The claim is about numbness and uniform reactions after pain. \"A formal feeling comes / The Nerves sit ceremonious, like Tombs.\"
+Explanation: Choice B is correct. The claim is about numbness and uniform reactions after pain. “A formal feeling comes / The Nerves sit ceremonious, like Tombs.”
 
 A shows confusion. C and D describe later stages.
 
@@ -5765,7 +5765,7 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The theme is despair and the supernatural. His soul, under the raven's shadow, \"shall be lifted—nevermore!\"
+Explanation: Choice D is correct. The theme is despair and the supernatural. His soul, under the raven's shadow, “shall be lifted—nevermore!”
 
 A and C set the mood. B is the raven's word but doesn't show his despair.
 

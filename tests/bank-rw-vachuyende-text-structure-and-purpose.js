@@ -40,7 +40,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Choice D is correct. \"In six lab and field studies... we found...\" The text summarizes what a series of experiments showed.
+Explanation: Choice D is correct. “In six lab and field studies... we found...” The text summarizes what a series of experiments showed.
 
 A, B, and C don't match.
 
@@ -74,7 +74,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Choice B is correct. \"A rush of nostalgia for the perfumed sharpener shavings of my youth\" shows sentimental reminiscence.
+Explanation: Choice B is correct. “A rush of nostalgia for the perfumed sharpener shavings of my youth” shows sentimental reminiscence.
 
 A, C, and D don't fit nostalgia.
 
@@ -129,7 +129,7 @@ Skill: Text Structure and Purpose
 Difficulty: Medium
 Explanation: Choice A is correct. Carton says he would embrace any sacrifice for Lucie and those dear to her.
 
-B and C are details. D misreads \"rest.\"
+B and C are details. D misreads “rest.”
 
 8.
 
@@ -445,7 +445,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Choice C is correct. Calling them \"wisps of human life\" under vast, cold stars shows how small they are in the universe.
+Explanation: Choice C is correct. Calling them “wisps of human life” under vast, cold stars shows how small they are in the universe.
 
 A, B, and D don't match.
 
@@ -632,7 +632,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Choice B is correct. \"Sure to be invaluable\" stresses how useful the model could be.
+Explanation: Choice B is correct. “Sure to be invaluable” stresses how useful the model could be.
 
 A, C, and D misstate it.
 
@@ -736,7 +736,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Choice A is correct. Hill and Spicer argue that \"nation-state\" is misleading, and they discuss related issues.
+Explanation: Choice A is correct. Hill and Spicer argue that “nation-state” is misleading, and they discuss related issues.
 
 B and C don't fit. D: the term isn't new.
 
@@ -770,7 +770,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Choice D is correct. It gives a scene that illustrates \"deep intersubjectivity,\" discussed next.
+Explanation: Choice D is correct. It gives a scene that illustrates “deep intersubjectivity,” discussed next.
 
 A, B, and C misdescribe it.
 
@@ -844,7 +844,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Choice A is correct. The narrator once thought the man's words were \"idle,\" but \"Now I knew they were true.\" The text moves from disbelief to acceptance of the coming death.
+Explanation: Choice A is correct. The narrator once thought the man's words were “idle,” but “Now I knew they were true.” The text moves from disbelief to acceptance of the coming death.
 
 B and C are details. D overstates their conversations.
 `});

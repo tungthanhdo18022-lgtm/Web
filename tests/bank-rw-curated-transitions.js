@@ -6958,13 +6958,13 @@ A. in addition,
 B. lastly,
 C. granted,
 D. for instance,
-Answer: A
+Answer: D
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: Choice A is correct. The text gives two examples of new conductors. “In addition” links the second example to the first.
+Explanation: Choice D is correct. The first sentence says that a new, more diverse group of conductors is appearing. Then the text gives Alondra de la Parra as an example. “For instance” can come after an example: “Alondra de la Parra took over … in 2017, for instance, and Colombia’s Lina Gonzalez-Granados did the same ….”
 
-Choice B is wrong for a two-item pair. Choice C concedes a point. Choice D would introduce a first example.
+Choice A (“in addition”) would mark an added point, but this is the first example; the word “and” already adds the second one. Choice B (“lastly”) would mark the final item in a list. Choice C (“granted”) would admit a point against the writer’s idea.
 
 391.
 

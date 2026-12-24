@@ -800,11 +800,13 @@ A. regardless;
 B. for instance;
 C. however;
 D. in other words;
-Answer: D
+Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: The second clause restates the scope of the study — the researchers focused only on pronghorns and wild horses — so “in other words;” is the logical transition. “Regardless;” and “however;” do not fit, and the second clause is a restatement, not an example, so “for instance;” is wrong.
+Explanation: Choice C is correct. Look at the semicolon: the transition stays with the part before it, so it links that part to the sentence before. The first sentence makes it sound as if the study was about North American ungulates in general. The next one limits this: the researchers did not study all of them. “However” marks this contrast. After the semicolon, the text explains what they studied instead.
+
+Choice D (“in other words”) looks right because the two parts of this sentence are close in meaning, but the semicolon would attach it to the first part, which does not restate the sentence before. Choice B (“for instance”) needs an example, and Choice A (“regardless”) means “no matter what”; neither fits.
 
 25.
 
@@ -1297,7 +1299,7 @@ Answer: 389.8
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: The base area is $14\cdot 7=98$. The two faces with base 14 have slant height $\sqrt{13^2+3.5^2}=5\sqrt{29}/2$, contributing $2\cdot\frac{1}{2}\cdot 14\cdot\frac{5\sqrt{29}}{2}=35\sqrt{29}$. The two faces with base 7 have slant height $\sqrt{13^2+7^2}=\sqrt{218}$, contributing $2\cdot\frac{1}{2}\cdot 7\cdot\sqrt{218}=7\sqrt{218}$. The total surface area is $98+35\sqrt{29}+7\sqrt{218}\approx 389.83$. (Printed key is the exact expression; the site key is 389.8, the value as it fits the answer grid.)
+Explanation: The base area is $14\cdot 7=98$. The two faces with base 14 have slant height $\sqrt{13^2+3.5^2}=5\sqrt{29}/2$, contributing $2\cdot\frac{1}{2}\cdot 14\cdot\frac{5\sqrt{29}}{2}=35\sqrt{29}$. The two faces with base 7 have slant height $\sqrt{13^2+7^2}=\sqrt{218}$, contributing $2\cdot\frac{1}{2}\cdot 7\cdot\sqrt{218}=7\sqrt{218}$. The total surface area is $98+35\sqrt{29}+7\sqrt{218}\approx 389.83$. Enter 389.8.
 
 12.
 

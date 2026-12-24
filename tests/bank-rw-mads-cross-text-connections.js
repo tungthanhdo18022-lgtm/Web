@@ -134,7 +134,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Choice B is correct. Text 1 warns that historical fiction can mislead. Text 2 says such novels can be \"a gateway\" that gets readers interested in real history, a benefit Text 1 overlooks.
+Explanation: Choice B is correct. Text 1 warns that historical fiction can mislead. Text 2 says such novels can be “a gateway” that gets readers interested in real history, a benefit Text 1 overlooks.
 
 C agrees with Text 1. D's claim about readers isn't in Text 2. A is too vague.
 
@@ -266,7 +266,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. Text 1 praises the barriers that kept roots apart, and Text 2 says Meng's team \"took the necessary precaution of separating the plants' root systems.\" Both agree root-to-root transfer was excluded.
+Explanation: Choice B is correct. Text 1 praises the barriers that kept roots apart, and Text 2 says Meng's team “took the necessary precaution of separating the plants' root systems.” Both agree root-to-root transfer was excluded.
 
 D is what Text 2 denies. A and C aren't stated by both.
 
@@ -524,7 +524,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Choice C is correct. The Text 1 author calls Paine's Old Testament arguments \"ridiculous... foolish superstition or... willful sophistry.\" He'd say the attack was not logically sound.
+Explanation: Choice C is correct. The Text 1 author calls Paine's Old Testament arguments “ridiculous... foolish superstition or... willful sophistry.” He'd say the attack was not logically sound.
 
 A, B, and D praise the attack or misstate his objection.
 
@@ -684,7 +684,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. Text 1 calls rewilding \"a clear win.\" Text 2 calls the findings encouraging but warns about food supply. Text 1 is optimistic; Text 2 is cautious.
+Explanation: Choice A is correct. Text 1 calls rewilding “a clear win.” Text 2 calls the findings encouraging but warns about food supply. Text 1 is optimistic; Text 2 is cautious.
 
 B, C, and D misstate the authors' points.
 
@@ -782,7 +782,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Choice A is correct. Text 2 asks Henry to clearly point out the dangers and not rest on \"general assertions of danger.\" Henry gave no concrete proof.
+Explanation: Choice A is correct. Text 2 asks Henry to clearly point out the dangers and not rest on “general assertions of danger.” Henry gave no concrete proof.
 
 B, C, and D aren't implied.
 
@@ -848,7 +848,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Choice C is correct. The underlined part says Schwimmer's age and sex make her refusal meaningless. Text 1 (Butler) answers that even unfit people still have the \"power to influence others.\"
+Explanation: Choice C is correct. The underlined part says Schwimmer's age and sex make her refusal meaningless. Text 1 (Butler) answers that even unfit people still have the “power to influence others.”
 
 A, B, and D aren't in Text 1.
 
@@ -1040,7 +1040,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. The biographer calls Smith's methods \"distinctive and pioneering,\" and experts can spot her \"methodological signature.\"
+Explanation: Choice A is correct. The biographer calls Smith's methods “distinctive and pioneering,” and experts can spot her “methodological signature.”
 
 B, C, and D contradict Text 2.
 
@@ -1200,7 +1200,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. Alvarez treats environmental change as \"complementary.\" He'd likely accept Kim's findings and combine blocking bacterial communication with environmental changes.
+Explanation: Choice D is correct. Alvarez treats environmental change as “complementary.” He'd likely accept Kim's findings and combine blocking bacterial communication with environmental changes.
 
 A and C dismiss Kim's work. B makes farming the primary focus, which Alvarez doesn't.
 
@@ -1232,7 +1232,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. Torres says Stein's memos are clearly distinguishable, and the compendium finds her \"unmistakable imprint.\"
+Explanation: Choice B is correct. Torres says Stein's memos are clearly distinguishable, and the compendium finds her “unmistakable imprint.”
 
 A, C, and D contradict the texts.
 
@@ -1426,7 +1426,7 @@ Difficulty: Medium
 
 Explanation: Choice D is correct. Anderson and Lopez say such studies don't account for socioeconomic status and access to care, so Davis's conclusion is limited.
 
-A and C praise it. B's \"early stages\" isn't their point.
+A and C praise it. B's “early stages” isn't their point.
 
 45.
 

@@ -23,9 +23,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice D is correct. Two independent clauses are joined. A comma plus the conjunction \"but\" is correct.
+Explanation: Choice D is correct. Two independent clauses are joined. A comma plus the conjunction “but” is correct.
 
-A is a comma splice. B is a run-on. C needs a comma before \"but.\"
+A is a comma splice. B is a run-on. C needs a comma before “but.”
 
 2.
 
@@ -40,9 +40,9 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice C is correct. \"Though... Revolution\" is a dependent clause, so it's followed by a comma and the main clause \"he was famous...\"
+Explanation: Choice C is correct. “Though... Revolution” is a dependent clause, so it's followed by a comma and the main clause “he was famous...”
 
-A uses a semicolon after a dependent clause. B adds \"but,\" which is redundant with \"Though.\" D lacks the comma.
+A uses a semicolon after a dependent clause. B adds “but,” which is redundant with “Though.” D lacks the comma.
 
 3.
 
@@ -57,7 +57,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice C is correct. \"Sociologist Michael Stevens\" is the subject. No punctuation goes between a title and a name, or between the subject and the verb \"found.\"
+Explanation: Choice C is correct. “Sociologist Michael Stevens” is the subject. No punctuation goes between a title and a name, or between the subject and the verb “found.”
 
 A, B, and D add unnecessary punctuation.
 
@@ -74,7 +74,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. The sentence lists three actions with semicolons (introduced...; taught...; and used...). A semicolon must end the first item, \"an uncommon method at the time.\"
+Explanation: Choice B is correct. The sentence lists three actions with semicolons (introduced...; taught...; and used...). A semicolon must end the first item, “an uncommon method at the time.”
 
 A, C, and D use commas, which break the semicolon-separated list.
 
@@ -91,7 +91,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. \"A high-speed train... arrived in Berlin Station\" is a complete sentence. The next sentence starts with the modifier \"Having left...\"
+Explanation: Choice B is correct. “A high-speed train... arrived in Berlin Station” is a complete sentence. The next sentence starts with the modifier “Having left...”
 
 A, C, and D join two sentences incorrectly.
 
@@ -108,7 +108,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice D is correct. The parentheses close after \"Alabama,\" and then a dash closes the interruption that began with \"regions—\" before the sentence continues with \"from racial segregation.\"
+Explanation: Choice D is correct. The parentheses close after “Alabama,” and then a dash closes the interruption that began with “regions—” before the sentence continues with “from racial segregation.”
 
 A, B, and C don't close the dash interruption.
 
@@ -125,7 +125,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice D is correct. \"Laminin\" is an essential identifier of which compound, so no commas are used.
+Explanation: Choice D is correct. “Laminin” is an essential identifier of which compound, so no commas are used.
 
 A, B, and C add commas that treat the name as nonessential.
 
@@ -142,7 +142,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. \"In part due to its immense length\" is set off by commas. The colon then introduces an explanation: how long the cable is.
+Explanation: Choice B is correct. “In part due to its immense length” is set off by commas. The colon then introduces an explanation: how long the cable is.
 
 A lacks a comma. C is a comma splice. D's period and extra commas are wrong.
 
@@ -159,7 +159,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice A is correct. The interruption began with a dash (\"that—through...\"), so it must close with a matching dash.
+Explanation: Choice A is correct. The interruption began with a dash (“that—through...”), so it must close with a matching dash.
 
 B, C, and D don't match the opening dash.
 
@@ -176,7 +176,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice D is correct. A comma introduces the appositive \"a conceptual model...\" that describes the Laffer curve.
+Explanation: Choice D is correct. A comma introduces the appositive “a conceptual model...” that describes the Laffer curve.
 
 A lacks punctuation. B uses a semicolon before a phrase. C adds a verb.
 
@@ -193,7 +193,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice D is correct. A comma introduces the modifying phrase \"including a rare sighting...\"
+Explanation: Choice D is correct. A comma introduces the modifying phrase “including a rare sighting...”
 
 A lacks punctuation. B and C are wrong before a phrase.
 
@@ -210,7 +210,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice A is correct. Two independent clauses (\"...scientists rely...\" and \"for the Nile River..., agencies collect...\") are joined by a semicolon.
+Explanation: Choice A is correct. Two independent clauses (“...scientists rely...” and “for the Nile River..., agencies collect...”) are joined by a semicolon.
 
 B and D run on. C is a comma splice.
 
@@ -227,9 +227,9 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice A is correct. \"Harmony\" is an essential title, so no comma comes before it. A comma comes before \"which.\"
+Explanation: Choice A is correct. “Harmony” is an essential title, so no comma comes before it. A comma comes before “which.”
 
-B lacks the comma before \"which.\" C and D wrongly separate the title.
+B lacks the comma before “which.” C and D wrongly separate the title.
 
 14.
 
@@ -261,9 +261,9 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. \"What the enzyme is fundamentally acknowledged for\" is complete, so a colon introduces the explanation: \"its role in the phosphorylation of glucose.\"
+Explanation: Choice B is correct. “What the enzyme is fundamentally acknowledged for” is complete, so a colon introduces the explanation: “its role in the phosphorylation of glucose.”
 
-A runs \"for its role\" together, which makes \"what\" ungrammatical. C splits \"acknowledged\" from \"for.\" D's comma doesn't introduce the explanation correctly.
+A runs “for its role” together, which makes “what” ungrammatical. C splits “acknowledged” from “for.” D's comma doesn't introduce the explanation correctly.
 
 16.
 
@@ -295,7 +295,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice D is correct. \"With the landmark success of... Theory\" is set off by a pair of commas. The opening comma needs a matching closing comma.
+Explanation: Choice D is correct. “With the landmark success of... Theory” is set off by a pair of commas. The opening comma needs a matching closing comma.
 
 A, B, and C don't match the opening comma.
 
@@ -312,7 +312,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. \"Asserts botanist Dr. Alexander Petros\" is set off by commas. The opening comma needs a closing comma.
+Explanation: Choice B is correct. “Asserts botanist Dr. Alexander Petros” is set off by commas. The opening comma needs a closing comma.
 
 A, C, and D don't match.
 
@@ -329,7 +329,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. \"Sarantos does not... nevertheless\" is a complete sentence. A period separates it from the next sentence.
+Explanation: Choice B is correct. “Sarantos does not... nevertheless” is a complete sentence. A period separates it from the next sentence.
 
 A, C, and D create run-ons or comma splices.
 
@@ -346,7 +346,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice B is correct. The first sentence ends with the title. \"Nonetheless\" begins a new sentence.
+Explanation: Choice B is correct. The first sentence ends with the title. “Nonetheless” begins a new sentence.
 
 A and D are comma splices. C runs on.
 
@@ -363,7 +363,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. \"The mina and the kor were ancient units of measurement\" is a complete clause. A semicolon separates it from the next clause, which begins with the modifier \"utilized to track...\"
+Explanation: Choice B is correct. “The mina and the kor were ancient units of measurement” is a complete clause. A semicolon separates it from the next clause, which begins with the modifier “utilized to track...”
 
 A, C, and D join the clauses incorrectly.
 
@@ -414,7 +414,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice B is correct. \"That\" introduces an essential clause, so no commas are used around it.
+Explanation: Choice B is correct. “That” introduces an essential clause, so no commas are used around it.
 
 A, C, and D add incorrect commas.
 
@@ -465,7 +465,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice A is correct. \"Though\" is set off by commas, and the sentence continues with \"considering.\"
+Explanation: Choice A is correct. “Though” is set off by commas, and the sentence continues with “considering.”
 
 B, C, and D punctuate incorrectly.
 
@@ -482,7 +482,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice D is correct. A comma introduces the absolute phrase \"the former establishing... the latter securing...\"
+Explanation: Choice D is correct. A comma introduces the absolute phrase “the former establishing... the latter securing...”
 
 A runs on. B makes the phrase ungrammatical. C creates a fragment.
 
@@ -516,7 +516,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice C is correct. \"However\" begins a new clause, so a semicolon goes before it and a comma after.
+Explanation: Choice C is correct. “However” begins a new clause, so a semicolon goes before it and a comma after.
 
 A runs on. B is acceptable in form but C is the standard choice. D misplaces the semicolon.
 
@@ -550,7 +550,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice D is correct. No punctuation goes between the title \"political analysts\" and the names, or between the subject and verb.
+Explanation: Choice D is correct. No punctuation goes between the title “political analysts” and the names, or between the subject and verb.
 
 A, B, and C add unnecessary commas.
 
@@ -584,7 +584,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice A is correct. A comma separates the main clause from the contrasting clause \"while radiating..., the installation mirrors...\"
+Explanation: Choice A is correct. A comma separates the main clause from the contrasting clause “while radiating..., the installation mirrors...”
 
 B, C, and D punctuate incorrectly.
 
@@ -601,7 +601,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice D is correct. \"Especially after... awards\" is set off by commas.
+Explanation: Choice D is correct. “Especially after... awards” is set off by commas.
 
 A, B, and C don't match the closing comma.
 
@@ -618,7 +618,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice C is correct. \"Claim dendrochronologist Valerie Trouet\" is set off by commas.
+Explanation: Choice C is correct. “Claim dendrochronologist Valerie Trouet” is set off by commas.
 
 A, B, and D don't match the closing comma.
 
@@ -635,7 +635,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice A is correct. The first sentence ends after \"organizations.\" The next sentence begins with the modifier \"Established...\"
+Explanation: Choice A is correct. The first sentence ends after “organizations.” The next sentence begins with the modifier “Established...”
 
 B, C, and D join the clauses incorrectly.
 
@@ -652,7 +652,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice C is correct. \"Through the integration of...\" is set off by commas.
+Explanation: Choice C is correct. “Through the integration of...” is set off by commas.
 
 A, B, and D don't match the closing comma.
 
@@ -669,7 +669,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice D is correct. A comma introduces the modifying phrase \"satisfying one of the conditions...\"
+Explanation: Choice D is correct. A comma introduces the modifying phrase “satisfying one of the conditions...”
 
 A and B are wrong before a phrase. C creates a fragment.
 
@@ -703,7 +703,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. \"Drive their car tires\" is a verb and its object. No punctuation goes between them.
+Explanation: Choice B is correct. “Drive their car tires” is a verb and its object. No punctuation goes between them.
 
 A, C, and D separate the verb from its object.
 
@@ -720,7 +720,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice A is correct. No punctuation is needed between \"best known\" and \"as a novelist.\"
+Explanation: Choice A is correct. No punctuation is needed between “best known” and “as a novelist.”
 
 B, C, and D add unnecessary punctuation.
 
@@ -737,7 +737,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice A is correct. A semicolon separates the two clauses, and a comma follows \"however.\"
+Explanation: Choice A is correct. A semicolon separates the two clauses, and a comma follows “however.”
 
 B is a comma splice. C creates a fragment. D runs on.
 
@@ -771,7 +771,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice A is correct. The colon introduces an explanation of \"the ultimate goal.\"
+Explanation: Choice A is correct. The colon introduces an explanation of “the ultimate goal.”
 
 B runs on. C and D create fragments.
 
@@ -788,7 +788,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice A is correct. \"Uprising\" is an essential title. A comma comes before \"which.\"
+Explanation: Choice A is correct. “Uprising” is an essential title. A comma comes before “which.”
 
 B lacks the comma. C and D separate the title incorrectly.
 
@@ -805,7 +805,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice D is correct. \"With the breakout success of... Gothic\" is set off by commas.
+Explanation: Choice D is correct. “With the breakout success of... Gothic” is set off by commas.
 
 A, B, and C don't match the opening comma.
 
@@ -839,7 +839,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: Choice B is correct. The first sentence ends after the parenthesis. The next sentence begins with the modifier \"Occurring...\"
+Explanation: Choice B is correct. The first sentence ends after the parenthesis. The next sentence begins with the modifier “Occurring...”
 
 A, C, and D join the clauses incorrectly.
 
@@ -856,7 +856,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: Choice C is correct. No comma between the title and names. A comma begins the phrase \"integrating methods...,\" which ends with a comma before \"have analyzed.\"
+Explanation: Choice C is correct. No comma between the title and names. A comma begins the phrase “integrating methods...,” which ends with a comma before “have analyzed.”
 
 A lacks the comma. B and D add a comma before the names.
 
@@ -873,7 +873,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. \"What the area is well known for\" is complete, so a colon introduces the explanation: \"its geographical position in the center of the island.\"
+Explanation: Choice B is correct. “What the area is well known for” is complete, so a colon introduces the explanation: “its geographical position in the center of the island.”
 
-A runs \"for its\" together, which makes \"what\" ungrammatical. C splits \"known\" from \"for.\" D's comma doesn't introduce the explanation correctly.
+A runs “for its” together, which makes “what” ungrammatical. C splits “known” from “for.” D's comma doesn't introduce the explanation correctly.
 `});

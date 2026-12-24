@@ -893,15 +893,13 @@ A. Specifically,
 B. To that end,
 C. Again and again,
 D. Granted,
-Answer: D
+Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Choice D is correct. The first sentence says the prime meridian was “originally determined using astronomically derived coordinates.” The next sentence admits a point that might seem to weaken that original placement (later calculations revealed “increasingly precise coordinates”) and then counters it with “yet the prime meridian remained unchanged” until the 1980s.
+Explanation: Choice C is correct. The text says that “as decades passed, new calculations would reveal increasingly precise coordinates.” This happened many times over many years, so “Again and again” fits.
 
-“Granted” is the transition that concedes a point before a counterpoint, and it pairs naturally with “yet” in this sentence.
-
-Choice C (“Again and again”) suggests repeating an action from the first sentence, but the first sentence describes a single original determination. Choice A (“Specifically”) would introduce a detail about how the coordinates were originally derived, which this sentence does not give. Choice B (“To that end”) signals an action taken toward a goal, but the first sentence states no goal that the later calculations served.
+Choice D (“Granted”) looks possible because “yet” comes later, but “granted” is used to admit something against a point that the writer has just made, and the first sentence only tells how the meridian was first set. Choice A (“Specifically”) would give a detail about the first method, but the text moves on to later years. Choice B (“To that end”) needs a goal, and no goal is given.
 
 25.
 
@@ -913,13 +911,13 @@ A. in addition,
 B. lastly,
 C. granted,
 D. for instance,
-Answer: A
+Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Choice A is correct. The text gives two examples of new conductors. “In addition” links the second example to the first.
+Explanation: Choice D is correct. The first sentence says that a new, more diverse group of conductors is appearing. Then the text gives Alondra de la Parra as an example. “For instance” can come after an example: “Alondra de la Parra took over … in 2017, for instance, and Colombia’s Lina Gonzalez-Granados did the same ….”
 
-Choice B is wrong for a two-item pair. Choice C concedes a point. Choice D would introduce a first example.
+Choice A (“in addition”) would mark an added point, but this is the first example; the word “and” already adds the second one. Choice B (“lastly”) would mark the final item in a list. Choice C (“granted”) would admit a point against the writer’s idea.
 
 26.
 

@@ -1561,11 +1561,11 @@ $-5x(x + 5) = 15$
 
 One solution to the given equation can be written as $x = -\frac{s + \sqrt{t}}{2}$, where $s$ and $t$ are positive integers. What is the value of $\frac{s}{t}$?
 
-Answer: 13
+Answer: 5/13
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Hard
-Explanation: The printed key gives 13 for this question. Solving $-5x(x + 5) = 15$ gives $x^{2} + 5x + 3 = 0$, so $x = \frac{-5 - \sqrt{13}}{2} = -\frac{5 + \sqrt{13}}{2}$, which has the form $-\frac{s + \sqrt{t}}{2}$ with $s = 5$ and $t = 13$. This question is flagged in the report because the printed key (13) differs from the value obtained by solving ($\frac{5}{13}$); the printed key is published as printed.
+Explanation: The correct answer is 5/13. Divide both sides by $-5$: $x(x+5)=-3$, so $x^2+5x+3=0$. The quadratic formula gives $x=\frac{-5\pm\sqrt{25-12}}{2}=\frac{-5\pm\sqrt{13}}{2}$. One solution is $x=-\frac{5+\sqrt{13}}{2}$, so $s=5$ and $t=13$. Then $\frac{s}{t}=\frac{5}{13}$.
 
 20.
 

@@ -230,7 +230,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Choice C is correct. The journalist’s point is that an Oscar nomination can lead to high total earnings even when the opening weekend is modest. *Pan’s Labyrinth* and *Eat Drink Man Woman* were both nominated, and both opened with under \$1 million. Yet *Pan’s Labyrinth* went on to earn more than \$37 million. Choice A only talks about two films that were not nominated. Choice B does not mention the Oscars. Choice D goes against the claim, because the film without a nomination earned more.
+Explanation: Choice B is correct. The journalist says that a sign of quality, such as an Oscar nomination, can lead to high total earnings even after a small opening weekend. In the table, *Pan’s Labyrinth* was nominated and *The Girl Who Played with Fire* was not. *Pan’s Labyrinth* earned less in its opening weekend (\$568,641 against \$904,998), but it earned much more in total (\$37,634,615 against \$7,638,241).
+
+Choice A compares two films that were not nominated. Choice C compares two nominated films, so it does not show that a nomination helps. Choice D goes against the claim, because the film without a nomination earned more.
 
 14.
 

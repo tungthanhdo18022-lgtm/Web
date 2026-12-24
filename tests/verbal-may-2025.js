@@ -70,10 +70,12 @@ A. It bolsters the idea that Camillo’s primary motivation to return home is hi
 B. It suggests that Camillo feels compelled to persuade Polixenes that Camillo’s decision to leave the court is justified.
 C. It establishes Camillo’s hope that Polixenes will be comforted knowing that Camillo isn’t departing at his own discretion.
 D. It conveys Camillo’s recognition that one benefit his presence may afford the king of Sicily is merely speculative.
-Answer: B
+Answer: D
 Domain: Craft and Structure
 Difficulty: Hard
-Explanation: Camillo is asking Polixenes for permission to leave; the underlined hedge “or I o’erween [presume] to think so” softens his claim about the penitent king, showing him carefully justifying his departure to persuade Polixenes. D is the strongest distractor: the hedge does note speculation, but its function in the plea is persuasion, not mere acknowledgment.
+Explanation: Choice D is correct. Camillo says that he “might be some allay” (some comfort) to the king of Sicily. Then he adds “or I o’erween [presume] to think so,” which means “or maybe I am too proud to think this.” So he knows that this benefit is only a guess.
+
+Choice A is wrong because the underlined words do not say that this is his main reason; he calls it “another spur” (one more reason). Choice B is wrong because the added words make his reason weaker, so they do not push Polixenes to agree. Choice C is wrong because the comfort is for the king of Sicily, not for Polixenes.
 
 4.
 
@@ -195,10 +197,12 @@ A. Socrates, a sophist, says to a customer, “You talk nonsense. Begone; I can�
 B. Strepsiades says of a sophist business, “There dwell men who in speaking of the heavens persuade people that it is an oven, and that it encompasses us, and that we are the embers. These men teach, if one give them money, to conquer in speaking, right or wrong.”
 C. Strepsiades encourages his son to learn to be a sophist, saying, “Go, I entreat you, dearest of men, go and be taught.”
 D. Socrates, a sophist, says to a new customer, “Come, then, take care that, whenever I propound any clever dogma about abstruse matters, you [seize] immediately.”
-Answer: B
+Answer: D
 Domain: Craft and Structure
 Difficulty: Medium
-Explanation: The claim is that sophists had an exaggerated sense of their own wisdom. B shows Strepsiades describing sophists who grandiosely claim the heavens are an oven and teach people to “conquer in speaking, right or wrong” for money — absurd overconfidence. D is the strongest distractor, but Socrates merely instructing a customer shows no exaggerated self-regard.
+Explanation: Choice D is correct. The claim is that sophists think too highly of their own wisdom. In Choice D, Socrates, a sophist, calls his own ideas “clever dogma about abstruse [very difficult] matters” and expects his customer to grab them at once. This shows how wise he thinks he is.
+
+Choice A only shows Socrates sending a customer away. Choice B shows what Strepsiades says about sophists, not what a sophist thinks of himself. Choice C shows a father asking his son to study; it says nothing about how sophists see themselves.
 
 `
 });

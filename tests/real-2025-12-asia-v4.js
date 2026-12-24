@@ -858,9 +858,9 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice C is correct. “Thalassocracies” is the end of the article’s title and also the end of the first sentence, so a complete sentence comes before a definition. Look at each mark: a comma after the title closes the first part, “for Abulafia” is a short extra phrase, and a colon introduces the definition that follows. In Choice C, the colon comes after a complete sentence and leads to the definition of “a thalassocracy.”
+Explanation: Choice D is correct. “Thalassocracies” is the title of the article and the end of the first complete sentence. A colon comes after this complete sentence and introduces the definition: “for Abulafia, a thalassocracy is not merely a coastal state ….” The phrase “for Abulafia” belongs to the definition, so it comes after the colon, with a comma after it.
 
-Choices A and B have only commas before “a thalassocracy is not merely…,” so two complete sentences are joined with a comma. Choice D puts the colon too early and leaves only a comma before the definition.
+Choice C puts the colon after “for Abulafia,” so the phrase is tied to the title instead of the definition. Choices A and B have only commas, so two complete sentences are joined without correct punctuation.
 
 21.
 

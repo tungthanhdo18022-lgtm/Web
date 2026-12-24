@@ -865,19 +865,19 @@ Explanation: The student wants Valosik's explanation of why Digby wrote the manu
 While researching a topic, a student has taken the following notes:
 - Louis Ballard was a classical composer and citizen of the Quapaw Tribe
 - His works blend Western classical music with elements of various Native musical traditions.
-- His 1970 composition Cacéga Avuwipj incorporates a Pueblo water drum, a traditional Native instrument.
+- His 1970 composition Cacéga Ayuwipi incorporates a Pueblo water drum, a traditional Native instrument.
 - Critic Peter Altman commended Ballard's ability to synthesize "strong, idiomatically modern expressions.
 
 The student wants to present Altman's claim to an audience already familiar with Louis Ballard. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 A. Ballard was commended for his musical compositions, many of which blend Western classical music with elements of various Native musical traditions, by the critic Peter Altman.
 B. Ballard's works demonstrate what Peter Altman refers to as an ability to synthesize "strong, idiomatically modern expressions."
 C. Peter Altman praised Ballard — a classical composer whose works blend Western classical music with elements of Native musical traditions — for creating "strong, idiomatically modern expressions."
-D. Ballard's 1970 Cacéaa Ayuwipi blends Western classical music and elements of various Native musical traditions by incorporating a Pueblo water drum.
+D. Ballard's 1970 Cacéga Ayuwipi blends Western classical music and elements of various Native musical traditions by incorporating a Pueblo water drum.
 Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The audience already knows Ballard, so the answer should present Altman's claim directly: Ballard's works demonstrate what Altman calls an ability to synthesize 'strong, idiomatically modern expressions.' B does that. A and C add background the audience does not need, and D misspells the composition's title as printed ('Cacéaa Ayuwipi').
+Explanation: The audience already knows Ballard, so the answer should present Altman's claim directly: Ballard's works demonstrate what Altman calls an ability to synthesize 'strong, idiomatically modern expressions.' B does that. A and C add background the audience does not need, and D describes one composition but does not give Altman's claim.
 
 27.
 
@@ -1009,11 +1009,11 @@ Explanation: $p(3)=110$ means that when $x=3$ (3 days after loading), the number
 9.
 
 During a physics experiment, the speed of an object was determined to be 172.0 inches per second. What is this speed in feet per second? (12 inches = 1 foot)
-Answer: 43/3
+Answer: 43/3 | 14.33
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Divide inches by 12 to get feet: $172.0/12=43/3$ feet per second (about 14.33). The printed key lists both forms, '43/3, 14.33'; the value 43/3 is published in the Answer field.
+Explanation: Divide inches by 12 to get feet: $172.0/12=43/3$ feet per second (about 14.33). You can enter 43/3 or 14.33.
 
 10.
 
@@ -1089,11 +1089,11 @@ Explanation: The point $(60,4.58)$ means $x=60$ (average speed 60 km/h) and $y=C
 $\dfrac{1}{x−1}=\dfrac{x−7}{−x−1.25}$
 
 What is one of the solutions to the given equation?
-Answer: 11/2
+Answer: 11/2 | 3/2
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Cross-multiplying: $−x−1.25=(x−7)(x−1)=x^2−8x+7$, so $x^2−7x+8.25=0$ and $x=\frac{7\pm 4}{2}$, giving 5.5 or 1.5. The printed key lists '5.5, 1.5, 11/2, 3/2' (both solutions in two forms); the value 11/2 is published in the Answer field.
+Explanation: Cross-multiplying: $−x−1.25=(x−7)(x−1)=x^2−8x+7$, so $x^2−7x+8.25=0$ and $x=\frac{7\pm 4}{2}$, giving $\frac{11}{2}$ or $\frac{3}{2}$. Either answer is correct.
 
 16.
 
@@ -1158,11 +1158,11 @@ Explanation: $g(c+1)=ab^{c+1}$ and $g(c)=ab^c$, so $\frac{g(c+1)}{g(c)}=b$. The 
 $f(x)=(x−a)(x−b)$
 
 The function $f$ is defined by the given equation, where $a$ and $b$ are integer constants. If $f(11) > 0$, $f(14) < 0$, and $f(17) > 0$, what is one possible value of $a+b$?
-Answer: 27
+Answer: 27 | 28 | 29
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Hard
-Explanation: $f(11)>0$, $f(14)<0$, and $f(17)>0$ mean the parabola crosses zero between 11 and 14 and again between 14 and 17, so one of $a,b$ is in $(11,14)$ and the other in $(14,17)$. Possible sums are 27, 28, or 29; the printed key lists '27, 28, 29' and 27 is published in the Answer field.
+Explanation: $f(11)>0$, $f(14)<0$, and $f(17)>0$ mean the parabola crosses zero between 11 and 14 and again between 14 and 17, so one of $a,b$ is in $(11,14)$ and the other in $(14,17)$. The numbers can be 12 or 13 and 15 or 16, so the possible sums are 27, 28, and 29. Any one of them is correct.
 
 21.
 

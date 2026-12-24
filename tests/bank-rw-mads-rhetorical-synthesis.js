@@ -432,7 +432,7 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. A generalization goes beyond the two examples. Both brown seaweeds had umami, so \"some types of brown seaweed trigger umami.\"
+Explanation: Choice D is correct. A generalization goes beyond the two examples. Both brown seaweeds had umami, so “some types of brown seaweed trigger umami.”
 
 A, B, and C describe the study without generalizing.
 

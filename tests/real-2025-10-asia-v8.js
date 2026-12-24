@@ -871,7 +871,7 @@ A. will have perceived
 B. have perceived
 C. had perceived
 D. perceive
-Answer: B
+Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard

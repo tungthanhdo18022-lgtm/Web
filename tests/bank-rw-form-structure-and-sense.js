@@ -3344,14 +3344,14 @@ Which choice completes the text so that it conforms to the conventions of Standa
 A. songs, for instance,
 B. songs. For instance, while
 C. songs; for instance,
-D. songs; for instance, while
-Answer: C
+D. songs, for instance, while
+Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice C is correct. “Esmail’s 2013 violin and piano composition Jhula-Jhule intertwines the melodies of two Indian folk songs” is a complete clause. “In TaReKiTa, a 2016 choral composition, Esmail features onomatopoeic notes …” is another independent clause, giving a second example of Indian elements in her work. A semicolon correctly joins the two clauses, and “for instance” is followed by a comma.
+Explanation: Choice D is correct. The first sentence says that Esmail uses Indian musical elements. Jhula-Jhule is one example, so “for instance” belongs to it and needs a comma before it and after it. Then “while” joins the second example, TaReKiTa.
 
-Choice A joins the two independent clauses with only a comma, a comma splice. Choices B and D add “while,” which makes the rest of the text a dependent clause; with no main clause after it, the sentence becomes a fragment.
+Choice C makes “for instance” introduce only TaReKiTa, although both pieces are examples. Choice B begins a new sentence with “while,” but this sentence has no main part, so it is not complete. Choice A has no joining word, so it is a comma splice.
 
 36.
 
@@ -6736,16 +6736,16 @@ Drought avoidance mechanisms—morphological adaptations that plants undergo whe
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
 A. transpiration. For instance, while
-B. transpiration; for instance, while
+B. transpiration, for instance, while
 C. transpiration; for instance,
 D. transpiration, for instance,
-Answer: C
+Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice C is correct. “The Osage orange plant decreases the size of its leaves to reduce water loss through transpiration” is an independent clause. “In the soybean plant, drought triggers an elongation of the plant’s primary root …” is also an independent clause. A semicolon can join two independent clauses, and “for instance,” set off by a comma, begins the second one.
+Explanation: Choice B is correct. “For instance” belongs to the example of the Osage orange plant, so it needs a comma before it and after it. Then “while” joins the second example (the soybean plant) and shows the contrast between the two.
 
-Choice D creates a comma splice, joining the two independent clauses with only commas. Choices A and B add “while,” which turns the soybean clause into a dependent clause. After a period (Choice A) or a semicolon (Choice B), that dependent clause would stand alone as a fragment.
+Choice A begins a new sentence with “while,” but this sentence has no main part, so it is not complete. Choice C makes “for instance” introduce only the soybean plant, and it does not show the contrast. Choice D has no joining word, so it is a comma splice.
 
 75.
 
@@ -6944,17 +6944,17 @@ Explanation: Choice D is correct. The introductory phrase “Shown most often by
 The four-minute mile had long seemed an unbreakable barrier in middle-distance running, but after Elias Carter shattered it in 1954, his achievement was quickly surpassed by others. Marcus Hale lowered the mark to 3:58.0 just six weeks after Carter’s historic 3:59.4 ______ Nolan Price broke Hale’s record with a time of 3:57.2 in 1957.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?
-A. race; for instance, while
+A. race, for instance, while
 B. race; for instance,
 C. race. For instance, while
 D. race, for instance,
-Answer: B
+Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: Choice B is correct. “Marcus Hale lowered the mark … race” and “Nolan Price broke Hale’s record … in 1957” are both independent clauses. A semicolon correctly joins them, and “for instance,” followed by a comma, introduces the second clause as another example of Carter’s achievement being quickly surpassed.
+Explanation: Choice A is correct. The text says that others quickly beat Carter’s time. Marcus Hale is one example, so “for instance” belongs to him and needs a comma before it and after it. Then “while” joins the second example, Nolan Price.
 
-Choice A adds “while,” so the part after the semicolon is a dependent clause with no main clause, a fragment. Choice C has the same problem as a separate sentence: “For instance, while Nolan Price broke Hale’s record … in 1957” is a fragment. Choice D joins two independent clauses with only commas, a comma splice.
+Choice B makes “for instance” introduce only Price, although both runners are examples. Choice C begins a new sentence with “while,” but this sentence has no main part, so it is not complete. Choice D has no joining word, so it is a comma splice.
 
 88.
 

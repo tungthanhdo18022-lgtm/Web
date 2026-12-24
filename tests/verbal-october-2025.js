@@ -39,10 +39,12 @@ A. it is unlikely that hominids other than anatomically modern humans produced o
 B. humans most likely began regularly wearing clothing at some point after 170 Ka but before approximately 70 Ka.
 C. a substantial proportion of humans must have regularly worn clothing long before humans permanently inhabited areas cold enough to necessitate doing so.
 D. the spread of regular clothing use among humans after approximately 70 Ka may have been motivated by factors other than the thermal benefits that clothing provides.
-Answer: B
+Answer: C
 Domain: Information and Ideas
 Difficulty: Hard
-Explanation: The clothing-exclusive louse variant requires clothing niches to emerge and survive, so regular clothing use must predate its emergence, dated as early as 170 Ka; clothing was essential outside Africa by 70 Ka. B places onset in that window. A overreaches about other hominids, C’s "long before" cold-climate habitation is unsupported, and D speculates about motives the evidence doesn’t address.
+Explanation: Choice C is correct. Clothing lice can live only if many people wear clothes regularly. If these lice appeared as early as 170 Ka, then many people already wore clothes at that time. But clothes became necessary only when humans lived in cold places outside Africa, by 70 Ka. So people wore clothes long before they needed them for the cold.
+
+Choice A is wrong because the lice tell us nothing about other hominids. Choice B is wrong because the lice existed as early as 170 Ka, so regular clothing had to exist by then, not start later. Choice D is wrong because it is about the time after 70 Ka, but the lice evidence is about a much earlier time.
 
 3.
 

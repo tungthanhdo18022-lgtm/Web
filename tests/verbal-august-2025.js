@@ -156,10 +156,12 @@ A. self-servingly
 B. unfailingly
 C. grudgingly
 D. sporadically
-Answer: D
+Answer: B
 Domain: Craft and Structure
 Difficulty: Easy
-Explanation: Kamtekar’s point needs an adverb contrasting ‘frequently’: the lay view expects a helpful person to be helpful often, not merely once in a while. ‘Sporadically’ (D) gives that exact contrast. ‘Unfailingly’ (B) is stronger than ‘frequently’ and would not contradict it; ‘self-servingly’ (A) and ‘grudgingly’ (C) concern motive and manner, not frequency.
+Explanation: Choice B is correct. The ethicists say that if character were real, people would act the same way in every situation. Kamtekar answers that this is not how we normally think. We expect a helpful person to be helpful often (“frequently”), but not every single time. “Unfailingly” means “always, without fail,” so it gives the right contrast.
+
+Choice D (“sporadically”) means “only now and then.” It would not answer the ethicists’ argument, which is about being helpful all the time. Choices A (“self-servingly”) and C (“grudgingly”) are about why or how a person helps, not how often.
 
 10.
 
