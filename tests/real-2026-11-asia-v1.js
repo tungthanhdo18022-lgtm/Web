@@ -37,7 +37,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The sail is not moving because there is no wind, and the sailor waits for the wind — the sail is inactive.
+Explanation: Choice B is correct. The sailor calls the wind and says, “we wait for you.” There is no wind, so the sail does not move, and the sailor has nothing to do. “Idle” means not active, or “inactive.” Choice A, “untrustworthy,” describes a person whom we cannot trust. Choice C, “unsupported,” means without help. Choice D, “nonsensical,” means without meaning. None of these describes a boat that waits for wind.
 
 2.
 
@@ -54,11 +54,11 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The flashing wings flushed grasshoppers from hiding, so the wings improved the dinosaurs’ ability to capture prey — they enhanced it.
+Explanation: Choice C is correct. When the robot flashed its small wings, the grasshoppers came out of hiding. So the wings could help a dinosaur to catch food, and “enhanced” means made better. Choice A, “deferred,” means moved to a later time. Choice B, “revitalized,” means gave new life to something that was weak, but the text does not say that the ability was lost. Choice D, “encompassed,” means included.
 
 3.
 
-Technical documentation for installing complex heating and cooling systems is sometimes frustratingly ______, offering such complicated and excessively detailed guidance that even seasoned professionals can make little sense of it. That such systems get successfully set up is a testament to the installers’ expertise
+Technical documentation for installing complex heating and cooling systems is sometimes frustratingly ______, offering such complicated and excessively detailed guidance that even seasoned professionals can make little sense of it. That such systems get successfully set up is a testament to the installers’ expertise.
 
 Which choice completes the text with the most logical and precise word or phrase?
 
@@ -71,7 +71,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The guidance is complicated and excessively detailed, so the documentation is convoluted — not vague, condensed, or simplistic.
+Explanation: Choice D is correct. The guidance is “complicated and excessively detailed,” and even experts cannot understand it well. “Convoluted” means too complicated and hard to follow. Choice A, “vague,” means not clear because there are too few details, but here there are too many. Choice B, “condensed,” means made short. Choice C, “simplistic,” means too simple, which is the opposite.
 
 4.
 
@@ -88,7 +88,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The second explanation is presented as another plausible suggestion, so it is also credible — not dubious, and “incontrovertible” is too strong.
+Explanation: Choice D is correct. The first explanation is “plausibly” suggested, which means that it could be true. The word “also” tells us that the second explanation could be true too. “Credible” means that we can believe it. Choice A, “dubious,” means that we should doubt it. Choice C, “incontrovertible,” means 100% certain, but then the first explanation could not be plausible. Choice B, “advantageous,” means helpful, which does not describe an explanation.
 
 5.
 
@@ -105,7 +105,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The underlined sentence defines the term “debut novel” as the first book an author publishes.
+Explanation: Choice D is correct. The sentence before uses the term “debut novel.” The underlined sentence says what it means: “the first book that an author publishes.” Choice A is wrong because the sentence does not tell Paterson to do anything. Choice B is wrong because it does not say how to write a novel. Choice C is wrong because the title, *The Sign of the Chrysanthemum*, is in the first sentence.
 
 6.
 
@@ -139,7 +139,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: The information lets scientists identify which plants support pollinators and where they have declined, informing conservation against habitat loss.
+Explanation: Choice D is correct. The first sentence says that the information “helps scientists address pollinator population-size declines caused by habitat loss.” Scientists learn which plants help the pollinators most and where these plants are disappearing. Choice A is wrong because the text does not mention honey. Choice B is wrong because it does not compare butterflies with bees. Choice C is wrong because the project is not about growing larger sunflowers.
 
 8.
 
@@ -164,7 +164,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Agaricia grahamae already spans both zones (20 meters in the shallow zone to 115 meters in the mesophotic zone), so it is best suited to a full migration.
+Explanation: Choice B is correct. The mesophotic zone is from 30 to 150 meters deep. *Agaricia grahamae* already lives from 20 to 115 meters, so it already lives in this zone. The other three never go below 30 meters: their maximum depths are 25, 15, and 27 meters. So Choices A, C, and D name corals that are found only in the shallow zone, and we do not know if they can live deeper.
 
 9.
 
@@ -181,7 +181,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Henry repudiating and bullying Jimmie instead of comforting him shows directly that he does not always provide comfort.
+Explanation: Choice A is correct. The claim is that Henry does *not* always comfort Jimmie. In Choice A, Henry “would bully him” and point out “all of his abominations,” which means all the bad things that he did. This is not comfort. Choice B says that the two think in the same way. Choice C is only about Jimmie’s feelings. Choice D shows the opposite: Henry talks about his own mistakes so that Jimmie feels better.
 
 10.
 
@@ -215,11 +215,11 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The expected widespread change in behavior is people eating much more meat, so rising demand makes cultured meat useful — exactly what D states.
+Explanation: Choice D is correct. The student’s claim has two parts: people’s *behavior* will change, and cultured meat can help with this change. Choice D gives such a change: more people will eat “significantly more meat.” So we will need more meat, and cultured meat can help. Choice A is about using less water, not about behavior. Choice B is about a technical problem. Choice C is about packaging.
 
 12.
 
-The roseate spoonbill and the glossy ibis are long-legged birds that live in wetlands, like the Everglades in Florida. Laura D’Acunto and wanted to know how these birds choose an area in which to live. They looked at features of these birds’ habitats, such as how quickly water drains from the area and the amount of tree-canopy cover there is in the area. They found that roseate spoonbills prefer with extensive canopy cover, but this was not true for glossy ibises. The researchers therefore concluded that wetland-management strategies that increase the amount of tree canopy in potential wetland bird habitats are less likely to ______
+The roseate spoonbill and the glossy ibis are long-legged birds that live in wetlands, like the Everglades in Florida. Laura D’Acunto and colleagues wanted to know how these birds choose an area in which to live. They looked at features of these birds’ habitats, such as how quickly water drains from the area and the amount of tree-canopy cover there is in the area. They found that roseate spoonbills prefer areas with extensive canopy cover, but this was not true for glossy ibises. The researchers therefore concluded that wetland-management strategies that increase the amount of tree canopy in potential wetland bird habitats are less likely to ______
 
 Which choice most logically completes the text?
 
@@ -232,11 +232,11 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Spoonbills prefer extensive canopy cover and ibises do not, so adding canopy is less likely to attract ibises than spoonbills.
+Explanation: Choice A is correct. Roseate spoonbills like areas with many trees, but glossy ibises do not have this preference. So if we add more tree canopy, spoonbills will probably come, but ibises are *less likely* to come. Choice B is wrong because the text does not talk about birds from other places. Choice C is wrong because spoonbills would like the area *more*, not less. Choice D is wrong because the study is about where birds live, not how long they live.
 
 13.
 
-The state of Michigan has classified the balsam woolly adelgid as an invasive species that could outcompete some of the state’s native species. But researchers Alejandro Camacho and Jason McLachlan have pointed out that Earth’s climate is changing in ways that challenge such classifications. Climate changes may cause animals to their current ranges and establish new ones. Climate changes may also create good habitats in areas where a species couldn’t live previously. These observations suggest that ______
+The state of Michigan has classified the balsam woolly adelgid as an invasive species that could outcompete some of the state’s native species. But researchers Alejandro Camacho and Jason McLachlan have pointed out that Earth’s climate is changing in ways that challenge such classifications. Climate changes may cause animals to leave their current ranges and establish new ones. Climate changes may also create good habitats in areas where a species couldn’t live previously. These observations suggest that ______
 
 Which choice most logically completes the text?
 
@@ -249,7 +249,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: If climate change lets species shift ranges and live where they could not before, the invasive-versus-native labels may stop matching reality.
+Explanation: Choice A is correct. The climate is changing, so species may move to new places, and new places may become good for them. Then the labels “native” and “invasive” may no longer fit. So the label for this insect may stop being correct. Choice B is wrong because the argument depends on the climate *changing*. Choice C is wrong because the text says nothing about the insect living there in the past. Choice D is wrong because the text questions these labels in general, not only for this one insect.
 
 14.
 
@@ -283,7 +283,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The civilization flourished from 2500 to 1900 BCE, so the past tense “produced” matches the past-tense context.
+Explanation: Choice B is correct. This civilization existed from around 2500 to 1900 BCE, so everything here happened in the past. The other verbs are also in the past: “flourished,” “was known,” and “allowed.” So we need “produced.” Choice A (“are producing”) and Choice D (“produce”) are in the present. Choice C (“will produce”) is in the future.
 
 16.
 
@@ -351,7 +351,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: “Enacted in 2013” restrictively identifies which constitutions, so it takes no comma, and a semicolon separates the two independent clauses.
+Explanation: Choice A is correct. The first complete sentence ends after “constitutions.” The words “enacted in 2013” describe *Fiji’s constitution*, which comes right after them. So the semicolon must come after “constitutions,” and a comma must come after “2013.” Choices C and D connect “enacted in 2013” to the first sentence, but the first sentence is about the time since 1985, not only about 2013. Choice B has only commas between two complete sentences, which is a comma splice.
 
 20.
 
@@ -368,7 +368,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The name is a nonrestrictive appositive renaming “wildlife biologist,” so it needs a comma on both sides.
+Explanation: Choice D is correct. “Wildlife biologist” is a title right before the name. There is no “a” or “the” before it, so we do not put a comma between the title and the name. Also, “biologist Dr. Purnima Devi Barman” is the subject of the verb “is,” and we do not put a comma between a subject and its verb. Choices A and C add commas that are not needed. Choice B uses a colon, which would break the subject into two parts.
 
 21.
 
@@ -385,7 +385,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Haiti signed but has not ratified, in contrast to Indonesia, which ratified — the contrast calls for “however.”
+Explanation: Choice B is correct. Haiti signed the treaty, but it has not officially ratified it. These two facts go in different directions, so we need “however.” Choice A, “specifically,” gives more exact details. Choice C, “similarly,” is for two things that are alike. Choice D, “for example,” introduces an example, but not ratifying a treaty is not an example of signing it.
 
 22.
 
@@ -402,7 +402,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The second farm’s output (1,218 MW) is set against the first’s (588 MW), so the comparison transition fits.
+Explanation: Choice C is correct. The text gives the number for one wind farm (588 MW) and then the number for another (1,218 MW). We look at the two side by side, so “By comparison” fits. Choice A, “As a result,” is wrong because the first farm does not cause the output of the second. Choice B, “That is,” explains the same idea again. Choice D, “For instance,” is wrong because the English farm is not an example of the Scottish one.
 
 23.
 
@@ -419,7 +419,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The sequence runs First … Next … Finally, so the middle step takes “Next.”
+Explanation: Choice C is correct. The text gives the steps in order: “First,” water goes down; then magma heats the water; “Finally,” the steam pushes the water out. The blank is the middle step, so we need “Next.” Choice A, “On the contrary,” shows an opposite. Choice B, “First of all,” is for the first step, but we already have one. Choice D, “Similarly,” is for two things that are alike.
 
 24.
 
@@ -465,7 +465,7 @@ Explanation: C contrasts the two posters directly using only facts from the note
 While researching a topic, a student has taken the following notes:
 
 - Most of the plant and bird species in Oahu, Hawaii, are non-native.
-- In a 2019 study, researchers wanted to know what role non-native birds in dispersing plant seeds in Oahu.
+- In a 2019 study, researchers wanted to know what role non-native birds play in dispersing plant seeds in Oahu.
 - Researchers catalogued plant seeds found in fecal samples from non-native birds.
 - Leptecophylla tameiameiae, a flowering shrub, was one of fifteen native species catalogued.
 - Schinus terebinthifolia, a tree, was one of twenty-nine non-native species catalogued.
@@ -482,7 +482,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Only B states a difference between the two plants: Leptecophylla tameiameiae is native while Schinus terebinthifolia is not.
+Explanation: Choice B is correct. The goal is to show a *difference* between the two plants. Choice B says it: only *Leptecophylla tameiameiae* is native. Choice A is about the purpose of the study and names no plants. Choice C tells what the two plants have in common: their seeds were found in the samples. Choice D talks about only one of the two plants.
 
 27.
 
@@ -525,7 +525,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Because scanners have limitations, mechanics use them together with traditional inspection methods — they supplement scanner use with hands-on methods.
+Explanation: Choice B is correct. The scanners are useful but “not without limitations.” So mechanics use them *and also* check things by hand. To “supplement” means to add something to make it more complete. Choice A, “contradict,” means to say the opposite. Choice C, “confuse,” means to mix up. Choice D, “exchange,” means to give one thing and get another, but mechanics keep using the scanners, because their use is “widespread.”
 
 2.
 
@@ -542,7 +542,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: The dance merges traditional dance with the retelling of an epic poem, so the combination of its distinct elements is a synthesis.
+Explanation: Choice B is correct. The first sentence says that the dance is “merging” two things: traditional dance and an old story. “Synthesis” means putting different things together to make something new. Choice A, “disruption,” means breaking or stopping something. Choice C, “pretense,” means acting as if something is true. Choice D, “resurgence,” means coming back after a quiet time, but the text does not say that the dance disappeared.
 
 3.
 
@@ -559,11 +559,11 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Rising prices counterintuitively caused demand to surge, as buyers rushed in hoping to resell at a profit — the price rise precipitated demand.
+Explanation: Choice B is correct. When the price goes up, people usually buy less. But here, new buyers “suddenly thronged the market,” so demand went *up*. “Precipitating” means causing something to happen suddenly. Choice A, “exploiting,” means using something for your own good. Choice C, “stabilizing,” means keeping something the same, but demand changed a lot. Choice D, “monetizing,” means making money from something.
 
 4.
 
-Studying sales and price data for 325 brands of cooking sauces, cat food, bath additives, and other consumer packaged goods, Koushyar Rajavi and colleagues found that pricing, though hardly ______ brand success, made a much less pronounced contribution to brand success than retail distribution breadth did
+Studying sales and price data for 325 brands of cooking sauces, cat food, bath additives, and other consumer packaged goods, Koushyar Rajavi and colleagues found that pricing, though hardly ______ brand success, made a much less pronounced contribution to brand success than retail distribution breadth did.
 
 Which choice completes the text with the most logical and precise word or phrase?
 
@@ -576,7 +576,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Pricing contributed to brand success, but far less than distribution breadth did, so pricing was hardly determinative of (decisive for) brand success.
+Explanation: Choice B is correct. “Hardly” means “almost not.” The word “though” shows a contrast: price matters less than distribution, but it still matters. So price is hardly “immaterial to” success, because “immaterial” means not important. Choice C, “determinative of,” would mean that price has almost no power to decide success. This agrees with the rest of the sentence, so there would be no contrast. Choices A (“uncharacteristic of”) and D (“contingent on”) do not say how important price is.
 
 5.
 
@@ -652,7 +652,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The narrator ironically calls Aunt Polly's obvious tricks 'marvels of low cunning,' gently mocking her belief that she is a subtle diplomat.
+Explanation: Choice B is correct. Aunt Polly thinks that her questions are very clever. But the narrator calls her tricks “most transparent,” which means easy to see through. So the narrator is making fun of her in a kind way (“simple-hearted”). Choice A is wrong because she only wants to catch Tom, not to learn everyone’s secrets. Choice C is wrong because she is proud of being sly, not of being an intellectual. Choice D is wrong because the text does not show rude behavior.
 
 9.
 
@@ -759,13 +759,13 @@ Which choice most effectively uses data from the table to complete the statement
 A. Derrynaflan Hoard and Dooyork Hoard were both discovered in the 1900s.
 B. the Derrynaflan Hoard was found in 1854.
 C. the Coleraine Hoard and Derrynaflan Hoard were both found before 2000.
-D. the Coleraine Hoard, Derrynaflan Hoard, and Dooyork Hoard have all been found since 1854
+D. the Coleraine Hoard, Derrynaflan Hoard, and Dooyork Hoard have all been found since 1854.
 
 Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Coleraine was discovered in 1854 and Derrynaflan in 1980, so both were found before 2000 — examples of hoards found well before the twenty-first century.
+Explanation: Choice C is correct. The sentence needs an example of hoards that were found *before* the twenty-first century. The Coleraine Hoard was found in 1854, and the Derrynaflan Hoard was found in 1980. Choice A is wrong because the Dooyork Hoard was found in 2001. Choice B is wrong because 1854 is the year for the Coleraine Hoard. Choice D includes the Dooyork Hoard, which was found in the twenty-first century, so it does not fit the point.
 
 14.
 
@@ -850,7 +850,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The subject 'This interdisciplinary approach' is singular, so the singular present-perfect verb 'has proved' is required.
+Explanation: Choice A is correct. The subject is “This interdisciplinary approach,” which is singular, so we need the singular verb “has proved.” Be careful: the plural words between the two dashes only give extra information. Choices C (“are proving”) and D (“have proved”) are plural. Choice B (“proving”) is not a full verb, so the sentence would have no main verb.
 
 19.
 
@@ -884,7 +884,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The subject 'Each one' is singular, so the singular verb 'contributes' is required.
+Explanation: Choice A is correct. The subject is “Each one,” which is always singular, so we need the singular verb “contributes.” Be careful: the plural words between the two dashes only give examples. Choices C (“contribute”) and D (“are contributing”) are plural. Choice B (“contributing”) is not a full verb, so the sentence would have no main verb.
 
 21.
 
@@ -918,7 +918,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The second example comes from a different place — Mneme, another Jovian moon — so 'Elsewhere' marks the shift to the contrasting retrograde case.
+Explanation: Choice B is correct. First, the text talks about one place, the moon Elara. Then it goes to a *different* place, the moon Mneme. “Elsewhere” means “in another place.” Choice A, “For example,” is wrong because Mneme is not an example of the first type of orbit; it has the opposite type. Choice C, “Specifically,” gives more details about the same thing. Choice D, “In other words,” says the same idea again.
 
 23.
 
@@ -935,11 +935,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: 'Granted' concedes the complication — neutral excitons would not move on their own — before Li's solution of using sound waves to move them.
+Explanation: Choice C is correct. First, the text gives a good point: neutral excitons would make circuits more efficient. Then it gives a problem: these excitons would not move by themselves. “Granted” is used to accept a problem before giving an answer to it. The answer here is to use sound waves. Choice A, “That is,” explains the same idea again. Choice B, “In addition,” adds another good point. Choice D, “For example,” introduces an example.
 
 24.
-
-The student wants to provide an example of a particle physicist whose research focuses on neutrinos. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 
 While researching a topic, a student has taken the following notes:
 
@@ -948,6 +946,8 @@ While researching a topic, a student has taken the following notes:
 - Neutrinos are some of the least understood subatomic particles.
 - Neutrinos were first discovered in the mid-twentieth century.
 - Dolgov is known for his research on neutrino kinetics.
+
+The student wants to provide an example of a particle physicist whose research focuses on neutrinos. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 
 A. By studying neutrino kinetics—to name just one example—particle physicists can learn more about neutrinos.
 B. Particle physicist Alexander D. Dolgov is known for his research on neutrino kinetics.
@@ -958,20 +958,20 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Only B names a particle physicist (Dolgov) and states that his research focuses on neutrinos, which is exactly the example the student wants.
+Explanation: Choice B is correct. The goal is to give an example of a *particle physicist*, which means a person. Choice B names Alexander D. Dolgov and says that Dolgov studies neutrinos. Choice A gives an example of a research topic, not of a person. Choices C and D talk about particle physicists in general and name nobody.
 
 25.
-
-The student wants to emphasize a difference between Uzbek and Danish nouns. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 
 While researching a topic, a student has taken the following notes:
 
 - Uzbek is a language in the Turkic language family.
 - In Uzbek, a noun takes a different form when that noun functions as a location in a sentence.
-- The Uzbek noun xona (room) is combined with the locative suffix -da to become the locative noun (in the room).
+- The Uzbek noun xona (room) is combined with the locative suffix -da to become the locative noun xonada (in the room).
 - Danish is a language in the Germanic language family.
 - In Danish, nouns do not change form to indicate location.
 - In Danish, nouns used as a location must be indicated by prepositions such as i (in) or på (on).
+
+The student wants to emphasize a difference between Uzbek and Danish nouns. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 
 A. Though nouns in Uzbek change form to indicate location, this Turkic language belongs to a different language family than Danish does.
 B. To indicate location in Uzbek, a suffix is appended to a noun, but in Danish, the noun is unchanged and a preposition is used.
@@ -982,11 +982,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: B states the noun difference directly: Uzbek marks location with a suffix, while Danish leaves the noun unchanged and uses a preposition.
+Explanation: Choice B is correct. The goal is to show a difference between the *nouns* of the two languages. Choice B does this: an Uzbek noun gets a new ending to show location, but a Danish noun stays the same and needs a preposition. Choices A and C describe the Uzbek nouns, but they do not say what Danish nouns do. Choice D is only about the language families, not about nouns.
 
 26.
-
-The student wants to connect the quotation from Sherman to the increase in the UK's urban population during the Industrial Revolution. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 
 While researching a topic, a student has taken the following notes:
 
@@ -995,6 +993,8 @@ While researching a topic, a student has taken the following notes:
 - The industrial city of Manchester, England, experienced the most population growth (2,000%).
 - A comparison of a 1746 map of Manchester with maps of the city from the late 1800s reflects the city's expansion.
 - According to historian Donna Sherman, these maps present “a powerful visual representation of the transformation of Manchester's landscape.”
+
+The student wants to connect the quotation from Sherman to the increase in the UK's urban population during the Industrial Revolution. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 
 A. Rural populations relocating to cities like Manchester created a phenomenon that Sherman describes as “a powerful visual representation” of how the UK transformed during the Industrial Revolution.
 B. Sherman claims that period maps of the UK present “a powerful visual representation” of how the country's rural landscape was transformed by population shifts during the Industrial Revolution.
@@ -1009,8 +1009,6 @@ Explanation: D connects the quotation to the urban-population increase: the grow
 
 27.
 
-The student wants to indicate a difference in the geotagging data from Chicago and Washington. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-
 While researching a topic, a student has taken the following notes:
 
 - A 2022 study analyzed geotagged social media posts to assess the effect of parks on happiness in 25 US cities.
@@ -1019,6 +1017,8 @@ While researching a topic, a student has taken the following notes:
 - Washington's park benefit was greater than 0 but less than the all-city average of 0.10.
 - 5.8% of the 1,130,611 posts analyzed from Chicago, Illinois, were made in parks.
 - Chicago's park happiness benefit was greater than the all-city average.
+
+The student wants to indicate a difference in the geotagging data from Chicago and Washington. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 
 A. Compared to Chicago, Washington had a greater percentage of posts made in parks.
 B. Based on 570,157 posts, the park happiness benefit of Washington was between 0 and 0.10.
@@ -1029,7 +1029,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Washington had 13.1% of its posts made in parks versus Chicago's 5.8% — a clear, true difference in the geotagging data between the two cities.
+Explanation: Choice A is correct. The goal is to show a difference in the *geotagging data*. In Washington, 13.1% of the posts were made in parks, but in Chicago, it was only 5.8%. Choice A compares these two numbers. Choice B is only about Washington. Choice C has a mistake: Washington’s benefit was also greater than 0, so it was positive. Choice D compares two different things: the percentage of posts for Washington and the happiness benefit for Chicago.
 
 ## Math Module 1 | 35
 
@@ -1041,7 +1041,7 @@ Answer: 25
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The two congruent sides total 2(24) = 48 inches, so the third side is 73 - 48 = 25 inches.
+Explanation: The two congruent sides total 2(24) = 48 inches, so the third side is 73 - 48 = 25 inches. “Congruent” means that the two sides have the same length. Check: $24 + 24 + 25 = 73$.
 
 2.
 
@@ -1060,7 +1060,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: At $x = 7$, $y = 7^2 + 5 = 49 + 5 = 54$, so the graphs intersect at $(7, 54)$.
+Explanation: At $x = 7$, $y = 7^2 + 5 = 49 + 5 = 54$, so the graphs intersect at $(7, 54)$. Be careful: $7^2$ means $7 \cdot 7 = 49$, not $7 \cdot 2 = 14$. Choice B makes this mistake and also forgets to add 5.
 
 3.
 
@@ -1075,7 +1075,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The two acute angles of a right triangle sum to $90^\circ$, so the other angle is $90 - 31 = 59$ degrees.
+Explanation: The two acute angles of a right triangle sum to $90^\circ$, so the other angle is $90 - 31 = 59$ degrees. The right angle is $90^\circ$, and all three angles add up to $180^\circ$. So the other two must add up to $90^\circ$. Choice C doubles 31, and Choice D subtracts 31 from 180 and forgets the right angle.
 
 4.
 
@@ -1085,7 +1085,7 @@ Answer: 25
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Subtracting $13x$ from both sides gives $3x = 15$, so $x = 5$ and $5x = 25$.
+Explanation: Subtracting $13x$ from both sides gives $3x = 15$, so $x = 5$ and $5x = 25$. Be careful: 5 is the value of $x$, but the question asks for $5x$.
 
 5.
 
@@ -1100,7 +1100,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The constant term 6 is the value of $f(t)$ at $t = 0$, the estimated length when Malcolm purchased the plant.
+Explanation: The constant term 6 is the value of $f(t)$ at $t = 0$, the estimated length when Malcolm purchased the plant. Choice C describes the number 11, which is the growth each month. Choice B is wrong because the function has no maximum. Choice D uses 6 as a number of months, but the months are $t$.
 
 6.
 
@@ -1141,7 +1141,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: $22^0 = 1$, $22^1 = 22$, and $22^2 = 484$, which is exactly the table in choice C.
+Explanation: $22^0 = 1$, $22^1 = 22$, and $22^2 = 484$, which is exactly the table in choice C. Any positive number to the power 0 is 1, so Choices A and B are wrong. In Choice D, the last value is $22 \cdot 2 = 44$, but $22^2$ means $22 \cdot 22 = 484$.
 
 7.
 
@@ -1160,7 +1160,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: The line of best fit falls from about $(0, 12.5)$ to about $(14, 1.25)$, a slope of roughly $(1.25 - 12.5)/14 \approx -0.8$.
+Explanation: The line of best fit falls from about $(0, 12.5)$ to about $(14, 1.25)$, a slope of roughly $(1.25 - 12.5)/14 \approx -0.8$. The line goes down from left to right, so the slope must be negative, and Choices C and D are wrong. With a slope of $-2.4$ (Choice A), the line would go down much faster.
 
 8.
 
@@ -1175,7 +1175,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: A y-intercept of $(0, 25)$ means the graph passes through $x = 0, y = 25$, i.e. $f(0) = 25$.
+Explanation: A y-intercept of $(0, 25)$ means the graph passes through $x = 0, y = 25$, i.e. $f(0) = 25$. The first number of a point is $x$, and the second is $f(x)$. Choice A uses the wrong output. Choices B and C put 25 in the place of $x$, but 25 is the output.
 
 9.
 
@@ -1216,11 +1216,11 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: Each time $x$ increases by 1, $f(x)$ is multiplied by $1/5$ (2,000, 400, 80, 16), so the function decreases exponentially.
+Explanation: Each time $x$ increases by 1, $f(x)$ is multiplied by $1/5$ (2,000, 400, 80, 16), so the function decreases exponentially. The values go down, so Choices B and D are wrong. A linear function goes down by the *same amount* each time, but here the drops are 1,600, then 320, and then 64. So Choice C is wrong too.
 
 11.
 
-A company that produces only one type of item wants to estimate the percent of the items produced in a typical week that are defective. A random sample of 360 of the items produced in a certain week were tested. Based on the sample, it is estimated that 8.5% of all items produced by the company in this week are defective, with a associated margin of error of 2.88%. Based on the estimate and associated margin of error, which of the following is the most appropriate conclusion about all items produced by the company during this week?
+A company that produces only one type of item wants to estimate the percent of the items produced in a typical week that are defective. A random sample of 360 of the items produced in a certain week were tested. Based on the sample, it is estimated that 8.5% of all items produced by the company in this week are defective, with an associated margin of error of 2.88%. Based on the estimate and associated margin of error, which of the following is the most appropriate conclusion about all items produced by the company during this week?
 
 A. 2.88% of the items are defective.
 B. It is plausible that between 5.62% and 11.38% of the items are defective.
@@ -1231,7 +1231,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: The margin of error gives the plausible range $8.5\% \pm 2.88\%$, i.e. 5.62% to 11.38%.
+Explanation: The margin of error gives the plausible range $8.5\% \pm 2.88\%$, i.e. 5.62% to 11.38%. Choice C is wrong because 8.5% is only an estimate, not the exact number. Choice A uses the margin of error as if it were the percent of defective items. Choice D is outside the range.
 
 12.
 
@@ -1246,7 +1246,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: $f(2) = 2 + 4 = 6$ and $g(2) = 4(2) = 8$, so $5f(2) - g(2) = 30 - 8 = 22$.
+Explanation: $f(2) = 2 + 4 = 6$ and $g(2) = 4(2) = 8$, so $5f(2) - g(2) = 30 - 8 = 22$. Be careful: the 5 multiplies only $f(2)$. Choice A gives $6 - 8 = -2$, which forgets the 5.
 
 13.
 
@@ -1258,7 +1258,7 @@ Answer: 37
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Adding the two equations eliminates $y$: $x - 37 = 0$, so $x = 37$.
+Explanation: Adding the two equations eliminates $y$: $x - 37 = 0$, so $x = 37$. Here is why this works: $6y$ and $-6y$ add up to 0. On the left side, $\frac{1}{4}x + \frac{3}{4}x = x$ and $-24 - 13 = -37$.
 
 14.
 
@@ -1281,7 +1281,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Salt divided by water is $259/7 = 37$, so $x = 37y$, i.e. $y = x/37$.
+Explanation: Salt divided by water is $259/7 = 37$, so $x = 37y$, i.e. $y = x/37$. Be careful: $x$ is the salt and $y$ is the water. Check: $\frac{1}{37}(259) = 7$. Choice C turns the relationship around: it would give a huge amount of water for 259 grams of salt.
 
 15.
 
@@ -1298,7 +1298,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: The factors give solutions $x = 2$, $x = 3$, and $x = 7$, whose sum is $2 + 3 + 7 = 12$.
+Explanation: The factors give solutions $x = 2$, $x = 3$, and $x = 7$, whose sum is $2 + 3 + 7 = 12$. Set each factor equal to 0. For the first one, $2x = 4$, so $x = 2$, not 4. Choice D uses 4 by mistake: $4 + 3 + 7 = 14$. Choices A and B have the wrong sign.
 
 16.
 
@@ -1317,7 +1317,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Circle $A$ is centered at $(0, 2)$ and circle $B$ at $(2, 0)$, so the center moves 2 units right and 2 units down.
+Explanation: Circle $A$ is centered at $(0, 2)$ and circle $B$ at $(2, 0)$, so the center moves 2 units right and 2 units down. Both circles have the same radius, $\sqrt{7}$, so only the center moves. From 0 to 2 is 2 units right, and from 2 to 0 is 2 units down. Choice C goes in the opposite directions.
 
 17.
 
@@ -1340,7 +1340,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Line $j$ has slope 4 and y-intercept 16, so $y = 4x + 16$; setting $4x + 16 = 8x$ gives $x = 4$ and $y = 32$.
+Explanation: Line $j$ has slope 4 and y-intercept 16, so $y = 4x + 16$; setting $4x + 16 = 8x$ gives $x = 4$ and $y = 32$. Check with line $k$: $8(4) = 32$. Choices B and D are not on line $k$, because $8(4)$ is not 68 and $8(5)$ is not 36. Choice C is on line $k$ but not on line $j$, because $4(5) + 16 = 36$, not 40.
 
 18.
 
@@ -1355,7 +1355,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The base side is $\sqrt{484} = 22$ cm and the height is $3,388/484 = 7$ cm, so one lateral face has area $22 \times 7 = 154$ square centimeters.
+Explanation: The base side is $\sqrt{484} = 22$ cm and the height is $3,388/484 = 7$ cm, so one lateral face has area $22 \times 7 = 154$ square centimeters. A lateral face is a side face: its width is the edge of the base (22) and its height is the height of the prism (7). Choice A, 616, is the area of all *four* side faces. Choice D is only the height.
 
 19.
 
@@ -1382,7 +1382,7 @@ Answer: 37
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Substituting $x = 7 + \sqrt{86}$ gives $p = (7 + \sqrt{86})^2 - 14(7 + \sqrt{86}) = 37$.
+Explanation: Substituting $x = 7 + \sqrt{86}$ gives $p = (7 + \sqrt{86})^2 - 14(7 + \sqrt{86}) = 37$. A quicker way: complete the square: $(x - 7)^2 = p + 49$. For this solution, $x - 7 = \sqrt{86}$, so $86 = p + 49$ and $p = 37$.
 
 21.
 
@@ -1399,7 +1399,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Letting $u = x + 2$, the equation is $u^2 + 4u + 4 = (u + 2)^2 = 0$, which has the single repeated solution $u = -2$, i.e. $x = -4$.
+Explanation: Letting $u = x + 2$, the equation is $u^2 + 4u + 4 = (u + 2)^2 = 0$, which has the single repeated solution $u = -2$, i.e. $x = -4$. A square is 0 only when the part inside is 0, so there is only one solution. Check $x = -4$: $(-2)^2 + 4(-2) + 4 = 4 - 8 + 4 = 0$.
 
 22.
 
@@ -1409,7 +1409,7 @@ Answer: 12
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: $474 = 14.5(b + c)$ gives $b + c = 474/14.5$, and with $b = 0.58c$ this yields $b = 12$.
+Explanation: $474 = 14.5(b + c)$ gives $b + c = 474/14.5$, and with $b = 0.58c$ this yields $b = 12$. In more detail: $b + c = 0.58c + c = 1.58c$, so $14.5(1.58c) = 474$ and $22.91c = 474$. Then $c \approx 20.69$, and $b = 0.58c = 12$.
 
 ## Math Module 2 | 35
 
@@ -1426,11 +1426,11 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: River water contributes $60x$ milliliters and lake water contributes $10(2x)$ milliliters, and the total must be at least 960, so $60x + 10(2x) \ge 960$.
+Explanation: River water contributes $60x$ milliliters and lake water contributes $10(2x)$ milliliters, and the total must be at least 960, so $60x + 10(2x) \ge 960$. “At least” means “equal to or greater than,” so we need $\ge$, and Choices A and C are wrong. Choice B doubles the *river* samples, but there are twice as many *lake* samples.
 
 2.
 
-$$y = 7,300(0.86)^x$$
+$$y = 7{,}300(0.86)^x$$
 
 The given equation estimates the value, in dollars, of a certain car $x$ years after it was purchased. According to the given equation, what was the estimated value, in dollars, of the car at the time it was purchased?
 
@@ -1443,7 +1443,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: At the time of purchase $x = 0$, so the value is $7,300(0.86)^0 = 7,300$ dollars.
+Explanation: At the time of purchase $x = 0$, so the value is $7,300(0.86)^0 = 7,300$ dollars. Any number to the power 0 is 1. Choice B, 6,278, is the value after 1 year: $7{,}300 \cdot 0.86$. Be careful with Choice D: 0.86 is the part of the value that is left each year, not the price.
 
 3.
 
@@ -1458,7 +1458,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: Density is mass divided by volume: $9.05 \div 10.0 = 0.905$ grams per cubic centimeter.
+Explanation: Density is mass divided by volume: $9.05 \div 10.0 = 0.905$ grams per cubic centimeter. When we divide by 10, the decimal point moves one place to the left. Choice A multiplies by 10. Choice B adds 9.05 and 10.
 
 4.
 
@@ -1473,7 +1473,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Expanding gives $(3x - 5)^2 = 9x^2 - 30x + 25$ and $3(3x + 6) = 9x + 18$; adding yields $9x^2 - 21x + 43$.
+Explanation: Expanding gives $(3x - 5)^2 = 9x^2 - 30x + 25$ and $3(3x + 6) = 9x + 18$; adding yields $9x^2 - 21x + 43$. Remember the middle term: $(3x - 5)^2$ is not just $9x^2 + 25$. We also need $2 \cdot 3x \cdot (-5) = -30x$. Then $-30x + 9x = -21x$. Choice A subtracts 18 from 25 but should add it.
 
 5.
 
@@ -1483,7 +1483,7 @@ Answer: 1/4
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Letting $u = 4x + 7$, the equation becomes $(u - 8)^2 = 0$, so $u = 8$ and $4x + 7 = 8$, giving $x = \frac{1}{4} = 0.25$.
+Explanation: Letting $u = 4x + 7$, the equation becomes $(u - 8)^2 = 0$, so $u = 8$ and $4x + 7 = 8$, giving $x = \frac{1}{4} = 0.25$. The left side is a perfect square, because $64 = 8^2$ and $16 = 2 \cdot 8$. You can enter 1/4 or 0.25.
 
 6.
 
@@ -1498,7 +1498,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Easy
-Explanation: A circle with center $(7, 1)$ and radius 9 has equation $(x - 7)^2 + (y - 1)^2 = 9^2 = 81$.
+Explanation: A circle with center $(7, 1)$ and radius 9 has equation $(x - 7)^2 + (y - 1)^2 = 9^2 = 81$. The signs in the parentheses are the opposite of the signs in the center. Choices A and B would have the center $(-7, -1)$. Choice D uses the radius, 9, but we need the radius squared, 81.
 
 7.
 
@@ -1512,7 +1512,7 @@ Answer: 44
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: The $44^\circ$ angle and the $x^\circ$ angle are corresponding angles formed by transversal $t$ cutting the parallel lines $r$ and $s$, so $x = 44$.
+Explanation: The $44^\circ$ angle and the $x^\circ$ angle are corresponding angles formed by transversal $t$ cutting the parallel lines $r$ and $s$, so $x = 44$. Corresponding angles are in the same position at the two parallel lines, and they are always equal. The angle next to $44^\circ$ on a straight line would be $136^\circ$, so be careful not to use that one.
 
 8.
 
@@ -1539,7 +1539,7 @@ Answer: 80
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Subtracting $\frac{6}{5}(x - 4)$ from both sides leaves $\frac{3}{5}(x - 4) = 48$, so $x - 4 = 80$.
+Explanation: Subtracting $\frac{6}{5}(x - 4)$ from both sides leaves $\frac{3}{5}(x - 4) = 48$, so $x - 4 = 80$. Treat $x - 4$ as one thing, so you do not need to find $x$. For the last step, multiply 48 by $\frac{5}{3}$: $48 \cdot \frac{5}{3} = 80$.
 
 10.
 
@@ -1573,7 +1573,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Translating 4 units up changes $+3$ to $+7$, and translating 2 units to the left replaces $x$ with $x + 2$, giving $\frac{a - 19}{(x + 2)^2} + 7$.
+Explanation: Translating 4 units up changes $+3$ to $+7$, and translating 2 units to the left replaces $x$ with $x + 2$, giving $\frac{a - 19}{(x + 2)^2} + 7$. A move to the left uses *plus* inside the square: $(x + 2)^2$. Choice D has $x - 2$, which moves the graph to the right. Choices A and B add or subtract 2 outside the square, but it must be with $x$ before we square.
 
 12.
 
@@ -1603,7 +1603,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: By the triangle inequality, $\overline{PR}$ must be greater than $126 - 124 = 2$, so a length of 2 is impossible.
+Explanation: By the triangle inequality, $\overline{PR}$ must be greater than $126 - 124 = 2$, so a length of 2 is impossible. If $PR$ were 2, then $124 + 2 = 126$, so the three points would be on one straight line and there would be no triangle. The other choices are between 2 and $124 + 126 = 250$, so they are possible.
 
 14.
 
@@ -1613,7 +1613,7 @@ Answer: 2209
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: For similar figures the area ratio is the square of the side ratio: $\left(\frac{23}{47}\right)^2 = \frac{529}{2209}$, so $r = 2209$.
+Explanation: For similar figures the area ratio is the square of the side ratio: $\left(\frac{23}{47}\right)^2 = \frac{529}{2209}$, so $r = 2209$. Think of it this way: area uses two lengths, so we multiply the ratio by itself. $23 \cdot 23 = 529$ and $47 \cdot 47 = 2{,}209$.
 
 15.
 
@@ -1628,7 +1628,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: The slope is $\frac{-6/k}{76/k} = -\frac{3}{38}$, so the line is $y = -\frac{3}{38}x + \frac{9}{38}$, whose x-intercept is 3.
+Explanation: The slope is $\frac{-6/k}{76/k} = -\frac{3}{38}$, so the line is $y = -\frac{3}{38}x + \frac{9}{38}$, whose x-intercept is 3. The $k$ cancels when we find the slope, so the answer has no $k$, and Choices A and B are wrong. For the last step, $0 = -\frac{3}{38}x + \frac{9}{38}$ gives $3x = 9$. Choice C is the $y$-intercept.
 
 16.
 
@@ -1643,7 +1643,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: The y-intercept is at $x = 0$, where $y = \left(\frac{8}{13}\right)^{0+1} = \frac{8}{13}$, giving the point $(0, \frac{8}{13})$.
+Explanation: The y-intercept is at $x = 0$, where $y = \left(\frac{8}{13}\right)^{0+1} = \frac{8}{13}$, giving the point $(0, \frac{8}{13})$. Every point on the $y$-axis has $x = 0$, so the first number must be 0, and Choice A is wrong. Remember the $+1$ in the exponent: the power is 1, not 0. Choices B and C use only one part of the fraction.
 
 17.
 
@@ -1679,7 +1679,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The cost is $390$ for the first day plus $195$ for each of the remaining $x - 1$ days: $y = 390 + 195(x - 1) = 195x + 195$.
+Explanation: The cost is $390$ for the first day plus $195$ for each of the remaining $x - 1$ days: $y = 390 + 195(x - 1) = 195x + 195$. Check with $x = 1$: $195 + 195 = 390$, which is the price of the first day. Choices A and D give \$585 for one day, and Choice C gives only \$195, so they are wrong.
 
 19.
 
@@ -1706,7 +1706,7 @@ Answer: 24
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Squaring $r + \sqrt{p}$ gives $r^2 + p + 2r\sqrt{p} = 486 + 44\sqrt{2}$, so $r = 22$ and $p = 2$, and $r + p = 24$.
+Explanation: Squaring $r + \sqrt{p}$ gives $r^2 + p + 2r\sqrt{p} = 486 + 44\sqrt{2}$, so $r = 22$ and $p = 2$, and $r + p = 24$. To find $r$ and $p$, match the parts with $\sqrt{2}$: $2r = 44$, so $r = 22$. Then check the other part: $22^2 + 2 = 484 + 2 = 486$. Remember that $p^{\frac{1}{2}}$ means $\sqrt{p}$.
 
 21.
 

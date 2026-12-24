@@ -73,7 +73,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Technicians must collect the refrigerant rather than venting it, so it can be disposed of or reclaimed. “Recover” means to get back or reclaim.
+Explanation: Choice D is correct. The technicians must do a “careful collection process” so that the gas does not escape. To “recover” something means to get it back or collect it. Choice C, “release,” is the opposite: it means to let the gas out. Choice A, “shield,” means to protect. Choice B, “measure,” means to find the amount, but measuring does not keep the gas out of the air.
 
 5.
 
@@ -91,7 +91,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The fog gradually hid the familiar landscape, so “traces” means the visible signs or indications of it. “Indications” fits.
+Explanation: Choice B is correct. The fog covers the city, and people can see less and less of the places they know. So “traces” are the signs that show where these places are, and “indications” means signs. Choice A, “copies,” means things made to look the same. Choice C, “debris,” means broken pieces. Choice D, “reminiscences,” means memories of the past, but fog can hide only things that we see.
 
 6.
 
@@ -147,7 +147,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: The text says the database “informs city planning and conservation efforts that benefit both people and wildlife.”
+Explanation: Choice C is correct. The last sentence says that the database “informs city planning and conservation efforts that benefit both people and wildlife.” Choice A is wrong because the people write down where green spaces are, not how popular they are. Choice B is wrong because the text does not talk about animals that are dying out. Choice D is wrong because the text does not mention tourists.
 
 9.
 
@@ -269,7 +269,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: “Items” is plural, so the verb must be plural: “were greatly in demand.”
+Explanation: Choice A is correct. The word “that” refers to “items,” which is plural, so we need the plural verb “were.” It also fits the past tense of the sentence (“profited”). Choices B (“is”), C (“has been”), and D (“was”) are singular, so they do not agree with “items.”
 
 16.
 
@@ -301,7 +301,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: The sentence needs a period after “Sereysothea” to end the first sentence, then “The performance pairs…” begins a new one.
+Explanation: Choice B is correct. There are two complete sentences here. The first one ends after the name “Ros Sereysothea.” The second one has its own subject, “The performance,” and its own verb, “pairs.” So we need a period between them. Choice A has no punctuation. Choice C uses only a comma, which is a comma splice. Choice D uses “but” without a comma, and there is no contrast here.
 
 18.
 
@@ -317,7 +317,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The phrase “with Hirao rhythmically ______ trees to music” needs the present participle “shaping” to parallel “pruning, wiring, and planting.”
+Explanation: Choice C is correct. The sentence is already complete before “with.” After “with Hirao,” we need the *-ing* form to describe what Hirao is doing: “with Hirao rhythmically *shaping* trees.” Choices A (“shape”), B (“shaped”), and D (“shapes”) are full verb forms, and they do not work after “with” and a name.
 
 19.
 
@@ -365,7 +365,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The first sentence ends after “tip”; “Mimicking potential food items…” begins a new sentence describing the appendage.
+Explanation: Choice D is correct. The first sentence is complete after “at its tip.” The words “Mimicking potential food items …” describe “the appendage,” which is the subject of the second sentence. So we need a period between them. Choice B uses only a comma between two complete sentences, which is a comma splice. Choices A and C do not separate the two sentences.
 
 22.
 
@@ -381,7 +381,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: “That said” introduces the limitation that the plant may not always remove all of the pollutant, contrasting with its usefulness.
+Explanation: Choice D is correct. First, the text says something good: the plant can take in a lot of cadmium. After the blank, there is a problem: the roots may not go deep enough and may leave some cadmium. “That said” introduces this limit, and the words “may not always be able to remove all of the pollutant” fit the problem. Choices A, B, and C say again that the plant is useful, so they do not fit a sentence about a weakness.
 
 23.
 
@@ -397,7 +397,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: “There” points to the L2 Lagrange point just described, where the gravitational forces reach equilibrium.
+Explanation: Choice C is correct. The sentence before talks about a *place*, the L2 Lagrange point. The next sentence tells what happens at this place: the two forces are in balance. “There” means “in that place.” Choice A, “Admittedly,” is used to accept a weak point. Choice B, “Regardless,” means “in any case.” Choice D, “For example,” introduces an example, but this sentence describes the same place, not an example of it.
 
 24.
 
@@ -429,7 +429,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Hard
-Explanation: “Indeed” confirms and reinforces the preceding point: Browning’s sculpting inspired his tactile portrayal, as shown in the poem.
+Explanation: Choice C is correct. The sentence before says that sculpting probably gave Browning a way to describe ideas as if we could touch them. The poem shows this: a mind that is “crumpled” and then “smooth.” “Indeed” means “in fact” and introduces support for the point. Choice A, “Even so,” shows a contrast. Choices B (“Likewise”) and D (“Additionally”) add a new point, but this is proof of the same point.
 
 26.
 
@@ -449,7 +449,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: All three creatures — lobsters, sea urchins, and horseshoe crabs — are described as having a hard outer covering.
+Explanation: Choice C is correct. Look for something that is in the notes for *all three* animals: each one has “a hard outer covering.” Choice A is true only for sea urchins. Choice B is true only for horseshoe crabs. Choice D is true only for lobsters.
 
 27.
 
@@ -471,7 +471,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The finding to present is that 68.7% of participants selected the unaltered image when asked to identify the correct version of Kirby.
+Explanation: Choice A is correct. A *finding* is a result, which is something that the researchers learned. The result is the number: 68.7% of the people chose the correct image. Choices B and C tell only what the people were asked to do. Choice D describes how Kirby and one of the changed images look. None of these gives a result.
 
 ## Reading and Writing Module 2 | 32
 
@@ -489,7 +489,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The many variables interact, and it is this interplay of factors that makes farm management challenging.
+Explanation: Choice B is correct. The text says that farmers must think about all these things and “how they may affect each other.” “Interplay” means the way in which things affect each other. Choice A, “neglect,” means not giving enough care. Choice C, “misinterpretation,” means understanding something in the wrong way. Choice D, “resolution,” is the end of a problem. The text does not talk about these.
 
 2.
 
@@ -505,7 +505,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Distribution centers move goods quickly to trucks; “throughput” is the rate at which goods pass through the system.
+Explanation: Choice B is correct. The centers move goods “immediately” to the trucks and fill them “in a matter of minutes.” So they want as many goods as possible to pass through quickly. “Throughput” is the amount that passes through a system in a certain time. Choice A, “staffing,” is about workers. Choice C, “liability,” is legal responsibility. Choice D, “overhead,” is the regular cost of a business, which a company wants to keep low.
 
 3.
 
@@ -521,7 +521,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Montero’s music shows elements of both the classical tradition and Venezuelan culture — it exhibits them.
+Explanation: Choice B is correct. The first sentence says that composers get ideas from many places. Montero is an example: her music has parts from both European tradition and Venezuela. To “exhibit” means to show. Choice A, “foretell,” means to say what will happen in the future. Choice C, “defy,” means to go against. Choice D, “neglect,” means not to give attention to. The last two are the opposite of being inspired by something.
 
 4.
 
@@ -537,7 +537,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The algorithms process quantifiable inputs such as demand patterns and capacity constraints; “parameters” are such measurable factors.
+Explanation: Choice B is correct. The second sentence helps us: the algorithms work with “those quantifiable inputs,” such as demand patterns. “Quantifiable” means that we can measure them. “Parameters” are values that we can measure and that affect a result. Choice A, “anomalies,” means unusual things. Choice C, “predictions,” and Choice D, “optimizations,” are things that come *out* of the algorithms, not things that go in.
 
 5.
 
@@ -553,7 +553,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: The unflattering portrayals of powerful women serve as warnings about the dangers of great power — “admonitions.”
+Explanation: Choice B is correct. After the colon, there is an example: the Scarlet Witch loses control and hurts others, which shows “the dangers of possessing great power.” So the story is a warning, and “admonitions” means warnings. Choice A, “exonerations,” means saying that someone is not guilty. Choice C, “obfuscations,” means making things hard to understand. Choice D, “venerations,” means showing great respect, but these portrayals are “unflattering.”
 
 6.
 
@@ -585,7 +585,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Using VPNs to collect prices in each country’s predominant currency ensured the data reflected sellers’ intended prices rather than converted ones.
+Explanation: Choice A is correct. The website changes every price into the buyer’s own currency. So a price of \$17 could look like a strange number in another country. The researchers used virtual private networks to see each price as the seller wrote it. This is a step to keep the data accurate. Choice B is the opposite: they did *not* change all prices to one currency. Choice C is wrong because the sentence is about currency, not about types of goods. Choice D is wrong because the study looks at sellers, not at how buyers react.
 
 8.
 
@@ -650,7 +650,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Jongsong Peak’s elevation (7,462 m) is high, but its prominence (1,298 m) is considerably lower — the contrast the passage sets up.
+Explanation: Choice D is correct. The passage says that elevation and prominence “can differ significantly.” So the example must give *both* numbers for one mountain and show a big difference. Jongsong Peak is 7,462 meters high, but its prominence is only 1,298 meters. Choice A gives only the elevation. Choices B and C compare the prominence of two different mountains, but they do not compare elevation with prominence.
 
 11.
 
@@ -666,7 +666,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: The claim is that cyberpunk is largely aesthetic; a quotation about affection for 1980s pop-culture totems (mirrored sunglasses) supports that.
+Explanation: Choice D is correct. The claim is that cyberpunk is mostly “aesthetic,” which means that it is about style and how things look. Choice D says that a “key component” is a love of 1980s objects, such as mirrored sunglasses. This is about style. Choice A lists themes and ideas, so it supports the opposite view. Choice B tells where one story was first published. Choice C says that Shurin’s definition is too wide, but it does not talk about style.
 
 12.
 
@@ -675,14 +675,14 @@ Cover crops, such as barley, are planted by many farmers between main growing se
 Which finding, if true, would be most consistent with Don and his coauthor's conclusion?
 
 A. SOC stocks tend to be significantly lower in fields without cover crops compared with fields where cover crops have been grown for several years.
-B. Barley captures considerably more CO in fields where it is the sole cover crop compared with fields where it is grown alongside other species of cover crops.
+B. Barley captures considerably more CO₂ in fields where it is the sole cover crop compared with fields where it is grown alongside other species of cover crops.
 C. SOC stocks vary more in fields where cover crops have been grown for decades compared with fields where cover crops have only recently been introduced.
 D. Cover crops generally exhibit reduced carbon sequestration rates in fields exposed to high levels of greenhouse gas emissions compared with fields exposed to low levels of those emissions.
 Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: If cover crops meaningfully build soil organic carbon, fields without them should have lower SOC stocks — exactly what choice A reports.
+Explanation: Choice A is correct. The conclusion is that cover crops help to store carbon in the soil. If this is true, fields *with* cover crops should have more soil carbon, and fields *without* them should have less. Choice A says this. Choice B compares barley alone with barley in a mix of crops, so it does not show that cover crops help. Choice C is about how much the numbers vary, not about more carbon. Choice D says when cover crops work less well.
 
 13.
 
@@ -739,7 +739,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Rare temperate trees face high local competition, but niche distinction lets them thrive by exploiting resources other species underuse.
+Explanation: Choice B is correct. In temperate forests, rare trees often grow close to their own kind, so they must compete with each other. This looks dangerous for them. But “niche distinction” means that each species uses different resources. So rare trees can still do well, because they use things that other species do not use much. Choice A is wrong because these rare trees do *not* get the RSA benefit. Choice C talks about how one species affects others nearby, which is not the problem here. Choice D helps the common species, not the rare ones.
 
 16.
 
@@ -755,7 +755,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The blank needs the possessive singular “theory’s” with the plural “insights”: “the theory’s revolutionary insights.”
+Explanation: Choice D is correct. The insights belong to one theory, so we need the singular possessive “theory’s.” “Insights” is a simple plural, because nothing belongs to the insights here. Choice A puts an apostrophe in “insight’s,” but there is no noun after it. Choice B uses “theories’,” which means more than one theory, but the sentence is about one: quantum mechanics (“our understanding of *it*”). Choice C has no apostrophe in “theories” and a wrong one in “insights’.”
 
 17.
 
@@ -771,7 +771,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The em dash after “toe” closes the parenthetical (“adding a stiffened leather sole and hardened toe”), so “box—” is correct.
+Explanation: Choice C is correct. The words from “adding” to “toe box” give extra information about the changes she made. This extra part begins with a dash after “made,” so it must also end with a dash. Then the main sentence goes on: “The modifications she made … began the modernization.” Choices B (colon) and D (comma) do not match the first dash. Choice A has no punctuation at the end of the extra part.
 
 18.
 
@@ -787,7 +787,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The sentence needs a participial phrase: “Experienced operators, recognizing that … recommendations are only the first considerations, learn to balance…”
+Explanation: Choice A is correct. The main sentence is “Experienced operators … *learn* to balance these competing factors.” The part between the two commas only describes the operators, so we need the *-ing* form: “recognizing that ….” Choices B (“have recognized”), C (“recognize”), and D (“can recognize”) are full verbs, so the sentence would have two main verbs with nothing to join them.
 
 19.
 
@@ -803,7 +803,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The archaeologists were “seeking” an explanation when they analyzed the sites — the present participle fits the ongoing investigation.
+Explanation: Choice B is correct. The sentence already has a main verb: “archaeologists … *analyzed* several sites.” So the blank must only describe the archaeologists: archaeologists *seeking* an explanation. Choices A (“sought”), C (“had sought”), and D (“were seeking”) are full verbs, so the sentence would have two main verbs with nothing to join them.
 
 20.
 
@@ -819,7 +819,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The quotation ends with an em dash introducing the appositive “a technique that…”: “Robin”—a technique that, …”
+Explanation: Choice C is correct. The part before the blank is a complete sentence about what Vidler did. The part after it, “a technique that … creates … and subverts …,” gives more information about this. A dash can introduce it. We also need a comma after “that,” because “by inserting … framework” is an extra part, and there is already a comma at its end. Choice D does not have this comma. Choices A (semicolon) and B (period) need a complete sentence after them, but “a technique that …” is not complete.
 
 21.
 
@@ -851,7 +851,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: “Thus” draws the conclusion: since the balalaika produces sound through vibrating strings, it is a chordophone.
+Explanation: Choice C is correct. The text gives a reason: the balalaika makes sound with its strings, and the system groups instruments by how they make sound. So the result is that the balalaika is a chordophone (“chord” is related to strings). “Thus” introduces a result. Choice A, “Instead,” shows that one thing takes the place of another. Choice B, “Furthermore,” adds a new point. Choice D, “Similarly,” is for two things that are alike.
 
 23.
 
@@ -867,7 +867,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Hard
-Explanation: “Of course, the distinction is not always so neat” acknowledges that the British Empire fits neither category cleanly.
+Explanation: Choice C is correct. The text says that historians put empires into two separate groups: sea powers and land powers. But the British Empire was strong on *both* land and sea. So the two groups are not always clearly separate, and Choice C says exactly this. Choice A is wrong because the text does not say that land powers won. Choices B and D repeat the idea of separate groups, but the British Empire goes against this idea.
 
 24.
 
@@ -875,7 +875,7 @@ On July 10, 2015, the US women's national soccer team received a ticker-tape par
 
 Which choice completes the text with the most logical transition?
 
-A. In addition.
+A. In addition,
 B. Nevertheless,
 C. Therefore,
 D. Indeed,
@@ -883,7 +883,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Hard
-Explanation: “Indeed” confirms the point: the 2015 parade was just one of 26 honoring sports champions.
+Explanation: Choice D is correct. The sentence before says that “a number” of the parades were for sports. The next sentence supports this with an exact number: 26 parades honored sports champions. “Indeed” means “in fact” and makes a statement stronger. Choice A, “In addition,” adds a new point, but this is the same point with more detail. Choice B, “Nevertheless,” shows a contrast. Choice C, “Therefore,” introduces a result.
 
 25.
 
@@ -942,7 +942,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Although both sites featured shells, the Ortiz site’s wide variety of artifacts suggests it was more than just a place to collect marine resources.
+Explanation: Choice B is correct. The claim is that the two sites had the *same* function. To challenge it, we must show a difference. Choice B does this: both sites had shells, but the Ortiz site also had animal remains and stone tools, so people did more there than collect food from the sea. Choice A says that the hypotheses are probably wrong, but the notes do not say this. Choice C supports the claim, because it says that both sites were used in the same way. Choice D gives a wrong reason: a wide variety of objects does not suggest only one function.
 
 ## Math Module 1 | 35
 
@@ -954,7 +954,7 @@ Answer: 803
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Substitute $x = 100$: $f(100) = 8(100) + 3 = 803$.
+Explanation: Substitute $x = 100$: $f(100) = 8(100) + 3 = 803$. Multiply first, and then add: 8 times 100 is 800, and 800 plus 3 is 803.
 
 2.
 
@@ -968,7 +968,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Only one of the 18 faces shows a 2, so the probability is $\frac{1}{18}$.
+Explanation: Only one of the 18 faces shows a 2, so the probability is $\frac{1}{18}$. “Fair” means that every face has the same chance. Choice D is the probability of *not* rolling a 2. Choice B uses the number on the face, 2, as the number of faces.
 
 3.
 
@@ -982,7 +982,7 @@ Answer: B
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: Distribute: $8x(x + 7) = 8x^2 + 56x$.
+Explanation: Distribute: $8x(x + 7) = 8x^2 + 56x$. We multiply $8x$ by *both* terms in the parentheses. Choice A forgets to multiply the 7 by $8x$. Choices C and D add 8 and 1, but $8x \cdot x$ is $8x^2$.
 
 4.
 
@@ -996,7 +996,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The angles sum to $180^\circ$: $180 - 24 - 16 = 140$.
+Explanation: The angles sum to $180^\circ$: $180 - 24 - 16 = 140$. Choice B, $40^\circ$, is the sum of the two given angles. We still need to subtract it from $180^\circ$. Choice A is the difference between them.
 
 5.
 
@@ -1006,7 +1006,7 @@ Answer: 20
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Perimeter $= 2(7 + 3) = 20$ centimeters.
+Explanation: Perimeter $= 2(7 + 3) = 20$ centimeters. A rectangle has two lengths and two widths: $7 + 7 + 3 + 3 = 20$. Be careful: $7 \cdot 3 = 21$ is the area, not the perimeter.
 
 6.
 
@@ -1020,7 +1020,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: $35x = 7(5x) = 7(4) = 28$.
+Explanation: $35x = 7(5x) = 7(4) = 28$. You do not need to find $x$, because 35 is 7 times 5. So we multiply 4 by 7 too. Choice D multiplies 35 by 4 and forgets that $5x$, not $x$, is 4.
 
 7.
 
@@ -1030,7 +1030,7 @@ Answer: 3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Parallel lines have equal slopes, so line $s$ has slope 3.
+Explanation: Parallel lines have equal slopes, so line $s$ has slope 3. The number $-9$ is the $y$-intercept. It does not change the slope.
 
 8.
 
@@ -1048,7 +1048,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: The line passes through about $(0, 10)$ and $(9, 0)$, so its slope is about $(0 - 10)/(9 - 0) \approx -1.1$.
+Explanation: The line passes through about $(0, 10)$ and $(9, 0)$, so its slope is about $(0 - 10)/(9 - 0) \approx -1.1$. The line goes down from left to right, so the slope must be negative, and Choices C and D are wrong. With a slope of $-3.5$ (Choice A), the line would go down much faster.
 
 9.
 
@@ -1068,7 +1068,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is $(-18 - (-10))/(5 - 1) = -2$; $f(1) = -10$ gives $f(x) = -2x - 8 = -2(x + 4)$.
+Explanation: The slope is $(-18 - (-10))/(5 - 1) = -2$; $f(1) = -10$ gives $f(x) = -2x - 8 = -2(x + 4)$. Check Choice B with another row: $-2(5 + 4) = -18$. Choice A gives $f(1) = 8$, which is not $-10$. Choices C and D have $2x$ inside, so their slope would be $-4$.
 
 10.
 
@@ -1082,7 +1082,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Advanced skaters grow by 61% (factor 1.61) and intermediate skaters by 27% (factor 1.27); the 2020 total is $44(1.41)$, so $1.61a + 1.27b = 44(1.41)$.
+Explanation: Advanced skaters grow by 61% (factor 1.61) and intermediate skaters by 27% (factor 1.27); the 2020 total is $44(1.41)$, so $1.61a + 1.27b = 44(1.41)$. “Increased by 61%” means that we multiply by $1 + 0.61 = 1.61$. Match each percent with the right group: $61\%$ goes with $a$, $27\%$ goes with $b$, and $41\%$ goes with the total. The other choices mix them up.
 
 11.
 
@@ -1098,7 +1098,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Factor: $9x^2 - 54x + 45 = 9(x^2 - 6x + 5) = 9(x - 1)(x - 5)$, showing intercepts 1 and 5.
+Explanation: Factor: $9x^2 - 54x + 45 = 9(x^2 - 6x + 5) = 9(x - 1)(x - 5)$, showing intercepts 1 and 5. All four equations give the same parabola, but each shows something different. Choice B shows the vertex, $(3, -36)$. Choices C and D show the $y$-intercept, 45, but not the $x$-intercepts.
 
 12.
 
@@ -1112,7 +1112,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: The values 72, 73, 73, 73, 74 are clustered most tightly around their mean (73), so their spread — and standard deviation — is smallest.
+Explanation: The values 72, 73, 73, 73, 74 are clustered most tightly around their mean (73), so their spread — and standard deviation — is smallest. Standard deviation tells how far the values are from the mean. All four lists have the same mean, 73. In Choice A, the values go the farthest from 73, so its standard deviation is the largest.
 
 13.
 
@@ -1126,7 +1126,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: At $x = 0$, $y = 28^0 = 1$, so the $y$-intercept is $(0, 1)$.
+Explanation: At $x = 0$, $y = 28^0 = 1$, so the $y$-intercept is $(0, 1)$. Any positive number to the power 0 is 1, not 0. Choice C uses $x = 1$, but we need $x = 0$. In Choice D, the $y$-value is 0, which is never possible for this function.
 
 14.
 
@@ -1134,15 +1134,15 @@ $\sqrt{40} = \sqrt{\dfrac{1}{x}}$
 
 What is the solution to the given equation?
 
-A. $\dfrac{1}{1,600}$
+A. $\dfrac{1}{1{,}600}$
 B. $\dfrac{1}{40}$
 C. $40$
-D. $1,600$
+D. $1{,}600$
 Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Squaring both sides gives $40 = \frac{1}{x}$, so $x = \frac{1}{40}$.
+Explanation: Squaring both sides gives $40 = \frac{1}{x}$, so $x = \frac{1}{40}$. Check: $\frac{1}{1/40} = 40$, so both sides are $\sqrt{40}$. Choice C turns the fraction upside down. Choices A and D square 40, but squaring $\sqrt{40}$ gives just 40.
 
 15.
 
@@ -1156,7 +1156,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: The point $(1, 477.75)$ means $f(1) = 477.75$: after 1 day, the estimated remaining mass is 477.75 grams.
+Explanation: The point $(1, 477.75)$ means $f(1) = 477.75$: after 1 day, the estimated remaining mass is 477.75 grams. The first number is the time in days, and the second is the mass. Choice D switches them. Choices A and B say that 477.75 is a *decrease*, but it is the mass that is left. The decrease in the first day is only $525 - 477.75 = 47.25$ grams.
 
 16.
 
@@ -1170,7 +1170,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: Passing through $(5, 7)$ means $f(5) = 7$.
+Explanation: Passing through $(5, 7)$ means $f(5) = 7$. The first number of a point is $x$, and the second is $f(x)$. Choice A is the input, not the output. Choice C adds the two numbers, and Choice D multiplies them.
 
 17.
 
@@ -1184,7 +1184,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: $\sin X = \cos 28^\circ = \sin 62^\circ$, and $X$ is acute, so $X = 62$.
+Explanation: $\sin X = \cos 28^\circ = \sin 62^\circ$, and $X$ is acute, so $X = 62$. If the sine of one acute angle is equal to the cosine of another, the two angles add up to $90^\circ$. So $X = 90 - 28 = 62$. Choice A makes the two angles equal, but this is true only when both are $45^\circ$.
 
 18.
 
@@ -1194,7 +1194,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: $x(x + 5) = 204$ gives $x^2 + 5x - 204 = 0$, i.e. $(x + 17)(x - 12) = 0$; $x$ is positive, so $x = 12$.
+Explanation: $x(x + 5) = 204$ gives $x^2 + 5x - 204 = 0$, i.e. $(x + 17)(x - 12) = 0$; $x$ is positive, so $x = 12$. Check: the other number is $12 + 5 = 17$, and $12 \cdot 17 = 204$.
 
 19.
 
@@ -1210,7 +1210,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The increase in Fahrenheit equals $\frac{9}{5}$ times the increase in kelvins: $\frac{9}{5}(8.20) = 14.76$.
+Explanation: The increase in Fahrenheit equals $\frac{9}{5}$ times the increase in kelvins: $\frac{9}{5}(8.20) = 14.76$. The numbers 273.15 and 32 are the same before and after the change, so they cancel. Choice B adds 32, but we should not do this for an *increase*.
 
 20.
 
@@ -1220,7 +1220,7 @@ Answer: 18.7
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: Buildings cover $0.44(28.5\%) + 0.56(11.0\%) = 12.54\% + 6.16\% = 18.7\%$ of the plot, so $p = 18.7$.
+Explanation: Buildings cover $0.44(28.5\%) + 0.56(11.0\%) = 12.54\% + 6.16\% = 18.7\%$ of the plot, so $p = 18.7$. To make this easier, think of 100 square feet. Then 44 are farmland and 56 are pasture. The buildings cover 12.54 and 6.16 of them. We cannot simply take the average of 28.5 and 11.0, because the two parts do not have the same size.
 
 21.
 
@@ -1238,7 +1238,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: In the right triangle, $\sin Q = 26/QS$, so $QS = 26/\sin Q$.
+Explanation: In the right triangle, $\sin Q = 26/QS$, so $QS = 26/\sin Q$. Sine uses the opposite side, and cosine uses the adjacent side. The side of length 26 is across from angle $Q$, so we need sine. Choice B would make the hypotenuse shorter than 26, which is not possible.
 
 22.
 
@@ -1270,7 +1270,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: The coefficient 4 multiplies $S$, the number of small tables, so each small table seats 4 people.
+Explanation: The coefficient 4 multiplies $S$, the number of small tables, so each small table seats 4 people. In the same way, the 8 means that each *large* table can seat 8 people. Choices C and D talk about the number of tables, but this number is $S$ or $L$.
 
 2.
 
@@ -1288,7 +1288,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: The temperature falls from $14^\circ\text{C}$ at $x = 3$ to $9^\circ\text{C}$ at $x = 5$, so the average rate of change is negative only over that period.
+Explanation: The temperature falls from $14^\circ\text{C}$ at $x = 3$ to $9^\circ\text{C}$ at $x = 5$, so the average rate of change is negative only over that period. “Negative” means that the temperature is lower at the end than at the start. In the other time periods, the temperature is higher at the end than at the start.
 
 3.
 
@@ -1298,7 +1298,7 @@ Answer: 80
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Expanding gives $9t - 20 = 60 + 7t$, so $2t = 80$.
+Explanation: Expanding gives $9t - 20 = 60 + 7t$, so $2t = 80$. You can stop at $2t$, because the question asks for $2t$, not for $t$. Remember to multiply both terms by 4: $4 \cdot 2t = 8t$ and $4 \cdot 5 = 20$.
 
 4.
 
@@ -1310,7 +1310,7 @@ Answer: 27
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Solving gives $x = 4$ and $y = -1$, so $5x - 7y = 20 + 7 = 27$.
+Explanation: Solving gives $x = 4$ and $y = -1$, so $5x - 7y = 20 + 7 = 27$. A quicker way: subtract the first equation from the second. $6x - x = 5x$, $-y - 6y = -7y$, and $25 - (-2) = 27$. So $5x - 7y = 27$.
 
 5.
 
@@ -1324,7 +1324,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: The slope is $(-13/4 - 15/4)/(20 - (-8)) = -1/4$, and $f(-8) = 2 + b = 15/4$ gives $b = 7/4$.
+Explanation: The slope is $(-13/4 - 15/4)/(20 - (-8)) = -1/4$, and $f(-8) = 2 + b = 15/4$ gives $b = 7/4$. Check with the other value: $-\frac{1}{4}(20) + \frac{7}{4} = -5 + \frac{7}{4} = -\frac{13}{4}$. Choices A and B turn the slope upside down. Choice C has the wrong $y$-intercept.
 
 6.
 
@@ -1340,7 +1340,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: $2x^2 \ge 0$ for all real $x$, so $k$ must be negative; only $-92$ is negative.
+Explanation: $2x^2 \ge 0$ for all real $x$, so $k$ must be negative; only $-92$ is negative. The square of a real number is never negative. For $k = 0$ (Choice B), there is one solution, $x = 0$. For 46 and 55, there are two solutions.
 
 7.
 
@@ -1350,7 +1350,7 @@ Answer: 3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope is $a = (8 - (-7))/(4 - (-1)) = 15/5 = 3$.
+Explanation: The slope is $a = (8 - (-7))/(4 - (-1)) = 15/5 = 3$. Remember that subtracting a negative number is the same as adding: $8 - (-7) = 15$ and $4 - (-1) = 5$.
 
 8.
 
@@ -1376,7 +1376,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Hard
-Explanation: At most all 10 days in the 30.0–39.9 bin, all 6 in the 40.0–49.9 bin, and both in the 50.0–59.9 bin could exceed 35.0, giving 18 of 31 days, or about 58%.
+Explanation: At most all 10 days in the 30.0–39.9 bin, all 6 in the 40.0–49.9 bin, and both in the 50.0–59.9 bin could exceed 35.0, giving 18 of 31 days, or about 58%. We do not know the exact temperatures in the group from 30.0 to 39.9. For the *greatest* possible number, we count all 10 of these days. Choice C uses only the 8 days that are 40.0 or more: $\frac{8}{31} \approx 26\%$. Choice B, 18, is the number of days, not the percent.
 
 9.
 
@@ -1390,7 +1390,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Setting $y = 0$ gives $px = 1$, so $x = 1/p$.
+Explanation: Setting $y = 0$ gives $px = 1$, so $x = 1/p$. An $x$-intercept always has $y = 0$. Choice D uses the 18, but this number goes with $y$, so it disappears. Choice A forgets to divide 1 by $p$.
 
 10.
 
@@ -1404,7 +1404,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: The cost is \$165 for the first hour plus \$95 for each of the $x - 1$ additional hours plus gas: $y = 165 + 95(x - 1) + w$.
+Explanation: The cost is \$165 for the first hour plus \$95 for each of the $x - 1$ additional hours plus gas: $y = 165 + 95(x - 1) + w$. The first hour is already paid with \$165, so only $x - 1$ hours cost \$95. Choice C charges \$95 for all $x$ hours. Choice A forgets the \$165, and Choice B has only one extra hour.
 
 11.
 
@@ -1414,7 +1414,7 @@ Answer: 0.05
 Domain: Algebra
 Skill: Expressions
 Difficulty: Easy
-Explanation: From the first equation, $a/b = 0.64$; then $0.64/n = 12.8$ gives $n = 0.05$.
+Explanation: From the first equation, $a/b = 0.64$; then $0.64/n = 12.8$ gives $n = 0.05$. Here $\frac{a}{bn}$ is the same as $\frac{a}{b} \cdot \frac{1}{n}$. So $n = \frac{0.64}{12.8} = 0.05$. You can also enter the fraction 1/20.
 
 12.
 
@@ -1448,7 +1448,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: For $-7 \le s \le 7$, $s + 15 > 0$ and $s^2 - 49 \le 0$, so $t = -\frac{1}{9}(s+15)(s^2-49) \ge 0$; $t = -7$ is impossible, while 0, 7, and 15 all occur.
+Explanation: For $-7 \le s \le 7$, $s + 15 > 0$ and $s^2 - 49 \le 0$, so $t = -\frac{1}{9}(s+15)(s^2-49) \ge 0$; $t = -7$ is impossible, while 0, 7, and 15 all occur. There are two minus signs here: the $-\frac{1}{9}$ in front and $s^2 - 49$, which is negative or 0. Together they make a positive number or 0. For example, $s = 0$ gives $t \approx 81.7$, and $s = 7$ gives $t = 0$, so all the values between them are possible.
 
 14.
 
@@ -1458,15 +1458,15 @@ Note: Figure not drawn to scale.
 
 For triangle $ABC$, segment $CD$ (not shown) is drawn such that point $D$ lies on segment $AB$ and segment $CD$ is perpendicular to segment $AB$ at point $D$. If the ratio of $AD$ to $DB$ is 59 to 28, what is the length of segment $CD$?
 
-A. $\sqrt{4,265}$
-B. $\sqrt{1,652}$
+A. $\sqrt{4{,}265}$
+B. $\sqrt{1{,}652}$
 C. $\sqrt{87}$
 D. $28\sqrt{59}$
 Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: $AB = 87 = AD + DB$ with $AD:DB = 59:28$ gives $AD = 59$ and $DB = 28$; by the geometric mean, $CD^2 = AD \cdot DB = 1652$.
+Explanation: $AB = 87 = AD + DB$ with $AD:DB = 59:28$ gives $AD = 59$ and $DB = 28$; by the geometric mean, $CD^2 = AD \cdot DB = 1652$. The figure shows that angle $C$ is a right angle and $AB = 87$. The line $CD$ makes two smaller triangles that are similar, so $\frac{AD}{CD} = \frac{CD}{DB}$. Be careful: $\sqrt{59 \cdot 28}$ is not the same as $28\sqrt{59}$ (Choice D).
 
 15.
 
@@ -1482,7 +1482,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Completing the square gives $(x-6)^2 + (y+8)^2 = 144$, so the radius is 12 and the diameter is 24.
+Explanation: Completing the square gives $(x-6)^2 + (y+8)^2 = 144$, so the radius is 12 and the diameter is 24. To complete the square, take half of $-12$ and half of 16 and square them: 36 and 64. Then the right side is $44 + 36 + 64 = 144$. Choice D is the radius squared. Remember to double the radius to get the diameter.
 
 16.
 
@@ -1492,7 +1492,7 @@ Answer: 18
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: By Vieta, $(r+5) + (s+5) = -8$, so $r + s = -18$, and $p = -(r+s) = 18$.
+Explanation: By Vieta, $(r+5) + (s+5) = -8$, so $r + s = -18$, and $p = -(r+s) = 18$. For $x^2 + bx + c = 0$, the sum of the solutions is $-b$. In the second equation, each solution is 5 greater, so the sum is 10 greater: $-8 - 10 = -18$.
 
 17.
 
@@ -1506,21 +1506,21 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: $0.05 \times 880 = 44$.
+Explanation: $0.05 \times 880 = 44$. Another way: $10\%$ of 880 is 88, and $5\%$ is half of this, 44. Choice C is $50\%$ of 880. Choice D subtracts 5.
 
 18.
 
 The edge length, in millimeters (mm), of cube Y is 178 times the edge length, in mm, of cube X. The surface area, in $\text{mm}^2$, of cube Y is $n$ times the surface area, in $\text{mm}^2$, of cube X. What is the value of $n$?
 
 A. $178$
-B. $1,068$
-C. $31,684$
-D. $190,104$
+B. $1{,}068$
+C. $31{,}684$
+D. $190{,}104$
 Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Surface area scales by the square of the edge ratio: $178^2 = 31,684$.
+Explanation: Surface area scales by the square of the edge ratio: $178^2 = 31,684$. Think of a simple case: if the edge is 2 times as long, each face has $2 \cdot 2 = 4$ times the area. Choice A forgets to square 178. Choices B and D multiply by 6, but both cubes have 6 faces, so the 6 cancels.
 
 19.
 
@@ -1534,21 +1534,21 @@ Answer: A
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: The shorter side is $(x - 58)/2$, so the area is $\frac{1}{2}x\frac{x-58}{2} = \frac{1}{4}x^2 - \frac{29}{2}x$.
+Explanation: The shorter side is $(x - 58)/2$, so the area is $\frac{1}{2}x\frac{x-58}{2} = \frac{1}{4}x^2 - \frac{29}{2}x$. Be careful: $x$ is the *longer* side, so $x = 2(\text{shorter side}) + 58$. The two perpendicular sides are the base and the height of the triangle. Do not forget the $\frac{1}{2}$ in the area.
 
 20.
 
 The function $f(n) = 7(20.42)^{\frac{n}{5}}$ gives each term of a sequence as a function of the term's position, $n$, in the sequence, where $n$ is a whole number. The value of the term in position 15 is $p\%$ more than the value of the term in position 10. What is the value of $p$?
 
-A. $2,042$
-B. $1,942$
+A. $2{,}042$
+B. $1{,}942$
 C. $42$
 D. $20.42$
 Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: The ratio of the terms is $20.42^{(15-10)/5} = 20.42$, so the term in position 15 is 1942% more than the term in position 10.
+Explanation: The ratio of the terms is $20.42^{(15-10)/5} = 20.42$, so the term in position 15 is 1942% more than the term in position 10. From position 10 to position 15 is exactly one step of 5, so we multiply by 20.42 once. This is $2{,}042\%$ of the old value, but “more than” means that we subtract the old $100\%$: $2{,}042\% - 100\% = 1{,}942\%$. Choice A forgets this last step.
 
 21.
 
@@ -1558,7 +1558,7 @@ Answer: 851
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Hard
-Explanation: Since $a < 0$, $f(19a) = -19 - 18 = -37$ and $f(5a) = -5 - 18 = -23$, so the product is $(-37)(-23) = 851$.
+Explanation: Since $a < 0$, $f(19a) = -19 - 18 = -37$ and $f(5a) = -5 - 18 = -23$, so the product is $(-37)(-23) = 851$. Since $a$ is negative, $19a$ is negative too, so $|19a| = -19a$. Then $\frac{-19a}{a} = -19$. The product of two negative numbers is positive.
 
 22.
 
@@ -1576,6 +1576,6 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: From the area, $TS = 2(252)/63 = 8$; $LK \parallel RT$ gives $KS/TS = 21/63 = 1/3$, so $KT = 8 - 8/3 = 16/3$.
+Explanation: From the area, $TS = 2(252)/63 = 8$; $LK \parallel RT$ gives $KS/TS = 21/63 = 1/3$, so $KT = 8 - 8/3 = 16/3$. The two triangles, $LKS$ and $RTS$, are similar, because $LK$ is parallel to $RT$. Choice A, $\frac{8}{3}$, is the length of $KS$, and Choice C is the whole side $TS$. The question asks for the other part, $KT$.
 `
 });

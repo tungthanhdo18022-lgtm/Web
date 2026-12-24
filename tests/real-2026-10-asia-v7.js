@@ -1078,7 +1078,7 @@ Answer: 59
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $59$. Replace $x$ with $2$: $f(2) = 2^{2} + 2 + 53 = 4 + 2 + 53 = 59$.
+Explanation: The correct answer is $59$. Replace $x$ with $2$: $f(2) = 2^{2} + 2 + 53 = 4 + 2 + 53 = 59$. Do the exponent first: $2^2 = 4$. Then add the three numbers.
 
 7.
 
@@ -1427,7 +1427,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Choice A is correct. $9x^2 − 54x + 45 = 9(x^2 − 6x + 5) = 9(x − 1)(x − 5)$, which shows the $x$-intercepts 1 and 5 as constants.
+Explanation: Choice A is correct. $9x^2 − 54x + 45 = 9(x^2 − 6x + 5) = 9(x − 1)(x − 5)$, which shows the $x$-intercepts 1 and 5 as constants. All four equations give the same parabola, but each shows something different. Choice B shows the vertex, $(3, -36)$. Choices C and D show the $y$-intercept, 45, but not the $x$-intercepts.
 
 7.
 

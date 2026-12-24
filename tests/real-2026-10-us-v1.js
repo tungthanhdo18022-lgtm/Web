@@ -25,7 +25,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Few economists would have predicted the price surge, so the market is hard to predict — “forecast.”
+Explanation: Choice C is correct. The second sentence gives an example: few experts “would have predicted” the high prices of old video games. So it is hard to say what will happen in this market, and “forecast” means to predict. Choice A, “monitor,” means to watch. Choice B, “avoid,” means to stay away from. Choice D, “exchange,” means to trade. The example is about predicting, not about these.
 
 2.
 
@@ -41,7 +41,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Editors search the site to find images that accurately depict Indigenous peoples’ lives — “locate.”
+Explanation: Choice C is correct. The editors “can search” for photographers on the site. When we search, we want to *find* something, and “locate” means to find. Choice A, “protect,” means to keep safe. Choice B, “alter,” means to change, but the editors want pictures that are accurate. Choice D, “withhold,” means to keep something and not give it, which would not help Lazo promote her work.
 
 3.
 
@@ -57,7 +57,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The monitors show sloths sleep only about nine hours a day, disproving the old belief that they sleep all day — “dispel.”
+Explanation: Choice D is correct. People believed that sloths sleep all day. The monitors show that this is wrong: they sleep only about nine hours. To “dispel” a wrong belief means to make it go away. Choice A, “codify,” means to put into a system of rules. Choice B, “analyze,” means to study, but the data do more than this: they prove the belief wrong. Choice C, “perpetuate,” is the opposite: it means to make something continue.
 
 4.
 
@@ -81,7 +81,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The reflection blends so perfectly with the plant that the keenest vision cannot make out the border line — “define” most nearly means to perceive.
+Explanation: Choice C is correct. “The keenest vision” means the best eyes. The plant and its reflection mix so perfectly that even very good eyes cannot see the line between them. So “define” means “perceive,” or see clearly. Choice A, “restate,” means to say again. Choice B, “explain,” means to make an idea clear with words. Choice D, “compress,” means to press together. Eyes do not do these things.
 
 5.
 
@@ -97,7 +97,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The underlined sentence gives a concrete instance of the trade-off — heat gain versus daylight — that the text describes in general terms.
+Explanation: Choice C is correct. The words “for instance” help us. The first two sentences describe the trade-off in general: less heat but also less light. The underlined sentence shows this in one real place, a classroom. Choice A is wrong because the text does not say that managers avoid the films. Choice B is wrong because the topic is still window films. Choice D is wrong because the sentence agrees with the point about heat; it does not go against it.
 
 6.
 
@@ -113,7 +113,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: The text asks “What is a city?” then shows the answer varies by country — it poses a question, then explains why it has many answers.
+Explanation: Choice B is correct. The text begins with a question, “What is a city?” Then it shows why there are many answers: Iceland, Italy, and other countries use different numbers and different factors. Choice A is wrong because the text does not count the cities in a country. Choice C is wrong because it does not say that one place is a city and another is not. Choice D is wrong because the text does not tell anyone what to do.
 
 7.
 
@@ -129,7 +129,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Using VPNs to collect prices in each country’s predominant currency ensured the data reflected sellers’ intended prices rather than converted ones.
+Explanation: Choice D is correct. The website changes every price into the buyer’s own currency. So a price of \$17 could look like a strange number in another country. The researchers used virtual private networks to see each price as the seller wrote it. This is a step to keep the data accurate. Choice A is wrong because the study looks at sellers, not at how buyers react. Choice B is the opposite: they did *not* change all prices to one currency. Choice C is wrong because the sentence is about currency, not about types of goods.
 
 8.
 
@@ -145,7 +145,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: The text says olo can only be seen by activating the medium cones alone.
+Explanation: Choice D is correct. The text says that olo “can only be seen by activating the medium cones alone.” “Alone” means without the other two types. Choice A names the long cones, and Choice C names the long and short cones, but the text says that we need only the medium ones. Choice B is wrong because it activates all three types of cones.
 
 9.
 
@@ -193,7 +193,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: If neither bacterium triggered colony formation, neither is likely to have driven multicellularity — choice A reports exactly that.
+Explanation: Choice A is correct. The researchers ask why single cells began to live together in colonies. Their conclusion is that these two bacteria did *not* play a big role. If *S. rosetta* did not form colonies with either one, this supports the conclusion. Choices B, C, and D say that one or both of the bacteria did lead to colonies. This would mean that they *could* have played a role, so these choices go against the conclusion.
 
 12.
 
@@ -209,7 +209,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Mexican Spanish got its sharper s from Nahuatl, so the Nahuatl pronunciation requires greater tongue tension than the Castilian one.
+Explanation: Choice A is correct. Put the two facts together. First, the *s* in Mexican Spanish has more tension in the tongue than the *s* in Castilian. Second, this Mexican *s* came from Nahuatl. So the *s* in Nahuatl also has more tension than in Castilian. Choice B turns the direction around: Nahuatl changed Mexican Spanish. Choice C is wrong because the text does not say how often the sound is used. Choice D is wrong because the text does not call this the *main* difference.
 
 13.
 
@@ -227,7 +227,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Easy
-Explanation: Ecuador has 11 volcanoes active since 1960 vs. Spain’s 2, so Ecuador has more.
+Explanation: Choice D is correct. Compare the bars for volcanoes active since 1960: Ecuador has 11, and Spain has only 2. So Ecuador has more. Choice A says the opposite. Choice B is wrong because the two countries do not have the same number since 1800. Choice C is wrong because a volcano that has been active since 1960 has also been active since 1800, so the number for Ecuador cannot be zero.
 
 14.
 
@@ -243,7 +243,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The sentence needs the future “will likely continue” to match “As nanotechnology evolves.”
+Explanation: Choice D is correct. The words “As nanotechnology evolves” talk about a change that is happening now and will go on. So the result is in the future: medical technology “will likely continue” to evolve. Choices A and C use the past perfect (“had …”), which is for something that happened before another past event. Choice B, “would likely have continued,” is for something that did not really happen.
 
 15.
 
@@ -259,7 +259,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Easy
-Explanation: The list of three types needs commas between items: “stony-iron, stony, and iron.”
+Explanation: Choice D is correct. This is a list of three things: stony-iron, stony, and iron. In a list of three, we put a comma after each item before “and.” Choice A has no comma after “stony-iron.” Choice B has no commas at all. Choice C puts “and” between the first two items, so the sentence would have “and” two times.
 
 16.
 
@@ -275,7 +275,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The name is restrictive — it identifies which physicist — so it takes no commas: “physicist Niels Bohr.”
+Explanation: Choice B is correct. The name “Niels Bohr” tells us *which* Danish physicist the sentence is about. Without the name, “a Danish physicist” would not be complete here, so the name is not set off with commas. The phrase “in 1913” goes on directly from the name. Choices C and D put a comma after “physicist,” which separates the title from the name. Choice A puts a comma after “Bohr,” which breaks the phrase “developed by … in 1913.”
 
 17.
 
@@ -307,7 +307,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: A period ends the sentence after “Indonesia”; “Comprising some 1,200 languages…” begins a new sentence.
+Explanation: Choice C is correct. The first sentence is complete after “Indonesia.” The words “Comprising some 1,200 languages” describe “the Austronesian family,” which is the subject of the second sentence. So we need a period between them. Choice B uses only a comma between two complete sentences, which is a comma splice. Choices A and D do not separate the two sentences.
 
 19.
 
@@ -323,7 +323,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The clause after “electricity” is a parenthetical aside, set off by commas: “electricity, though, the scarcity…”
+Explanation: Choice A is correct. “Though” here means “however,” and it interrupts the sentence, so it needs a comma before it and a comma after it. The part after it, “the scarcity … limiting …,” is not a complete sentence, because “limiting” is not a full verb. So we cannot put a semicolon before it, and Choices C and D are wrong. Choice B has no comma after “though,” so the two parts run together.
 
 20.
 
@@ -339,7 +339,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The blank needs the past participle “conducted” to complete the reduced relative clause: “A recent study conducted by biologists…”
+Explanation: Choice C is correct. The sentence already has a main verb: “A recent study … *found* that ….” So the blank must only describe the study: a study *conducted* by two biologists. Choices A (“was conducted”), B (“is conducted”), and D (“had been conducted”) are full verbs, so the sentence would have two main verbs with nothing to join them.
 
 21.
 
@@ -355,7 +355,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: “Similarly” introduces the parallel example of horses inheriting traits.
+Explanation: Choice A is correct. The first sentence says that humans get physical traits from their parents. The second says that horses do the same. These two ideas are alike, so we need “Similarly.” Choice B, “In conclusion,” is for a final summary. Choice C, “In other words,” says the same idea again, but horses are a new topic. Choice D, “As a result,” is wrong because the facts about humans do not cause the facts about horses.
 
 22.
 
@@ -371,7 +371,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: “Furthermore” adds the further suggestion about cellular health in humans.
+Explanation: Choice D is correct. The first sentence gives one benefit of the acid: it helps the mushroom. The second gives another benefit: it may also help people. “Furthermore” adds one more point. Choice A, “Even so,” and Choice B, “Conversely,” show a contrast, but both sentences are positive. Choice C, “For example,” is wrong because the effect on humans is not an example of the effect on the mushroom.
 
 23.
 
@@ -387,7 +387,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: “Thus” draws the conclusion: since the pipa produces sound through vibrating strings, it is a chordophone.
+Explanation: Choice B is correct. The text gives a reason: the pipa makes sound with its strings, and the system groups instruments by how they make sound. So the result is that the pipa is a chordophone (“chord” is related to strings). “Thus” introduces a result. Choice A, “Instead,” shows that one thing takes the place of another. Choice C, “Furthermore,” adds a new point. Choice D, “Similarly,” is for two things that are alike.
 
 24.
 
@@ -403,7 +403,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: “Specifically” introduces the specific ways the station serves the community.
+Explanation: Choice C is correct. The sentence before says in a general way that the station helps the community. The next sentence tells exactly *how*: it has local news, music, and programs in the Sahaptin language. “Specifically” introduces exact details. Choice A, “Instead,” shows that one thing takes the place of another. Choice B, “As a result,” introduces an effect. Choice D, “Nevertheless,” shows a contrast, but the two sentences agree.
 
 25.
 
@@ -419,7 +419,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Medium
-Explanation: “For example” introduces the jet’s streamlined nose as an example of a sleek vehicle.
+Explanation: Choice C is correct. The first sentence gives a general rule: sleek vehicles are more aerodynamic than bulky ones. The jet and the pickup truck are cases that show this rule, so we need “for example.” Choice A, “meanwhile,” is for another thing at the same time. Choice B, “additionally,” adds a new point. Choice D, “however,” shows a contrast, but the jet agrees with the rule.
 
 26.
 
@@ -440,7 +440,7 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: The goal is an example of a sky island, and only choice B names one: the Los Ajos-La Madera Mountains.
+Explanation: Choice B is correct. The goal is to give an *example* of a sky island. Choice B names one: the Los Ajos-La Madera Mountains. The words “such as” also show that it is an example. Choices A and C explain what a sky island is but do not name one. Choice D tells what the USFS thinks about sky islands in general, and it names none.
 
 27.
 
@@ -461,7 +461,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: A high-sinuosity river is defined by having many meanders, which are U-shaped curves.
+Explanation: Choice C is correct. To *define* a term means to say what it means. The notes say that a river with high sinuosity “has many meanders,” and a meander is a U-shaped curve. Choice C puts these two facts together. Choice A forgets the important word “many” and talks about how the curves change. Choice B is only about one river, the Indus. Choice D explains how the curves form, not what the term means.
 
 ## Reading and Writing Module 2 | 32
 
@@ -479,7 +479,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Site-specific findings are often not enough to predict outcomes in unstudied areas — “insufficient.”
+Explanation: Choice B is correct. Plants react to temperature in different ways in different places. So a result from one place does not tell us enough about a place that nobody has studied. “Insufficient” means not enough. The word “However” also shows a contrast: big databases *can* help. Choice A, “inspirational,” means giving new ideas. Choice C, “sensible,” means reasonable, which would be positive. Choice D, “distressing,” means very sad or worrying.
 
 2.
 
@@ -495,7 +495,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Distribution centers move goods quickly to trucks; “throughput” is the rate at which goods pass through the system.
+Explanation: Choice A is correct. The centers move goods “immediately” to the trucks and fill them “in a matter of minutes.” So they want as many goods as possible to pass through quickly. “Throughput” is the amount that passes through a system in a certain time. Choice B, “liability,” is legal responsibility. Choice C, “overhead,” is the regular cost of a business, which a company wants to keep low. Choice D, “staffing,” is about workers.
 
 3.
 
@@ -511,7 +511,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The algorithms process quantifiable inputs such as demand patterns and capacity constraints; “parameters” are such measurable factors.
+Explanation: Choice D is correct. The second sentence helps us: the algorithms work with “those quantifiable inputs,” such as demand patterns. “Quantifiable” means that we can measure them. “Parameters” are values that we can measure and that affect a result. Choice A, “anomalies,” means unusual things. Choice B, “predictions,” and Choice C, “optimizations,” are things that come *out* of the algorithms, not things that go in.
 
 4.
 
@@ -527,7 +527,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The monitors show sloths can move quickly, disproving the old belief that they are always slow — “dispel.”
+Explanation: Choice D is correct. People believed that sloths are always slow. The monitors show that this is wrong: they can move quickly in the trees. To “dispel” a wrong belief means to make it go away. Choice A, “analyze,” means to study, but the data do more than this: they prove the belief wrong. Choice B, “perpetuate,” is the opposite: it means to make something continue. Choice C, “codify,” means to put into a system of rules.
 
 5.
 
@@ -543,7 +543,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The project works to recover the old data so researchers can use it — “salvage.”
+Explanation: Choice C is correct. The old data are in formats that are “obsolete,” which means that nobody uses them now. So the data could be lost. The project wants to save them for researchers like Weber. “Salvage” means to save something from being lost. Choice A, “improve,” and Choice B, “amend,” mean to change the data, but researchers want the original data. Choice D, “simplify,” means to make easier, which is not the goal.
 
 6.
 
@@ -559,7 +559,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Scholars have drawn connections linking works across Hawaiian literature — the tradition shows thematic “continuity.”
+Explanation: Choice D is correct. “Although” shows a contrast with “heterogeneous,” which means that the works are very different from each other. So the blank must say that they also have something in common. The part after the colon shows this: new writers are connected to old traditional stories. “Continuity” means that something goes on over time. Choice A, “innovation,” means new ideas. Choice B, “subtlety,” and Choice C, “sophistication,” do not describe a connection between old and new.
 
 7.
 
@@ -575,7 +575,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: The unflattering portrayals of powerful women serve as warnings about the dangers of great power — “admonitions.”
+Explanation: Choice D is correct. After the colon, there is an example: Talisman loses control and turns on her friends, which shows “the pitfalls of possessing great power.” So the story is a warning, and “admonitions” means warnings. Choice A, “obfuscations,” means making things hard to understand. Choice B, “venerations,” means showing great respect, but these portrayals are “unflattering.” Choice C, “exonerations,” means saying that someone is not guilty.
 
 8.
 
@@ -593,7 +593,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: The father’s words shift how the children see the winter scene — they look out at a picture they thought they had grown sick of and see it anew.
+Explanation: Choice D is correct. The children thought that they were tired of winter. But their father calls the snow a garden with flowers. After this, they look again and see “stars” and “the colors of the winter rainbow.” So the father’s words change how they see the scene. Choice A is wrong because nothing shows that the children are annoyed with him. Choice B is wrong because they are not confused. Choice C is wrong because the father’s view is *different* from what the children felt before.
 
 9.
 
@@ -681,7 +681,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Rare temperate trees face high local competition, but niche distinction lets them thrive by exploiting resources other species underuse.
+Explanation: Choice A is correct. In temperate forests, rare trees often grow close to their own kind, so they must compete with each other. This looks dangerous for them. But “niche distinction” means that each species uses different resources. So rare trees can still do well, because they use things that other species do not use much. Choice B talks about how one species affects others nearby, which is not the problem here. Choice C is wrong because these rare trees do *not* get the RSA benefit. Choice D helps the common species, not the rare ones.
 
 14.
 
@@ -719,7 +719,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: GC H. virginiana (71.2% water) exceeds LF A. rubrum (67.4%); water correlates with nutrients, so GC is more nutritious.
+Explanation: Choice D is correct. The text says that more water means more nutrients. The *H. virginiana* leaves from GC have 71.2% water, and the *A. rubrum* leaves from LF have 67.4%. So the GC leaves are more nutritious. Choice A is wrong because more water goes together with *more* nitrogen, not less. Choice B is wrong because the table does not show how fast the leaf eaters grow. Choice C is wrong because higher water content means *more* nutritious, not less.
 
 16.
 
@@ -737,7 +737,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: Solar factors (0.3, 0.55) are below 1 for China and France but ~1.55 for the UK; wind exceeds 1 everywhere, so the claim holds only for France and China.
+Explanation: Choice C is correct. A factor *above* 1 means that there is not enough land. For solar energy, China (about 0.3) and France (about 0.55) are below 1, but the United Kingdom (about 1.55) is above 1. For wind energy, all three are above 1. So the claim is true only for France and China. Choice A forgets that the United Kingdom is above 1 for solar energy. Choice B is wrong because France has enough land for solar energy alone. Choice D is wrong because France and China do have enough land for solar energy.
 
 17.
 
@@ -755,7 +755,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Hard
-Explanation: In 2003, undistributed income accounted for about 79% of the total penalty, while in 2005 it was about 55% — so the 2003 share was larger.
+Explanation: Choice C is correct. “Failed to meet the minimum charitable distribution requirement” means “undistributed income” in the graph. In 2003, this was about 79% of the total penalty, and in 2005, it was only about 55%. Choice A is wrong because the bar for self-dealing goes *down* from 2003 to 2004. Choice B is wrong because the graph shows parts of the total, not the average penalty. Choice D is wrong because the graph shows only private foundations, not organizations that filed Form 990.
 
 18.
 
@@ -771,7 +771,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The sentence needs the future “will likely continue” to match “As nanotechnology evolves.”
+Explanation: Choice A is correct. The words “As nanotechnology evolves” talk about a change that is happening now and will go on. So the result is in the future: medical technology “will likely continue” to evolve. Choice B, “would likely have continued,” is for something that did not really happen. Choices C and D use the past perfect (“had …”), which is for something that happened before another past event.
 
 19.
 
@@ -787,7 +787,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The em dash after “toe” closes the parenthetical (“adding a stiffened leather sole and hardened toe”), so “box—” is correct.
+Explanation: Choice B is correct. The words from “adding” to “toe box” give extra information about the changes she made. This extra part begins with a dash after “made,” so it must also end with a dash. Then the main sentence goes on: “The modifications she made … began the modernization.” Choices A (colon) and C (comma) do not match the first dash. Choice D has no punctuation at the end of the extra part.
 
 20.
 
@@ -819,7 +819,7 @@ Answer: A
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The first sentence ends after “measurement”; “Used to record area and length, respectively…” begins a new sentence.
+Explanation: Choice A is correct. The first sentence is complete: the heseb and the khefa “were ancient Egyptian units of measurement.” The words “Used to record area and length” describe “the heseb and khefa,” which is the subject of the second sentence. So we need a period between them. Choice D uses only a comma between two complete sentences, which is a comma splice. Choices B and C do not separate the two sentences.
 
 22.
 
@@ -835,7 +835,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The em dash introduces the list of criteria, and the semicolon separates the list items: “analysis—a population under one million; membership…”
+Explanation: Choice B is correct. After “analysis,” there is a list of three rules: a small population; membership in the United Nations; and adherence to the convention. A dash introduces the list. There is already a semicolon before “and adherence,” so we need the same mark after “one million.” Choices A and C put a comma after “one million,” which does not match. Choice D uses only a comma before the list, so the list looks like part of the same phrase.
 
 23.
 
@@ -851,7 +851,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Easy
-Explanation: “For instance” introduces the spoon-and-cherry sculpture as an example of public art.
+Explanation: Choice C is correct. The first sentence gives a general idea: many cities show public art. The giant spoon in Minneapolis is one case of this, so we need “For instance.” Choices A (“Nevertheless”) and D (“However”) show a contrast, but the spoon agrees with the first sentence. Choice B, “Finally,” is for the last item in a list.
 
 24.
 
@@ -867,7 +867,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Transitions
 Difficulty: Hard
-Explanation: “Granted, this numerical advantage is due more to population size than to language penetration” concedes the limitation of the 129-million figure.
+Explanation: Choice D is correct. India has a very large *number* of English speakers, 129 million. But only 10% of the people speak English. How can both be true? India has a very large population. Choice D says exactly this, and “Granted” is used to accept a fact that makes the point a little weaker. Choice A only says the 10% in another way. Choice B is about first languages, and the 10% does not show this. Choice C is about jobs, but the text gives no information about who can get them.
 
 25.
 
@@ -907,7 +907,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is an example of a position in French ballet: fifth position.
+Explanation: Choice C is correct. The goal is to give an *example* of a position in French ballet. Choice C names one: fifth position. Choice A talks about dance in general, not about French ballet. Choice B says that there are several positions but does not name any of them. Choice D says that positions are important but names none.
 
 27.
 
@@ -929,7 +929,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Topaz (8) is harder than calcite (3), so topaz can leave visible scratches on calcite.
+Explanation: Choice A is correct. The goal is to compare *calcite and topaz*. Topaz has the number 8 and calcite has the number 3, so topaz is harder and can scratch calcite. Choice B compares topaz with apatite. Choice C compares apatite with calcite. Choice D names all three minerals but does not say which one is harder.
 
 ## Math Module 1 | 35
 
@@ -943,7 +943,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Combining like terms gives $x+8=12$, so $x=4$.
+Explanation: Combining like terms gives $x+8=12$, so $x=4$. You can think of $(x + 8)$ as one thing: 3 of them minus 2 of them leaves 1. Check: $3(12) - 2(12) = 36 - 24 = 12$.
 
 2.
 
@@ -959,7 +959,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: No real number squared equals a negative number, so the equation has zero real solutions.
+Explanation: No real number squared equals a negative number, so the equation has zero real solutions. Even $(-27)^2$ is $+729$, not $-729$. There would be two solutions (Choice B) if the right side were $+729$.
 
 3.
 
@@ -975,7 +975,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Each mile driven reduces the remaining gasoline by 0.05 gallons, the magnitude of the slope.
+Explanation: Each mile driven reduces the remaining gasoline by 0.05 gallons, the magnitude of the slope. Choice B, 12.9, is the number of gallons in the full tank. Choice C, 20, is the number of *miles* that the car can go with one gallon. Choice D, 258, is the number of miles with a full tank.
 
 4.
 
@@ -991,7 +991,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: $|x|=38$ gives $x=38$ or $x=-38$; only $-38$ is listed.
+Explanation: $|x|=38$ gives $x=38$ or $x=-38$; only $-38$ is listed. An absolute value is a distance from 0, so 38 and $-38$ both work. Choice B gives $0 - 38 = -38$, which is not 0. Choices A and C use $\frac{1}{38}$, but we do not need to divide.
 
 5.
 
@@ -1005,7 +1005,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The two acute angles of a right triangle sum to $90^\circ$, so the other is $90-56=34$.
+Explanation: The two acute angles of a right triangle sum to $90^\circ$, so the other is $90-56=34$. The right angle is $90^\circ$, and all three angles add up to $180^\circ$. So the other two must add up to $90^\circ$. Choice D would make them equal, but then their sum would be $112^\circ$.
 
 6.
 
@@ -1019,11 +1019,11 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Solving for $y$ gives $y=5x+\frac{10}{3}$, so the slope is 5.
+Explanation: Solving for $y$ gives $y=5x+\frac{10}{3}$, so the slope is 5. Here are the steps: $-12y = -60x - 40$, and then divide every term by $-12$. The two minus signs cancel, so the slope is positive. Choice A has the wrong sign.
 
 7.
 
-The function $f(t)=30,000(2)^{t/480}$ gives the number of bacteria in a population $t$ minutes after an initial observation. How much time, in minutes, does it take for the number of bacteria in the population to double?
+The function $f(t)=30{,}000(2)^{t/480}$ gives the number of bacteria in a population $t$ minutes after an initial observation. How much time, in minutes, does it take for the number of bacteria in the population to double?
 
 A. 2
 B. 480
@@ -1033,7 +1033,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The population doubles when $2^{t/480}=2$, i.e. when $t/480=1$, so $t=480$ minutes.
+Explanation: The population doubles when $2^{t/480}=2$, i.e. when $t/480=1$, so $t=480$ minutes. Choice A, 2, is the number that we multiply by, not the time. Choice C is the time to double two times. Choice D is the number of bacteria at the start.
 
 8.
 
@@ -1079,7 +1079,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The squared term is at least 0, so the minimum is $0+5=5$, at $x=3$.
+Explanation: The squared term is at least 0, so the minimum is $0+5=5$, at $x=3$. Any square is 0 or positive, so the smallest value of $(x - 3)^2$ is 0. Choice B, 3, is the value of $x$ where the minimum happens, not the minimum itself.
 
 11.
 
@@ -1095,7 +1095,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: The vertex is at $x=-\frac{-18}{2}=9$.
+Explanation: The vertex is at $x=-\frac{-18}{2}=9$. In general, the lowest point of $y = ax^2 + bx + c$ is at $x = -\frac{b}{2a}$. Choice C, 18, forgets to divide by 2. Choice D is the $y$-intercept.
 
 12.
 
@@ -1143,7 +1143,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: For $y<15x+12$: at $x=2$, $y<42$; at $x=4$, $y<72$; at $x=6$, $y<102$. Only choice B satisfies all three ($28<42$, $58<72$, $88<102$).
+Explanation: For $y<15x+12$: at $x=2$, $y<42$; at $x=4$, $y<72$; at $x=6$, $y<102$. Only choice B satisfies all three ($28<42$, $58<72$, $88<102$). Be careful: the sign is $<$, not $\le$, so $y$ cannot be equal to $15x + 12$. This is why Choice C is wrong: its $y$-values are exactly 42, 72, and 102. In Choices A and D, at least one $y$-value is too large.
 
 14.
 
@@ -1159,7 +1159,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Solving the system gives $x=18$ and $y=-15$, so $x+y=3$.
+Explanation: Solving the system gives $x=18$ and $y=-15$, so $x+y=3$. One way: multiply the first equation by 10 to get $25x - 2y = 480$. Then add the second equation: $26x = 468$, so $x = 18$. Then $2y = -12 - 18 = -30$, so $y = -15$.
 
 15.
 
@@ -1173,7 +1173,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: A larger sample gives a more precise estimate, so the margin of error will be smaller than 1.2 hours.
+Explanation: A larger sample gives a more precise estimate, so the margin of error will be smaller than 1.2 hours. This makes sense: when we ask more people, we know more about the whole company, so the estimate is more exact. Choice D is wrong because twice as many people does not mean twice the error; the error gets smaller.
 
 16.
 
@@ -1189,7 +1189,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: Shifting right 5 replaces $x$ with $x-5$; shifting down 3 subtracts 3 from the constant: $g(x)=\frac{a-13}{x-5}+4$.
+Explanation: Shifting right 5 replaces $x$ with $x-5$; shifting down 3 subtracts 3 from the constant: $g(x)=\frac{a-13}{x-5}+4$. A move to the right uses *minus* inside: $x - 5$. Choice A has $x + 5$, which moves the graph to the left. Choices C and D subtract 3 from $a - 13$, but a move down changes the number that is added at the end.
 
 17.
 
@@ -1201,7 +1201,7 @@ Answer: 11
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Setting $7x=x^2-44$ gives $x^2-7x-44=0$, so $(x-11)(x+4)=0$; with $x>0$, $x=11$.
+Explanation: Setting $7x=x^2-44$ gives $x^2-7x-44=0$, so $(x-11)(x+4)=0$; with $x>0$, $x=11$. To factor, we look for two numbers that multiply to $-44$ and add up to $-7$: these are $-11$ and $4$. Check: $7(11) = 77$ and $121 - 44 = 77$.
 
 18.
 
@@ -1217,7 +1217,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: The angles $x$ and $y$ are supplementary, so $y=180-x$; since $x>159$, $y<21$.
+Explanation: The angles $x$ and $y$ are supplementary, so $y=180-x$; since $x>159$, $y<21$. When $x$ gets larger, $y$ gets smaller, because their sum is always 180. This is why the direction of the sign changes. Choices C and D are wrong because the sum is exactly 180.
 
 19.
 
@@ -1231,7 +1231,7 @@ Answer: D
 Domain: Algebra
 Skill: Expressions
 Difficulty: Medium
-Explanation: Object X’s speed is $\frac{9b}{c}$, so object Y’s speed is $a\cdot\frac{9b}{c}=\frac{9ab}{c}$; in $6c$ seconds Y travels $\frac{9ab}{c}\cdot 6c=54ab$.
+Explanation: Object X’s speed is $\frac{9b}{c}$, so object Y’s speed is $a\cdot\frac{9b}{c}=\frac{9ab}{c}$; in $6c$ seconds Y travels $\frac{9ab}{c}\cdot 6c=54ab$. Be careful: if X is $\frac{1}{a}$ times as fast as Y, then Y is $a$ times as fast as X. So we multiply by $a$ and do not divide by it. The $c$ cancels in the last step, so Choices A and B are wrong.
 
 20.
 
@@ -1243,7 +1243,7 @@ Answer: 13
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: For infinitely many solutions the two sides must be identical: $a(x+27)=13x+351=13(x+27)$, so $a=13$.
+Explanation: For infinitely many solutions the two sides must be identical: $a(x+27)=13x+351=13(x+27)$, so $a=13$. Check: $13 \cdot 27 = 351$, so both sides are always equal. For any other value of $a$, there would be only one solution, $x = -27$.
 
 21.
 
@@ -1259,7 +1259,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Adding the equations gives $12(7x)=-252$, so $7x=-21$; subtracting gives $10(9y)=720$, so $9y=72$; hence $7x+9y=51$.
+Explanation: Adding the equations gives $12(7x)=-252$, so $7x=-21$; subtracting gives $10(9y)=720$, so $9y=72$; hence $7x+9y=51$. You do not need to find $x$ and $y$, because the question asks for $7x + 9y$. Choice B, $-21$, is only $7x$, and Choice D, 72, is only $9y$. Choice A has the wrong sign for $9y$.
 
 22.
 
@@ -1275,13 +1275,13 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Line k has slope $\frac{3}{4}$, so line n has slope $-\frac{4}{3}$; through $(3,7)$: $y-7=-\frac{4}{3}(x-3)$, i.e. $y=-\frac{4}{3}x+11$.
+Explanation: Line k has slope $\frac{3}{4}$, so line n has slope $-\frac{4}{3}$; through $(3,7)$: $y-7=-\frac{4}{3}(x-3)$, i.e. $y=-\frac{4}{3}x+11$. “Negative reciprocal” means that we turn the fraction upside down and change the sign. Choices C and D have a positive slope, so they are wrong. Check Choice B: $-\frac{4}{3}(3) + 11 = -4 + 11 = 7$. Choice A gives $-1$, not 7.
 
 ## Math Module 2 | 35
 
 1.
 
-A savings account is opened with an initial deposit of \$6,000. The amount of money in the account $t$ years after the initial deposit is given by the function $f(t)=6,000(1.01)^{2t}$. Which of the following is the best interpretation of the statement “$f(5)$ is approximately equal to $6,627.73$” in this context?
+A savings account is opened with an initial deposit of \$6,000. The amount of money in the account $t$ years after the initial deposit is given by the function $f(t)=6{,}000(1.01)^{2t}$. Which of the following is the best interpretation of the statement “$f(5)$ is approximately equal to $6{,}627.73$” in this context?
 
 A. 5 years after the initial deposit, the amount of money, in dollars, in the account is 6,627.73.
 B. Every 5 years, the amount of money, in dollars, in the account increases by 6,627.73.
@@ -1291,7 +1291,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: $f(5)$ is the amount in the account 5 years after the deposit, approximately $6,627.73$.
+Explanation: $f(5)$ is the amount in the account 5 years after the deposit, approximately $6,627.73$. The number in the parentheses, 5, is the number of years. The result is the *whole* amount in the account, not the change. So Choices B, C, and D, which talk about an increase or a decrease, are wrong.
 
 2.
 
@@ -1313,7 +1313,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: At $x=3$, $y=6(2)^3+5=6\cdot8+5=53$.
+Explanation: At $x=3$, $y=6(2)^3+5=6\cdot8+5=53$. Do the exponent first: $2^3 = 8$. Choice C, 48, forgets to add 5. Choice D adds 12 to 29, but the values do not go up by the same amount each time.
 
 3.
 
@@ -1325,7 +1325,7 @@ Answer: 11
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: $f(1)=6+b=17$, so $b=11$.
+Explanation: $f(1)=6+b=17$, so $b=11$. Put 1 in place of $x$: $6(1) + b = 17$. Be careful: 17 is the output of the function, not the value of $x$.
 
 4.
 
@@ -1339,7 +1339,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: The scale factor is $\frac{90}{750}=\frac{3}{25}$, so $XY=150\cdot\frac{3}{25}=18$.
+Explanation: The scale factor is $\frac{90}{750}=\frac{3}{25}$, so $XY=150\cdot\frac{3}{25}=18$. The letters show which sides match: $AB$ goes with $XY$, and $BC$ goes with $YZ$. Another way: $AB$ is $\frac{1}{5}$ of $BC$, so $XY$ is $\frac{1}{5}$ of 90, which is 18.
 
 5.
 
@@ -1355,7 +1355,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: $x^2=\frac{49}{9}$ gives $x=\frac{7}{3}$ or $x=-\frac{7}{3}$ — two distinct real solutions.
+Explanation: $x^2=\frac{49}{9}$ gives $x=\frac{7}{3}$ or $x=-\frac{7}{3}$ — two distinct real solutions. A positive number always has two square roots, one positive and one negative. Choice B forgets the negative one. There would be zero solutions only if $x^2$ were equal to a negative number.
 
 6.
 
@@ -1365,7 +1365,7 @@ Answer: 5900
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: $590\times10=5,900$ decimeters.
+Explanation: $590\times10=5,900$ decimeters. A decimeter is shorter than a meter, so the number of decimeters must be larger. This is why we multiply and do not divide.
 
 7.
 
@@ -1375,7 +1375,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Factoring gives $2x(x+9)(x+12)$, so the positive values of $b$ are 9 and 12; the smallest is 9.
+Explanation: Factoring gives $2x(x+9)(x+12)$, so the positive values of $b$ are 9 and 12; the smallest is 9. Here are the steps: take out $2x$ to get $2x(x^2 + 21x + 108)$. Then look for two numbers that multiply to 108 and add up to 21: these are 9 and 12.
 
 8.
 
@@ -1391,7 +1391,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: The prism’s base is 19 by 6 inches, so $(19)(6)$ is the area of the base.
+Explanation: The prism’s base is 19 by 6 inches, so $(19)(6)$ is the area of the base. The height is $x$, so it is not part of $(19)(6)$. This means that Choice A is wrong. The side faces have $x$ in their areas, $19x$ and $6x$, so Choice D is wrong. Choice B would be only 19 or 6, not their product.
 
 9.
 
@@ -1427,7 +1427,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: $f(-4)=11$, $f(0)=22$, $f(4)=44$, $f(8)=88$ — only choice B matches all four.
+Explanation: $f(-4)=11$, $f(0)=22$, $f(4)=44$, $f(8)=88$ — only choice B matches all four. Any positive number to the power 0 is 1, so $f(0) = 22$, and Choice A is wrong. The values are never negative, so Choice C is wrong. Choice D adds 22 in the last step, but the value must be multiplied by 2 each time $x$ goes up by 4.
 
 10.
 
@@ -1441,7 +1441,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: The center is the midpoint $(9,11)$ and the radius is $\sqrt{61}$ (half the diameter), so $(x-9)^2+(y-11)^2=61$.
+Explanation: The center is the midpoint $(9,11)$ and the radius is $\sqrt{61}$ (half the diameter), so $(x-9)^2+(y-11)^2=61$. To find the radius, go from the center $(9, 11)$ to the endpoint $(15, 16)$: $6^2 + 5^2 = 61$. Choice B uses the diameter squared, 244. Choices A and C have the wrong signs for the center.
 
 11.
 
@@ -1457,7 +1457,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: $|6x-36|=30$ gives $6x-36=30$ or $6x-36=-30$, so $x=11$ or $x=1$; the sum is 12.
+Explanation: $|6x-36|=30$ gives $6x-36=30$ or $6x-36=-30$, so $x=11$ or $x=1$; the sum is 12. First multiply both sides by 9 to get 36, and then subtract 6 to get 30. Choices A and B are the two solutions, 1 and 11, but the question asks for their sum.
 
 12.
 
@@ -1471,7 +1471,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Profit is $50n-(600+18n)=32n-600$; $32n-600\ge1,400$ gives $n\ge62.5$, so at least 63 tickets.
+Explanation: Profit is $50n-(600+18n)=32n-600$; $32n-600\ge1,400$ gives $n\ge62.5$, so at least 63 tickets. We cannot sell half a ticket, so we round *up*. Check: 62 tickets give $32(62) - 600 = 1{,}384$, which is not enough, but 63 tickets give $1{,}416$. Choice B forgets the food, and Choice A also forgets the \$600.
 
 13.
 
@@ -1481,7 +1481,7 @@ Answer: 265
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Simplifying gives $9x-2.4=0.25+0.3x$, so $8.7x=2.65$ and $x=\frac{53}{174}$; hence $870x=265$.
+Explanation: Simplifying gives $9x-2.4=0.25+0.3x$, so $8.7x=2.65$ and $x=\frac{53}{174}$; hence $870x=265$. A quicker last step: 870 is 100 times 8.7, so $870x$ is 100 times 2.65, which is 265. You do not need to find $x$.
 
 14.
 
@@ -1497,7 +1497,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Medium
-Explanation: The graph is the line $y=5x+2$; since $y=h(x-26)$, replacing $x$ by $x+26$ gives $h(x)=5(x+26)+2=5x+132$.
+Explanation: The graph is the line $y=5x+2$; since $y=h(x-26)$, replacing $x$ by $x+26$ gives $h(x)=5(x+26)+2=5x+132$. To check, put $x - 26$ into Choice D: $5(x - 26) + 132 = 5x - 130 + 132 = 5x + 2$, which is the line in the graph. Choice A moves in the wrong direction: it uses $x - 26$ and not $x + 26$.
 
 15.
 
@@ -1511,7 +1511,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Line p has slope $-7$, so a perpendicular line has slope $\frac{1}{7}$.
+Explanation: Line p has slope $-7$, so a perpendicular line has slope $\frac{1}{7}$. We must first get $y$ alone to see the slope: $y = -7x + \frac{5}{2}$. Choice D is the slope of line $p$ itself, so it is for a *parallel* line. Choice C forgets to change the sign.
 
 16.
 
@@ -1525,7 +1525,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Only random assignment to treatment and control groups lets the researcher conclude the supplement caused the improvement.
+Explanation: Only random assignment to treatment and control groups lets the researcher conclude the supplement caused the improvement. Choice B is also a good feature, but it does a different job: selecting people at random lets us use the result for all the adults at the center. It does not show cause and effect.
 
 17.
 
@@ -1541,7 +1541,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Setting $-8x+23=2x^2+13$ gives $2x^2+8x-10=0$, so $x=1$ or $x=-5$; $-5$ is listed.
+Explanation: Setting $-8x+23=2x^2+13$ gives $2x^2+8x-10=0$, so $x=1$ or $x=-5$; $-5$ is listed. To solve it, divide by 2: $x^2 + 4x - 5 = 0$, so $(x + 5)(x - 1) = 0$. Check $x = -5$: $-8(-5) + 23 = 63$ and $2(25) + 13 = 63$.
 
 18.
 
@@ -1551,7 +1551,7 @@ Answer: 9
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Factoring gives $3x(x+9)(x+11)$, so the positive values of $b$ are 9 and 11; the smallest is 9.
+Explanation: Factoring gives $3x(x+9)(x+11)$, so the positive values of $b$ are 9 and 11; the smallest is 9. Here are the steps: take out $3x$ to get $3x(x^2 + 20x + 99)$. Then look for two numbers that multiply to 99 and add up to 20: these are 9 and 11.
 
 19.
 
@@ -1587,7 +1587,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: The outer radius is 30 and the inner radius is $30-\frac{3}{8}=29.625$; the wall volume is $\pi(30^2-29.625^2)\cdot132\approx9,272$.
+Explanation: The outer radius is 30 and the inner radius is $30-\frac{3}{8}=29.625$; the wall volume is $\pi(30^2-29.625^2)\cdot132\approx9,272$. Be careful: 60 is the diameter, so the outside radius is 30. We subtract the empty space inside from the whole cylinder. The wall is on both sides, but for the radius we subtract $\frac{3}{8}$ only once.
 
 21.
 
@@ -1603,7 +1603,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Exactly one real solution means the discriminant is zero: $(\sqrt{k-3})^2-4\cdot33=0$, so $k-3=132$ and $k=135$.
+Explanation: Exactly one real solution means the discriminant is zero: $(\sqrt{k-3})^2-4\cdot33=0$, so $k-3=132$ and $k=135$. The discriminant is $b^2 - 4ac$, with $a = 1$, $b = \sqrt{k - 3}$, and $c = 33$. The square removes the root, so $b^2 = k - 3$. Choice B, 132, forgets to add 3. Choice C subtracts 3.
 
 22.
 
@@ -1613,6 +1613,6 @@ Answer: 13.5
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: $(\sin A)^2=1-(\cos A)^2=\frac{4}{81}$, so $\sin A=\frac{2}{9}$; since $\sin A=\frac{BC}{AC}$, $AC=\frac{3}{2/9}=13.5$.
+Explanation: $(\sin A)^2=1-(\cos A)^2=\frac{4}{81}$, so $\sin A=\frac{2}{9}$; since $\sin A=\frac{BC}{AC}$, $AC=\frac{3}{2/9}=13.5$. This uses the rule $(\sin A)^2 + (\cos A)^2 = 1$. Side $BC$ is across from angle $A$, and $AC$ is the hypotenuse, so $\frac{3}{AC} = \frac{2}{9}$. You can also enter the fraction 27/2.
 `
 });

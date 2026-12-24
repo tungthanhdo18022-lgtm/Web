@@ -146,7 +146,7 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Using virtual private networks let the researchers collect prices in each country’s own currency, so their data reflected sellers’ intended prices.
+Explanation: Choice C is correct. The website changes every price into the buyer’s own currency. So a price of \$17 could look like a strange number in another country. The researchers used virtual private networks to see each price as the seller wrote it. This is a step to keep the data accurate. Choice A is wrong because the study looks at sellers, not at how buyers react. Choice B is wrong because the sentence is about currency, not about types of goods. Choice D is the opposite: they did *not* change all prices to one currency.
 
 9.
 
@@ -162,7 +162,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: The main idea is that Zhang and team’s study of K. popovi fossils suggests brood care in insects began earlier than formerly established.
+Explanation: Choice B is correct. The text describes the fossils of *K. popovi* that carry eggs, and the last sentence gives the main point: insects cared for their young about 38 million years earlier than we knew. Choice A is only a detail about the place. Choice C is wrong because the text does not say which animal came first. Choice D is a true detail, but it leaves out the important point, which is that brood care began earlier.
 
 10.
 
@@ -178,7 +178,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: The standardized data set spanning decades reveals gradual population trends that short-term studies would miss.
+Explanation: Choice D is correct. The data cover “decades,” so scientists can see “subtle population shifts” that “single-season studies would miss.” Slow changes are easy to see only over many years. Choice A is wrong because the text does not talk about a laboratory. Choice B is wrong because the volunteers write down *each* butterfly species, not only endangered ones. Choice C is wrong because the text does not say that fewer volunteers are needed.
 
 11.
 
@@ -194,7 +194,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Boston’s dense concentration of services is just one of several factors influencing pedestrian activity.
+Explanation: Choice D is correct. The text says that “many factors influence people’s decision-making about whether to walk” and that no single factor “fully explains” it. So the dense concentration of services is only one of several factors. Choice A is wrong because the text does not say that walking causes the services. Choice B is wrong because the text does not say which factor is stronger. Choice C is wrong because the text does not say that services make walking worse in other cities.
 
 12.
 
@@ -210,7 +210,7 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: The researchers infused water with sodium acetate and compared it with pure water, measuring how much powdered lead iodide remained after each treatment.
+Explanation: Choice B is correct. The researchers want to know if sodium acetate removes more lead iodide than pure water does. So they need two groups that are the same except for one thing: the water. Then they compare how much lead iodide is left. Choice A adds lead iodide, which is the poison they want to remove. Choice C changes the type of cell, so the test would not be fair. Choice D has no group with pure water, so there is nothing normal to compare with.
 
 13.
 
@@ -226,7 +226,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Odysseus says Neoptolemus did not sail to redeem his oath or by constraint — he was not part of the group that abandoned Philoctetes.
+Explanation: Choice D is correct. The claim is that Neoptolemus was *not* one of the people who abandoned Philoctetes. In Choice D, Odysseus says that Neoptolemus can go near him safely because Neoptolemus did not sail “with the foremost band” (the first group), but “All which reproaches I must bear.” So only Odysseus is to blame. Choice A asks him to be dishonest for a short time. Choice B asks him to look for Philoctetes. Choice C is about being seen. None of these talks about the past.
 
 14.
 
@@ -242,7 +242,7 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Curves are common in biophilic design because they are reminiscent of the arcing and contours found among plants and animals.
+Explanation: Choice C is correct. Biophilic design connects a building with *nature* and uses “organic” forms. So curves are common because they look like the curves of plants and animals. Choice A is wrong because it is about being practical, not about nature. Choice B is about different regions and cultures, which the text does not mention. Choice D is the opposite: this design brings nature and architecture together and does not separate them.
 
 15.
 
@@ -258,7 +258,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Adair draws her subject matter from traditions predating European colonization, transmitting her culture through content rather than technique.
+Explanation: Choice D is correct. Harjo keeps the culture alive through the *style* (abstract tribal motifs). “On the other hand,” Adair uses a European style, but her *subjects* come from her tribe’s old traditions. So she passes on her culture through what she paints, not how she paints. Choice A is wrong because the text does not talk about a new style. Choice B is wrong because Harjo uses abstract forms with success. Choice C is wrong because the text does not tell us what Adair thinks about abstract art.
 
 16.
 
@@ -274,7 +274,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The blank follows “the surrounding ______ must set their clocks” — the subject needs no comma or conjunction after “areas.”
+Explanation: Choice C is correct. The subject is “people in Pensacola and the surrounding areas,” and the verb is “must set.” We do not put any punctuation between a subject and its verb, so Choice D (a comma) is wrong. Choice A adds “who,” so the sentence would have no main verb. Choice B uses a semicolon, but the words before it would not be a complete sentence.
 
 17.
 
@@ -290,7 +290,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The singular subject “magma” takes the singular verb “reaches”: “it often reaches eruption speeds...”
+Explanation: Choice D is correct. The pronoun refers to “a diamond-bearing magma,” which is singular, so we need “it” with the singular verb “reaches.” Be careful: “lamproite and kimberlite” are only examples inside the parentheses. Choices A (“they”) and C (“these”) are plural. Choice B (“this”) is not clear, because it could mean the whole action of rising, and an action does not reach a speed.
 
 18.
 
@@ -306,7 +306,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Easy
-Explanation: The peak’s highest point “rises” 19,341 feet above sea level — present tense, singular subject.
+Explanation: Choice B is correct. The height of a mountain is a fact that is true now, so we use the present tense: “rises.” The first sentence also uses the present tense (“ranks”). Choice A (“will rise”) is about the future. Choice C (“rose”) and Choice D (“had risen”) are about the past, as if the mountain were not that high today.
 
 19.
 
@@ -322,7 +322,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The singular subject “Variation theory’s approach” requires the singular verb “allows.”
+Explanation: Choice D is correct. The subject is “approach,” which is singular, so we need the singular verb “allows.” Be careful: the plural words “dialogues” and “interpretations” are inside the extra information between the commas. Choices B (“allow”) and C (“have allowed”) are plural. Choice A (“allowing”) is not a full verb, so the sentence would have no main verb.
 
 20.
 
@@ -338,7 +338,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: “Certain approaches focusing on quantum collective phenomena” is a participial phrase modifying “approaches.”
+Explanation: Choice C is correct. The sentence already has a main verb: “Certain approaches … *are likely* to face significant challenges.” So the blank must only describe the approaches: approaches *focusing* on quantum phenomena. Choices A (“have focused”), B (“focus”), and D (“are focused”) are full verbs, so the sentence would have two main verbs with nothing to join them.
 
 21.
 
@@ -354,7 +354,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Hard
-Explanation: The appositive “novelist Elena Brooks” is set off by a comma at the end, with no comma after the blank.
+Explanation: Choice D is correct. The phrase “author of *The Orchard House*” gives extra information about Elena Brooks, so a comma comes before it. There is no comma after “novelist,” because “novelist” is a title right before the name, and the name is needed. Choices A and B put a comma after “novelist.” Choice C has no comma before the extra information.
 
 22.
 
@@ -370,7 +370,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The Code of Hammurabi contained almost 300 rules — “In fact,” adds the supporting detail.
+Explanation: Choice D is correct. The first sentence says that the code was “surprisingly detailed.” The next sentence supports this with a strong fact: almost 300 rules. “In fact” introduces such a fact. Choice A, “Next,” is for the next step in time. Choice B, “Otherwise,” means “if not.” Choice C, “However,” shows a contrast, but the two sentences agree.
 
 23.
 
@@ -386,7 +386,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: The expectation is corrected: wind speeds are higher over water, so “Actually,” introduces the correction.
+Explanation: Choice A is correct. The first sentence tells what people “might assume.” The next sentence shows that this is not true: Arkona makes *more* energy. “Actually” corrects a wrong idea. Choice B, “For example,” introduces an example, but this goes against the first sentence. Choice C, “Therefore,” introduces a result. Choice D, “Finally,” is for the last item in a list.
 
 24.
 
@@ -402,12 +402,12 @@ The student wants to introduce snapping shrimp to an audience unfamiliar with th
 A. Snapping shrimp are small marine creatures that use a specialized oversized claw to generate shock waves powerful enough to stun small fish.
 B. Some crustaceans use a specialized claw to create high-speed water jets and a bubble that stuns the small fish they prey on.
 C. Pushing water through a narrow groove at extreme speeds, the snapping shut of the shrimp's claw sets the shock-wave hunting process in motion.
-D. Snapping shrimp are preyed on by small marine crustaceans that create high- speed water jets to stun their prey.
+D. Snapping shrimp are preyed on by small marine crustaceans that create high-speed water jets to stun their prey.
 Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Only A introduces snapping shrimp to an unfamiliar audience, naming them and their specialized claw.
+Explanation: Choice A is correct. The readers do not know these animals, so we must say *what they are*. Choice A does this: they are small sea animals with a large claw that makes shock waves. Choice B talks about “some crustaceans” and does not name snapping shrimp. Choice C explains one step of the hunting but does not say what the shrimp are. Choice D has a mistake: the shrimp are the hunters, not the prey.
 
 25.
 
@@ -428,7 +428,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is the sculpture for which Mercer won: only D names it, Mobile: Portland.
+Explanation: Choice D is correct. The goal is to name the *sculpture*. Only Choice D gives its title, *Mobile: Portland*. Choice A gives the prize and the year but not the artwork. Choice B says “a sculpture” but does not tell us which one. Choice C is only about the competition.
 
 26.
 
@@ -451,7 +451,7 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is the duration: only C states the EVA lasted 8 hours and 15 minutes and is among the longest.
+Explanation: Choice C is correct. The goal is to show the *duration*, which means how long the spacewalk was. Choice C gives the exact time, 8 hours and 15 minutes, and says that it is one of the longest. Choices A and B do not say how long it was. Choice D gives the dates of the whole *mission*, not of the spacewalk, which was only on July 14.
 
 27.
 
@@ -473,7 +473,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal is why ERW is superior: only A answers with an advantage — low-cost and low-tech versus the “expensive, energy-intensive” alternatives.
+Explanation: Choice A is correct. “Superior” means better than other methods. The notes say that ERW is “a low-cost, low-tech alternative to expensive, energy-intensive” methods, and Choice A uses this point. Choice B has a mistake: the bicarbonate in the ocean does not improve the soil. Choices C and D talk about money for farmers and about soil health, but they do not explain why ERW is better at *capturing* CO2.
 
 ## Reading and Writing Module 2 | 32
 
@@ -491,7 +491,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: A mandatory retirement age imposed even though Mercer’s capabilities had not changed is a policy based on no relevant reason — entirely “arbitrary.”
+Explanation: Choice D is correct. Mercer could do the job just as well at sixty-five as before. So there was no good reason for the rule. “Arbitrary” describes a rule that is not based on a good reason. Choice A, “convoluted,” means too complicated, but the rule is simple. Choice B, “derivative,” means copied from something else. Choice C, “inadvertent,” means not done on purpose, but the organization made this rule on purpose.
 
 2.
 
@@ -507,7 +507,7 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: International modernism’s proponents rejected ornamentation in favor of abstract forms — they “abstained from” it.
+Explanation: Choice D is correct. International modernism used “abstract forms” and made buildings look the same everywhere. So its supporters did *not* use local decoration. “Abstained from” means chose not to do or use something. Choice A, “divulged,” means told a secret. Choice B, “exonerated,” means said that someone was not guilty. Choice C, “encroached on,” means moved into someone’s space little by little.
 
 3.
 
@@ -523,7 +523,7 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: The algorithms process quantifiable inputs such as inventory levels and resource constraints — “parameters.”
+Explanation: Choice B is correct. The second sentence helps us: the algorithms work with “those quantifiable inputs,” such as inventory levels. “Quantifiable” means that we can measure them. “Parameters” are values that we can measure and that affect a result. Choice A, “anomalies,” means unusual things. Choice C, “optimizations,” and Choice D, “predictions,” are things that come *out* of the algorithms, not things that go in.
 
 4.
 
@@ -539,7 +539,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: The stress is just beginning and not yet reflected in vegetation indices — “incipient.”
+Explanation: Choice A is correct. The data are sensitive to “the first signs” of the problem, and the stress is “not yet reflected” in other measures. So the stress is only starting. “Incipient” means just beginning. Choice B, “profuse,” means very much, which is the opposite. Choice C, “attenuated,” means made weaker, but this stress is growing. Choice D, “ambivalent,” describes a person with mixed feelings.
 
 5.
 
@@ -613,7 +613,7 @@ Answer: D
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Only D supports the claim that cyberpunk is largely aesthetic: it cites affection for the totems of 1980s pop culture, such as mirrored sunglasses.
+Explanation: Choice D is correct. The claim is that cyberpunk is mostly “aesthetic,” which means that it is about style and how things look. Choice D says that a “key component” is a love of 1980s objects, such as mirrored sunglasses. This is about style. Choice A tells where one story was first published. Choice B says that Vale’s definition is too wide, but it does not talk about style. Choice C lists themes and ideas, so it supports the opposite view.
 
 9.
 
@@ -686,7 +686,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: Song rate (p = 0.03) and song duration (p = 0.002) are both below 0.05, so recording position had a statistically significant effect on both.
+Explanation: Choice A is correct. “Carryover effects cannot be excluded” means that the position of a recording may matter. A p-value below 0.05 shows this. Song rate (0.03) and song duration (0.002) are both below 0.05. Choice B is wrong because $-3.2$ is a t-value, not a number of seconds, and the negative sign means shorter songs. Choice C is wrong because 0.4 is *above* 0.05, so the effect on peak frequency is not significant. Choice D is wrong because the table does not show other factors.
 
 12.
 
@@ -702,7 +702,7 @@ Answer: A
 Domain: Information and Ideas
 Skill: Command of Evidence
 Difficulty: Medium
-Explanation: If Yupno future-oriented gestures do not point in the opposite linear direction from past-oriented ones, the linear-axis tendency is not universal.
+Explanation: Choice A is correct. In a line, the past is on one side and the future is on the other side. Vargas’s team says that *not* every culture thinks of time in this way. If the Yupno do not point in opposite directions for the past and the future, they do not use such a line, so the team is right. Choice B is only about where people make gestures. Choice C makes the Yupno look *similar* to Hebrew speakers. Choice D is about which hand they use, not about the direction.
 
 13.
 
@@ -766,7 +766,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Hard
-Explanation: The blank needs a subject and verb for the main clause: “this activity effectively uncovers potential problems early,” — with a comma before “prompting.”
+Explanation: Choice C is correct. The phrase “Despite its apparent pessimism” describes the premortem, so the premortem must come right after the comma. “This activity” is the premortem. Choice A puts “teams” there, but the pessimism is not the teams’. Choice B puts “potential problems” there, and Choice D puts “effective uncovering” there. These would be described by the wrong phrase.
 
 17.
 
@@ -782,7 +782,7 @@ Answer: B
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The plural subject “achievements” requires the plural verb “weren’t.”
+Explanation: Choice B is correct. The subject is “achievements,” which is plural, so we need the plural verb “weren’t.” Be careful: the long part between the commas about Martin Ellison only gives extra information. Choices A (“isn’t”), C (“hasn’t been”), and D (“wasn’t”) are singular, so they do not agree with “achievements.”
 
 18.
 
@@ -814,7 +814,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The list of criteria is set off by an em dash after “analysis” and closed by a semicolon before “membership” — “analysis—a population under one million;”
+Explanation: Choice C is correct. After “analysis,” there is a list of three rules: a small population; membership in the United Nations; and adherence to the convention. A dash introduces the list. There is already a semicolon before “and adherence,” so we need the same mark after “one million.” Choices A and B put a comma after “one million,” which does not match. Choice D uses only a comma before the list, so the list looks like part of the same phrase.
 
 20.
 
@@ -830,7 +830,7 @@ Answer: D
 Domain: Standard English Conventions
 Skill: Form, Structure, and Sense
 Difficulty: Medium
-Explanation: The singular subject “Daniel Mercer” takes the singular verb “serves.”
+Explanation: Choice D is correct. The subject is one person, Daniel Mercer, so we need the singular verb “serves.” Be careful: “along with researchers Alicia Grant … and Naomi Ellis …” is extra information between commas, so it does not make the subject plural. Choices A (“are serving”), B (“have served”), and C (“serve”) are plural.
 
 21.
 
@@ -846,7 +846,7 @@ Answer: C
 Domain: Standard English Conventions
 Skill: Boundaries
 Difficulty: Medium
-Explanation: The parenthetical closes after “star,” and “Occurring” begins a new sentence.
+Explanation: Choice C is correct. The first sentence is complete after “(the explosion of a massive star).” The words “Occurring in the constellation Perseus …” describe “the transient yet powerful blast,” which is the subject of the second sentence. So we need a period between them. Choice B uses only a comma between two complete sentences, which is a comma splice. Choices A and D do not separate the two sentences correctly.
 
 22.
 
@@ -862,7 +862,7 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Mercer performed far more live sets in 2011 than in 2010, so “on the other hand,” marks the contrast.
+Explanation: Choice A is correct. In 2011, Mercer performed more than thirty times. In 2010, it was fewer than a dozen (twelve). This is a big difference, so we need “on the other hand.” Choice B, “often,” would mean that this happened many times. Choice C, “additionally,” adds a similar point. Choice D, “similarly,” is for things that are alike, but these two years are not.
 
 23.
 
@@ -894,7 +894,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: The Ottoman Empire is known for both land and sea supremacy, so “Of course, the distinction is not always so neat:” fits.
+Explanation: Choice D is correct. The text says that historians put empires into two separate groups: sea powers and land powers. But the Ottoman Empire was strong on *both* land and sea. So the two groups are not always clearly separate, and Choice D says exactly this. Choice A is wrong because the text does not say that land powers won. Choices B and C repeat the idea of separate groups, but the Ottoman Empire goes against this idea.
 
 25.
 
@@ -937,7 +937,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: The goal requires a specific example of a ballet position, and only D names one (“Fourth position”).
+Explanation: Choice D is correct. The goal is to give an *example* of a position in ballet. Choice D names one: fourth position. Choice A says that positions are important but names none. Choice B talks about dance in general, not about ballet. Choice C says that ballet has several positions but does not name any of them.
 
 27.
 
@@ -949,9 +949,9 @@ While researching a topic, a student has taken the following notes:
 - Finding: The CRS_P17 site (in use from 790 BCE to 300 CE) primarily featured a midden of shells from the local environment.
 - The researchers hypothesize that the site was used for collecting marine resources.
 
-Which choice most effectively uses relevant information from the notes to accomplish this goal?
+The student wants to challenge the claim that the sites served identical functions. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 
-A. Given the presence of shells at both sites, one should be careful not to dismiss the
+A. Given the presence of shells at both sites, one should be careful not to dismiss the fact that they were both used as sites for collecting marine resources.
 B. As the researchers hypothesize, the Rivera site was in use longer and featured a wider variety of artifacts than did CRS_P17, suggesting that the former served only one function—habitation—instead of several.
 C. The researchers suggest different functions for the Rivera and CRS_P17 sites, but further evidence is likely to refute these hypotheses entirely.
 D. Although both sites featured shells, evidence suggests that the Rivera site was more than just a place to collect marine resources.
@@ -959,7 +959,7 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Although both sites featured shells, the Rivera site’s variety of artifacts suggests it was more than just a place to collect marine resources.
+Explanation: Choice D is correct. The claim is that the two sites had the *same* function. To challenge it, we must show a difference. Choice D does this: both sites had shells, but the Rivera site also had animal remains and stone tools, so people did more there than collect food from the sea. Choice A supports the claim, because it says that both sites were used in the same way. Choice B gives a wrong reason: a wide variety of objects does not suggest only one function. Choice C says that the hypotheses are probably wrong, but the notes do not say this.
 
 ## Math Module 1 | 35
 
@@ -982,7 +982,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The ratio is $\frac{2{,}736}{1{,}140} = 2.4$, and the same ratio holds for the other rows, so $f(x) = 2.4x$.
+Explanation: The ratio is $\frac{2{,}736}{1{,}140} = 2.4$, and the same ratio holds for the other rows, so $f(x) = 2.4x$. Choice C, 1,368, is the change in the amount of water from one row to the next. Choice D uses only the water in the first row. Check another row: $2.4(1{,}710) = 4{,}104$.
 
 2.
 
@@ -998,7 +998,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Expanding both sides gives $66x - 66 = 66x - 66$, an identity, so the equation has infinitely many solutions.
+Explanation: Expanding both sides gives $66x - 66 = 66x - 66$, an identity, so the equation has infinitely many solutions. The order of the terms does not matter: $-66 + 66x$ is the same as $66x - 66$. There would be zero solutions only if the constants were different.
 
 3.
 
@@ -1012,7 +1012,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Since $3 - 2x = 42$, $\frac{1}{6}(3 - 2x) = \frac{42}{6} = 7$.
+Explanation: Since $3 - 2x = 42$, $\frac{1}{6}(3 - 2x) = \frac{42}{6} = 7$. You do not need to find $x$, because the question uses the same expression, $3 - 2x$. Choice D multiplies 42 by 6 but should divide.
 
 4.
 
@@ -1027,7 +1027,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean/Median/Mode & Range
 Difficulty: Easy
-Explanation: The sum is $26 + 26 + 27 + 28 + 31 + 34 + 38 = 210$, and $\frac{210}{7} = 30$.
+Explanation: The sum is $26 + 26 + 27 + 28 + 31 + 34 + 38 = 210$, and $\frac{210}{7} = 30$. Choice A, 26, is the mode (the value that appears two times). Choice B, 28, is the median (the value in the middle). Choice D is the greatest value.
 
 5.
 
@@ -1045,7 +1045,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Dilation by a scale factor of 3 multiplies lengths by 3, so $A'B' = 3 \cdot 21 = 63$.
+Explanation: Dilation by a scale factor of 3 multiplies lengths by 3, so $A'B' = 3 \cdot 21 = 63$. A scale factor greater than 1 makes the triangle larger, so the answer must be more than 21. Choice B divides by 3, and Choice C adds 3.
 
 6.
 
@@ -1055,7 +1055,7 @@ Answer: 28500
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: 3.8 leugas is $3.8 \times 7{,}500 = 28{,}500$ pedes.
+Explanation: 3.8 leugas is $3.8 \times 7{,}500 = 28{,}500$ pedes. A leuga is much longer than a pes, so there are many more pedes. This is why we multiply and do not divide.
 
 7.
 
@@ -1071,7 +1071,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: $x^2 = -64$ has no real solution, since a square cannot be negative.
+Explanation: $x^2 = -64$ has no real solution, since a square cannot be negative. Even $(-8)^2$ is $+64$, not $-64$. There would be two solutions (Choice D) if the right side were $+64$.
 
 8.
 
@@ -1081,7 +1081,7 @@ Answer: 24
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Divide both sides by 2: $x - 6 = 24$.
+Explanation: Divide both sides by 2: $x - 6 = 24$. You do not need to find $x$, because the question asks for the whole expression $x - 6$.
 
 9.
 
@@ -1091,7 +1091,7 @@ Answer: 6
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: From $\frac{j}{k} = 85$, $\frac{48j}{8xk} = \frac{6}{x} \cdot \frac{j}{k} = \frac{6 \cdot 85}{x} = 85$, so $x = 6$.
+Explanation: From $\frac{j}{k} = 85$, $\frac{48j}{8xk} = \frac{6}{x} \cdot \frac{j}{k} = \frac{6 \cdot 85}{x} = 85$, so $x = 6$. We can write $\frac{48j}{8xk}$ as $\frac{48}{8x} \cdot \frac{j}{k}$. The two given fractions are equal, so $\frac{48}{8x}$ must be 1. This means that $8x = 48$.
 
 10.
 
@@ -1105,7 +1105,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Divide both sides by 2: $x - 10 = 90$.
+Explanation: Divide both sides by 2: $x - 10 = 90$. You do not need to find $x$, because the question asks for the whole expression $x - 10$. Choice A, 180, is the value of $2(x - 10)$.
 
 11.
 
@@ -1119,7 +1119,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Since $2 - 5x = 42$, $\frac{1}{6}(2 - 5x) = \frac{42}{6} = 7$.
+Explanation: Since $2 - 5x = 42$, $\frac{1}{6}(2 - 5x) = \frac{42}{6} = 7$. You do not need to find $x$, because the question uses the same expression, $2 - 5x$. Choice D multiplies 42 by 6 but should divide.
 
 12.
 
@@ -1150,7 +1150,7 @@ Answer: 9.6
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: The slope is $a = \frac{0 - (-9)}{-31 - (-61)} = \frac{9}{30} = 0.3$, and $b = 0 - 0.3(-31) = 9.3$, so $a + b = 0.3 + 9.3 = 9.6$.
+Explanation: The slope is $a = \frac{0 - (-9)}{-31 - (-61)} = \frac{9}{30} = 0.3$, and $b = 0 - 0.3(-31) = 9.3$, so $a + b = 0.3 + 9.3 = 9.6$. A quick way: $a + b$ is the value of $r(1)$. From $x = -1$ to $x = 1$, the function goes up by $2(0.3) = 0.6$, so $r(1) = 9 + 0.6 = 9.6$.
 
 14.
 
@@ -1171,7 +1171,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: The gamers were selected at random from three countries, not at random from all gamers, so the results cannot be generalized to all gamers.
+Explanation: The gamers were selected at random from three countries, not at random from all gamers, so the results cannot be generalized to all gamers. To use a result for a whole group, we must choose people at random from *that* group. Here gamers from other countries could not be selected. Choice A is wrong because the text does not say that 4 weeks is too short. Choice B does not matter, and Choice C is wrong because 127 people is a large enough group.
 
 15.
 
@@ -1185,7 +1185,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Grouping gives $x^3 + 7x^2 + 2x + 14 = x^2(x + 7) + 2(x + 7) = (x + 7)(x^2 + 2)$.
+Explanation: Grouping gives $x^3 + 7x^2 + 2x + 14 = x^2(x + 7) + 2(x + 7) = (x + 7)(x^2 + 2)$. Check with the constant term: all four choices give 14 at the end, so look at the $x^2$ term. Choice D gives $7x^2$, but Choice A gives $1x^2$, Choice B gives $2x^2$, and Choice C gives $14x^2$.
 
 16.
 
@@ -1195,7 +1195,7 @@ Answer: 3
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: $\frac{\pi}{12}$ radians is $\frac{180}{12} = 15$ degrees, so $5n = 15$ and $n = 3$.
+Explanation: $\frac{\pi}{12}$ radians is $\frac{180}{12} = 15$ degrees, so $5n = 15$ and $n = 3$. Remember that $\pi$ radians is $180^\circ$. Be careful: 15 is the number of degrees, but the question asks for $n$.
 
 17.
 
@@ -1205,7 +1205,7 @@ Answer: 8
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The slope of line $q$ is $-\frac{1}{8}$, so a perpendicular line has slope 8.
+Explanation: The slope of line $q$ is $-\frac{1}{8}$, so a perpendicular line has slope 8. “Perpendicular” lines have slopes that are negative reciprocals: turn the fraction upside down and change the sign. So $-\frac{1}{8}$ becomes $+8$.
 
 18.
 
@@ -1215,7 +1215,7 @@ Answer: $h(t) = -16t^2 + 96t + 72$
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: The vertex form is $h(t) = a(t - 3)^2 + 216$ with $h(0) = 72$, so $9a + 216 = 72$ and $a = -16$; thus $h(t) = -16(t - 3)^2 + 216 = -16t^2 + 96t + 72$.
+Explanation: The vertex form is $h(t) = a(t - 3)^2 + 216$ with $h(0) = 72$, so $9a + 216 = 72$ and $a = -16$; thus $h(t) = -16(t - 3)^2 + 216 = -16t^2 + 96t + 72$. In the vertex form, 3 is the time of the highest point and 216 is the greatest height. The height at the start, 72, helps us find $a$. Check: $h(3) = -144 + 288 + 72 = 216$.
 
 19.
 
@@ -1225,7 +1225,7 @@ Answer: 37
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Since $\frac{\sin X}{\cos Y} = 1$ and $Y = 53^\circ$, $\sin X = \cos 53^\circ = \sin 37^\circ$; with $X$ acute, $X = 37$.
+Explanation: Since $\frac{\sin X}{\cos Y} = 1$ and $Y = 53^\circ$, $\sin X = \cos 53^\circ = \sin 37^\circ$; with $X$ acute, $X = 37$. If the sine of one acute angle is equal to the cosine of another, the two angles add up to $90^\circ$. So $X = 90 - 53 = 37$.
 
 20.
 
@@ -1235,7 +1235,7 @@ Answer: 27
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: $|18 - 2x| = 54$ gives $18 - 2x = 54$ or $18 - 2x = -54$, so $x = -18$ or $x = 36$; then $9 - x = 27$ or $9 - x = -27$.
+Explanation: $|18 - 2x| = 54$ gives $18 - 2x = 54$ or $18 - 2x = -54$, so $x = -18$ or $x = 36$; then $9 - x = 27$ or $9 - x = -27$. A quicker way: $18 - 2x$ is two times $9 - x$. So $9 - x$ is $\frac{54}{2} = 27$ or $\frac{-54}{2} = -27$. Both answers are possible.
 
 21.
 
@@ -1245,7 +1245,7 @@ Answer: $f(x) = -5x + 51$
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: The slope is $\frac{1 - 26}{10 - 5} = -5$, so $f(x) = -5x + b$ with $26 = -25 + b$, giving $b = 51$; thus $f(x) = -5x + 51$.
+Explanation: The slope is $\frac{1 - 26}{10 - 5} = -5$, so $f(x) = -5x + b$ with $26 = -25 + b$, giving $b = 51$; thus $f(x) = -5x + 51$. Check both points: $-5(5) + 51 = 26$ and $-5(10) + 51 = 1$.
 
 22.
 
@@ -1259,7 +1259,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice D simplifies to $14x + 70 = 14x + 28$, i.e. $70 = 28$, which is false, so it has no solution.
+Explanation: Choice D simplifies to $14x + 70 = 14x + 28$, i.e. $70 = 28$, which is false, so it has no solution. An equation has no solution when the $x$ terms are the same but the constants are different. In Choice A, both sides are the same, so there are infinitely many solutions. Choices B and C have different $x$ terms, so each has exactly one solution.
 
 ## Math Module 2 | 35
 
@@ -1271,7 +1271,7 @@ Answer: 32
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: $5\%$ of 640 is $0.05 \times 640 = 32$.
+Explanation: $5\%$ of 640 is $0.05 \times 640 = 32$. Another way: $10\%$ of 640 is 64, and $5\%$ is half of this, 32.
 
 2.
 
@@ -1307,7 +1307,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Medium
-Explanation: $f(-6) = -14(2)^{-1} = -7$, $f(0) = -14$, $f(6) = -28$, and $f(12) = -56$.
+Explanation: $f(-6) = -14(2)^{-1} = -7$, $f(0) = -14$, $f(6) = -28$, and $f(12) = -56$. Any positive number to the power 0 is 1, so $f(0) = -14$, and Choice A is wrong. All the values are negative because of the $-14$, so Choice C is wrong. Choice D goes in the wrong direction: when $x$ goes up by 6, the value must be multiplied by 2, not divided by 2.
 
 3.
 
@@ -1323,7 +1323,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Subtracting the equations gives $-12y = -6$, so $y = \frac{1}{2}$, and $7x = -11 + 8 = -3$, so $x = -\frac{3}{7}$. Then $-14x + 20y = 6 + 10 = 16$.
+Explanation: Subtracting the equations gives $-12y = -6$, so $y = \frac{1}{2}$, and $7x = -11 + 8 = -3$, so $x = -\frac{3}{7}$. Then $-14x + 20y = 6 + 10 = 16$. A quicker way: multiply the first equation by $-1$ to get $-7x + 16y = 11$. Do the same with the second one to get $-7x + 4y = 5$. Then add them: $-14x + 20y = 16$.
 
 4.
 
@@ -1341,7 +1341,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: $x$ and $y$ are supplementary, so $x + y = 180$ and $y = 180 - x$. Since $x > 120$, $y < 60$.
+Explanation: $x$ and $y$ are supplementary, so $x + y = 180$ and $y = 180 - x$. Since $x > 120$, $y < 60$. When $x$ gets larger, $y$ gets smaller, because their sum is always 180. This is why the direction of the sign changes. Choices C and D are wrong because the sum is exactly 180.
 
 5.
 
@@ -1355,7 +1355,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Grouping gives $x^3 + 8x^2 + 9x + 72 = x^2(x + 8) + 9(x + 8) = (x + 8)(x^2 + 9)$.
+Explanation: Grouping gives $x^3 + 8x^2 + 9x + 72 = x^2(x + 8) + 9(x + 8) = (x + 8)(x^2 + 9)$. Check with the $x^2$ term, which must be $8x^2$. Choice A gives $9x^2$, Choice C gives $1x^2$, and Choice D gives $72x^2$.
 
 6.
 
@@ -1371,7 +1371,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: The data rise from about $(1, 3)$ to $(10, 25)$, a slope near $2.5$ with a small positive intercept, matching $y = 0.2 + 2.53x$.
+Explanation: The data rise from about $(1, 3)$ to $(10, 25)$, a slope near $2.5$ with a small positive intercept, matching $y = 0.2 + 2.53x$. The number in front of $x$ is the slope. Choice B has a negative slope, but the points go up. Choices C and D switch the slope and the $y$-intercept, so their lines are almost flat.
 
 7.
 
@@ -1395,7 +1395,7 @@ Answer: -6
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: $|x + 3| = 5$, so $x + 3 = 5$ or $x + 3 = -5$, giving $x = 2$ or $x = -8$; their sum is $-6$.
+Explanation: $|x + 3| = 5$, so $x + 3 = 5$ or $x + 3 = -5$, giving $x = 2$ or $x = -8$; their sum is $-6$. First add 9 and then divide by 6 to get the absolute value alone. A shortcut: the two solutions are the same distance from $-3$, so their sum is $2(-3) = -6$.
 
 9.
 
@@ -1405,7 +1405,7 @@ Answer: 49
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Medium
-Explanation: Circle $F$ has radius $\sqrt{16} = 4$, so circle $G$ has radius $4 + 3 = 7$ and $p = 7^2 = 49$.
+Explanation: Circle $F$ has radius $\sqrt{16} = 4$, so circle $G$ has radius $4 + 3 = 7$ and $p = 7^2 = 49$. Be careful: 16 is the radius squared, so do not add 3 to 16. Find the radius first, then add 3, and then square.
 
 10.
 
@@ -1421,7 +1421,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: For $(-5, 6)$: $6 \geq -5 + 8 = 3$ and $6 \leq 15 - 8 = 7$, so both inequalities hold.
+Explanation: For $(-5, 6)$: $6 \geq -5 + 8 = 3$ and $6 \leq 15 - 8 = 7$, so both inequalities hold. A solution must work in *both* inequalities. Choices A and C fail the second one, because $-3(-3) - 8 = 1$, and 6 and 2 are both greater than 1. Choice B fails the first one, because $2 \geq 3$ is false.
 
 11.
 
@@ -1437,7 +1437,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: $x$ and $y$ are supplementary, so $x + y = 180$ and $y = 180 - x$. Since $x > 170$, $y < 10$.
+Explanation: $x$ and $y$ are supplementary, so $x + y = 180$ and $y = 180 - x$. Since $x > 170$, $y < 10$. When $x$ gets larger, $y$ gets smaller, because their sum is always 180. This is why the direction of the sign changes. Choices C and D are wrong because the sum is exactly 180.
 
 12.
 
@@ -1447,7 +1447,7 @@ Answer: 284
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Medium
-Explanation: The increase is $3.84t - t = 2.84t$, which is $284\%$ of $t$.
+Explanation: The increase is $3.84t - t = 2.84t$, which is $284\%$ of $t$. Be careful: the new amount is $384\%$ of the old one, but the *increase* is only $384\% - 100\% = 284\%$.
 
 13.
 
@@ -1467,7 +1467,7 @@ Answer: $C(x) = 17nx + 17n$
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: For $x$ days the cost is $\$34n + \$17n(x - 1) = 17nx + 17n$ dollars, so $C(x) = 17nx + 17n$.
+Explanation: For $x$ days the cost is $\$34n + \$17n(x - 1) = 17nx + 17n$ dollars, so $C(x) = 17nx + 17n$. The first day is already paid with $34n$, so only $x - 1$ days cost $17n$. Check with $x = 1$: $17n + 17n = 34n$.
 
 15.
 
@@ -1483,7 +1483,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponential Functions
 Difficulty: Easy
-Explanation: The $y$-intercept is the value when $x = 0$, i.e. when the tablet was purchased, which is \$225.
+Explanation: The $y$-intercept is the value when $x = 0$, i.e. when the tablet was purchased, which is \$225. Choice B is about the point where $x = 24$, but the $y$-intercept is where $x = 0$. Choices C and D describe how the value goes down, but that is about the slope, not the $y$-intercept.
 
 16.
 
@@ -1493,7 +1493,7 @@ Answer: 10
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Let $u = x^n$. Then $x^{2n} = u^2 = 7u + 30$, so $u^2 - 7u - 30 = 0$, giving $u = 10$ or $u = -3$. Since $x > 0$, $u = x^n > 0$, so $x^n = 10$.
+Explanation: Let $u = x^n$. Then $x^{2n} = u^2 = 7u + 30$, so $u^2 - 7u - 30 = 0$, giving $u = 10$ or $u = -3$. Since $x > 0$, $u = x^n > 0$, so $x^n = 10$. To remove the root, raise both sides to the power $2n$. Then notice that $x^{2n}$ is $(x^n)^2$, so this is a quadratic equation in $x^n$.
 
 17.
 
@@ -1509,7 +1509,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: At $x = -5$, $y^2 = 64 - 25 = 39$, and $y < 0$ gives $y = -\sqrt{39}$. Then $-\sqrt{39} = -5m + \frac{b}{2}$, so $b = 10m - 2\sqrt{39}$.
+Explanation: At $x = -5$, $y^2 = 64 - 25 = 39$, and $y < 0$ gives $y = -\sqrt{39}$. Then $-\sqrt{39} = -5m + \frac{b}{2}$, so $b = 10m - 2\sqrt{39}$. Be careful with the last step: add $5m$ to both sides to get $\frac{b}{2} = 5m - \sqrt{39}$, and then multiply *both* terms by 2. Choice C divides by 2 but should multiply. Choice B has the wrong signs.
 
 18.
 
@@ -1543,7 +1543,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Circles
 Difficulty: Hard
-Explanation: At $x = -7$, $y^2 = 64 - 49 = 15$, and $y < 0$ gives $y = -\sqrt{15}$. Then $-\sqrt{15} = -7m + \frac{b}{3}$, so $b = 21m - 3\sqrt{15}$.
+Explanation: At $x = -7$, $y^2 = 64 - 49 = 15$, and $y < 0$ gives $y = -\sqrt{15}$. Then $-\sqrt{15} = -7m + \frac{b}{3}$, so $b = 21m - 3\sqrt{15}$. Be careful with the last step: add $7m$ to both sides to get $\frac{b}{3} = 7m - \sqrt{15}$, and then multiply *both* terms by 3. Choice B divides by 3 but should multiply. Choice C has the wrong signs.
 
 20.
 
@@ -1555,7 +1555,7 @@ Answer: No
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: The three $x$-intercepts are $-68$, $-r$, and $-s$, but nothing in the given information compares $r$ and $s$, so the answer is No.
+Explanation: The three $x$-intercepts are $-68$, $-r$, and $-s$, but nothing in the given information compares $r$ and $s$, so the answer is No. For example, $r = 1$ and $s = 2$ is possible, but $r = 2$ and $s = 1$ is possible too. Both give the same graph, so we cannot know which one is greater.
 
 21.
 
@@ -1565,7 +1565,7 @@ Answer: 11
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Let $u = x^n$. Then $u^2 = 8u + 33$, so $u^2 - 8u - 33 = 0$, giving $u = 11$ or $u = -3$. Since $x > 0$, $u = x^n > 0$, so $x^n = 11$.
+Explanation: Let $u = x^n$. Then $u^2 = 8u + 33$, so $u^2 - 8u - 33 = 0$, giving $u = 11$ or $u = -3$. Since $x > 0$, $u = x^n > 0$, so $x^n = 11$. To remove the root, raise both sides to the power $2n$. Then notice that $x^{2n}$ is $(x^n)^2$, so this is a quadratic equation in $x^n$.
 
 22.
 

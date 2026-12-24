@@ -1196,11 +1196,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Choice C is correct. Put $x = 5$ in the equation:
-
-$y = 70 + 5 = 75$
-
-Choice D multiplies the two numbers. Choice A subtracts them.
+Explanation: Choice C is correct. Put $5$ in place of $x$: $y = 70 + 5 = 75$. Choice A has the wrong operation and the wrong sign: $5 - 70 = -65$. Choice D multiplies 70 by 5, but the equation adds them. Choice B, $10$, does not use the 70 at all.
 
 10.
 

@@ -1004,7 +1004,7 @@ Answer: 110
 Domain: Problem-Solving and Data Analysis
 Skill: Percent/Ratio & Proportion
 Difficulty: Easy
-Explanation: The correct answer is $110$. $55\%$ is $0.55$ as a decimal. Multiply: $0.55(200) = 110$. So $110$ attempts were successful.
+Explanation: The correct answer is $110$. $55\%$ is $0.55$ as a decimal. Multiply: $0.55(200) = 110$. So $110$ attempts were successful. The answer makes sense: $55\%$ is a little more than half, and half of 200 is 100.
 
 2.
 
@@ -1250,7 +1250,7 @@ Answer: -1
 Domain: Advanced Math
 Skill: Functions & Function Notation
 Difficulty: Easy
-Explanation: The correct answer is $-1$. Replace $x$ with $-4$: $|-4 - 8| - |6 - (-4)| + a = |-12| - |10| + a = 12 - 10 + a = 2 + a$. This equals $1$, so $a = -1$.
+Explanation: The correct answer is $-1$. Replace $x$ with $-4$: $|-4 - 8| - |6 - (-4)| + a = |-12| - |10| + a = 12 - 10 + a = 2 + a$. This equals $1$, so $a = -1$. Find the value inside each absolute value first. An absolute value is never negative, so $|-12| = 12$. Then subtract and solve for $a$.
 
 18.
 

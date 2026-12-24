@@ -1461,7 +1461,7 @@ Skill: Quadratics
 Difficulty: Easy
 Explanation: The correct answer is $-3$. Divide both sides by $27$: $x^{2} = 9$.
 
-So $x = 3$ or $x = -3$. The question asks for the negative solution, $-3$.
+So $x = 3$ or $x = -3$. The question asks for the negative solution, $-3$. Check: $(-3)^2 = 9$, because a negative number times a negative number is positive.
 
 4.
 

@@ -1076,7 +1076,7 @@ Skill: Linear Equations
 Difficulty: Easy
 Explanation: The correct answer is $25$. Subtract $13x$ from both sides: $3x = 15$. Divide by $3$: $x = 5$.
 
-The question asks for $5x$, not $x$: $5x = 5 \cdot 5 = 25$.
+The question asks for $5x$, not $x$: $5x = 5 \cdot 5 = 25$. Check: $16(5) = 80$ and $13(5) + 15 = 65 + 15 = 80$.
 
 6.
 
@@ -1463,7 +1463,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: River water contributes $60x$ milliliters and lake water contributes $10(2x)$ milliliters, and the total must be at least 960, so $60x + 10(2x) \ge 960$.
+Explanation: River water contributes $60x$ milliliters and lake water contributes $10(2x)$ milliliters, and the total must be at least 960, so $60x + 10(2x) \ge 960$. “At least” means “equal to or greater than,” so we need $\ge$, and Choices A and C are wrong. Choice B doubles the *river* samples, but there are twice as many *lake* samples.
 
 6.
 

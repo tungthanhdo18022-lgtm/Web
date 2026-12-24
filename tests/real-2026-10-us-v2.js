@@ -1131,7 +1131,7 @@ Skill: Linear Equations
 Difficulty: Easy
 Explanation: The correct answer is $30.5$. Multiply both sides by $8$: $5 - 2x = -56$.
 
-Subtract $5$: $-2x = -61$. Divide by $-2$: $x = 30.5$ (or $\frac{61}{2}$).
+Subtract $5$: $-2x = -61$. Divide by $-2$: $x = 30.5$ (or $\frac{61}{2}$). Check: $5 - 2(30.5) = 5 - 61 = -56$, and $\frac{1}{8}(-56) = -7$.
 
 9.
 
@@ -1157,7 +1157,7 @@ Answer: 0.75
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: The correct answer is 0.75. Solve for $y$: $4y = 3x + 11$, so $y = \frac{3}{4}x + \frac{11}{4}$. Parallel lines have equal slopes: $\frac{3}{4} = 0.75$.
+Explanation: The correct answer is 0.75. Solve for $y$: $4y = 3x + 11$, so $y = \frac{3}{4}x + \frac{11}{4}$. Parallel lines have equal slopes: $\frac{3}{4} = 0.75$. You can also enter the fraction 3/4. The number 11 does not change the slope. It changes only where the line crosses the $y$-axis.
 
 11.
 
@@ -1504,7 +1504,7 @@ Skill: Linear Equations
 Difficulty: Easy
 Explanation: The correct answer is $14.75$. Multiply both sides by $8$: $3 - 4x = -56$.
 
-Subtract $3$: $-4x = -59$. Divide by $-4$: $x = 14.75$ (or $\frac{59}{4}$).
+Subtract $3$: $-4x = -59$. Divide by $-4$: $x = 14.75$ (or $\frac{59}{4}$). Check: $3 - 4(14.75) = 3 - 59 = -56$, and $\frac{1}{8}(-56) = -7$.
 
 8.
 
