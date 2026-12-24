@@ -23,7 +23,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The surprise is that something seemingly local and small (black hole activity) affects things far away (star formation across the galaxy). An eruption on one continent changing rainfall on another has the same far-reaching link.
+
+B and C are local effects. D is an expected economic link, not a surprising distant one.
 
 2.
 
@@ -38,7 +40,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The east and west haven't been explored because of the terrain. Once people can explore them, the cactus may be found there, so the claim is premature.
+
+A and B are unsupported claims. D contradicts the text: the cactus was observed in central Arizona.
 
 3.
 
@@ -53,7 +57,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Catherine feels disappointed, crowded, and bored, with no one to talk to. She isn't enjoying the ball.
+
+B, C, and D aren't supported.
 
 4.
 
@@ -68,7 +74,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the issue is years in a field rather than age, people who start a field later should stay creative past forty. B shows exactly that.
+
+A, C, and D don't separate years in the field from age.
 
 5.
 
@@ -83,7 +91,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Exploding satellites would create many small particles, and their combined reflections would block observations even more.
+
+A, B, and C don't show the proposal backfiring.
 
 6.
 
@@ -98,7 +108,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If S. simulans lets dangerous bacteria take hold, the cure is worse than the mild disease.
+
+B, C, and D don't explain why S. simulans wouldn't be used.
 
 7.
 
@@ -113,7 +125,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The rat study requires aflatoxin exposure plus casein. Islanders eat peanuts that carry aflatoxin mold, so they had both.
+
+B, C, and D don't link the islanders to aflatoxin.
 
 8.
 
@@ -128,7 +142,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Bacteria from different planets would differ a lot, yet Earth bacteria don't differ that much. So if any came from Mars, they all could have.
+
+A is a fragment. B reverses the direction. C isn't supported.
 
 9.
 
@@ -143,7 +159,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If gulls scare off crows, the more dangerous predators, sparrows near gulls lose fewer eggs overall.
+
+B, C, and D don't explain the lower losses.
 
 10.
 
@@ -158,7 +176,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the analogy, candy \"dulls one's taste for better fare.\" So Jones's books dull a child's appetite for better, more challenging literature.
+
+A takes the analogy literally. B and D aren't in the analogy.
 
 11.
 
@@ -173,7 +193,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The climate produced wood with special acoustic properties, so the wood likely contributes to the violins' quality.
+
+A, B, and C go beyond the evidence.
 
 12.
 
@@ -188,7 +210,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The theory rests on a single lower jawbone. If higher primates can't be identified from a jawbone alone, the claim is premature.
+
+A and D are irrelevant. B supports the claim.
 
 13.
 
@@ -203,7 +227,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Associative strategies cause exhaustion lasting more than a day. Runners should avoid them the day before a race.
+
+B, C, and D don't follow.
 
 14.
 
@@ -218,7 +244,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Pressure is known for any depth. If the boundary's depth is known, its pressure and therefore iron's melting temperature there can be found.
+
+B, C, and D don't complete the chain.
 
 15.
 
@@ -233,7 +261,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If cart users buy more on average, existing customers would spend more too, which raises profits beyond covering the cart costs.
+
+A, B, and C don't explain the extra profit.
 
 16.
 
@@ -248,7 +278,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Checkups catch complications early, and the treatment for them is hospitalization. So more checkups mean more hospital stays.
+
+B would reduce hospitalization. C and D don't explain the increase.
 
 17.
 
@@ -263,7 +295,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Leptin is a protein. Digestion breaks proteins down before they reach the blood, so taking it by mouth wouldn't work.
+
+B, C, and D don't explain why a supplement fails.
 
 18.
 
@@ -278,7 +312,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Harder-to-break glass could block rescuers who need to break a window, so safety doesn't fully support the rule.
+
+A, B, and C are irrelevant to safety.
 
 19.
 
@@ -293,7 +329,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Intuitive judgment draws on past experience to make good decisions despite gaps in information.
+
+A and B don't explain how. C says good information is required, which goes against the claim.
 
 20.
 
@@ -308,7 +346,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If low oxygen suppresses appetite, the men ate less even with free access to food, which explains the weight loss.
+
+B and D are about exercise, which was banned. C offers another cause.
 
 21.
 
@@ -323,7 +363,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If the media stopped reporting the demonstrations, many people don't know they continue. Lower attendance then doesn't mean less support.
+
+A, B, and D don't explain the drop.
 
 22.
 
@@ -338,7 +380,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Malory's work mentions the Round Table but History and earlier works don't. So Malory likely got it from a source unknown to Geoffrey.
+
+A, C, and D aren't supported.
 
 23.
 
@@ -353,7 +397,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Most studies, including ones outside North America, found the correlation. So the two levels typically rise and fall together.
+
+B and D aren't supported. C contradicts the evidence.
 
 24.
 
@@ -368,7 +414,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Walrus nursing lasts 4 to 50 days. Sea lion nursing lasts 4 months to 3 years. So walruses' nursing periods are shorter.
+
+B and D contradict the fasting strategy. C isn't stated.
 
 25.
 
@@ -383,7 +431,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because the microbe community didn't change, the faster cycling couldn't be explained by different microbes. That rules out an alternative explanation.
+
+A: the cycling data showed the speedup. B and D aren't supported.
 
 26.
 
@@ -398,7 +448,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says hDNA allows comparing historical sequences with modern ones, a unique advantage.
+
+A, B, and C aren't supported.
 
 27.
 
@@ -413,7 +465,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis says inking evolved in place of costly speed. But inking squid also have speed, so the hypothesis may not explain having both.
+
+A just restates the finding. C misstates the findings. D is speculative.
 
 28.
 
@@ -428,7 +482,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The birds spread more seeds of non-native species. So it isn't surprising that non-native species spread faster than endangered natives.
+
+A, B, and C aren't supported.
 
 29.
 
@@ -443,7 +499,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both computers had 16 MB RAM, but only the CRAY-1 was a supercomputer. So not every 16 MB computer was one.
+
+A contradicts the text. B overgeneralizes. C isn't supported.
 
 30.
 
@@ -458,7 +516,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Inferences
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Experts expected more investment, but firms saw little change. The evidence may contradict the widely held belief.
+
+A assumes later benefits. B is the opposite. C has no data.
 
 31.
 
