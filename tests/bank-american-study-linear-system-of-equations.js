@@ -35,7 +35,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. With x = 2, the first equation gives 2(2 + y) = 14, so y = 5. Then 2 − 5b = −13, so b = 3.
 
 
 2.
@@ -58,7 +58,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Let f be the flute players, so there are 2f guitar players. f + 2f = 18 gives f = 6, so there are 12 guitar players.
 
 
 3.
@@ -77,7 +77,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. x = 3: 3 = (y + 1)/3 gives y = 8, and 3z = 27 gives z = 9. c = 3 + 8 + 9 = 20.
 
 
 4.
@@ -104,7 +104,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. y = 8x + 1 and y = 8x + 13 have the same slope and different y-intercepts, so the lines are parallel and never meet.
 
 
 5.
@@ -129,7 +129,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Same slope (−1/5) and different y-intercepts (7 and −3): parallel lines, so zero solutions.
 
 
 6.
@@ -152,7 +152,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute y = −x² − 4x: 3x + 4(−x² − 4x) = 20, so 4x² + 13x + 20 = 0. The discriminant 169 − 320 is negative, so there are no real solutions.
 
 
 7.
@@ -177,7 +177,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Add the equations: y = 8. Then 4x + 16 = 12, so x = −1.
 
 
 8.
@@ -202,7 +202,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute s = 4t: −4t − t = 25, so t = −5 and s = −20.
 
 
 9.
@@ -219,7 +219,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -6. From x = 12 − 3y: 2(12 − 3y) + 4y = 6, so −2y = −18 and y = 9. Then x = −15, and x + y = −6.
 
 
 10.
@@ -246,7 +246,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Money: 3 dollars per brownie and 5 dollars per cupcake total 536 dollars, so 3b + 5c = 536. Count: b + c = 140.
 
 
 11.
@@ -264,7 +264,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. Let u = t − 5 and v = s − 3: u + 2v = 8 and 2u − 3v = −19. Substitute u = 8 − 2v: 16 − 7v = −19, so v = 5 and s = 8.
 
 
 12.
@@ -282,7 +282,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 22. 5(3x + 2) = 13x − 14, so 2x = −24 and x = −12. y = −34, so x − y = −12 + 34 = 22.
 
 
 13.
@@ -308,7 +308,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Write the second as px + 8y = −6. No solution needs proportional x- and y-coefficients: p/3 = 8/(−4), so p = −6. The constants are not in that ratio (−6/8 ≠ −2), so the lines are parallel and distinct.
 
 
 14.
@@ -326,7 +326,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/2. Double the second equation: 10x + 4y = 16. Add it to the first: 17x = 17, so x = 1. Then 5 + 2y = 8 and y = 3/2.
 
 
 15.
@@ -352,7 +352,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Check (19, 7): 19 − 7 = 12 ✓ and 38 − 35 = 3 ✓.
 
 
 16.
@@ -378,7 +378,7 @@ Skill: Linear System of Equations
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 3.85 + 0.45m = 7.65 + 0.25m, so 0.20m = 3.80 and m = 19.
 
 
 17.
@@ -393,7 +393,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 140. Football = h + 40. 2h + 4(h + 40) = 1,000, so 6h = 840 and h = 140.
 
 
 18.
@@ -418,7 +418,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The solution is where the two lines cross. From the graph, they meet at (2, 0).
 
 
 19.
@@ -436,7 +436,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 220. Let u = x + 3 and v = y − 2: u + v = 43 and u − v = 67. Adding gives 2u = 110, so u = 55 and 4u = 220.
 
 
 20.
@@ -454,7 +454,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. Subtract the first equation from the second: 3x = 12, so x = 4 and y = 2. x + y = 6.
 
 
 21.
@@ -481,7 +481,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The solutions of a system are the intersection points of the graphs. The graph shows the two curves crossing at (−1, −5) and (1, 5).
 
 
 22.
@@ -499,7 +499,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. x − 3 = −2x + 9, so 3x = 12 and x = 4.
 
 
 23.
@@ -514,7 +514,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. 2 more people add 10 dollars, so each person costs 5 dollars and the van fee is 22 − 15 = 7 dollars. 47 − 7 = 40, so 40 ÷ 5 = 8 people.
 
 
 24.
@@ -540,7 +540,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Substitute y: 6x + 5x + 1 = 3, so 11x = 2 and x = 2/11.
 
 
 25.
@@ -564,7 +564,7 @@ Skill: Linear System of Equations
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute y: x = 2(−2x + 5) − 5 = −4x + 5, so x = 1 and y = 3. x + y = 4.
 
 
 26.
@@ -589,7 +589,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The solution is where the two lines cross. From the graph, that point is (1, 1).
 
 
 27.
@@ -605,7 +605,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. Subtract the first equation from the second: x = 5.
 
 
 28.
@@ -630,7 +630,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The solution is where the two lines cross. From the graph, they meet at (−1, 2).
 
 
 29.
@@ -648,7 +648,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5/3. From 5y = 3x, b = 3a/5, so a/b = 5/3.
 
 
 30.
@@ -673,7 +673,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Subtract the first equation from the second: x = 2 − 7 = −5.
 
 
 31.
@@ -699,7 +699,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. No solution needs equal slopes, so a = 1. Then the lines are y = x + 3 and y = x − 3, which are parallel and distinct.
 
 
 32.
@@ -717,7 +717,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36. Add the two equations: 15x + 12y = 36.
 
 
 33.
@@ -734,7 +734,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1220. From the second, y = 3x − 30. 2x + 3(3x − 30) = 31, so 11x = 121 and x = 11, y = 3. 100(11) + 40(3) = 1,220.
 
 
 34.
@@ -759,7 +759,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lines l and k have different slopes, so they cross exactly once.
 
 
 35.
@@ -785,7 +785,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Substitute y = 3: 3x − 6 = 8, so x = 14/3.
 
 
 36.
@@ -814,7 +814,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Row totals: 2x + y = 500 and x + 3y = 500. Then x = 200 and y = 100. 5 × 7 prints: x + y = 300.
 
 
 37.
@@ -832,7 +832,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 44. Plug in (−1, −4): −a − 12 = 10 gives a = −22, and 2 − 4b = 10 gives b = −2. ab = 44.
 
 
 38.
@@ -847,7 +847,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0. A + S = 136 and S = 4A − 204. Then 5A = 340, so A = 68 and S = 68. The difference is 0.
 
 
 39.
@@ -873,7 +873,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Add the equations: 2x = 14, so x = 7.
 
 
 40.
@@ -899,7 +899,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute y = x/2: 10 − x = 4x, so x = 2.
 
 
 41.
@@ -916,7 +916,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. Add the equations: 4x = 40, so x = 10 and y = 20.
 
 
 42.
@@ -941,7 +941,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The solution is where the two lines cross. From the graph, they meet at (−3, 1).
 
 
 43.
@@ -965,7 +965,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 50 − 0.05d = 108 − 0.78d, so 0.73d = 58 and d ≈ 79.
 
 
 44.
@@ -989,7 +989,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. With s = −1, the second equation gives 7 − 5t = 4, so t = 0.6. Then c = 3(−1) + 2(0.6) − 3 = −4.8.
 
 
 45.
@@ -1006,7 +1006,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1. With x = 1, the second equation gives 8 − y = 2 − 2y + 3, so y = −3. The first: w − 6 = 3(−2) + 1 = −5, so w = 1.
 
 
 46.
@@ -1023,7 +1023,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. Subtract: 2y = 6, so y = 3.
 
 
 47.
@@ -1048,7 +1048,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Divide the second by 3: y = −x + 4. The first is y = ax + 4. For the same line, a = −1.
 
 
 48.
@@ -1065,7 +1065,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 90. Subtract: y = 7, so 2x = 12 and x = 6. 8(6) + 6(7) = 90.
 
 
 49.
@@ -1082,7 +1082,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. The lines are y = Ax − 3 and y = (1/2)x − 2. No solution means equal slopes with different intercepts: A = 1/2.
 
 
 50.
@@ -1107,7 +1107,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the second, y = x − 3. 2x − 3(x − 3) = 7, so −x + 9 = 7 and x = 2.
 
 
 51.
@@ -1124,7 +1124,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. Triple the first: 6x + 12y = 30. Subtract it from the second: 2x = 6, so x = 3.
 
 
 52.
@@ -1151,7 +1151,9 @@ Skill: Linear System of Equations
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The total is p + c = 3,131. Passengers are 1.67 times the crew: p = 1.67c.
+
+Choice B reverses the ratio.
 
 
 53.
@@ -1176,7 +1178,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Subtract the first from the second: 2y = 60, so y = 30.
 
 
 54.
@@ -1201,7 +1203,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the first, x = 2.5y. 5y + 10y = 9, so y = 0.6 and x = 1.5.
 
 
 55.
@@ -1226,7 +1228,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Add the equations: x = 3.
 
 
 56.
@@ -1251,7 +1253,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Multiply the second by 2/3: 2x + 4y = 8. Add it to the first: 10x = 15, so x = 1.5.
 
 
 57.
@@ -1279,7 +1281,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Exactly one solution needs different slopes, so k ≠ 2. k = 5 works; k = 2 gives parallel lines.
 
 
 58.
@@ -1304,7 +1306,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 2(y + 6) + 3y = 12, so 5y = 0, y = 0, and x = 6.
 
 
 59.
@@ -1321,7 +1323,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. Multiply the first by 3 and the second by 2: 9x + 6y = 24 and 8x − 6y = 10. Add: 17x = 34, so x = 2.
 
 
 60.
@@ -1338,7 +1340,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. Subtract the second equation from the first: x + 2y = 35 − 15 = 20.
 
 
 61.
@@ -1371,7 +1373,7 @@ Skill: Linear System of Equations
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Line 1 has y-intercept −3 and a gentle negative slope (−1/2). Line 2 has y-intercept −7 and a steep negative slope (−5). They cross at (−8/9, −25/9). Graph D shows these two lines.
 
 
 62.
@@ -1396,7 +1398,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Check (1, 1/2): 9 − 1 = 8 ✓ and 2 − 9/2 = −5/2 ✓.
 
 
 63.
@@ -1423,7 +1425,9 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x + 2y = 3 and 2x + 3y = 3 have different slopes (−1/2 and −2/3), so they meet once.
+
+A and C are parallel (no solution). D is the same line twice (infinitely many solutions).
 
 
 64.
@@ -1448,7 +1452,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The dolphins are the same distance where the two lines cross. From the graph, that happens at 8 seconds.
 
 
 65.
@@ -1465,7 +1469,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 32. Subtract the second from the first: 8y = 32.
 
 
 66.
@@ -1490,7 +1494,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first equation is −x + y = 4. Add it to x + 5y = 2: 6y = 6, so y = 1 and x = −3. x + y = −2.
 
 
 67.
@@ -1505,7 +1509,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. o + 2o = 15, so o = 5 and there are 10 apples.
 
 
 68.
@@ -1528,7 +1532,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f + e = 14 and 5f + 8e = 94. Substitute e = 14 − f: 5f + 112 − 8f = 94, so f = 6.
 
 
 69.
@@ -1553,7 +1557,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Check (10, 1): 10 = 5 + 5 ✓ and 20 − 1 = 19 ✓.
 
 
 70.
@@ -1568,7 +1572,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13. t + f = 20 and 3t + 5f = 86. 3(20 − f) + 5f = 86, so 2f = 26 and f = 13.
 
 
 71.
@@ -1585,7 +1589,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. m² = x − 5 = 9y², so (m/y)² = 9 and |m/y| = 3.
 
 
 72.
@@ -1610,7 +1614,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x = 3y, so y = 3(3y + 2) = 9y + 6. Then −8y = 6 and y = −3/4.
 
 
 73.
@@ -1625,7 +1629,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. a + c = 12 and 20a + 75c = 735. 20(12 − c) + 75c = 735, so 55c = 495 and c = 9.
 
 
 74.
@@ -1642,7 +1646,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. Divide the second by 17: 2x + y = 3. Infinitely many solutions means the first is the same equation, so m = 2, n = 1, and m + n = 3.
 
 
 75.
@@ -1667,7 +1671,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Double the second: 4c + 6d = 26. Subtract from the first: d = 3. Then 2c + 9 = 13, so c = 2.
 
 
 76.
@@ -1692,7 +1696,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x = 6 and x + y = 4, so y = −2.
 
 
 77.
@@ -1715,7 +1719,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At most 100 entrées: c + f ≤ 100. At most 850 dollars: 7c + 9f ≤ 850.
 
 
 78.
@@ -1730,7 +1734,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. r + n = 25 and 50r + 30n = 1,050. 50(25 − n) + 30n = 1,050, so 20n = 200 and n = 10.
 
 
 79.
@@ -1755,7 +1759,7 @@ Skill: Linear System of Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. From the second, y = −x. 5x + 4x = 36, so x = 4 and y = −4.
 
 
 80.
@@ -1778,7 +1782,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. s + p = 910 and s − p = 240. Add: 2s = 1,150, so s = 575.
 
 
 81.
@@ -1802,7 +1806,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The second is 6x − 8y = −32, or 3x − 4y = −16. The first is 3x − 4y = 16. Same left side, different constants: the lines are parallel and there is no solution.
 
 
 82.
@@ -1825,7 +1829,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The second is x − y = 1. Subtract it from 3x − y = 11: 2x = 10, so x = 5 and y = 4. x + y = 9.
 
 
 83.
@@ -1849,7 +1853,7 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. y = 2 − 2x. 3(2 − 2x) − x = 20, so −7x = 14, x = −2, and y = 6. xy = −12.
 
 
 84.
@@ -1872,6 +1876,6 @@ Skill: Linear System of Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x = −5y/3. 2(−5y/3) + 3y = −1 gives −y/3 = −1, so y = 3 and x = −5.
 
 `});
