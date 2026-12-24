@@ -844,5 +844,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator once thought the man's words were \"idle,\" but \"Now I knew they were true.\" The text moves from disbelief to acceptance of the coming death.
+
+B and C are details. D overstates their conversations.
 `});

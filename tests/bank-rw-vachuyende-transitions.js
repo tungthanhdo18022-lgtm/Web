@@ -23,7 +23,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The plant absorbs the nickel; as a result, nickel levels in the soil fall. \"In turn\" signals this consequence.
+
+B signals contrast. C signals detail. D signals addition.
 
 2.
 
@@ -38,7 +40,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. She wanted to avoid harsh dyes, so she started using natural dyes for that purpose. \"To that end\" links the goal to the action.
+
+A, C, and D don't link a goal to an action.
 
 3.
 
@@ -53,7 +57,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first example is at the University of Texas, and the next is at a different school, Howard. \"Elsewhere\" signals the other location.
+
+A restates. C signals a result. D narrows a point.
 
 4.
 
@@ -68,7 +74,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because of that goal, she began using natural dyes. \"With this in mind\" connects the goal and the action.
+
+A signals contrast. B corrects. C summarizes.
 
 5.
 
@@ -83,7 +91,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. One novel is science fiction; the other is fantasy. \"On the other hand\" signals the contrast.
+
+A signals time. B restates. C gives an example.
 
 6.
 
@@ -98,7 +108,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"In fact\" adds a stronger, specific detail (more than twice the ratio) supporting \"far more aerodynamic.\"
+
+B and C signal contrast. D concludes.
 
 7.
 
@@ -113,7 +125,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. She wanted stations to thrive, so she founded a support network. \"Therefore\" signals the result.
+
+A, B, and D don't show cause and effect.
 
 8.
 
@@ -128,7 +142,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence explains exactly how Latimer improved the bulb. \"Specifically\" signals detail.
+
+A and C signal contrast. B isn't a transition.
 
 9.
 
@@ -143,7 +159,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Beyond surviving, the grass also cleans the soil. \"What's more\" adds a further point.
+
+A signals a result. C and D signal contrast.
 
 10.
 
@@ -158,7 +176,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Not all elements were isolated quickly; in some cases it took years. \"Sometimes\" fits.
+
+A signals a result. B repeats the contrast already made. C adds.
 
 11.
 
@@ -173,7 +193,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There are two ways to choose a name: an original one or a song title. \"Alternatively\" signals the second option.
+
+B, C, and D don't present an alternative.
 
 12.
 
@@ -188,7 +210,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The 13-meter falls are compared with the 226-meter falls. \"By comparison\" fits.
+
+B, C, and D don't compare.
 
 13.
 
@@ -203,7 +227,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ireland and Brazil illustrate how voting ages vary. \"For example\" fits.
+
+A, C, and D don't introduce an example.
 
 14.
 
@@ -218,7 +244,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"In fact\" adds the striking figure (more than 5 tons) to support \"extremely heavy.\"
+
+B, C, and D don't fit.
 
 15.
 
@@ -233,7 +261,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pyramid is described level by level; the fourth and highest comes last. \"Finally\" fits.
+
+A, B, and C don't signal the last step.
 
 16.
 
@@ -248,7 +278,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After saying she worked at JPL, the text says exactly what she did there. \"Specifically\" fits.
+
+A and C signal contrast. B signals the end of a sequence.
 
 17.
 
@@ -263,7 +295,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Dogs inherit traits the same way humans do. \"Similarly\" fits.
+
+B, C, and D don't show similarity.
 
 18.
 
@@ -278,7 +312,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem explores love and identity and also reflects on poetry and art. \"What's more\" adds the point.
+
+A signals contrast. C gives an example. D restates.
 
 19.
 
@@ -293,7 +329,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. News, music, and Lakota programming are examples of the \"several ways\" the station serves the community. \"For instance\" fits.
+
+A, B, and D don't introduce examples.
 
 20.
 
@@ -308,7 +346,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"In fact\" adds the figure (more than 5 tons) to support \"extremely heavy.\"
+
+A, B, and D don't fit.
 
 21.
 
@@ -323,7 +363,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Teens are online much more, yet most think their time online is appropriate. \"Despite this increase\" signals the contrast.
+
+B, C, and D don't show contrast.
 
 22.
 
@@ -338,7 +380,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence states Yang's exact role at JPL. \"Specifically\" fits.
+
+B and C signal contrast. D signals the end.
 
 23.
 
@@ -353,6 +397,8 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Transitions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Most light from distant galaxies is infrared, and the JWST is an infrared telescope. So it gives more information. \"Hence\" signals the result.
+
+A, B, and D don't show cause and effect.
 
 `});

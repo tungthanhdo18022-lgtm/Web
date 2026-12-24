@@ -19,11 +19,13 @@ A. brilliance.
 B. dexterity.
 C. inventiveness.
 D. intellect.
-Answer: B
+Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Strength and ingenuity\" pairs physical effort with cleverness. Ingenuity here means inventiveness: finding clever ways through the crowd.
+
+A and D mean general intelligence. B means physical skill with the hands, which doesn't match ingenuity's meaning of cleverness.
 
 2.
 
@@ -38,7 +40,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text contrasts this claim with reporters striving for impartiality, so legislators say reporters are biased, or partial.
+
+A, C, and D don't contrast with impartiality.
 
 3.
 
@@ -53,7 +57,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The shoreline affects sediment, which changes the coast. The factors are linked, or interconnected.
+
+B, C, and D don't show the linked factors.
 
 4.
 
@@ -68,7 +74,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The example tests how common \"receive\" is. Ubiquity means being widespread.
+
+A, C, and D don't mean frequency.
 
 5.
 
@@ -83,7 +91,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Clouds cause unpredictable changes in solar collection. Vicissitudes are fluctuations.
+
+A, B, and C don't fit.
 
 6.
 
@@ -98,7 +108,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Deep respect for the leaders hurt their objectivity, so they approached the topic with veneration.
+
+B, C, and D don't mean reverence.
 
 7.
 
@@ -113,7 +125,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Experts often dispute each other's classifications, so there is little agreement, or concordance.
+
+B, C, and D don't mean agreement.
 
 8.
 
@@ -128,7 +142,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. She considers Neill's work the best of the genre, so no one has eclipsed (surpassed) it.
+
+A, B, and D don't mean surpass.
 
 9.
 
@@ -143,7 +159,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Advocacy does have an effect (on which policies are proposed), so it isn't as ineffective, or inefficacious, as it seems.
+
+A, C, and D don't contrast with influence.
 
 10.
 
@@ -158,7 +176,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Melting old plastic to make counters is repurposing it.
+
+A, B, and D don't fit.
 
 11.
 
@@ -173,7 +193,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. New Criticism limited, or confined, its approach to technique and internal meaning.
+
+B, C, and D don't fit.
 
 12.
 
@@ -188,7 +210,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Did not exhibit great skill\" means the tailoring wasn't impressive or praiseworthy.
+
+A, B, and D refer to physical size.
 
 13.
 
@@ -203,7 +227,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The same routine repeats day after day, so it goes on, or proceeds.
+
+A means begins. C and D don't fit.
 
 14.
 
@@ -218,7 +244,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Roof styles signify levels of wealth, so they denote (indicate) social status.
+
+A means hide. C and D don't fit.
 
 15.
 
@@ -233,7 +261,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Wind songs are flowing and keep going, unlike the fixed bird song. Fluent here means continuous, or flowing.
+
+A and B don't fit. C overlaps with \"unguided,\" which the poem lists separately.
 
 16.
 
@@ -248,7 +278,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Building a bird from wire and thousands of paper feathers is a meticulous (very careful) process.
+
+A, B, and C don't fit.
 
 17.
 
