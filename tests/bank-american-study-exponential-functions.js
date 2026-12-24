@@ -1866,9 +1866,9 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. The graph starts at 400 and decreases, so the coefficient is 400 and the base is less than 1: 400(0.97)^(0.2x).
+Explanation: Choice C is correct. The graph crosses the y-axis at 180 and rises from left to right. So the coefficient is 180 and the base is greater than 1: 180(1.03)^(0.2x).
 
-Choice A would increase. Choices B and C start at 180.
+Choices A and D start at 400. Choice B would decrease.
 
 
 79.
