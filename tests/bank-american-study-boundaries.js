@@ -34,7 +34,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “famous for his dystopian novels 1984 and Animal Farm” is extra information about George Orwell. It ends with a dash (“Animal Farm—”), so it must also begin with a matching dash. Also, “George Orwell” is needed to identify which author is meant, so it should not be set off by commas: “The author George Orwell—famous for … Animal Farm—was also a prolific essayist.”
+
+Choices A and D use a comma to open the phrase but a dash to close it; the two marks must match. Choice C uses a different kind of dash and puts unneeded commas around “George Orwell.”
 
 2.
 
@@ -50,7 +52,7 @@ C. communicate,
 
 D. communicate:
 
-Answer: A
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -58,7 +60,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence lists three things chimpanzees do: “exhibit complex social behaviors, use tools, and communicate.” The phrase “thereby challenging the conventional understanding” comes after the main clause and describes the result of the whole discovery. A comma is needed to separate this extra phrase from the main clause.
+
+Choice A leaves out the comma, so “thereby challenging” runs into the list. Choices B and D use a semicolon or colon, which must be followed by a complete sentence, but “thereby challenging the conventional understanding…” is not one.
 
 3.
 
@@ -82,7 +86,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Hamilton didn’t just return to the water; she blew her competition out of the water—figuratively” is a complete sentence. “During the 2004 NSSA National Championships in California, she won first place…” is another complete sentence. A period correctly separates them.
+
+Choices A, B, and C join the two complete sentences without a period or semicolon, creating a run-on sentence.
 
 4.
 
@@ -106,7 +112,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence lists three geological processes: “earthquakes, volcanic activity, and even the formation of mountain ranges.” In a list of three, a comma goes after the second item, followed by “and”; “even” simply goes before the last item without extra punctuation.
+
+Choice A leaves out “and,” which a list needs before the last item. Choices B and D add unnecessary commas around “even.”
 
 5.
 
@@ -130,7 +138,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Even two centuries later” tells when the stories are relatable. It is closely tied to “relatable,” so no punctuation is needed, and the sentence ends with a period.
+
+Choices A and D put commas around or after “even,” which breaks up the phrase “even two centuries later.” Choice B uses a semicolon, but “even two centuries later” is not a complete sentence.
 
 6.
 
@@ -154,7 +164,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Harriet Tubman … risked her life numerous times to help enslaved people escape to freedom” is a complete sentence. “Her efforts saved countless lives…” is also a complete sentence. A semicolon correctly joins two complete sentences.
+
+Choice A joins them with only a comma (a comma splice). Choice D uses no punctuation (a run-on). Choice C uses a spaced dash, which is not the standard way to join these two sentences here.
 
 7.
 
@@ -178,7 +190,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “As long as companies continue to demand long hours from workers” is a dependent clause that introduces the main clause. A comma goes at the end of the dependent clause, and the main clause begins with its subject: “managers should champion napping.”
+
+Choice A adds “and,” which leaves the dependent clause with nothing to attach to. Choice B uses a semicolon after a dependent clause, which is not allowed. Choice C adds a comma between the subject “managers” and the verb “should champion.”
 
 8.
 
@@ -202,7 +216,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The sculpture’s seamless, reflective surface” is the subject, and “provides” is its verb. No punctuation should separate a subject from its verb.
+
+Choices B, C, and D all put punctuation between the subject and the verb.
 
 9.
 
@@ -226,7 +242,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Was periodically halted by stormy weather” is one verb phrase: “halted” is followed directly by who or what did the halting (“by stormy weather and …”). No punctuation belongs between them.
+
+Choices A, B, and C put punctuation between “halted” and “by stormy weather,” which separates the verb from the phrase that completes it.
 
 10.
 
@@ -250,7 +268,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Is defined in the Bitcoin software” is one verb phrase, so no punctuation goes between “defined” and “in the Bitcoin software.”
+
+Choices B, C, and D separate “defined” from the phrase that completes it.
 
 11.
 
@@ -274,7 +294,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “The Great City of Tenochtitlan” identifies which mural is meant, so it is essential and takes no commas. It is directly followed by the verb “pays.”
+
+Choices A, B, and D put a dash, comma, or colon between the subject (the mural’s title) and its verb.
 
 12.
 
@@ -298,7 +320,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence lists three items, and some items already contain commas. In that case, semicolons separate the items: “Astro App, in 2016; a digital platform, Cosmos Network, in 2018; and a widely-acclaimed book … in 2020.” Within each item, a comma separates the name from its date.
+
+Choices A and B put the semicolon before “in 2016,” separating the app from its own date. Choice D uses only commas, which makes the list confusing and does not match the semicolon used later in the sentence.
 
 13.
 
@@ -322,7 +346,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence lists three tasks: “treating chronic and acute conditions, performing minor surgeries, and prescribing some medications.” A comma goes after the second item, followed by “and.”
+
+Choices A and B use a colon or semicolon in the middle of a simple list. Choice C adds an extra comma after “and.”
 
 14.
 
@@ -346,7 +372,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “While deliberately adding chemical compounds to a lake may seem destructive and irresponsible” is a dependent clause. A comma goes after it, and then the main clause begins: “this method of experimenting is sometimes the most effective way.”
+
+Choice B breaks up “destructive and irresponsible” with a comma. Choice C puts a comma after “and.” Choice D puts the comma after “this method,” separating the subject from its phrase “of experimenting.”
 
 15.
 
@@ -370,7 +398,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The names “James Moore and Haraldur Sigurdsson” tell which geologists are meant, so they are essential and should not be set off with commas: “as geologists James Moore and Haraldur Sigurdsson indicate.”
+
+Choices A and B put commas around or before the names, treating them as extra information. Choice D puts a comma between two names joined by “and.”
 
 16.
 
@@ -394,7 +424,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “Machine Reign” identifies which novel is meant, so it takes no punctuation and is followed directly by its verb, “depicts.”
+
+Choices A, B, and D put punctuation between the subject and its verb.
 
 17.
 
@@ -418,7 +450,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “This wasn’t the first impressive feat of engineering in the field of architecture” is a complete sentence, and so is “the construction of the Egyptian pyramids similarly showcased….” A semicolon joins them, and “however” begins the second sentence, followed by a comma.
+
+Choice B leaves out the comma after “however.” Choice C joins two complete sentences with only commas. Choice D puts the semicolon after “however,” which attaches it to the wrong sentence.
 
 18.
 
@@ -442,7 +476,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “In most cases, dog-eared pages and a cracked spine reduce a book’s appeal” and “when the volume belongs to a celebrated novelist…, these signs of wear… can vastly increase its historical value” are both complete sentences. A comma plus “but” correctly joins them and shows the contrast.
+
+Choice B joins them with no punctuation (a run-on). Choice C uses only a comma (a comma splice). Choice D leaves out the comma before “but.”
 
 19.
 
@@ -458,7 +494,7 @@ C. interpretation appreciating
 
 D. interpretation. Appreciating
 
-Answer: B
+Answer: D
 
 Domain: Standard English Conventions
 
@@ -466,7 +502,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Renowned pianist Natasha Bell … has entranced audiences with her technical mastery, expressiveness, and interpretation” is a complete sentence. The next part, “Appreciating her ability to breathe new life into classic compositions, critics have often compared Bell to … Martha Argerich,” is another complete sentence. A period is needed between them.
+
+Choice B joins the two complete sentences with only a comma (a comma splice). Choice C uses no punctuation (a run-on). Choice A adds “and,” which still leaves two sentences improperly joined.
 
 20.
 
@@ -490,7 +528,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The quotation ends with “of explorers,” and a comma comes before the closing quotation mark. The phrase “a plausible analysis given that…” then describes Young’s comment.
+
+Choice A uses a semicolon, but what follows is not a complete sentence; it also adds “yet.” Choices C and D leave out the comma needed before this added phrase.
 
 21.
 
@@ -514,7 +554,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “A violinist and composer acclaimed in both the classical music world and the film music world” is an introductory phrase describing Isabella Chen. A comma separates it from the subject it describes.
+
+Choice A leaves out the needed comma. Choices B and D use a colon or semicolon, which cannot come after an introductory phrase like this.
 
 22.
 
@@ -538,7 +580,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The extra information “marine mammals that include the bottlenose dolphin, the orca, and the common dolphin” describes dolphins. Because it already contains commas, it is set off with a pair of dashes, one before and one after. Then the verb “have” follows.
+
+Choice A opens the phrase with a comma but never closes it. Choice B closes the dash too early and adds a comma before the verb. Choice D puts a colon after “include,” which is not allowed.
 
 23.
 
@@ -562,7 +606,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Themes of identity, self-perception, and transformation” is one phrase. The preposition “of” must be followed directly by its objects, with no punctuation.
+
+Choices B, C, and D separate “of” from what follows it.
 
 24.
 
@@ -586,7 +632,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The Open Source Initiative … marked a significant step in the evolution of software development practices” is a complete sentence, and so is “it emphasized collaboration….” A semicolon correctly joins them.
+
+Choice B uses no punctuation (a run-on). Choice C uses only a comma (a comma splice). Choice D uses “and” without a comma, which is not standard for joining two complete sentences.
 
 25.
 
@@ -610,7 +658,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Although many such engineers work in industry” is a dependent clause, so it ends with a comma. Then the subject “Loth” is followed by the extra information “whose graduate studies in engineering focused on rotors,” which ends with a dash. So it must begin with a dash too: “Loth—whose … rotors—is employed.”
+
+Choice A opens with a comma but closes with a dash. Choice B leaves out the comma after the dependent clause. Choice C uses a semicolon after a dependent clause.
 
 26.
 
@@ -634,7 +684,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The comparison “more similar to those of the African forest elephant or the savanna elephant than to those of the Asian elephant” needs no punctuation; “than to those of” directly continues the comparison.
+
+Choices A, B, and C add a colon, semicolon, or commas that break up the comparison.
 
 27.
 
@@ -658,7 +710,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Because digital systems record indiscriminately” is a dependent clause. A comma separates it from the main clause, “they cannot discern important parts.”
+
+Choices A and C separate the dependent clause from its main clause with a semicolon or period, leaving a fragment. Choice D adds “therefore,” which does not fit after a “because” clause.
 
 28.
 
@@ -674,7 +728,7 @@ C. insight and citing
 
 D. insight, citing
 
-Answer: D
+Answer: A
 
 Domain: Standard English Conventions
 
@@ -682,7 +736,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Acclaimed playwright Emma Kowalski … has delighted theater audiences with her original plots, memorable dialogue, and insight” is a complete sentence. “Citing her ability to highlight the complexities of the human experience, critics have often compared Kowalski to … Tennessee Williams” is another complete sentence. A period is needed between them.
+
+Choice D joins the two complete sentences with only a comma (a comma splice). Choice B uses no punctuation (a run-on). Choice C adds “and,” which still leaves the sentences improperly joined.
 
 29.
 
@@ -706,7 +762,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The long opening phrase describes Maria Gonzalez. A comma separates this introductory phrase from the subject, “Maria Gonzalez,” and the rest of the sentence.
+
+Choice B leaves out the comma. Choices A and D use a semicolon or colon, which cannot come after an introductory phrase.
 
 30.
 
@@ -730,7 +788,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The phrase “higher mammals that include the gorilla, the lemur, and the human” is extra information about primates, and it contains commas. So it is set off by a pair of dashes, one on each side, and the verb “possess” follows.
+
+Choice B has no punctuation, which makes the sentence confusing. Choice C opens with a comma but adds a colon after “include.” Choice D closes the dash too early, after “mammals.”
 
 31.
 
@@ -754,7 +814,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “The Animal Whisperer” identifies which book is meant, so it takes no punctuation and goes directly before the verb “recounts.”
+
+Choices A, B, and D put punctuation between the subject and its verb.
 
 32.
 
@@ -778,7 +840,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The names “Charles Richter and Harry Fielding Reid” tell which seismologists are meant, so they are essential and take no commas.
+
+Choices A and B set off the names with commas. Choice D puts a comma between two names joined by “and.”
 
 33.
 
@@ -802,7 +866,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three purposes, and the first one contains commas (“preserving diverse wildlife populations, including endangered species”). So semicolons separate the items, as the later semicolon (“conservation; and offering”) shows.
+
+Choice A uses a comma where the list needs a semicolon. Choice C puts the semicolon in the middle of the first item. Choice D leaves out the comma before “including” and uses a comma instead of a semicolon.
 
 34.
 
@@ -826,7 +892,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The names “Stuart Russell and Yoshua Bengio” tell which AI researchers are meant, so they are essential and take no commas.
+
+Choices B and C set off the names with commas. Choice D puts a comma between two names joined by “and.”
 
 35.
 
@@ -850,7 +918,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The title “The Ghost Mansion” identifies which book is meant, so it takes no punctuation and goes directly before the verb “spins.”
+
+Choices B, C, and D put punctuation between the subject and its verb.
 
 36.
 
@@ -874,7 +944,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The Healthy Communities Act … represented a significant investment in the infrastructure of struggling urban areas” is a complete sentence, and so is “it focused on improvements….” A semicolon correctly joins them.
+
+Choice B uses no punctuation (a run-on). Choice D uses only a comma (a comma splice). Choice A uses “and” without a comma.
 
 37.
 
@@ -898,7 +970,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The Tsukiji fish market is famous … attracting both local chefs and international tourists” is a complete sentence. “With the use of state-of-the-art refrigeration systems, the market is able to handle…” is another. A period separates them.
+
+Choices A, C, and D join the two sentences with only a comma, no punctuation, or “so” without proper punctuation.
 
 38.
 
@@ -922,7 +996,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After “these buildings show themselves as marvels,” the phrase “the structural innovations ingeniously integrated with aesthetic appeal” renames and explains the marvels. It is not a complete sentence (it has no main verb), so it is attached with a comma.
+
+Choices B and D put this phrase after a semicolon or period, which requires a complete sentence. Choice A adds “and,” which makes the phrase seem like a second subject with no verb.
 
 39.
 
@@ -946,7 +1022,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “This was not the only landmark development in the domain of technology” is a complete sentence, and so is “the harnessing of electricity … propelled technological progress.” A semicolon joins them, and the transition “similarly” starts the second sentence, followed by a comma.
+
+Choice B leaves out the comma after “similarly.” Choice C joins the sentences with only commas. Choice D puts the semicolon after “similarly,” attaching it to the wrong sentence.
 
 40.
 
@@ -962,7 +1040,7 @@ C. perseverance. Noting
 
 D. perseverance and noting
 
-Answer: B
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -970,7 +1048,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Esteemed scientist Samuel Rutherford … has contributed significantly to his field with his meticulous experiments, insightful theories, and perseverance” is a complete sentence. “Noting his unwavering dedication to scientific discovery, peers often equate Rutherford to … Marie Curie” is another complete sentence. A period is needed between them.
+
+Choice B joins two complete sentences with only a comma (a comma splice). Choice A uses no punctuation (a run-on). Choice D adds “and,” which still leaves the sentences improperly joined.
 
 41.
 
@@ -994,7 +1074,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Known for his expertise in both the field of biochemistry and the field of genetic engineering” is an introductory phrase describing Evans. A comma separates it from the subject, “Evans.”
+
+Choice A leaves out the comma. Choices B and C use a colon or semicolon after an introductory phrase, which is not allowed.
 
 42.
 
@@ -1018,7 +1100,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The Ocean Conservation Initiative … signified a commitment to the protection of marine ecosystems” is a complete sentence, and so is “it outlined measures….” A semicolon correctly joins them.
+
+Choice A uses only a comma (a comma splice). Choice C uses no punctuation (a run-on). Choice B uses “and” without a comma.
 
 43.
 
@@ -1042,7 +1126,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Themes around duality, enlightenment, and perception” is one phrase, and the preposition “around” must be followed directly by its objects.
+
+Choices B, C, and D separate “around” from its objects.
 
 44.
 
@@ -1066,7 +1152,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Oral storytelling was the primary method of passing on histories … from one generation to the next” and “the invention of writing systems allowed these stories to be recorded” are both complete sentences. A comma plus “but” correctly joins them and shows the contrast.
+
+Choice B uses only a comma (a comma splice). Choice C uses no punctuation (a run-on). Choice D leaves out the comma before “but.”
 
 45.
 
@@ -1090,7 +1178,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The names “Li Jing and Wang Wei” tell which archaeologists are meant, so they are essential and take no commas.
+
+Choices A and B set off the names with commas. Choice D puts a comma between two names joined by “and.”
 
 46.
 
@@ -1114,7 +1204,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The title “The Speaking Tree” identifies which work is meant, so it is essential information and takes no punctuation. It is followed directly by its verb (“explores”).
+
+The other choices put a dash, comma, or colon between the subject (the title) and its verb, which is not allowed.
 
 47.
 
@@ -1138,7 +1230,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The explanatory phrase “in this case, the basaltic bedrock in the region around Silver Falls State Park” begins with a dash after “rock,” so it must end with a dash too. Then the sentence continues: “erodes the rock … to form the park’s stunning waterfalls.”
+
+Choices A and C do not close the dash with a matching dash. Choice B uses a colon, which cannot close an interrupting phrase.
 
 48.
 
@@ -1162,7 +1256,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “A recent study … provides an in-depth look … particularly focusing on the use of solar sails for interstellar travel” is a complete sentence. The colon introduces an explanation of what solar sail travel is: “the technique of harnessing the renewable … energy emitted by stars.”
+
+Choice A uses no punctuation, which runs the explanation into the sentence. Choices C and D put a semicolon or period before “the technique of harnessing…,” which is not a complete sentence.
 
 49.
 
@@ -1186,7 +1282,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Shaw doesn’t make such decisions unilaterally” is a complete sentence, and so is “all art acquisitions have to be approved collectively.” A semicolon joins them, and “however” begins the second sentence, followed by a comma.
+
+Choice A puts “however” with the first sentence and the semicolon after it. Choice C joins two complete sentences with only commas. Choice D has no punctuation at all.
 
 50.
 
@@ -1210,7 +1308,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Whose contributions to this cultural movement had a profound impact on American society” is one clause describing Hughes and Hurston. The preposition “to” must be followed directly by its object, “this cultural movement,” with no punctuation.
+
+Choices B, C, and D separate “to” from its object.
 
 51.
 
@@ -1234,7 +1334,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “That are yet to be fully addressed” is a clause that tells which concerns are meant. No punctuation belongs between “are” and the rest of the verb phrase.
+
+Choices B, C, and D break the verb phrase “are yet to be fully addressed” in the middle.
 
 52.
 
@@ -1258,7 +1360,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “Aparajito” identifies which work is meant, so it is essential information and takes no punctuation. It is followed directly by its verb (“continued”).
+
+The other choices put a dash, comma, or colon between the subject (the title) and its verb, which is not allowed.
 
 53.
 
@@ -1282,7 +1386,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence is “Writers during this time often criticized the Industrial Revolution,” with the word “nevertheless” inserted in the middle. An inserted word like this is set off by a pair of commas.
+
+Choice A has only one comma, so “nevertheless” is not properly set off. Choices B and D use a semicolon, which would leave “nevertheless the Industrial Revolution …” as a fragment with no verb.
 
 54.
 
@@ -1306,7 +1412,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence lists three items, and some items contain commas. Semicolons separate the items: “Eco Explorer, in 2024; a global initiative, Green Planet, in 2025; and a comprehensive online course … in 2026.” A comma separates each name from its date.
+
+Choices A and B put a semicolon between “Eco Explorer” and its own date. Choice D uses only commas, which does not match the semicolons used later in the list.
 
 55.
 
@@ -1330,7 +1438,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “In 1990” is a short introductory phrase, followed by a comma. Then comes the main clause: “Italy’s government closed the tower to visitors.” No comma goes between the subject “government” and the verb “closed.”
+
+Choices B and C put a comma between the subject and the verb. Choice D uses a colon after a phrase that is not a complete sentence.
 
 56.
 
@@ -1354,7 +1464,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Is widely acclaimed for its groundbreaking analysis” is one verb phrase, so no punctuation belongs between “acclaimed” and “for.”
+
+Choices B, C, and D separate the verb from the phrase that completes it; choice C even ends the sentence too early.
 
 57.
 
@@ -1378,7 +1490,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “From this phase emerged the narrative the students would soon bring to life” is a complete sentence. The colon introduces the narrative itself: “an Iroquois hunter journeys back to his village….”
+
+Choice A joins two complete sentences with only a comma. Choice B has no punctuation (a run-on). Choice C, a semicolon, would be grammatical, but it does not show that what follows describes the narrative, as a colon does.
 
 58.
 
@@ -1402,7 +1516,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “Its iconic glass pyramid” and the verb is “adds,” which is followed directly by its object, “a modern touch.” No punctuation belongs between a verb and its object.
+
+Choices B, C, and D put a comma, semicolon, or period between the verb “adds” and its object; choice D even ends the sentence before the object.
 
 59.
 
@@ -1418,7 +1534,7 @@ C. commitment praising
 
 D. commitment and praising
 
-Answer: B
+Answer: A
 
 Domain: Standard English Conventions
 
@@ -1426,7 +1542,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Botanist Rebecca Patterson … has made significant contributions … through her detailed studies, in-depth knowledge, and commitment” is a complete sentence. “Praising her dedication to preserving biodiversity, peers often compare Patterson to … Asa Gray” is another complete sentence. A period is needed between them.
+
+Choice B joins the two complete sentences with only a comma (a comma splice). Choice C uses no punctuation (a run-on). Choice D adds “and,” which still leaves two sentences improperly joined.
 
 60.
 
@@ -1450,7 +1568,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “As a chef and restaurateur esteemed in both … gourmet cuisine and … restaurant management” is an introductory phrase. A comma separates it from the main clause, “he was nominated.”
+
+Choice A leaves out the comma. Choices B and C use a colon or semicolon after a phrase that is not a complete sentence.
 
 61.
 
@@ -1474,7 +1594,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The Universal Healthcare legislation … represented a landmark decision in the improvement of public health” and “it prioritized access…” are both complete sentences. A semicolon correctly joins them.
+
+Choice D uses only a comma (a comma splice). Choice C has no punctuation (a run-on). Choice A uses “and” without a comma.
 
 62.
 
@@ -1498,7 +1620,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Typically, heavy modifications … decrease a car’s resale value” and “when the vehicle is associated with a notable racing driver…, such alterations… can greatly enhance its collectibility” are both complete sentences. A comma plus “but” joins them and shows the contrast.
+
+Choice A has no punctuation (a run-on). Choice B uses only a comma (a comma splice). Choice C leaves out the comma before “but.”
 
 63.
 
@@ -1522,7 +1646,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The long opening phrase describes Samuel Harris. A comma separates this introductory phrase from the subject, “Samuel Harris.”
+
+Choice B leaves out the comma. Choices A and D use a semicolon or colon after a phrase that is not a complete sentence.
 
 64.
 
@@ -1546,7 +1672,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The opening phrase “A celebrated architect and urban planner … in both the field of building design and the field of city planning” describes Jennifer Lee. A comma separates it from the subject.
+
+Choice A leaves out the comma. Choices C and D use a semicolon or colon after a phrase that is not a complete sentence.
 
 65.
 
@@ -1570,7 +1698,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Botanist Laura Perkins discovered a new species of orchid growing on a moss-covered tree trunk” is a complete sentence, and so is “With careful extraction, she was able to gather samples….” A period separates them.
+
+Choice A uses only a comma (a comma splice). Choice B has no punctuation, so the sentences run together. Choice C uses “so” without a comma, which is also a run-on and illogical.
 
 66.
 
@@ -1594,7 +1724,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “His work wasn’t the first major discovery in the field of biology” and “Darwin’s theory of evolution also greatly influenced the study of biology” are complete sentences. A semicolon joins them, and “however” begins the second sentence, followed by a comma.
+
+Choice B leaves out the comma after “however.” Choice C puts the semicolon after “however.” Choice D joins two complete sentences with only commas.
 
 67.
 
@@ -1618,7 +1750,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The names “Jane Goodall and David Attenborough” tell which people are meant, so they are essential and should not be set off with commas.
+
+Choices A and C set off the names with commas. Choice D puts a comma between two names joined by “and.”
 
 68.
 
@@ -1642,7 +1776,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “This event marked a significant milestone in human space exploration” is a complete sentence. “After countless months of detailed planning…, astronauts Neil Armstrong and Buzz Aldrin achieved the unprecedented feat…” is another complete sentence. A period separates them.
+
+Choices A, B, and C join the two complete sentences with “and” alone, a comma, or nothing at all.
 
 69.
 
@@ -1666,7 +1802,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The names “Jane Goodall and Rachel Carson” tell which people are meant, so they are essential and should not be set off with commas.
+
+Choices A and B set off the names with commas. Choice C puts a comma between two names joined by “and.”
 
 70.
 
@@ -1690,7 +1828,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “City of Glass” identifies which work is meant, so it is essential information and takes no punctuation. It is followed directly by its verb (“tells”).
+
+The other choices put a dash, comma, or colon between the subject (the title) and its verb, which is not allowed.
 
 71.
 
@@ -1714,7 +1854,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “A renowned chef and food writer adored in both the culinary world and the food journalism world” is an introductory phrase describing Mark Anders. A comma separates it from the subject.
+
+Choice D leaves out the comma. Choices B and C use a colon or semicolon after a phrase that is not a complete sentence.
 
 72.
 
@@ -1738,7 +1880,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The name “Oliver Clarke” tells which reviewer is meant, so it is essential and takes no commas. Then the verb “contends” is followed directly by the quotation it introduces, which also needs no comma here because the quotation is a part of the sentence’s structure.
+
+Choice A sets off the name with commas. Choices B and C add a comma between the verb “contends” and what follows, and choice C also has an unmatched comma.
 
 73.
 
@@ -1762,7 +1906,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The names “Anthony Fauci and Hans Rosling” tell which people are meant, so they are essential and should not be set off with commas.
+
+Choices B and C set off the names with commas. Choice D puts a comma between two names joined by “and.”
 
 74.
 
@@ -1786,7 +1932,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The phrase “intelligent birds that include the common raven, the jackdaw, and the rook” is extra information about crows. Because it contains commas, it is set off by a pair of dashes, and then the verb “can use” follows.
+
+Choice B opens the phrase with a comma but never closes it. Choice C uses a colon after “include,” which is not allowed. Choice D closes the dash too early, after “birds.”
 
 75.
 
@@ -1810,7 +1958,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Chuck Yeager … flew the Bell X-1 faster than the speed of sound over the Mojave Desert” is a complete sentence. “Despite the previous attempts that failed…, Yeager’s flight marked a significant achievement” is another complete sentence. A period separates them.
+
+Choices A, B, and D join the two sentences with only “and,” a comma, or nothing.
 
 76.
 
@@ -1834,7 +1984,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Themes of connection, growth, and heritage” is one phrase. The preposition “of” must be followed directly by its objects, with no punctuation.
+
+Choices A, B, and C separate “of” from its objects.
 
 77.
 
@@ -1858,7 +2010,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Paleobotany, the study of fossil plants” is complete; then “examining numerous fossil specimens and providing essential insights…” is a phrase that tells what she did in this work. A comma attaches this descriptive phrase to the sentence.
+
+Choices A and B put the phrase after a semicolon or period, but “examining numerous fossil specimens…” is not a complete sentence. Choice C leaves out the comma, which makes it seem that the fossil plants were doing the examining.
 
 78.
 
@@ -1882,7 +2036,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The novella has one protagonist, so the name “Dr. Louise Banks” is extra information that renames her. Extra information like this is set off by a pair of commas.
+
+Choice A uses a colon in the middle of the subject. Choice C uses only one comma, after the name. Choice D uses only the opening comma and leaves out the closing one.
 
 79.
 
@@ -1906,7 +2062,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “author John Case,” and the verb is “tells.” No punctuation goes between a subject and its verb, or between “the story” and the phrase that completes it (“of a hotel…”).
+
+Choices C and D put a comma between the subject and the verb. Choice A puts a comma between “the story” and “of a hotel.”
 
 80.
 
@@ -1930,7 +2088,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Wind power has become competitive …, but it is still comparatively more expensive to generate” is a complete sentence, and so is “Larger wind turbines can help close that gap.” A period separates them.
+
+Choice A uses only a comma (a comma splice). Choice D has no punctuation (a run-on). Choice B uses a semicolon followed by “and,” which is not standard.
 
 81.
 
@@ -1954,7 +2114,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Among other features” is an inserted phrase set off by commas, and then the list follows: “homes, factories, schools, and parks.” The items in a simple list are separated by commas.
+
+Choices B and C use a semicolon, which cannot introduce a list like this. Choice D leaves out the comma between “factories” and “schools.”
 
 82.
 
@@ -1978,7 +2140,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “As an added bonus during the summer months” is an introductory phrase. A comma separates it from the main clause, “the growing algae … provide shade.”
+
+Choice D leaves out the comma. Choices B and C use a semicolon or dash after a phrase that is not a complete sentence.
 
 83.
 
@@ -2002,7 +2166,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The list has three items, and the items contain commas, so semicolons separate them: “Particle Physics, in 2020; an online educational channel, Quantum Network, in 2022; and a groundbreaking series … in 2024.”
+
+Choices A and C put a semicolon between “Particle Physics” and its date. Choice D uses only commas, which does not match the semicolons used later.
 
 84.
 
@@ -2026,7 +2192,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The structure is “so powerful and corrupt that the New York Times commented, ‘…’” No punctuation belongs inside the “so … that” structure, and a comma goes before the quotation.
+
+Choices A, B, and D add commas that break up “so corrupt that the New York Times commented.”
 
 85.
 
@@ -2050,7 +2218,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Jazz musician Miles Davis was a leading figure … constantly pushing the boundaries of musical genres” is a complete sentence. “Appreciating his innovative approach…, music critic John Wilson has compared Davis to … Monk” is another complete sentence. A period separates them.
+
+Choices B and C join two complete sentences without a period. Choice D adds a comma after “Appreciating,” separating the word from its object.
 
 86.
 
@@ -2074,7 +2244,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “What a Wonderful World” identifies which work is meant, so it is essential information and takes no punctuation. It is followed directly by its verb (“highlights”).
+
+The other choices put a dash, comma, or colon between the subject (the title) and its verb, which is not allowed.
 
 87.
 
@@ -2098,7 +2270,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “The text is composed of 13 chapters … and is applicable to various fields” has one subject with two verbs (“is composed” and “is applicable”). No punctuation is needed between “is” and “applicable.”
+
+Choices B, C, and D separate “is” from “applicable.”
 
 88.
 
@@ -2122,7 +2296,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Although many such engineers work in industry” is a dependent clause, so a comma follows it. The extra information “whose graduate studies … focused on rotors” ends with a comma, so it must also begin with a comma: “Loth, whose … rotors, is employed.”
+
+Choice B uses dashes, which do not match the closing comma. Choice C uses a semicolon after a dependent clause. Choice D opens with a dash but closes with a comma.
 
 89.
 
@@ -2146,7 +2322,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Professor Elizabeth Catlos of the Jackson School of Geosciences at the University of Texas at Austin” is the subject, and “knew” is the verb. No punctuation goes between them.
+
+Choices A and D put a comma or semicolon between the subject and the verb. Choice B adds a colon after “knew,” separating the verb from what it knew.
 
 90.
 
@@ -2170,7 +2348,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Is traditionally credited with the development” is one verb phrase, and the preposition “with” must be followed directly by its object.
+
+Choices B, C, and D separate “with” from its object.
 
 91.
 
@@ -2194,7 +2374,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Which … typically are accessed by at least 150 … professionals” is one clause, and “are accessed” is one verb. No punctuation belongs between “are” and “accessed.”
+
+Choices A, C, and D split the verb “are accessed.”
 
 92.
 
@@ -2218,7 +2400,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “A shining example of this philosophy built over a waterfall” renames Fallingwater and is extra information. It begins with a comma after “Fallingwater,” so it must end with a comma before the verb “blends.”
+
+Choices A, B, and D close the phrase with a dash, colon, or period, which do not match the opening comma; choice D also ends the sentence too early.
 
 93.
 
@@ -2242,7 +2426,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Such as photocopiers, printers, and fax machines” gives examples of standard office equipment. A comma before “such as” is standard, and no punctuation goes after “such as.”
+
+Choices B and C put a colon after “such as,” and choice D adds a comma after it; both separate “such as” from its examples.
 
 94.
 
@@ -2266,7 +2452,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “or removed from” is an inserted alternative to “sequestered,” and both words share the object “the atmosphere.” The inserted phrase is set off by commas: “sequestered, or removed from, the atmosphere.”
+
+Choice A uses a semicolon inside the phrase. Choice C puts a comma after “or.” Choice D puts the comma between “removed” and “from.”
 
 95.
 
@@ -2290,7 +2478,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Such as a desire to protect the environment … or a preference for the taste” gives examples of other reasons. A comma goes before “such as,” and nothing goes after it.
+
+Choices A and C put a comma after “such as.” Choice B uses a colon after “such as.”
 
 96.
 
@@ -2314,7 +2504,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “If employees find themselves falling behind in the workplace” is a dependent clause, and “these critics contend” is a short inserted phrase. The main clause is “then it is the duty of those employees….” A comma before “then” sets off the inserted phrase from the main clause.
+
+Choice A leaves the “If” clause as a fragment. Choice B uses a semicolon after a dependent clause. Choice C leaves out the comma that separates the inserted phrase from the main clause.
 
 97.
 
@@ -2338,7 +2530,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Symphony No. 5 in C minor” is the subject and “stands as one of the most recognizable compositions” is the verb phrase. No punctuation goes between “stands” and “as.”
+
+Choices A, B, and D separate the verb from the phrase that completes it.
 
 98.
 
@@ -2362,7 +2556,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Improved techniques for fighting fires in space or at future outposts on the Moon and Mars” is one phrase in which each part describes the next, so no commas are needed.
+
+Choices A, B, and D add commas that break the phrase apart.
 
 99.
 
@@ -2378,7 +2574,7 @@ C. public, admiring
 
 D. public and admiring,
 
-Answer: C
+Answer: A
 
 Domain: Standard English Conventions
 
@@ -2386,7 +2582,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text contains two complete sentences: “Dr. Neil deGrasse Tyson has gained widespread recognition … accessible to the public” and “admiring his dedication to promoting scientific literacy, educator Dr. Jane Foster has compared Tyson to … Carl Sagan.” A comma plus “and” is a correct way to join two complete sentences.
+
+Choice C joins the two complete sentences with only a comma (a comma splice). Choices B and D leave out the comma before “and.”
 
 100.
 
@@ -2408,7 +2606,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “Harry Potter and the Chamber of Secrets” identifies which work is meant, so it is essential information and takes no punctuation. It is followed directly by its verb (“continued”).
+
+The other choices put a dash, comma, or colon between the subject (the title) and its verb, which is not allowed.
 
 101.
 
@@ -2432,7 +2632,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Therefore” is a transition that begins a new clause (“the scientific method and empirical evidence became the basis for knowledge”). When a transition like this joins two clauses, it is preceded by a semicolon and followed by a comma.
+
+Choice A uses only a comma before “therefore” and none after it. Choice C uses only commas, which cannot join two clauses. Choice D puts the semicolon after “therefore,” attaching the transition to the wrong clause.
 
 102.
 
@@ -2454,7 +2656,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Which is often referred to as ‘Ode to Joy’” is one clause, so no punctuation goes between “is” and “often referred to.”
+
+Choices B, C, and D break the verb phrase in the middle.
 
 103.
 
@@ -2478,7 +2682,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “It was independently invented … and remains an important tool” has one subject with two verbs (“was invented” and “remains”). The article “an” must be followed directly by “important tool.”
+
+Choices B, C, and D separate “an” from the noun phrase it introduces.
 
 104.
 
@@ -2502,7 +2708,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Walter Benjamin” tells which German philosopher is meant, so the name is essential and takes no punctuation.
+
+Choices B and C set off the name as extra information. Choice D uses a colon, which cannot come between a title and a name like this.
 
 105.
 
@@ -2526,7 +2734,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Such as afterimages and optical illusions” gives examples, and no punctuation goes between “such as” and the examples.
+
+Choices A, B, and C put a colon, comma, or dash after “such as.”
 
 106.
 
@@ -2550,7 +2760,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Law professor Anuj Desai notes that the legal guarantee … was established” is one sentence. “That” begins the clause that tells what Desai notes, and no punctuation goes before or after “that.”
+
+Choices A, C, and D add a comma or colon around “that,” separating the verb from its object.
 
 107.
 
@@ -2574,7 +2786,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Enterprises such as the Organized Crime and Corruption Reporting Project” is the subject. Here “such as” names a necessary example, so it takes no punctuation, and the verb “have begun” follows.
+
+Choices B and C use a colon before or after “such as.” Choice D adds a comma before “such as,” which would require a closing comma before the verb.
 
 108.
 
@@ -2598,7 +2812,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “By regulating water flow in streams” is an introductory phrase. A comma separates it from the main clause, “dams have ripple effects.”
+
+Choices A and B separate the phrase with a period or semicolon, which leaves it as a fragment. Choice D uses a dash, which is not standard here.
 
 109.
 
@@ -2622,7 +2838,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The list has three items that contain commas, so semicolons separate them: “Chimp Tracker, in 2013; a live streaming platform, Primate Channel, in 2015; and an international research conference … in 2017.”
+
+Choices A and B put a semicolon between “Chimp Tracker” and its date. Choice C uses only commas, which does not match the later semicolons.
 
 110.
 
@@ -2646,7 +2864,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The definition “an arrangement in which one full-time job is split between two employees” is set off and ends with a dash. So it must also begin with a dash: “job sharing—an arrangement … employees—has become more common.”
+
+Choices A, C, and D use a comma, semicolon, or colon, which do not match the closing dash.
 
 111.
 
@@ -2670,7 +2890,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Living independently and demonstrating an intense work ethic” is an introductory phrase describing the Harvey Girls. A comma separates it from the main clause, “the Harvey Girls became known….”
+
+Choices A and B use a semicolon or colon after a phrase that is not a complete sentence. Choice C adds “and,” which leaves the introductory phrase with nothing to describe.
 
 112.
 
@@ -2694,7 +2916,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The list has three items that contain commas, so semicolons separate them: “History Uncovered, in 2019; an immersive experience, Historie XR, in 2022; and an interactive VR museum in 2024.”
+
+Choice B leaves out the comma between the app’s name and its date, and the comma after “experience.” Choice C puts a semicolon between the app’s name and its date. Choice D puts the semicolon in the wrong place, inside the second item.
 
 113.
 
@@ -2718,7 +2942,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The water in Lake 227 turned bright green” is a complete sentence. The colon introduces a further explanation: “it was thick with the same type of algal blooms.” The preposition “with” is followed directly by its object.
+
+Choices A and C put a colon or dash after “with,” separating it from its object. Choice D joins two complete sentences with only a comma.
 
 114.
 
@@ -2734,7 +2960,7 @@ C. essays appreciating
 
 D. essays. Appreciating
 
-Answer: A
+Answer: D
 
 Domain: Standard English Conventions
 
@@ -2742,7 +2968,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Canadian author Margaret Atwood is renowned for her speculative fiction novels … and essays” is a complete sentence, and “Appreciating her insightful exploration of social and political themes, critic Alice Thompson has compared Atwood to … George Orwell” is another complete sentence. A period is needed between them.
+
+Choice A joins the two complete sentences with only a comma (a comma splice). Choice C uses no punctuation (a run-on). Choice B adds “and,” which makes “appreciating” seem like another thing Atwood is renowned for.
 
 115.
 
@@ -2766,7 +2994,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The title “The Martian Chronicles” identifies which work is meant, so it is essential and takes no punctuation. It is followed directly by its verb, “features.”
+
+The other choices put a dash, comma, or colon between the subject (the title) and its verb, which is not allowed.
 
 116.
 
@@ -2790,7 +3020,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Many of the artists and writers … were heavily influenced by the jazz music of the era” and “the rhythmic and improvisational elements of jazz can be found in their works” are both complete sentences. A semicolon joins them, and “therefore” begins the second, followed by a comma.
+
+Choices A and B join two complete sentences with only commas. Choice D uses a colon and a dash, which is not standard with “therefore.”
 
 117.
 
@@ -2814,7 +3046,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “George R. R. Martin was the ideal writer” has a subject, a verb (“was”), and the word that completes it (“the ideal writer”). No punctuation goes between “was” and “the ideal writer.”
+
+Choices A, B, and C separate the verb from what completes it.
 
 118.
 
@@ -2838,7 +3072,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The most successful example of publishers responding to changing times and tastes” is one phrase in which each part describes the next, so no punctuation is needed.
+
+Choices A, B, and C add a colon or comma that breaks this phrase apart.
 
 119.
 
@@ -2854,7 +3090,7 @@ C. pain. Recognizing
 
 D. pain, recognizing
 
-Answer: D
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -2862,7 +3098,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Renowned Mexican painter Frida Kahlo is celebrated for her deeply personal self-portraits, often depicting her physical and emotional pain” is a complete sentence, and “Recognizing her unique artistic style, art historian Elizabeth Taylor has compared Kahlo to … Salvador Dali” is another complete sentence. A period is needed between them.
+
+Choice D joins the two complete sentences with only a comma (a comma splice). Choice A uses no punctuation (a run-on). Choice B adds “and,” which makes “recognizing” seem to describe the self-portraits.
 
 120.
 
@@ -2886,7 +3124,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “They drew inspiration from the works of classical authors” and “many of the stories, themes, and structures … can be traced back to ancient Greek and Roman literature” are both complete sentences. A semicolon joins them, and “however” begins the second, followed by a comma.
+
+Choices B and C join two complete sentences with only commas. Choice D puts the semicolon after “however.”
 
 121.
 
@@ -2910,7 +3150,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “His play … won the Pulitzer Prize for Drama in 1987 and was later adapted into a successful film” has one subject and two verbs (“won” and “was adapted”) joined by “and.” No punctuation is needed before “and.”
+
+Choice A adds an unneeded comma before “and.” Choices B and D separate the second verb from its subject with a period or semicolon.
 
 122.
 
@@ -2934,7 +3176,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence lists three actions: “designed some smaller cymbals, paired the downsized cymbals, and rigged them with a pedal mechanism.” Items in a simple list are separated by commas.
+
+Choices A and C use a semicolon in the middle of the list. Choice D uses a dash, which does not separate list items.
 
 123.
 
@@ -2958,7 +3202,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “When zoologists Rohland and Reich compared the genome … to the genome of the forest elephant” is a dependent clause. A comma separates it from the main clause, “they found almost as many differences.”
+
+Choices A and C separate the dependent clause with a period or semicolon, which leaves it as a fragment. Choice D leaves out the comma.
 
 124.
 
@@ -2982,7 +3228,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “For people of the northeastern United States and lower regions of eastern Canada” is an introductory phrase, followed by a comma. Then “the nighttime sound of these frogs” is the subject, followed directly by its verb, “is.”
+
+Choice A puts a comma between the subject and the verb. Choices C and D use a semicolon or colon after a phrase that is not a complete sentence.
 
 125.
 
@@ -3006,7 +3254,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Involved in this recent study” tells which scientists are meant, so it is essential and takes no commas. The subject “the scientists involved in this recent study” is followed directly by the verb “offered.”
+
+Choices A and B set off the phrase as extra information. Choice C puts a comma between the subject and the verb.
 
 126.
 
@@ -3030,7 +3280,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “When the majority of workers are tired, the effects are readily apparent” is a complete sentence. The colon introduces the explanation of those effects: “loss of sleep not only lowers productivity but also leads to injuries.”
+
+Choice A joins two complete sentences with only a comma. Choices C and D put a comma between the subject “loss of sleep” and its verb “lowers.”
 
 127.
 
@@ -3046,7 +3298,7 @@ C. pears for instance,
 
 D. pears. For instance,
 
-Answer: A
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -3054,7 +3306,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Take Bartlett pears, for instance” is a complete sentence (a command). The colon introduces the explanation of why pears are an example: “unless they are treated…, they will remain hard and green.”
+
+Choice A joins two complete sentences with only a comma (a comma splice). Choice C leaves out the comma before “for instance,” and still creates a comma splice. Choice D leaves “Take Bartlett pears” as a sentence and moves “for instance” to the wrong sentence, so it no longer shows that pears are the example.
 
 128.
 
@@ -3078,7 +3332,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “For instance” is an interrupting phrase in the sentence “A high-fat, low-fiber diet can lead to a decrease in beneficial bacteria.” It begins with a comma after “diet,” so it must end with a comma too.
+
+Choices A, B, and C use a dash, colon, or semicolon, which do not match the opening comma.
 
 129.
 
@@ -3102,7 +3358,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Both the Iranian Qajars and the Ottomans experienced constitutional revolutions” and “the ulema … responded differently in each empire” are both complete sentences. A semicolon joins them, and “however” begins the second, followed by a comma.
+
+Choices A and D join two complete sentences with only commas. Choice B has no punctuation.
 
 130.
 
@@ -3126,7 +3384,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Including in college and elite high school tournaments” is extra information inserted after “In more modern policy debate.” It is set off by a pair of commas, one before and one after.
+
+Choice A has only the closing comma. Choice B has only the opening comma. Choice C opens with a dash but closes with a comma.
 
 131.
 
@@ -3150,7 +3410,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “However” is inserted in the middle of the sentence “Freedom of speech can be interpreted in various ways.” An inserted word like this is set off by a pair of commas.
+
+Choice A puts a semicolon before the verb. Choices C and D split the subject from its verb with a semicolon or period.
 
 132.
 
@@ -3174,7 +3436,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The iconic actress and fashion model from the 1950s and ’60s” renames Marilyn Monroe and is extra information, so it is set off by a pair of commas, and then the verb “is credited” follows.
+
+Choice A has no commas. Choice B has only the opening comma. Choice D adds extra commas inside the phrase.
 
 133.
 
@@ -3198,7 +3462,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “To the first test tube, the scientist added water and magnesium sulfate” and “to the other, she added water and sodium carbonate” are two complete sentences. A semicolon joins them, and the comma after “to the other” matches the comma in the first sentence.
+
+Choices A and C have no punctuation between the sentences. Choice D uses only a comma, a comma splice.
 
 134.
 
@@ -3222,7 +3488,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Although rap and political office have not often met before” is a dependent clause, so a comma follows it. Then the subject “hip-hop artist Wyclef Jean” goes directly before its verb, “has made.” The name is essential, so no comma separates it from “hip-hop artist.”
+
+Choice A puts a comma between “artist” and the name. Choices B and D put a comma between the subject and its verb; choice D also leaves out the comma after the dependent clause.
 
 135.
 
@@ -3243,7 +3511,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The monument and burial site was used as an ancient solar calendar” is one clause, so no punctuation goes between the subject (“site”) and the verb (“was used”).
+
+Choices A, B, and D separate the subject from its verb.
 
 136.
 
@@ -3267,7 +3537,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Artist Christopher Wool specializes in transposing … to large black-and-white canvases” is a complete sentence. The next sentence begins “Whether Wool manages to find visual coherence … is an open question.” A period separates them.
+
+Choices A and B run the two sentences together. Choice D uses a semicolon with “and,” which is not standard.
 
 137.
 
@@ -3288,7 +3560,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “In scientific research, interdisciplinary approaches are relatively rare—but they are important” is a complete sentence, and so is “Researchers who consult scholars outside their own fields are able to approach problems….” A period separates them.
+
+Choice B uses only a comma (a comma splice). Choice C has no punctuation, so “important researchers” reads as one phrase. Choice D uses a semicolon with “and,” followed by a comma, which is not standard.
 
 138.
 
@@ -3309,7 +3583,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Though few” is inserted in the sentence “Collaborations between disparate fields have been successful.” It is set off by a pair of commas.
+
+Choice A has only the opening comma. Choice C has only the closing comma. Choice D places the comma in the middle of “though few.”
 
 139.
 
@@ -3330,7 +3606,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Andrews has distinguished herself in the field of actuarial science” is one clause. The object “herself” is followed directly by the phrase that completes it, with no punctuation.
+
+Choices B, C, and D separate “herself” from the rest of the clause.
 
 140.
 
@@ -3351,7 +3629,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “This diversity is essential to geography” is a complete sentence. “Demonstrating its relevance to other fields” is a phrase that describes the diversity, and a comma attaches it.
+
+Choice A leaves “Demonstrating its relevance…” as a fragment. Choice C puts the comma in the wrong place. Choice D adds “and,” which makes no sense here.
 
 141.
 
@@ -3375,7 +3655,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Facilitated communication and coordination between pockets of resistance” is one verb phrase. Two items joined by “and” need no comma, and the object needs no comma before “between.”
+
+Choices A and D add commas around “and.” Choice B puts a comma between the object and the phrase that completes it.
 
 142.
 
@@ -3399,7 +3681,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Microbiologist Henk Jonkers” names him with his title, so no comma goes between the title and the name. Then “a researcher at Delft University…” renames him as extra information, ending with a comma, so a comma is needed after “Jonkers” too.
+
+Choices A and C put a comma between the title and the name. Choice D uses a dash, which does not match the closing comma.
 
 143.
 
@@ -3423,7 +3707,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Who had spent his youth in exile abroad” is extra information about the king, so it is set off by a pair of commas. Then the verb “recognised” follows.
+
+Choice A ends the sentence too early and adds a comma inside the clause. Choice B opens with a dash and closes with a comma. Choice D has only the closing comma.
 
 144.
 
@@ -3447,7 +3733,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The construction of modern bridges typically requires years of education” is a complete sentence. The colon introduces an explanation, and “today” is an introductory word followed by a comma: “today, architects, engineers, and artists may spend a decade or more.”
+
+Choices A and B join two complete sentences with only commas. Choice C has no punctuation.
 
 145.
 
@@ -3471,7 +3759,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Gin” tells which word is meant, so it is essential and takes no commas. The subject “the word gin” is followed directly by its verb, “is.”
+
+Choice A sets off “gin” with commas. Choices B and D put a dash or comma between the subject and its verb.
 
 146.
 
@@ -3495,7 +3785,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Smith first noted the power of this form of motivation in his first major work, The Theory of Moral Sentiments” is one sentence. “The Theory of Moral Sentiments” renames “his first major work,” so a comma goes before the title.
+
+Choice A adds a comma before “in his first major work.” Choice B makes “In his first major work, The Theory…” a fragment. Choice D uses a semicolon before the title.
 
 147.
 
@@ -3519,7 +3811,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “A computer scientist … Yejin Choi has dedicated much of her recent research to commonsense knowledge and reasoning” is a complete sentence. “She also works on developing artificial intelligence systems…” is another. A period separates them.
+
+Choice C uses only a comma (a comma splice). Choice D has no punctuation (a run-on). Choice B uses only a comma and also uses the awkward order “also she works.”
 
 148.
 
@@ -3535,7 +3829,7 @@ C. gestures. Throughout his works,
 
 D. gestures throughout, his works
 
-Answer: A
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -3543,7 +3837,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Savion Glover aims to restore the African roots of tap dance by eliminating hand gestures” is a complete sentence. “Throughout his works, he focuses on the feet as the primary source of movement instead” is another complete sentence. A period separates them.
+
+Choices A and B join the two complete sentences with only commas (a comma splice). Choice D also uses only a comma and places it so that “his works” is cut off from “throughout.”
 
 149.
 
@@ -3567,7 +3863,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Many daily decisions are motivated by basic needs, such as earning a living or satisfying hunger” is a complete sentence. “However, decision-making is a complex process” is another. A period separates them, and “However” starts the second, followed by a comma.
+
+Choice A joins two complete sentences with only commas. Choice C puts a semicolon after “however.” Choice D has no punctuation.
 
 150.
 
@@ -3591,7 +3889,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “The ancient city of Rome … is home to many remarkable architectural wonders, such as the Colosseum, the Roman Forum, and the Pantheon” is a complete sentence. “Tourists flock to the city…” is another. A period separates them.
+
+Choice C uses only a comma (a comma splice). Choice D has no punctuation and leaves “flock” without the subject “tourists.” Choice A uses a spaced dash, which is not standard for joining two sentences.
 
 151.
 
@@ -3615,7 +3915,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Including painting, sculpture, architecture, and science” gives examples of the fields. A comma goes before “including,” and no punctuation goes after it.
+
+Choice B leaves out “including,” so the list does not connect to “fields.” Choice C puts a colon after “including.” Choice D leaves out the comma before “including.”
 
 152.
 
@@ -3639,7 +3941,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Marie Curie … was the first person to win Nobel Prizes in two different scientific fields” is a complete sentence. A colon introduces the two fields: “physics and chemistry.”
+
+Choice B uses a semicolon, but “physics and chemistry” is not a complete sentence. Choice C says “such as,” which wrongly suggests these are only examples, when they are exactly the two fields. Choice D has no punctuation.
 
 153.
 
@@ -3663,7 +3967,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “It is coated with lavender oil to give it a protective finish” is one sentence. “To give it a protective finish” tells why, and it needs no punctuation.
+
+Choice A adds unneeded parentheses. Choice B adds an unneeded dash. Choice C adds commas that separate “give it” from its object.
 
 154.
 
@@ -3687,7 +3993,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Where protection does have a major economic impact is in local communities” is a complete sentence. “Visitors to protected lands need food, fuel, and lodging…” is another. A period separates them.
+
+Choice A has no punctuation (a run-on). Choice C uses only a comma (a comma splice). Choice B uses a semicolon followed by “while,” which leaves the second part as a dependent clause.
 
 155.
 
@@ -3711,7 +4019,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “That develops …” is a clause that tells which company is meant, so it is essential and takes no comma. It attaches directly to the noun.
+
+Choices with a comma before “that” are wrong, because a “that” clause is never set off by commas. The choices without “that” leave the verb “develops” with no subject, so the sentence is ungrammatical.
 
 156.
 
@@ -3735,7 +4045,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Because consumers reap … and support those who make and sell it” is a dependent clause. A comma separates it from the main clause, “farmers and businesses should continue….”
+
+Choices A and C add “therefore” or “so,” which is redundant after “Because.” Choice D uses a colon after a dependent clause.
 
 157.
 
@@ -3759,7 +4071,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That works …” is a clause that tells which organization is meant, so it is essential and takes no comma. It attaches directly to the noun.
+
+Choices with a comma before “that” are wrong, because a “that” clause is never set off by commas. The choices without “that” leave the verb “works” with no subject, so the sentence is ungrammatical.
 
 158.
 
@@ -3783,7 +4097,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “That uses …” is a clause that tells which chain is meant, so it is essential and takes no comma. It attaches directly to the noun.
+
+Choices with a comma before “that” are wrong, because a “that” clause is never set off by commas. The choices without “that” leave the verb “uses” with no subject, so the sentence is ungrammatical.
 
 159.
 
@@ -3807,7 +4123,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That combines …” is a clause that tells which exhibit space is meant, so it is essential and takes no comma. It attaches directly to the noun.
+
+Choices with a comma before “that” are wrong, because a “that” clause is never set off by commas. The choices without “that” leave the verb “combines” with no subject, so the sentence is ungrammatical.
 
 160.
 
@@ -3831,7 +4149,9 @@ Skill: Boundaries
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Vice president of arts and humanities publishing at ProQuest” renames Dan Burnstone and gives extra information, so it is set off with a comma after his name.
+
+Choice A has no punctuation. Choice B uses a semicolon, and choice D uses a colon, which cannot introduce a title like this.
 
 161.
 
@@ -3847,7 +4167,7 @@ C. job—however, no
 
 D. job however no
 
-Answer: A
+Answer: B
 
 Domain: Standard English Conventions
 
@@ -3855,7 +4175,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Conceptualizing a game is only the beginning of a video game designer’s job, however” is a complete sentence, and “No matter how good a concept is, it will never be translated…” is another. A period separates them.
+
+Choice A joins the two complete sentences with only commas (a comma splice). Choice D has no punctuation. Choice C uses a dash and a comma, which is not a standard way to join two complete sentences.
 
 162.
 
@@ -3879,7 +4201,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “That offers …” is a clause that tells which website is meant, so it is essential and takes no comma. It attaches directly to the noun.
+
+Choices with a comma before “that” are wrong, because a “that” clause is never set off by commas. The choices without “that” leave the verb “offers” with no subject, so the sentence is ungrammatical.
 
 163.
 
@@ -3903,7 +4227,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “That fosters …” is a clause that tells which hub is meant, so it is essential and takes no comma. It attaches directly to the noun.
+
+Choices with a comma before “that” are wrong, because a “that” clause is never set off by commas. The choices without “that” leave the verb “fosters” with no subject, so the sentence is ungrammatical.
 
 164.
 
@@ -3927,7 +4253,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Archaeologist Alan Hall uncovered an ancient artifact at the excavation site in Egypt” is a complete sentence, and “After detailed analysis, he found that it was over 5,000 years old” is another. A period separates them.
+
+Choice A leaves out “After,” so “detailed analysis, he found…” does not make sense. Choices B and C run the two sentences together.
 
 165.
 
@@ -3951,7 +4279,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “While video games featuring indigenous people have largely been designed without the input of the people themselves” is a dependent clause. A comma separates it from the main clause, “Lahache’s workshop is part of a developing trend.”
+
+Choice A ends the dependent clause with a period, leaving a fragment. Choice B adds “though,” which makes both parts dependent. Choice D adds “and,” which also leaves no proper main clause.
 
 166.
 
@@ -3975,7 +4305,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The most successful example of publishers responding to changing times and tastes” is one phrase in which each part describes the next, so no punctuation is needed.
+
+Choices A and C add a colon or comma that breaks this phrase apart. Choice B changes “of” to “or,” which makes no sense.
 
 167.
 
@@ -3999,7 +4331,9 @@ Skill: Boundaries
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “The economy of Jeju island … had expanded to include farming and tourism” is a complete sentence, and so is “the reliance on the seafood industry is not as strong.” A comma plus “so” joins them and shows the result.
+
+Choice A uses a semicolon followed by “so” and leaves out the verb “is.” Choice B joins two complete sentences with only a comma. Choice C has no punctuation and no verb.
 
 168.
 
@@ -4023,7 +4357,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Inexpensive to produce and market” is an introductory phrase describing broadsides. A comma separates it from the main clause, “broadsides typically responded….”
+
+Choices B and D use a semicolon after a phrase that is not a complete sentence. Choice A adds “and,” which leaves the phrase with nothing to describe.
 
 169.
 
@@ -4047,7 +4383,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The archaeologists discovered thousands of objects … that was likely a garbage disposal site” is a complete sentence. “Including buttons…, clay pipes, and an imported mineral water bottle” gives examples of the objects. A comma attaches this phrase.
+
+Choices A and D separate the “including” phrase with a period or semicolon, but it is not a complete sentence. Choice B joins two complete sentences with only a comma.
 
 170.
 
@@ -4071,7 +4409,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “In a process regulated and administered by the Society of Flavor Chemists” is an introductory phrase. A comma separates it from the main clause, “aspiring flavorists must then undergo….”
+
+Choice A leaves the introductory phrase as a fragment. Choice C adds “thus,” which is not needed and is punctuated wrongly. Choice D adds “and,” which leaves the phrase with nothing to attach to.
 
 171.
 
@@ -4095,7 +4435,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “An antique car in good condition is often more valuable than a car in poor condition” and “if the car has historical significance…, its value may remain high” are two complete sentences. A comma plus “but” joins them and shows the contrast.
+
+Choice A uses only a comma (a comma splice). Choice B has no punctuation (a run-on). Choice C leaves out the comma before “but.”
 
 172.
 
@@ -4119,7 +4461,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Though it may not have been high art” is inserted in the sentence “Caesar’s writing … has been a boon for the study of both Latin and history.” It begins with a comma after “Gallic Wars,” so it must end with a comma, followed directly by the verb “has been.”
+
+Choices A, B, and D add “it,” which gives the verb “has been” a second subject and creates an error.
 
 173.
 
@@ -4140,7 +4484,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The plants take in carbon dioxide and release oxygen, which is essential for life on Earth” is one sentence. “Oxygen” is the object of “release,” followed by the clause that describes it.
+
+Choices A, B, and D add “moreover,” which does not fit: what follows is not an additional point but a description of oxygen.
 
 174.
 
@@ -4164,7 +4510,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The tyranny of man over woman has its roots, after all, in his nobler feelings” is a complete sentence. A colon introduces a list of those feelings: “his love, his chivalry, and his desire to protect woman.”
+
+Choice A uses a semicolon, but the list is not a complete sentence. Choice B has no punctuation. Choice D adds “and they are,” which is wordy and changes the structure.
 
 175.
 
@@ -4189,7 +4537,9 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “‘Mestizo’ refers to a mixed-race heritage rather than a royal bloodline” and “the title was ultimately changed…” are both complete sentences. A comma plus “so” joins them and shows the result.
+
+Choice A has no punctuation (a run-on). Choice B uses only a comma (a comma splice). Choice C leaves out the comma before “so.”
 
 176.
 
@@ -4213,6 +4563,8 @@ Skill: Boundaries
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “From Michelangelo’s David to … Grant Wood’s iconic image … in American Gothic” is an introductory phrase. A comma separates it from the main clause, “works by human artists have favored….”
+
+Choices A, B, and C separate the introductory phrase with a period or semicolon, leaving it as a fragment.
 
 `});
