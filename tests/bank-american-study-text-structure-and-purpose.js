@@ -43,7 +43,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker first sees birches bending “to left and right,” then imagines that “some boy’s been swinging them,” a playful explanation, before noting that ice storms are the real cause.
+
+Choices B, C, and D describe ideas (loss of innocence, fleeting beauty, light and darkness) that the excerpt does not develop.
 
 
 2.
@@ -77,7 +79,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The lines say echoes repeat a “joyful sound” but “shrink from voicing care.” This shows that the world joins in happiness but not in sorrow.
+
+Choice A overstates it. Choice B is the opposite (it stresses joy’s spread). Choice D wrongly says sorrow resounds too.
 
 
 3.
@@ -110,7 +114,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker stops alone in the quiet woods to watch the snow, far from any farmhouse. The poem conveys solitude and calm reflection.
+
+Choices B, C, and D describe moods (cheer, adventure, fear) that the poem does not show.
 
 
 4.
@@ -136,7 +142,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Smith has just said that division of labor raises productivity. The underlined sentence extends that idea, saying it goes furthest in advanced societies, where one person’s job in a simple society is split among several.
+
+Choice B misreads it as history. Choice C contradicts it. Choice D describes the next sentence.
 
 
 5.
@@ -169,7 +177,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “I must go down to the seas again” shows longing, and “all I ask is a tall ship and a star” shows how simple his wishes are.
+
+Choice A focuses on loneliness, but the lines stress desire. Choice B misreads the ship as equipment. Choice C invents a contrast with turmoil.
 
 
 6.
@@ -196,7 +206,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Nietzsche compares Truth to a woman and says dogmatic philosophers, with their clumsy seriousness, failed to win her. The main point is that they misunderstood Truth.
+
+Choices A and C describe parts of the passage. Choice D is close but misses the focus on dogmatic philosophers.
 
 
 7.
@@ -221,7 +233,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined sentence begins with “However” and names a problem: AI struggles with the nuances of human language and emotion.
+
+Choice A describes the last sentence. Choice B is not stated. Choice D describes the opening sentences.
 
 
 8.
@@ -246,7 +260,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The third sentence makes a broad claim: relationships between species can return even after a long separation. The rest of the text then gives a specific example of this, with beavers using Aspens again in Europe.
+
+Choice B is wrong because the text never presents the claim as a researcher’s hypothesis. Choice C is wrong because nothing is being explained differently. Choice D is wrong because the sentence does not explain why the species were moved.
 
 
 9.
@@ -271,7 +287,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The passage explains the 10,000-hour rule: what the number is, where it appears, and why it might work.
+
+Choice B is too broad. Choice C is close but misses the specific rule. Choice D is only a side note.
 
 
 10.
@@ -296,7 +314,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Lady Macbeth first speaks in hurried repetition (“To bed, to bed!”), showing anxiety, then stresses that what is done cannot be undone.
+
+Choice B misreads the urgency. Choice C contradicts her guilt. Choice D misreads the gate.
 
 
 11.
@@ -321,7 +341,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence says exactly what is still unknown. The last sentence then says Dr. Thompson tried to answer that question but could not. So the second sentence names the uncertainty the research tried and failed to resolve.
+
+Choice A describes the first sentence. Choice B describes the third. Choice D overstates the problem as a general flaw of the method.
 
 
 12.
@@ -346,7 +368,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The third sentence makes a general point about why biodiversity recovery remains a problem. The text then introduces Dr. Chen and a study that looks at that kind of problem. So the sentence is a general claim about the challenge, not the study’s hypothesis.
+
+Choice B is wrong because the sentence is not presented as her hypothesis. Choice C describes the next sentence. Choice D is wrong because no other explanation is being challenged.
 
 
 13.
@@ -371,7 +395,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The poem describes seeing the daffodils, then says the memory of them later “flash[es] upon that inward eye” and fills the speaker’s heart. Its point is the lasting power of memory.
+
+Choice A covers only the first part. Choices B and C are not the focus.
 
 
 14.
@@ -396,7 +422,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence describes what ladies did each day (bathing, napping) and how the heat affected them, painting the slow daily life of the town.
+
+Choice A goes too far. Choice C is not a real answer. Choice D is too negative; the passage describes rather than criticizes.
 
 
 15.
@@ -421,7 +449,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. King opens with a founding principle, “all men are created equal,” then shows what it should mean for Georgia, Mississippi, and his own children.
+
+Choice A misreads the order. Choices B and C mention plans or steps, which the passage does not give.
 
 
 16.
@@ -446,7 +476,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence compares learning AI to learning a foreign language to show how hard it is.
+
+Choice A is close but misses the comparison. Choice B describes the previous sentence. Choice D describes the opening.
 
 
 17.
@@ -471,7 +503,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The third sentence makes a broad claim: relationships between species can return even after a long separation. The rest of the text then gives a specific example of this, with eels in Germany.
+
+Choice B is wrong because the text never presents the claim as a researcher’s hypothesis. Choice C is wrong because nothing is being explained differently. Choice D is wrong because the sentence does not explain why the species were moved.
 
 
 18.
@@ -502,7 +536,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The roads stand for a life choice, and the speaker “long I stood / And looked down one as far as I could,” showing careful thought.
+
+Choice A misses the decision. Choice B mentions a solution, which is not given. Choice C reverses the order.
 
 
 19.
@@ -527,7 +563,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence begins with “However” and introduces the change: a shift toward family-friendly entertainment.
+
+Choice A goes beyond the text. Choices B and D overstate the claim.
 
 
 20.
@@ -554,7 +592,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence shows Evangeline torn between fixing her past and accepting her present, which reflects the ethical concerns mentioned just before.
+
+Choice A misses the moral focus. Choice C is not discussed. Choice D does not match; she already regrets her decisions.
 
 
 21.
@@ -581,7 +621,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Looking at the albums, Kaya wants a path “wholly hers, untouched by” her ancestors’ stories. This shows her inner conflict and wish to define herself.
+
+Choice A contradicts her wish to move away from the past. Choices C and D are not the focus.
 
 
 22.
@@ -608,7 +650,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes Tim learning mechanics and artistry, then reveals he wants to innovate and open his own workshop.
+
+Choices A and D stop at his doubts. Choice B misses the learning process.
 
 
 23.
@@ -635,7 +679,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. She found the job strange, yet the triple salary made her consider it. This suggests tension between her standards and money.
+
+Choices A and C describe earlier sentences. Choice D is not stated.
 
 
 24.
@@ -660,7 +706,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second sentence says exactly what is still unknown. The last sentence then says Dr. Martinez tried to answer that question but could not. So the second sentence names the uncertainty the research tried and failed to resolve.
+
+Choice A describes the third sentence. Choices C and D are not in the text.
 
 
 25.
@@ -696,7 +744,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “That would be good both going and coming back” presents swinging on birches as satisfying both ways.
+
+Choice A misreads it as something done. Choice C misses the return to earth. Choice D invents a contrast.
 
 
 26.
@@ -723,7 +773,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Jane first notices the still house and gloomy weather, then gets the key, oil, water, and bread to prepare for a journey.
+
+Choices B, C, and D describe emotions or interactions the passage does not focus on.
 
 
 27.
@@ -748,7 +800,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence begins with “However” and says how these factors interact is not fully understood, the gap Keegan tried to fill.
+
+Choice A describes the last sentence. Choice B describes the previous sentence. Choice D describes the opening.
 
 
 28.
@@ -782,7 +836,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker calls being “somebody” “dreary” and compares it to a frog croaking its name to a bog. This criticizes the pressure of public fame.
+
+Choice A focuses only on anonymity. Choices C and D miss the criticism of fame.
 
 
 29.
@@ -819,7 +875,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The poem first describes sun, rain, and geese moving across the land, then tells the reader that the world announces “your place in the family of things.”
+
+Choices A, B, and C describe ideas (self-acceptance, despair, repentance) not in this excerpt.
 
 
 30.
@@ -844,7 +902,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Pollution efforts exist, yet illness stays high. The third sentence explains why: other factors, such as smoking and indoor pollutants, also play a role. That is another explanation for the problem continuing.
+
+Choice A is too broad. Choice B is not stated as a hypothesis. Choice C describes the next sentence.
 
 
 31.
@@ -871,7 +931,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lucy meets the ghostly figure, then decides to understand its message.
+
+Choice A says she accepts it, but she sets out to understand it. Choices B and C stop at the encounter.
 
 
 32.
@@ -907,7 +969,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The poem lists new paths and wonders but says familiar patterns keep returning with each day. Its purpose is to show the steady rhythm of life beneath new experiences.
+
+Choices B, C, and D raise topics the poem does not discuss.
 
 
 33.
@@ -934,7 +998,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence links the sea’s moods to the author’s own heart, showing a connection between her emotions and the sea.
+
+Choice A goes too far. Choices B and D miss the emotional link.
 
 
 34.
@@ -961,7 +1027,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Edward says the club is a modest gathering seeking no prestige, and that reading is no riskier than their usual chatter. He is assuring friends it will be private and harmless.
+
+Choice A contradicts “no prestige.” Choices B and D are not supported.
 
 
 35.
@@ -988,7 +1056,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence introduces an alien spacecraft and doubt about the journey, adding danger and conflict.
+
+Choice A describes earlier sentences. Choices C and D are not stated.
 
 
 36.
@@ -1015,7 +1085,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After describing a predictable town where everyone knows everyone, the sentence begins with “Yet” to show that each life still has its own stories.
+
+Choices A and B misread the houses as the focus. Choice D is not supported.
 
 
 37.
@@ -1049,7 +1121,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker praises the author’s tales as gems and songs that captivate minds.
+
+Choices A, B, and D are not supported by the poem.
 
 
 38.
@@ -1076,7 +1150,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Adrian explores the mansion and finds a room and diary, then decides to face the ghost.
+
+Choice A stops at the diary. Choice B reverses the order. Choice D says he meets the ghost, but he is only preparing to.
 
 
 39.
@@ -1103,7 +1179,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Amelia says the mission is not about fame or flashiness but about discovery.
+
+Choices A and D contradict her. Choice B misses her main point.
 
 
 40.
@@ -1128,7 +1206,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence raises concern about injuries, and the next sentence says Saper started his study in response to these concerns.
+
+Choice A describes the first sentence. Choices C and D are not in the text.
 
 
 41.
@@ -1163,7 +1243,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The lines call the leaves dancers in “choreographed chaos,” giving them human qualities.
+
+Choices A, B, and C misread the joyful dance image.
 
 
 42.
@@ -1197,7 +1279,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker praises the historian’s pen for revealing truths and keeping the past alive.
+
+Choices B, C, and D are not supported.
 
 
 43.
@@ -1224,7 +1308,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Corin watches the theft from hiding, then decides to go on a quest to recover the Moonstone.
+
+Choices A, B, and D miss his decision at the end.
 
 
 44.
@@ -1249,7 +1335,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The third sentence makes a broad claim: relationships between species can return even after a long separation. The rest of the text then gives a specific example of this, with otters affecting cane toads in Australia.
+
+Choice A is wrong because the claim is not presented as Dr. Collins’s premise. Choice C is wrong because no observation is being explained differently. Choice D is wrong because the sentence does not explain why the species moved.
 
 
 45.
@@ -1274,7 +1362,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence says exactly what is still unknown. The last sentence then says Dr. Lee tried to answer that question but could not. So the second sentence names the uncertainty the research tried and failed to resolve.
+
+Choice A describes the third sentence. Choice B is too general. Choice D is wrong because her study did not produce clear findings.
 
 
 46.
@@ -1299,7 +1389,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The third sentence makes a general point about why plastic pollution remains a problem. The text then introduces Dr. Lee and a study that looks at that kind of problem. So the sentence is a general claim about the challenge, not the study’s hypothesis.
+
+Choice B is wrong because the sentence is not his hypothesis. Choice C describes the next sentence. Choice D is wrong because no competing explanation is offered.
 
 
 47.
@@ -1324,7 +1416,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Freud calls dreams “the royal road to the unconscious” and explains how they reveal hidden desires.
+
+Choices B, C, and D each focus on one detail.
 
 
 48.
@@ -1349,7 +1443,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The memories of “forgotten dreams” ring loudly as she stands at the edge, adding to the storm inside her.
+
+Choice A describes the next sentences. Choice B is not a real answer. Choice D is not supported.
 
 
 49.
@@ -1374,7 +1470,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Elizabeth reflects on how pride and Lydia’s volatile behavior affect the family’s social standing.
+
+Choices A and D focus only on pride. Choice B misses the effect on social standing.
 
 
 50.
@@ -1399,7 +1497,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Elizabeth says she loves few people and doubts human character. The purpose is to express her skepticism about people.
+
+Choices B, C, and D focus on secondary ideas.
 
 
 51.
@@ -1424,7 +1524,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence names what is unclear: how environmental change affects marine bacteria. Kipling’s team tried to study this but could not reach a firm conclusion.
+
+Choice A describes the last sentence. Choice B contradicts the inconclusive result. Choice D misstates the question.
 
 
 52.
@@ -1449,7 +1551,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The third sentence makes a broad claim: relationships between species can return even after a long separation. The rest of the text then gives a specific example of this, with fig wasps pollinating California figs.
+
+Choice B is wrong because the text never presents the claim as a researcher’s hypothesis. Choice C is wrong because nothing is being explained differently. Choice D is wrong because the sentence does not explain why the species were moved.
 
 
 53.
@@ -1474,7 +1578,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker describes Death “kindly” stopping for her and riding with her, which shows a calm journey toward accepting death.
+
+Choices A and B are too broad. Choice D is not argued.
 
 
 54.
@@ -1499,7 +1605,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The poem describes hope as a bird that lives in the soul and sings without stopping, a comforting presence.
+
+Choices A and D add ideas not stated. Choice B is too broad.
 
 
 55.
@@ -1524,7 +1632,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The poem first describes hope as a singing bird, then says it sings sweetest in a storm and is hard to silence.
+
+Choices B, C, and D misread the poem’s order or tone.
 
 
 56.
@@ -1549,7 +1659,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The second sentence describes the problem of keeping temperature and pressure high enough, which Martinez’s team is trying to solve.
+
+Choice A describes the first sentence. Choice B is not stated. Choice D is too general.
 
 
 57.
@@ -1576,7 +1688,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Grace decodes the cipher and uncovers a secret, then is thrown into intrigue and danger.
+
+Choices A, B, and D miss the danger that follows.
 
 
 58.
@@ -1603,7 +1717,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The ocean echoes Evelyn’s feeling of being adrift, which reflects her creative block.
+
+Choice A describes her past skill. Choices B and C are not supported.
 
 
 59.
@@ -1638,7 +1754,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The lines describe raindrops as notes in a symphony, presenting rain as music.
+
+Choices A, C, and D misread the musical image.
 
 
 60.
@@ -1665,7 +1783,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence describes how some birds behaved boldly and others cautiously.
+
+Choice A focuses on the number of species, not behavior. Choices B and D are not supported.
 
 
 61.
@@ -1692,7 +1812,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The previous sentence says the barren landscape reflected her solitude. The underlined sentence illustrates that idea with specific features: the craters, the plants, the sky.
+
+Choices A, C, and D are not about reflecting her feelings.
 
 
 62.
@@ -1717,7 +1839,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Temperatures are rising, “Yet” some regions have harsher winters. That is a puzzle, and Davis tries to explain it.
+
+Choice A goes too far; the text does not deny warming. Choice B is not stated. Choice D is too broad.
 
 
 63.
@@ -1742,7 +1866,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes what Carson’s work showed and then its effect: a DDT ban and an environmental movement.
+
+Choice A misses the impact. Choice C is not the main focus. Choice D covers only one result.
 
 
 64.
@@ -1774,7 +1900,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker begins “many and many a year ago,” then describes Annabel Lee and her love for him.
+
+Choices B, C, and D misread the stanza’s order or content.
 
 
 65.
@@ -1801,7 +1929,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The key sentence says her gift was a “double-edged sword,” and the dark memories that threaten to consume her show the downside.
+
+Choices B and D are not the point. Choice C is the opposite of the sentence’s point.
 
 
 66.
@@ -1828,7 +1958,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Gwen finds and opens the letter, then is stunned as its revelations rewrite her understanding of her life.
+
+Choice B misses the discovery. Choice C misses the letter. Choice D stops at the find.
 
 
 67.
@@ -1860,7 +1992,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The poem first describes a lively cosmos, then says even stars “must face the end.”
+
+Choice B misreads the song. Choice C misses the end. Choice D is too neutral.
 
 
 68.
@@ -1885,7 +2019,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence describes how the study was done: 1,000 subjects, diet records, and tests over five years.
+
+Choice A describes the last sentence. Choices B and D are not the sentence’s role.
 
 
 69.
@@ -1912,7 +2048,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Victor worked obsessively and gave up his health, only to feel horror when he succeeded. This shows the cost of obsession and ambition.
+
+Choice B is not the focus. Choice C is not described. Choice D describes the change but misses its cause.
 
 
 70.
@@ -1937,7 +2075,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The third sentence makes a broad claim: relationships between species can return even after a long separation. The rest of the text then gives a specific example of this, with mosquitoes and carp in North America.
+
+Choice B is wrong because the text never presents the claim as a researcher’s hypothesis. Choice C is wrong because nothing is being explained differently. Choice D is wrong because the sentence does not explain why the species were moved.
 
 
 71.
@@ -1962,7 +2102,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence begins with “Yet” and names a barrier: renewable sources are intermittent.
+
+Choice A describes the last sentence. Choice B describes the previous sentences. Choice D is not discussed.
 
 
 72.
@@ -1987,7 +2129,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The third sentence makes a broad claim: relationships between species can return even after a long separation. The rest of the text then gives a specific example of this, with beetles and sequoias in China.
+
+Choice B is wrong because the text never presents the claim as a researcher’s hypothesis. Choice C is wrong because nothing is being explained differently. Choice D is wrong because the sentence does not explain why the species were moved.
 
 
 73.
@@ -2012,7 +2156,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second sentence says exactly what is still unknown. The last sentence then says Dr. Johnson tried to answer that question but could not. So the second sentence names the uncertainty the research tried and failed to resolve.
+
+Choice A describes the first sentence. Choice C describes the third. Choice D misstates the sentence’s point.
 
 
 74.
@@ -2045,7 +2191,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each stanza begins “Hold fast to dreams” and then warns what life becomes without them.
+
+Choices B, C, and D misread the poem.
 
 
 75.
@@ -2074,7 +2222,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Rage, rage against the dying of the light” urges fighting against the loss of life.
+
+Choice A goes too far. Choice B is the opposite. Choice D is not discussed.
 
 
 76.
@@ -2101,7 +2251,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Taking “the one less traveled by” made “all the difference,” praising the unusual path.
+
+Choices A, B, and C miss the focus on the unusual choice.
 
 
 77.
@@ -2133,7 +2285,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The bells’ “melancholy menace” makes people “shiver with affright” at night.
+
+Choice B misses the fear. Choices C and D are not discussed.
 
 
 78.
@@ -2160,7 +2314,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Janie “had to pry around that universe and ask,” showing curiosity and a desire to know.
+
+Choices A and C give the wrong emotion. Choice D is not supported.
 
 
 79.
@@ -2191,7 +2347,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker rejects demands to be good and to repent, then offers a new standard: let yourself love what you love.
+
+Choice A has no examples. Choice B is close but the poem speaks directly to the reader. Choice D is not supported.
 
 
 80.
@@ -2219,7 +2377,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The woods are tempting, “But I have promises to keep.” The speaker chooses duty and keeps going.
+
+Choice B misses the turn. Choice C is close but does not capture the decision to keep going. Choice D is too literal.
 
 
 81.
@@ -2244,7 +2404,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text explains two rulings: Plessy set up “separate but equal” and Brown overturned it. It gives a short history of school segregation.
+
+Choices B and C are not supported. Choice D adds praise not in the text.
 
 
 82.
@@ -2271,7 +2433,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “To see and to be seen is the great world’s law” states the rule that society expects showy displays.
+
+Choice A describes the earlier lines. Choice C is close but the line states a rule rather than a criticism. Choice D is not shown.
 
 
 83.
@@ -2298,7 +2462,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker rides with Death in a carriage, then they pass the school, the fields, and the setting sun.
+
+Choices B, C, and D misread the poem’s order.
 
 
 84.
@@ -2325,7 +2491,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Despite hurtful words and hatred, the speaker says “still, like air, I’ll rise.”
+
+Choices A, C, and D miss the focus on resilience.
 
 
 85.
@@ -2350,7 +2518,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second sentence says exactly what is still unknown. The last sentence then says Dr. Adams tried to answer that question but could not. So the second sentence names the uncertainty the research tried and failed to resolve.
+
+Choice A describes the first sentence. Choice C misstates the relationship. Choice D describes the last sentence.
 
 
 86.
@@ -2375,7 +2545,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The third sentence makes a general claim: greenhouse gases are a factor behind extreme weather. Rogers’s study then examines this link.
+
+Choice B is wrong because it is not stated as a hypothesis. Choice C is wrong because there is no other explanation. Choice D describes the next sentence.
 
 
 87.
@@ -2402,7 +2574,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. She decides to “give myself permission to be intelligent.” This shows her determination to embrace her intelligence.
+
+Choices B and C are not the focus. Choice D misreads “permission.”
 
 
 88.
@@ -2427,7 +2601,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence begins with “However” and names a problem: AI struggles with the nuances of human language and emotion.
+
+Choice A describes the last sentence. Choice B is not stated. Choice D describes the opening sentences.
 
 
 89.
@@ -2452,7 +2628,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The fog comes “on little cat feet” and sits “on silent haunches,” giving it a quiet, cat-like personality.
+
+Choices B, C, and D miss the comparison to a cat.
 
 
 90.
@@ -2479,7 +2657,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker sees bent birches, then gives two explanations: a boy swinging them, or ice storms.
+
+Choices B, C, and D misread the poem’s structure.
 
 
 91.
@@ -2504,7 +2684,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Nora feels stifled and does not want to be “just a doll” in her house. She is unhappy with her narrow role.
+
+Choice B is too broad. Choice C is too vague. Choice D adds “professional,” which is not stated.
 
 
 92.
@@ -2535,7 +2717,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The noise “deafened” Pierre and the sights “confused his mind,” showing his disorientation.
+
+Choice A misses Pierre. Choice B describes the next sentence. Choice C is not stated.
 
 
 93.
@@ -2562,7 +2746,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The scene makes Holden’s “heart ache,” and he wants to keep Allie in that moment. This shows a deep connection.
+
+Choices A and B miss the emotion. Choice D is not supported.
 
 
 94.
@@ -2589,7 +2775,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Gradgrind is “a man of facts and calculations” who measures everything. The text characterizes his strict, literal approach.
+
+Choices A, C, and D each focus on details, not the point.
 
 
 95.
@@ -2618,7 +2806,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. James says Americans think France is Paris, but there is much more, so he sets out for Tours to see it.
+
+Choice B is not detailed. Choice C overstates it. Choice D invents disappointment.
 
 
 96.
@@ -2645,7 +2835,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Walton writes to assure his sister, who had “evil forebodings,” that he is safe and confident.
+
+Choice A misses the purpose. Choice B is wrong because he reassures her, not himself. Choice D is not stated.
 
 
 97.
@@ -2672,7 +2864,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Clinton calls suffrage a “war” because it was long and divisive, but a “bloodless” one fought without guns.
+
+Choices A, C, and D are not supported.
 
 
 98.
@@ -2699,7 +2893,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The paragraph describes the hills, station, and bar, then places the American and the girl at a table.
+
+Choice B focuses on a detail. Choice C is wrong because no action happens. Choice D misreads the hills.
 
 
 99.
@@ -2726,7 +2922,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The essay says Marlowe’s influence on Shakespeare is underappreciated and points to his history play as an example.
+
+Choice A goes too far. Choice B is too broad. Choice D is not stated.
 
 
 100.
@@ -2748,7 +2946,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence says she caught a sign of Miles being awake, “but not in the form I had expected.” The next sentence shows what it was: his cheerful voice.
+
+Choices A, B, and D misread the sentence’s role.
 
 
 101.
@@ -2773,7 +2973,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The question (about a boat’s value) does not match the passage, but it can still be answered. Exponential decay means the value drops by the same percent of the current value each period. Choice C says 7% of the prior year’s value.
+
+Choices A and B describe a fixed dollar drop each period, which is linear. Choice D uses 7% of the original value, also a fixed amount, which is linear.
 
 
 102.
@@ -2798,7 +3000,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The previous sentence mentions iron bolts and pins at the sites. The last sentence shows how archaeologists understood them: Denys’s account revealed that fishing crews traded ship parts for furs.
+
+Choice A is wrong because the claim is supported, not reconsidered. Choice C is wrong because it was not a misinterpretation. Choice D misses the role.
 
 
 103.
@@ -2823,7 +3027,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. When microbes die, they can decay into PAHs. This suggests the PAHs in the meteorite could have a living source.
+
+Choices B, C, and D are not supported.
 
 
 104.
@@ -2848,7 +3054,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author says ordinary readers see only the sensational side of science, and he will discuss other aspects, such as its value in shaping a scientific habit of mind.
+
+Choice A overstates it. Choice B is too strong. Choice C is not his focus.
 
 
 105.
@@ -2882,7 +3090,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Laughter and song are echoed by the world, but weeping and sighing are ignored. The poem claims positive emotions are welcomed and negative ones shunned.
+
+Choices A, B, and C are not argued.
 
 
 106.
@@ -2907,7 +3117,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The other soldiers are “despondent and muttering,” “Yet the youth smiled.” The sentence contrasts his mood with theirs.
+
+Choices B and D describe the other soldiers. Choice C is not the focus.
 
 
 107.
@@ -2932,7 +3144,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives the common view that big projects needed an elite class, then a canal built by a classless society that challenges it.
+
+Choices A, C, and D misread the structure.
 
 
 108.
@@ -2957,7 +3171,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Edna begins “to realize her position in the universe” and her relations to the world within and around her.
+
+Choice A is only a detail. Choices B and D are not supported.
 
 
 109.
@@ -2982,7 +3198,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence names Bowen’s traits: good scholar, fun-loving, paleontology hobby. The next sentence explains the hobby in detail.
+
+Choices B and C invent a conflict. Choice D misreads the sentence.
 
 
 110.
@@ -3007,7 +3225,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. She can’t get used to so few dishes because she grew up in a large family. This links her present to her past.
+
+Choice B misreads the next sentence. Choice C is wrong because the focus is the past, not the future. Choice D is not supported.
 
 
 111.
@@ -3032,7 +3252,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Kavanaugh claims the NCAA’s model would be illegal in other industries, then gives examples of restaurants, law firms, hospitals, and others.
+
+Choice A gives no plan. Choice B is wrong because he does not condemn the other industries. Choice D misreads the structure.
 
 
 112.
@@ -3057,7 +3279,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the novel, though fictional, offers “a revealing glimpse” into real literary history.
+
+Choices B and C are too narrow. Choice D is too broad.
 
 
 113.
@@ -3082,7 +3306,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence contrasts mantle rocks at the surface (dark green) with those in the mantle (glowing hot).
+
+Choice A is about pressure, which comes later. Choice B is not stated. Choice C compares with other rocks, which is not in the text.
 
 
 114.
@@ -3116,7 +3342,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker grows tired of the charts and lecture, then walks out to look silently at the stars.
+
+Choices A, B, and C misread the poem’s structure.
 
 
 115.
@@ -3141,7 +3369,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes the house and its row, then shows Anna managing everything.
+
+Choices A, B, and C are not supported.
 
 
 116.
@@ -3174,7 +3404,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Tired of questioning himself, the speaker stands at a ship’s prow as it carries him forward. This shows he has little control over his course.
+
+Choice A misreads the speed. Choice B is not shown. Choice D is wrong because he is seeking calm, not answers.
 
 
 117.
@@ -3205,7 +3437,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Repeating “I shall not live in vain” stresses how strongly she feels about helping others.
+
+Choices B, C, and D are not supported.
 
 
 118.
@@ -3230,6 +3464,8 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Calling veganism “much more than a diet” shows that many vegans see things beyond food, such as animal rights and exercise, as part of it.
+
+Choices A, B, and D are not stated.
 
 `});
