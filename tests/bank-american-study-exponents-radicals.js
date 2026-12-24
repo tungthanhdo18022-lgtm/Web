@@ -34,7 +34,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Shifting a graph 6 units right means replacing x with x − 6: g(x) = f(x − 6) = 2√(2(x − 6)) − 5.
+
+Choice B replaces only the x inside, not 2x. Choice D shifts the graph down.
 
 
 2.
@@ -51,7 +53,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 81. (1/3)√x = 3, so √x = 9 and x = 81.
 
 
 3.
@@ -71,7 +73,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. The vertices are (2, 2) and (5, 3). The squared distance is (5 − 2)² + (3 − 2)² = 9 + 1 = 10, so d = 10.
 
 
 4.
@@ -96,7 +98,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. With a = 4: √(x² − 9) = 4, so x² − 9 = 16 and x² = 25. Since x < 0, x = −5, and x − 5 = −10.
+
+Choice C gives x itself. Choice A uses x = −8.
 
 
 5.
@@ -121,7 +125,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Divide by 2π: T/(2π) = √(m/k). Square both sides: T²/(4π²) = m/k. So m = T²k/(4π²).
+
+Choices A and B do not square 2π correctly.
 
 
 6.
@@ -138,7 +144,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10/3. p^(2/3) = p^(t/5), so 2/3 = t/5 and t = 10/3.
 
 
 7.
@@ -163,7 +169,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Square both sides: x − 3 = 9 − 6√x + x. Then 6√x = 12, so √x = 2 and x = 4. Check: √1 = 1 and 3 − 2 = 1. So √(x − 3) = 1.
 
 
 8.
@@ -188,7 +194,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Square both sides: 12x = x² + 6x + 9, so x² − 6x + 9 = 0, which is (x − 3)² = 0. x = 3. Check: √36 = 6 = 3 + 3.
 
 
 9.
@@ -203,7 +209,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 19/3. Complete the square: (x − 3)² = 19, so x = 3 ± √19. Then a = 3, b = 19, and b/a = 19/3.
 
 
 10.
@@ -226,7 +232,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A power of 3/2 means the square root of the cube: (x² − 4)^(3/2) = √((x² − 4)³).
+
+Choices A and B wrongly distribute the power. Choice D is a power of 2/3.
 
 
 11.
@@ -249,7 +257,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Square both sides: x² = 4x − 3, so x² − 4x + 3 = 0 and (x − 1)(x − 3) = 0. Both check: √1 = 1 and √9 = 3. The set is {1, 3}.
 
 
 12.
@@ -272,7 +280,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x² + 4(2x + 4) = x² + 8x + 16 = (x + 4)². Since x + 4 ≥ 0, the square root is x + 4.
 
 
 13.
@@ -300,7 +308,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Check each value. x = 5: √9 + 2 = 5 ✓. x = −2: √16 + 2 = 6, not −2. x = 1: √13 + 2 is not 1. Only III works.
 
 
 14.
@@ -315,7 +323,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. Square both sides: x² − 8x + 16 = x + 2, so x² − 9x + 14 = 0 and x = 2 or 7. At x = 2, the left side is −2, but a square root is never negative, so x = 7.
 
 
 15.
@@ -343,7 +351,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Square both sides: 4x² − 12x + 9 = 14 − 4x, so 4x² − 8x − 5 = 0 and (2x − 5)(2x + 1) = 0. x = 5/2 checks (2 = √4). x = −1/2 gives −4 on the left, so it is extraneous. x = 0 gives −3 ≠ √14.
 
 
 16.
@@ -358,7 +366,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. (x + y)^(3/2) = 27 = 9^(3/2), so x + y = 9 and (x + y)^(1/2) = 3.
 
 
 17.
@@ -381,7 +389,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² + 8x + 16 = (x + 4)². The fourth root of (x + 4)² is (x + 4)^(2/4) = (x + 4)^(1/2).
 
 
 18.
@@ -396,7 +404,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 117. Square both sides: x + 4 = 121, so x = 117.
 
 
 19.
@@ -419,7 +427,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Square both sides: 5x = 100, so x = 20. A negative x would make 5x negative, which has no real square root.
+
+Choice A divides 10 by 5.
 
 
 20.
@@ -442,7 +452,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. √x = 3 − b, and a square root cannot be negative, so 3 − b ≥ 0 and b ≤ 3. Only b = 1 works.
 
 
 21.
@@ -465,7 +475,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. √(x⁴y) = x²√y and (xy^(1/4))² = x²√y. So 2x²√y = 8, giving x²√y = 4. Square both sides: x⁴y = 16.
 
 
 22.
@@ -490,7 +500,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Square both sides: x = x² − 12x + 36, so x² − 13x + 36 = 0 and x = 4 or 9. Check: √9 = 3 = 9 − 6 ✓, but √4 = 2 ≠ −2. Only x = 9.
+
+Choice D keeps the extraneous root 4.
 
 
 23.
@@ -505,7 +517,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. Square both sides: x = 16.
 
 
 24.
@@ -528,7 +540,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x^(3/5) × x^(1/5) = x^(4/5).
+
+Choice C multiplies the exponents.
 
 
 25.
@@ -543,7 +557,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13. Quadratic formula: x = (5 ± √(25 − 12))/2 = (5 ± √13)/2, so k = 13.
 
 
 26.
@@ -566,7 +580,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 5 × 5^(1/3) = 5^(1 + 1/3) = 5^(4/3).
 
 
 27.
@@ -581,7 +595,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13. x² − 6x − 4 = 0 gives (x − 3)² = 13, so x = 3 ± √13. The positive solution is 3 + √13, so b = 13.
 
 
 28.
@@ -604,7 +618,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. √((x + 2)²) = |x + 2|, which equals x + 2 only when x + 2 ≥ 0, that is, x ≥ −2. x = −3 fails: the left side is 1 and the right side is −1.
 
 
 29.
@@ -627,7 +641,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x² + 6x + 9 = (x + 3)², and x + 3 > 0, so the square root is x + 3.
 
 
 30.
@@ -650,7 +664,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. √16 = 4 and √(a¹⁶) = a⁸ (halve the exponent), so the result is 4a⁸.
+
+Choice A takes the fourth root of the a part.
 
 
 31.
@@ -665,7 +681,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. 5x = 5(2√3) = 10√3 = √3·y, so y = 10.
 
 
 32.
@@ -680,7 +696,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. 1/√50 > 2/m means m > 2√50 = √200 ≈ 14.14. The least integer is 15.
 
 
 33.
@@ -703,7 +719,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 24y⁻²/x⁻² = 24x²/y². So 3x/y² = 24x²/y², which gives 3x = 24x² and x = 1/8 (x ≠ 0).
 
 
 34.
@@ -726,7 +742,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Square both sides: x² + 16 = x² + 4x + 4, so 4x = 12 and x = 3. Check: √25 = 5 = 3 + 2 ✓.
 
 
 35.
@@ -749,7 +765,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Set the numerator to 0: x√2 + 5x = 4, so x(√2 + 5) = 4 and x = 4/(√2 + 5).
 
 
 36.
@@ -772,7 +788,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. √81 + √36 = 9 + 6 = 15.
+
+Choice A adds under the root, which is not allowed.
 
 
 37.
@@ -787,7 +805,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. 2w = 6√5 and √20 = 2√5, so 2w − √20 = 4√5 = √80. Then 8y = 80 and y = 10.
 
 
 38.
@@ -810,7 +828,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. p^(1/3) × p^(1/2) = p^(5/6) = ⁶√(p⁵). So the expression is 3·⁶√(p⁵).
+
+Choice B puts the 3 inside the root.
 
 39.
 
@@ -832,7 +852,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. m/12 = (d/93)^(3/2). Raise both sides to the 2/3 power: (m/12)^(2/3) = d/93, so d = 93(m/12)^(2/3).
 
 40.
 
@@ -854,7 +874,9 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (√x)⁴ = x² = 25, so x = ±5. But √x needs x ≥ 0, so only x = 5.
+
+Choice C ignores that √x is undefined for x = −5.
 
 41.
 
@@ -876,7 +898,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 4^(4x) = (2^(2x))⁴. So (2^(2x))⁴ = 64a⁴, and taking fourth roots gives 2^(2x) = 64^(1/4)·a = 2√2·a = √8·a. So n = √8.
 
 42.
 
@@ -890,7 +912,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. 4 × 2^(y−2) = 2² × 2^(y−2) = 2^y, and 32^x = 2^(5x). So y = 5x and y/x = 5.
 
 43.
 
@@ -904,7 +926,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. Cube both sides: 9r/2 = r³/8, so 36r = r³ and r² = 36. With r > 0, r = 6.
 
 44.
 
@@ -926,6 +948,6 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x^(24a) = x^8, so 24a = 8 and a = 1/3.
 
 `});

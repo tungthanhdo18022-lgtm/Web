@@ -34,7 +34,9 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. F(27) = 120,000 + 4,600(27) = 120,000 + 124,200 = 244,200.
+
+Choice A is only the worker cost.
 
 
 2.
@@ -51,7 +53,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 46. 1/(x − 11) = 1/35, so x − 11 = 35 and x = 46.
 
 
 3.
@@ -76,7 +78,9 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The slope is −75: the distance decreases by 75 million miles each year, so the galaxy approaches Earth.
+
+In 1970 the distance was 380,000 million miles (C).
 
 
 4.
@@ -95,7 +99,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2.5. Set y = 0: 1/(x − 3) = −2, so x − 3 = −1/2 and x = 2.5.
 
 
 5.
@@ -120,7 +124,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(6) = 2c + 2 = −6, so c = −4. Then f(−9) = (−4/3)(−9) + 2 = 12 + 2 = 14.
 
 
 6.
@@ -135,7 +139,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7.25. a = (9 − 6)/(8 − (−4)) = 3/12 = 1/4. From f(8) = 2 + b = 9, b = 7. a + b = 7.25.
 
 
 7.
@@ -158,7 +162,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 5x + 55 = 0, so x = −11. The x-intercept is (−11, 0).
 
 
 8.
@@ -181,7 +185,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (5k + 3)/4 = 12, so 5k + 3 = 48 and k = 9.
 
 
 9.
@@ -210,7 +214,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(0) = −14 and f increases by 5 for each 1 in x. So f(x) = 5x − 14.
 
 
 10.
@@ -233,7 +237,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(4) = 5 and g(4) = −3. 3(5) − (−3) = 18.
 
 
 11.
@@ -258,7 +262,9 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The graph of g(x) − 5 has slope 5/6 and y-intercept 3. So g(x) − 5 = (5/6)x + 3 and g(x) = (5/6)x + 8.
+
+Choice C is the graph’s own equation, not g.
 
 
 12.
@@ -283,7 +289,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Draw the horizontal line y = 2.5. It crosses the graph of f at 3 points.
 
 
 13.
@@ -308,7 +314,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. g is f shifted up 2. From the graph, f(0) = 3 and f(1) = −2, so g(0) = 5 and g(1) = 0.
 
 
 14.
@@ -340,7 +346,9 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(3) = 0, so x = 3 is a zero and x − 3 is a factor.
+
+f(−2), f(0), and f(5) are not 0.
 
 
 15.
@@ -365,7 +373,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The graph y = f(x) + 3 has slope −2 and y-intercept −2. So f(x) + 3 = −2x − 2 and f(x) = −2x − 5.
 
 
 16.
@@ -382,7 +390,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 106. 2x − 141 = 71, so 2x = 212 and x = 106.
 
 
 17.
@@ -397,7 +405,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. f(2) = 4 and g(2) = 4. 3(4) − 4 = 8.
 
 
 18.
@@ -420,7 +428,9 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The slope must be 3/4, and f(12) = (3/4)(12) + 9 = 18 ✓.
+
+Choice D gives f(12) = 7.5. Choices A and B have the wrong slope.
 
 
 19.
@@ -447,7 +457,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f rises steeply through (3, 0), and g(x) = −2x + 4 crosses the x-axis at (2, 0). At x = 2, f is negative and g is 0. At x = 3, f is 0 and g is −2. So they cross between x = 2 and x = 3, where y < 0. That point is in Quadrant IV.
 
 
 20.
