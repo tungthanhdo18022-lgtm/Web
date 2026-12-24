@@ -32,7 +32,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Divide both sides by 6: y = 2.
 
 
 2.
@@ -55,7 +55,9 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 4.50 ÷ 1.50 = 3 late days. Fees start after 14 days, so the book was kept 14 + 3 = 17 days.
+
+Choice A forgets to divide, and Choice C forgets the late days.
 
 
 3.
@@ -70,7 +72,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/8. c/11 = 8, so 11/c is its reciprocal, 1/8.
 
 
 4.
@@ -87,7 +89,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Cross-multiply: x(x + 8) = 48, so x² + 8x − 48 = 0 and (x + 12)(x − 4) = 0. The positive solution is 4.
 
 
 5.
@@ -112,7 +114,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Add 4 to both sides: 6x = 30.
 
 
 6.
@@ -135,7 +137,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 3x = 9, so x = 3 and 2x + 8 = 14.
 
 
 7.
@@ -150,7 +152,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13. 13a/(kb) = (13/k)(a/b) = (13/k)(6.5) = 6.5, so 13/k = 1 and k = 13.
 
 
 8.
@@ -173,7 +175,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cross-multiply: 3(x + 12) = 21x, so 36 = 18x and x = 2. Then 5x = 10.
 
 
 9.
@@ -189,7 +191,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.5. The left side is w. The right side is w/4 − 1/8 + w = (5/4)w − 1/8. So w = (5/4)w − 1/8, which gives (1/4)w = 1/8 and w = 1/2.
 
 
 10.
@@ -213,7 +215,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cross-multiply: 2(4k) = 5m(7n), so 8k = 35mn and m = 8k/(35n).
 
 
 11.
@@ -236,7 +238,9 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The candle lost 18 − 12 = 6 inches. 6 ÷ 1.5 = 4 half-hours, which is 2 hours.
+
+Choice C counts half-hours, not hours.
 
 
 12.
@@ -251,7 +255,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 160. d + n = 400 and 0.10d + 0.05n = 32. Multiply the second equation by 20: 2d + n = 640. Subtract the first: d = 240, so n = 160.
 
 
 13.
@@ -268,7 +272,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3.4. Rewrite the system: 12x − 51y = 144 and 0.8x − py = 1.2. No solution means the lines are parallel: 12/0.8 = 51/p. 15 = 51/p, so p = 3.4. (The constants give 144/1.2 = 120 ≠ 15, so the lines are not the same.)
 
 
 14.
@@ -291,7 +295,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. y = 12 + 7(−3) = 12 − 21 = −9.
 
 
 15.
@@ -307,7 +311,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. Cross-multiply: x(x − 12) = 64, so x² − 12x − 64 = 0 and (x − 16)(x + 4) = 0. The positive solution is 16.
 
 
 16.
@@ -330,7 +334,9 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Test (11, 5): 4(11) − 9(5) = 44 − 45 = −1 ✓.
+
+(9, 4) gives 0, (7, 3) gives 1, and (−2, 1) gives −17.
 
 
 17.
@@ -345,7 +351,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. 2x − 3 = 11 or 2x − 3 = −11, so x = 7 or x = −4. The positive solution is 7.
 
 
 18.
@@ -362,7 +368,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. Left side: 5x + 15 − 6 + 3x = 8x + 9. 8x + 9 = px + 7 has no solution when the x-coefficients match and the constants differ, so p = 8.
 
 
 19.
@@ -387,7 +393,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Infinitely many solutions requires both sides to be identical. The constants already match (−4), so 4c = 1 and c = 1/4.
 
 
 20.
@@ -410,7 +416,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Let u = x − 1. Then 4u = 8u + 7, so −4u = 7 and u = −7/4.
 
 
 21.
@@ -433,7 +439,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. An absolute value equals 0 only when the inside is 0: x + 3 = 0 gives the single solution x = −3.
 
 
 22.
@@ -448,7 +454,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.5. a = F/m = 30/60 = 0.5 m/s².
 
 
 23.
@@ -466,7 +472,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/8. Infinitely many solutions means the first equation is a multiple of the second. 16/64 = 1/4, so a = 3/4 and b = 2/4 = 1/2. ab = 3/8.
 
 
 24.
@@ -491,7 +497,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 24x − 10 = 3mx − 12. No solution requires equal x-coefficients with different constants: 3m = 24, so m = 8.
 
 
 25.
@@ -508,7 +514,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5/4. Left side: (3/15)x = (1/5)x. Right side: 2/12 + 1/12 = 1/4. So x = 5/4.
 
 
 26.
@@ -531,7 +537,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 3x − x = 5 − 7, so 2x = −2 and x = −1.
 
 
 27.
@@ -556,7 +562,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Add 11 to both sides: 7x = 28.
 
 
 28.
@@ -579,7 +585,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 171.3 + 55t = 400, so 55t = 228.7 and t ≈ 4.16 hours.
 
 
 29.
@@ -602,7 +608,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Let u = x − 3: 7u − 39 = 6u, so u = 39.
 
 
 30.
@@ -625,7 +631,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 2x + 4 is half of 4x + 8. So 2x + 4 = 16/2 = 8.
 
 
 31.
@@ -650,7 +656,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 5x − 15 = 10x + 5, so −5x = 20 and x = −4.
 
 
 32.
@@ -673,7 +679,9 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 36 ÷ 0.05 = 720 kWh.
+
+Choice B multiplies 36 by 0.05.
 
 
 33.
@@ -698,7 +706,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 7t + 13/5 − 3t = 4, so 4t = 4 − 13/5 = 7/5 and t = 7/20.
 
 
 34.
@@ -715,7 +723,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/3. 5x + 5 = 6 + 2x, so 3x = 1 and x = 1/3.
 
 
 35.
@@ -741,7 +749,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The second equation must be 1.5 times the first (3 = 1.5 × 2 and 7.5 = 1.5 × 5), so d = 1.5 × 1 = 1.5.
 
 
 36.
@@ -766,7 +774,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 2 − 2x = x + 10, so −3x = 8 and x = −8/3.
 
 
 37.
@@ -789,7 +797,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 9n = −36, so n = −4.
 
 
 38.
@@ -812,7 +820,9 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 10v = 6t + 3,310, so v = (3/5)t + 331.
+
+Choices C and D still have v on the right side.
 
 
 39.
@@ -827,7 +837,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2.5. 158 − 38 = 120 dollars for labor. 120 ÷ 12 = 10 quarter-hours, which is 2.5 hours.
 
 
 40.
@@ -850,7 +860,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 3 − 3x = −3x + b. The x-terms cancel, leaving 3 = b. No solution means this is false, so b ≠ 3.
 
 
 41.
@@ -874,7 +884,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Factor: x¹⁴(x² − 1) = k·x¹⁴(x − 1). Since x > 1, divide: k = (x² − 1)/(x − 1) = x + 1.
 
 
 42.
@@ -891,7 +901,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 35. The two labeled angles are vertical angles, so they are equal: 2x − 10 = 60, which gives x = 35.
 
 
 43.
@@ -906,7 +916,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. (1/2)(2ax − 4) = ax − 2 = 3, so ax = 5 and 4ax = 20.
 
 
 44.
@@ -929,7 +939,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Left side: 3x + a − 4ax + 12 = (3 − 4a)x + (a + 12). Match 7x + 11: 3 − 4a = 7 gives a = −1, and a + 12 = 11 confirms it.
 
 
 45.
@@ -944,7 +954,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0. 3x = 9, so x = 3 and x − 3 = 0.
 
 
 46.
@@ -967,7 +977,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both sides must be identical: 3a = 6 gives a = 2, and b = 4. a + b = 6.
 
 
 47.
@@ -982,7 +992,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10/3. Cross-multiply: 10a = 3b, so b/a = 10/3.
 
 
 48.
@@ -1005,7 +1015,9 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. She worked 7 hours: 7r + 15 = 78, so 7r = 63 and r = 9 dollars.
+
+Choice D is her restaurant earnings, not her hourly rate.
 
 
 49.
@@ -1020,7 +1032,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. 2x + b − 4 = 2x for all x requires b − 4 = 0, so b = 4.
 
 
 50.
@@ -1042,7 +1054,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. Each 3 extra pages add 33 dollars: r = 33/3 = 11.
 
 
 51.
@@ -1065,7 +1077,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 2px = 10, so px = 5 and px − 5 = 0.
 
 
 52.
@@ -1090,7 +1102,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (1/4)x + x = 5, so (5/4)x = 5 and x = 4.
 
 
 53.
@@ -1107,7 +1119,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. Multiply by x(x − 1): (x − 1) + x = 0, so 2x = 1 and x = 1/2.
 
 
 54.
@@ -1132,7 +1144,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cross-multiply: 2(x − 1) = 3(x + 1), so 2x − 2 = 3x + 3 and x = −5.
 
 
 55.
@@ -1157,7 +1169,9 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Multiply by x(x − 3): x(x − 2) = (x − 3) + x. So x² − 4x + 3 = 0 and x = 1 or 3. x = 3 makes a denominator 0, so only {1}.
+
+Choice D keeps the excluded value 3.
 
 
 56.
@@ -1180,7 +1194,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 0.5/x = 1.5/2.25, so 1.5x = 1.125 and x = 0.75.
 
 
 57.
@@ -1203,7 +1217,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 8ax = 28, so ax = 3.5 and 2ax − 1 = 7 − 1 = 6.
 
 
 58.
@@ -1220,7 +1234,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7/4. (5/2)z − z = 21/8, so (3/2)z = 21/8 and z = 7/4.
 
 
 59.
@@ -1243,7 +1257,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 2x − x = −4 − 3, so x = −7 and x + 8 = 1.
 
 
 60.
@@ -1266,7 +1280,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Base salary plus 20 bonuses of b dollars equals total earnings: 2,500 + 20b = 6,000.
 
 
 61.
@@ -1289,7 +1303,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 5k = 20, so k = 4 and 10k = 40.
 
 
 62.
@@ -1319,7 +1333,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (1/2)x + 4 = 2 or −2, so x = −4 or x = −12. I and II work; III gives |6| = 6.
 
 
 63.
@@ -1344,7 +1358,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. No solution means parallel lines: c/3 = 10/5, so c = 6. The constants 12 and 2(10) = 20 differ, so the lines are distinct.
 
 
 64.
@@ -1359,7 +1373,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 441. Force = pressure × area = 14.7 × 30.0 = 441 pounds.
 
 
 65.
@@ -1382,7 +1396,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x = 26, so x − 1 = 25.
 
 
 66.
@@ -1405,7 +1419,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. a = 3, so 8a = 24.
 
 
 67.
@@ -1420,7 +1434,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. 50 = 7s − 6, so 7s = 56 and s = 8.
 
 
 68.
@@ -1443,7 +1457,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 4x = 16, so x = 4.
 
 
 69.
@@ -1466,7 +1480,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Divide 4 − 8x = 2 by 4: 1 − 2x = 1/2.
 
 
 70.
@@ -1483,7 +1497,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1620. f(11) = 180(9) = 1,620.
 
 
 71.
@@ -1508,7 +1522,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Divide both sides by p: n = r/p.
 
 
 72.
@@ -1535,7 +1549,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. At x = 0, y = −12: −12b = 12, so b = −1. At y = 0, x = 2: 2a = 12, so a = 6. a + b = 5.
 
 
 73.
@@ -1560,7 +1574,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 1,000 + 18h = 1,576, so 18h = 576 and h = 32.
 
 
 74.
@@ -1583,7 +1597,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. −3x + 15 = −2x + 4, so −x = −11 and x = 11.
 
 
 75.
@@ -1600,7 +1614,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4.5. 2x = 9, so x = 4.5.
 
 
 76.
@@ -1617,7 +1631,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. 11x − 33 = 11(x − 3), so the left side equals 11 for x ≠ 3. 11 = x.
 
 
 77.
@@ -1640,7 +1654,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (1/2 − 1/6)x = (1/3)x = 1, so x = 3.
 
 
 78.
@@ -1665,7 +1679,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. ax − 12 − 8x = −12 becomes (a − 8)x = 0. That is true for all x only when a = 8.
 
 
 79.
@@ -1688,7 +1702,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. a(x + 1) = 3, so x + 1 = 3/a.
 
 
 80.
@@ -1713,7 +1727,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. y = 3 + 3 = 6.
 
 
 81.
@@ -1736,7 +1750,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 3x − 5 = 4x + 8, so −x = 13 and x = −13.
 
 
 82.
@@ -1751,7 +1765,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24. 6x + 9 = 3(2x + 3) = 3(8) = 24.
 
 
 83.
@@ -1776,7 +1790,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. No solution means parallel lines: a/3 = 15/(−5) = −3, so a = −9. Check: 11/7 ≠ −3, so the lines are distinct.
 
 
 84.
@@ -1793,7 +1807,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. 6(x − 2) = 0, so x = 2.
 
 
 85.
@@ -1818,7 +1832,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The second equation must be 5 times the first: k = 5(−3) = −15 and 25 = 5(5m), so m = 1. k/m = −15.
 
 
 86.
@@ -1841,7 +1855,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 1/x + 1/(2x) = 3/(2x) = 2, so x = 3/4. Then 2x/3 = (3/2)/3 = 1/2.
 
 
 87.
@@ -1864,7 +1878,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 4x + 21x − 42 = 8x + 6, so 17x = 48 and x = 48/17.
 
 
 88.
@@ -1881,7 +1895,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/2. 2x − 5 = −4, so 2x = 1 and x = 1/2.
 
 
 89.
@@ -1904,7 +1918,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. c = 14 and d = 16, so c + d = 30.
 
 
 90.
@@ -1927,7 +1941,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 88.50 − 75 = 13.50. 13.50 ÷ 0.30 = 45 miles.
 
 
 91.
@@ -1950,7 +1964,9 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 0.15 liter = 150 mL. A 3% solution contains 0.03 × 150 = 4.5 mL of chemical C. Cost ≈ 4.5 × 89 ≈ 400 dollars.
+
+Choice B forgets to convert liters to milliliters correctly.
 
 
 92.
@@ -1967,7 +1983,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 22. Left side: 5x + 20 + 2 = 5x + 22. Both sides must be identical, so p = 22.
 
 
 93.
@@ -1984,7 +2000,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/2. Let u = x − 4: 7u = 3 + 5u, so 2u = 3 and u = 3/2.
 
 
 94.
@@ -2007,7 +2023,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute y: 3x + 2(6x + 8) = 46, so 15x = 30 and x = 2. Then y = 20, and x + y = 22.
 
 
 95.
@@ -2033,7 +2049,9 @@ Skill: Linear Equations
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Solve the first equation for y: y = (5/3)x − 4. No solution means parallel lines with different intercepts, so q = 5/3 (and 3 ≠ −4).
+
+Choice B has the wrong sign.
 
 
 96.
@@ -2058,7 +2076,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 8 = 4r, so r = 2.
 
 
 97.
@@ -2081,7 +2099,9 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 10x is what x lunches would cost at work, and 4x is what they cost from home. So 4 is the cost of each lunch from home, in dollars.
+
+Choice C is the savings per lunch, which is 10 − 4 = 6.
 
 
 98.
@@ -2096,7 +2116,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. x − 7 = 8 or −8, so x = 15 or −1. The positive solution is 15, and x − 7 = 8.
 
 
 99.
@@ -2113,7 +2133,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9.5. The second equation must be exactly half of the first (1.5 = 3/2 and 0.5 = 1/2), so b = 19/2 = 9.5.
 
 
 100.
@@ -2136,7 +2156,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Large posters: 5 × 20 = 100 dollars. Small posters: 220 − 100 = 120 dollars, which is 120 ÷ 15 = 8 posters.
 
 
 101.
@@ -2165,7 +2185,9 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Total = 382 + 112 + 199 = 693 miles. If day 2 is d, then 2d + d = 693, so d = 231 and day 1 is 462 miles.
+
+Choice A is the second day.
 
 
 102.
@@ -2190,7 +2212,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Move the x-terms together: (−5 − b)x = −1/3. No solution happens when the x-coefficient is 0 but the other side is not: b = −5.
 
 
 103.
@@ -2213,7 +2235,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 5x + (2/3)x = 6 − 3/2, so (17/3)x = 9/2 and x = 27/34.
 
 
 104.
@@ -2238,7 +2260,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Right side: −3n + 3 + 5 = −3n + 8. That matches the left side exactly, so every n works.
 
 
 105.
@@ -2261,7 +2283,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 12x = 16, so 6x = 8 and 6x + 5 = 13.
 
 
 106.
@@ -2284,7 +2306,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (m, n) lies on the line: n = cm − 2, so c = (n + 2)/m. The slope is c.
 
 
 107.
@@ -2301,7 +2323,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. 3t − 30 + 2t = 50, so 5t = 80 and t = 16.
 
 
 108.
@@ -2324,7 +2346,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Infinitely many solutions requires identical sides: a = 5 and 3 = −b, so b = −3.
 
 
 109.
@@ -2339,7 +2361,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. If x ≥ 6: 2x + x − 6 = 30, so x = 12, which is ≥ 6 ✓. If x < 6: 2x + 6 − x = 30 gives x = 24, which is not < 6. So x = 12.
 
 
 110.
@@ -2362,7 +2384,9 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 4x + 8 = 2x gives 2x = −8, so x = −4: exactly one solution.
+
+B and D reduce to 8 = 0 and 8 = 10 (no solution). C reduces to 8 = 8 (infinitely many).
 
 
 111.
@@ -2377,7 +2401,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. 5/h = 55/(bh). Multiply by h: 5 = 55/b, so b = 11.
 
 
 112.
@@ -2392,7 +2416,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. 7(x − 2) = 21, so x − 2 = 3 and x = 5. Then x + 1 = 6.
 
 
 113.
@@ -2417,7 +2441,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Divide by 5: b = 4c.
 
 
 114.
@@ -2434,7 +2458,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. Multiply by 3/2: x = 18.
 
 
 115.
@@ -2457,7 +2481,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Right side: (9k + 9)x + 6k. Exactly one solution requires different x-coefficients: 9k + 9 ≠ 18, so k ≠ 1.
 
 
 116.
@@ -2474,7 +2498,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. |x − 1| = 5, so x = 6 or −4. The positive solution is 6.
 
 
 117.
@@ -2497,7 +2521,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 3x + 4 is half of 6x + 8, so it equals 10/2 = 5.
 
 
 118.
@@ -2514,7 +2538,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. 4b + 84 = 16b, so 12b = 84 and b = 7.
 
 
 119.
@@ -2529,7 +2553,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. No solution requires equal x-coefficients with different constants: c = 3 (and 2 ≠ 6).
 
 
 120.
@@ -2546,7 +2570,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. x − 4 = ±2, so x = 6 or 2. The sum is 8.
 
 
 121.
@@ -2569,7 +2593,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 2x − 1 is a third of 6x − 3, so it equals 15/3 = 5.
 
 
 122.
@@ -2584,7 +2608,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11, 12, or 13. 8,000 < 5,500 + 250n < 9,000, so 2,500 < 250n < 3,500 and 10 < n < 14. n can be 11, 12, or 13.
 
 
 123.
@@ -2607,7 +2631,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 2x − 4 = 8 or −8, so x = 6 or −2. The positive solution is 6.
 
 
 124.
@@ -2630,7 +2654,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 12 = 24n, so n = 1/2 and 6n = 3.
 
 
 125.
@@ -2653,7 +2677,7 @@ Skill: Linear Equations
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiply by y: cy = x. Divide by c: y = x/c.
 
 
 126.
@@ -2670,7 +2694,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/4. No solution requires equal x-coefficients with different constants: c = 1/4 (and 0 ≠ 2).
 
 
 127.
@@ -2693,7 +2717,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 6x + 12 = 3(2x + 4) = 3(100) = 300.
 
 
 128.
@@ -2716,7 +2740,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x is the number of peanut butter bags and 2 is the number of caramel bags, so x + 2 is the total number of bags.
 
 
 129.
@@ -2733,7 +2757,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. x + 2.5x = 3.5x = 7, so x = 2.
 
 
 130.
@@ -2758,7 +2782,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. |x − 3| = x − 3 only when x − 3 ≥ 0, that is, x ≥ 3. Of the choices, only 3 works.
 
 
 131.
@@ -2783,7 +2807,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The x-coefficients are both 1. No solution requires the same y-coefficient with different constants: n = 6 (and 8 ≠ 12).
 
 
 132.
@@ -2806,7 +2830,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Exactly one solution requires different x-coefficients, so k ≠ 4. If k = 4, the equation is true for every x.
 
 
 133.
@@ -2831,7 +2855,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 5k = 5, so k = 1.
 
 
 134.
@@ -2854,7 +2878,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Divide by P: A/P = rt + 1. Subtract 1 and divide by r: t = A/(Pr) − 1/r.
 
 
 135.
@@ -2879,7 +2903,7 @@ Skill: Linear Equations
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. No solution means parallel lines: n/12 = 3/(−6) = −1/2, so n = −6. The constants (1 and 0) give different lines.
 
 
 136.
@@ -2896,7 +2920,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. x − 2 = ±3, so x = 5 or −1. The sum is 4.
 
 
 137.
@@ -2919,7 +2943,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Divide by 6: x + 4 = 6.
 
 
 138.
@@ -2936,7 +2960,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. No solution requires equal x-coefficients with different constants: b = 2 (and 7 ≠ 5).
 
 
 139.
@@ -2959,7 +2983,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. |4x − 10| = 2|2x − 5| = 2(10) = 20.
 
 
 140.
@@ -2974,7 +2998,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8/3. x = 4(x − 2) = 4x − 8, so 3x = 8 and x = 8/3.
 
 
 141.
@@ -2998,7 +3022,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Move the x-terms to one side: 2dx − 3cx + x = 2cd, so x(2d − 3c + 1) = 2cd and x = 2cd/(2d − 3c + 1).
 
 
 142.
@@ -3013,7 +3037,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. 2x + 6 = 12, so x = 3 and 3x = 9.
 
 
 143.
@@ -3036,7 +3060,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 5,500 ÷ 891 ≈ 6.2 moles.
 
 
 144.
@@ -3059,7 +3083,9 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 4(x + 2) = 4x + 8, so 4x + 8 = 4x + 2 reduces to 8 = 2, which is never true.
+
+A has infinitely many solutions. B and D have exactly one.
 
 
 145.
@@ -3082,7 +3108,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Multiply both sides by 12: 9a + 8b = 84.
 
 
 146.
@@ -3105,7 +3131,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. ax − cx = d − b, so x(a − c) = d − b and x = (d − b)/(a − c).
 
 
 147.
@@ -3129,7 +3155,9 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Rates add: 1/6 is Mrs. Perry’s part of the job per hour, and 1/4 is their combined part per hour. So 1/x is Jason’s part of the job per hour.
+
+Choice B is x, not 1/x.
 
 
 148.
@@ -3152,7 +3180,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 2x + 2 = 3x − 1, so x = 3.
 
 
 149.
@@ -3175,7 +3203,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Multiply both sides by 12: 6x + 4y = 84.
 
 
 150.
@@ -3198,7 +3226,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cross-multiply: 9(k − 5) = 4(5 + 2k), so 9k − 45 = 20 + 8k and k = 65.
 
 
 151.
@@ -3221,7 +3249,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cross-multiply: x + 2 = 10, so x = 8.
 
 
 152.
@@ -3244,7 +3272,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. a = 4b, so 4b − b = 6, b = 2, and a = 8.
 
 
 153.
@@ -3267,7 +3295,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. B(y + W) = x + W, so By + BW = x + W. Then BW − W = x − By, so W(B − 1) = x − By and W = (x − By)/(B − 1).
 
 
 154.
@@ -3290,7 +3318,9 @@ Skill: Linear Equations
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Per day: 25 + 10 = 35 dollars, so 3 days = 105 dollars. Gas: 10 cents = 0.10 dollars per mile. C = 0.10x + 105.
+
+Choices C and D use 10 dollars per mile.
 
 
 155.
@@ -3315,7 +3345,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Left: x − 3. Right: 4x + 15. x − 3 = 4x + 15, so −3x = 18 and x = −6.
 
 
 156.
@@ -3330,7 +3360,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. 0.3a = 0.1b, so b = 3a. Then a + 3a = 80 and a = 20.
 
 
 157.
@@ -3353,7 +3383,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Let the integers be a ≤ b ≤ c. ab = (1/2)bc gives a = c/2. Then a + b + 2a = 17, so b = 17 − 3a. With c = 2a < 10, a = 4 gives 4, 5, 8, which works. (a = 3 gives 3, 8, 6, which breaks the order.) The middle integer is 5.
 
 
 158.
@@ -3376,7 +3406,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. m = 4k and n = 9k, so 13k = 208 and k = 16. m = 64 and n = 144, so mn = 9,216.
 
 
 159.
@@ -3402,7 +3432,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Set D = S: 60 − (3/4)P = (1/4)P, so P = 60 dollars.
 
 
 160.
@@ -3419,7 +3449,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4.5. 1.2h + 2.4 = 2h − 1.2, so 3.6 = 0.8h and h = 4.5.
 
 
 161.
@@ -3442,7 +3472,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x = 8, so 2x − 3 = 13.
 
 
 162.
@@ -3465,7 +3495,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x + y = 70 and x − y = 30 give x = 50 and y = 20. xy = 1,000.
 
 
 163.
@@ -3480,7 +3510,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. A classic album costs 35 dollars and a modern one 20 dollars. 35 − 20 = 15.
 
 
 164.
@@ -3495,7 +3525,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 33/50. Infinitely many solutions requires matching both sides: (2/3)k = 11/25, so k = 33/50. (Also (2/3)c = 34/41 gives c = 51/41, which is greater than k.)
 
 
 165.
@@ -3518,7 +3548,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x = 6, so 12x = 72.
 
 
 166.
@@ -3533,7 +3563,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. Divide by 4: x − 3 = 7.
 
 
 167.
@@ -3556,7 +3586,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Divide by 4: x + 4 = 6.
 
 
 168.
@@ -3579,7 +3609,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Divide the second equation by 2: x + y = 7. Subtract it from the first: 2y = 2, so y = 1 and x = 6. y − x = −5.
 
 
 169.
@@ -3594,7 +3624,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. |x + 4| = 6, so x = 2 or −10. The positive value is 2.
 
 
 170.
@@ -3617,7 +3647,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 3x + 2x + 8y = 5x + 8y, so a = 5.
 
 
 171.
@@ -3640,7 +3670,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 4x = 16, so x = 4.
 
 
 172.
@@ -3663,7 +3693,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Divide by 7: x + 4 = 16.
 
 
 173.
@@ -3678,7 +3708,7 @@ Skill: Linear Equations
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/2. No solution requires equal x-coefficients with different constants: p = 3/2 (and 5 ≠ 3/2).
 
 
 174.
@@ -3701,7 +3731,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 4x + 18 = 4x + 5 reduces to 18 = 5, which is never true, so there are 0 solutions.
 
 
 175.
@@ -3724,7 +3754,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. |x + 4| = 4, so x = 0 or x = −8. There are 2 solutions.
 
 176.
 
@@ -3746,7 +3776,7 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. a = 12, so w = 4 and 2w = 8.
 
 177.
 
@@ -3768,6 +3798,6 @@ Skill: Linear Equations
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 3(3) + 4y = 17, so 4y = 8 and y = 2.
 
 `});

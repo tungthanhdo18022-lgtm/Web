@@ -34,7 +34,9 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Q1 is 1.15, so about 75% of the 20 members (15 people) spent more than 1.15 hours.
+
+The median is 1.7, not 2.15 (that is Q3). The box plot does not show the mean. 4.1 is the maximum, so no one spent more than 4.1 hours.
 
 
 2.
@@ -59,7 +61,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 13. Order the credits: 10, 11, 12, 13, 13, 14, 18. The middle (4th) value is 13.
 
 
 3.
@@ -84,7 +86,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The bars are 50–55: 1, 55–60: 3, 60–65: 23, 65–70: 12, 70–75: 4. The median is the 22nd of 43 ages. The first two bars hold 4 students, and the 60–65 bar holds the 5th to 27th. So the median is in 60–65.
 
 
 4.
@@ -109,7 +111,9 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Adding 11 to every value shifts the whole data set. The mean and median rise by 11, but the spread does not change, so the ranges are equal.
+
+The medians are not equal, and both sets have 25 values.
 
 
 5.
@@ -154,7 +158,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Count each distance: 3 appears 2 times, 5 appears 4 times, 7 appears 1 time, 10 appears 2 times.
 
 
 6.
@@ -180,7 +184,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. There are 10 + 9 + 8 + 7 + 6 + 5 = 45 children. The median is the 23rd age. Ages 5 and 7 cover 19 children, and age 9 covers the 20th to 27th. Median = 9.
 
 
 7.
@@ -205,7 +209,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The bars show 3, 5, 2, 3, 2 ripe vegetables. Mean = 15/5 = 3 per plot. For 100 plots: 3 × 100 = 300.
 
 
 8.
@@ -230,7 +234,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Frequencies: 100, 60, 80, 30, 20, 120 (410 people). For the greatest mean, take each group at its top value: 9.99, 19.99, 29.99, 39.99, 49.99, and 57.82 for the last group. Total ≈ 999 + 1,199.4 + 2,399.2 + 1,199.7 + 999.8 + 6,938.4 = 13,735.5. Mean ≈ 13,735.5/410 ≈ 33.50.
 
 
 9.
@@ -255,7 +259,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The histogram is roughly symmetric (the bars are about the same height on both sides of the middle). For a symmetric distribution, the mean is about equal to the median.
 
 
 10.
@@ -280,7 +284,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The median is the vertical line inside the box, which is at 7.
 
 
 11.
@@ -305,7 +309,9 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line inside Set B's box is farther right than the line inside Set A's box, so B has the greater median.
+
+A box plot does not show the mean or the exact standard deviation.
 
 
 12.
@@ -324,7 +330,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. Sum: 22 + 14 + 15 + 8 + 24 + 14 + 14 + 17 + 22 + 30 = 180. Mean = 180/10 = 18.
 
 
 13.
@@ -363,7 +369,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Metals: (152 + 186 + 227 + 248 + 265)/5 = 1,078/5 = 215.6. Halogens: (72 + 100 + 114 + 133)/4 = 419/4 = 104.75. Difference: 215.6 − 104.75 = 110.85.
 
 
 14.
@@ -388,7 +394,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The dot plots have the same shape, but group I is shifted to the right. A shift changes the mean but not the spread, so group I has the greater mean and the standard deviations are the same.
 
 
 15.
@@ -425,7 +431,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Removing California (the largest, 3,319) and Colorado (the smallest, 103) takes one value from each end, so the middle value stays 191. Removing the huge value 3,319 lowers the mean a lot.
 
 
 16.
@@ -452,7 +458,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Add the percents in order of time: less than 30 min is 10%, 30 to 59 min is 29% (total 39%), 1 h to 1 h 29 min is 25% (total 64%). The 50% mark falls in the 1 h to 1 h 29 min group, so 1 hour 5 minutes could be the median.
 
 
 17.
@@ -475,7 +481,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1840. The four heights must total between 4 × 2,150 = 8,600 and 4 × 2,151 = 8,604. The three buildings total 6,761. So the new height is between 1,839 and 1,843: 1,840, 1,841, or 1,842.
 
 
 18.
@@ -508,7 +514,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Aaron's time (7 min 21 s) is far above the others. Removing it lowers the mean, maximum, and range a lot. The median moves only from 5:17 to 5:13.5, a change of 3.5 seconds.
 
 
 19.
@@ -531,7 +537,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 17,167 is much larger than the other values, so it pulls the mean up. Removing it makes the mean decrease.
 
 
 20.
@@ -547,7 +553,7 @@ Survey Results of Households
 
 In the table above, the median number of children per household is 2. What is one possible value of $x$?
 
-Answer: 3
+Answer: 3, 4, 5
 
 Domain: Problem Solving and Data Analysis
 
@@ -555,7 +561,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. There are x + 12 households. With x = 3 (15 households), the 8th value is the median: 3 zeros, then three 1s (4th to 6th), then 2s (7th and 8th). Median = 2. x = 4 and x = 5 also give a median of 2, so 3, 4, or 5 are all accepted.
 
 
 21.
@@ -578,7 +584,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The total score is 10 × 4 = 40. At least 6 players scored more than 5, so at least 6 each, at least 36 in total. The other 4 players share at most 4 points, so their mean is at most 1, which is less than 4.
 
 
 22.
@@ -593,7 +599,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 17. Order the temperatures: 5, 7, 10, 16, 17, 18, 19, 19, 26. The middle (5th) value is 17.
 
 
 23.
@@ -624,7 +630,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Total students: 23(1) + 28(2) + 29(6) + 30(6) + 31(5) = 23 + 56 + 174 + 180 + 155 = 588. Mean = 588/20 = 29.4.
 
 
 24.
@@ -658,7 +664,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 52 is larger than every value, so the mean increases. The old median is (22 + 22)/2 = 22. With 9 values the median is the 5th: 15, 19, 21, 22, 22, ... so it is still 22.
 
 
 25.
@@ -685,7 +691,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. X: 5 (3 dots), 6 (4), 7 (4), 8 (3), 14 values. Median = (6 + 7)/2 = 6.5. Mean = 91/14 = 6.5. Z: 5 (4), 6 (3), 7 (2), 8 (1), 10 values. Median = 6, mean = 60/10 = 6. So I is true and II is false.
 
 
 26.
@@ -702,7 +708,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. The median is the line inside each box. Boat A's median is 34 and Boat B's median is 41. 41 − 34 = 7.
 
 
 27.
@@ -717,7 +723,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0. For consecutive integers, the values are evenly spaced, so the mean equals the middle value (the median). |a − b| = 0.
 
 
 28.
@@ -742,7 +748,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The range is the distance between the whisker ends. Box plot A runs from about 21 to 48 (range 27). Box plot B runs from about 22 to 45 (range 23). So A's range is greater.
 
 
 29.
@@ -757,7 +763,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12.5. (15 + 10 + 12 + 13)/4 = 50/4 = 12.5.
 
 
 30.
@@ -782,7 +788,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The box runs from Q1 = 70 to Q3 = 90, so 50% of the values are between 70 and 90. Each other interval holds at most 25% of the values.
 
 
 31.
@@ -821,7 +827,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Order the 11 values. The median is the 6th: 370, 585, 810, 1,013, 1,021, 1,138, ... so the median is 1,138 million.
 
 
 32.
@@ -849,7 +855,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. X: 1, 2, 2, 2, 3, 3, 3, 3, 4, 7. Y: 1, 2, 2, 2, 3, 3, 3, 3, 4. Both medians are 3, so I is false. X has the extra large value 7, so its mean is greater: II is true.
 
 
 33.
@@ -872,7 +878,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 22 and 86 are each 32 away from the mean 54, so removing both keeps the mean at 54. They were the two values farthest from the mean, so the spread shrinks and the standard deviation becomes less than 15.
 
 
 34.
@@ -897,7 +903,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The second bar (65 to under 70 inches) reaches 22 on the frequency axis.
 
 
 35.
@@ -914,7 +920,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. (6 + 7 + 11)/3 = 24/3 = 8.
 
 
 36.
@@ -939,7 +945,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first three bars (under 10, 10 to 20, 20 to 30 hours) are about 71, 33, and 30. 71 + 33 + 30 = 134.
 
 
 37.
@@ -971,7 +977,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x = (2 + 7 + 9 + 11 + 13 + 14)/6 = 56/6 ≈ 9.33. Without Quail A: y = 54/5 = 10.8. Removing the smallest value raises the mean, so x < y.
 
 
 38.
@@ -996,7 +1002,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Data set A's values are spread farther from its center than data set B's values, which are clustered closer together. More spread means a greater standard deviation.
 
 
 39.
@@ -1020,7 +1026,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 49. Values less than 4 are 1, 2, and 3: 3 + 17 + 29 = 49.
 
 
 40.
@@ -1045,7 +1051,9 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The median is the line inside each box. Data set A's median is about 55 and data set B's median is about 50, so B's median is less.
+
+A box plot does not show how many values a data set has.
 
 
 41.
@@ -1062,7 +1070,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. There are 15 values, so the median is the 8th in order. Counting dots from the left: 1, 2, 2.5, 3, 4, 4, 5, 6. The 8th value is 6.
 
 
 42.
@@ -1085,7 +1093,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (27 + 8 + 20 + 43 + 32)/5 = 130/5 = 26.
 
 
 43.
@@ -1117,7 +1125,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. I is false: sample B's maximum (22.5) is longer than sample A's minimum (15.0). II is false: A's range is 20 − 15 = 5, B's range is 22.5 − 12.5 = 10.
 
 
 44.
@@ -1140,7 +1148,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Adding 2 dollars to every value moves the mean up 2 dollars. Every value moves the same amount, so the spread (standard deviation) stays the same.
 
 
 45.
@@ -1171,7 +1179,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Range = maximum − minimum = 11,033 − 10,047 = 986.
 
 
 46.
@@ -1196,7 +1204,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The median is the line inside the box, which sits at about 42°F.
 
 
 47.
@@ -1221,7 +1229,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each set has 15 values, so the median is the 8th value. Counting dots from the left, the 8th value is 5 in A, B, and C. So a = b = c.
 
 
 48.
@@ -1255,7 +1263,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 62 is larger than every value, so the mean increases. Of the 28 books, the 14th and 15th values are both 50 (cumulative counts: 1, 3, 7, 12, 17). With 29 books the median is the 15th value, still 50.
 
 
 49.
@@ -1280,7 +1288,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. There are 3 dots above 11.
 
 
 50.
@@ -1297,7 +1305,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. The bars below 2.0 are 5 (less than 0.5), 3 (0.5 to 1.0), 2 (1.0 to 1.5), and 1 (1.5 to 2.0). 5 + 3 + 2 + 1 = 11.
 
 
 51.
@@ -1322,7 +1330,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The median is the line inside the box, which is at 5.
 
 
 52.
@@ -1345,7 +1353,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Y has the same values as X plus 4.00, which is lower than all of X's values. Adding a low value lowers the mean, so X's mean is greater.
 
 
 53.
@@ -1372,7 +1380,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both histograms are symmetric about the same center, so the means are the same. Data set B has more values at the ends (far from the center), so its standard deviation is greater.
 
 
 54.
@@ -1395,7 +1403,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 500/37 ≈ 13.5 acres per year, closest to 14.
 
 
 55.
@@ -1428,7 +1436,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Estonia's population (about 1.3 million) is much larger than the others, which are all under about 650,000. That one large value pulls the mean above the median.
 
 
 56.
@@ -1451,7 +1459,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Total of 8 games: 8 × 64.5 = 516. Total of 7 games: 7 × 63 = 441. Highest score = 516 − 441 = 75.
 
 
 57.
@@ -1474,7 +1482,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The mean (49,500) is much higher than the median (37,500). A few very high salaries raise the mean but barely change the median.
 
 
 58.
@@ -1489,7 +1497,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 93. 8 tests averaging 90 need 720 points. She has 6 × 89 = 534. The two remaining tests need 720 − 534 = 186, an average of 93.
 
 
 59.
@@ -1512,7 +1520,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. a + b = 2x, b + c = 4x, a + c = 6x. Add all three: 2(a + b + c) = 12x, so a + b + c = 6x. The average is 6x/3 = 2x.
 
 
 60.
@@ -1537,7 +1545,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Read the low-temperature line. It is near 75°F in October.
 
 
 61.
@@ -1562,7 +1570,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The high-temperature line is closest to 80°F in February. The low-temperature line for February is about 63°F.
 
 
 62.
@@ -1585,7 +1593,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The three numbers total 24, and the two numbers total 12. (24 + 12)/5 = 36/5 = 7.2.
 
 
 63.
@@ -1610,7 +1618,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. City A's temperatures swing much more over the year than City B's temperatures. Larger swings mean the values are more spread out, so City A has the greater standard deviation.
 
 
 64.
@@ -1641,7 +1649,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. p = (87 − 42)/10 = 4.5 per year. c = (66 − 39)/10 = 2.7 per year. p/c = 4.5/2.7 = 5/3.
 
 
 65.
@@ -1664,7 +1672,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The mean (11,000 dollars) is much higher than the median (7,000 dollars). A few very expensive cars pull the mean up but barely change the median.
 
 
 66.
@@ -1687,7 +1695,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. She needs 1,000 − 550 = 450 more contacts. 450 ÷ 25 = 18 per week.
 
 
 67.
@@ -1710,7 +1718,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The lift rose 225 − 180 = 45 pounds over 24 − 6 = 18 days. 45 ÷ 18 = 2.5 pounds per day.
 
 
 68.
@@ -1735,7 +1743,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Data set 1 is piled up near its center, with only a few values at the ends. Data set 2 has more values far from its center. Less spread means a smaller standard deviation, so data set 1's is less.
 
 
 69.
@@ -1768,7 +1776,9 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Group 1 total: 1(25) + 2(80) + 3(50) + 4(35) + 5(10) = 525, mean 2.625. Group 2 total: 1(80) + 2(50) + 3(35) + 4(10) = 325, mean 1.625. Group 1 has the greater mean.
+
+Group 2 has the same frequencies, just shifted one hour lower.
 
 
 70.
@@ -1791,7 +1801,7 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Total of 7 scores: 7 × 1,320 = 9,240. Add 1,460: 10,700. New mean = 10,700/8 = 1,337.5, about 1,340.
 
 
 71.
@@ -1816,6 +1826,6 @@ Skill: Mean/Median/Mode & Range
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 2.23 is larger than every value, so the mean and range increase, and the standard deviation increases because 2.23 is far from the mean. The old median (12 values) is (1.39 + 1.39)/2 = 1.39. The new median (13 values) is the 7th value, still 1.39.
 
 `});

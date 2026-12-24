@@ -23,7 +23,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A sample estimates the population but doesn't guarantee an exact percent, either for the whole town (I) or for another sample (II).
 
 
 2.
@@ -37,7 +37,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 342 ± 18 gives a plausible range of 324 to 360 pictures.
 
 
 3.
@@ -51,7 +51,9 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sample means are 8.2 and 7.7 psi, so the best estimate is that the Week 1 mean was 0.5 psi higher.
+
+D reverses the direction. A and C are not supported by the margins of error.
 
 
 4.
@@ -65,7 +67,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A larger random sample generally gives a smaller margin of error.
 
 
 5.
@@ -79,7 +81,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cause and effect requires random assignment of participants to the two groups.
 
 
 6.
@@ -93,7 +95,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 20% of 55 = 11.
 
 
 7.
@@ -107,7 +109,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A larger random sample generally gives a smaller margin of error.
 
 
 8.
@@ -126,7 +128,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. With the same population and method, a larger margin of error comes from a smaller sample size.
 
 
 9.
@@ -140,7 +142,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 48 ± 2.5 gives 45.5% to 50.5%. 45 is outside this interval.
 
 
 10.
@@ -158,7 +160,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The students were chosen only from one school district, not from all US students in grades 6 to 8, so the results can't be generalized to all of them.
 
 
 11.
@@ -174,6 +176,6 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Research Organizing
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A sample estimates the population but doesn't guarantee an exact percent, either for the whole town (I) or for another sample (II).
 
 `});

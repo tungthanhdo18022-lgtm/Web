@@ -40,7 +40,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Groups 3, 4, and 5 all look the same as silence (moderate, healthy). Only classical music (best results) and rock music (worst results) differ from silence, so they show sound's effect most clearly.
+
+B and C compare groups with identical results. D pairs rock with white noise, which only shows one extreme.
 
 2.
 
@@ -64,7 +66,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text claims more property-tax money is spread across all parts of the budget. An opposing claim is that money might keep going to areas that used it poorly, so more funding doesn't help evenly.
+
+B, C, and D don't challenge how the extra money is allocated.
 
 3.
 
@@ -88,7 +92,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Industrial catalysts are built for specific, high-rate processes, while rubisco is slow. So industrial reactions are more efficient and faster.
+
+B contradicts \"slow and inefficient.\" C and D aren't supported.
 
 4.
 
@@ -112,7 +118,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Pruning by giraffes keeps acacias healthy and encourages new growth. With fewer giraffes, there's less pruning, so the acacias decline.
+
+B says \"only recently,\" which isn't stated. C and D are too extreme.
 
 5.
 
@@ -136,7 +144,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If training has no link to fewer breaches, then CyberTech's lower breach rate must come from something else, such as other security measures or policies.
+
+A still relates to training. B and C aren't supported.
 
 6.
 
@@ -160,7 +170,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says dark matter is detected by its gravity on visible matter, as in the galaxy rotation problem. Flat rotation curves at large radii, which show more mass than is visible, fit this.
+
+A contradicts the support for dark matter. B isn't discussed. C contradicts \"undetectable\" directly.
 
 7.
 
@@ -184,7 +196,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Lord Henry dislikes the Academy because it has so many people or so many pictures. He prefers the Grosvenor, so he values a venue when it isn't crowded with paintings.
+
+A and D aren't stated. B mentions lighting and layout, which he doesn't.
 
 8.
 
@@ -208,7 +222,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. More parrotfish eat more of the Caulerpa they prefer, while Halimeda's chemical defenses protect it. So Halimeda gains ground where parrotfish are active.
+
+B and C claim changes in texture or preference that aren't mentioned. D goes beyond the text.
 
 9.
 
@@ -232,7 +248,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each bird's responses were consistent over time. So a bird approaching new objects eagerly one week and avoiding them the next would be atypical.
+
+A and D describe consistent behavior. C compares two birds, not one bird over time.
 
 10.
 
@@ -256,7 +274,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If red uniforms don't make teams more likely to win, then Coventry wearing red wouldn't have changed its win rate much.
+
+B and C aren't supported. D assumes red does matter.
 
 11.
 
@@ -280,7 +300,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The northern right whale (80,000 kg) can eat up to 24,000 kg of krill a day, and the sei whale (25,000 kg) can eat at most 30% of its mass, about 7,500 kg. So the right whale eats more.
+
+A is impossible for the sei whale. C and D aren't supported.
 
 12.
 
@@ -304,7 +326,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Birds spread more seeds from common non-native plants than from rare native ones like the lapalapa. So non-native plants spread faster.
+
+B, C, and D aren't supported.
 
 13.
 
@@ -328,7 +352,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author says sampling \"works well\" for simple questions but \"falls apart\" for subgroups. It's useful, but only for some questions.
+
+A and D are too negative. C is too positive.
 
 14.
 
@@ -352,7 +378,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Giazotto had to write new music (composer) that stayed faithful to Albinoni's period style (historian).
+
+B, C, and D don't follow from the need to write in a historical style.
 
 15.
 
@@ -376,7 +404,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Dreadnought had three decks but wasn't first-rate. So having three decks doesn't guarantee a first-rate ranking.
+
+A gives the Dreadnought a first-rate crew. B is contradicted by the Dreadnought. C isn't supported.
 
 16.
 
@@ -400,7 +430,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If certain babies face higher risks later in life, health care can plan early intervention for them. That's why the knowledge matters for strategy.
+
+A restates a need but not a strategy. C and D aren't supported.
 
 17.
 
@@ -424,7 +456,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Similarly\" signals the same result as with the spruces: neighboring species also showed the distinctive carbon, meaning it was shared through the fungal network.
+
+B and C contradict \"similarly.\" D describes method, not a result.
 
 18.
 
@@ -448,7 +482,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. This version says red-uniformed teams ARE more likely to win. Then Coventry's lower win rate was probably affected by not wearing red, that is, by associations with red.
+
+A would only follow if red had no effect. B and C aren't supported.
 
 19.
 
@@ -472,7 +508,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Alentejo buildings were designed to stay cool in hot summers. In Beira Alta, with harsh winters, they would be designed to stay warm, for example with sun-facing balconies.
+
+A, B, and D don't relate to regulating temperature.
 
 20.
 
@@ -496,7 +534,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The caption calls the girl a symbol of the triumphant human spirit, but she actually dropped the baby in terror. The photo distorts the truth and makes viewers comfortable about her suffering.
+
+A, B, and C don't match the contrast between the caption and the real event.
 
 21.
 
@@ -522,7 +562,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Apocryphal\" means doubtful or fake. Enfield thought the check was likely forged, so he stayed with the man until the bank opened. He didn't trust him.
+
+A, B, and C are about other parts of the story.
 
 22.
 
@@ -546,7 +588,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. No source before 1155 mentions the Round Table. Annales Cambriae is from about 970, so Malory couldn't have taken Round Table material from it.
+
+B, C, and D aren't supported by the dates.
 
 23.
 
@@ -570,7 +614,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The scarlet tanager weighs about 45 g and can eat up to 30% of that, about 13.5 g. The woodpecker eats as much as 90 g. So the woodpecker eats more.
+
+A is wrong by the numbers. C and D contradict \"all forest-dwelling birds\" feeding on insects.
 
 24.
 
@@ -594,7 +640,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. All the borrowed Mayan words come from the Zoque branch, which implies Zoque already existed as a separate branch when the Olmecs ruled.
+
+A, C, and D aren't supported.
 
 25.
 
@@ -618,7 +666,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author says income is influential but other factors, like housing, are crucial too.
+
+A and D are too extreme. C says housing is more important, which isn't stated.
 
 26.
 
@@ -642,11 +692,20 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. This version says red-uniformed teams ARE more likely to win. Then Coventry's lower win rate was probably affected by its players' associations with red.
+
+A would only follow if red had no effect. B and C aren't supported.
 
 27.
 
-West Texas Intermediate is a grade or mix of crude oil. It is also the benchmark for trading U.S. crude oil, which is one of the most heavily traded items in international commodities markets. The term, “West Texas Intermediate,” is, therefore, often used to refer to the futures market on the New York Mercantile Exchange. The prices fluctuate wildly with the supply and demand, and higher numbers indicate more trading. While the index for trading was at around 90 at the end of October, 2022, it actually fell around the median values for the year. March 2022 had the highest index of around 120, and the lowest index was, curiously, at the end of September. Based on the text, what is most likely true about the West Texas Intermediate? A. The amount of trading increased throughout 2022. B. At the end of September, 2022, the index was probably around 60. C. The index increased in March 2022 because of changes at the New York Mercantile Exchange. D. The index dropped below 20 many times due to low demand for crude oil.
+West Texas Intermediate is a grade or mix of crude oil. It is also the benchmark for trading U.S. crude oil, which is one of the most heavily traded items in international commodities markets. The term, “West Texas Intermediate,” is, therefore, often used to refer to the futures market on the New York Mercantile Exchange. The prices fluctuate wildly with the supply and demand, and higher numbers indicate more trading. While the index for trading was at around 90 at the end of October, 2022, it actually fell around the median values for the year. March 2022 had the highest index of around 120, and the lowest index was, curiously, at the end of September.
+
+Based on the text, what is most likely true about the West Texas Intermediate?
+
+A. The amount of trading increased throughout 2022.
+B. At the end of September, 2022, the index was probably around 60.
+C. The index increased in March 2022 because of changes at the New York Mercantile Exchange.
+D. The index dropped below 20 many times due to low demand for crude oil.
 
 Answer: B
 
@@ -656,7 +715,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The index ranged up to about 120 in March, with about 90 as a middle value. The lowest point was at the end of September, so a value around 60 fits.
+
+A contradicts the year's ups and downs. C and D give reasons the text doesn't support.
 
 28.
 
@@ -680,7 +741,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author complains that news now gives opinions instead of facts. A station that claims fairness but presents only one viewpoint is exactly that problem.
+
+A and C aren't about bias. B shows an editor holding back opinions, which isn't the problem described.
 
 29.
 
@@ -704,7 +767,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. More parrotfish eat more of the Caulerpa they prefer, while Halimeda's chemical defenses protect it. So Halimeda gains ground where parrotfish are active.
+
+B and C claim changes the text doesn't mention. D goes beyond the text.
 
 30.
 
@@ -728,7 +793,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The Mountaineer (50,000 pounds) wasn't Class A, so it had fewer than five crew members.
+
+B and C aren't supported. D is contradicted by the Mountaineer.
 
 31.
 
@@ -752,7 +819,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Some papers found by searching \"Twitter\" were about tractor engine sounds, which means the word can also mean a type of noise.
+
+A, B, and D don't explain the unrelated results.
 
 32.
 
@@ -776,7 +845,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Women were given roles \"previously restricted to men,\" so before the war men held most of those jobs.
+
+A, B, and D aren't supported.
 
 33.
 
@@ -802,7 +873,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author mentions both promise (\"key to a disease-free future\") and risk (\"Pandora's Box\"), and says the outcome won't be known \"today.\" The response is mixed: ambivalence.
+
+A and D show only one side. C misreads the graph, which shows testing spreading.
 
 34.
 
@@ -826,7 +899,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Thought to be\" and \"suggested\" show that Lucy's age and sex weren't certain at the time.
+
+B, C, and D bring in public doubt, unseriousness, or critics, which aren't mentioned.
 
 35.
 
@@ -850,7 +925,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Winning left the narrator rich but alone, while everyone else went bankrupt. The lesson is that extreme capitalism leads to solitude or ruin.
+
+B, C, and D don't match the loneliness of the win.
 
 36.
 
@@ -874,7 +951,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Librarians now teach Internet, database, and digital literacy skills. Their roles are expanding and diversifying, not shrinking.
+
+A is off topic. B and D say their roles are shrinking.
 
 37.
 
@@ -898,7 +977,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Swords first appeared in the Middle Bronze Age (14th–10th century BCE). The Llanarmon hoard is from the 16th century BCE (before swords) and the Horsehope Craig hoard from the 7th century BCE (after). Only Horsehope Craig would show swords.
+
+A and C include Llanarmon. B uses discovery dates, which don't matter.
 
 38.
 
@@ -922,7 +1003,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mrs. Dashwood sold the carriage on Elinor's advice although she wanted to keep it, and Elinor also set the number of servants. She defers to her daughter.
+
+B reverses the roles. C and D aren't suggested.
 
 39.
 
@@ -946,7 +1029,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Metal ions increase bacterial chemosynthesis, and more bacteria support more dependent species. So vents rich in metal ions support more life.
+
+A, C, and D aren't supported.
 
 40.
 
@@ -970,7 +1055,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Standard Model explains a lot but can't explain dark matter or neutrino mass, so it doesn't explain everything.
+
+A, B, and D are extreme or off topic.
 
 41.
 
@@ -994,7 +1081,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If readers think Bronte only fictionalized real events, they may undervalue how imaginative the novel is.
+
+B, C, and D aren't the drawback described.
 
 42.
 
@@ -1018,7 +1107,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. San Francisco would save $8.4 million but spend $184 million more each year, plus new equipment. A fare-free system can badly strain the budget.
+
+A and C aren't discussed. B is too mild for the numbers given.
 
 43.
 
@@ -1042,7 +1133,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Investment rose for about three years (Henry) but didn't stay higher in the long run (Levine and Zervos). So liberalization gives a boost that fades.
+
+A, B, and C don't fit both findings.
 
 44.
 
@@ -1066,7 +1159,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mostly fine mudstone means a long-lasting lake; cracking means it sometimes dried; occasional coarse sandstone means streams were sometimes present.
+
+A, C, and D reverse which feature was long-lasting.
 
 45.
 
@@ -1090,7 +1185,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. People from different cultures and regions ranked the best and worst smells the same way. So smell preference seems unrelated to culture or region.
+
+A and B contradict the result. D questions the sample, which the text says was diverse.
 
 46.
 
@@ -1114,7 +1211,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Smith's team found green roofs made no real temperature difference. So Phoenix's lower temperatures probably come from something else and would likely stay lower without the roofs.
+
+A and D credit residents' feelings, which aren't discussed. B isn't supported.
 
 47.
 
@@ -1138,7 +1237,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Ch'a Ching \"forever\" linked tea to spirituality, and Yeisei saw tea used for meditation. So some people still drink tea for spiritual, not just physical, reasons.
+
+A, C, and D go beyond what the text says.
 
 48.
 
@@ -1162,7 +1263,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Photolyase activity is higher in high-altitude tadpoles, and high-altitude frogs had less BaP damage than lowland frogs of the same species. So DNA repair against BaP differs within the species.
+
+A and C aren't supported. D compares UV and BaP, which the text doesn't do.
 
 49.
 
@@ -1186,7 +1289,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says rituals give us a feeling of control over things that mystify us, but superstitions can also block real understanding. \"However\" leads to the point that feeling in control isn't the same as understanding.
+
+B and D praise rituals, which doesn't follow \"However.\" C is off topic.
 
 50.
 
@@ -1210,7 +1315,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. MegaTek spent about $8 million a year for five years (about $40 million) and earned only $8 million last year, its best year. The product line isn't becoming profitable fast enough to justify more investment.
+
+B says \"totally a loss,\" too extreme. C and D bring in numbers the text doesn't give.
 
 51.
 
@@ -1234,7 +1341,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Harvey Danger earned less than expected, while Jane Siberry earned a lot. The model can work for some musicians and disappoint others.
+
+A, B, and D aren't supported by the two examples.
 
 52.
 
@@ -1258,7 +1367,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Off-off-Broadway let artists experiment freely, and Fornés directed her plays exactly as she wished. She shows the opportunity those theaters offered.
+
+A, B, and C aren't supported.
 
 53.
 
@@ -1282,7 +1393,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Longitudinal studies like HILDA look for trends that take a long time to develop, so they need years of data and funding.
+
+A and D are about marketing. B gives the wrong number (25,000).
 
 54.
 
@@ -1306,7 +1419,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A photo can't show how a building interacts with its surroundings, so it misses part of the building's full effect.
+
+A, C, and D aren't discussed.
 
 55.
 
@@ -1330,7 +1445,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If measures for arthropods are enough to protect all wildlife, they must also help mammals.
+
+A, C, and D don't explain why the measures would protect mammals.
 
 56.
 
@@ -1354,7 +1471,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Frozen eggs \"do not seem to be as susceptible to degradation.\" Their promise is stopping the egg's decline.
+
+A, B, and D aren't mentioned.
 
 57.
 
@@ -1378,7 +1497,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Choice overload means too many options lead to no decision. A customer facing many kinds of milk and leaving without buying fits this.
+
+B, C, and D describe more buying because of variety, the opposite.
 
 58.
 
@@ -1402,7 +1523,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The study says democracy combined with low inequality tends to reduce inflation. So Mongolia's higher inflation can't simply be blamed on its democratic system.
+
+A, B, and C go beyond the study's conclusion.
 
 59.
 
@@ -1426,7 +1549,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Emerson says whoever sees his garden can tell he must have \"some other garden,\" meaning his real garden is poor. He lacks gardening skill.
+
+A, B, and C misread the joke.
 
 60.
 
@@ -1450,7 +1575,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Most studies were done at similar North American sites. The Brazilian result may differ because of different environmental conditions.
+
+A, C, and D aren't supported.
 
 61.
 
@@ -1474,7 +1601,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The CLSA is costly because it follows people over many years. A one-time opinion study doesn't need that, so it costs much less.
+
+A and D aren't the conclusion. B compares with longitudinal opinion studies, which aren't discussed.
 
 62.
 
@@ -1498,7 +1627,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The list describes Superman's physical powers (leaping, speed, toughness). Lifting a car over his head fits.
+
+B, C, and D aren't superpowers.
 
 63.
 
@@ -1522,7 +1653,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Digital recording can make spoken words impossible to hear when there's noise. In some cases, that could make testimony unclear enough to require a new trial.
+
+A, B, and C don't follow from the recording problem.
 
 64.
 
@@ -1546,7 +1679,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each dolphin's preferences stayed consistent over time. A dolphin preferring larger fish one time and keeping that preference the next fits.
+
+B, C, and D describe a change over time.
 
 65.
 
@@ -1570,7 +1705,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Species with narrow ranges are more genetically uniform. If M. evermanniana spread to a wider range, its genetic uniformity would decrease.
+
+A, B, and D are about other species.
 
 66.
 
@@ -1594,7 +1731,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The paragraph rests on the idea that science and religion can go together, citing Einstein's quotes.
+
+B is the common view the passage challenges. C and D aren't stated.
 
 67.
 
@@ -1618,7 +1757,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator says \"I was young and ignorant\" and pokes fun at the grandeur of the job. He looks back critically on his past views.
+
+B is too neutral. C and D don't fit the humorous tone.
 
 68.
 
@@ -1642,7 +1783,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Risk-taking (returning quickly to food after a predator) and boldness (approaching new objects) always go together. A finch doing one but not the other would be unlikely.
+
+B shows neither trait, consistent with the syndrome. C and D involve aggression, which isn't tied to the syndrome here.
 
 69.
 
@@ -1666,7 +1809,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Different dolphins had different preferences, but each dolphin was consistent. B describes a dolphin that differs from another and keeps its own behavior.
+
+A, C, and D describe a change over time.
 
 70.
 
@@ -1690,7 +1835,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Her notebooks stayed hidden until the 1960s, a century after her death. So no 19th-century development in cryptography could have come from her work.
+
+A calls her work a foundation for later number theory, but it was hidden while that field developed. C and D go beyond the text.
 
 71.
 
@@ -1714,7 +1861,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The colon promises another health benefit. Lower risk of heart disease fits.
+
+B and C are cautions. D is about recipes.
 
 72.
 
@@ -1738,7 +1887,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Librarians now teach Internet, database, and digital literacy skills. Their skills and services are expanding.
+
+A is off topic. B and D say their roles are shrinking.
 
 73.
 
@@ -1762,7 +1913,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Clams grew larger and more abundant when the garden method was used. The practice kept a food source and made it more productive.
+
+B, C, and D aren't supported.
 
 74.
 
@@ -1786,7 +1939,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The point is that the imbalance helps large systems. A few contributors (under 2 percent) providing value for millions illustrates that.
+
+B repeats the first surprise. C and D don't support the claim.
 
 75.
 
@@ -1810,7 +1965,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Green spaces reduce pollutants, so more of them would improve air quality.
+
+A, B, and C contradict the findings.
 
 76.
 
@@ -1834,7 +1991,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tarabieh found people buy less when they see more environmental risk. Urban residents saw the highest risk, so they may be least likely to buy the phone.
+
+A, B, and C contradict that finding.
 
 77.
 
@@ -1858,7 +2017,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Swords appeared in the Middle Bronze Age (14th–10th century BCE). The Horsehope Craig hoard is later (7th century BCE), while the Llanarmon hoard is earlier (16th century BCE).
+
+A and C include the earlier hoard. B uses discovery dates, which don't matter.
 
 78.
 
@@ -1882,7 +2043,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Hanks is copying WINK, which is known for exceptional customer satisfaction, to fix quality concerns. That implies WWWidget customers are less satisfied than WINK's.
+
+A, B, and C aren't stated.
 
 79.
 
@@ -1906,7 +2069,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. UNESCO protected the falls because of continuing development, like the dam. The falls' success as a power site could threaten them.
+
+B, C, and D aren't supported.
 
 80.
 
@@ -1930,7 +2095,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If income tax is only one-third of income, doubling it raises total income by only one-third, not enough to cover a 50% shortfall.
+
+A would make the plan work. B and D don't show it's ineffective.
 
 81.
 
@@ -1954,7 +2121,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the spring trend favoring pink kept growing through summer, a pink fall line would likely sell.
+
+A and C give other reasons pink sold well. D undermines the plan.
 
 82.
 
@@ -1978,7 +2147,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Prosecuting a few famous people only reduces evasion if ordinary citizens are deterred by seeing it.
+
+B, C, and D aren't the assumption behind the plan.
 
 83.
 
@@ -2002,7 +2173,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Hungary has no TV alcohol ads but more teen drinking. So TV ads can't be the only cause.
+
+A, B, and D aren't the advocates' conclusion.
 
 84.
 
@@ -2026,7 +2199,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Ch'a Ching \"forever\" linked tea to spirituality. So some people still drink tea for reasons beyond physical benefits.
+
+A, C, and D go beyond the text.
 
 85.
 
@@ -2050,7 +2225,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A dog might eat more of a lower-quality food to get enough nutrients and gain more weight. That explains the result without the generic food being better.
+
+B, C, and D are possible but not the most reasonable explanation.
 
 86.
 
@@ -2074,7 +2251,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The research shows informal interactions spark creativity. So companies should rethink the view that solitary, uninterrupted work is best for creativity.
+
+A is similar but narrower. B is a different claim. D is the new view, not the old one.
 
 87.
 
@@ -2098,7 +2277,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A serious risk, including death, would explain why doctors hesitate despite the benefits.
+
+B and C argue for the surgery. D makes it more accessible.
 
 88.
 
@@ -2122,7 +2303,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The research is about sharing carbon across species. So neighboring species showed nearly the same carbon signature as the original spruces.
+
+B and C don't fit. D describes method, not a result.
 
 89.
 
@@ -2146,7 +2329,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The question asks for an optimistic note about species in unsuitable habitats. Species adjusting their behavior and possibly thriving is hopeful.
+
+A and C are pessimistic. B is about the economy.
 
 90.
 
@@ -2170,7 +2355,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. HILDA is expensive because it tracks trends in economic well-being that take a long time to appear. That requires collecting data over many years.
+
+A and D are about marketing. B uses the wrong number (25,000).
 
 91.
 
@@ -2194,7 +2381,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If red uniforms don't make teams more likely to win, Coventry wearing red wouldn't have changed its win rate much.
+
+B and C aren't supported. D assumes red matters.
 
 92.
 
@@ -2220,7 +2409,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that medicine and health submissions peaked in 2019. The graph's highest medicine and health bar, about 285, is in 2019.
+
+A, B, and C are about other topics or years.
 
 93.
 
@@ -2244,7 +2435,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Jack jokes that if it didn't rain, Bartley would wear a leaky pail just to have something to complain about. He thinks Bartley always finds something to be unhappy about.
+
+A, B, and C miss the joke about complaining.
 
 94.
 
@@ -2268,7 +2461,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Great egrets prefer deep water during breeding season, but little blue herons don't. So deeper water attracts egrets more than herons.
+
+B, C, and D aren't supported.
 
 95.
 
@@ -2292,7 +2487,9 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The video-game survey assumes a correlation proves cause. B makes the same jump: educated people live near pollution, so they must cause it.
+
+A states a cause directly. C and D aren't correlation-to-cause arguments.
 
 96.
 
@@ -2308,7 +2505,7 @@ C. One-fifth of the company’s customers use in excess of 1,000 minutes per mon
 
 D. In recent months the company has received several complaints of insufficient signal strength and poor customer service.
 
-Answer: B
+Answer: A
 
 Domain: Information and Ideas
 
@@ -2316,7 +2513,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If a rival offers a similar unlimited plan for 20 percent less (about $40), customers asked to pay $50 would likely switch, so revenue wouldn't rise.
+
+B (the old key) actually helps the plan: light users now pay at most $35 and would pay $50. C hurts only a fifth of customers. D isn't about price.
 
 97.
 
@@ -2340,7 +2539,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Hungary has no TV alcohol ads but more teen drinking than some countries with ads. So TV ads can't be the only cause.
+
+A, B, and D aren't the conclusion the evidence supports.
 
 98.
 
@@ -2364,7 +2565,9 @@ Skill: Inferences
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Two million acres disappearing at 100,000 acres a year are gone in 20 years. Since the alligator lives only there, it would disappear too.
+
+B restates a premise. C contradicts the loss. D isn't the conclusion.
 
 99.
 
@@ -2388,7 +2591,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Becoming great needs innate talent, not just instruction. So some subpar writers will never become great.
+
+A contradicts the minority that can't improve. B and D aren't supported.
 
 100.
 
@@ -2412,7 +2617,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The writer says political opinions don't erase accomplishments. B lists Robeson's accomplishments: a famous athlete, singer, and actor.
+
+A, C, and D don't name his accomplishments.
 
 101.
 
@@ -2436,7 +2643,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Without the cup, customers often take the wrong dose, which can be ineffective or dangerous. That makes removing the cup harmful.
+
+B supports the advice. C and D don't show it's counterproductive.
 
 102.
 
@@ -2460,7 +2669,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Dunes don't protect tall buildings from wind, which damages buildings even in minor hurricanes. So the plan doesn't give the expected protection.
+
+B says dunes work. C and D are off topic.
 
 103.
 
@@ -2484,7 +2695,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Lincoln says the war \"still absorbs the attention\" of the nation, and every part of it has already been discussed publicly. So there's little new to say.
+
+B contradicts his \"high hope.\" C and D aren't supported.
 
 104.
 
@@ -2508,7 +2721,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cognitive decline is strong in polluted cities and weak in cleaner rural areas. That suggests air pollution matters more in urban areas.
+
+A, B, and D contradict or ignore the comparison.
 
 105.
 
@@ -2532,7 +2747,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Kepler detects short-period planets more easily and misses many long-period ones. Its data makes short-period planets look more common than they are.
+
+A and C aren't supported. D talks about the telescope's effectiveness, not what the data shows.
 
 106.
 
@@ -2556,7 +2773,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The models reflect their training data, so biased data leads to biased outputs.
+
+A, C, and D are too extreme or contradict the text.
 
 107.
 
@@ -2580,7 +2799,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Some results were unrelated to medical cannabinoids, so the search term must also be used in a broader context.
+
+A, B, and D are possible but aren't the simplest explanation.
 
 108.
 
@@ -2604,7 +2825,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Uccello used perspective but without Leonardo's or Raphael's depth. So not all artists reached the same level.
+
+A, B, and D aren't supported.
 
 109.
 
@@ -2628,7 +2851,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Lizards depend on the ants, and lizards keep ants from overgrazing the plants. Where both thrive, grasslands should be healthier.
+
+B, C, and D aren't supported by the text.
 
 110.
 
@@ -2652,7 +2877,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The simulations modeled gravity among pulsars in dense clusters, which would explain small changes in their rotation periods.
+
+A and D overgeneralize. B contradicts the gravity explanation.
 
 111.
 
@@ -2676,7 +2903,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both AES and RSA were shown to have weaknesses to certain attacks. So all encryption methods have some vulnerability.
+
+B and D aren't stated. C compares security, which the text doesn't.
 
 112.
 
@@ -2700,7 +2929,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Building upward packs more into less land, so the city spreads out less and surrounding nature is preserved.
+
+B, C, and D aren't supported.
 
 113.
 
@@ -2724,7 +2955,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tools helped most where they had been used for over two years, and not where access was recent and limited. So their effectiveness depends on how long and how well they're integrated.
+
+A and D are too extreme. C overgeneralizes.
 
 114.
 
@@ -2748,7 +2981,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Bees exposed to lavender early prefer lavender later. They'd carry pollen between lavender plants more often.
+
+B, C, and D contradict the study.
 
 115.
 
@@ -2772,7 +3007,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If viewers focus on the technique instead of the story, the film may seem more a technical showcase than a narrative achievement.
+
+B, C, and D aren't the concern described.
 
 116.
 
@@ -2796,7 +3033,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Below a certain temperature the material conducts with zero resistance; above it, the material abruptly returns to normal. It depends on temperature and switches state.
+
+A, B, and C aren't supported.
 
 117.
 
@@ -2820,7 +3059,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The LHC is expensive because of its huge particle-collision experiments. A room-temperature materials study doesn't need any of that.
+
+A, C, and D aren't the reason given.
 
 118.
 
@@ -2844,7 +3085,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The method needs more complex control mechanisms, so putting it into practice is harder.
+
+B, C, and D aren't supported.
 
 119.
 
@@ -2868,7 +3111,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The experiment showed a measurable effect between separated photons, confirming entanglement and its importance.
+
+A, B, and C contradict the experiment.
 
 120.
 
@@ -2892,7 +3137,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. With more energy coming from solar and wind, the country relies less on other sources, such as nuclear energy.
+
+B contradicts the clean-energy point. C and D aren't supported.
 
 121.
 
@@ -2916,7 +3163,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Light triggers more auxin production. Without light, a plant would make less auxin.
+
+A, C, and D aren't supported.
 
 122.
 
@@ -2940,7 +3189,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Limited dispersal keeps populations genetically separate. Spreading into new areas would mix populations and increase genetic diversity.
+
+A, C, and D aren't supported.
 
 123.
 
@@ -2964,7 +3215,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Herodotus lacked a comparison text like the Rosetta Stone's Greek, so his interpretations weren't based on a known script.
+
+A contradicts the role of Greek. B and C aren't stated.
 
 124.
 
@@ -2988,7 +3241,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Hanks is copying WINK, famous for customer satisfaction, to fix complaints about WWWidget. So WWWidget's satisfaction is lower than WINK's.
+
+A, B, and C aren't stated.
 
 125.
 
@@ -3012,7 +3267,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Lucy's more complete skeleton gave a deeper understanding of walking upright. The Taung Child was more limited for that purpose.
+
+B, C, and D aren't supported.
 
 126.
 
@@ -3036,7 +3293,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Global warming\" covers many topics, from ice caps to economics, so searching it returns more than bird studies.
+
+A, B, and D aren't supported.
 
 127.
 
@@ -3060,7 +3319,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Speakers usually don't vote except to break a tie. Colfax voted anyway, which shows how strongly he supported the amendment.
+
+A contradicts \"except in the case of a tie.\" B and D aren't supported.
 
 128.
 
@@ -3084,7 +3345,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Cantonese and Hokkien are southern languages, and Mandarin is northern. Each neighborhood's language suggests where its residents came from.
+
+A and C compare numbers or preferences not given. D isn't supported.
 
 129.
 
@@ -3108,7 +3371,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Therese \"was not consulted\" and always showed \"passive obedience.\" Her family sees her as docile and doesn't ask her views.
+
+B, C, and D aren't supported.
 
 130.
 
@@ -3132,7 +3397,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Catalix works in extreme heat and pH, where natural enzymes fail. It could treat waste in those conditions.
+
+B and D contradict its properties. C isn't supported.
 
 131.
 
@@ -3156,7 +3423,9 @@ Skill: Inferences
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The author uses Glasgow as an example and warns of global consequences as cities grow. The link may appear in other cities too.
+
+A, B, and D aren't stated.
 
 132.
 
@@ -3180,5 +3449,7 @@ Skill: Inferences
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Neutrinos come from powerful cosmic events and carry \"new kinds of information about the most extreme environments in the universe.\"
+
+A is slightly wrong (\"just shy of\"). C and D aren't supported.
 `});

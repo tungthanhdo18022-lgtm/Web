@@ -32,7 +32,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Two flips have 4 equally likely outcomes: HH, HT, TH, TT. Only HH is all heads: 1/4.
 
 
 2.
@@ -55,7 +55,9 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The primes from 1 to 6 are 2, 3, and 5: 3 of 6 outcomes, so 3/6 = 1/2.
+
+1 is not a prime number.
 
 
 3.
@@ -87,7 +89,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There are 40 numeral cards, so there are 40 × 39 ordered (left, right) pairs. The left must be double the right: (2, 1), (4, 2), (6, 3), (8, 4), (10, 5). Each value comes in 4 suits, so each pair can happen 4 × 4 = 16 ways. 5 × 16 = 80, so the probability is 80/(40 × 39).
 
 
 4.
@@ -110,7 +112,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Expected defects = 0.02 × 5,000 = 100.
 
 
 5.
@@ -133,7 +135,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7/22. 70 of the 220 students are on the white team: 70/220 = 7/22.
 
 
 6.
@@ -156,7 +158,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Apply the sample rate to all teachers: 0.35 × 140 = 49.
 
 
 7.
@@ -188,7 +190,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Only look at unsliced customers: 180 in total. Of them, 84 bought whole grain: 84/180.
 
 
 8.
@@ -211,7 +213,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 0.4 × 50 = 20 packages.
 
 
 9.
@@ -241,7 +243,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. There are 15 males, and 6 have brown eyes: 6/15 = 2/5.
 
 
 10.
@@ -273,7 +275,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There are 260 Democrats, and 80 are female: 80/260 ≈ 0.31 = 31%.
 
 
 11.
@@ -296,7 +298,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the sample, 220/600 ≈ 0.367 spend under 2 hours. If 1.35 million is that fraction of the population, the population is 1.35 ÷ (220/600) ≈ 3.68 million.
 
 
 12.
@@ -319,7 +321,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The ratio 1:2:1 has 4 parts, and intermediate is 2 of them, so half. 371 ÷ 2 ≈ 186.
 
 
 13.
@@ -342,7 +344,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There are 3 + w shirts, and w of them are white: w/(3 + w).
 
 
 14.
@@ -371,7 +373,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Positive tests: 126 + 191 = 317. Of these, 191 were not exposed: 191/317 ≈ 0.60 = 60%.
 
 
 15.
@@ -402,7 +404,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. There are 30 ATMs, and 14 belong to credit unions: 14/30.
 
 
 16.
@@ -419,7 +421,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.2. 20 of the 100 small squares are shaded: 20/100 = 0.2.
 
 
 17.
@@ -447,7 +449,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Add the two long-wing proportions: 0.375 + 0.125 = 0.5 = 1/2.
 
 
 18.
@@ -486,7 +488,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In 1985, 14% of 1,280 chose reading: a = 0.14 × 1,280 = 179.2. In 2015, b = 154. k = b/a = 154/179.2 ≈ 0.86.
 
 
 19.
@@ -525,7 +527,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. There are 346 adults aged 39 to 59, and 127 chose family and friends: 127/346.
 
 
 20.
@@ -548,7 +550,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 20 of 50 students: 20/50 = 40%.
 
 
 21.
@@ -577,7 +579,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. There are 11 + 20 = 31 trout, and 11 are from sample A: 11/31.
 
 
 22.
@@ -600,7 +602,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The multiples of 3 from 1 to 20 are 3, 6, 9, 12, 15, 18: 6 numbers. 6/20.
 
 
 23.
@@ -628,7 +630,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. There are 7 + 5 = 12 triangles, and 5 are red: 5/12.
 
 
 24.
@@ -657,7 +659,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. There are 11 landscape drawings, and 4 are from class A: 4/11 ≈ 0.36.
 
 
 25.
@@ -672,7 +674,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.5. The numbers from 1,500 to 1,999 are greater than 1,499: 500 numbers. 500/1,000 = 0.5.
 
 
 26.
@@ -695,7 +697,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. An odd sum needs one odd and one even number. Odd: 1, 3, 5 (3 choices). Even: 2, 4 (2 choices). 3 × 2 = 6 pairs.
 
 
 27.
@@ -710,7 +712,7 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.04. p² = 0.64, so p = 0.8 and q = 0.2. Missing both: q² = 0.04.
 
 
 28.
@@ -739,7 +741,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 51 of the 130 people use public transit: 51/130.
 
 
 29.
@@ -769,7 +771,7 @@ Skill: Probability
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Male teachers: 35 − 16 = 19. Everyone: 35 + 245 = 280. Probability: 19/280.
 
 
 30.
@@ -792,6 +794,6 @@ Skill: Probability
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After one heart is removed, 51 cards remain and 12 are hearts: 12/51.
 
 `});

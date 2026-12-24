@@ -32,7 +32,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence gives the meteorologists' main point, that advance notice saves lives. The next sentence (\"However, some critics...\") challenges it.
+
+A calls it a prediction supported later; it's challenged. B calls it evidence. C confuses it with the critics' counterargument.
 
 2.
 
@@ -56,7 +58,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After general claims about gravitational waves, the underlined sentence points to a specific case, waves from neutron star collisions, that gives new insight.
+
+B and D add a contrast or limitation that isn't there. C overstates what follows.
 
 3.
 
@@ -80,7 +84,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined phrase explains why experts focus on solar power: lower costs and higher efficiency.
+
+A and D describe the later limitations. B is too broad.
 
 4.
 
@@ -104,7 +110,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text links quantum computing advances to practical innovations in materials, medicine, and environmental science.
+
+A and C misstate its focus. D contradicts it.
 
 5.
 
@@ -128,7 +136,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text introduces easy fake content, gives the popular TikTok example, and ends with dangers such as scams and fake videos.
+
+A, C, and D are close, but B best matches the move from popularity to specific misuses.
 
 6.
 
@@ -152,7 +162,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined question challenges the planners' view by asking whether subways are the best use of money, and the text then mentions alternatives.
+
+B reverses its purpose. C calls it a new topic. D overstates (\"unanimous\").
 
 7.
 
@@ -176,7 +188,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The parenthetical notes that the gold band and crimson feather stand out against the dark fur, which stresses the Mouse's bold, distinctive look.
+
+B and C say the opposite. D invents magic.
 
 8.
 
@@ -200,7 +214,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined question names the mystery the hagfish studies helped solve; the rest of the text gives their findings.
+
+B, C, and D are close, but A best links the question to the new findings that follow.
 
 9.
 
@@ -224,7 +240,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives huge carbon-storage numbers, warns of forest loss, and argues preservation is better than clearing.
+
+A, C, and D contradict the text.
 
 10.
 
@@ -248,7 +266,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text gives the study's focus, the data collected, the analysis methods, and the conclusions about socio-demographic traits.
+
+B, C, and D skip a step or misplace the order.
 
 11.
 
@@ -272,7 +292,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text presents the study, names two new lamprey species, and ends with conservation implications.
+
+A misses conservation. C and D give the wrong emphasis or detail.
 
 12.
 
@@ -296,7 +318,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. It opens with Briony's wish for order, describes her neat room in detail, and notes it is the only tidy room in the house.
+
+A, C, and D misplace the contrast or the ending.
 
 13.
 
@@ -320,7 +344,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text raises the role of reviews, presents the surprising finding that moderate reviews can persuade more, and explains why.
+
+A leaves out the reason. B mentions methods. D reverses the finding.
 
 14.
 
@@ -344,7 +370,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker says \"I know what the caged bird feels,\" lists the beauty it misses, and returns to its longing and pain.
+
+B and D start with nature celebrated for its own sake. C invents a comparison.
 
 15.
 
@@ -368,7 +396,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text moves from smartphones as a simple tool, to their central social role, to the broad implications.
+
+A, B, and D focus too narrowly on one part.
 
 16.
 
@@ -392,7 +422,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text notes the film's iconic status, mentions that a few fans prefer the novel, and ends with the film's influential story.
+
+A, C, and D misstate the middle or the ending.
 
 17.
 
@@ -416,7 +448,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text introduces the newspaper, its fight for civil rights, and then two opposite views of its influence (Britons versus colonial officials).
+
+A, B, and D miss the contrasting views.
 
 18.
 
@@ -440,7 +474,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The wave hits the shore, crashes over the land, and ends with the narrator's vision of a path through the sea.
+
+B, C, and D describe the vision incorrectly.
 
 19.
 
@@ -464,7 +500,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The brig is tossed in a storm, spins and gropes, slips and trips, then drops from sight.
+
+B, C, and D add elements the poem doesn't have.
 
 20.
 
@@ -488,7 +526,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker recalls the last letter, the Easter egg memory, and a farewell before a coming battle.
+
+B, C, and D misstate parts of the sequence.
 
 21.
 
@@ -512,7 +552,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The poem asks if the poppies are harmless, describes reaching into them, and expresses exhaustion at watching them flicker.
+
+B, C, and D describe the order or ending less accurately.
 
 22.
 
@@ -536,7 +578,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes a problem (bacteria harming crops), outlines a study, and ends with a new treatment.
+
+A, B, and D don't treat the opening as a problem or the ending as a solution.
 
 23.
 
@@ -560,7 +604,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text reports different countries' positions in the negotiations and signs of change in the US position.
+
+A, C, and D add critique, advocacy, or a focus on Greenpeace.
 
 24.
 
@@ -586,7 +632,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. These words stress the noise the lieutenant-governor makes, which contrasts with the deep silence that follows.
+
+B describes the party. C overstates his temper. D isn't the function.
 
 25.
 
@@ -610,7 +658,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. It opens with a common image of fat, turns to Muir's research, and ends with her question about macrophages.
+
+A, B, and D misdescribe the start or end.
 
 26.
 
@@ -634,7 +684,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text introduces the absent host and the guests' displeasure, then describes the lieutenant-governor arriving without a proper welcome.
+
+B, C, and D misdescribe the sequence or ending.
 
 27.
 
@@ -658,7 +710,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text starts with the pandemic response and lateral flow tests, then covers Peeling's career and current research.
+
+A, B, and C misorder the parts or miss the pandemic context.
 
 28.
 
@@ -682,7 +736,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text moves through time: organoids (past ten years), assembloids (six years ago), then a new study on interneurons.
+
+A, B, and D describe it less precisely.
 
 29.
 
@@ -706,7 +762,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes Girondin's unmatched street knowledge, then says even people who look down on him rely on it.
+
+A, B, and D miss the final contrast.
 
 30.
 
@@ -730,7 +788,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The book begins with history, compares cities' cases, and ends with sustainability strategies.
+
+B, C, and D misstate the book's sections.
 
 31.
 
@@ -754,7 +814,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text introduces bioelectric signals, describes the virus study, and then gives historical background.
+
+A and C put the history first or leave things out. D skips the history.
 
 32.
 
@@ -778,7 +840,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence gives a brief description of the Choctaw center: it uses a similar strategy to the Pojoaque center.
+
+A and C aren't stated. B says it differs, but it's similar.
 
 33.
 
@@ -802,7 +866,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text discusses 3D vision in barn owls and cuttlefish, then a study of 3D vision in mantises.
+
+A and B misstate the study's purpose. C says the text describes differences.
 
 34.
 
@@ -826,7 +892,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After winged dinosaurs, the underlined sentence says wingless dinosaurs also had feathers.
+
+B, C, and D aren't its function.
 
 35.
 
@@ -850,7 +918,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Was much lower than\" says Mexico City residents live farther from parks, yet use them more. That relationship supports the conclusion that proximity alone can't explain the difference.
+
+A, B, and C misdescribe its role.
 
 36.
 
@@ -874,7 +944,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Called the hyoid bone\" names the term used throughout the comparison.
+
+B, C, and D aren't its function.
 
 37.
 
@@ -898,7 +970,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The friend repeats the narrator's praise of the Swede to tease him for being so starstruck.
+
+A, B, and D miss the teasing tone.
 
 38.
 
@@ -936,7 +1010,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The boar calls revolutionaries \"dogs\" who are \"drunk with talk,\" portraying them as foolish.
+
+A, B, and D misread the boar's point.
 
 39.
 
@@ -960,7 +1036,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker describes her pain and the reason (waiting for a call), then shifts to healing when the sky speaks to her.
+
+B, C, and D miss the shift.
 
 40.
 
@@ -984,7 +1062,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says her playing looks effortless because of her extensive preparation and fresh approach.
+
+A, B, and C misstate the purpose.
 
 41.
 
@@ -1008,7 +1088,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Similarly\" introduces pumpkins as another crop first domesticated in Central America, like tomatoes.
+
+A, C, and D misdescribe the function.
 
 42.
 
@@ -1032,7 +1114,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text introduces the study of evolution, describes the challenge of ordering stages, and ends with the ongoing debate.
+
+B, C, and D describe content the text doesn't have.
 
 43.
 
@@ -1058,7 +1142,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Louis keeps the petition with him always and corners every member wherever they are, which shows his strong commitment.
+
+A, B, and D aren't shown.
 
 44.
 
@@ -1082,7 +1168,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence describes the Poeh Cultural Center: it presents Pojoaque history and culture using traditional knowledge.
+
+A and C aren't stated. B misstates the contrast.
 
 45.
 
@@ -1106,7 +1194,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Riches unfolded\" shows Frank's delight as the movie begins.
+
+A, C, and D aren't its function.
 
 46.
 
@@ -1130,7 +1220,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text states the old belief, gives examples (frogs, mice, insects), and ends with Pasteur disproving it.
+
+A and D misdescribe the start. B misorders the parts.
 
 47.
 
@@ -1162,7 +1254,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker first lists things others may wrongly believe about her feelings, then says she doesn't care because she is self-complete.
+
+A, B, and C misread the poem's movement.
 
 48.
 
@@ -1186,7 +1280,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined part names a gap in knowledge, which motivated the Green and Extavour study.
+
+A, B, and D misdescribe its role.
 
 49.
 
@@ -1216,7 +1312,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Darius feels like a tourist, but Babou's care and words make him feel he belongs.
+
+A, B, and D aren't shown.
 
 50.
 
@@ -1242,7 +1340,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrator describes watching gym-goers on stair machines, which he finds hilarious.
+
+A, B, and D misread the purpose.
 
 51.
 
@@ -1266,7 +1366,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined sentence explains why the association was founded: to support Black journalists and honor people like Bradley.
+
+B, C, and D aren't stated.
 
 52.
 
@@ -1290,7 +1392,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes two tribal cultural centers (Tahoma and Chinook), then contrasts them with conventional museums.
+
+A, B, and D misdescribe the focus or order.
 
 53.
 
@@ -1314,7 +1418,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text presents the common hunting theory, describes the clay-and-spear experiment, and concludes the spears probably didn't cause extinction. It casts doubt on the theory.
+
+A and C are too general. B isn't discussed.
 
 54.
 
@@ -1338,7 +1444,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined phrase gives the sei whale's size (25,000 kg), which sets up the comparison with the much larger northern right whale.
+
+B goes beyond what the phrase does. C and D aren't discussed.
 
 55.
 
@@ -1364,7 +1472,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. By saying he helped make Chicago what it is, Hossack stresses how much he has contributed to the country.
+
+B is too narrow. C and D aren't the point of this part.
 
 56.
 
@@ -1388,7 +1498,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mrs. Flowers reads so beautifully that Marguerite wonders if the pages hold music. The questions show her admiration.
+
+A and B misread her reaction. C takes the questions literally.
 
 57.
 
@@ -1414,7 +1526,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined part gives Roebuck's view that free speech is enough. Arnold then disagrees (\"But the aspirations of culture... are not satisfied\").
+
+B and C say Arnold agrees. D calls it a universal principle.
 
 58.
 
@@ -1438,7 +1552,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains a finding about hares, says most nocturnal mammals behave the same way, then explains an exception (mongoose lemurs).
+
+A blames methods. C and D misdescribe the exception.
 
 59.
 
@@ -1464,7 +1580,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The underlined sentence gives the Times's view that everyone should do as he likes. Arnold disagrees (\"But culture...\").
+
+A, B, and C misread the sentence's role.
 
 60.
 
@@ -1488,7 +1606,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Jane says she looks comfortable but isn't calm inside, which contrasts her feelings with how she appears.
+
+B, C, and D aren't contrasted.
 
 61.
 
@@ -1512,7 +1632,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem describes concrete details (palms, moon, surf), then turns to the fleeting, soft memory itself.
+
+A, C, and D add problems, comparisons, or regret that aren't in the poem.
 
 62.
 
@@ -1536,7 +1658,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text reconsiders Schumann's orchestral works, arguing they reflect a deliberate style rather than poor skill.
+
+A is too broad. C and D aren't the focus.
 
 63.
 
@@ -1560,7 +1684,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"Ignored,\" \"distant,\" and \"lone\" create a feeling of being alone and unseen, matching her fear that no one will read her work.
+
+B, C, and D aren't suggested.
 
 64.
 
@@ -1584,7 +1710,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. These words stress the noise the lieutenant-governor makes, which contrasts with the deep silence that follows.
+
+B describes the party. C overstates his temper. D isn't the function.
 
 65.
 
@@ -1608,7 +1736,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"While the decision was unanimous\" grants that all the judges agreed, then the text adds another point: one judge hoped Spain would return the painting.
+
+A, B, and C misdescribe the relationship.
 
 66.
 
@@ -1632,7 +1762,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says sonnet sequences are hard to write but poets still write them, likely to show off their skill.
+
+A only lists features. C and D aren't discussed.
 
 67.
 
@@ -1656,7 +1788,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes the shared style of the Highwaymen, then shows that individuals like Wells varied it.
+
+A, B, and C misdescribe the content.
 
 68.
 
@@ -1692,7 +1826,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem contrasts the storm and shipwreck outside with the calm harbor waters where a canoe slides gently.
+
+A and C focus only on the storm. D focuses only on the calm.
 
 69.
 
@@ -1716,7 +1852,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined part gives details for the earlier claim that our understanding of walking decisions is not robust enough.
+
+A, B, and D misdescribe its role.
 
 70.
 
@@ -1740,7 +1878,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. These phrases show how alien life used to be dismissed, which sets up the point that it is now taken seriously.
+
+A, B, and C miss the contrast.
 
 71.
 
@@ -1764,7 +1904,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence presents the common view that lab-grown diamonds are better for the planet. The next sentence challenges it.
+
+A says it is the counterargument. C overstates. D misdescribes what comes first.
 
 72.
 
@@ -1788,7 +1930,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Repeating \"We are told\" stresses that these ideas are widely accepted, before the text questions what holds atoms together.
+
+B, C, and D aren't suggested.
 
 73.
 
@@ -1812,7 +1956,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The wise person doesn't build houses and barns on nature's sacred ground. These represent attachment to worldly things.
+
+B, C, and D misread the image.
 
 74.
 
@@ -1836,7 +1982,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Describing the ocean as dangerous shows how bold Smetacek's plan is.
+
+A, B, and D aren't suggested.
 
 75.
 
@@ -1860,7 +2008,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text reports a surprising result: some plants grew better in simulated Martian soil than in Earth soil.
+
+A and B misstate the study. D is about water, which is a condition, not the finding.
 
 76.
 
@@ -1884,7 +2034,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined sentence contrasts how often gene transfer is seen in prokaryotes (common) and eukaryotes (rare).
+
+B, C, and D misdescribe its role.
 
 77.
 
@@ -1908,7 +2060,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains why Bloom admires Little, Big: it blends Schiller's two modes.
+
+A, C, and D misstate the purpose.
 
 78.
 
@@ -1936,7 +2090,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The image of crows on seed potatoes vividly supports Bartley's claim that misfortune always lands on him.
+
+B, C, and D misread the line.
 
 79.
 
@@ -1962,7 +2118,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text humorously explains why people leave the countryside for cities: they fear the lonely night.
+
+A and C contradict the text. D is part of the explanation, not the main purpose.
 
 80.
 
@@ -1986,7 +2144,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes Villasana's technique, contrasts her famous and ordinary subjects, and ends with her view of human connection.
+
+A, B, and D describe the structure less accurately.
 
 81.
 
@@ -2010,7 +2170,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text discusses feathers on dinosaurs, including wingless ones.
+
+B, C, and D aren't discussed.
 
 82.
 
@@ -2034,7 +2196,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The man's brain wrongly decided his own leg wasn't his. The story shows the body schema can be unreliable.
+
+A, C, and D miss the point.
 
 83.
 
@@ -2058,7 +2222,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says ohmic heating passes electric current through food, heating it from inside and cutting cooking time.
+
+A, B, and D describe other processes.
 
 84.
 
@@ -2084,7 +2250,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Monroe says the US declared and kept neutrality in the war between Spain and the new governments, which shows restraint.
+
+B, C, and D aren't stated.
 
 85.
 
@@ -2108,7 +2276,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined part gives examples of the challenges she set herself at night.
+
+A, B, and D misread the lines.
 
 86.
 
@@ -2132,7 +2302,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes how gut bacteria support digestion, blood pressure, immunity, and more.
+
+B, C, and D aren't the focus.
 
 87.
 
@@ -2156,7 +2328,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The paragraph asks a series of puzzling questions about atoms' stability, which presents a scientific puzzle.
+
+A, B, and D aren't its purpose.
 
 88.
 
@@ -2180,7 +2354,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The list moves from fear and lust to panic-driven solidarity and parental care, increasingly humanlike feelings.
+
+A, B, and D don't match the sequence.
 
 89.
 
@@ -2204,7 +2380,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text introduces the Federalist Papers, then notes that the authorship of a few essays is uncertain.
+
+A, C, and D misdescribe the content.
 
 90.
 
@@ -2230,7 +2408,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator explains why she might make the team: she's agile and can dodge under others to get the ball.
+
+B, C, and D misread the purpose.
 
 91.
 
@@ -2254,7 +2434,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined phrase names the group of related plants, whose diversity the text then describes.
+
+A, C, and D overstate what the phrase itself does.
 
 92.
 
@@ -2278,7 +2460,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text states that many early films are lost, then gives specific examples.
+
+A, C, and D misdescribe the structure.
 
 93.
 
@@ -2328,7 +2512,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker calls himself just a shell that echoes others, then contrasts himself with those who make music themselves.
+
+A, B, and D misread the poem.
 
 94.
 
@@ -2352,11 +2538,20 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The examples show public transit that is faster, more comfortable, or more efficient than cars.
+
+A, C, and D are too narrow or not stated.
 
 95.
 
-The Jiroft culture is a hypothetical society that lived in the third millennium BC in Iran. The first indication of the culture was found in 2001 when scientists evaluated confiscated artefacts, but many were skeptical of the find because it did not have an archaeological context and may contain forgeries. However, the site of Konar Sandal in Iran is now being excavated, and archaeologists have discovered two mounds, a citadel, and tablets with an unknown script that might prove a vital link to understanding whether the Jiroft culture actually existed. What is the main purpose of the text? A. It casts doubt on the existence of an ancient culture. B. It reveals flaws in the theory that an ancient culture existed. C. It outlines the current understanding of an ancient culture. D. It presents incompatible findings regarding an ancient culture.
+The Jiroft culture is a hypothetical society that lived in the third millennium BC in Iran. The first indication of the culture was found in 2001 when scientists evaluated confiscated artefacts, but many were skeptical of the find because it did not have an archaeological context and may contain forgeries. However, the site of Konar Sandal in Iran is now being excavated, and archaeologists have discovered two mounds, a citadel, and tablets with an unknown script that might prove a vital link to understanding whether the Jiroft culture actually existed.
+
+What is the main purpose of the text?
+
+A. It casts doubt on the existence of an ancient culture.
+B. It reveals flaws in the theory that an ancient culture existed.
+C. It outlines the current understanding of an ancient culture.
+D. It presents incompatible findings regarding an ancient culture.
 
 Answer: C
 
@@ -2366,7 +2561,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains what is known and debated about the Jiroft culture and how new excavations may help.
+
+A and B are too negative. D isn't supported.
 
 96.
 
@@ -2390,7 +2587,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author lists scientific findings (amino acids on comets, compounds on Mars, many planets) to support the argument.
+
+A, B, and C don't describe the method.
 
 97.
 
@@ -2414,7 +2613,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The study shows that doctors badly misjudge risks, which supports the author's point that medical experts can be wrong.
+
+A, B, and D aren't the author's purpose.
 
 98.
 
@@ -2438,7 +2639,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author calls art \"the child of its age\" (a family metaphor) and says copying past art produces soulless imitation, like a monkey with a book.
+
+A, C, and D misdescribe the argument.
 
 99.
 
@@ -2462,7 +2665,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes an implication that supports the lead hypothesis: murder rates in big and small cities converged as lead levels did.
+
+A, B, and C don't match.
 
 100.
 
@@ -2486,7 +2691,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text explains what algorithmic trading is and how it works, then lists its benefits.
+
+A and B mention warnings or drawbacks that aren't there. D overstates the analysis.
 
 101.
 
@@ -2510,7 +2717,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Even an important guest, the lieutenant-governor, got no welcome from the host. This shows how inconsiderate the Colonel's absence was.
+
+A, B, and C misread the sentence.
 
 102.
 
@@ -2536,7 +2745,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence gives examples (an Azores song, an Irish play) of Fonseka's wide knowledge of literature, mentioned just before.
+
+A, C, and D misdescribe its role.
 
 103.
 
@@ -2560,7 +2771,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"For instance\" introduces an example of the models' coarse resolution, and the text then explains the problem further.
+
+A, C, and D misdescribe the relationship.
 
 104.
 
@@ -2584,7 +2797,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes NGS and then announces speakers at an Illumina summit. It promotes the summit.
+
+A, C, and D describe only parts.
 
 105.
 
@@ -2608,7 +2823,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text reports the different positions of Egypt, Sudan, and Ethiopia at the summit.
+
+A and B aren't the focus. D advocates, which the text doesn't.
 
 106.
 
@@ -2632,7 +2849,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text gives examples of laterality in parrots and fish, then explains the ecological factors behind them.
+
+A, C, and D misdescribe the content.
 
 107.
 
@@ -2656,7 +2875,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"The elusive nature of dark matter remains\" moves the text from gravitational lensing to the search in particle physics.
+
+A, C, and D misdescribe the shift.
 
 108.
 
@@ -2680,7 +2901,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence names the bone (the hyoid), which the rest of the text discusses.
+
+A, C, and D misdescribe its role.
 
 109.
 
@@ -2704,7 +2927,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Calling the opinion page \"that mythic place\" where Colombians judge their public figures shows how central it is to national life.
+
+A, C, and D aren't suggested.
 
 110.
 
@@ -2728,7 +2953,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text discusses Robinson and Dimaline, who both blend traditional Indigenous stories with popular genres.
+
+B, C, and D aren't supported.
 
 111.
 
@@ -2752,7 +2979,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text lists Nawab's many ways of earning money: a mill, fish farming, fixing radios and watches.
+
+A, B, and D aren't the focus.
 
 112.
 
@@ -2776,7 +3005,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Shakespeare's portrait of Richard III spread the biased Tudor version, so he helped misrepresent history.
+
+A, B, and C misread the example.
 
 113.
 
@@ -2800,7 +3031,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Kitty feels fear and anger, imagines talking back, and then gets an encouraging smile from her friend.
+
+A, C, and D misdescribe the passage.
 
 114.
 
@@ -2824,7 +3057,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text contrasts the gut microbiome's attention with the neglected vaginal microbiome, then gives statistics on BV.
+
+A misorders it. B and D misdescribe the content.
 
 115.
 
@@ -2848,7 +3083,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text reports the Zapotec finds and the methods used to analyze them.
+
+B, C, and D misstate the focus.
 
 116.
 
@@ -2872,7 +3109,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text moves through time: Mars's formation, its early climate, then the Curiosity rover's findings.
+
+A, B, and C misorder or misstate the content.
 
 117.
 
@@ -2896,7 +3135,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says the wise man makes the State unnecessary, then lists his qualities.
+
+A and B stress the State's role. D isn't a comparison of similarities.
 
 118.
 
@@ -2920,7 +3161,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text introduces Briony's need for order, describes her model farm, then the toys on her dressing table.
+
+A, B, and D misorder the description.
 
 119.
 
@@ -2944,7 +3187,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text stresses that unstructured play matters for development and examines how much school playtime adds to daily activity.
+
+A, C, and D aren't the focus.
 
 120.
 
@@ -2968,7 +3213,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes the US tying aid to population control, then the surprise that the Green Revolution increased food production.
+
+B, C, and D cover only part.
 
 121.
 
@@ -2992,7 +3239,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker says his love was born of \"Despair upon Impossibility,\" which stresses both despair and rarity.
+
+A, B, and C misread the poem.
 
 122.
 
@@ -3016,7 +3265,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text shows a happy reunion: tears, hugs, and Jamie dancing.
+
+A, C, and D focus on minor parts.
 
 123.
 
@@ -3040,7 +3291,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Felicite and her parrot share daily conversations and affection, which gives her comfort.
+
+A, B, and D aren't supported.
 
 124.
 
@@ -3064,7 +3317,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem captures the moment the children stare in wonder at the visiting old man.
+
+A, C, and D add or overstate.
 
 125.
 
@@ -3088,7 +3343,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Dr. Lee studies the link between green spaces and health and argues for planning that includes them.
+
+A overstates. B and D aren't the purpose.
 
 126.
 
@@ -3116,7 +3373,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Dot bouncing for hours to build her leg muscles shows her growing stronger.
+
+A, C, and D misread the sentence.
 
 127.
 
@@ -3140,7 +3399,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text explains how the NEC began and why it matters.
+
+A, C, and D cover only details.
 
 128.
 
@@ -3164,7 +3425,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Jem doesn't care how his arm looks as long as he can play football, which shows confidence and determination.
+
+A, B, and C misread the theme.
 
 129.
 
@@ -3188,7 +3451,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined part presents austerity measures that work against the reform described earlier.
+
+A, C, and D misdescribe the relationship.
 
 130.
 
@@ -3212,7 +3477,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says electroreception is mostly in fish, then shows it also exists in mammals and possibly bees.
+
+A, B, and C misdescribe the structure.
 
 131.
 
@@ -3236,7 +3503,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The underlined sentence gives the common view of Nixon (Watergate), which the text then complicates.
+
+A, C, and D misdescribe its role.
 
 132.
 
@@ -3262,7 +3531,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Mentioning her biography suggests that anyone who read it would agree with the author's admiration.
+
+A, B, and C aren't its function.
 
 133.
 
@@ -3294,7 +3565,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The poem compares a physical object (the alabaster box) to an abstract one (the speaker's heart).
+
+A, C, and D misread the comparison.
 
 134.
 
@@ -3318,7 +3591,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Jacob slowly moves pieces, fills his pipe, and thinks, which shows how focused he is on chess.
+
+A, B, and D aren't supported.
 
 135.
 
@@ -3342,7 +3617,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text introduces the park study, then considers and rejects one explanation for the result.
+
+B, C, and D misdescribe the structure.
 
 136.
 
@@ -3366,7 +3643,9 @@ Skill: Text Structure and Purpose
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes two tribal cultural centers, then compares them with non-Indigenous-led museums.
+
+B, C, and D misorder or misstate the content.
 
 137.
 
@@ -3390,5 +3669,7 @@ Skill: Text Structure and Purpose
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The calm, lovely woods contrast with the sudden clouds, stillness, and rain near the house.
+
+B, C, and D misstate the contrast.
 `});

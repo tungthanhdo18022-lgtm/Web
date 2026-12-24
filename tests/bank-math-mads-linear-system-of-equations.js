@@ -27,7 +27,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Let a, b, c be the points per question on tests 1, 2, 3. Try b = 2: Sue gives 34a + 9c = 147, and a = 3, c = 5 work. Check Juan: 99 + 38 + 35 = 172 ✓, Latoya: 105 + 34 + 50 = 189 ✓. So 2 points.
 
 
 2.
@@ -45,7 +45,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The parts add to 500: x + y = 500. Compound A from each part: 0.15x + 0.25y, which must equal 20% of 500.
 
 
 3.
@@ -57,7 +57,7 @@ Answer: -7/2
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -7/2. First equation: (5/8)x + (7/4)y = 4/7; times 2: (5/4)x + (7/2)y = 8/7. Second: (5/4)x − py = −1/4. No solution means the same x and y coefficients with different constants: −p = 7/2, so p = −7/2.
 
 
 4.
@@ -69,7 +69,7 @@ Answer: 336
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 336. The line through (0, 27) and (9, 0) is 3x + y = 27. Multiply by 12 to get 36x: 36x + 12y = 324. Same line, so p = 12, w = 324, and p + w = 336.
 
 
 5.
@@ -79,7 +79,7 @@ Answer: 4
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. x + y = 12 and 10x + 20y = 160. Subtract 10 times the first: 10y = 40, so y = 4 twenty-dollar bills.
 
 
 6.
@@ -95,7 +95,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The second equation is −8 times the first, so both are the line 9x − 4y = 2. Check A: 9(r/9 + 1/9) − 4(r/4 − 1/4) = r + 1 − r + 1 = 2 ✓.
 
 
 7.
@@ -111,7 +111,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line through (−4, 5) and (8, 2) has slope −1/4 and y-intercept 4: x + 4y = 16. The line x + 4y = −16 is parallel to it and different, so they never meet: zero solutions.
 
 
 8.
@@ -129,7 +129,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Original prices add to 36. After the discounts, the towel costs 55% and the chair 75% of the original: 0.55t + 0.75c = 25.
 
 
 9.
@@ -145,7 +145,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The second equation is 4 times the first, so both are 2x + 5y = 3. Check D: 2(−5r/2 + 3/2) + 5r = −5r + 3 + 5r = 3 ✓.
 
 
 10.
@@ -155,7 +155,7 @@ Answer: 105
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 105. x + y = 150 and x = 2y + 15. So 3y + 15 = 150, y = 45, and x = 105.
 
 
 11.
@@ -171,7 +171,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. −x/3 = x/5 only when x = 0.
 
 
 12.
@@ -186,7 +186,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Infinitely many solutions means the same line, so the slope is 3/8.
 
 
 13.
@@ -202,7 +202,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. From the second equation, x = −4 − 3y. Substitute: 4(−4 − 3y) − 5y = 52, so −17y = 68 and y = −4. x = −4 + 12 = 8.
 
 
 14.
@@ -214,6 +214,6 @@ Answer: 588
 Domain: Algebra
 Skill: Linear System of Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 588. Line g passes through (0, 2) and (−2, 4): slope −1, so x + y = 2. Multiply by 196: 196x + 196y = 392. p = 196, w = 392, p + w = 588.
 
 `});

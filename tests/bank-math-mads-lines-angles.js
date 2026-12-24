@@ -21,7 +21,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The exterior angles of a regular polygon add to 360°, so 2x = 360/y. That gives xy = 180.
 
 
 2.
@@ -31,7 +31,7 @@ Answer: 20
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. A pentagon's angles add to 540°. 6x + 2x + 20 + 3x − 20 + 2x + 14x = 27x = 540, so x = 20.
 
 
 3.
@@ -43,7 +43,7 @@ Answer: 123
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 123. Triangle SQX: angle QSX = 180 − 48 − 86 = 46°. Triangle RSW: angle RSW = 46°, angle RWS = 180 − 85 = 95°, so angle SRW = 39°. Triangle RTU: angle R = 39°, angle RTU = 180 − 162 = 18°, so angle TUR = 180 − 39 − 18 = 123°.
 
 
 4.
@@ -53,7 +53,7 @@ Answer: 0.25
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.25. Each interior angle is 180(30)/32 = 168.75°. 675p = 168.75, so p = 0.25.
 
 
 5.
@@ -69,7 +69,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Draw a line through the vertex of angle z parallel to l and m. It splits z into two parts equal to x and y (alternate interior angles), so z = x + y and x = z − y.
 
 
 6.
@@ -81,7 +81,7 @@ Answer: 127
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 127. From the figure, angles x and y are supplementary: (2w + 24) + (5w + 29) = 180, so 7w = 127.
 
 
 7.
@@ -93,7 +93,7 @@ Answer: 16
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. Since r ∥ s, the angle x and the 164° angle form a straight line pair: x = 180 − 164 = 16.
 
 
 8.
@@ -109,6 +109,6 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Lines & Angles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Parallel lines cut the two transversals proportionally: AB/BC = FE/ED. ED = 8.5 × 18.5/9 ≈ 17.5.
 
 `});

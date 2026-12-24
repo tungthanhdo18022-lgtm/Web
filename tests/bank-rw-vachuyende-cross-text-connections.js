@@ -26,7 +26,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Vasquez stresses the bark but doesn't deny other factors. Denser wood (internal) and protective bark (external) can work together, so she would likely see Text 1 as an additional explanation.
+
+B and C are too strong: Text 2 never rejects wood density. D invents a link between wood and bark.
 
 2.
 
@@ -44,7 +46,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says icebergs endanger ships. Text 2 says they affect wave patterns and wildlife. Both see large icebergs as able to cause serious problems.
+
+A is only Text 1's concern. B and C are only in Text 2.
 
 3.
 
@@ -62,7 +66,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says a meteor struck. Text 2 agrees a strike occurred but denies it caused a mass extinction.
+
+B, C, and D are claims that only one text makes.
 
 4.
 
@@ -80,7 +86,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 accepts the reserves exist but warns about water use and farmers. So certain factors must be weighed first.
+
+A and C aren't discussed. D is the opposite of Text 2's concern.
 
 5.
 
@@ -98,7 +106,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 says cow's milk sugar is natural lactose and that cow's milk has key nutrients. It rejects the idea that its sugar and fat simply make it worse.
+
+B, C, and D don't match Text 2's critical tone.
 
 6.
 
@@ -116,7 +126,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 says it is hard to know why city dwellers suffer more and calls for more study. Text 1's study shows the difference but not the cause.
+
+A, C, and D criticize things Text 2 never mentions.
 
 7.
 
@@ -134,7 +146,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 2 notes that about 25% of developers lack a bachelor's degree and many learn online. So requiring a degree is too limiting.
+
+A, B, and C don't match Text 2's point.
 
 8.
 
@@ -152,7 +166,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 agrees subprime mortgages were a major factor but adds securitization as another significant factor.
+
+A contradicts Text 2. C and D aren't Text 2's criticism.
 
 9.
 
@@ -170,7 +186,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Engelmann relies on a study showing phonics is the most effective method. He would see Calkins's picture-and-first-letter method as less effective.
+
+A and B are too positive. D is too extreme.
 
 10.
 
@@ -188,7 +206,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 2 says focusing on innovative versus traditional forms has kept scholars from studying other stylistic patterns. Text 1 still frames things that way.
+
+A, B, and D misstate Text 2's view.
 
 11.
 
@@ -207,7 +227,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 2 explains that Luttrell thought he had a right to the property. So any judgment of him should consider that he believed he was justified.
+
+A, B, and D aren't in Text 2.
 
 12.
 
@@ -226,7 +248,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 2 says the experimental-versus-conventional focus has blocked inquiry into other stylistic connections. Text 1's emphasis does the same.
+
+A, B, and D misstate Text 2.
 
 13.
 
@@ -245,7 +269,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 2 warns that many current and potential visitors may not even know about Bergen's food. That challenges the claim that the honor is well known.
+
+A, B, and D don't address awareness.
 
 14.
 
@@ -264,7 +290,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lorde says poets can write between shifts and on the subway. So good poetry can come from people without professional training or free time.
+
+A, C, and D aren't Lorde's point.
 
 15.
 
@@ -283,7 +311,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says the pike is more threatened than the deer. Text 2 says efforts should go to the most threatened species. Together, the focus should be on the pike.
+
+A and C aren't discussed. D contradicts Text 1.
 
 16.
 
@@ -302,7 +332,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says that simply being selected brought benefits. Text 2 says effort (marketing) is needed to get the full benefits.
+
+A and D aren't discussed. C overstates Text 2.
 
 17.
 
@@ -321,7 +353,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 calls the whoop more irritating than enjoyable. Text 2 agrees it was overused but says it could be fun or moving.
+
+A, C, and D misdescribe the texts.
 
 18.
 
@@ -340,7 +374,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 finds the whoop irritating. Text 2 grants that but adds it could be fun or mesmerizing, a more positive view.
+
+A, B, and D misdescribe the texts.
 
 19.
 
@@ -359,7 +395,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 resists the \"historical fiction\" label because it implies shallowness. Text 2 says that view of the genre is a misunderstanding.
+
+A and B aren't Text 2's concern. C contradicts Text 2's defense of the genre.
 
 20.
 
@@ -378,7 +416,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 resists the \"historical fiction\" label as too limited. Text 2 argues the genre can be deep, so that dissatisfaction misunderstands the genre.
+
+A, B, and C aren't Text 2's point.
 
 21.
 
@@ -397,7 +437,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says Wahbi's team didn't separate the root systems. Text 2 says even Xiao's barriers weren't enough. So both would answer no.
+
+A: Text 1 says yes and Text 2 says no. C and D aren't addressed.
 
 22.
 
@@ -416,7 +458,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says chia, unlike organ pipe cacti, can't tolerate low upper-soil moisture. Text 2 says chia depends on that moisture while organ pipe is more drought-tolerant.
+
+A, B, and C aren't in both texts.
 
 23.
 
@@ -435,7 +479,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 resists calling Sula historical fiction because the term seems shallow. Text 2 says the genre can be profound, so the dissatisfaction is misguided.
+
+A, B, and C aren't Text 2's point.
 
 24.
 
@@ -454,7 +500,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 favors predictions based on close attention to local circumstances. The study used local observations and local knowledge, which strengthens its predictions.
+
+B and C go against Text 2's caution. D isn't stated.
 
 25.
 
@@ -473,7 +521,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both texts discuss why the Norse abandoned Greenland (cold versus drought).
+
+B, C, and D are narrower than or outside both texts.
 
 26.
 
@@ -492,7 +542,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says sloths are hard to study because they live high in trees. Text 2 says monitors finally reveal their hidden activities.
+
+A and B aren't mentioned. C contradicts Text 1.
 
 27.
 
@@ -511,6 +563,8 @@ Answer: D
 Domain: Craft and Structure
 Skill: Cross-Text Connections
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Lorde says poets can write while working other jobs. Text 2 says full-time work leaves too little time. They disagree on whether a job is a major obstacle.
+
+A: both agree. B isn't discussed. C is only in Text 2.
 
 `});

@@ -21,7 +21,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. All sides double, so the perimeter doubles: 40.
 
 
 2.
@@ -35,7 +35,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The largest angle is opposite the side of 6. Law of cosines: cos θ = (16 + 16 − 36)/32 = −1/8, so θ ≈ 97.2°.
 
 
 3.
@@ -45,7 +45,7 @@ Answer: 0.34
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.34. G matches K, so GH matches KL. KL = GH/2.1 and LN = KL/1.4 = GH/2.94 ≈ 0.34 GH.
 
 
 4.
@@ -59,7 +59,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Legs x and x, hypotenuse x√2. Perimeter x(2 + √2) = 49(2 + √2), so x = 49.
 
 
 5.
@@ -75,7 +75,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 22x = 180, so x ≈ 8.18: the angles are about 98.2°, 32.7°, and 49.1°. By the law of sines, m = 24 × sin(4x)/sin(6x) ≈ 24 × 0.5407/0.7557 ≈ 17.17.
 
 
 6.
@@ -89,7 +89,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Legs x and x, hypotenuse x√2: perimeter 2x + x√2.
 
 
 7.
@@ -101,7 +101,7 @@ Answer: 3.86
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3.86. The equilateral triangle sits on side PS outside the square, so T is √3 from PS and level with its midpoint. Q is then 2 + √3 across and 1 up or down from T: QT = √((2 + √3)² + 1) = √(8 + 4√3) ≈ 3.86.
 
 
 8.
@@ -113,7 +113,7 @@ Answer: 50
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 50. Dilations keep angles the same, so angle D = angle A = 50°.
 
 
 9.
@@ -127,7 +127,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 8 square feet = 1,152 square inches. Area ratio W:A = 288:1,152 = 1:4, so length ratio 1:2. W's longest side = 48/2 = 24 inches = 2 feet.
 
 
 10.
@@ -144,7 +144,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Angle B matches E, so B = 68°, and A = 180 − 22 − 68 = 90°. So D = 90°, making DEF a right triangle. I is false (D = 90°). II is false: EF = 3 × 4 = 12.
 
 
 11.
@@ -154,7 +154,7 @@ Answer: 2250
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2250. Scale factor: 975/65 = 15. Perimeter: (25 + 65 + 60) × 15 = 2,250 mm.
 
 
 12.
@@ -168,7 +168,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. S matches Z, and similar figures have equal angles: 80°.
 
 
 13.
@@ -184,7 +184,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. BD is the height. Triangle ABD: AD = √(16 − 7) = 3, so DC = 8 − 3 = 5. BC = √(25 + 7) = √32 = 4√2.
 
 
 14.
@@ -198,7 +198,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The legs are 3 (vertical) and 3 (horizontal); the hypotenuse is 3√2. Perimeter: 6 + 3√2.
 
 
 15.
@@ -212,7 +212,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Scale factor 24/15 = 1.6. Perimeter: (5 + 12 + 15)(1.6) = 51.2.
 
 
 16.
@@ -224,7 +224,7 @@ Answer: 158
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 158. In triangle SVU: angle SVU = 180 − 34 = 146°, so angle U = 180 − 146 − 23 = 11°. RT = TU makes angle TRU = 11° too. x = angle RTU = 180 − 11 − 11 = 158.
 
 
 17.
@@ -238,7 +238,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Angle B = angle C (isosceles) and angle BED = angle CFD, so triangle BED ~ triangle CFD. BE/CF = BD/CD = 5/2, so CF = 10 × 2/5 = 4.
 
 
 18.
@@ -254,7 +254,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Angle PRQ = 180 − 166 = 14°. Angle QPR = 180 − 142 − 14 = 24°.
 
 
 19.
@@ -268,7 +268,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 180 − 31 − 90 = 59.
 
 
 20.
@@ -285,7 +285,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. II gives two sides and the included angle (SAS), so the triangles are congruent. III gives side-side-angle, which isn't enough. I doesn't fix the sizes.
 
 
 21.
@@ -301,6 +301,6 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Triangles
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x is at A (opposite BC) and y is at C (opposite AB). Law of sines: BC = 3.4 × sin 43°/sin 29° ≈ 3.4 × 0.682/0.485 ≈ 4.8.
 
 `});

@@ -36,7 +36,9 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Restaurant owners near city hall are not a random sample of voters, so the sample is biased. Calling randomly selected voters gives a sample that represents the voting population.
+
+A shrinks the sample. B just changes the conclusion. D adds more people from the wrong population.
 
 
 2.
@@ -59,7 +61,7 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 68% ± 3% gives a plausible range of 65% to 71%.
 
 
 3.
@@ -74,7 +76,7 @@ Skill: Research Organizing
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1. A random sample estimates the percent for the whole population, so the expected percent is still p. kp = p, so k = 1.
 
 
 4.
@@ -97,7 +99,7 @@ Skill: Research Organizing
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 45% ± 3.5% is 41.5% to 48.5% of 80,000 voters, or 33,200 to 38,800 voters. Only 35,450 is in that range.
 
 
 5.
@@ -120,7 +122,7 @@ Skill: Research Organizing
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sample was chosen at random from the track participants of that city only, so the results apply to that group.
 
 
 6.
@@ -143,7 +145,9 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 60% ± 2% gives a plausible range of 58% to 62% of all residents.
+
+A and B treat the estimate as exact. C misreads the margin of error.
 
 
 7.
@@ -168,7 +172,9 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Students who are not on athletic teams are not part of the population the trainer cares about, so adding them would not help.
+
+Random assignment (A) adds a control group, and B and D widen the sample to more athletes.
 
 
 8.
@@ -193,7 +199,7 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The students were randomly selected from Ms. Miller's own music students, so the results apply only to that group.
 
 
 9.
@@ -216,7 +222,7 @@ Skill: Research Organizing
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The boys all have fewer than 3 siblings and the girls all have 3 or more. Gender and number of siblings change together, so any difference cannot be linked to one or the other.
 
 
 10.
@@ -239,7 +245,9 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A random sample of New Jersey residents represents the population being studied, and surveying them directly avoids low mail response rates.
+
+C samples only students, and D samples people from the whole country.
 
 
 11.
@@ -262,7 +270,7 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sample was randomly chosen from second-grade boys at Wilson Elementary, so the results apply only to that group.
 
 
 12.
@@ -285,7 +293,7 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A larger random sample gives a more precise estimate, so the margin of error is likely to decrease. The mean could move either way.
 
 
 13.
@@ -308,7 +316,7 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. All shoppers came from one supermarket, so they may not represent shoppers at all supermarkets.
 
 
 14.
@@ -331,7 +339,7 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The students were randomly chosen from the fourth graders at that school, so the results apply to all fourth graders there.
 
 
 15.
@@ -354,7 +362,7 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Shelton: 88 to 94. Whitsville: 91 to 99. The ranges overlap, so we cannot tell which town shops more.
 
 
 16.
@@ -377,7 +385,7 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The voters were randomly chosen from all registered voters in the town, so the results apply to that group.
 
 
 17.
@@ -400,7 +408,7 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 62/200 = 31%. The sample was male students at that university, so the estimate applies to that group only.
 
 
 18.
@@ -423,7 +431,7 @@ Skill: Research Organizing
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. This was an observational study (no one was assigned to use olive oil), so it shows an association, not cause and effect. Only men were studied, so it may not apply to women.
 
 
 19.
@@ -446,7 +454,7 @@ Skill: Research Organizing
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 0.14 × 800 = 112 vehicles.
 
 
 20.
@@ -471,6 +479,6 @@ Skill: Research Organizing
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. There is no proper comparison group or random assignment to a treatment, so no cause-and-effect conclusion can be drawn.
 
 `});

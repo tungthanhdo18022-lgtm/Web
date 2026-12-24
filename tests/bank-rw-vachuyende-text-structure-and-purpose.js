@@ -23,7 +23,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Plants grow into a thicket, the house seems to be disappearing, and the forest closes in. Nature is pressing in more and more.
+
+A, B, and D aren't supported.
 
 2.
 
@@ -38,7 +40,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"In six lab and field studies... we found...\" The text summarizes what a series of experiments showed.
+
+A, B, and C don't match.
 
 3.
 
@@ -53,7 +57,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text traces the Big Bang, cooling, hydrogen atoms, and clumping into the first stars.
+
+B, C, and D aren't discussed.
 
 4.
 
@@ -68,7 +74,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"A rush of nostalgia for the perfumed sharpener shavings of my youth\" shows sentimental reminiscence.
+
+A, C, and D don't fit nostalgia.
 
 5.
 
@@ -83,7 +91,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It isn't enough to study opponents like beetles; you must know what it feels like to be one. You must identify with their viewpoint.
+
+A, B, and C miss the point.
 
 6.
 
@@ -98,7 +108,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The passage focuses on one skill: seeing the situation as your opponents see it.
+
+A, C, and D aren't its purpose.
 
 7.
 
@@ -115,7 +127,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Carton says he would embrace any sacrifice for Lucie and those dear to her.
+
+B and C are details. D misreads \"rest.\"
 
 8.
 
@@ -132,7 +146,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In the corridor, Jane learns who Mr. Rochester really is and discovers her love for him.
+
+A reverses cause and effect. B and D are minor details.
 
 9.
 
@@ -149,7 +165,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The passage describes compound words and paired metaphors, which are conceptual and poetic resources of Nahuatl.
+
+A, B, and C are too narrow or not stated.
 
 10.
 
@@ -164,7 +182,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It covers economic causes (tuition, demand), technological ones (the Internet), and today's for-profit control.
+
+A and C are too narrow. B is off topic.
 
 11.
 
@@ -179,7 +199,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author credits Temoshotka's bold thesis but says it isn't convincing.
+
+A and B aren't stated. C: the author defends the usual view.
 
 12.
 
@@ -194,7 +216,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It lays out the asteroid, volcano, and hydrogen sulfide theories.
+
+B and D focus on one theory. C is only a detail.
 
 13.
 
@@ -209,7 +233,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author reasons through the limits and opportunities to predict what Indian firms will likely get.
+
+A is too broad. C and D misstate it.
 
 14.
 
@@ -226,7 +252,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The passage explains one study (Chapman, Ward, and Krause) and what it found.
+
+A isn't present. C and D are only parts.
 
 15.
 
@@ -243,7 +271,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. No general theory has emerged. The author proposes a resource-availability theory to resolve the conflict.
+
+A and D aren't the focus. B is only the background.
 
 16.
 
@@ -260,7 +290,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It argues against the view that Mather's biographies are mere hagiography.
+
+A: the view isn't universal. B and C don't fit.
 
 17.
 
@@ -277,7 +309,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It sets the common view (the boycott began in America) against O'Dowd's view (earlier Irish roots).
+
+A: no resolution. B and C don't fit.
 
 18.
 
@@ -292,7 +326,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It explains what agents first did: verify applicants, not sell policies.
+
+B, C, and D aren't discussed.
 
 19.
 
@@ -307,7 +343,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It presents the meltwater theory and then evidence against it.
+
+B and D aren't the focus. C is only one point.
 
 20.
 
@@ -322,7 +360,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. It compares latent and sensible heat as ways to store solar energy.
+
+A, C, and D aren't discussed.
 
 21.
 
@@ -337,7 +377,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Despite many introduced plants, extinction from competition has rarely or never been documented.
+
+B, C, and D don't fit.
 
 22.
 
@@ -352,7 +394,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It surveys how different schools view the literary personality.
+
+B is too narrow. C and D aren't stated.
 
 23.
 
@@ -367,7 +411,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The paragraph describes the late arrival and the struggle through the crowd to find a spot.
+
+A, B, and D are details.
 
 24.
 
@@ -382,7 +428,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. She worries only about her gown and says she likes it best in the room, which shows vanity.
+
+A, B, and C don't fit.
 
 25.
 
@@ -397,7 +445,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Calling them \"wisps of human life\" under vast, cold stars shows how small they are in the universe.
+
+A, B, and D don't match.
 
 26.
 
@@ -412,7 +462,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The witty paradox (worse than being talked about is not being talked about) shows Lord Henry's focus on reputation.
+
+A, B, and D misread the tone.
 
 27.
 
@@ -427,7 +479,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author calls Lopatina's thesis intriguing but says it lacks persuasive support.
+
+A, B, and C don't fit.
 
 28.
 
@@ -442,7 +496,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. It describes where biomaterials stand now: what is achieved and what remains poorly understood.
+
+A, C, and D aren't present.
 
 29.
 
@@ -457,7 +513,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It stresses that Eliot's dual religious and secular approach changed the field.
+
+A, B, and C misstate the focus.
 
 30.
 
@@ -472,7 +530,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It presents the traditional reading (a forced marriage) and then evidence that this reading may be wrong.
+
+A is only part of it. B has no critic named. C overstates it.
 
 31.
 
@@ -487,7 +547,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The shoe example illustrates that total demand is easier to forecast than demand by SKU.
+
+A, B, and D misstate it.
 
 32.
 
@@ -502,7 +564,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Large frogs thriving in alkaline Serenity Creek is unexpected. The author proposes local adaptation.
+
+A, B, and C don't fit.
 
 33.
 
@@ -517,7 +581,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Even though voting mattered less, women still sought it and conservatives tried to restrict it. So it was still politically important.
+
+A, B, and D misread it.
 
 34.
 
@@ -532,7 +598,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. It defines reduplication, the phenomenon the text discusses.
+
+A, C, and D aren't its function.
 
 35.
 
@@ -547,7 +615,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It gives Faleiro's result, then Clements's concern about the small sample size.
+
+B, C, and D don't match.
 
 36.
 
@@ -562,7 +632,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Sure to be invaluable\" stresses how useful the model could be.
+
+A, C, and D misstate it.
 
 37.
 
@@ -577,7 +649,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text explains how Dr. Ramirez developed her identification method.
+
+B and D aren't discussed. C is only background.
 
 38.
 
@@ -594,7 +668,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. He says the picture doesn't belong, yet he is secretly proud of it. His feelings are mixed.
+
+B, C, and D aren't supported.
 
 39.
 
@@ -609,7 +685,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Patel and Rao both combine Indigenous knowledge with modern science.
+
+B, C, and D aren't supported.
 
 40.
 
@@ -624,7 +702,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The main point is her major role in helping women gain a foothold.
+
+B is only a detail. C and D aren't the focus.
 
 41.
 
@@ -639,7 +719,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Farmer's parental-care theory challenges the widely held endothermy theory.
+
+B, C, and D don't fit.
 
 42.
 
@@ -654,7 +736,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hill and Spicer argue that \"nation-state\" is misleading, and they discuss related issues.
+
+B and C don't fit. D: the term isn't new.
 
 43.
 
@@ -669,7 +753,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It gives possible reasons for island dwarfing (no predators, limited food).
+
+A, B, and C aren't the purpose.
 
 44.
 
@@ -684,7 +770,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It gives a scene that illustrates \"deep intersubjectivity,\" discussed next.
+
+A, B, and C misdescribe it.
 
 45.
 
@@ -699,7 +787,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It describes the study's method: monitoring bird visits and plant growth.
+
+A is the finding. B and C don't fit.
 
 46.
 
@@ -716,7 +806,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The scarlet letter makes people who knew Hester see her as if for the first time. The symbol changes how she is seen.
+
+A misses the change. C and D misdescribe it.
 
 47.
 
@@ -733,7 +825,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It shows that the division of labor goes further in advanced societies than in simpler ones.
+
+B, C, and D misdescribe it.
 
 48.
 
@@ -750,5 +844,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Text Structure and Purpose
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The narrator once thought the man's words were \"idle,\" but \"Now I knew they were true.\" The text moves from disbelief to acceptance of the coming death.
+
+B and C are details. D overstates their conversations.
 `});

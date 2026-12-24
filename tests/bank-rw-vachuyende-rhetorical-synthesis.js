@@ -29,7 +29,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goal: explain how the pendulum shows Earth's rotation. B gives the mechanism: the path is fixed but seems to change because Earth rotates beneath it.
+
+A and C only say that it provides evidence. D doesn't mention the apparent change in the path.
 
 2.
 
@@ -51,7 +53,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: a difference between the two birds. A states one clearly: the starthroat is larger.
+
+B and D describe only one bird. C states a similarity.
 
 3.
 
@@ -73,7 +77,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goal: compare talc and orthoclase. B says orthoclase scratches talc, so it is harder.
+
+A just lists the minerals. C and D compare calcite, not orthoclase with talc.
 
 4.
 
@@ -94,7 +100,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goal: explain how the pendulum shows Earth's rotation. B gives the mechanism: the path is fixed but seems to change because Earth rotates beneath it.
+
+A and D only say that it provides evidence. C doesn't mention the apparent change.
 
 5.
 
@@ -115,7 +123,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: make a claim and support it. A claims the Clovis weren't first and backs it with items from more than a dozen pre-Clovis sites.
+
+B gives no evidence. C only reports the old claim. D makes no clear claim.
 
 6.
 
@@ -136,7 +146,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: a difference between the species. A contrasts more than 15,000 chromosomes with 64.
+
+B and D describe one species. C states a similarity.
 
 7.
 
@@ -157,7 +169,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: an example of a service Tlahuiltepa provides. A names water treatment.
+
+B and D are general. C gives population.
 
 8.
 
@@ -178,7 +192,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Goal: a specific example of what municipalities provide. C names water treatment.
+
+A, B, and D give no specific service.
 
 9.
 
@@ -200,7 +216,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Goal: when she collected both samples. D gives both dates (May 1930 and February 1927).
+
+A gives no dates. B gives only one. C gives places.
 
 10.
 
@@ -220,7 +238,9 @@ Answer: D
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Goal: the sculpture's size. D gives its dimensions (6 feet wide, 12 feet tall).
+
+A and C are about the artist. B is about the material.
 
 11.
 
@@ -241,7 +261,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goal: explain how the pendulum shows Earth's rotation. B gives the mechanism: the path is fixed but seems to change because Earth rotates beneath it.
+
+A and D only say that it provides evidence. C doesn't mention the apparent change.
 
 12.
 
@@ -261,7 +283,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: Hallett's nameplate capacity. A states it: 351 megawatts.
+
+B, C, and D omit the number.
 
 13.
 
@@ -282,7 +306,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Goal: how long Slovenia used the tolar. C gives both years: 1991 to 2007.
+
+A, B, and D give only one year or none.
 
 14.
 
@@ -304,7 +330,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Goal: compare sinuosity. C gives the Fort Nelson ratio (above 1.5:1) and says it exceeds Wadi Al-Hamd's.
+
+A focuses on location. B and D explain the method without comparing.
 
 15.
 
@@ -325,7 +353,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: what chapter 1 covers. A says it outlines the origins and use of the term nostalgia.
+
+B is chapter 17. C covers both chapters. D describes the whole book.
 
 16.
 
@@ -346,7 +376,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: a similarity. A says both lived in the Late Cretaceous period.
+
+B is a difference. C covers only Jane. D is general.
 
 17.
 
@@ -367,7 +399,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: a similarity. A says both works use acrylic.
+
+B gives dates without a similarity. C lists the materials without pointing out what they share. D is a difference.
 
 18.
 
@@ -388,7 +422,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: when Euramerica formed. A says about 300 million years ago.
+
+B, C, and D give no date for Euramerica.
 
 19.
 
@@ -409,7 +445,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: Bellini's role in neutrino research. A cites his work on solar and geoneutrinos.
+
+B and C are about neutrinos in general. D is vague.
 
 20.
 
@@ -429,7 +467,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goal: why the violins are prized. B says they are renowned for their sound quality.
+
+A and D are about names. C gives dates.
 
 21.
 
@@ -449,7 +489,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goal: the relationship between the two federations. B says ITUC-Africa represents the BFTU.
+
+A and D describe one federation. C omits ITUC-Africa.
 
 22.
 
@@ -470,7 +512,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: why Kangaroo entered the public domain. A says its copyright expired.
+
+B, C, and D describe effects, not the cause.
 
 23.
 
@@ -491,7 +535,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: why the day is named Bêche. Days honor rural life, and a spade is a farm tool.
+
+B, C, and D don't explain why.
 
 24.
 
@@ -511,7 +557,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: the combined carrying capacity. A states 6.8 million tons in 2021.
+
+B is a definition. C and D give only the number of ships.
 
 25.
 
@@ -533,7 +581,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goal: correct the idea that Pannotia came first. B gives both dates and says Kenorland formed long before.
+
+A doesn't say which was first. C and D give no order.
 
 26.
 
@@ -553,7 +603,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Goal: Morrison's role in Seberg. C says she worked as cinematographer to turn Andrews's ideas into images.
+
+A omits Morrison. B and D don't describe her role.
 
 27.
 
@@ -575,7 +627,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: a generalization about brown seaweed. A says some types trigger umami.
+
+B, C, and D only describe the study or the species.
 
 28.
 
@@ -597,7 +651,9 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: Dias's gold medals. A gives the number: twenty-five.
+
+B, C, and D don't give Dias's gold count.
 
 29.
 
@@ -617,7 +673,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Goal: how long the partnership has lasted. C says \"since 1990.\"
+
+A is general. B doesn't give a duration. D gives the year without emphasizing duration.
 
 30.
 
@@ -638,7 +696,9 @@ Answer: C
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Goal: define a sky island. C gives the definition plus an example.
+
+A describes the mountains without naming the term. B and D don't define it.
 
 31.
 
@@ -660,7 +720,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goal: a difference between the two works. B contrasts glass with particleboard.
+
+A and D focus on one work. C states a similarity.
 
 32.
 
@@ -680,7 +742,9 @@ Answer: B
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goal: how the understanding has changed. B contrasts the old belief (lightning) with the new finding (a comet).
+
+A gives size. C is vague. D gives only the new view.
 
 33.
 
@@ -700,6 +764,8 @@ Answer: A
 Domain: Expression of Ideas
 Skill: Rhetorical Synthesis
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Goal: the novel's point of view. A says it is told from Kaikeyi's perspective.
+
+B is about the theme. C is about the prize. D omits the perspective.
 
 `});

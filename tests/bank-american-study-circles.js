@@ -34,7 +34,9 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A circle centered at (2, 2) and tangent to both axes has radius 2. Area = π(2²) = 4π.
+
+Choice B uses 2πr, which is the circumference formula. Choice D uses r = 2√2.
 
 
 2.
@@ -49,7 +51,7 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Complete the square: (x + 3/2)² − 9/4 + (y + 5/2)² − 25/4 = 15/2. So (x + 3/2)² + (y + 5/2)² = 15/2 + 34/4 = 16, and r = 4.
 
 
 3.
@@ -72,7 +74,9 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A circle centered at the origin has equation x² + y² = r². Here r² = (√10)² = 10.
+
+Choice B squares 10 instead of √10.
 
 
 4.
@@ -95,7 +99,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In (x − h)² + (y − k)² = r², r² = 9, so r = 3.
+
+Choice C gives r² instead of r.
 
 
 5.
@@ -118,7 +124,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Circumference = πd = 8π.
+
+Choice C uses 2πd. Choice D is the area formula used with d.
 
 
 6.
@@ -141,7 +149,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. OA and OB are radii, so triangle OAB is isosceles. The base angles are (180° − 46°) ÷ 2 = 67°.
+
+Choice A halves 46°.
 
 
 7.
@@ -164,7 +174,9 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The radius to (1, 11) has slope (11 − 5)/(1 − (−2)) = 6/3 = 2. A tangent line is perpendicular to the radius, so its slope is −1/2.
+
+Choice D is the slope of the radius itself.
 
 
 8.
@@ -189,7 +201,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Angle DRE is inscribed and intercepts arc DE. The central angle EOD intercepts the same arc, so it is twice as large: 2 × 35° = 70°.
+
+Choice A treats the central angle as equal to the inscribed angle.
 
 
 9.
@@ -212,7 +226,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Area scales with the square of the radius: (155a ÷ 5a)² = 31² = 961.
+
+Choice A forgets to square the ratio.
 
 
 10.
@@ -237,7 +253,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Complete the square: x² + (y − 5)² = 9 + 25 = 34. So r = √34.
+
+Choice A uses √9 without completing the square.
 
 
 11.
@@ -260,7 +278,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A central angle has the same measure as its arc, so angle ACB = 66°.
+
+Choice A halves it, which is the rule for inscribed angles.
 
 
 12.
@@ -285,7 +305,7 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Arc length = rθ, so θ = (2π/5) ÷ (4/3) = 3π/10 radians. In degrees, (3π/10) × (180/π) = 54°.
 
 
 13.
@@ -312,7 +332,9 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Angle AOC is a right angle, so arc ABC is a quarter of the circle. The circumference is 2π(1/2) = π, so the arc is π/4.
+
+Choice A is half the circle.
 
 
 14.
@@ -339,7 +361,9 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The angle at Earth is a right angle, so Sun–Mars is the hypotenuse. Earth–Mars = √(220² − 149²) million km = √26,199 million ≈ 162,000,000 km.
+
+Choice B just subtracts the distances. Choice D treats Earth–Mars as the hypotenuse.
 
 
 15.
@@ -356,7 +380,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. CA and CB are both radii, so triangle ABC is isosceles. With ∠ABC = 60°, ∠BAC = 60° too, so the triangle is equilateral and AB = BC = 10.
 
 
 16.
@@ -371,7 +395,7 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. The center is the midpoint (3, 0). The radius is the distance from (3, 0) to (7, 3), which is 5. Then (0 − 3)² + b² = 25, so b² = 16 and b = 4.
 
 
 17.
@@ -396,7 +420,7 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Congruent arcs FG and GH give equal chords FG = GH, so ∠F = ∠H. Then ∠H = (180° − 30°) ÷ 2 = 75°.
 
 
 18.
@@ -421,7 +445,9 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Social space is between r = 4 and r = 12. Area = π(12² − 4²) = π(144 − 16) = 128π.
+
+Choice C ignores the inner circle.
 
 
 19.
@@ -438,7 +464,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. BD is a diameter and the circle is tangent to AC at D, so BD ⟂ AC. BD is the altitude to the hypotenuse of right triangle ABC, so BD² = AD × CD = 9 × 4 = 36 and BD = 6.
 
 
 20.
@@ -461,7 +487,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. πr²(6) = 471, so r² = 471 ÷ (6π) ≈ 25 and r ≈ 5. The ribbon is the circumference: 2π(5) ≈ 31.4 inches.
+
+Choice A is πr, half the circumference.
 
 
 21.
@@ -486,7 +514,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Each semicircle has length πd/2, so 3(πd/2) = 9π gives d = 6. The perimeter is 3 × 6 = 18.
+
+Choice A gives only one side.
 
 
 22.
@@ -509,7 +539,9 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x² + y² = r² = 2² = 4.
+
+Choice B uses r instead of r².
 
 
 23.
@@ -534,7 +566,7 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The centers form an equilateral triangle with side 18, so each arc between tangent points has a central angle of 60°. Arc AB = (60/360)(2π × 9) = 3π.
 
 
 24.
@@ -559,7 +591,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. r = √((−8)² + 6²) = √100 = 10. Circumference = 2π(10) = 20π.
+
+Choice D uses the wrong radius.
 
 
 25.
@@ -582,7 +616,9 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. r² = distance² from (5, 12) to (0, 0) = 25 + 144 = 169. So (x − 5)² + (y − 12)² = 169.
+
+Choice B uses r instead of r². Choice C has the wrong signs.
 
 
 26.
@@ -599,7 +635,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. OB ⟂ AC, so ∠AOB = 90° − 30° = 60° and ∠COB = 90° − 50° = 40°. ∠DOE = 100°. Arc DE = (100/360) × 72 = 20.
 
 
 27.
@@ -622,7 +658,9 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (x + 5)² − 25 + (y − 7)² − 49 = 0, so the center is (−5, 7).
+
+Choices C and D forget to halve the coefficients.
 
 
 28.
@@ -645,7 +683,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Circle A has center (0, 3) and circle B has center (0, 6). B’s center is 3 units higher.
 
 
 29.
@@ -670,7 +708,7 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 80 − 52 = 28.
 
 
 30.
@@ -695,7 +733,7 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Arc BC = 40°, so the central angle ∠COD = 40°. The radius OC ⟂ ED, so ∠OCD = 90°. In triangle OCD, ∠CDO = 180° − 90° − 40° = 50°.
 
 
 31.
@@ -718,7 +756,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (x + 3)² + (y + 4)² = 11 + 9 + 16 = 36, so the center is (−3, −4).
+
+Choice B uses the coefficients without halving or changing the sign.
 
 
 32.
@@ -741,7 +781,9 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (x − 3)² + (y + 2)² = 36 + 9 + 4 = 49, so the center is (3, −2).
+
+Choice A has the signs reversed.
 
 
 33.
@@ -766,7 +808,9 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. r = 6. Arc = (72/360) × 2π(6) = (1/5)(12π) = 2.4π.
+
+Choice C is the whole circumference.
 
 
 34.
@@ -789,7 +833,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Dividing 2x² + 2y² = 8 by 2 gives x² + y² = 4, the same as circle A.
 
 
 35.
@@ -804,7 +848,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. (x − 4)² + (y − 5)² = 40 + 16 + 25 = 81, so r = 9.
 
 
 36.
@@ -819,7 +863,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. (x + 3)² + (y + 1)² = 6 + 9 + 1 = 16, so r = 4.
 
 
 37.
@@ -844,7 +888,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A tangent line is perpendicular to the radius at the point of tangency, so ∠BAC = 90°.
 
 
 38.
@@ -867,7 +911,9 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (x − 1)² + (y − 1)² = 2² = 4.
+
+Choice C uses r instead of r². Choices A and B have the wrong signs.
 
 
 39.
@@ -890,7 +936,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Area scales by 3² = 9, so A’s area is 9π.
+
+Choice C forgets to square.
 
 
 40.
@@ -905,7 +953,7 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. (x − 3)² − 9 + (y + 1)² − 1 = −1, so the center is (3, −1) and the x-coordinate is 3.
 
 
 41.
@@ -922,7 +970,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. OC = 8 and EC = 1, so OE = 7. A diameter that bisects a chord is perpendicular to it, so triangle OEB is right. BE² = 8² − 7² = 15, so k = 15.
 
 
 42.
@@ -947,7 +995,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The minor arc AB is 360° − 240° = 120°. The angle formed by two tangents is 180° − 120° = 60°. Tangent segments are equal (PA = PB), so the other angles are 60° too. The triangle is equilateral.
 
 
 43.
@@ -972,7 +1020,9 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both lines contain diameters, so they meet at the center: 3x − 4 = 1 − 2x gives x = 1 and y = −1. r² = (−2 − 1)² + (−5 + 1)² = 9 + 16 = 25.
+
+Choices A and B use (−2, −5) as the center.
 
 
 44.
@@ -997,7 +1047,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. RT is a diameter, so the angle at S is a right angle. RT = √(10² + 24²) = 26, so r = 13 and the area is 169π.
+
+Choice A gives r, not r².
 
 
 45.
@@ -1022,7 +1074,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The parabolas meet where x² − 2 = 2 − x², so x² = 2 and y = 0: the points (√2, 0) and (−√2, 0). Both lie on x² + y² = 2. So there are 2 solutions.
 
 
 46.
@@ -1047,7 +1099,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. πd = 13π/2, so RS = 6.5. The angle at T is a right angle (inscribed in a semicircle), so TS = √(6.5² − 2.5²) = √36 = 6. Area = (1/2)(2.5)(6) = 7.5.
 
 
 47.
@@ -1072,7 +1124,7 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Large circle: r = 3, area 9π. Three small circles: r = 1, total area 3π. Shaded = 9π − 3π = 6π, and 6π/9π = 2/3.
 
 
 48.
@@ -1089,7 +1141,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 72. r = √(3² + 4²) = 5. Arc = rθ gives θ = 2π/5 radians = 72°.
 
 
 49.
@@ -1108,7 +1160,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 48. Total = 350 + 950 + 240 + 260 = 1,800. Clothing angle = (240/1,800) × 360° = 48°.
 
 
 50.
@@ -1133,7 +1185,9 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The center is the midpoint (1, 2) and r = (9 − (−5))/2 = 7. Setting y = 0: (x − 1)² + 4 = 49, so x = 1 ± √45. C is on the right, (1 + √45, 0).
+
+Choice A forgets to shift by the center’s x-coordinate.
 
 
 51.
@@ -1150,7 +1204,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.2. The radius AC is perpendicular to the tangent CB, so AC = √(1.0² − 0.8²) = 0.6. The diameter is 1.2.
 
 
 52.
@@ -1173,7 +1227,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x² + y² = 4² = 16.
 
 
 53.
@@ -1196,7 +1250,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The circumference is π(30) ≈ 94.2 cm, so h = 3(94.2) ≈ 282.6 cm.
+
+Choice B is just the circumference. Choice A uses 3 × 30.
 
 
 54.
@@ -1213,7 +1269,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24. The shaded sector has a 120° central angle, which is 1/3 of the circle. 72 ÷ 3 = 24.
 
 
 55.
@@ -1228,7 +1284,7 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. (x − 5/2)² + (y − 3/2)² = 33/2 + 25/4 + 9/4 = 25, so r = 5.
 
 
 56.
@@ -1251,7 +1307,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The circle’s diameter equals the square’s side, 4√2, so r = 2√2 and r² = 8.
+
+Choice A uses the diameter squared.
 
 
 57.
@@ -1274,7 +1332,9 @@ Skill: Circles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The diameter is 14, so r = 7 and the area is 49π.
+
+Choice A uses r = 14.
 
 
 58.
@@ -1297,7 +1357,9 @@ Skill: Circles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The center is the midpoint (−2, 10) and r = 8/2 = 4. So (x + 2)² + (y − 10)² = 16.
+
+Choice A has the wrong sign for x.
 
 
 59.
@@ -1324,6 +1386,6 @@ Skill: Circles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. S is the center, so ∠PSR = 80° is central. Tangents are perpendicular to radii, so in quadrilateral SPQR, ∠Q = 360° − 90° − 90° − 80° = 100°. 100° = 100π/180 = 5π/9, so a = 5/9.
 
 `});

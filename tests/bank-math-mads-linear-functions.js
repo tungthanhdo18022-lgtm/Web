@@ -21,7 +21,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 42 × 18 + 28(n − 18) = 756 + 28n − 504 = 28n + 252.
 
 
 2.
@@ -39,7 +39,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Line v has slope 7/2, so w has slope 7 and x has slope −2/7. In C, y = 7x − 8 (slope 7) and 6x + 21y = 138 (slope −2/7). At x = 2 both give y = 6, a positive integer.
 
 
 3.
@@ -53,7 +53,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Total earnings: 475 + 0.25n. 40% of that: 0.4(0.25n + 475).
 
 
 4.
@@ -67,7 +67,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The given slope is −5a, so a perpendicular slope is 1/(5a). With a = ±1, ..., ±5 these are ±1/5, ±1/10, ±1/15, ±1/20, ±1/25. −1/30 would need a = −6.
 
 
 5.
@@ -81,7 +81,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. With a negative slope, a smaller input gives a larger output. f(a) > f(b) means a < b.
 
 
 6.
@@ -95,7 +95,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 1.5% of 600 = 9 pages per 10 minutes = 54 pages per hour. p = 600 − 54k.
 
 
 7.
@@ -109,7 +109,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. a = (2 − (−3))/(3 − 1) = 5/2. b = −3 − 5/2 = −11/2.
 
 
 8.
@@ -123,7 +123,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(x) = 3x + 17. The slope 3 means f(x) goes up 3 for each increase of 1 in x.
 
 
 9.
@@ -137,7 +137,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Slope = 4/(−2) = −2, and y = −5 at x = 0: y = −2x − 5, or 2x + y = −5.
 
 
 10.
@@ -151,7 +151,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At x = 0, by = c, so y = c/b.
 
 
 11.
@@ -165,7 +165,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 6 dollars plus 2.5 dollars per hour: 6 + 2.5m.
 
 
 12.
@@ -181,7 +181,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Line l passes through the origin and is perpendicular to m (slope −3/5), so its slope is 5/3. A point on l has y/x = 5/3: only (12, 20) works.
 
 
 13.
@@ -201,7 +201,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The original lines are perpendicular: (−3/b)(a/2) = −1, so 2b = 3a. In C, 9x + y = 1 has slope −9 and 6bx + ay = 1 has slope −6b/a = −9a/a = −9. Equal slopes: parallel.
 
 
 14.
@@ -215,7 +215,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Slope 4: f(x) = 4x + c. f(3) = 12 + c = 19, so c = 7.
 
 
 15.
@@ -229,7 +229,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Change in x: k/49 − k/98 = k/98. Change in y: k/3 + k/6 = k/2. Slope = (k/2)/(k/98) = 49.
 
 
 16.
@@ -245,7 +245,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. F(3) = 1.35, and x = 3 months after September 1 is December 1.
 
 
 17.
@@ -259,7 +259,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 21 × 25 + 14(n − 25) = 525 + 14n − 350 = 14n + 175.
 
 
 18.
@@ -274,7 +274,7 @@ Answer: 4.5
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4.5. One more hour costs 1.10 dollars. Fixed fee: 10 − 5(1.10) = 4.50.
 
 
 19.
@@ -290,7 +290,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the graph, m = 3 and b = 1. The new line has slope −3/2 and y-intercept 2: Graph A.
 
 
 20.
@@ -311,7 +311,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. With b = 2c, cx + 2cy = ac becomes x + 2y = a. Table C: a + 0 = a, 3a − 2a = a, 5a − 4a = a. All fit.
 
 
 21.
@@ -325,7 +325,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Losing the same amount each day is a decreasing linear model.
 
 
 22.
@@ -339,7 +339,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 30 dollars for the first 400, plus 0.08 for each of the n − 400 extra texts.
 
 
 23.
@@ -353,7 +353,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 5x + 2y = 24 has slope −5/2, so the perpendicular slope is 2/5. C: 6x − 15y − 57 = 0 has slope 6/15 = 2/5, and (2, −3) gives 12 + 45 − 57 = 0 ✓.
 
 
 24.
@@ -367,7 +367,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. y = −3 is a horizontal line below the x-axis, so it lies only in quadrants III and IV, which are among II, III, IV.
+
+A and B pass through quadrant I, and C lies in quadrants I and II.
 
 
 25.
@@ -383,7 +385,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 2x − 5y = 7 gives y = (2/5)x − 7/5. Same slope, different intercepts: parallel.
 
 
 26.
@@ -397,7 +399,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The station pays 75 + 0.15n. 20% of that: 0.2(75) + 0.03n.
 
 
 27.
@@ -407,7 +409,7 @@ Answer: 135
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 135. Slope = (164 − 68)/30 = 3.2 per year. 2011 is 21 years after 1990: 68 + 21(3.2) = 135.2 ≈ 135.
 
 
 28.
@@ -421,7 +423,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The altitude goes down at a constant rate: decreasing linear.
 
 
 29.
@@ -437,7 +439,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The C-intercept is the cost when 0 miles are driven over the allowance.
 
 
 30.
@@ -453,7 +455,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Rearrange: (w + 1)y = (w − 1)x − 3, so slope = (w − 1)/(w + 1) and y-intercept = −3/(w + 1). For w < −1 both w − 1 and w + 1 are negative, so the slope is positive and the y-intercept is positive. The x-intercept 3/(w − 1) is negative: Graph C.
 
 
 31.
@@ -467,7 +469,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 700 + 6(45) = 970.
 
 
 32.
@@ -477,7 +479,7 @@ Answer: -97/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -97/3. Line h: y = (5/3)(x − 17), with y-intercept −85/3. Moving down 4: −85/3 − 12/3 = −97/3.
 
 
 33.
@@ -493,7 +495,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The line meets the x-axis near 160 M-type stars, so each M-type star has mass about 132,778/160 ≈ 830. Check with (64, 82): 64(828) + 82(973) = 52,992 + 79,786 = 132,778.
 
 
 34.
@@ -513,7 +515,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. t/d = 3/0.06 = 14/0.28 = 17/0.34 = 50, so t = 50d.
 
 
 35.
@@ -527,7 +529,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Slope = 0.13/5 = 0.026. P(300) = 0.026(300) + b = 9.8, so b = 2.
 
 
 36.
@@ -547,7 +549,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Slope = (8 − 16)/(s − (−s)) = −4/s. y = −(4/s)x + 12. Multiply by s: 4x + sy = 12s.
 
 
 37.
@@ -563,7 +565,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x-intercept: 40x = 600, x = 15. y-intercept: 30y = 600, y = 20. Graph B.
 
 
 38.
@@ -577,7 +579,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The y-intercept is f(0) = 60: Eli had 60 ounces of wax before making any candles.
 
 
 39.
@@ -591,7 +593,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Parallel lines have the same slope −6. Through (0, 11): y = −6x + 11.
 
 
 40.
@@ -605,7 +607,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 234 + 65(x − 3) = 65x + 39.
 
 
 41.
@@ -624,7 +626,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Table A: 5(0) − 4(5) = −20, 5(4) − 4(10) = −20, 5(8) − 4(15) = −20. All fit.
 
 
 42.
@@ -640,7 +642,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Line k goes through (0, 3) and (2, 0), slope −3/2. Line j has slope 2/3: y + 19 = (2/3)(x + 12), so y = (2/3)x − 11.
 
 
 43.
@@ -655,7 +657,7 @@ Answer: 76/3
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 76/3. Slope = (48 + 28)/(6 + 13) = 4. a = 48 + 4(1/3 − 6) = 48 − 68/3 = 76/3.
 
 
 44.
@@ -671,7 +673,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line through (0, 3) and (4, 6) has slope 3/4. At x = 2: 3 + 1.5 = 4.5 thousand. The closest choice is 4,300.
 
 
 45.
@@ -685,7 +687,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Perpendicular slopes are negative reciprocals: −1/6.
 
 
 46.
@@ -699,7 +701,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 3x + 4y = 24 has slope −3/4, so the perpendicular slope is 4/3. C: 4x − 3y + 1 = 0 has slope 4/3, and (2, 3) gives 8 − 9 + 1 = 0 ✓.
 
 
 47.
@@ -713,7 +715,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Points on the line through (0, 0) and (2, 1) satisfy y = x/2. (−10, −5) works.
 
 
 48.
@@ -727,7 +729,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Reflecting over y = −x sends (x, y) to (−y, −x): (3, 2) becomes (−2, −3).
 
 
 49.
@@ -741,7 +743,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 30% of 50 = 15 pages in 10 minutes = 1.5 pages per minute. p = 50 − 1.5k.
 
 
 50.
@@ -755,7 +757,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. y = 3x passes through the origin with a positive slope, so it lies only in quadrants I and III.
 
 
 51.
@@ -775,6 +777,6 @@ Answer: B
 Domain: Algebra
 Skill: Linear Functions
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Perpendicular: (−5/7)(−a/b) = −1, so 5a/(7b) = −1. In B the slopes are −10/7 and −a/(2b). Their product is 10a/(14b) = 5a/(7b) = −1: perpendicular.
 
 `});

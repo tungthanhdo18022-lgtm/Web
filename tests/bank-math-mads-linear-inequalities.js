@@ -21,7 +21,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Earnings x + 0.1s must be between 17x and 19x. So 0.1s is between 16x and 18x, and s is between 160x and 180x.
 
 
 2.
@@ -35,7 +35,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Length is at most 4 times the width: l ≤ 4(w/3) = 4w/3.
 
 
 3.
@@ -50,7 +50,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Not satisfied when |a − 1| ≤ 3: −2 ≤ a ≤ 4. That is 7 integers.
 
 
 4.
@@ -67,7 +67,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. |x + 3| < 2 means −5 < x < −1. I: x is negative ✓. II: x + 3 < 2 ✓. III: −x − 3 < −2 means x + 3 > 2, which is false.
 
 
 5.
@@ -96,7 +96,9 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Each point in B has x < 30 and y < x.
+
+A has y > x. C and D have x > 30.
 
 
 6.
@@ -110,7 +112,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The total is between 72 × 23 and 77 × 23 miles.
 
 
 7.
@@ -126,7 +128,9 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first region is below y = −(2/5)x − 2. The second is above y = −(2/(a + 3))x + 1. For a largest m (the region ends on the right), the lower boundary must rise faster than the upper one, so its slope must be greater than −2/5. a = −5 gives slope −2/(−2) = 1 ✓.
+
+a = 0, −1, −2 give slopes −2/3, −1, −2, all less than −2/5, so the region goes on forever to the right.
 
 
 8.
@@ -142,7 +146,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The boundary meets the axes at x = 80 and y = 30. 87(80) = 6,960 and 232(30) = 6,960, so 87x + 232y ≤ 6,960.
 
 
 9.
@@ -156,7 +160,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. |x − a| < b means a − b < x < a + b. So a − b = 3 and a + b = k: a = (k + 3)/2, b = (k − 3)/2, and a/b = (k + 3)/(k − 3).
 
 
 10.
@@ -170,7 +174,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Cost = 1.50 + 0.55m, which must be at most 11.
 
 
 11.
@@ -188,7 +192,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Total weight: 7.35d + 6.2s ≤ 300. At least twice as many detergent containers: d ≥ 2s.
 
 
 12.
@@ -202,7 +206,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If x < 0 and y < 0, then 10x + y < 0, which can never exceed 12.
 
 
 13.
@@ -216,7 +220,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The maximum is 2m + 15, so y can be at most that: y ≤ 2m + 15.
 
 
 14.
@@ -230,7 +234,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speed was between 180 and 190 mph: 180 ≤ s ≤ 190.
 
 
 15.
@@ -244,7 +248,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Every recorded height is between the minimum 42 and the maximum 57.
 
 
 16.
@@ -258,7 +262,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Taking the bus takes w + 5 minutes. Walking (20 minutes) is faster when w + 5 > 20.
 
 
 17.
@@ -272,7 +276,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x + 0.1s must be between 5x and 9x. Subtract x: 4x ≤ 0.1s ≤ 8x. Divide by 0.1: (4/0.1)x ≤ s ≤ (8/0.1)x.
 
 
 18.
@@ -282,6 +286,6 @@ Answer: 110
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 110. Chocolate earns more, so make as many as possible: 30 chocolate. Then 40 − 30 = 10 vanilla. Profit: 30(3) + 10(2) = 110 dollars.
 
 `});

@@ -38,7 +38,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says unseen dark matter makes up most of the universe's mass. Text 2 says the effects may instead come from gravity laws we don't fully understand. Their debate is unseen matter versus incomplete gravity.
+
+B, C, and D raise issues neither text discusses.
 
 2.
 
@@ -68,7 +70,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Smith treats sodium's violent reaction as typical of all alkali metals. Lee found lithium reacts much less intensely, so he'd say her generalization is too broad.
+
+B mentions environmental conditions, which Lee doesn't discuss. C overstates. D is weaker than Lee's direct challenge.
 
 3.
 
@@ -98,7 +102,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Green says fewer predators mean more prey. Richardson found this doesn't hold for slow-breeding moose, so the rule applies mainly to fast breeders like voles.
+
+A calls Green's case an exception, but Richardson keeps it for small mammals. B and D aren't in Text 2.
 
 4.
 
@@ -128,7 +134,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 warns that historical fiction can mislead. Text 2 says such novels can be \"a gateway\" that gets readers interested in real history, a benefit Text 1 overlooks.
+
+C agrees with Text 1. D's claim about readers isn't in Text 2. A is too vague.
 
 5.
 
@@ -158,7 +166,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Smith's only worry about renewables is their high cost. Green's subsidies would lower that cost, so Smith would likely agree.
+
+B, C, and D assume disagreement that nothing in Text 1 suggests.
 
 6.
 
@@ -192,7 +202,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Roosevelt describes mutual understanding and respect among American nations. Beals says the reality is wars, disputes, and arms buildups. Roosevelt's view is idealistic by comparison.
+
+B describes Beals, not Roosevelt. C and D don't fit his hopeful tone.
 
 7.
 
@@ -222,7 +234,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 says the best predictions use close attention to local conditions. The study in Text 1 relied on local Ojibwe harvesters and elders, so its methods strengthen its predictions.
+
+B and D aren't stated. C goes against Text 2's warning about generalizing.
 
 8.
 
@@ -252,7 +266,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 praises the barriers that kept roots apart, and Text 2 says Meng's team \"took the necessary precaution of separating the plants' root systems.\" Both agree root-to-root transfer was excluded.
+
+D is what Text 2 denies. A and C aren't stated by both.
 
 9.
 
@@ -284,7 +300,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Mill says Britain seeks no gain at others' expense. Chomsky says Britain forced the opium trade on China for profit, which shows the opposite of generosity.
+
+A and B say Text 2 praises Britain. D focuses on treaties, which Text 2 doesn't discuss.
 
 10.
 
@@ -314,7 +332,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Odom's team blames the male-only view on bias: most research was done in temperate northern regions, where female song is rare. The choice of study sites shaped the view.
+
+A says researchers studied males, but the issue is location. B and C aren't discussed.
 
 11.
 
@@ -344,7 +364,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 faults Asimov's flat characters. Text 2 says this was deliberate: individuals don't matter on the vast timescale he wanted to show.
+
+A, B, and D misstate Text 2's response.
 
 12.
 
@@ -374,7 +396,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 says studies are evenly split, so the effect is unproven. Text 2 questions whether Mozart matters at all. Both doubt that the effect is established.
+
+A and D assume the effect exists. C is milder than either author's doubt.
 
 13.
 
@@ -404,7 +428,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Dix documented conditions carefully and then pushed lawmakers to act. Hull-House combined social science research with political action, so Addams would agree with that approach.
+
+A, B, and D assume criticisms that Text 2 doesn't suggest.
 
 14.
 
@@ -434,7 +460,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says scholars focus too much on fragmented novels. Text 2 says the fragmentation-versus-coherence focus limits inquiry. Both want a shift in focus to see the period more fully.
+
+B and C each match only one text. D isn't claimed.
 
 15.
 
@@ -464,7 +492,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Durkheim linked crowded city life to social breakdown and violence. Text 2's crowded monkeys became more sociable, not more violent, which conflicts with Durkheim's idea.
+
+A, B, and C misdescribe the relationship.
 
 16.
 
@@ -494,7 +524,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The Text 1 author calls Paine's Old Testament arguments \"ridiculous... foolish superstition or... willful sophistry.\" He'd say the attack was not logically sound.
+
+A, B, and D praise the attack or misstate his objection.
 
 17.
 
@@ -524,7 +556,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says the Americas are no longer open to European colonization. Text 2 says the US would step in if foreign aggression threatened American nations. Both oppose European control.
+
+A is only in Text 1. B and C aren't stated.
 
 18.
 
@@ -554,7 +588,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2 says Aristotle based physics on treating motion like the movement of animals. That is animism, seeing non-living things as alive.
+
+A, C, and D come from Text 1's general comments, not Text 2's description.
 
 19.
 
@@ -584,7 +620,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 points to the jazz music Ailey used; Text 2 points to jazz-style improvisation in his choreography. Both see a strong jazz influence.
+
+A, C, and D aren't stated in both texts.
 
 20.
 
@@ -614,7 +652,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Purists see Monroe's original sound as pure folk. Text 2 says Monroe himself mixed folk with jazz and blues, so the purists misunderstand bluegrass's origins.
+
+A and B aren't mentioned. C's argument about audience isn't Text 2's reason.
 
 21.
 
@@ -644,7 +684,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 calls rewilding \"a clear win.\" Text 2 calls the findings encouraging but warns about food supply. Text 1 is optimistic; Text 2 is cautious.
+
+B, C, and D misstate the authors' points.
 
 22.
 
@@ -674,7 +716,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 calls society a partnership linking the dead, living, and unborn. Text 2 says the dead and unborn have no authority over the living.
+
+A, C, and D aren't Text 2's argument.
 
 23.
 
@@ -704,7 +748,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 warns about the unexpected side effects of isolated drugs, and Text 2 praises Ayurveda for considering the whole substance on the whole person. Both stress looking at a medicine's full effect.
+
+A is only Text 2. C and D aren't stated.
 
 24.
 
@@ -736,7 +782,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 asks Henry to clearly point out the dangers and not rest on \"general assertions of danger.\" Henry gave no concrete proof.
+
+B, C, and D aren't implied.
 
 25.
 
@@ -766,7 +814,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Green calls for immediate action on climate change; Miller focuses on market-based solutions and incentives.
+
+A and D swap their views. B says both stress urgency, but Miller doesn't.
 
 26.
 
@@ -798,7 +848,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The underlined part says Schwimmer's age and sex make her refusal meaningless. Text 1 (Butler) answers that even unfit people still have the \"power to influence others.\"
+
+A, B, and D aren't in Text 1.
 
 27.
 
@@ -828,7 +880,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 2 says icy objects are reflective and so easier to find. Many unfound objects may lack that ice, making them hard to spot.
+
+B, C, and D aren't supported by Text 2.
 
 28.
 
@@ -858,7 +912,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says collaboration built trust and will improve joint projects. Text 2 says it leads to better conservation outcomes.
+
+A and D compare species, which Text 2 doesn't. B claims collaboration lowers temperatures.
 
 29.
 
@@ -888,7 +944,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 found resilient coral species; Text 2 grafts resilient coral onto damaged areas. Using Chen and Rodriguez's resilient species would fit Nguyen's method.
+
+A, B, and D contradict one study or the other.
 
 30.
 
@@ -918,7 +976,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Moreno says AI creates more jobs than it removes. Lee and Gomez say workers can move into new roles if they are retrained.
+
+A, C, and D contradict at least one text.
 
 31.
 
@@ -948,7 +1008,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The café gets a famous, distinctive product, and the bakery gets more sales and a wider audience.
+
+A, B, and C contradict the texts.
 
 32.
 
@@ -978,7 +1040,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The biographer calls Smith's methods \"distinctive and pioneering,\" and experts can spot her \"methodological signature.\"
+
+B, C, and D contradict Text 2.
 
 33.
 
@@ -1008,7 +1072,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 2's writer says Lincoln was steady and resolute. Walking without guards fits that kind of self-possessed steadiness.
+
+A, C, and D don't fit Text 2's description.
 
 34.
 
@@ -1038,7 +1104,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Kim shows the bacteria survive extreme pressure; Tanaka explains how, with enzymes that keep cells intact.
+
+A and D contradict the texts. B is only Text 1's point.
 
 35.
 
@@ -1068,7 +1136,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Vasquez proposes invisible shadow matter, and Narayan proposes dark energy from an unseen source. Both involve something light can't reveal.
+
+B, C, and D go against one team or overstate the evidence.
 
 36.
 
@@ -1098,7 +1168,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 stresses rising CO2 and the need for strategies; Text 2 offers carbon capture to cut net emissions. Both point to a combined approach.
+
+A isn't discussed. C and D are extreme.
 
 37.
 
@@ -1128,7 +1200,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Alvarez treats environmental change as \"complementary.\" He'd likely accept Kim's findings and combine blocking bacterial communication with environmental changes.
+
+A and C dismiss Kim's work. B makes farming the primary focus, which Alvarez doesn't.
 
 38.
 
@@ -1158,7 +1232,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Torres says Stein's memos are clearly distinguishable, and the compendium finds her \"unmistakable imprint.\"
+
+A, C, and D contradict the texts.
 
 39.
 
@@ -1188,7 +1264,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 says transgenic foods transformed food production. Text 2 describes their spread since the Flavr Savr tomato.
+
+A, B, and D are claims made only by the scientists in Text 2.
 
 40.
 
@@ -1218,7 +1296,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Biologists see algae fuel's promise; economists see high costs. Together they'd work to make production more efficient and cheaper.
+
+A, B, and D ignore the cost problem.
 
 41.
 
@@ -1248,7 +1328,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 uses satellite radar and Text 2 uses submersible drones; both use new technology to find new data.
+
+B is only Text 1 and C is only Text 2. D partly fits, but the aquifer was found from space by satellite rather than by exploring the desert; what both texts clearly share is new technology producing new data.
 
 42.
 
@@ -1278,7 +1360,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Chen recognizes stem cells' potential but stresses risks like tumors and immune response that must be addressed first.
+
+A and C reject the therapy. D ignores the risks.
 
 43.
 
@@ -1308,7 +1392,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Patel says careful management can make runoff reactions beneficial, and Clarke says certain plants can redirect reactions to neutralize toxins.
+
+A, B, and C contradict both texts.
 
 44.
 
@@ -1338,7 +1424,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Anderson and Lopez say such studies don't account for socioeconomic status and access to care, so Davis's conclusion is limited.
+
+A and C praise it. B's \"early stages\" isn't their point.
 
 45.
 
@@ -1368,7 +1456,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Reynolds and Williams say studies like Mitchell's overlook genetic factors.
+
+A, C, and D aren't their objection.
 
 46.
 
@@ -1398,7 +1488,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Parker values better photosynthesis for food security and calls it a path to sustainable agriculture, so she'd keep the goal while supporting sustainable practices.
+
+B ignores her concern for sustainability. C and D abandon her position.
 
 47.
 
@@ -1428,7 +1520,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ramirez favors solar as clean and economically feasible. She'd likely grant nuclear's reliability while still preferring solar.
+
+A brings up nuclear waste, which isn't in her text. C and D are too extreme.
 
 48.
 
@@ -1458,5 +1552,7 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both see AI's safety benefits and both stress the need to address ethical issues. Their views are similar.
+
+A and C swap their emphases. B mentions liability, which Roberts doesn't.
 `});

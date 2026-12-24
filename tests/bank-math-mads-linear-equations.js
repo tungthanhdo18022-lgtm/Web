@@ -21,7 +21,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Gas costs 12/45 = 4/15 dollar per mile. Saving 5 dollars: (4/15)m = 5.
 
 
 2.
@@ -38,7 +38,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After the first quarter mile: (15.75 − 2)/1.25 = 11 more quarter miles. Total 12 quarter miles = 3 miles.
 
 
 3.
@@ -53,7 +53,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (4x + b)/2 = 2x + b/2. Infinitely many solutions need b/2 = 8, so b = 16.
 
 
 4.
@@ -68,7 +68,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. k(2x − 7) = 2kx − 7k. With k = 3, both sides are 6x − 21: infinitely many solutions, not exactly one.
 
 
 5.
@@ -83,7 +83,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. |x + 4| = 3, so x + 4 = 3 or −3: x = −1 or −7.
 
 
 6.
@@ -98,7 +98,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. An absolute value can never be negative, so there are no solutions.
 
 
 7.
@@ -108,7 +108,7 @@ Answer: 104
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 104. 46 = x/2 − 6, so x/2 = 52 and x = 104.
 
 
 8.
@@ -122,7 +122,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. New plus pre-owned equals total: p + 180 = 212.
 
 
 9.
@@ -136,7 +136,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Gas costs 4/25 dollar per mile. Saving 5 dollars: (4/25)m = 5.
 
 
 10.
@@ -146,7 +146,7 @@ Answer: 1.6
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.6. 24x/(ny) = (24/n)(4) = 60, so n = 96/60 = 1.6.
 
 
 11.
@@ -157,7 +157,7 @@ Answer: 20
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. 102x − 850 = 59.5x, so 42.5x = 850 and x = 20.
 
 
 12.
@@ -168,7 +168,7 @@ Answer: 0.5
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.5. No solution when the coefficient of x is 0 (0 = 42 is false): −3 + 6r = 0, r = 0.5.
 
 
 13.
@@ -182,7 +182,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (15/t)(28) = 70, so t = 420/70 = 6.
 
 
 14.
@@ -196,7 +196,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both sides have −27x, leaving −1/9 = 1/9, which is false: no solution.
 
 
 15.
@@ -210,7 +210,7 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 12x = 3(4x) = 3(6) = 18.
 
 
 16.
@@ -220,7 +220,7 @@ Answer: 42
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 42. 52 − 10 = 42 mL.
 
 
 17.
@@ -234,7 +234,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 56 = 28x, so x = 2.
 
 
 18.
@@ -249,7 +249,7 @@ Answer: C
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. |x − 7| = 6, so x = 13 or 1. Sum: 14.
 
 
 19.
@@ -263,7 +263,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 4x = 2(2x) = 20.
 
 
 20.
@@ -278,6 +278,6 @@ Answer: B
 Domain: Algebra
 Skill: Linear Equations
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (21p − 3)x = 84 has no solution when 21p − 3 = 0: p = 1/7.
 
 `});

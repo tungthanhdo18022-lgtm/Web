@@ -23,7 +23,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Set the volume equal to 473: 7πk³/48 = 473, so k³ = 473 × 48/(7π) ≈ 1,032.4 and k ≈ 10.11.
 
 
 2.
@@ -33,7 +33,7 @@ Answer: 37.5
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 37.5. Volume = πr²h. The new volume is 1.25² × 1.5 = 2.34375 times as big: 16 × 2.34375 = 37.5.
 
 
 3.
@@ -49,7 +49,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. AB = √(3² + 5² + 10²) = √134 ≈ 11.58.
 
 
 4.
@@ -65,7 +65,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. QR is tangent at R, so angle QRS = 90°. With angle RQS = 30°, triangle QRS is a 30-60-90 triangle: SR = QR/√3 = 6, so the radius is 6 and angle QSR = 60°. T is on SQ, so angle PST = 180 − 60 = 120°. Area of PST = (1/2)(6)(6) sin 120° = 9√3.
 
 
 5.
@@ -81,7 +81,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The cross-section is a triangle with two sides of 1.5 and angle θ between them: area = (1/2)(1.5)(1.5) sin θ = 1.125 sin θ. Times the 16-foot length: 18 sin θ.
 
 
 6.
@@ -93,7 +93,7 @@ Answer: 1354.7
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1354.7. Base diagonal AC = √(20² + 18²) ≈ 26.91, half is 13.45. The height splits angle AOC into 50° halves: h = 13.45/tan 50° ≈ 11.29. Volume = (1/3)(20 × 18)(11.29) ≈ 1,354.7 cm³.
 
 
 7.
@@ -105,7 +105,7 @@ Answer: 30
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 30. 73.8 L = 73,800 cm³. Try a = 30: pyramid height = √(39² − 15²) = 36. Volume = 30² × 70 + (1/3)(30²)(36) = 63,000 + 10,800 = 73,800 ✓.
 
 
 8.
@@ -117,7 +117,7 @@ Answer: 7.8
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7.8. The cube's edge is 2r. Empty space = 8r³ − (4/3)(3.14)r³ ≈ 3.8133r³ = 1,809.63, so r³ ≈ 474.6 and r ≈ 7.8.
 
 
 9.
@@ -127,7 +127,7 @@ Answer: 245
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 245. Each dimension is multiplied by 1.4, so the area is multiplied by 1.96. 480.2 ÷ 1.96 = 245.
 
 
 10.
@@ -139,7 +139,7 @@ Answer: 9
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. Perimeter 24 gives a + b = 12. The small square has side b − a = 6. Adding: 2b = 18, so b = 9.
 
 
 11.
@@ -149,7 +149,7 @@ Answer: 716.2
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 716.2. Tube: π(4.6²)(28) ≈ 1,861.3 cm³. Three balls: 3 × (4/3)π(4.5³) ≈ 1,145.1 cm³. Space left ≈ 716.2 cm³.
 
 
 12.
@@ -165,7 +165,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Let the square's side be s. NP is 2 of the 4 equal parts of JK, so NP = s/2. M is s/2 above JK, so the triangle's height is s/2. Area = (1/2)(s/2)(s/2) = s²/8, which is 1/8 of the square.
 
 
 13.
@@ -181,7 +181,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. πr²h = (π(2.5)²h + π(5)²h)/2, so r² = (6.25 + 25)/2 = 15.625 and r ≈ 3.95.
 
 
 14.
@@ -191,7 +191,7 @@ Answer: 18
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. L + W = 32. (L + 3)(W − 3) = LW − 21 gives −3L + 3W − 9 = −21, so W − L = −4. With L + W = 32: L = 18.
 
 
 15.
@@ -207,7 +207,7 @@ Answer: 10400
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10400. For A: 2ab + a² = 360 with slant b = √(12² + (a/2)²). a = 10 gives b = 13 and 260 + 100 = 360 ✓. Volume d = (1/3)(100)(12) = 400. Areas have ratio 3,240/360 = 9, so lengths scale by 3 and volumes by 27: t = 10,800. t − d = 10,400.
 
 
 16.
@@ -223,7 +223,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Lines from O to the vertices cut the decagon into 10 equal triangles. The shaded region covers 4 whole triangles plus half of another (it ends at a side's midpoint): 4.5/10 = 9/20.
 
 
 17.
@@ -238,7 +238,7 @@ Answer: 2686
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2686. Volume ratio 4,050/450 = 9, so lengths scale by ∛9 and areas by 9^(2/3) ≈ 4.327. For A: 16πh = 450π gives h = 28.125, so d = 2π(4)(28.125) + 2π(16) = 257π ≈ 807.4. t ≈ 4.327 × 807.4 ≈ 3,493.6. t − d ≈ 2,686.
 
 
 18.
@@ -252,7 +252,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (1/3)π(3.8²)h = 72.2π gives h = 15. Slant height = √(15² + 3.8²) = √239.44 ≈ 15.47.
 
 
 19.
@@ -269,7 +269,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The water forms a triangular prism with legs 40 cm and 50 cm (half of 100) and depth 60 cm: (1/2)(40)(50)(60) = 60,000 cm³. Upright, the base is 100 × 60 = 6,000 cm², so the height is 60,000/6,000 = 10 cm.
 
 
 20.
@@ -281,7 +281,7 @@ Answer: 3.6
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3.6. Surface areas have ratio 405/16.2 = 25, so lengths scale by 5. Pyramid A's base perimeter = 18 ÷ 5 = 3.6 m.
 
 
 21.
@@ -295,7 +295,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Base 1 area = (1/2)(3)(4) = 6. Base 2 area = 9. Equal volumes: 6h₁ = 9h₂, so h₁/h₂ = 3/2.
 
 
 22.
@@ -309,7 +309,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Volume ratio 2,160/33.75 = 64, so lengths scale by ∛64 = 4. Height of B = 48 ÷ 4 = 12.
 
 
 23.
@@ -323,7 +323,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (4/3)π(13/5)³ = (4/3)π(2,197/125) = 8,788π/375.
 
 
 24.
@@ -339,7 +339,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A and B are midpoints of the top and bottom edges of the front face, and C, D are corners of that face. ABCD is a rectangle with sides s and s/2. Perimeter = 2(s + s/2) = 3s.
 
 
 25.
@@ -355,7 +355,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The three squares sit on the sides of a right triangle, so the areas add like the Pythagorean theorem: 16 + 48 = 64.
 
 
 26.
@@ -369,7 +369,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cube: 82³ = 551,368. Sphere: (4/3)π(41³) ≈ 288,696. Difference ≈ 262,672.
 
 
 27.
@@ -383,7 +383,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Area ratio 648/72 = 9, so lengths scale by 3. 36 ÷ 3 = 12.
 
 
 28.
@@ -397,7 +397,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. r = 7: π(7²)(8) = 392π.
 
 
 29.
@@ -411,7 +411,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both dimensions × 1.4 means area × 1.96. 2,500 × 1.96 = 4,900.
 
 
 30.
@@ -421,7 +421,7 @@ Answer: 69706
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 69706. Curved part: 2πr². Flat base: πr². Total: 3πr² = 3π(86²) = 22,188π ≈ 69,706.
 
 
 31.
@@ -435,7 +435,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Areas scale by 6² = 36. 96 × 36 = 3,456.
 
 
 32.
@@ -447,7 +447,7 @@ Answer: 932.1
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 932.1. Half of diagonal AC: √(20² + 18²)/2 ≈ 13.45. The height splits angle AOC into 60° halves: h = 13.45/tan 60° ≈ 7.77. Volume = (1/3)(360)(7.77) ≈ 932.1 cm³.
 
 
 33.
@@ -463,6 +463,6 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Areas & Volumes
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Volume ratio 6,400/100 = 64, so the scale factor for lengths is ∛64 = 4. x = 4 × 7.5 = 30.
 
 `});

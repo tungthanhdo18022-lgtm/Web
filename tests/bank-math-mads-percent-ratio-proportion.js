@@ -17,7 +17,7 @@ Answer: 72
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 72. Packed lunches: 0.31 × 800 = 248. Boys: 440, and 40% of them have packed lunches: 176. Girls with packed lunches: 248 − 176 = 72.
 
 
 2.
@@ -27,7 +27,7 @@ Answer: 7
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. (n/7)(x/y) = (n/7)(28) = 4n = 28, so n = 7.
 
 
 3.
@@ -41,7 +41,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x = 0.3L − 300, so 0.3L = x + 300 and L = (x + 300)/0.3.
 
 
 4.
@@ -55,7 +55,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. New area = 1.15 × 0.88 = 1.012 times the original. Original/new = 1/1.012 ≈ 98.8%.
 
 
 5.
@@ -69,7 +69,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 104 ÷ 13 = 8. Males 48, females 56. Difference: 8.
 
 
 6.
@@ -79,7 +79,7 @@ Answer: 36
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36. 0.25x + 0.10(9) = 0.22(9 + x). 0.03x = 1.08, so x = 36 liters.
 
 
 7.
@@ -95,7 +95,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Highest 4, lowest 2.5. (4 − 2.5)/2.5 = 0.6 = 60%.
 
 
 8.
@@ -105,7 +105,7 @@ Answer: 540000
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 540000. 2% of 35,000 = 700. The rest: 9,790 − 700 = 9,090 = 0.018(P − 35,000). P − 35,000 = 505,000, so P = 540,000.
 
 
 9.
@@ -127,7 +127,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Musicals for children: 6 out of 35 productions.
 
 
 10.
@@ -141,7 +141,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The number is 24/0.4 = 60. 50% of 60 = 30.
 
 
 11.
@@ -151,7 +151,7 @@ Answer: 700
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 700. A = 4.97B and A = 0.00071C, so C = (4.97/0.00071)B = 7,000B = 700,000% of B. p/1,000 = 700.
 
 
 12.
@@ -161,7 +161,7 @@ Answer: 2.5
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2.5. Filling from 36% to 100% (64%) took 35.2 L, so the tank holds 55 L. The 92.4 miles used 20% = 11 L. With the discount petrol costs 2.8 × 0.75 = 2.10 dollars per liter. 10 miles uses 11 × 10/92.4 ≈ 1.19 L, costing about 2.50 dollars.
 
 
 13.
@@ -175,7 +175,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Apples give 40 mL each and bananas 50 mL each. With equal numbers, banana is 50/90 ≈ 56% of the blend.
 
 
 14.
@@ -189,7 +189,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Same length-to-width ratio, so length scales like width: 14.3 times.
 
 
 15.
@@ -203,7 +203,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Same ratio, so the lengths scale like the widths: 8 times.
 
 
 16.
@@ -213,7 +213,7 @@ Answer: 1.5
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.5. 0.25x + 0.10(3) = 0.15(3 + x). 0.10x = 0.15, so x = 1.5 liters.
 
 
 17.
@@ -227,7 +227,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Returns per month: 0.15 × 1,300,000 = 195,000. Over 6 months: 1,170,000.
 
 
 18.
@@ -237,7 +237,7 @@ Answer: 1600
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1600. Vodka is 1/4 of the orange juice, so orange juice = 4 × 400 = 1,600 mL.
 
 
 19.
@@ -251,7 +251,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (3/4)(4/5)N = (3/5)N = 1/2, so N = 5/6.
 
 
 20.
@@ -266,7 +266,7 @@ Answer: 34
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 34. Total: 452 + 146 + 328 + 422 = 1,348. 452/1,348 ≈ 33.5%, which rounds to 34%.
 
 
 21.
@@ -289,7 +289,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 18–50: (295 + 246)/(508 + 410) = 541/918 ≈ 58.9%. 51 and older: (238 + 137)/(403 + 279) = 375/682 ≈ 55.0%. Difference ≈ 4%.
 
 
 22.
@@ -299,7 +299,7 @@ Answer: 100
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 100. Blue starts at 80 mL. (80 + m)/(400 + m) = 0.36, so 80 + m = 144 + 0.36m, 0.64m = 64, and m = 100.
 
 
 23.
@@ -313,7 +313,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 1.07 × 0.96 = 1.0272: a 2.72% increase.
 
 
 24.
@@ -323,7 +323,7 @@ Answer: 100
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 100. Group A: 40 boys, 50 girls. Group B: 3k boys, 2k girls. (40 + 3k)/(50 + 2k) = 10/9 gives 360 + 27k = 500 + 20k, so k = 20. Group B has 5k = 100 students.
 
 
 25.
@@ -337,7 +337,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Together they do 1/4 per hour; Joe does 1/6. Jack: 1/4 − 1/6 = 1/12, so 12 hours.
 
 
 26.
@@ -347,7 +347,7 @@ Answer: 1210
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1210. G/h is constant: 2,200/40 = 55 J per meter. 55 × 22 = 1,210 J.
 
 
 27.
@@ -357,7 +357,7 @@ Answer: 65/6
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 65/6. 0.48x + 0.10(5) = 0.36(5 + x). 0.12x = 1.3, so x = 65/6 liters.
 
 
 28.
@@ -371,7 +371,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Length = (8/3) × width, so a width increase of 4.5 means a length increase of (8/3)(4.5) = 12.
 
 
 29.
@@ -381,7 +381,7 @@ Answer: 4.06
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4.06. Retail: 2.9 × 7.00 = 20.30. 80% off leaves 20%: 0.2 × 20.30 = 4.06.
 
 
 30.
@@ -395,7 +395,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. a = 64c. c = 0.00008b, so b = 12,500c. a + b = 12,564c.
 
 
 31.
@@ -405,7 +405,7 @@ Answer: 600
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 600. 210 − 30 = 180, and 180/30 = 6 = 600%.
 
 
 32.
@@ -415,7 +415,7 @@ Answer: 259
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 259. 0.48 = 12/25, so b is a multiple of 25 between 150 and 200: b = 175, a = 84. a + b = 259.
 
 
 33.
@@ -425,7 +425,7 @@ Answer: 31.8
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 31.8. Total: 133/0.659 ≈ 201.8 kg. The rest: 201.8 − 133 = 68.8 kg. Bone: 0.462 × 68.8 ≈ 31.8 kg.
 
 
 34.
@@ -435,7 +435,7 @@ Answer: 7775
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7775. Romance is 25% of the 48% fiction: 12% of all books. 933/0.12 = 7,775.
 
 
 35.
@@ -449,7 +449,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. a = 28c and b = c/0.2 = 5c. a − b = 23c.
 
 
 36.
@@ -459,7 +459,7 @@ Answer: 800
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 800. 5.76B = 0.00072C, so C = 8,000B = 800,000% of B. p/1,000 = 800.
 
 
 37.
@@ -473,7 +473,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Time: 10/40 + 10/80 = 0.375 hour. Average speed = 20/0.375 = 53 1/3 km/h.
 
 
 38.
@@ -487,7 +487,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 1.25 × 0.80 = 1.00: no change.
 
 
 39.
@@ -497,7 +497,7 @@ Answer: 56
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 56. 35 × 1.6 = 56.
 
 
 40.
@@ -507,6 +507,6 @@ Answer: 501900
 Domain: Problem-Solving and Data Analysis
 Skill: Percent, Ratio & Proportion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 501900. 3% of 25,000 = 750. The rest: 10,288 − 750 = 9,538 = 0.02(P − 25,000). P − 25,000 = 476,900, so P = 501,900.
 
 `});

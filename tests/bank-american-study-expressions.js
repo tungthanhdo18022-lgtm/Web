@@ -32,7 +32,9 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Add exponents of like bases: a^(6+2) b^(7+1) c^(−2+5) = a⁸b⁸c³.
+
+Choice A multiplies exponents. Choice B adds 7 + 5.
 
 
 2.
@@ -49,7 +51,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 55. Each ring costs 15 tickets and each ball 70 tickets. 70 − 15 = 55.
 
 
 3.
@@ -74,7 +76,7 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Multiply both sides by r²: Fr² = Gm₁m₂. Divide by F: r² = Gm₁m₂/F.
 
 
 4.
@@ -98,7 +100,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Numerator: a⁻⁶b⁵c^(1/2). Divide by a⁶b⁻⁵c^(1/2): a^(−12)b^(10)c⁰ = b¹⁰/a¹².
 
 
 5.
@@ -121,7 +123,9 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. a^(3+4) b^(−2+4) c = a⁷b²c.
+
+Choices A and C multiply exponents.
 
 
 6.
@@ -144,7 +148,9 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. d entrees at 5.25 dollars and p sodas at 1.50 dollars: 5.25d + 1.5p.
+
+Choice A swaps the variables.
 
 
 7.
@@ -167,7 +173,9 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. g^(4/5) × g^(2/5) = g^(6/5) = ⁵√(g⁶), so the expression is 2·⁵√(g⁶).
+
+Choice B puts the 2 inside the root.
 
 
 8.
@@ -190,7 +198,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. s small cups at 2.25 dollars and l large cups at 3.50 dollars: 2.25s + 3.50l.
 
 
 9.
@@ -213,7 +221,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Combine like terms: 12a² + 5a² = 17a², and 5a stays. 17a² + 5a.
 
 
 10.
@@ -236,7 +244,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Split the fraction: 6x/(2x) + 4/(2x) = 3 + 2/x.
 
 
 11.
@@ -259,7 +267,9 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 800 is the part that does not depend on overtime hours x, so it is the base weekly salary.
+
+30 is the overtime hourly rate (D).
 
 
 12.
@@ -284,7 +294,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 30 dollars per day, 20 dollars per night, plus a one-time 15 dollars: 30d + 20n + 15.
 
 
 13.
@@ -307,7 +317,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 2a²/(3a³) = (2/3)a^(2−3) = (2/3)a⁻¹.
 
 
 14.
@@ -330,7 +340,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. r is the number of salads, so 7 is the charge per salad, in dollars.
 
 
 15.
@@ -353,7 +363,9 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From 1970 to 2010 is 40 years, which is 4 periods of 10 years. 36,000(2)⁴.
+
+Choice C doubles 40 times.
 
 
 16.
@@ -376,7 +388,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 24 − c checkers are left, each taking 35 minutes: 35(24 − c).
 
 
 17.
@@ -399,7 +411,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Combine like terms: 6(3x/y) + 12(3x/y) = 18(3x/y).
 
 
 18.
@@ -422,7 +434,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 4/(x + 2) − 2(x + 2)/(x + 2) = (4 − 2x − 4)/(x + 2) = −2x/(x + 2).
 
 
 19.
@@ -447,7 +459,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. |−2x + 6| = 2|x − 3| = 4, so |x − 3| = 2. And |−x + 3| = |x − 3| = 2. Both equal 2.
 
 
 20.
@@ -470,7 +482,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. s = (3/2)p, so p = (2/3)s.
 
 
 21.
@@ -493,7 +505,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Combine: 2(x + 5) + 3(x − 2) = 5x + 4. So r = 5, t = 4, and rt = 20.
 
 
 22.
@@ -516,7 +528,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 3.15 dollars per pound times a pounds is the total cost of the almonds.
 
 
 23.
@@ -539,7 +551,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Start with 12 ounces and subtract 1/2 ounce each day: 12 − (1/2)n.
 
 
 24.
@@ -562,7 +574,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 1,400/m is the number of gallons used. Multiplying by p dollars per gallon gives the total cost of gasoline.
 
 
 25.
@@ -585,7 +597,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. d dozen is 12d doughnuts. The cost per doughnut is k/(12d).
 
 
 26.
@@ -608,7 +620,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Distribute: 2y²(3y) + 2y²(1) = 6y³ + 2y².
 
 
 27.
@@ -631,7 +643,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Multiply by 2: 2K = mv². Divide by v²: m = 2K/v².
 
 
 28.
@@ -654,7 +666,9 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 1/(y − 4) + 1/(y − 3) = (2y − 7)/((y − 4)(y − 3)). The reciprocal is (y² − 7y + 12)/(2y − 7).
+
+Choice D is the sum itself, not its reciprocal.
 
 
 29.
@@ -677,7 +691,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Increasing by 36% means multiplying by 1 + 0.36 = 1.36.
 
 
 30.
@@ -692,7 +706,7 @@ C. $\frac{2x}{5}$
 
 D. $2x$
 
-Answer: C
+Answer: B
 
 Domain: Algebra
 
@@ -700,7 +714,9 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Average speed of the trips = total distance ÷ total travel time. Distance = x + x = 2x. Travel time = 1.5 + 2.5 = 4 hours (the hour of errands is not travel). 2x ÷ 4 = x/2. Note: the original key was C, which counts the 1 hour of errands as travel time (2x ÷ 5). Amber is not traveling during the errands, so the correct answer is B.
+
+Choice C includes the errand hour. Choice A uses only one trip’s distance.
 
 
 31.
@@ -723,7 +739,9 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Write 1 as (g + 2)/(g + 2): (5g + 1 − g − 2)/(g + 2) = (4g − 1)/(g + 2).
+
+Choice D adds 2 instead of subtracting it.
 
 
 32.
@@ -746,7 +764,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Energy is proportional to height, so doubling the height doubles the energy: 2P.
 
 
 33.
@@ -769,7 +787,9 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 2.00 dollars per stapler times x staplers is the total monthly revenue from selling x staplers.
+
+Choice C is 2.00 alone.
 
 
 34.
@@ -792,7 +812,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 50% more means 100% + 50% = 150% of f, which is 1.5f.
 
 
 35.
@@ -815,7 +835,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 12 inches is 3 times 4 inches, so the actual distance is 3 times x: 3x.
 
 
 36.
@@ -838,7 +858,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (6/x) ÷ 18 = 6/(18x) = 1/(3x).
 
 
 37.
@@ -861,7 +881,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After a 45% decrease, 55% remains: 0.55 × original = x, so the original is x/0.55.
 
 
 38.
@@ -884,7 +904,7 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (p^(1/4))^(3/4) = p^(3/16). Then p^(3/16) × p^(3/16) = p^(6/16) = p^(3/8) = ⁸√(p³).
 
 
 39.
@@ -907,7 +927,9 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The interval 6.45 to 6.75 has midpoint 6.60 and half-width 0.15, so |x − 6.60| ≤ 0.15.
+
+Choices C and D center on the label value 6.50, which is not the midpoint of the allowed range.
 
 
 40.
@@ -930,7 +952,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. −3(a² − 2a + 1) + 2a − 2 = −3a² + 6a − 3 + 2a − 2 = −3a² + 8a − 5.
 
 
 41.
@@ -953,7 +975,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 1.12 dollars per paperback times x, plus 0.58 dollars per e-book times y: 1.12x + 0.58y.
 
 
 42.
@@ -976,7 +998,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 10 gallons gives 10p miles. Time = distance ÷ speed = 10p/k hours.
 
 
 43.
@@ -999,7 +1021,9 @@ Skill: Expressions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Flowers: 4 per hour, so f/4 hours. Leaves: 2 every 20 minutes is 6 per hour, so l/6 hours. Total minutes = 60(f/4 + l/6).
+
+Choice B uses 2 leaves per hour. Choice C gives hours, not minutes.
 
 
 44.
@@ -1022,7 +1046,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Fixed 2.50 dollars plus 0.30 dollars per addition: 0.3n + 2.5.
 
 
 45.
@@ -1045,7 +1069,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (16x²)^(1/2) = √16 × √(x²) = 4|x|.
 
 
 46.
@@ -1070,7 +1094,7 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The ball hits the ground at each point where h = 0. Between the second and third hit, the peak of the bounce on the graph is about 0.4 meters.
 
 
 47.
@@ -1085,7 +1109,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 200. A bat costs 500 dollars and a glove costs 300 dollars. 500 − 300 = 200.
 
 
 48.
@@ -1108,7 +1132,7 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Add exponents: k^(−2+3) n^(1+6) r^(5+2) = kn⁷r⁷.
 
 
 49.
@@ -1131,7 +1155,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Common denominator x(x − 4): (−5(x − 4) − x·x)/(x(x − 4)) = (−x² − 5x + 20)/(x² − 4x).
 
 
 `});

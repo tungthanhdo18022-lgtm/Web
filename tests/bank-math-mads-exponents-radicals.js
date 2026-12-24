@@ -17,7 +17,7 @@ Answer: 4/225
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4/225. (70n)^(1/5) × (70n)^(2/6) = (70n)^(1/5 + 1/3) = (70n)^(8/15). 30x = 8/15, so x = 8/450 = 4/225.
 
 
 2.
@@ -31,7 +31,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. a^(m/n) is the nth root of a^m, so a^(13/15) is the 15th root of a¹³.
 
 
 3.
@@ -45,7 +45,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. √(√(b³)) = b^(3/4). a⁴ = b^(3/4), so a = b^(3/16).
 
 
 4.
@@ -59,7 +59,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. c^(−2/3) = a^(−2) gives c^(1/3) = a. d^(2/3) = b² gives d^(1/3) = b. (cd)^(−1/3) = 1/(ab).
 
 
 5.
@@ -73,7 +73,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 16^(3x)/8^y = 2^(12x)/2^(3y) = 2^(12x − 3y) = 2⁵ = 32.
 
 
 6.
@@ -87,7 +87,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 2^(2x) + 4 × 2^(2x) = 5(2^x)² = y, so 2^x = √y/√5.
 
 
 7.
@@ -101,7 +101,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. √(27y) = 3√(3y), so the top is 10x√(3y) = 10x√3 √y. Divide by 2x√3: 5√y.
 
 
 8.
@@ -115,7 +115,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Divide by 50a: 2a³b² = 1, so a³ = 1/(2b²). Then a² = (1/(2b²))^(2/3).
 
 
 9.
@@ -129,7 +129,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x = 1/y, so xy = 1: x is inversely proportional to y.
 
 
 10.
@@ -140,7 +140,7 @@ Answer: 3/200
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/200. (10n)^(1/5 + 2/8) = (10n)^(9/20). 30x = 9/20, so x = 3/200.
 
 
 11.
@@ -154,7 +154,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 18^(4x + 6) = (18²)^(2x + 3) = 324^(2x + 3).
 
 
 12.
@@ -164,7 +164,7 @@ Answer: 1
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1. x exponents: n + 2 − k = 13, so n − k = 11. y exponents: (3 − k) − (2n + 5) = −9, so 2n + k = 7. Solving: n = 6, k = −5. n + k = 1.
 
 
 13.
@@ -178,7 +178,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x^(−2/3) = a^(−6) gives x^(1/3) = a³. y^(2/3) = b⁶ gives y^(1/3) = b³. (xy)^(−1/3) = a^(−3)b^(−3).
 
 
 14.
@@ -193,7 +193,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Move c²/√(x² − c²) left: (x² − c²)/√(x² − c²) = √(x² − c²) = 39. So x² = c² + 39², and x = −√(c² + 39²) is one solution.
 
 
 15.
@@ -203,7 +203,7 @@ Answer: 24
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 24. Fifth root of a¹⁵n⁴⁵ = a³n⁹. Eighth root of a⁸n²⁴ = an³. Product: 6a⁴n¹² = 6(an³)⁴. m = 6, b = 4, mb = 24.
 
 
 16.
@@ -217,7 +217,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 12 × 10^(−(n − 1)) = 120 × 10^(−n). So 9 × 10^(−n) − 120 × 10^(−n) = −111 × 10^(−n) = −111/10^n.
 
 
 17.
@@ -231,7 +231,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (5 − 1/a) = (5a − 1)/a. Dividing by b²/a: ((5a − 1)/a) × (a/b²) = (5a − 1)/b².
 
 
 18.
@@ -241,7 +241,7 @@ Answer: 7/108
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7/108. n^(5/3) = k^(3/2), so k = n^(10/9) and k^(2/3) = n^(20/27). Then 1 − 4a = 20/27, so 4a = 7/27 and a = 7/108.
 
 
 19.
@@ -252,7 +252,7 @@ Answer: 31/720
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 31/720. (119n)^(1/6 + 9/8) = (119n)^(31/24). 30x = 31/24, so x = 31/720.
 
 
 20.
@@ -262,7 +262,7 @@ Answer: 23/32
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 23/32. n^(5/2) = k^(4/3), so k = n^(15/8). 4a − 1 = 15/8, so 4a = 23/8 and a = 23/32.
 
 
 21.
@@ -276,6 +276,6 @@ Answer: C
 Domain: Advanced Math
 Skill: Exponents & Radicals
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 2^(n + 10)/2^n = 2¹⁰ and 3^(2m)/3^(2m − 10) = 3¹⁰. 2¹⁰ × 3¹⁰ = 6¹⁰.
 
 `});

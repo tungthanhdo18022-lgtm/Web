@@ -32,7 +32,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 0.16 × 25 = 4.
 
 
 2.
@@ -47,7 +47,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12000. Car owners: 0.60 × 50,000 = 30,000. Of those, 40% own a motorcycle: 0.40 × 30,000 = 12,000.
 
 
 3.
@@ -70,7 +70,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 42/140 = 0.30 = 30%.
 
 
 4.
@@ -85,7 +85,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 42. Retail price: 3.5 × 15 = 52.50 dollars. Discounted price: 0.8 × 52.50 = 42 dollars.
 
 
 5.
@@ -108,7 +108,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Let the first piece be x. The second is 1.5x and the third is 2(1.5x) = 3x. x + 1.5x + 3x = 5.5x = 66, so x = 12. The longest piece is 3(12) = 36 inches.
 
 
 6.
@@ -123,7 +123,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 60. 20 − 8 = 12 days were not cloudy. 12/20 = 0.60 = 60%.
 
 
 7.
@@ -146,7 +146,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 56 to 8 simplifies to 7 to 1, so the length is always 7 times the width. If the width drops by 1, the length must drop by 7.
 
 
 8.
@@ -169,7 +169,9 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Increasing by 200% adds 2 × 80 = 160. 80 + 160 = 240.
+
+Choice A (160) is 200% of 80, not 80 increased by 200%.
 
 
 9.
@@ -192,7 +194,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Distance = rate × time = 0.13 × 45 = 5.85 miles.
 
 
 10.
@@ -215,7 +217,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 20% of 24 is 4.8. 0.60x = 4.8, so x = 8.
 
 
 11.
@@ -230,7 +232,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.26. Land area = population ÷ density = 63,903 ÷ 3,043 ≈ 21 square miles. 6% of 21 = 1.26.
 
 
 12.
@@ -253,7 +255,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 44,200/52,000 = 0.85 = 85%.
 
 
 13.
@@ -276,7 +278,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 675 ÷ 45 = 15 groups of 45 people. Each group gets 2 prizes: 15 × 2 = 30.
 
 
 14.
@@ -291,7 +293,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 90. 40% fewer means 60% as many: 0.60 × 150 = 90.
 
 
 15.
@@ -314,7 +316,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 18,000 ÷ 90 = 200 square feet per hour.
 
 
 16.
@@ -337,7 +339,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 30 seconds is 3 times 10 seconds, so 3 × 2 = 6 rotations.
 
 
 17.
@@ -370,7 +372,9 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. This fall's rustic fee (90 dollars) is 1.2 times last fall's fee. Last fall: 90 ÷ 1.2 = 75 dollars per day. 6 days: 6 × 75 = 450 dollars.
+
+Choice B multiplies this fall's fee by 6. Choice D adds 20% instead of removing it.
 
 
 18.
@@ -393,7 +397,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Decreasing by 20% leaves 80%: n − 0.2n = 0.8n.
 
 
 19.
@@ -418,7 +422,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 760. White is 32% and black is 13%, a difference of 19%. 0.19 × 4,000 = 760.
 
 
 20.
@@ -441,7 +445,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 20 people is 5 times 4 people, so use 5 times each ingredient: 5a + 5m.
 
 
 21.
@@ -466,7 +470,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The slope tells the rate. From (3, 37) to (5, 29) the water drops 8 gallons in 2 minutes (4 per minute). From (5, 29) to (8, 5) it drops 24 gallons in 3 minutes (8 per minute). So the switch to 8 gallons per minute happened at 5 minutes.
 
 
 22.
@@ -481,7 +485,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1056. Each crate holds 16 ÷ 2 = 8 cartons, so 8 × 12 = 96 eggs. 11 crates: 11 × 96 = 1,056 eggs.
 
 
 23.
@@ -504,7 +508,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Time = 38,000 ÷ 690 ≈ 55 minutes.
 
 
 24.
@@ -519,7 +523,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 32. Adults: 0.46 × 400 = 184. Children: 400 − 184 = 216. 216 − 184 = 32.
 
 
 25.
@@ -542,7 +546,9 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 127% of the old speed is 100% + 27%, so the speed increased by 27%.
+
+C and D treat a percent as a number of miles per hour.
 
 
 26.
@@ -557,7 +563,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11.5. Divide the real length by 16: 184 ÷ 16 = 11.5 cm.
 
 
 27.
@@ -587,7 +593,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Airline A had 2,890 flights, and 861 of them were delayed: 861/2,890.
 
 
 28.
@@ -619,7 +625,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 46 + 9 = 55 particles. 55/71 ≈ 0.775, about 77%.
 
 
 29.
@@ -634,7 +640,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. 75 minutes = 1.25 hours. Distance = 40 × 1.25 = 50 miles. Fuel = 50 ÷ 25 = 2 gallons.
 
 
 30.
@@ -657,7 +663,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Bananas cost 3 × 0.80 = 2.40 dollars. Apples: 7.00 − 2.40 = 4.60 dollars.
 
 
 31.
@@ -681,7 +687,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1/3. Pennsylvania has 0 + 3 + 1 + 2 + 3 = 9 signers, and 3 are judges: 3/9 = 1/3.
 
 
 32.
@@ -702,7 +708,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 26.4. 381/1,445 ≈ 0.2637, so p ≈ 26.4.
 
 
 33.
@@ -723,7 +729,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 22. In the survey, 636/1,445 ≈ 0.44 said stayed the same. 0.44 × 50 ≈ 22.
 
 
 34.
@@ -746,7 +752,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The ratio is 2 blue to 3 yellow, so yellow = 1.5 × blue. With 5 ounces of blue, she needs 1.5 × 5 = 7.5 ounces of yellow.
 
 
 35.
@@ -761,7 +767,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 135. Concrete left: 28,620 − 4,320 = 24,300 cubic yards. 24,300 ÷ 180 = 135 hours.
 
 
 36.
@@ -784,7 +790,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by 32: 0.5 × 32 = 16 inches.
 
 
 37.
@@ -813,7 +819,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. There are 558 floor-sander customers, and 347 purchased: 347/558.
 
 
 38.
@@ -836,7 +842,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 6% of 20: 0.06 × 20 = 1.2 ounces.
 
 
 39.
@@ -859,7 +865,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Growing by 1.59% means multiplying by 1 + 0.0159 = 1.0159.
 
 
 40.
@@ -874,7 +880,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14. After 5 years of 40% loss, the population is 0.6⁵ ≈ 0.0778 of the original. It then grows by a factor of 1.2 each year. Solve 0.0778 × 1.2ⁿ = 1: 1.2ⁿ ≈ 12.86. Since 1.2¹⁴ ≈ 12.84, n ≈ 14 years.
 
 
 41.
@@ -903,7 +909,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The weight is 3.7 newtons per kilogram (37/10 = 74/20). 30 × 3.7 = 111 newtons.
 
 
 42.
@@ -924,7 +930,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7/16. The Spanish club has 36 + 28 = 64 students, and 28 are males: 28/64 = 7/16.
 
 
 43.
@@ -949,7 +955,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. In 2010, Engineering was 30% of 10,000 = 3,000 students. In 2011 it had 3,000 + 3,000 = 6,000 students, which the graph shows is 50% of the total. So the 2011 total is 12,000, an increase of 2,000.
 
 
 44.
@@ -964,7 +970,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 258. Females are 3/2 of males: 172 × 3/2 = 258.
 
 
 45.
@@ -987,7 +993,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Necklace 1: 5 + 1 = 6 parts, 24/6 = 4 beads each, so 4 green. Necklace 2: 5 + 3 = 8 parts, 40/8 = 5 beads each, so 15 green. 15 − 4 = 11.
 
 
 46.
@@ -1010,7 +1016,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. An increase of 92% means multiplying by 1 + 0.92 = 1.92.
 
 
 47.
@@ -1035,7 +1041,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Since AB is parallel to CD, triangles ABE and DCE are similar. Matching sides share the ratio 3 to 2: BE/CE = 3/2, so BE = 1.5 × 6 = 9.
 
 
 48.
@@ -1058,7 +1064,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 2 moles of ammonia per mole of nitrogen: 250 × 2 = 500.
 
 
 49.
@@ -1081,7 +1087,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 0.20 × 15,000 = 3,000.
 
 
 50.
@@ -1104,7 +1110,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The space between the margins is 12 − 2(0.75) = 10.5 inches. The longest dimension (3,214 km) must fill it: 10.5k = 3,214.
 
 
 51.
@@ -1127,7 +1133,9 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Remaining: 196 − 41 = 155 mL. 155/196 ≈ 0.791 = 79.1%.
+
+Choice A is the percent that evaporated.
 
 
 52.
@@ -1150,7 +1158,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The decrease is 10, and 10/100 = 10%.
 
 
 53.
@@ -1173,7 +1181,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 0.377 × 450 ≈ 169.7, about 170 newtons.
 
 
 54.
@@ -1199,7 +1207,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1190. Aircraft arrival delays were 3.5% of all 34,000 scheduled flights: 0.035 × 34,000 = 1,190.
 
 
 55.
@@ -1222,7 +1230,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A 6.4% decrease leaves 93.6%: 0.936 × 10,000 = 9,360.
 
 
 56.
@@ -1245,7 +1253,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 25,000 ÷ 1,200 ≈ 20.83 dollars per square foot.
 
 
 57.
@@ -1268,7 +1276,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 8 × 2 = 16 meters.
 
 
 58.
@@ -1283,7 +1291,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 180. An increase of 100% means the population doubled. 360 ÷ 2 = 180 million.
 
 
 59.
@@ -1306,7 +1314,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. k − 0.20k = 0.80k.
 
 
 60.
@@ -1329,7 +1337,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 5 times the distance takes 5 times as long: 5 × 6 = 30 hours.
 
 
 61.
@@ -1354,7 +1362,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the figure, AB = 20 and BC = 5, so the ratio is 20 to 5.
 
 
 62.
@@ -1369,7 +1377,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7070. 1% of 7,000 is 70. 7,000 + 70 = 7,070.
 
 
 63.
@@ -1391,7 +1399,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Component B is 25% of the total, so 0.25T = 1.00 and T = 4 mL.
 
 
 64.
@@ -1413,7 +1421,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.62. Component C is 20% of 9.00 mL, which is 1.80 mL. Only 90% was recovered: 0.90 × 1.80 = 1.62 mL.
 
 
 65.
@@ -1428,7 +1436,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. At least 10 deer per square mile means at least 10 × 2 = 20 deer for 2 square miles.
 
 
 66.
@@ -1451,7 +1459,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If y is proportional to x, then y = kx. Multiplying y by 5 requires multiplying x by 5.
 
 
 67.
@@ -1466,7 +1474,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 70. 1.70x = x + 0.70x, an increase of 70%.
 
 
 68.
@@ -1489,7 +1497,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute x = 20: 11.5(20) + 3.5y = 265, so 230 + 3.5y = 265, 3.5y = 35, and y = 10.
 
 
 69.
@@ -1504,7 +1512,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1890. 18 students per teacher: 18 × 105 = 1,890.
 
 
 70.
@@ -1527,7 +1535,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Total to Florida is 11 to 8, so Florida = (8/11) × total = 8x/11.
 
 
 71.
@@ -1557,7 +1565,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. W (14), Y (17), and Z (19) are less than 20. That is 3 of the 4 triangles: 3/4.
 
 
 72.
@@ -1580,7 +1588,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute D = 14: 70 − R = 40, so R = 30.
 
 
 73.
@@ -1603,7 +1611,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After a 15% discount the price is 0.85x. Adding 6.25% tax multiplies that by 1.0625: 1.0625(0.85x).
 
 
 74.
@@ -1625,7 +1633,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9/40. 120 males earned degrees, and 27 of them earned doctorates: 27/120 = 9/40.
 
 
 75.
@@ -1648,7 +1656,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. One day has 24 × 60 × 60 = 86,400 seconds. 186,000 × 86,400 ≈ 1.6 × 10¹⁰ miles.
 
 
 76.
@@ -1663,7 +1671,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7.68. Each year 4% is withdrawn, so r = 0.96. In the second year she withdraws 4% of 5,000(0.96) = 4,800, which is 192 dollars. In the third year she withdraws 4% of 5,000(0.96)² = 4,608, which is 184.32 dollars. 192 − 184.32 = 7.68.
 
 
 77.
@@ -1678,7 +1686,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.5. 1 inch stands for 64 feet. 96 ÷ 64 = 1.5 inches.
 
 
 78.
@@ -1693,7 +1701,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2480. 60% of Republicans voted: 0.60R = 372, so R = 620. Republicans are 25% of all voters: 620 ÷ 0.25 = 2,480.
 
 
 79.
@@ -1716,7 +1724,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Anton: 40/75 hour = 32 minutes. Luigi: 40/80 hour = 30 minutes. The difference is 2 minutes.
 
 
 80.
@@ -1739,7 +1747,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Diesel now costs 1.30 × 2.10 = 2.73 dollars. Set the prices equal: 2.10 + 0.16m = 2.73 + 0.09m. Then 0.07m = 0.63 and m = 9.
 
 
 81.
@@ -1754,7 +1762,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. 3 ÷ 0.15 = 20 years.
 
 
 82.
@@ -1777,7 +1785,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. She will read 16 × 15 = 240 more pages, for 360 in total. 360/800 = 45%.
 
 
 83.
@@ -1800,7 +1808,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 5 + 7 = 12 parts, 420/12 = 35 per part. Males: 175, females: 245. To make it 50% each, males must equal 245: 245 − 175 = 70 more.
 
 
 84.
@@ -1820,7 +1828,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 40. 76 + 114 = 190 sprinters rested, and 76 did not beat their PR. 76/190 = 0.40 = 40%.
 
 
 85.
@@ -1843,7 +1851,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 2 fertilizer per 6 soil is 1 per 3. 132 ÷ 3 = 44 bags.
 
 
 86.
@@ -1866,7 +1874,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The 85th percentile means her vault was as high as or higher than 85% of the vaults.
 
 
 87.
@@ -1889,7 +1897,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Let the total time be T. Ascent: 3 × (5/8)T = 15T/8 km. Descent: 5 × (3/8)T = 15T/8 km. The two distances are equal, so the north trail is 50% of the total.
 
 
 88.
@@ -1912,7 +1920,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Flour is 4 parts = 52 pounds, so 1 part = 13 pounds. Sugar (2) + butter (1) = 3 parts = 39 pounds.
 
 
 89.
@@ -1935,7 +1943,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 240 ÷ 20 = 12 dollars per hour. 5 × 12 = 60 dollars.
 
 
 90.
@@ -1958,7 +1966,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cookies are twice the candy: 8 ÷ 2 = 4 bags.
 
 
 91.
@@ -1973,7 +1981,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 30. 25% more plants give 25% more tomatoes: 1.25 × 24 = 30 kg.
 
 
 92.
@@ -1996,7 +2004,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 1 hour = 60 minutes = 4 × 15 minutes. 4 × 30 = 120 inches.
 
 
 93.
@@ -2011,7 +2019,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3.2. Multiply the factors: 1.20 × 0.86 = 1.032. That is an overall increase of 3.2%.
 
 
 94.
@@ -2026,7 +2034,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1188. 48 − 23 = 25 out of 48 do not. (25/48) × 2,280 = 1,187.5, which rounds up to 1,188.
 
 
 95.
@@ -2041,7 +2049,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 161. After the 15% increase: 200 × 1.15 = 230 dollars. After the 30% discount: 230 × 0.70 = 161 dollars.
 
 
 96.
@@ -2064,7 +2072,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 1,200 − 950 = 250 residents in the sample own another pet, which is 250/1,200 of the sample. (250/1,200) × 62,500 ≈ 13,020.
 
 97.
 
@@ -2078,7 +2086,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. Gumballs: 20 − 8 − 9 = 3. 3/20 = 15%.
 
 98.
 
@@ -2092,7 +2100,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 56. 42/75 = 0.56 = 56%.
 
 99.
 
@@ -2106,7 +2114,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.2. Increasing x by 20% gives x + 0.2x = 1.2x.
 
 100.
 
@@ -2128,7 +2136,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 31/124 = 0.25 = 25%.
 
 101.
 
@@ -2151,7 +2159,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 66. 81/122 ≈ 0.664, so p ≈ 66.
 
 102.
 
@@ -2165,7 +2173,7 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 80. 28/35 = 0.80 = 80%.
 
 103.
 
@@ -2187,6 +2195,6 @@ Skill: Percent/Ratio & Proportion
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Liberals who support it are 0.60 × 0.45 = 0.27 of all students. 0.27n = 405, so n = 1,500.
 
 `});

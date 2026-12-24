@@ -23,7 +23,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The slope 0.096 is the predicted increase in the minimum wage, in dollars, per year.
 
 
 2.
@@ -40,7 +40,7 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line rises about 66 km/s per Mpc. Over 600 − 100 = 500 Mpc, that is about 33,000 km/s.
 
 
 3.
@@ -56,7 +56,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Read the point above 1979 on the graph: about 40 wolves.
 
 
 4.
@@ -72,7 +72,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The data point at x = 2 lies on the line of best fit, so the difference is about 0.
 
 
 5.
@@ -89,7 +89,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line falls about 1°F for each day.
 
 
 6.
@@ -106,7 +106,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Follow the curve to a radius of 14.5 km. It is between 500 (at 12.5 km) and 1,300 (at 15 km), rising steeply near 15, at about 1,050.
 
 
 7.
@@ -122,7 +122,9 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line rises about 33 dollars per °C. At t = 10 it is near 414 dollars, which matches d = 33t + 84.
+
+C would give 630 at t = 10, which is too high.
 
 
 8.
@@ -139,7 +141,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The data rise and then fall (opens downward), so the x² coefficient is negative. They start near 745 at x = 0, so the constant is +745.73.
 
 
 9.
@@ -155,7 +157,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Advertising is measured in thousands of dollars, so the slope is the expected revenue increase for each 1,000-dollar increase in advertising.
 
 
 10.
@@ -172,7 +174,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The points fall as the ant population grows (negative slope) and start near 4.88 at x = 0. f(x) = −1.14x + 4.88.
 
 
 11.
@@ -188,6 +190,6 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Scatterplots
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The data point at x = 4 is about 0.5 unit from the line of best fit.
 
 `});

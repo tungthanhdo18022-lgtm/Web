@@ -40,7 +40,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Liu accepts the cortex’s structural complexity (“Acknowledging the structural complexity”) but says its power may come “not only” from structure but also from its chemistry. So she would see Shaw’s view as relevant but missing the biochemical side.
+
+Choice B is too strong; she adds something Shaw leaves out. Choices C and D are too negative; she does not dismiss or reject his view.
 
 
 2.
@@ -71,7 +73,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 shows serious ecological harm (fish populations decline), and Text 2 shows serious economic harm (billions of dollars). Together they show both impacts are significant.
+
+Choices A, B, and D each dismiss one of the two impacts that the texts present as serious.
 
 
 3.
@@ -102,7 +106,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The MIT researchers found that robots caused job losses in some industries while creating jobs in others. So they would accept that the concern about jobs is real, while seeing the issue as complex.
+
+Choice A goes beyond the study, which does not weigh benefits against risks. Choices B and D call for limiting automation, which the researchers never suggest.
 
 
 4.
@@ -133,7 +139,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Peterson found that children with strong social support were less aggressive even when playing violent games. So he would suggest Thompson look at social support as a factor.
+
+Choice A is too harsh. Choice C is about positive effects, which he never mentions. Choice D goes too far; he does not deny the correlation.
 
 
 5.
@@ -164,7 +172,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Michigan researchers built a system to detect cyberattacks, which shows they take the risk seriously.
+
+Choice A contradicts their work. Choices C and D propose solutions the text never mentions.
 
 
 6.
@@ -195,7 +205,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Gordon accepts that livestock farming harms the environment but prefers a balanced, flexitarian approach. She would say a single solution like a fully plant-based diet is not the only answer.
+
+Choice A is too harsh; she agrees with part of his view. Choices B and D propose ideas she never discusses.
 
 
 7.
@@ -226,7 +238,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Everett finds the art “intriguing” but warns against hastily equating Neanderthal minds with Homo sapiens. That is exactly choice B.
+
+Choices A and C are not mentioned. Choice D is wrong because he accepts the art findings and only questions their interpretation.
 
 
 8.
@@ -257,7 +271,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 presents heuristics as leading to biases and errors. Gigerenzer says they are not necessarily flawed but are adaptive tools for decisions under uncertainty, so he would challenge the negative portrayal.
+
+Choice A is the view he disagrees with. Choices C and D are not supported by Text 2.
 
 
 9.
@@ -288,7 +304,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The team found that both natural disasters and social and cultural changes played a part, and they call for a multidisciplinary approach.
+
+Choices A, B, and D each focus on only one cause, which the team rejects.
 
 
 10.
@@ -319,7 +337,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers stress evidence-based medicine and say further scientific investigation is needed “to validate the claims of herbal medicine.” So they would urge supporters to do rigorous research.
+
+Choice A is not in Text 2. Choice B is about regulation, which is not mentioned. Choice D goes further than the researchers, who call for more research rather than rejecting herbal medicine.
 
 
 11.
@@ -350,7 +370,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Roy and Liu say studies focus too much on short-term effects and that long-term efficiency gains benefit consumers. They would ask Green whether her predicted price increase lasts over several years.
+
+Choice A asks for a different market, not a longer time period. Choice B compares industries. Choice C contradicts their view.
 
 
 12.
@@ -381,7 +403,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Morton agrees that reducing plastic matters but says it is not enough. He adds waste management, recycling, and corporate responsibility, a multi-faceted approach.
+
+Choice A ignores his additions. Choice B is wrong because he agrees with reducing plastic. Choice D raises economic issues he never mentions.
 
 
 13.
@@ -412,7 +436,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says language arose for social bonding. Text 2 says it arose for cognitive development, such as problem-solving and tool use.
+
+Choices A and C mention ideas neither text raises. Choice B gives tool use to the wrong text.
 
 
 14.
@@ -443,7 +469,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Howard accepts the religious meaning of the images but says they also show artistic skill and storytelling. So the images are not only religious beliefs.
+
+Choice B goes beyond what he says. Choices C and D contradict his view that the art has meaning.
 
 
 15.
@@ -474,7 +502,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 1 describes a step-by-step sequence (gestures, then speech, then writing). Thompson and Hastings show early humans already used gestures, sounds, and possibly written symbols together, which challenges a linear progression.
+
+Choice A contradicts their mention of possible early written symbols. Choice B is not their main point. Choice D is wrong because they agree gestures and sounds were early forms.
 
 
 16.
@@ -505,7 +535,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Grant found that benefits depend on factors such as language proficiency and age of acquisition. He would recommend Lee examine those factors.
+
+Choice A is too strong. Choice C is about disadvantages, which he does not mention. Choice D contradicts his view that bilingualism can have benefits.
 
 
 17.
@@ -536,7 +568,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. White’s research shows climate change is a major threat. Harrison agrees and adds other stressors. White would likely accept those stressors while stressing climate change.
+
+Choices A, B, and D make her reject or attack his view, which the texts do not suggest.
 
 
 18.
@@ -567,7 +601,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Green found electric cars cut pollutants by more than 30%. Smith says charging may add about 5%. Green would accept the concern but stress the much larger overall benefit.
+
+Choice A ignores the concern. Choice C is false. Choice D contradicts her own findings.
 
 
 19.
@@ -598,7 +634,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Gomez acknowledges “the promise” of renewable energy but says its challenges must be addressed. So he would agree it is promising while saying its challenges need attention.
+
+Choice A is too negative. Choices B and C contradict his view.
 
 
 20.
@@ -629,7 +667,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Text 2 botanists say the vein patterns are “unusual” but match some conifers. So they would see the fern label as an understandable mistake.
+
+Choice A says the vein pattern “clearly” shows it is not a fern, which is too strong. Choice B adds an idea about age. Choice C says the fern label is accurate.
 
 
 21.
@@ -660,7 +700,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Williams says cryptocurrencies can disrupt traditional finance, and Lewis “acknowledges the innovative potential” and sees them as an alternative. Both accept their potential.
+
+Choice A is denied by Lewis. Choices C and D are too negative for Williams.
 
 
 22.
@@ -691,7 +733,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 says Shakespeare’s plays influenced global theater, and Text 2 says his works received “extensive global acclaim” and adds his sonnets. Both agree his work has influenced literature worldwide.
+
+Choice A is contradicted by Text 2. Choice B goes beyond Text 2’s “equally significant.” Choice C ignores the sonnets.
 
 
 23.
@@ -722,7 +766,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Richards says embroidery was a respected art form, so its decoration may show artistic creativity, not only wealth or status.
+
+Choices A, B, and D raise ideas she never mentions.
 
 
 24.
@@ -753,7 +799,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The psychologists’ findings support the reconstructive view, highlighting schema and prior knowledge.
+
+Choices B and C favor the storage model. Choice D says “solely contextual” and ignores prior knowledge.
 
 
 25.
@@ -784,7 +832,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Davis found that preschoolers’ early test advantage faded by middle school. So he would say higher elementary scores do not reliably show long-term success.
+
+Choice B is about program quality. Choice C is reasonable but less direct than his finding about fading scores. Choice D is too extreme.
 
 
 26.
@@ -815,7 +865,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Text 2 explains that chameleons change color by moving nanocrystals. Since the new lizard also changes color, the researchers would likely suggest it may use the same kind of mechanism.
+
+Choices A and D claim a difference that neither text supports. Choice B is less direct than choice C.
 
 
 27.
@@ -846,7 +898,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The MIT battery helps electric cars, and the Stanford panels capture solar energy more efficiently. The two could be combined in solar-powered electric cars.
+
+Choices A, C, and D create a conflict that the texts do not suggest.
 
 
 28.
@@ -877,7 +931,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Lewis says energy storage and grid management should be developed alongside renewable energy. He would encourage Johnson to look at those strategies.
+
+Choice A goes against his support for renewable energy. Choice B is less specific than his recommendation. Choice D is too extreme.
 
 
 29.
@@ -908,7 +964,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both teams developed tools for early detection, one for cancer and one for Alzheimer’s. They would likely see the tools as complementary.
+
+Choices A, C, and D create competition or doubt that the texts do not suggest.
 
 
 30.
@@ -939,7 +997,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Text 1 describes mental health benefits. Text 2 says meditation “can also” bring physical benefits, which adds to Text 1.
+
+Choice A contradicts Text 2. Choices B and C rank the benefits, which Text 2 does not do.
 
 
 31.
@@ -970,7 +1030,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The UC Davis study found no significant difference in quality between telemedicine and in-person care. That suggests the quality concern is not a serious problem, so the benefits would outweigh it.
+
+Choices B and D restrict or end telemedicine, which their study does not support. Choice C treats the concern as unresolved.
 
 
 32.
@@ -1001,7 +1063,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Adams says long-term effects have not been studied enough and that pests could become resistant over time. He would encourage Miller to study these long-term effects.
+
+Choice A goes too far; he says “could,” not “will.” Choice B is about other methods. Choice D is not suggested.
 
 
 33.
@@ -1032,7 +1096,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The psychologists found that genes and environment interact, and they support an integrated view.
+
+Choices B and C favor only one side. Choice D rejects the question entirely.
 
 
 34.
@@ -1063,7 +1129,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Behrenfeld argues that small size and dense water limit how phytoplankton interact, so direct competition is less common. The conventional view ignores these physical limits.
+
+Choice A is not in Text 2. Choice B mentions nutrients, which are not discussed. Choice C is too strong; they do not claim a complete explanation.
 
 
 35.
@@ -1094,7 +1162,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Text 1 shows that a large first request makes a smaller one more successful. Text 2 shows that a small first request makes a larger one more successful. Both show that the context of a request strongly affects people’s answers.
+
+Choice A fits only Text 2. Choice C fits only Text 1. Choice D is too extreme.
 
 
 36.
@@ -1129,7 +1199,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Twain says the American humorous story “may be spun out to great length.” Chesterton says American humor piles “towers on towers.” Both describe a long buildup.
+
+Choice A describes the French witty story. Choice B is not supported. Choice D is not mentioned.
 
 
 37.
@@ -1170,7 +1242,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Krugman (Text 1) supports raising the minimum wage, while Thiel (Text 2) prefers investing in education and innovation.
+
+Choices B, C, and D misstate one or both views.
 
 
 38.
@@ -1201,7 +1275,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Text 1 says scholars criticize VR for its immature technology. Cecotti found that the visual quality is still not like the real thing and that XR cannot replace social, in-person visits. He would agree that the technology has limits.
+
+Choice B is about scientists’ projects. Choice C proposes improvements he does not mention. Choice D contradicts his support for physical visits.
 
 
 39.
@@ -1232,7 +1308,9 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Wright blames Neolithic herders for drying out the Sahara. Brierley’s team found the humid period ended 500 years earlier, before the herders could have caused it, so herding likely did not cause desertification.
+
+Choice A still treats herders as a cause. Choice B is too vague. Choice C does not use the team’s new timeline.
 
 
 40.
@@ -1263,6 +1341,8 @@ Skill: Cross-Text Connections
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Flinn says forests include both cooperative and competitive interactions. So even Douglas Firs that share carbon are likely to compete for some resources.
+
+Choice A is not her point. Choice B contradicts her statement that a forest is not like a single organism. Choice D is not mentioned.
 
 `});

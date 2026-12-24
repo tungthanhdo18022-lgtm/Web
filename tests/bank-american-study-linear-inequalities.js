@@ -32,7 +32,9 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Trees cost 55t and recycling costs 90g. The total is at most 24,000: 55t + 90g ≤ 24,000.
+
+Choice C swaps the prices. Choice D uses t twice.
 
 
 2.
@@ -55,7 +57,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Twice v minus 38 is 2v − 38. At least means ≥: w ≥ 2v − 38.
 
 
 3.
@@ -78,7 +80,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 4x − 3 ≥ 2x + 7 gives 2x ≥ 10, so x ≥ 5. 3 is less than 5, so it is not a solution.
 
 
 4.
@@ -103,7 +105,9 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Test (2, −1) in each choice. D: −1 < −(1/3)(2) + 1 = 1/3 ✓.
+
+A: −1 > −1 is false. B: −1 < −1 is false. C: −1 < −2 is false.
 
 
 5.
@@ -127,7 +131,9 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Test (1, −6): 4 − 18 = −14 < −9 ✓.
+
+(−5, 5) gives −5, (0, −3) gives −9 (not less than −9), and (5, 3) gives 29.
 
 
 6.
@@ -150,7 +156,9 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 25 + 1.5n ≤ 500, so n ≤ 316.7. The largest whole number is 316.
+
+317 books would push the weight over 500 pounds.
 
 
 7.
@@ -165,7 +173,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. 7 pizzas cost 57.75 dollars, leaving 17.25 dollars. 17.25 ÷ 2.25 ≈ 7.67, so the most whole liters is 7.
 
 
 8.
@@ -190,7 +198,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. −2x ≥ −4 − x gives −x ≥ −4, so x ≤ 4. 5 is not a solution.
 
 
 9.
@@ -218,7 +226,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. I: 4(−1) − 2(−10) = 16 > 8 ✓. II: 8 − 0 = 8, not > 8. III: 4 + 4 = 8, not > 8. Only I.
 
 
 10.
@@ -241,7 +249,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 8,143 + 32x > 8,500, so x > 11.16. The first whole quarter is 12.
 
 
 11.
@@ -264,7 +272,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Solve for y: y ≤ −(3/5)x + 3. The boundary is a solid line through (0, 3) and (5, 0), and the shading is below it. Graph A shows this.
 
 
 12.
@@ -279,7 +287,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 100. Each computer costs 375 × 1.06 = 397.50 dollars with tax. 40,000 ÷ 397.50 ≈ 100.6, so the maximum is 100.
 
 
 13.
@@ -302,7 +310,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 290,000 < 300,000 − 1,700t < 292,000, so 8,000 < 1,700t < 10,000 and 4.7 < t < 5.9. So 4 < t < 6 must be true.
 
 
 14.
@@ -331,7 +339,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each clay figurine earns 9 − 3 = 6 dollars. Maintenance for 5 days is 5 × 20 = 100 dollars. 6n − 100 ≥ 125 gives n ≥ 37.5, so the minimum is 38.
 
 
 15.
@@ -354,7 +362,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Cannot be greater than means ≤: w ≤ 22 and s ≤ 45.
 
 
 16.
@@ -377,7 +385,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Shirts cost 15s and pants cost 25p. At most 120 dollars: 15s + 25p ≤ 120.
 
 
 17.
@@ -400,7 +408,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 5,400 ÷ 8 = 675 people at most.
 
 
 18.
@@ -415,7 +423,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 20. I = 6n/500 ≤ 0.25, so 6n ≤ 125 and n ≤ 20.8. The greatest whole number is 20.
 
 
 19.
@@ -438,7 +446,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Over 4 years: at least 2 × 4 = 8 meters and at most 3 × 4 = 12 meters.
 
 
 20.
@@ -454,7 +462,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 50. With x = 8: 3b ≥ 150 gives b ≥ 50, and 160 + b ≥ 210 gives b ≥ 50. The minimum is 50.
 
 
 21.
@@ -477,7 +485,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Earnings 15n must be at least 1,500: 15n ≥ 1,500.
 
 
 22.
@@ -500,7 +508,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At t = 0, M = 730. At t = 10, M = 930. So 730 ≤ M ≤ 930.
 
 
 23.
@@ -523,7 +531,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. −7x ≤ −21. Divide by −7 and flip the sign: x ≥ 3.
 
 
 24.
@@ -546,7 +554,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The boundary y = 2x + 3 is solid (≥) and passes through (0, 3) with slope 2. Greater than means shade above the line. Graph A shows this.
 
 
 25.
@@ -571,7 +579,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The solutions lie below y = 2x − 4 and above y = −3x + 1, with both lines dashed (strict inequalities). Graph A shows that overlap.
 
 
 26.
@@ -596,7 +604,9 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The shaded region lies above the solid line y = x − 2 and below the dashed line y = −x + 4. (−6, 0) is above y = x − 2 (−8) and below y = −x + 4 (10) ✓.
+
+(0, 6) is above the dashed line, and (0, −6) and (6, 0) are below the solid line.
 
 
 27.
@@ -621,7 +631,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The boundary is the vertical line x = 1, and the shading is to its right, so x ≥ 1.
 
 
 28.
@@ -650,7 +660,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The shaded region lies below the line x + y = 4 and above the line through the origin with slope 1/3 (y = x/3). So x + y < 4 and 3y > x.
 
 
 29.
@@ -673,7 +683,9 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (2, 0): 0 > −6 + 2 = −4 ✓.
+
+(2, −4): −4 is not > −4. (0, 2): 2 is not > 2. (−3, 1): 1 is not > 11.
 
 
 30.
@@ -698,7 +710,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The dashed boundary passes through (0, 1) and falls 4 units per unit right, so it is y = −4x + 1. The shading is below it, so y < −4x + 1.
 
 
 31.
@@ -713,7 +725,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 50. 950 + 60n < 4,000, so 60n < 3,050 and n < 50.8. The maximum is 50.
 
 
 32.
@@ -740,7 +752,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. a + b < b gives a < 0 (I). b < a − b gives 2b < a < 0, so b < 0 (III). II is not guaranteed: a = −1, b = −1 satisfies the inequality, but b < a is false.
 
 
 33.
@@ -765,7 +777,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Test a point in each quadrant: (1, 1), (−1, 0.5), (−1, −1), and (1, −1) all satisfy y ≤ 2x + 3 and y > x − 4. So every quadrant contains solutions.
 
 
 34.
@@ -788,7 +800,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 12 feet = 144 inches. n photos take 9n inches, and the n − 1 gaps take 2(n − 1) inches: 9n + 2(n − 1) ≤ 144.
 
 
 35.
@@ -813,7 +825,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The solutions need −(5/2)x + 1 ≤ y ≤ −(1/2)x + 5/2, which requires x ≥ −3/4. In Quadrant III, x is between −3/4 and 0, so y ≥ −(5/2)x + 1 > 1. That means y > 0, which is impossible in Quadrant III.
 
 
 36.
@@ -836,7 +848,9 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After the fee, 4,000 − 75 = 3,925 dollars remain. 3,925 ÷ 3.19 ≈ 1,230.4, so 1,230 shares.
+
+Choice D would cost more than 4,000 dollars.
 
 
 37.
@@ -851,7 +865,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. |1/3 − 2n/3| = |2n − 1|/3. So 6 < |2n − 1| < 9. For a positive integer n, 2n − 1 is odd, so it must be 7, giving n = 4.
 
 
 38.
@@ -874,7 +888,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Add 5y: −3x < 9y − 6. Divide by −3 and flip the sign: x > −3y + 2.
 
 
 39.
@@ -897,7 +911,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 4n ≥ 9, so 4n + 1 ≥ 10. The least value is 10.
 
 
 40.
@@ -920,7 +934,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The range 2,600 to 3,300 has midpoint 2,950 and half-width 350, so |P − 2,950| ≤ 350.
 
 
 41.
@@ -943,7 +957,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each loaf earns 3 − 1 = 2 dollars. 2n ≥ 75, so n ≥ 37.5 and the least whole number is 38.
 
 
 42.
@@ -966,7 +980,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Start with 10 mL and remove x and y. What remains is at least 4: 10 − x − y ≥ 4.
 
 
 43.
@@ -989,7 +1003,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. −3x + 6 ≤ 2 − x gives −2x ≤ −4, so x ≥ 2. 0 is not a solution.
 
 
 44.
@@ -1004,7 +1018,7 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -1. −2y < 4, so y > −2. The least integer greater than −2 is −1.
 
 
 45.
@@ -1028,7 +1042,9 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. −2y > −4 means y < 2. Test (3, 1): y = 1 < 2 ✓ and 9 − 1 = 8 > 3 ✓.
+
+The other points have y ≥ 2.
 
 
 46.
@@ -1053,7 +1069,7 @@ Skill: Linear Inequalities
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The boundary crosses the y-axis at 3 and falls 2 units per unit right: y = −2x + 3. The shading is above it, so y > −2x + 3.
 
 47.
 
@@ -1078,7 +1094,9 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (1, 4): 4 > −3 + 5 = 2 ✓ and 4 > 2 ✓.
+
+(2, 1) fails y > 2x. (2, 4) fails y > 2x. (4, 3) fails y > 2x.
 
 48.
 
@@ -1108,7 +1126,9 @@ Skill: Linear Inequalities
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Swimming contributes (1/6)(1.2) = 0.2 mile, so (1/2)b + (1/3)r ≥ 10 − 0.2 = 9.8. Biking is 2 to 3 times running: 2r < b < 3r.
+
+Choices A and C reverse b and r in the second inequality.
 
 49.
 
@@ -1131,6 +1151,8 @@ Skill: Linear Inequalities
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (−3, −1): 4(−3) − 1 = −13 ≤ −1 ✓ and −3 + (−1) = −4 < 2 ✓.
+
+(3, −5) fails 11 ≤ −5. (3, 1) and (4, −1) also fail the first inequality.
 
 `});

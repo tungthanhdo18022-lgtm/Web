@@ -32,7 +32,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Halving each side multiplies the area by (1/2)² = 1/4. So Jennifer’s area is 196 × (1/2)² = 49 acres.
+
+Choice A halves the area instead of quartering it. Choices B and D do not use the scale factor correctly.
 
 
 2.
@@ -57,7 +59,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Volume = 20 × 20 × 32 = 12,800 cubic feet. Mass = 12,800 × 62.4 = 798,720 pounds, which is about 800,000.
+
+The other choices come from leaving out a dimension or the density.
 
 
 3.
@@ -80,7 +84,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Volume = base area × height = 23² × 17 = 529 × 17 = 8,993 cubic inches.
+
+Choice D is 23³, which treats the solid as a cube. Choice B is 17³.
 
 
 4.
@@ -103,7 +109,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. V = πr²h. The new volume is 1.5 times the old one, and the new radius is 1.18r, so 1.5 = 1.18² × k, where k is the height factor. Then k = 1.5 ÷ 1.3924 ≈ 1.077, an increase of about 7.7%.
+
+Choice D (32%) is 50% − 18%, which ignores that the radius is squared.
 
 
 5.
@@ -128,7 +136,7 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Volume = length × width × height = 10 × 7 × 5 = 350 cubic meters.
 
 
 6.
@@ -151,7 +159,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Volume of a pyramid = (1/3) × base area × height = (1/3) × 2² × 3 = 4 cubic feet.
+
+Choice D forgets the 1/3. Choice C uses base side × height.
 
 
 7.
@@ -166,7 +176,7 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 121. Each side is 44 ÷ 4 = 11 inches, so the area is 11² = 121 square inches.
 
 
 8.
@@ -191,7 +201,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (4/3)πr³ = 972π gives r³ = 729, so r = 9 and the diameter is 18. Two spheres side by side need a prism 36 × 18 × 18, so V = 11,664 cubic inches.
+
+Choice C (5,832) is the box for only one sphere (18³).
 
 
 9.
@@ -214,7 +226,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. h = 2 × 6 = 12. V = πr²h = π × 36 × 12 = 432π.
+
+Choice B uses h = 6. Choice D doubles the volume again.
 
 
 10.
@@ -237,7 +251,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Let the width be w. Then w(w + 3) = 28, so w² + 3w − 28 = 0 and (w + 7)(w − 4) = 0. So w = 4 and the length is 7. Perimeter = 2(4 + 7) = 22.
+
+Choice A is the sum of the length and width, not the perimeter.
 
 
 11.
@@ -252,7 +268,7 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1.5. (1/3)πr²(30) = 810π, so 10r² = 810, r² = 81, and r = 9 inches. The diameter is 18 inches = 1.5 feet.
 
 
 12.
@@ -267,7 +283,7 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 400. Let the base side be s and the height h. Then s²h = 6,000 and each lateral face has sh = 300. Dividing gives s = 20, so the base area is 20² = 400.
 
 
 13.
@@ -292,7 +308,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. P = 4s is linear in s. If s doubles, P doubles: 4(2s) = 2(4s).
+
+Choice B confuses perimeter with area, which would grow 4 times.
 
 
 14.
@@ -315,7 +333,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Volume = 4³ = 64 cm³. Density = 172.8 ÷ 64 = 2.7 g/cm³.
+
+Choice D divides by 4 instead of 4³.
 
 
 15.
@@ -340,7 +360,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Total area 2x² minus the frame area leaves the painting. So (x − 4)(2x − 4) is the inner rectangle’s area: each dimension shrinks by 2 + 2 = 4 inches.
+
+It is a product of two lengths, so it is an area, not a single length (A, B). Choice D describes 2x².
 
 
 16.
@@ -355,7 +377,7 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7500. V = 75 × 20 × 5 = 7,500 cubic feet.
 
 
 17.
@@ -378,7 +400,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the width is x, the length is 1.5x and the height is 3. Volume = x × 1.5x × 3 = 4.5x².
+
+If x were the length (A), the width would be x/1.5 and the volume would be 2x².
 
 
 18.
@@ -401,7 +425,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. V = s³ = 10³ = 1,000.
+
+Choice B is the area of one face. Choice C is 3 × 10².
 
 
 19.
@@ -424,7 +450,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Convert to feet: 5 yd = 15 ft, 3 yd = 9 ft, 6 in = 0.5 ft. Large box: 15 × 9 × 0.5 = 67.5 ft³. Ratio = 67.5 : 2 = 135 : 4.
+
+Choice B forgets the 6-inch depth conversion.
 
 
 20.
@@ -439,7 +467,7 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. The region 0 ≤ x ≤ y ≤ 6 is the triangle with vertices (0, 0), (0, 6), and (6, 6). Area = (1/2)(6)(6) = 18.
 
 
 21.
@@ -464,7 +492,7 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Scaling the radius by 3 scales area by 3² = 9 and volume by 3³ = 27. Both statements are true.
 
 
 22.
@@ -489,7 +517,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. b = 1.5a, so a² + ab + b² = a² + 1.5a² + 2.25a² = (19/4)a². Then V = (1/3)πh(19/4)a² = 19πa²h/12, so h = 12V/(19πa²).
+
+Choice C flips the fraction.
 
 
 23.
@@ -512,7 +542,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Area = total cost ÷ cost per square foot = 324 ÷ 3 = 108.
+
+Choice A multiplies instead of dividing.
 
 
 24.
@@ -535,7 +567,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The length-to-width ratio is 352 ÷ 275 = 1.28, so the length is 1.28w and A(w) = w × 1.28w = 1.28w².
+
+Choice B uses 275 ÷ 352.
 
 
 25.
@@ -560,7 +594,7 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The figure is a rectangle (x + 2) by (x − 3) with a triangle on top, base x + 2 and height x. Area = (x + 2)(x − 3) + (1/2)x(x + 2) = x² − x − 6 + (1/2)x² + x = (3/2)x² − 6.
 
 
 26.
@@ -577,7 +611,7 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 54. V = πr²h = π × 3² × 6 = 54π, so x = 54.
 
 
 27.
@@ -594,7 +628,7 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2/15. Region A is 2 by 2, so its area is 4. The whole rectangle is 6 × 5 = 30. 4/30 = 2/15.
 
 
 28.
@@ -617,7 +651,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. New area = 0.75L × (1 + k/100)W = 1.05LW. So 1 + k/100 = 1.05 ÷ 0.75 = 1.4, and k = 40.
+
+Choice B (30) just adds 25 + 5.
 
 
 29.
@@ -640,7 +676,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Area = population ÷ density = 16,000,000 ÷ 88 ≈ 181,818, closest to 182,000.
+
+Choice D multiplies by 0.88.
 
 
 30.
@@ -665,7 +703,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The space diagonal of a box is √(12² + 4² + 3²) = √(144 + 16 + 9) = √169 = 13 feet.
+
+Choice D adds the edges. Choice B leaves out one dimension.
 
 
 31.
@@ -688,7 +728,7 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x(x − 8) = 48, so x² − 8x − 48 = 0 and (x − 12)(x + 4) = 0. The length is positive, so x = 12.
 
 
 32.
@@ -711,7 +751,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. V = πr²h. With the same height, doubling the radius multiplies the volume by 2² = 4.
+
+Choice A forgets the square.
 
 
 33.
@@ -734,7 +776,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. r = 2, so V = (4/3)π(2³) = 32π/3.
+
+Choice A uses r = 4.
 
 
 34.
@@ -749,7 +793,7 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 40. Let the sides be 3k and 2k. Then 6k² = 96, so k = 4. The garden is 12 by 8, so the perimeter is 2(12 + 8) = 40.
 
 
 35.
@@ -764,7 +808,7 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 36. Square EFGH has side 3. ABCD has side 6, so its area is 36.
 
 
 36.
@@ -787,7 +831,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A = 6n² gives n² = A/6, so n = √(A/6).
+
+Choice B multiplies by 6 instead of dividing.
 
 
 37.
@@ -810,7 +856,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Doubling the edge multiplies the volume by 2³ = 8, so the volume is 8v.
+
+Choice B is the area factor, not the volume factor.
 
 
 38.
@@ -835,7 +883,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line passes through (0, 0) and (14, 56), so its slope is 4: each stone adds 4 ft². A square with area 4 has side k = 2.
+
+Choice D is the area of one stone, not its side length.
 
 
 39.
@@ -858,7 +908,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Density = 10.0 ÷ 12.5 = 0.80 g/cm³.
+
+Choice B divides volume by mass.
 
 
 40.
@@ -881,7 +933,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If 90% is below the water, 10% is above, so A = 0.1V.
+
+Choice B gives the part below the water.
 
 
 41.
@@ -904,7 +958,7 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Depth = 450 ÷ (10 × 15) = 450 ÷ 150 = 3 feet.
 
 
 42.
@@ -929,7 +983,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The cross face is 5 squares of 36 in², or 180 in². Volume = 180 × 72 = 12,960 in³. Since 1 ft³ = 12³ = 1,728 in³, the volume is 12,960 ÷ 1,728 = 7.5 ft³.
+
+Choice C divides by 1,200 instead of 1,728.
 
 
 43.
@@ -952,7 +1008,9 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The cube’s edge is ∛64 = 4 inches. The largest sphere inside has a diameter of 4, so its radius is 2.
+
+Choice C uses the diameter as the radius.
 
 
 44.
@@ -975,7 +1033,7 @@ Skill: Areas & Volumes
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. V = (4/3)π(3.5)³ ≈ 179.6 in³. Density = 907 ÷ 179.6 ≈ 5 g/in³.
 
 
 45.
@@ -998,7 +1056,9 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. P = 2(25 + 13) = 76.
+
+Choice C is the area. Choice A is only the sum of the length and width.
 
 
 46.
@@ -1021,7 +1081,9 @@ Skill: Areas & Volumes
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. w(w + 3) = 28 gives w = 4, so the rectangle is 4 by 7. Perimeter = 2(4 + 7) = 22.
+
+Choice A is 4 + 7 only.
 
 
 47.
@@ -1036,7 +1098,7 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 270. Tripling the radius multiplies the volume by 3³ = 27, so the volume is 27 × 10 = 270 cm³.
 
 
 48.
@@ -1059,6 +1121,8 @@ Skill: Areas & Volumes
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. V = πr²h = π × 81 × 6 = 486π.
+
+Choice C is only πr².
 
 `});

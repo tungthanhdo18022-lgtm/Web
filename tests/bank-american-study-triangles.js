@@ -26,7 +26,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 51. The largest angle of a right triangle is the right angle, so B = 90°. C = 180 − 90 − 39 = 51.
 
 
 2.
@@ -43,7 +43,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 117. The correspondence matches A with B of trapezoid BPQC. In BPQC, angles B and P lie on the same leg between the parallel sides, so they add to 180°: B = 180 − 63 = 117. So angle A = 117°.
 
 
 3.
@@ -66,7 +66,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. E + F = 180 − 60 = 120 and F = 3E, so 4E = 120, E = 30, and F = 90°.
 
 
 4.
@@ -89,7 +89,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. AC = √(6² + 8²) = 10. Perimeter: 6 + 8 + 10 = 24.
 
 
 5.
@@ -112,7 +112,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. BC = √(41² − 9²) = √(1,681 − 81) = √1,600 = 40.
 
 
 6.
@@ -127,7 +127,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 30. Area = (1/2)(5)(12) = 30.
 
 
 7.
@@ -150,7 +150,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. In a 30-60-90 triangle the hypotenuse is 32, so the side opposite 30° (AB) is 16 and the other leg (BC) is 16√3. Area = (1/2)(16)(16√3) = 128√3.
 
 
 8.
@@ -173,7 +173,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 180 − 38 − 23 = 119°.
 
 
 9.
@@ -196,7 +196,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. √(17² − 8²) = √(289 − 64) = √225 = 15.
 
 
 10.
@@ -219,7 +219,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (1/2)b(b − 10) = 72, so b² − 10b − 144 = 0 and (b − 18)(b + 8) = 0. b = 18.
 
 
 11.
@@ -244,7 +244,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. From the grid: A(3, 0), B(0, 3), C(3, 2), D(5, 2). AC and CD both have length 2. For triangle DEC to match triangle ABC, flip triangle ABC over the line through C that swaps A and D (the line through C with slope −1). B is 3 left and 1 up from C, so its image E is 1 left and 3 up from C: E = (2, 5). So y = 5.
 
 
 12.
@@ -271,14 +271,14 @@ Skill: Triangles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. BE ∥ CD, so triangle ABE is similar to triangle ACD. BE/CD = 3/9 = 1/3, so AC = 3 × AB = 15. Then AD = √(15² + 9²) = √306 ≈ 17.49. Perimeter: 15 + 9 + 17.49 ≈ 41.5.
 
 
 13.
 
 Each angle of $\triangle ABC$ is congruent to one of the angles of $\triangle QRS$. If $AB = 6$, $BC = 9$, $AC = 12$, and $RS = 36$, what is one possible value for the perimeter of $\triangle QRS$?
 
-Answer: 81
+Answer: 81, 108, 162
 
 Domain: Geometry and Trigonometry
 
@@ -286,7 +286,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 81. The triangles are similar. RS = 36 could match 6, 9, or 12, giving a scale factor of 6, 4, or 3. ABC's perimeter is 27, so QRS's perimeter is 162, 108, or 81. Any of these is accepted.
 
 
 14.
@@ -313,7 +313,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The diagonals of a rhombus are perpendicular, so triangle AED has a right angle at E. The given 70° angle is at D, so angle EAD = 180 − 90 − 70 = 20°.
 
 
 15.
@@ -332,7 +332,7 @@ Skill: Triangles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. Triangle ABC's area is (1/2)(AB)(AC) = 9 and AC = AD + DC = 3AD, so AB × AD = 6. Since DE ∥ AB, DE/AB = DC/AC = 2/3, so DE = (2/3)AB. With integer AB = 1, 2, 3, or 6, DE = 2/3, 4/3, 2, or 4.
 
 
 16.
@@ -357,7 +357,7 @@ Skill: Triangles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Triangle ABC has legs 6 and 8 (since 6² + 8² = 10²). Angle Z matches the angle of ABC whose opposite leg is 6 and adjacent leg is 8, so tan Z = 6/8 = 3/4.
 
 
 17.
@@ -380,7 +380,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Rectangle: bh. Triangle: (1/2)bH. Setting them equal gives H = 2h.
 
 
 18.
@@ -397,7 +397,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1728. Width = √(60² − 36²) = √2,304 = 48. Area = 36 × 48 = 1,728 square inches.
 
 
 19.
@@ -422,7 +422,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. BD ∥ AE, so triangle BCD is similar to triangle ACE with ratio 19/31. CD = (19/31)CE, so DE = (12/31)CE. CD/DE = 19/12.
 
 
 20.
@@ -437,7 +437,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 48. Similar triangles have equal matching angles. L matches A, so L = 48°.
 
 
 21.
@@ -446,7 +446,7 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 
 In the figure above, the side with length 𝑐 is the longest side of the triangle. If 𝑏 = 6 and 𝑐 = 13, what is one possible integer value of 𝑎?
 
-Answer: 8
+Answer: 8, 9, 10, 11, 12
 
 Domain: Geometry and Trigonometry
 
@@ -454,7 +454,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. The triangle inequality needs a > 13 − 6 = 7, and c being the longest needs a < 13. So a can be 8, 9, 10, 11, or 12; any of these is accepted.
 
 
 22.
@@ -477,7 +477,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Every side of DEF is twice as long, so the perimeter doubles: 40.
 
 
 23.
@@ -500,7 +500,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The two acute angles are complementary, so their tangents are reciprocals: 3/√3 (which equals √3).
 
 
 24.
@@ -525,7 +525,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The exterior angle at A equals the sum of the two remaining interior angles, so z = x + y and x = −y + z.
 
 
 25.
@@ -544,7 +544,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. BE ∥ CD, so triangle ABE is similar to triangle ACD. BE/CD = AB/AC: 2/3 = AB/12, so AB = 8 inches.
 
 
 26.
@@ -567,7 +567,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. h = b/4, so A = (1/2)(b)(b/4) = b²/8.
 
 
 27.
@@ -592,7 +592,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In an isosceles right triangle the hypotenuse is √2 times a leg. Each triangle's leg is the previous triangle's hypotenuse, so each step multiplies by √2. Going from AB to FE takes 4 steps: (√2)⁴ = 4. The ratio is 1 to 4.
 
 
 28.
@@ -617,7 +617,7 @@ Skill: Triangles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. AH = 8 + 4 = 12 and HB = 9, so AB = √(144 + 81) = 15. Triangles ADE and ABH are similar (each has a right angle and they share angle A). DE/HB = AD/AB: DE = 9 × 8/15 = 4.8 miles.
 
 
 29.
@@ -634,7 +634,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. BD ∥ AE, so triangle CBD is similar to triangle CAE. CE = CD + DE = 12 + 6 = 18. AE/BD = CE/CD = 18/12, so AE = 10 × 1.5 = 15.
 
 
 30.
@@ -659,7 +659,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The 45° angles make isosceles right triangles. A leg of 4 gives a hypotenuse of 4√2, so LM = 4√2.
 
 
 31.
@@ -685,7 +685,7 @@ Skill: Triangles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. I: if B = 90°, then C = 180 − 90 − 45 = 45°. II: if AB = BC, the angles opposite them (C and A) are equal, so C = 45°. Each is enough.
 
 
 32.
@@ -713,7 +713,7 @@ Skill: Triangles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The areas have ratio 40/10 = 4, so the sides have ratio √4 = 2. TU = 2 × 8 = 16.
 
 
 33.
@@ -738,7 +738,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 10 inches = 10/12 foot. Area = (1/2)(24)(10/12) = 10 square feet.
 
 
 34.
@@ -763,7 +763,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The right angle is at A, and the hypotenuse BC is 4. AC is next to the 30° angle at C: AC = 4 cos 30° = 4(√3/2) = 2√3.
 
 
 35.
@@ -789,7 +789,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. I: C = 90 − 40 = 50°. II: AB = 12 cos 40°. Both can be determined.
 
 
 36.
@@ -812,7 +812,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Scaling every side by 5 keeps the angles the same, so L′ = 20°.
 
 
 37.
@@ -837,7 +837,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. This is a 30-60-90 triangle. The side of 20 is the shortest side (opposite 30°), so the hypotenuse BC is 2 × 20 = 40.
 
 
 38.
@@ -862,7 +862,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Base triangle area: (1/2)(6)(6) = 18. Volume = 18 × 10 = 180.
 
 
 39.
@@ -887,7 +887,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The side of 5 is opposite the 30° angle, so the hypotenuse AC is 2 × 5 = 10.
 
 
 40.
@@ -902,7 +902,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. Since A, B, C are not on one line, the triangle inequality says AC < 4 + 5 = 9. The largest integer is 8.
 
 
 41.
@@ -927,7 +927,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the figure, DC = 9, AC = 8, and CB = 12. AB ∥ DE, so triangle EDC is similar to triangle ABC, with D matching B and E matching A. Scale: DC/BC = 9/12 = 3/4, so CE = (3/4)(8) = 6. AE ⊥ BD, so the angle at C is right. Area of DCE = (1/2)(9)(6) = 27.
 
 
 42.
@@ -944,7 +944,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7.5. From the figure, AC = 6, CE = 4, BD = 5. BC ∥ DE, so AB/AD = AC/AE = 6/10. AB = 0.6(AB + 5), so 0.4AB = 3 and AB = 7.5.
 
 
 43.
@@ -969,7 +969,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. DE is parallel to BC (both are perpendicular to AC), so triangle ADE is similar to triangle ACB. AD is half of CD, so AD = AC/3. Then DE = BC/3 = 5/3.
 
 
 44.
@@ -986,7 +986,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. The dashed line is the hypotenuse: x² + 12² = 13², so x² = 25 and x = 5.
 
 
 45.
@@ -1009,7 +1009,7 @@ Skill: Triangles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 180 − 90 − 34 = 56°.
 
 
 46.
@@ -1032,7 +1032,7 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. √(61² − 11²) = √(3,721 − 121) = √3,600 = 60.
 
 
 47.
@@ -1047,6 +1047,6 @@ Skill: Triangles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 64. A square's diagonal is side × √2, so the side is 16. Perimeter: 4 × 16 = 64.
 
 `});

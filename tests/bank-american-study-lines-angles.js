@@ -24,7 +24,7 @@ Skill: Lines & Angles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 131. The angles of a quadrilateral add to 360°. 360 − 62 − 136 − 31 = 131.
 
 
 2.
@@ -49,7 +49,7 @@ Skill: Lines & Angles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Lines c and d are parallel and the two crossing lines form a triangle with line d. The top angle of that triangle is 180 − 134 = 46°. The base angle at the right line is 68° (vertical to angle 3). The other base angle is 180 − 46 − 68 = 66°. Angle 2 forms a straight line with it: 180 − 66 = 114.
 
 
 3.
@@ -74,7 +74,7 @@ Skill: Lines & Angles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because m is parallel to n, the two marked angles are supplementary: (5y + 12) + 3y = 180. So 8y = 168 and y = 21.
 
 
 4.
@@ -99,7 +99,7 @@ Skill: Lines & Angles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Angle 1 (130°) and angle 2 are formed by the same pair of directions in the two parallel systems, but angle 2 is on the acute side. So angle 2 = 180 − 130 = 50°.
 
 
 5.
@@ -124,7 +124,7 @@ Skill: Lines & Angles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Each grid square is 1 km. P to Q is 2 squares (2 km), and Q to R is 3.5 squares (3.5 km). Total: 2 + 3.5 = 5.5 km.
 
 
 6.
@@ -149,7 +149,7 @@ Skill: Lines & Angles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Line CF is straight, so the angles on one side of it at G add to 180°. Those angles are x, z, and an angle that is vertical to y (so it equals y). x + y + z = 180, so z = 180 − (x + y).
 
 
 7.
@@ -174,7 +174,7 @@ Skill: Lines & Angles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. BD is parallel to AE, so angle CEA = angle BDC = 58° (corresponding angles). In triangle ACE: angle CAE = 180 − 62 − 58 = 60°.
 
 
 8.
@@ -199,7 +199,7 @@ Skill: Lines & Angles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The three lines make six angles around P. The angle opposite y is vertical to it, so it is also 75°. That angle, x, and z fill one side of a straight line: 65 + 75 + z = 180, so z = 40.
 
 
 9.
@@ -224,7 +224,7 @@ Skill: Lines & Angles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Line r crosses the parallel lines p and q. The 20° angle and x are corresponding angles, so x = 20.
 
 
 10.
@@ -247,7 +247,7 @@ Skill: Lines & Angles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The midpoint is the average of the endpoints. 8 = (6 + x)/2 gives x = 10, and 10 = (11 + y)/2 gives y = 9. B = (10, 9).
 
 
 11.
@@ -272,7 +272,7 @@ Skill: Lines & Angles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The marked angles are vertical angles, so they are equal: 5x + 5 = 7x − 35. Then 2x = 40 and x = 20.
 
 
 12.
@@ -297,7 +297,7 @@ Skill: Lines & Angles
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The angles of a quadrilateral add to 360°. The figure shows a right angle (90°) plus x, 2x − 5, and x + 35.
 
 
 13.
@@ -322,7 +322,7 @@ Skill: Lines & Angles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The two angles form a straight line: (2x − 15) + x = 180, so x = 65. The larger angle is 2(65) − 15 = 115°.
 
 
 14.
@@ -347,7 +347,7 @@ Skill: Lines & Angles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 3x and x form a straight line: 4x = 180, so x = 45. Because a is parallel to b, y equals the matching angle x = 45. x + y = 90.
 
 
 15.
@@ -372,7 +372,9 @@ Skill: Lines & Angles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Each interior angle of a regular octagon is (8 − 2)(180)/8 = 135°. The line through the octagon cuts it so that the region containing the two x angles also contains 5 of the octagon's angles: a 7-sided figure with angle sum 900°. 5(135) + 2x = 900, so x = 112.5.
+
+Equivalently, each angle on the other side of the cut is 67.5°, and x is its supplement: 180 − 67.5 = 112.5.
 
 
 16.
@@ -397,7 +399,7 @@ Skill: Lines & Angles
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Line b crosses parallel lines p and r. The 148° angle and a° are in matching positions (alternate angles), so a = 148.
 
 
 17.
@@ -420,7 +422,7 @@ Skill: Lines & Angles
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The angles of a quadrilateral add to 360°. 360 − 43 − 35 − 75 = 207°.
 
 
 `});

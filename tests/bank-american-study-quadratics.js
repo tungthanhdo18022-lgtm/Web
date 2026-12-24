@@ -34,7 +34,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The real roots of f(x) = 0 are where the graph meets the x-axis. The whole parabola lies above the x-axis, so there are no real roots.
 
 
 2.
@@ -57,7 +57,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Two numbers that multiply to 27 and add to −12: −3 and −9. (x − 3)(x − 9) = 0, so x = 3 or x = 9.
 
 
 3.
@@ -82,7 +82,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Two distinct real solutions need a positive discriminant: 16² − 4k > 0, so k < 64. Only 0 works.
 
 
 4.
@@ -107,7 +107,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(x) = 0 where the graph crosses the x-axis: at x = −1 and x = 5.
 
 
 5.
@@ -133,7 +133,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Set 2x² − 12x + 14 = −4: 2x² − 12x + 18 = 0, so x² − 6x + 9 = (x − 3)² = 0 and x = 3.
 
 
 6.
@@ -159,7 +159,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x² + 8 = 57, so x² = 49 and x = ±7. −7 is a choice.
 
 
 7.
@@ -184,7 +184,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Rewrite: 4x² + 5x − 21 = 0, so (4x − 7)(x + 3) = 0. x = 7/4 or x = −3. The positive solution is 7/4.
 
 
 8.
@@ -201,7 +201,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1. Divide by x (x > 0): x²(x² − 10) = −9, so x⁴ − 10x² + 9 = 0. (x² − 1)(x² − 9) = 0, so x = 1 or x = 3; either is accepted.
 
 
 9.
@@ -226,7 +226,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the first equation, x = 7. Then 7 + y² = 43, so y² = 36 and y = 6.
 
 
 10.
@@ -251,7 +251,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The x-intercepts are −2 and 4, so the factors are (x + 2) and (x − 4). The parabola opens downward, so the leading coefficient is negative: −(x + 2)(x − 4).
 
 
 11.
@@ -275,7 +275,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Complete the square: (x − 3)² = 2, so x = 3 ± √2.
 
 
 12.
@@ -298,7 +298,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. g(4) = 16a + 12 = −20, so a = −2. g(3) = −2(9) + 9 = −9.
 
 
 13.
@@ -323,7 +323,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. y = 3x + 6. Substitute: 2x² − 3x − 6 = 293, so 2x² − 3x − 299 = 0 and (x − 13)(2x + 23) = 0. x = 13 or x = −11.5.
 
 
 14.
@@ -348,7 +348,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The solution is where the line meets the parabola. From the graph, they meet at (−2, 2).
 
 
 15.
@@ -373,7 +373,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² − 6x + 9 = 2x − 7, so x² − 8x + 16 = (x − 4)² = 0. x = 4 and y = 1, so x + y = 5.
 
 
 16.
@@ -397,7 +397,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 5x² = 25, so x² = 5 and x = ±√5.
 
 
 17.
@@ -420,7 +420,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 8x² − 18 = 2(4x² − 9), so a = 2.
 
 
 18.
@@ -436,7 +436,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. x² − 9x − 22 = (x − 11)(x + 2). The x-intercepts are 11 and −2; either is accepted.
 
 
 19.
@@ -451,7 +451,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -38. −3(x² + 6x + 9) + 9 + x = −3x² − 18x − 27 + 9 + x = −3x² − 17x − 18. a + b + c = −3 − 17 − 18 = −38.
 
 
 20.
@@ -468,7 +468,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8/3. A parabola opening upward has its minimum at x = −b/(2a) = 16/6 = 8/3.
 
 
 21.
@@ -483,7 +483,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. 2b² = 72, so b² = 36 and b = 6.
 
 
 22.
@@ -506,7 +506,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x² + 3 = 2x − 5 gives x² − 2x + 8 = 0. The discriminant 4 − 32 is negative, so the graphs never meet.
 
 
 23.
@@ -531,7 +531,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. −24.5 is the constant term, the value of P when x = 0: the profit (a loss) when no units are sold.
 
 
 24.
@@ -556,7 +556,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. No real solutions needs a negative discriminant: 16 − 4k < 0, so k > 4. Only 6 works.
 
 
 25.
@@ -571,7 +571,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. y = (x + 2)(x + 6) = x² + 8x + 12, so b = 8.
 
 
 26.
@@ -594,7 +594,9 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The factored form 4(x − 2)(x + 3) shows the x-intercepts directly: x = 2 and x = −3.
+
+C and D are also factored, but their second factors need one more step to read the intercept.
 
 
 27.
@@ -619,7 +621,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Quadratic formula: v = (−6 ± √(36 − 16))/8 = (−6 ± 2√5)/8 = (−3 ± √5)/4.
 
 
 28.
@@ -644,7 +646,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 3 is the value of h when t = 0, the height of the ball at the moment it was hit.
 
 
 29.
@@ -669,7 +671,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Complete the square: x² − x = 2, so (x − 1/2)² = 2 + 1/4 = 9/4. x = 1/2 ± √(9/4).
 
 
 30.
@@ -695,7 +697,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² − 2x + 6 = 2x + 2, so x² − 4x + 4 = (x − 2)² = 0. x = 2 and b = 2(2) + 2 = 6.
 
 
 31.
@@ -712,7 +714,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Divide by 2: x² − 11x + 28 = (x − 4)(x − 7) = 0. k = 4 or 7; either is accepted.
 
 
 32.
@@ -735,7 +737,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Move all terms left: x² − 4x + 3 = 0, so (x − 1)(x − 3) = 0. x = 1 or 3.
 
 
 33.
@@ -759,7 +761,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Substitute y = 1 − x: 1 − x = x² + x − 2, so x² + 2x − 3 = 0 and x = 1 or x = −3. The points are (1, 0) and (−3, 4), so xy = 0 or −12.
 
 
 34.
@@ -782,7 +784,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The vertex of y = 4 − x² is (0, 4). The vertex of y = 5 − (x − 3)² is (3, 5). That is 3 right and 1 up.
 
 
 35.
@@ -806,7 +808,7 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. g(x) − f(x) = (−x² + 3) − (x² − 1) = −2x² + 4. This parabola opens downward, has its vertex at (0, 4), and crosses the x-axis at ±√2 ≈ ±1.41. Graph D shows this.
 
 
 36.
@@ -830,7 +832,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. (n, 0) is on y = 4 − 2x, so n = 2. It is also on y = 3x² − kx: 0 = 12 − 2k, so k = 6.
 
 
 37.
@@ -845,7 +847,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. Exactly one real solution needs discriminant 0: b² − 64 = 0, so b = 8 (positive).
 
 
 38.
@@ -868,7 +870,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. h(3) = −16(9) + 48(3) + 22 = −144 + 144 + 22 = 22.
 
 
 39.
@@ -923,7 +925,7 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(−2) = 4 − 12 − 5 = −13, f(−1) = 1 − 6 − 5 = −10, f(0) = −5, f(1) = 1 + 6 − 5 = 2. Only table B matches.
 
 
 40.
@@ -946,7 +948,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 2 is a zero: 4 − 22 + k = 0, so k = 18.
 
 
 41.
@@ -971,7 +973,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The line crosses the parabola at two points, so the system has two solutions.
 
 
 42.
@@ -994,7 +996,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Quadratic formula: x = (−3 ± √(9 + 16))/8 = (−3 ± 5)/8.
 
 
 43.
@@ -1017,7 +1019,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The roots are a and b. A parabola is symmetric, so its vertex is halfway between the roots, at x = (a + b)/2.
 
 
 44.
@@ -1040,7 +1042,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. g(0) = b, so b is the y-intercept of the graph.
 
 
 45.
@@ -1063,7 +1065,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Set x = 0: y = 1. The y-intercept is (0, 1).
 
 
 46.
@@ -1089,7 +1091,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. a² − b² = (a + b)(a − b) = 8(a − b) = 40, so a − b = 5.
 
 
 47.
@@ -1114,7 +1116,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The parabola crosses the x-axis at one negative and one positive value, −2 and 1. So g(x) = (x + 2)(x − 1).
 
 
 48.
@@ -1131,7 +1133,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8/3. Cross-multiply: 3t² + 2 = 10, so 3t² = 8 and t² = 8/3.
 
 
 49.
@@ -1154,7 +1156,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Zeros at r and s mean factors (x − r) and (x − s).
 
 
 50.
@@ -1180,7 +1182,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² − 4x + 2 = 3x − 10, so x² − 7x + 12 = 0 and x = 3 or 4. The points are (3, −1) and (4, 2), so xy = −3 or 8.
 
 
 51.
@@ -1203,7 +1205,9 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The vertex form −5(x − 125)² + 28,125 shows the maximum at x = 125. So n = 125.
+
+28,125 is the maximum profit, not the number of units. 50 and 200 are where profit is 0.
 
 
 52.
@@ -1226,7 +1230,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Adding 3 to every output moves the graph 3 units up.
 
 
 53.
@@ -1241,7 +1245,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7/3. Let u = 3t: u² − 5u − 14 = 0, so (u − 7)(u + 2) = 0. u = 7 (since t > 0), so t = 7/3.
 
 
 54.
@@ -1256,7 +1260,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. Set y = 0: −16(t² − 4t − 5) = 0, so (t − 5)(t + 1) = 0. t = 5 seconds.
 
 
 55.
@@ -1280,7 +1284,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. From the first equation, y = x − 1. Then 2x − 1 = x² − 3, so x² − 2x − 2 = 0 and x = 1 ± √3. With x = 1 + √3, y = √3.
 
 
 56.
@@ -1305,7 +1309,7 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(91) = 110 means an input of 91 km/hr gives an output of 110 m: a vehicle at 91 km/hr needs 110 m to stop.
 
 
 57.
@@ -1320,7 +1324,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 15. Set x = 1 on both sides: (5)(3) = a + b + c, so a + b + c = 15.
 
 
 58.
@@ -1345,7 +1349,7 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(x) + 2 moves the whole graph up 2 units, with the same shape and the same x-positions. Graph D is the original graph shifted up 2.
 
 
 59.
@@ -1370,7 +1374,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The parabola opens downward with vertex (3, −1). Vertex form: y = −(x − 3)² − 1.
 
 
 60.
@@ -1393,7 +1397,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² − 5x + 2 = 0. x = (5 ± √(25 − 8))/2 = (5 ± √17)/2.
 
 
 61.
@@ -1408,7 +1412,7 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1440. Cut the price by d dollars: price 18 − d, shirts 60 + 10d. Revenue = (18 − d)(60 + 10d) = 10(18 − d)(6 + d). The zeros are d = 18 and d = −6, so the maximum is halfway, at d = 6: 12 × 120 = 1,440 dollars.
 
 
 62.
@@ -1433,7 +1437,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 2x + a = x² + a, so x² − 2x = 0 and x = 0 or 2. At x = 0, y = a: the point (0, a).
 
 
 63.
@@ -1456,7 +1460,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. y years after 2010 is y + 5 years after 2005, so g(y) = f(y + 5).
 
 
 64.
@@ -1471,7 +1475,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. k(2) = 4 + 6 + n = 9, so n = −1. k(−4) = 16 − 12 − 1 = 3.
 
 
 65.
@@ -1494,7 +1498,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Not crossing the x-axis means a negative discriminant: 36 − 4c < 0, so c > 9. Only 12 works.
 
 
 66.
@@ -1517,7 +1521,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Multiply by ax + b: 6x² + 4x − 9 = (ax + b)(2x + 4) + 7. Match x²: 2a = 6, a = 3. Match x: 4a + 2b = 4, so b = −4. Check constants: 4(−4) + 7 = −9 ✓. ab = −12.
 
 
 67.
@@ -1540,7 +1544,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (x + 3)(x + 3) = 0 has only x = −3. The others each have two different solutions.
 
 
 68.
@@ -1565,7 +1569,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x² − 10x + 25 = (x − 5)² = 0, so x = 5.
 
 
 69.
@@ -1590,7 +1594,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The y-intercept is where the graph crosses the y-axis (x = 0). From the graph, that is at y = −8: (0, −8).
 
 
 70.
@@ -1613,7 +1617,7 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x² − x − 6 = (x − 3)(x + 2). So x + 7 = 2(x + 2) + a(x − 3). Plug in x = −2: 5 = −5a, so a = −1.
 
 
 71.
@@ -1628,7 +1632,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4/3. x² − 1 = (x + 1)(x − 1), so the left side is 1/(x − 1) = 3. x − 1 = 1/3, so x = 4/3.
 
 
 72.
@@ -1645,7 +1649,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. (x² + 2xy + y²) − (x² − 2xy + y²) = 4xy, so b = 4.
 
 
 73.
@@ -1670,7 +1674,9 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A is the vertex (−2, −1). B is (0, 3). Slope = (3 + 1)/(0 + 2) = 2, so line l is y = 2x + 3. At x = 1, y = 5, not 3, so (1, 3) is not on l.
+
+(4, 11), (−1, 1), and (−3, −3) all satisfy y = 2x + 3.
 
 
 74.
@@ -1695,7 +1701,9 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Complete the square: −16(t² − 6t) + 52 = −16(t − 3)² + 144 + 52 = −16(t − 3)² + 196. In vertex form the constant 196 is the maximum height.
+
+3 is the time of the maximum, not the height. The factored form shows when the height is 0.
 
 
 75.
@@ -1724,7 +1732,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. m(−1) = m(3) = 8, so the axis of symmetry is x = 1 and the vertex is (1, 6). The values rise away from the vertex, so the parabola opens upward: a(x − 1)² + 6 with a > 0.
 
 
 76.
@@ -1739,7 +1747,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 150. x⁴ − y⁴ = (x² + y²)(x² − y²) = 15 × 10 = 150.
 
 
 77.
@@ -1762,7 +1770,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Complete the square: 2(x² − 6x + 9) + 22 − 18 = 2(x − 3)² + 4, so y − 4 = 2(x − 3)². Both vertex coordinates, 3 and 4, appear as constants.
 
 
 78.
@@ -1777,7 +1785,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 10. g(−2) = 8 − 2k + 18 = 6, so 2k = 20 and k = 10.
 
 
 79.
@@ -1801,7 +1809,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second equation: 6x + 9 = −6y + 9, so x = −y. With x = y²: y² = −y, so y = 0 or y = −1. Since y < 0, y = −1 and x = 1. xy = −1.
 
 
 80.
@@ -1824,7 +1832,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The zeros are 10 and −4, so the vertex is at x = 3. g(3) = (−7)(7) = −49. Vertex form: (x − 3)² − 49, which shows the minimum −49.
 
 
 81.
@@ -1847,7 +1855,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Rewrite: 4x² − 5x − k = 0. Two real solutions need 25 + 16k > 0, so k > −25/16 ≈ −1.56. Only −1 works.
 
 
 82.
@@ -1864,7 +1872,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. The parabola has vertex (3, 14) and passes through (0, 5): 9a + 14 = 5, so a = −1 and y = −(x − 3)² + 14. The line passes through (0, −5) and (1, −2): y = 3x − 5. Set them equal: −x² + 6x + 5 = 3x − 5, so x² − 3x − 10 = 0 and x = 5 or −2. The marked point is at x = 5.
 
 
 83.
@@ -1887,7 +1895,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. No real solutions need 25 − 8c < 0, so c > 3.125. Only 4 works.
 
 
 84.
@@ -1902,7 +1910,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. The zeros are 0, −13, and 14, three different values, so the graph meets the x-axis at 3 points.
 
 
 85.
@@ -1925,7 +1933,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. y = (x + 1)(x + 5) opens upward, crosses the x-axis at −1 and −5, and has its vertex halfway, at (−3, −4). It crosses the y-axis at 5. Graph B matches.
 
 
 86.
@@ -1948,7 +1956,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x² − 8x + 16 = (x − 4)² = 0, so x − 4 = 0.
 
 
 87.
@@ -1963,7 +1971,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -12. −2(x² + 6x + 9) + 6 = −2x² − 12x − 18 + 6 = −2x² − 12x − 12. c = −12.
 
 
 88.
@@ -1986,7 +1994,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(2) = 4 − 40 + 9 = −27, so |f(2)| = 27.
 
 
 89.
@@ -2009,7 +2017,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sum of the solutions is −b/a = −9/3 = −3.
 
 
 90.
@@ -2033,7 +2041,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 2x − 5 = 2x² − 18x + 45, so 2x² − 20x + 50 = 0 and x² − 10x + 25 = (x − 5)² = 0. One solution.
 
 
 91.
@@ -2056,7 +2064,7 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. h is undefined where the denominator is 0: x² − 2x − 15 = (x − 5)(x + 3) = 0, so x = 5 or −3. The negative value is −3.
 
 
 92.
@@ -2079,7 +2087,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x = −b/(2a) = −8/4 = −2.
 
 
 93.
@@ -2094,7 +2102,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 26. B is the remainder when x² − 6x + 10 is divided by x + 2, which is its value at x = −2: 4 + 12 + 10 = 26.
 
 
 94.
@@ -2119,7 +2127,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The parabola opens downward with maximum value 6. It never reaches y = 8, so there are no intersections.
 
 
 95.
@@ -2142,7 +2150,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Quadratic formula: x = (6 ± √(36 − 4c))/2. The larger solution uses +.
 
 
 96.
@@ -2170,7 +2178,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. y = 0 when x = −3 or x = 2. At x = 0 the expression is undefined (division by 0), so (0, 0) is not on the graph.
 
 
 97.
@@ -2193,7 +2201,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x − 3 = 9 or −9, so x = 12 or −6. The sum is 6.
 
 
 98.
@@ -2218,7 +2226,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. y = (x − 1)(x + b) has zeros 1 and −b. The graph crosses the x-axis at 1 and −3, so −b = −3 and b = 3.
 
 
 99.
@@ -2233,7 +2241,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. Complete the square: (x − 1)² = 11, so x = 1 ± √11. The positive solution is 1 + 1·√11, so a = 1 and c = 11.
 
 
 100.
@@ -2256,7 +2264,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Factor out x + 6: (x + 6)(x − k) = 0. The solutions are −6 and k.
 
 
 101.
@@ -2279,7 +2287,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. y = 2(x + r)² − s = 2(x − (−r))² + (−s), so the vertex is (−r, −s).
 
 
 102.
@@ -2302,7 +2310,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Complete the square: x² + 6x + 9 + 4 = (x + 3)² + 2². So a = x + 3 and b = 2.
 
 
 103.
@@ -2325,7 +2333,9 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. c = 3: x² + 4x + 3 = (x + 1)(x + 3), with solutions −1 and −3.
+
+c = 4 gives one solution (−2). c = 5 and c = 6 give no real solutions.
 
 
 104.
@@ -2360,7 +2370,7 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f has zeros at −1 and 1 and f(0) = −4, so the parabola opens upward with its vertex at (0, −4). Graph A shows this.
 
 
 105.
@@ -2383,7 +2393,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(2) = 12 + 8 − c = 12, so c = 8.
 
 
 106.
@@ -2406,7 +2416,9 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. −x² + m opens downward with vertex (0, m), so its maximum is m.
+
+A opens upward. B has maximum 0. D has maximum 0.
 
 
 107.
@@ -2431,7 +2443,7 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. f(x) is the height difference between the point x feet from the left side and the left side. f(40) = 1.25 means the surface 40 feet from the left side is about 1.25 feet higher than the left side.
 
 
 108.
@@ -2460,7 +2472,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x = 0, 1, 2 give 66, 56, 66, so the vertex is (1, 56) and the parabola opens upward. f(x) = a(x − 1)² + 56 with f(0) = a + 56 = 66, so a = 10.
 
 
 109.
@@ -2483,7 +2495,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² + 2x + 1 = (x + 1)² = 0 has only x = −1.
 
 
 110.
@@ -2507,7 +2519,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(0) = b = 2. f(1) = a + 2 = 5, so a = 3. f(−3) = 3(9) + 2 = 29.
 
 
 111.
@@ -2522,7 +2534,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. (x − a)(x − b) = x² − (a + b)x + ab. Match: a + b = 9.
 
 
 112.
@@ -2547,7 +2559,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(2a) = 4a² − 12a − 475 and 3g(a) = 9 − 12a. Set equal: 4a² = 484, so a² = 121 and a = ±11.
 
 
 113.
@@ -2572,7 +2584,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute y = 5 − 2x: x² + 2x + (k − 5) = 0. Exactly one point needs discriminant 0: 4 − 4(k − 5) = 0, so k = 6.
 
 
 114.
@@ -2587,7 +2599,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. t² = 5t gives t = 0 or 5. Then 2x − 1 = 0 gives x = 0.5, and 2x − 1 = 5 gives x = 3; either is accepted.
 
 
 115.
@@ -2602,7 +2614,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. x² − 9 = (x − 3)(x + 3) and 4x − 12 = 4(x − 3). Multiply everything by 4(x − 3)(x + 3): 4x − 4(x − 3) = x + 3, so 12 = x + 3 and x = 9.
 
 
 116.
@@ -2627,7 +2639,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The graph of g has vertex (2, 0), so g(x) = (x − 2)². Shifting up 1 unit adds 1: h(x) = (x − 2)² + 1.
 
 
 117.
@@ -2642,7 +2654,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 9. t² + 5t − 14 = (t + 7)(t − 2) = 0, so a = −7 and b = 2. b − a = 9.
 
 
 118.
@@ -2665,7 +2677,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Rewrite: 2k² + 16k − 18 = 0, so k² + 8k − 9 = (k + 9)(k − 1) = 0. Since k < 0, k = −9 and k² = 81.
 
 
 119.
@@ -2688,7 +2700,9 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 4 + x² is always at least 4, so 1 − |4 + x²| is at most 1 − 4 = −3. It is never positive.
+
+The others can be positive, for example at x = 0 (B, D) or x = 2 (C).
 
 
 120.
@@ -2703,7 +2717,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. x² − 4x − 12 = (x − 6)(x + 2) = 0. Since x > 0, x = 6.
 
 
 121.
@@ -2726,7 +2740,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. p(−1) = p(7), so the axis of symmetry is halfway: x = 3. Only (3, 9) has x = 3.
 
 
 122.
@@ -2749,7 +2763,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. ab = 3 with negative integers: (a, b) = (−1, −3) or (−3, −1). c = 3b + 4a: −9 − 4 = −13 or −3 − 12 = −15.
 
 
 123.
@@ -2764,7 +2778,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/2. 8x⁴ − 10x² − 18 = 0, so 4x⁴ − 5x² − 9 = 0 and (4x² − 9)(x² + 1) = 0. x² + 1 is never 0, so x² = 9/4 and x = 3/2.
 
 
 124.
@@ -2787,7 +2801,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f(2) = 4 + c = 9, so c = 5. f(4) = 16 + 5 = 21.
 
 
 125.
@@ -2810,7 +2824,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. y = 2x² − 8x = 2x(x − 4) is 0 at x = 0 and x = 4.
 
 
 126.
@@ -2835,7 +2849,9 @@ Skill: Quadratics
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. bx² + 5 = a gives x² = (a − 5)/b. No real solution needs this to be negative. A: (2 − 5)/4 < 0 ✓.
+
+B: (−6)/(−1) = 6. C: 1/1 = 1. D: (−3)/(−1) = 3. All positive, so they have solutions.
 
 
 127.
@@ -2858,7 +2874,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The zeros are 1 and k, and the vertex is halfway between them: (1 + k)/2 = 4, so k = 7.
 
 
 128.
@@ -2873,7 +2889,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. a² − 2ab + b² = (a − b)² = 4² = 16.
 
 
 129.
@@ -2898,7 +2914,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. −6x + 10 = x² − 7x + 10, so x² − x = 0 and x = 0 or 1. The points are (0, 10) and (1, 4), so x + y = 10 or 5.
 
 
 130.
@@ -2921,7 +2937,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. (3x² − 4x²) + (−4x + 3x) + (2 + 1) = −x² − x + 3.
 
 
 131.
@@ -2944,7 +2960,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x² − y² = (x + y)(x − y) = 13 × 2 = 26.
 
 
 132.
@@ -2967,7 +2983,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x² + 3x + 4 has discriminant 9 − 16 < 0, so it never equals 0: no x-intercepts.
 
 
 133.
@@ -2992,7 +3008,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 5x + 1 = x² + 3x + 2, so x² − 2x + 1 = (x − 1)² = 0. x = 1 and y = 6.
 
 
 134.
@@ -3007,7 +3023,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 16. ab = (x − 4)(x + 4) = x² − 16, so c = 16.
 
 
 135.
@@ -3030,7 +3046,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The x-intercept is where y = 0. In x = 2y² + 8y + 11, setting y = 0 gives x = 11, which appears as the constant.
 
 
 136.
@@ -3047,7 +3063,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -4. From the graph, the curve crosses the x-axis at x = −4.
 
 
 137.
@@ -3072,7 +3088,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 4x² − 12x + c = −4 gives 4x² − 12x + (c + 4) = 0. No real solutions need 144 − 16(c + 4) < 0, so c > 5. Only 6 works.
 
 
 138.
@@ -3095,7 +3111,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Discriminant: 144 − 4(2)(6) = 96 > 0, so there are exactly two real solutions.
 
 
 139.
@@ -3110,7 +3126,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. The parabola opens downward, and its maximum is at x = −b/(2a) = −8/(−4) = 2.
 
 
 140.
@@ -3133,7 +3149,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. If x + 3 is a factor, x = −3 is a zero: 9 − 3k + 2k = 0, so k = 9.
 
 
 141.
@@ -3150,7 +3166,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -4. From the graph, the line crosses the x-axis at x = −4, so a = −4.
 
 
 142.
@@ -3165,7 +3181,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3. 6x² − 3x² = 3x², so a = 3.
 
 
 143.
@@ -3188,7 +3204,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. c² − 88 = 108, so c² = 196 and c = ±14.
 
 
 144.
@@ -3211,7 +3227,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Substitute (−1, −1): a(1) + b(−1) + c = −1, so a − b + c = −1.
 
 
 145.
@@ -3236,7 +3252,9 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The parabola opens upward with vertex (−1, −6) and y-intercept −3. y = 3x² + 6x − 3 = 3(x + 1)² − 6 matches.
+
+A has its vertex at (1, −6). B and D open downward.
 
 
 146.
@@ -3251,7 +3269,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. The product of the solutions is c/a = 15/3 = 5.
 
 
 147.
@@ -3274,7 +3292,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x² − y² = (x + y)(x − y), so 12 = 2(x + y) and x + y = 6.
 
 
 148.
@@ -3298,7 +3316,7 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 2x + k = x² − 10x + 30 gives x² − 12x + (30 − k) = 0. One solution needs 144 − 4(30 − k) = 0, so 24 + 4k = 0 and k = −6.
 
 
 149.
@@ -3313,7 +3331,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. Two distinct solutions need 144 − 16k > 0, so k < 9. The greatest integer is 8.
 
 
 150.
@@ -3328,7 +3346,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. 15x²y + 6xy + 6xy − 2y = 15x²y + 12xy − 2y. b = 12.
 
 
 151.
@@ -3351,7 +3369,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (x + y)² = x² + y² + 2xy = 45 + 10 = 55.
 
 152.
 
@@ -3373,7 +3391,7 @@ Skill: Quadratics
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² + 4x − 2 = 0. Complete the square: (x + 2)² = 6, so x = −2 ± √6.
 
 153.
 
@@ -3395,6 +3413,6 @@ Skill: Quadratics
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sum of the solutions is −b/a = 12/3 = 4.
 
 `});

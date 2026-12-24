@@ -21,7 +21,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 2(x − 4)² = 32, so x − 4 = ±4 and x = 0 or 8. t = 8.
 
 
 2.
@@ -35,7 +35,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. x² + 10x + 25 = (x + 5)². (x + 5)² = 1/4, so x + 5 = ±1/2.
 
 
 3.
@@ -49,7 +49,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. s + t = 7 and st = 2c. New sum: s + t + 2 = 9. New product: st + (s + t) + 1 = 2c + 8. x² − 9x + 2c + 8 = 0.
 
 
 4.
@@ -59,7 +59,7 @@ Answer: 8
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. The zeros are 18 and −2. The vertex is halfway: m = (18 − 2)/2 = 8.
 
 
 5.
@@ -73,7 +73,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Sum of solutions = −(middle coefficient)/(leading) = ((a + b)/68)/68 = (a + b)/4,624. k = 1/4,624.
 
 
 6.
@@ -85,7 +85,7 @@ Answer: 11
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. f(5) = (−1/15)(144) + 15 = 5.4, and f(29) = 5.4 too. We need k − 6 < 5.4, so k < 11.4. The largest integer is 11.
 
 
 7.
@@ -99,7 +99,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(x) = a(x − 5)² + 2, so c = f(0) = 25a + 2. With 0 < a < 3, c is between 2 and 77. 80 is impossible.
 
 
 8.
@@ -115,7 +115,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (x − 5)² = k gives x = 5 ± √k, which are 2√k apart. 2√k = 10, so k = 25.
 
 
 9.
@@ -126,7 +126,7 @@ Answer: 30
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 30. The axis is at x = 20/(2 × 1/2) = 20. 10 is 10 to the left, so x = 30 (10 to the right) gives the same value.
 
 
 10.
@@ -142,7 +142,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. y ≤ 4 − x² means y is at most 4 (at x = 0). At x = 0, y = 4 also satisfies y ≥ 0 + 2. So the maximum b is 4.
 
 
 11.
@@ -152,7 +152,7 @@ Answer: 4
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. The axis is x = 2. (0, 8) and (a, 8) are symmetric about it, so a = 4.
 
 
 12.
@@ -163,7 +163,7 @@ Answer: 0
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0. f(0) = ab < 0, so the zeros −a and −b are on opposite sides of 0. f(−2) > 0 and f(5) > 0 put both zeros between −2 and 5. Integer zeros: −1 and one of 1, 2, 3, 4. a + b = −(sum of zeros) = 1 − (1 to 4), which is largest (0) with zeros −1 and 1.
 
 
 13.
@@ -173,7 +173,7 @@ Answer: 2660
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2660. After n discounts the revenue is (16 − n)(100 + 10n) + (18 − 2n)(50 + 10n) = 2,500 + 140n − 30n². The vertex is at n ≈ 2.3. n = 2 gives 2,660 and n = 3 gives 2,650. Maximum: 2,660.
 
 
 14.
@@ -190,7 +190,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(−9) = f(3), so the axis is x = −3 = −4/(2a), giving a = 2/3. So II is false. The vertex value is f(−3) = 9a − 12 + c = c − 6 < 0, so c < 6; c need not be negative, so I is false.
 
 
 15.
@@ -200,7 +200,7 @@ Answer: -38
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -38. g(38) = 0, so 38 is a zero of g. The zero of px + q is −q/p = 38, so q/p = −38.
 
 
 16.
@@ -216,7 +216,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x² − 5 = 76, so x² = 81 and x = ±9.
 
 
 17.
@@ -226,7 +226,7 @@ Answer: -9.38
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -9.38. The parabola is symmetric about x = −3. M is 6.38 to the right of the axis, so the other point with y = −5 is 6.38 to the left: x = −9.38.
 
 
 18.
@@ -240,7 +240,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The zeros are −3 and −1, so the vertex is at x = −2, which is between −3 and 1.
 
 
 19.
@@ -250,7 +250,7 @@ Answer: 1
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 1. A horizontal shift does not change the minimum. f has its vertex at x = −54/6 = −9: f(−9) = 243 − 486 + 244 = 1.
 
 
 20.
@@ -261,7 +261,7 @@ Answer: 26
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 26. Product: rs/29 = 55, so rs = 1,595. Sum: 29(r + s)/29 = r + s = 84. (r − s)² = 84² − 4(1,595) = 676, so r − s = 26.
 
 
 21.
@@ -277,7 +277,7 @@ Answer: -754
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -754. f(11) = f(21), so the vertex is (16, 8). f(x) = a(x − 16)² + 8 with 25a + 8 = −67, so a = −3. f(0) = −3(256) + 8 = −760. g(0) = −760 + 6 = −754.
 
 
 22.
@@ -291,7 +291,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. f(5) = f(−15), so the axis is x = −5 = −k/4. k = 20.
 
 
 23.
@@ -302,7 +302,7 @@ Answer: 5
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. x = (3 ± √(9 − 4))/2 = (3 ± √5)/2. n = 5.
 
 
 24.
@@ -316,7 +316,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² − 11 < 25 means x² < 36, so −6 < x < 6.
 
 
 25.
@@ -333,7 +333,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The parabola passes through O, so 16a + 8 = 0 and a = −1/2. From the graph, the line goes through O with slope 1: y = x. Then x = −(1/2)(x − 4)² + 8 gives x² − 6x = 0, so r = 6.
 
 
 26.
@@ -349,7 +349,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A and D are (−2, 0) and (2, 0), so AD = 4. B and C are at x = ±1.25, so their height is 4 − 1.5625 = 2.4375. Area = ((4 + 2.5)/2)(2.4375) ≈ 7.92.
 
 
 27.
@@ -359,7 +359,7 @@ Answer: 7
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. f(3c) = 21 + c². 21 + c² = 10c gives c² − 10c + 21 = 0, so c = 3 or 7. Largest: 7.
 
 
 28.
@@ -374,7 +374,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Product of solutions = constant/leading = ab/57. k = 1/57.
 
 
 29.
@@ -384,7 +384,7 @@ Answer: 19
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 19. x(x − 7) = 228, so x² − 7x − 228 = 0 and (x − 19)(x + 12) = 0. x = 19.
 
 
 30.
@@ -395,7 +395,7 @@ Answer: 290
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 290. kx² − 68x + 4 = 0 has no real solution when 68² − 16k < 0: k > 289. The least integer is 290.
 
 
 31.
@@ -409,7 +409,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At x = 0: 2(64) + 16 = 144.
 
 
 32.
@@ -423,7 +423,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. x(x − 1) = 342, and 19 × 18 = 342. x = 19.
 
 
 33.
@@ -439,7 +439,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Set equal: 2x² + 48x + 19 − a = 0. Exactly one solution means a double root at x = −48/(2 × 2) = −12.
 
 
 34.
@@ -450,7 +450,7 @@ Answer: -38
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -38. Multiply by 152cx: 152 = cx² + 152x, so cx² + 152x − 152 = 0. One solution: 152² + 4(152)c = 0, so c = −38.
 
 
 35.
@@ -464,7 +464,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Divide by 4: x² − 6x − 9 = 0, so x² − 6x = 9.
 
 
 36.
@@ -479,7 +479,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (x − 2)² is at least 0, so the minimum is 9 (at x = 2).
 
 
 37.
@@ -493,7 +493,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² − 22x + 121 = (x − 11)², with only x = 11.
 
 
 38.
@@ -504,7 +504,7 @@ Answer: 57
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 57. x = (−9 ± √(81 − 24))/2 = (−9 ± √57)/2. k = 57.
 
 
 39.
@@ -520,7 +520,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. (x − 3)² = 5(x − 3) gives x = 3 or x = 8. At x = 8, y = 25: (8, 25).
 
 
 40.
@@ -535,7 +535,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x = ±51: two solutions.
 
 
 41.
@@ -546,6 +546,6 @@ Answer: 8
 Domain: Advanced Math
 Skill: Quadratics
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. f opens downward. f(1) < 0, f(3) > 0, f(5) < 0 means one zero is between 1 and 3 and the other between 3 and 5. Integer zeros: 2 and 4, so a = −2, b = −4, and ab = 8.
 
 `});

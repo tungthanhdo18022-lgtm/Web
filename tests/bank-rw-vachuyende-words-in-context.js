@@ -19,11 +19,13 @@ A. brilliance.
 B. dexterity.
 C. inventiveness.
 D. intellect.
-Answer: B
+Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Strength and ingenuity\" pairs physical effort with cleverness. Ingenuity here means inventiveness: finding clever ways through the crowd.
+
+A and D mean general intelligence. B means physical skill with the hands, which doesn't match ingenuity's meaning of cleverness.
 
 2.
 
@@ -38,7 +40,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text contrasts this claim with reporters striving for impartiality, so legislators say reporters are biased, or partial.
+
+A, C, and D don't contrast with impartiality.
 
 3.
 
@@ -53,7 +57,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The shoreline affects sediment, which changes the coast. The factors are linked, or interconnected.
+
+B, C, and D don't show the linked factors.
 
 4.
 
@@ -68,7 +74,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The example tests how common \"receive\" is. Ubiquity means being widespread.
+
+A, C, and D don't mean frequency.
 
 5.
 
@@ -83,7 +91,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Clouds cause unpredictable changes in solar collection. Vicissitudes are fluctuations.
+
+A, B, and C don't fit.
 
 6.
 
@@ -98,7 +108,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Deep respect for the leaders hurt their objectivity, so they approached the topic with veneration.
+
+B, C, and D don't mean reverence.
 
 7.
 
@@ -113,7 +125,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Experts often dispute each other's classifications, so there is little agreement, or concordance.
+
+B, C, and D don't mean agreement.
 
 8.
 
@@ -128,7 +142,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. She considers Neill's work the best of the genre, so no one has eclipsed (surpassed) it.
+
+A, B, and D don't mean surpass.
 
 9.
 
@@ -143,7 +159,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Advocacy does have an effect (on which policies are proposed), so it isn't as ineffective, or inefficacious, as it seems.
+
+A, C, and D don't contrast with influence.
 
 10.
 
@@ -158,7 +176,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Melting old plastic to make counters is repurposing it.
+
+A, B, and D don't fit.
 
 11.
 
@@ -173,7 +193,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. New Criticism limited, or confined, its approach to technique and internal meaning.
+
+B, C, and D don't fit.
 
 12.
 
@@ -188,7 +210,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Did not exhibit great skill\" means the tailoring wasn't impressive or praiseworthy.
+
+A, B, and D refer to physical size.
 
 13.
 
@@ -203,7 +227,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The same routine repeats day after day, so it goes on, or proceeds.
+
+A means begins. C and D don't fit.
 
 14.
 
@@ -218,7 +244,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Roof styles signify levels of wealth, so they denote (indicate) social status.
+
+A means hide. C and D don't fit.
 
 15.
 
@@ -233,7 +261,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Wind songs are flowing and keep going, unlike the fixed bird song. Fluent here means continuous, or flowing.
+
+A and B don't fit. C overlaps with \"unguided,\" which the poem lists separately.
 
 16.
 
@@ -248,7 +278,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Building a bird from wire and thousands of paper feathers is a meticulous (very careful) process.
+
+A, B, and C don't fit.
 
 17.
 
@@ -263,7 +295,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Critics noted both good and bad features and couldn't decide to praise or condemn. That is ambivalent (mixed) commentary.
+
+B means gushing. C and D don't describe commentary.
 
 18.
 
@@ -278,7 +312,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Anderson follows the Scorsese–De Niro model of repeated collaboration, but in his own way. A template is a model to follow.
+
+A, B, and C don't fit.
 
 19.
 
@@ -293,7 +329,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The source \"does not inherently impact\" the truth of a claim, so it is immaterial (irrelevant).
+
+A, B, and C don't mean irrelevant.
 
 20.
 
@@ -308,7 +346,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Room for 300,000 people makes the mosque an imposing (impressively large) sight.
+
+A, B, and D don't fit size.
 
 21.
 
@@ -323,7 +363,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The exchange focuses on domestic firms, so it reflects conditions peculiar to (specific to) Morocco.
+
+A means unrelated. B and D don't fit \"unique local scenarios.\"
 
 22.
 
@@ -338,7 +380,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Waking abruptly means waking suddenly. Precipitously means suddenly.
+
+B, C, and D don't mean sudden.
 
 23.
 
@@ -353,7 +397,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Chicago offers many artworks to satisfy, or gratify, art lovers' tastes.
+
+A, B, and C don't fit.
 
 24.
 
@@ -368,7 +414,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. \"Intergeneric\" works blur categories, so they are hard to define: indefinable.
+
+A, B, and C contradict \"elusive.\"
 
 25.
 
@@ -383,7 +431,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Elion's drug innovations were advancements in pharmacology.
+
+A, C, and D don't fit.
 
 26.
 
@@ -398,7 +448,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Unlike Kokei, who used European methods, Hogai upheld traditional Japanese methods (pigments on silk).
+
+A, B, and D contradict the example.
 
 27.
 
@@ -413,7 +465,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Our understanding is \"simply speculative,\" so their original view remains obscure (unclear).
+
+A and C mean certain or fixed. D describes people, not perceptions.
 
 28.
 
@@ -428,7 +482,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. She gave in to well-worn clichés, so her accounts conformed to the conventions.
+
+A is the opposite. C and D don't fit.
 
 29.
 
@@ -443,7 +499,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. She took her poetry seriously, but a reviewer found it merely amusing. That would be depressing to read.
+
+A, C, and D don't fit her reaction.
 
 30.
 
@@ -458,7 +516,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Realism tones down romantic extravagance. Assuage means to calm or soften.
+
+A, B, and D mean to support or repeat it.
 
 31.
 
@@ -473,7 +533,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Earhart's flight overshadows other accomplishments, so few achievements can prevail over (outshine) solo ventures.
+
+A, B, and C don't fit.
 
 32.
 
@@ -488,7 +550,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Many of Butler's characters are writers, so the profession is not uncommon.
+
+A, C, and D don't fit.
 
 33.
 
@@ -503,7 +567,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Differences between samples may not reflect major divergences because, at a small scale, minerals aren't evenly distributed. They aren't homogeneous.
+
+A, B, and C don't fit.
 
 34.
 
@@ -518,7 +584,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Limiting wandering eyes and thoughts could inhibit (restrain) creativity.
+
+A and D mean to help. B means criticize.
 
 35.
 
@@ -533,7 +601,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Without definitive proof, archaeologists can only conjecture (guess).
+
+B, C, and D don't fit.
 
 36.
 
@@ -548,7 +618,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. One-way trips leave some areas with too many bikes and others short. Inundated with means flooded with.
+
+A and B don't mean excess. D means lacking, which is the opposite.
 
 37.
 
@@ -563,7 +635,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Critics focus on art that is enigmatic or provocative, so Hammersley's work may seem too approachable (accessible).
+
+A, B, and C would attract critics.
 
 38.
 
@@ -578,7 +652,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. In the treatise she argued, or contended, that photography's value is informational.
+
+A and C mean reveal. D is the opposite of asserting.
 
 39.
 
@@ -593,7 +669,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. She found similarities between two different phenomena (bees and photons). That is an analogy.
+
+A, B, and C don't fit.
 
 40.
 
@@ -610,7 +688,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"This trait\" refers to his restless way of moving, a characteristic or attribute.
+
+A, B, and D don't fit.
 
 41.
 
@@ -625,7 +705,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Her lab combines many fields, so she overcomes, or surmounts, the boundaries between disciplines.
+
+A, C, and D don't fit.
 
 42.
 
@@ -640,7 +722,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Whitfield gave his writers freedom. Du Bois and Locke were the contrast, so their rules were doctrinaire (rigid).
+
+A, C, and D don't contrast with freedom.
 
 43.
 
@@ -655,7 +739,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sounds vary with grooves, strokes, and density, so they are fluctuant (variable).
+
+A, B, and C don't mean variable.
 
 44.
 
@@ -670,7 +756,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A near duplicate of a Chavín temple shows similarities to Chavín architecture.
+
+A, B, and D don't fit.
 
 45.
 
@@ -685,7 +773,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. If an apprentice painted it, our view of de Hooch as a lone creator may be refuted (proved wrong).
+
+B, C, and D support the view.
 
 46.
 
@@ -700,7 +790,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The conditions for planet formation turned out to be intricate, so no straightforward (simple) explanation existed.
+
+A, C, and D don't fit.
 
 47.
 
@@ -715,7 +807,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Most animals can't pass somatic mutations to offspring, but this coral can. It is an aberration (exception).
+
+A, B, and D don't mean exception.
 
 48.
 
@@ -730,7 +824,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The paradox pairs provincial exclusivity with cosmopolitanism. Insular means narrow-minded or inward-looking.
+
+A, C, and D don't contrast with cosmopolitan.
 
 49.
 
@@ -745,7 +841,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. She believes in ghosts and the supernatural. Numinous means spiritual or supernatural.
+
+A and B don't fit. D is the opposite.
 
 50.
 
@@ -760,7 +858,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Individual scientists may give in to, or succumb to, bias, and their peers correct it.
+
+A, B, and D don't fit.
 
 51.
 
@@ -775,7 +875,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. It is the only instance of Hebrew poetry by a woman, so it is singular (one of a kind).
+
+B, C, and D don't mean unique.
 
 52.
 
@@ -790,7 +892,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Another overstatement in a sensational book shows a tendency toward hyperbole (exaggeration).
+
+A, B, and C don't mean exaggeration.
 
 53.
 
@@ -805,7 +909,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The warnings were \"foresightful,\" so they were prophetic (they predicted the crisis).
+
+A, C, and D don't mean predictive.
 
 54.
 
@@ -820,7 +926,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Only the cave's custodian may tell these legends, so they are proprietary (owned).
+
+A, B, and D don't fit.
 
 55.
 
@@ -835,7 +943,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. \"This consistency\" means that on a global scale nature is reliable.
+
+B, C, and D don't mean consistency.
 
 56.
 
@@ -850,7 +960,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Bees get nectar and flowers get pollen carried in return, so the flowers reciprocate.
+
+A, C, and D don't show mutual benefit.
 
 57.
 
@@ -865,7 +977,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Rodin paid meticulous attention to the human form, so he was observant.
+
+A, C, and D don't fit.
 
 58.
 
@@ -880,7 +994,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. More investment in other renewables would correct, or amend, the imbalance in research.
+
+A would worsen it. B and D don't fix it.
 
 59.
 
@@ -895,7 +1011,9 @@ Answer: D
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. They used, or leveraged, the fact about reflectance to monitor plant health with drones.
+
+A, B, and C don't fit.
 
 60.
 
@@ -910,7 +1028,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Compared with the Web, which visibly changed daily life, Turing's role may seem less lasting or visible in our collective memory: more ephemeral.
+
+B describes calm people. C means experienced through others. D means hesitant.
 
 61.
 
@@ -925,7 +1045,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Stress patterns appear before an earthquake, in the place where it is about to happen: imminent.
+
+A means just beginning. C and D don't fit.
 
 62.
 
@@ -940,7 +1062,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The contrast is with strengthened connections, so learning suffers when they are weakened: attenuated.
+
+A, B, and D mean strengthened or joined.
 
 63.
 
@@ -955,7 +1079,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The study checked whether false memories come from earlier exposure, so they asked about prior encounters with wrong images.
+
+A, C, and D don't fit.
 
 64.
 
@@ -970,7 +1096,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The study showed that up to half of hunters were women, which disproves the belief that their involvement was trifling (minor).
+
+A, B, and D don't contrast with \"half.\"
 
 65.
 
@@ -985,7 +1113,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Water vapor can come from non-living sources, so it isn't an unambiguous (clear) sign of life.
+
+A, C, and D don't fit.
 
 66.
 
@@ -1000,7 +1130,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Collectors who once focused on one era now want broad, comprehensive collections.
+
+B, C, and D don't contrast with \"specific eras.\"
 
 67.
 
@@ -1015,7 +1147,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Readers may later see the book's deviations as a merit, so at first they seemed like aimlessness, or directionlessness.
+
+A, C, and D don't fit deviations.
 
 68.
 
@@ -1030,7 +1164,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Captivating\" signals something attractive: the allure of many interpretations.
+
+A, B, and D are negative.
 
 69.
 
@@ -1045,7 +1181,9 @@ Answer: B
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Nevertheless\" contrasts with the earlier muddle, so the text becomes clearer: intelligible.
+
+A, C, and D don't contrast with muddled.
 
 70.
 
@@ -1060,7 +1198,9 @@ Answer: C
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. \"Undergone a great deal\" means experienced a lot of hardship.
+
+A, B, and D don't fit.
 
 71.
 
@@ -1075,7 +1215,9 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The fellowship honors artists, and Matos received it, so he was chosen.
+
+B, C, and D don't fit.
 
 72.
 
@@ -1090,5 +1232,7 @@ Answer: A
 Domain: Craft and Structure
 Skill: Words in Context
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Tourists can easily recognize the influence, so it is palpable (clearly noticeable).
+
+B is the opposite. C and D don't fit.
 `});
