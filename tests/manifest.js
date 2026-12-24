@@ -129,7 +129,7 @@ SATLibrary.manifest([
   { file: 'bank-american-study-triangles.js', v: '3', added: '2026-11-08' },
   { file: 'bank-american-study-trigonometry.js', v: '4', added: '2026-11-08' },
   { file: 'bank-american-study-unit-conversion.js', v: '4', added: '2026-11-08' },
-  { file: 'bank-american-study-words-in-context.js', v: '3', added: '2026-11-08' },
+  { file: 'bank-american-study-words-in-context.js', v: '4', added: '2026-11-08' },
   { file: 'bank-math-curated-areas-volumes.js', v: '3', added: '2026-11-08' },
   { file: 'bank-math-curated-circles.js', v: '4', added: '2026-11-08' },
   { file: 'bank-math-curated-exponential-functions.js', v: '4', added: '2026-11-08' },

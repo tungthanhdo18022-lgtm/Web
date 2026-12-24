@@ -34,7 +34,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Judicious” means showing good judgment. A diplomat praised for grace and finesse in tough talks would have a wise, careful manner.
+
+“Abrasive” (harsh) and “capricious” (unpredictable) are negative. “Gregarious” (sociable) does not explain his skill in negotiations.
 
 
 2.
@@ -59,7 +61,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Transcend” means to go beyond limits. His work went beyond the confines of convention by blending styles.
+
+“Transgress” means to break a rule, which is negative. “Corroborate” (confirm) and “adhere” (stick to) mean the opposite of going beyond.
 
 
 3.
@@ -84,7 +88,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Distinguish” means to notice or tell apart. A sharp detective picks out patterns others miss.
+
+“Distort,” “obfuscate” (make unclear), and “trivialize” (treat as unimportant) would hurt his work, not help it.
 
 
 4.
@@ -109,7 +115,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Extol” means to praise highly. Advocates would praise its effectiveness.
+
+“Disparage” (criticize), “undermine” (weaken), and “neglect” (ignore) are the opposite of what advocates do.
 
 
 5.
@@ -137,7 +145,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Indisposed” here means unwilling. Epikhodov complains the climate is not willing to favor them even once.
+
+“Infirm” means sick, the other meaning of the word, which does not fit weather. “Anxious” does not fit. “Inclined” is the opposite.
 
 
 6.
@@ -162,7 +172,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Versatile” means useful in many ways. Teflon is used in everything from cookware to aerospace.
+
+“Mundane” (ordinary) contradicts the praise. “Adept” describes people with skill. “Enchanting” (charming) does not describe its uses.
 
 
 7.
@@ -187,7 +199,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Discern” means to see or make out with difficulty. In thick fog, people struggled to see their way.
+
+“Circumvent” means to go around. “Conjure” means to make appear. “Meander” means to wander, which does not fit “struggled” or “extreme caution.”
 
 
 8.
@@ -212,7 +226,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Desolate” means empty and abandoned. This fits Detroit’s decay and neglect.
+
+“Nascent” (just beginning), “immutable” (unchanging), and “auspicious” (promising) do not describe decay.
 
 
 9.
@@ -237,7 +253,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Champions” means strongly supports. Muniz’s varied works promote the idea that beauty is many-sided.
+
+“Repels” and “censures” (criticizes) are the opposite. “Ratifies” means to formally approve, as with a treaty.
 
 
 10.
@@ -262,7 +280,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Elicit” means to draw out. She drew compromise out of rigid positions.
+
+“Extort” means to get by force, which is negative. “Admonish” means to scold. “Broach” means to bring up a topic.
 
 
 11.
@@ -287,7 +307,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Divulge” means to reveal or share. The dance shares food locations with the hive.
+
+“Obfuscate” (make unclear), “misappropriate” (misuse), and “misconstrue” (misunderstand) would not help the bees.
 
 
 12.
@@ -312,7 +334,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Evocative” means bringing images or feelings to mind. The site vividly brings the Inca world to life.
+
+“Fleeting” (brief) and “cursory” (quick, shallow) contradict the “valuable information.” “Palpable” (able to be touched) does not fit “insight.”
 
 
 13.
@@ -337,7 +361,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Dogmatic” means rigidly insisting on beliefs. That kind of insistence would worsen gridlock.
+
+“Congenial” (friendly), “pliable” (flexible), and “ambivalent” (unsure) would not worsen polarization.
 
 
 14.
@@ -362,7 +388,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Thrashing” means beating hard. Dolphins beat their tails to stir up a mud ring.
+
+“Languishing” means weakening. “Suppressing” and “dismantling” do not describe the motion.
 
 
 15.
@@ -387,7 +415,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Mitigate” means to lessen. Pollution rules reduce harm.
+
+“Aggravate” and “provoke” mean to make worse. “Condone” means to accept.
 
 
 16.
@@ -412,7 +442,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Dissuade” means to discourage. The wall was built to discourage invasions.
+
+“Abet” means to help. “Extol” means to praise. “Misconstrue” means to misunderstand.
 
 
 17.
@@ -437,7 +469,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Winston begins to question the regime, so he doubts its propaganda. “Skepticism about” fits.
+
+“Acceptance” and “admiration” are the opposite. “Indifference” would not lead to rebellion.
 
 
 18.
@@ -462,7 +496,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Comprehend” means to understand. Pollock’s unclear forms are hard to understand, which is why critics interpret them differently.
+
+“Duplicate,” “admire,” and “dissect” do not explain the varied interpretations.
 
 
 19.
@@ -487,7 +523,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Rigidity” means strictness. The fixed macho image and reinforced traditional roles show strict gender roles.
+
+“Flexibility,” “fluidity,” and “ambiguity” suggest the opposite.
 
 
 20.
@@ -512,7 +550,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Serene” means calm and peaceful. This fits a melody that is pleasing to the ear.
+
+“Discordant,” “cacophonous,” and “clamorous” all mean harsh or noisy.
 
 
 21.
@@ -537,7 +577,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Tremendous” means very great. The press revolutionized knowledge and reached a broader audience.
+
+“Restricted,” “marginal,” and “trivial” mean small, which contradicts “revolutionized.”
 
 
 22.
@@ -562,7 +604,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Embrace” means to accept eagerly. People accept supporting information while dismissing other evidence.
+
+“Refute,” “undermine,” and “resist” are what they do to opposing evidence, not supporting evidence.
 
 
 23.
@@ -587,7 +631,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Incitement” means urging people to harmful action. The text defines it as speech that could harm others or encourage violence.
+
+“Expression,” “reconciliation,” and “compromise” are not harmful.
 
 
 24.
@@ -612,7 +658,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To “draw” someone in means to pull them into the story. This fits “immersion.”
+
+“Disrupt” and “repel” are the opposite. “Entertain” does not fit “into the story.”
 
 
 25.
@@ -637,7 +685,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Indispensable” means absolutely necessary. Social workers provide essential support in a crisis.
+
+“Optional,” “trivial,” and “unrelated” contradict “essential.”
 
 
 26.
@@ -662,7 +712,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Complex” means having many parts. The relationship has both a downside (harder mobility) and an argued upside (incentives).
+
+“Insignificant” and “unrelated” contradict the discussion. “Harmonious” misses the tension.
 
 
 27.
@@ -687,7 +739,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. HAL’s actions show the dangers when AI gets out of human control.
+
+Choices A, B, and D describe weak AI, which would not be dangerous.
 
 
 28.
@@ -712,7 +766,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Morphing” means changing form. Pidgins grow more complex and change into creoles.
+
+“Contracting” and “regressing” mean shrinking or going backward. “Separating” does not fit.
 
 
 29.
@@ -737,7 +793,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Demographic” information is data about population size, growth, and distribution, exactly as defined.
+
+“Classified” means secret. “Qualitative” is non-numerical. “Conjectural” means guessed.
 
 
 30.
@@ -762,7 +820,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Monet captures fleeting light in artistic series, like a poet. “Visual poetry” fits the artistic, expressive approach.
+
+“Chronology” (time order), “symmetry,” and “taxonomy” (classification) do not describe his artistic style.
 
 
 31.
@@ -787,7 +847,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Decipher” means to decode. Changing ciphers made it hard to decode the messages.
+
+“Transcribe” means to copy. “Annotate” means to add notes. “Authenticate” means to prove genuine.
 
 
 32.
@@ -812,7 +874,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Transcends” means goes beyond. Elizabeth goes beyond society’s expectations, which critiques gender roles.
+
+“Mirrors” and “emulates” mean copying, which does not critique. “Encompasses” means includes.
 
 
 33.
@@ -837,7 +901,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Ignited” means started. The concerns sparked an ongoing debate.
+
+“Circumvented” means avoided. “Trivialized” means made unimportant. “Encapsulated” means summarized.
 
 
 34.
@@ -862,7 +928,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Octopuses change skin color, so their camouflage depends on their ability to manipulate color.
+
+The immune system, hearing, and smell are not about changing color.
 
 
 35.
@@ -887,7 +955,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Incomprehensible” means impossible to understand. “Bewildering” (very confusing) is closest.
+
+“Coherent” is the opposite. “Banal” means dull. “Conspicuous” means easy to notice.
 
 
 36.
@@ -912,7 +982,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Innovative” means new and original. Her work challenged long-held beliefs and questioned conventional wisdom.
+
+“Conventional,” “orthodox,” and “traditional” are the opposite.
 
 
 37.
@@ -937,7 +1009,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Elusiveness” means being hard to grasp. The novel shows memory as fragmented and unreliable.
+
+“Clarity,” “persistence,” and “simplicity” do not fit fragmented memory.
 
 
 38.
@@ -962,7 +1036,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Treatment” means how something is handled or presented. The argument depends on how it treats justice, as a social construct.
+
+“Necessity,” “infallibility,” and “universality” contradict the idea of justice as a construct.
 
 
 39.
@@ -987,7 +1063,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Significance” means importance. Gender shaped political discourse, as shown by women being marginalized.
+
+“Ambiguity” and “shock” do not fit. “Irrelevance” is the opposite.
 
 
 40.
@@ -1012,7 +1090,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Intersectionality” means the way categories like race and class overlap and interact. This fits “operate in complex ways.”
+
+“Diversity,” “uniformity,” and “segregation” do not describe interaction.
 
 
 41.
@@ -1037,7 +1117,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Unwavering” means steady and firm. His dedication was “relentless.”
+
+“Incidental” (minor), “intermittent” (on and off), and “obligatory” (required) contradict his relentless pursuit.
 
 
 42.
@@ -1062,7 +1144,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lee says hands-on learning encourages participation and deeper understanding, so it would “expand” engagement.
+
+“Diminish,” “neglect,” and “restrict” are the opposite.
 
 
 43.
@@ -1087,7 +1171,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Bolster” means to strengthen. Buying from local farms helps local economies.
+
+“Undermine” and “overrule” are negative. “Stagnate” means stop growing.
 
 
 44.
@@ -1112,7 +1198,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Commemorates” means honors. The film honors people’s resilience.
+
+“Negates,” “obscures,” and “trivializes” would not honor it.
 
 
 45.
@@ -1143,7 +1231,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Antiquated” means very old or outdated. The text describes old books and nostalgia.
+
+“Celebrated,” “integrated,” and “researched” do not mean old.
 
 
 46.
@@ -1168,7 +1258,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Optimal” means best. A balanced diet supports the best metabolic function.
+
+“Minimal” and “impaired” are negative. “Excessive” means too much.
 
 
 47.
@@ -1193,7 +1285,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Advantageous” means helpful. Johnson argues technology helps by giving access to information.
+
+“Negligible” and “trivial” mean small. “Detrimental” means harmful.
 
 
 48.
@@ -1218,7 +1312,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Promote” means to support. Planting millions of trees supports sustainability.
+
+“Ignore,” “hinder,” and “complicate” are the opposite.
 
 
 49.
@@ -1243,7 +1339,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Introspective” means looking inward. Woolf explored characters’ inner thoughts.
+
+“Verbose” means wordy. “Conventional” contradicts her new technique. “Dramatic” misses the inner focus.
 
 
 50.
@@ -1268,7 +1366,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Innovative” means new and creative. Tobar “ingeniously transformed” the space.
+
+“Reserved” means restrained. “Unintelligible” and “perplexing” mean confusing, which contradicts the praise.
 
 
 51.
@@ -1293,7 +1393,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Enables” means makes possible. Clear delivery makes it possible for the audience to understand.
+
+“Convokes” means calls together. “Enjoins” means orders. “Demurs” means objects.
 
 
 52.
@@ -1318,7 +1420,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Latent” means present but inactive, exactly as defined after the colon.
+
+“Crucial” means important. “Missing” means not present. “Fluctuating” means changing.
 
 
 53.
@@ -1343,7 +1447,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Fluid” means flowing. The shapes capture the movement of water.
+
+“Rigid,” “angular,” and “static” are the opposite of flowing.
 
 
 54.
@@ -1368,7 +1474,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Initiated” means began. The telegraph started an era of instant communication.
+
+“Precluded” (prevented), “concealed,” and “hindered” are the opposite.
 
 
 55.
@@ -1393,7 +1501,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Impervious” means impossible to get through. Shelley did not see the male-dominated industry as closed to her, and she broke through it.
+
+“Fraudulent” (dishonest), “captivating” (charming), and “inscrutable” (hard to understand) do not fit the contrast.
 
 
 56.
@@ -1418,7 +1528,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Ethereal” means light and otherworldly. Her landscapes transport readers to a fantastical realm.
+
+“Urban,” “barren,” and “repetitive” do not suggest a fantastical world.
 
 
 57.
@@ -1443,7 +1555,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Reflect” means to show. Maps showed cultural views and territorial claims.
+
+“Disregard” and “abandon” are the opposite. “Distort” means to twist, which is not suggested.
 
 
 58.
@@ -1468,7 +1582,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Impact” means effect. They study how trade routes affected cultural exchange.
+
+“Delineation” and “demarcation” mean outlining. “Abstraction” means a general idea.
 
 
 59.
@@ -1493,7 +1609,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Deficit” means shortage. The text mentions a deficiency from too little sunlight.
+
+“Surplus,” “abundance,” and “sufficiency” mean enough or more than enough.
 
 
 60.
@@ -1518,7 +1636,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Adaptable” means able to adjust. Child adapted French cooking for American home cooks.
+
+“Intimidated” is not suggested. “Conventional” misses her originality. “Uncompromising” contradicts adapting.
 
 
 61.
@@ -1543,7 +1663,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Overshadowed by” means made less important. Architecture has a minor effect compared with stronger factors.
+
+“Justified by,” “reflected in,” and “equivalent to” miss the comparison.
 
 
 62.
@@ -1568,7 +1690,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Embodies” means represents or gives form to. The cast plays a variety of characters.
+
+“Engulfs” means swallows up. “Motivates” and “incites” mean urge.
 
 
 63.
@@ -1593,7 +1717,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Engender” means to produce or cause. Learning a language produces a deeper cultural appreciation.
+
+“Diminish” and “shirk” (avoid) are the opposite. “Confound” means confuse.
 
 
 64.
@@ -1618,7 +1744,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Dynamic” means full of change and energy. The Renaissance brought new techniques and achievements.
+
+“Stagnant,” “superficial,” and “regressive” contradict the growth.
 
 
 65.
@@ -1643,7 +1771,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Einstein explained gravity as curved space-time.
+
+“Inertia,” “velocity,” and “magnetism” are different physical ideas.
 
 
 66.
@@ -1668,7 +1798,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Facilitated” means made possible. Their social structures supported burials and art.
+
+“Negated,” “undermined,” and “marginalized” are the opposite.
 
 
 67.
@@ -1693,7 +1825,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Differentiation” means division into different roles. Durkheim said societies stay unified through specialized roles.
+
+“Neglect” does not fit. “Convergence” means coming together. “Rigidity” means strictness.
 
 
 68.
@@ -1718,7 +1852,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Intricate” means very detailed. Counterpoint created layers of complexity.
+
+“Sporadic” (occasional), “obsolete” (outdated), and “indiscriminate” (careless) do not fit.
 
 
 69.
@@ -1743,7 +1879,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Catalyzed” means sped up or caused. Roman strategies drove Rome’s rise.
+
+“Disrupted” and “inhibited” are the opposite. “Duplicated” means copied.
 
 
 70.
@@ -1768,7 +1906,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In quantum physics, measurement causes the system to “collapse” into one state.
+
+“Fluctuates,” “expands,” and “integrates” do not describe settling into one state.
 
 
 71.
@@ -1793,7 +1933,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A breakthrough in treatment means the antibiotic-resistant bacterium becomes weak against the drug. “Exhibit fragility” fits.
+
+Choices A, B, and D would not lead to a breakthrough.
 
 
 72.
@@ -1818,7 +1960,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Exacerbate tensions” means make conflicts worse, which leads to unrest and instability.
+
+Choices A, C, and D are positive and contradict the result.
 
 
 73.
@@ -1843,7 +1987,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Enhance” means improve. Digital tools help collaboration and literacy.
+
+“Stifle,” “deter,” and “disregard” are negative.
 
 
 74.
@@ -1868,7 +2014,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Affirms” means states firmly. His conviction is the basis of his initiatives.
+
+“Disputes,” “disapproves,” and “discredits” are the opposite.
 
 
 75.
@@ -1899,7 +2047,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Decode” means to translate a code into meaning. Victor says we cannot fully read biology’s design.
+
+“Simplify,” “hide,” and “copy” do not mean to interpret.
 
 
 76.
@@ -1924,7 +2074,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Retract” means take back. Strong new evidence would force critics to take back their claims.
+
+“Reinforce” and “maintain” are the opposite. “Acknowledge” needs a different object (the new evidence).
 
 
 77.
@@ -1949,7 +2101,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Illuminate” means to shed light on. The film exposes the overlooked impact of inequality.
+
+“Dismiss,” “downplay,” and “negate” are the opposite.
 
 
 78.
@@ -1974,7 +2128,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Superseded by” means outweighed. Other factors have stronger effects than carbon reductions.
+
+“Corroborated by” (confirmed), “linked to,” and “negated by” miss the comparison.
 
 
 79.
@@ -1999,7 +2155,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Escalating” means making worse. Misuse led to resistance, a growing concern.
+
+“Alleviating,” “negating,” and “inhibiting” mean reducing.
 
 
 80.
@@ -2024,7 +2182,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Unassailable” means impossible to challenge. Tange did not see the Western-dominated field as closed to challenge, and he reshaped it.
+
+“Genuine,” “compelling,” and “illegible” do not fit the contrast.
 
 
 81.
@@ -2049,7 +2209,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Widespread” means common. A large share of people could read and write it.
+
+“Careful” and “unintentional” do not fit. “Sporadic” is the opposite.
 
 
 82.
@@ -2074,7 +2236,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Enhanced” means improved. The telescope gave clearer views.
+
+“Restricted,” “misleading,” and “controversial” contradict “clearer.”
 
 
 83.
@@ -2099,7 +2263,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Captivated” means fascinated. The mountains inspired many artists.
+
+“Deterred,” “misguided,” and “bored” are negative.
 
 
 84.
@@ -2124,7 +2290,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Mitigate” means reduce. The methods increase building safety.
+
+“Magnify” is the opposite. “Replicate” means copy. “Overshadow” does not fit.
 
 
 85.
@@ -2149,7 +2317,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Transformed” means changed greatly. His work educated a broad audience.
+
+“Reduced,” “obscured,” and “overshadowed” are negative.
 
 
 86.
@@ -2174,7 +2344,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Outcompete” means beat in competition. Invasive species beat native species, which causes harm.
+
+“Bolster,” “merge with,” and “coexist with” are not devastating.
 
 
 87.
@@ -2199,7 +2371,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Influence” means effect. They study how ancient methods affect durability.
+
+“Incongruence,” “coincidence,” and “disparity” do not mean effect.
 
 
 88.
@@ -2224,7 +2398,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Analytical” means examining closely. Carson made keen observations of ecology.
+
+“Ambitious” misses the observation. “Indifferent” is the opposite. “Speculative” means guessing.
 
 
 89.
@@ -2249,7 +2425,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Elucidate” means to make clear. The experiments clarified authority’s effect on obedience.
+
+“Mitigate” and “exacerbate” mean lessen or worsen. “Disregard” is the opposite.
 
 
 90.
@@ -2274,7 +2452,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Her influence was not “restricted to” America; it reached the world.
+
+“Separated from,” “opposed to,” and “alienated by” do not fit the contrast.
 
 
 91.
@@ -2299,7 +2479,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Conduct” means to carry or transmit. Neurons carry electrical impulses.
+
+“Inhibit,” “discourage,” and “deter” mean block.
 
 
 92.
@@ -2326,7 +2508,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Gathered” here means accumulated. The artwork built up more detail with each stroke.
+
+“Combined” and “created” do not fit. “Improved” is close but misses the idea of building up.
 
 
 93.
@@ -2351,7 +2535,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Avoidable” means able to be prevented. The text lists ways to reduce climate change.
+
+“Undeniable,” “frequent,” and “alarming” do not connect to the strategies for prevention.
 
 
 94.
@@ -2376,7 +2562,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Symbolic” means representing something. The dreams reveal the character’s inner state.
+
+“Arbitrary” means random, which is the opposite. “Constructed” and “baffling” do not fit.
 
 
 95.
@@ -2401,7 +2589,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Exacerbating” means making worse. Greenhouse gases worsen climate change.
+
+“Alleviating,” “stalling,” and “disregarding” do not mean worsening.
 
 
 96.
@@ -2426,7 +2616,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Acknowledge” means accept as true. The evidence may lead researchers to accept that women had important roles.
+
+“Forgo” and “repudiate” mean reject. “Necessitate” means require.
 
 
 97.
@@ -2451,7 +2643,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Extols” means praises. The text calls the report’s view a “recognition.”
+
+“Revokes,” “marginalizes,” and “contradicts” are negative.
 
 
 98.
@@ -2476,7 +2670,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Enhance” means improve. Nature improves mental health.
+
+“Undermine,” “overlook,” and “disregard” are negative.
 
 
 99.
@@ -2501,7 +2697,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Substantial” means large. The methods may save lives.
+
+“Negligible” and “intermittent” mean small or on and off. “Adverse” means harmful.
 
 
 100.
@@ -2526,7 +2724,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Expose” means reveal. His reports brought misconduct to light.
+
+“Conceal” is the opposite. “Exacerbate” and “commend” do not fit.
 
 
 101.
@@ -2551,7 +2751,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Bolstered” means strengthened. Retailers updated to stricter security.
+
+“Relaxed” and “disregarded” are the opposite. “Outsourced” is not stated.
 
 
 102.
@@ -2576,7 +2778,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Repudiates” means rejects. The text calls it a “rejection.”
+
+“Professes” means claims. “Predicts” does not fit. “Recants” means takes back one’s own view.
 
 
 103.
@@ -2601,7 +2805,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Stimulating” means activating. Breakfast boosts metabolism, which is vital for health.
+
+“Impeding,” “dampening,” and “negating” mean slowing.
 
 
 104.
@@ -2626,7 +2832,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pottery is “handmade from” local clay, which fits the traditional techniques.
+
+“Extracted from” refers to taking out. “Signified by” and “contrasted with” do not fit.
 
 
 105.
@@ -2651,7 +2859,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Inconsequential” means not important, matching the definition after the colon.
+
+“Tangible,” “beneficial,” and “fundamental” suggest a real effect.
 
 
 106.
@@ -2676,7 +2886,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Fostering” means encouraging. Libraries provide a space to share ideas.
+
+“Denying,” “diminishing,” and “undermining” are negative.
 
 
 107.
@@ -2701,7 +2913,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Counter” means challenge. The surgical tools challenge the belief that they lacked advanced medicine.
+
+“Champion,” “echo,” and “approve” mean support.
 
 
 108.
@@ -2732,7 +2946,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Withstanding” means enduring. Memories cannot fully endure the wear of time.
+
+“Fighting” and “strengthening” do not fit. “Fading” is the opposite.
 
 
 109.
@@ -2757,7 +2973,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Ameliorate” means improve. Electric vehicles would make the air healthier.
+
+“Contaminate” and “degrade” are the opposite. “Monitor” means watch.
 
 
 110.
@@ -2782,7 +3000,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Influence” means effect. They test whether algorithms improve robots’ abilities.
+
+“Discrepancy,” “similarity,” and “variance” do not mean effect.
 
 
 111.
@@ -2807,7 +3027,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Meticulous” means very careful. Newton methodically questioned and proved.
+
+“Imaginative” misses the method. “Impulsive” and “dogmatic” are the opposite.
 
 
 112.
@@ -2832,7 +3054,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Expose” here means leave open. Weak security leaves weak spots open to attack.
+
+“Rectify” and “mitigate” mean fix or reduce. “Encrypt” means protect.
 
 
 113.
@@ -2857,7 +3081,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Haphazard” means random. The choice of material is far from random; it carries a deeper meaning.
+
+“Aesthetic,” “visible,” and “conserved” do not contrast with having a purpose.
 
 
 114.
@@ -2882,7 +3108,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Incorporates” means includes. The female cast includes a variety of personas.
+
+“Envelops” means wraps around. “Fosters” and “incites” mean encourage.
 
 
 115.
@@ -2907,7 +3135,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Simplistic” means too simple. The claim ignores many examples of sustainable growth.
+
+“Innovative,” “visionary,” and “beneficial” are positive and contradict the criticism.
 
 
 116.
@@ -2932,7 +3162,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Mitigate” means reduce. The goal is to reduce harm.
+
+“Amplify” is the opposite. “Replicate” and “scrutinize” do not fit.
 
 
 117.
@@ -2957,7 +3189,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Enhance” means improve. Active listening leads to stronger relationships.
+
+“Hinder,” “disregard,” and “undervalue” are negative.
 
 
 118.
@@ -2982,7 +3216,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Abolish” means to end. The Proclamation aimed to end slavery.
+
+“Preserve,” “ignore,” and “trivialize” do not fit.
 
 
 119.
@@ -3007,7 +3243,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Discern” means to identify. Sociologists identify the factors that influence people.
+
+“Disregard” is the opposite. “Isolate” and “perpetuate” do not fit.
 
 
 120.
@@ -3032,7 +3270,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Sanctions” here means penalties. Breaking norms brings disapproval to enforce conformity.
+
+“Encouragement” and “accolades” (praise) are the opposite. “Indifference” would not enforce rules.
 
 
 121.
@@ -3057,7 +3297,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Connectivity” means being linked. Cities linked regions through exchange.
+
+“Disconnection,” “stagnation,” and “isolation” are the opposite.
 
 
 122.
@@ -3082,7 +3324,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Garner” means gain. Immersion helps ethnographers gain understanding.
+
+“Jeopardize,” “eradicate,” and “preclude” are negative.
 
 
 123.
@@ -3107,7 +3351,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Complex” means having many connected parts. The text lists predation and symbiosis.
+
+“Chaotic” and “disjointed” suggest disorder. “Simple” is the opposite.
 
 
 124.
@@ -3132,7 +3378,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Green” spaces such as parks improve air quality and health.
+
+“Exclusive,” “congested,” and “isolated” do not provide those benefits.
 
 
 125.
@@ -3157,7 +3405,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Variegated” means varied. The reef is full of biodiversity.
+
+“Simplistic” is the opposite. “Obdurate” means stubborn. “Pugnacious” means aggressive.
 
 
 126.
@@ -3182,7 +3432,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Decline” means drop. More efficient loading made shipping cheaper.
+
+“Stagnation,” “expansion,” and “monopolization” do not fit lower costs.
 
 
 127.
@@ -3207,7 +3459,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Positive reinforcement means encouraging children, so the environment is marked by “praise.”
+
+“Strictness,” “indifference,” and “rivalry” contradict encouragement.
 
 
 128.
@@ -3232,7 +3486,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Constant innovation shows “creativity.”
+
+“Conservation,” “permanence,” and “conformity” contradict fast-changing trends.
 
 
 129.
@@ -3257,7 +3513,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Confine” means to keep within limits. Prisons restrict inmates’ movement.
+
+“Rehabilitate,” “inspire,” and “educate” do not match restricting movement.
 
 
 130.
@@ -3282,7 +3540,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Merge” means combine. The companies combine into a single entity.
+
+“Diversify,” “compete,” and “split” do not mean combine.
 
 
 131.
@@ -3307,7 +3567,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Superior” means higher. They aim to dominate rivals.
+
+“Cooperative,” “subordinate,” and “equivalent” do not mean dominant.
 
 
 132.
@@ -3332,7 +3594,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Prohibit” means forbid. The rules restrict harmful activities.
+
+“Encourage” and “overlook” are the opposite. “Monitor” is weaker than restrict.
 
 
 133.
@@ -3357,7 +3621,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Restricted” means limited. The text mentions “constraints” on women.
+
+“Encouraged” and “diversified” are the opposite. “Ignored” does not mean limited.
 
 
 134.
@@ -3382,7 +3648,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Symbolized” means represented. The games reflected Roman values.
+
+“Rejected,” “interrupted,” and “contradicted” do not fit.
 
 
 135.
@@ -3407,7 +3675,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Embodies” means represents. Prospero’s actions show the play’s themes.
+
+“Trivializes,” “overlooks,” and “disputes” do not fit.
 
 
 136.
@@ -3432,7 +3702,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Fiendish” means wickedly evil, like a demon. The text describes “malevolence” and “the fury of a demon.”
+
+“Friendly” is the opposite. “Disorderly” and “curious” do not fit.
 
 
 137.
@@ -3457,7 +3729,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Underscores” means emphasizes. The grim setting highlights the danger.
+
+“Minimizes,” “disregards,” and “neglects” are the opposite.
 
 
 138.
@@ -3482,7 +3756,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Epitomizes” means is a perfect example of. The long journey shows the butterfly’s skill.
+
+“Obscures,” “diminishes,” and “downplays” are the opposite.
 
 
 139.
@@ -3507,7 +3783,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Confronts” means deals with directly. The novel questions humanity and ethics.
+
+“Avoids,” “dilutes,” and “misinterprets” do not fit.
 
 
 140.
@@ -3532,7 +3810,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Colonizes” means takes over and grows in. The fungus takes over the ant’s body to release spores.
+
+“Restores” and “retains” do not fit. “Annihilates” means destroys completely, which overstates it.
 
 
 141.
@@ -3557,7 +3837,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Correlation” means a connection. Trauma is linked to later disorders.
+
+“Polarity,” “dissimilarity,” and “accretion” do not mean a link.
 
 
 142.
@@ -3582,7 +3864,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Explains” means accounts for. His skill accounts for his lasting popularity.
+
+“Confounds,” “underestimates,” and “condemns” are negative.
 
 
 143.
@@ -3607,7 +3891,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Revolutionizes” means transforms. Hubble’s data greatly improved research.
+
+“Obstructs,” “trivializes,” and “frustrates” are negative.
 
 
 144.
@@ -3632,7 +3918,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Challenged” means questioned. The novel offered new perspectives.
+
+“Accommodated” and “confirmed” are the opposite. “Disregarded” means ignored, which is weaker.
 
 
 145.
@@ -3657,7 +3945,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Facilitated” means made possible. Settling down made complex societies possible.
+
+“Thwarted,” “inhibited,” and “deflated” are the opposite.
 
 
 146.
@@ -3682,7 +3972,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Impeccable” means flawless. The painting is famous for its perspective.
+
+“Flawed” and “rudimentary” are negative. “Exorbitant” means overpriced.
 
 
 147.
@@ -3707,7 +3999,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Erroneous” means full of errors. More precise means fewer errors.
+
+“Pliable,” “punctilious” (very careful), and “capricious” do not contrast with precise.
 
 
 148.
@@ -3732,7 +4026,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Uncover” means reveal. Historians use sources to shed light on the past.
+
+“Trivialize,” “supersede,” and “nullify” do not fit.
 
 
 149.
@@ -3757,7 +4053,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Analyze” means study closely. Anthropologists seek understanding.
+
+“Alienate,” “dismantle,” and “disregard” are negative.
 
 
 150.
@@ -3782,7 +4080,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Influence” means affect. Expectations affect how patients feel.
+
+“Suppress” and “erode” mean reduce. “Disprove” does not fit.
 
 
 151.
@@ -3807,7 +4107,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Dialogue” means conversation. It goes with “cooperation.”
+
+“Competition,” “estrangement,” and “detachment” contradict cooperation.
 
 
 152.
@@ -3832,7 +4134,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Meticulous” means very careful. Many factors require careful planning.
+
+“Advantageous” does not fit. “Rudimentary” means basic. “Obscure” means unclear.
 
 
 153.
@@ -3857,7 +4161,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Blend” means combine. He combines folk and electronic music.
+
+“Isolate,” “segregate,” and “contrast” mean separate.
 
 
 154.
@@ -3882,7 +4188,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Ensuring” means making sure of. The press provides transparency.
+
+“Avoiding,” “lessening,” and “hindering” are the opposite.
 
 
 155.
@@ -3907,7 +4215,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Challenges” means questions or threatens. Renewables move away from fossil fuels.
+
+“Sustains” and “confirms” are the opposite. “Ignores” does not fit.
 
 
 156.
@@ -3932,7 +4242,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Inactive” means present but not working, matching the definition after the colon.
+
+“Crucial” means important. “Absent” means not present. “Fluctuating” means changing.
 
 
 157.
@@ -3957,7 +4269,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Materializes” means gives physical form. His art makes abstract ideas feel almost touchable.
+
+“Shuns,” “suppresses,” and “obscures” are the opposite.
 
 
 158.
@@ -3982,7 +4296,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Utilization” means use. They study how using solar panels affects the grid.
+
+“Innovation,” “disruption,” and “conservation” do not fit.
 
 
 159.
@@ -4007,7 +4323,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Heighten” means increase. Trees would improve the city’s look.
+
+“Undermine,” “disregard,” and “obscure” are negative.
 
 
 160.
@@ -4032,7 +4350,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Pronounced” means strong. They want to know if conditions cause significant changes.
+
+“Negligible,” “moderate,” and “minimal” do not match “significant.”
 
 
 161.
@@ -4057,7 +4377,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Orchestrated” means carefully planned. The breaches were coordinated.
+
+“Restrained,” “anticipated,” and “replicated” do not mean planned.
 
 
 162.
@@ -4082,7 +4404,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Immersive” means absorbing. His details transport readers.
+
+“Auditory,” “visual,” and “tactile” each name only one sense, but he uses many.
 
 
 163.
@@ -4107,7 +4431,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Variability” means change. They study whether angle changes energy output.
+
+“Capacity,” “absorption,” and “composition” do not fit “in energy output.”
 
 
 164.
@@ -4132,7 +4458,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Promotes” means supports. The company aims to reduce carbon.
+
+“Subdues,” “dissuades,” and “befuddles” are negative.
 
 
 165.
@@ -4157,7 +4485,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Her influence is not “limited to” the UK; it is global.
+
+“Isolated to” is not idiomatic. “Regulated by” and “fostered in” do not fit.
 
 
 166.
@@ -4182,7 +4512,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Accelerated” means speeding up. The ice is disappearing at an alarming rate.
+
+“Continuous” misses the speed. “Moderate” and “gradual” contradict the alarm.
 
 
 167.
@@ -4207,7 +4539,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Alignment” means matching up. The mistletoe syncs its flowering with the host.
+
+“Dormancy,” “anticipation,” and “mitigation” do not mean syncing.
 
 
 168.
@@ -4232,7 +4566,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Overlook” means fail to notice. Rushing led investors to miss the risks.
+
+“Magnify,” “evaluate,” and “emphasize” would not lead to losses.
 
 
 169.
@@ -4257,7 +4593,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Intentional” means on purpose. The compartments are not accidental.
+
+“Inherent,” “definitive,” and “cumulative” do not contrast with accidental.
 
 
 170.
@@ -4282,7 +4620,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Facilitate” means make easier. Apps could improve access.
+
+“Hinder,” “saturate,” and “obscure” are negative.
 
 
 171.
@@ -4307,7 +4647,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Efficacy” means effectiveness. They study whether tools increase engagement.
+
+“Disparity,” “discrepancy,” and “deficiency” do not fit.
 
 
 172.
@@ -4332,7 +4674,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Shortage” means lack. The text mentions reduced intake.
+
+“Excess,” “overabundance,” and “adequacy” mean enough or too much.
 
 
 173.
@@ -4357,7 +4701,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Celebrated” means praised. The text calls it an “acknowledgment.”
+
+“Disregarded,” “plagiarized,” and “refuted” are negative.
 
 
 174.
@@ -4382,7 +4728,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Comprises” means consists of. The cast is made up of many characters.
+
+“Engulfs,” “inspires,” and “challenges” do not fit.
 
 
 175.
@@ -4407,7 +4755,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Signified” means indicated. The trend showed a reaction against digital music.
+
+“Suppressed,” “complicated,” and “discredited” do not fit.
 
 
 176.
@@ -4434,7 +4784,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Manifested” means showed. The music showed more harmony.
+
+“Verified” and “proved” mean confirmed. “Evoked” means called up a feeling.
 
 
 177.
@@ -4459,7 +4811,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Extensive” means widespread. A majority could read it.
+
+“Meticulous” and “accidental” do not fit. “Occasional” is the opposite.
 
 
 178.
@@ -4484,7 +4838,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Reassess” means reconsider. The new evidence challenges their views.
+
+“Corroborate” means confirm. “Discredit” and “reject” do not fit.
 
 
 179.
@@ -4509,7 +4865,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Highlight” means emphasize. His reviews praise the restaurant.
+
+“Dismiss,” “undermine,” and “obscure” are negative.
 
 
 180.
@@ -4534,7 +4892,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Embodies” means is an example of. The partnership shows equal involvement.
+
+“Undermines” and “overrides” are negative. “Constructs” does not fit.
 
 
 181.
@@ -4561,7 +4921,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Embraced” here means took on or adopted. The sculpture took on more detail.
+
+“Hugged” and “encased” are too literal. “Discarded” is the opposite.
 
 
 182.
@@ -4586,7 +4948,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Bolster” means strengthen. Better transit would raise satisfaction.
+
+“Marginalize” and “terminate” are negative. “Replicate” does not fit.
 
 
 183.
@@ -4611,7 +4975,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Impact” means effect. They study how automation affects jobs.
+
+“Manifestation,” “divergence,” and “fluctuation” do not mean effect.
 
 
 184.
@@ -4636,7 +5002,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Empathetic” means understanding others’ feelings. This fits her immersive study.
+
+“Apprehensive,” “dispassionate,” and “judgmental” contradict immersion.
 
 
 185.
@@ -4661,7 +5029,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Disregarded” means ignored. Companies preferred tradition at first.
+
+“Acclaimed,” “adopted,” and “endorsed” contradict “initially” and “However.”
 
 
 186.
@@ -4686,7 +5056,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Accept” fits. The tomb may persuade researchers that women had influence.
+
+“Reject” and “contradict” are the opposite. “Necessitate” does not fit.
 
 
 187.
@@ -4711,7 +5083,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Contextualize” means place in context. He links ideas with real examples.
+
+“Bypass,” “trivialize,” and “dispute” are negative.
 
 
 188.
@@ -4736,7 +5110,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Suggests” fits because the link is not yet proven.
+
+“Ignores” and “rebukes” do not fit. “Guarantees” contradicts “yet to be proven.”
 
 
 189.
@@ -4761,7 +5137,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Signified” means marked or indicated. Cubism marked a break from traditional perspective.
+
+“Refuted,” “obscured,” and “denied” do not fit a work that introduced something new.
 
 
 190.
@@ -4786,7 +5164,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Latent” means present but inactive, exactly as the next sentence explains (“present but essentially dormant”).
+
+“Essential” means needed. “Absent” means not present. “Unstable” means changing.
 
 
 191.
@@ -4811,7 +5191,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Diminished by” means made smaller in comparison. Other factors have stronger effects than carbon reductions.
+
+“Bolstered by,” “merged with,” and “enhanced by” do not show the weaker effect.
 
 
 192.
@@ -4836,7 +5218,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Reassess” means reconsider. A surprising result should make conservationists rethink their strategies.
+
+“Fortify” and “augment” mean strengthen. “Abandon” goes too far.
 
 
 193.
@@ -4867,7 +5251,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Comprehend” means understand. Samantha says human understanding falls short.
+
+“Discover,” “fear,” and “explain” do not match “understanding.”
 
 
 194.
@@ -4892,7 +5278,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Influenced” means affected. They study how weather affected crop yields.
+
+“Undermined” is only negative. “Reflected” and “disregarded” do not fit.
 
 
 195.
@@ -4917,7 +5305,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Proficiency” means skill. They study whether e-books improve reading skill.
+
+“Regression,” “stagnation,” and “divergence” do not fit “deeper understanding.”
 
 
 196.
@@ -4942,7 +5332,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Unconventional” means not following tradition. Davis was innovative and borrowed from other genres.
+
+“Predictable,” “cautious,” and “conservative” are the opposite.
 
 
 197.
@@ -4967,7 +5359,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Scrutinized” means examined closely. The reports sparked investigations.
+
+“Suppressed” and “trivialized” would not spark investigations. “Celebrated” does not fit.
 
 
 198.
@@ -4992,7 +5386,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Vibrant” means bright and lively. The painting uses vivid hues to show a sunset.
+
+“Monochrome,” “opaque,” and “muted” contradict vivid color.
 
 
 199.
@@ -5017,7 +5413,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Comprehensive” means wide-ranging. Her work covers teaching, poetry, grammar, and founding a center.
+
+“Utilitarian” means practical. “Divisive” means causing disagreement. “Universal” overstates it.
 
 
 200.
@@ -5042,7 +5440,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Simplistic” means overly simple. Historians thought the art was simple, but new finds show sophistication.
+
+“Complex” is the opposite of the old belief. “Colorful” and “admired” do not set up the contrast.
 
 
 201.
@@ -5067,7 +5467,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Pivotal” means crucial. The wall solidified the East-West divide.
+
+“Fleeting,” “mundane,” and “ambiguous” contradict its importance.
 
 
 202.
@@ -5092,7 +5494,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Inescapable” means unavoidable. The characters are controlled by the past and keep repeating mistakes.
+
+“Invigorating” is positive. “Static” and “orthodox” do not fit repetition they cannot escape.
 
 
 203.
@@ -5117,7 +5521,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Adept” means skillful. The text praises them as “remarkable.”
+
+“Reluctant,” “inefficient,” and “dispassionate” are not remarkable.
 
 
 204.
@@ -5142,7 +5548,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mendel showed how traits pass from parents to offspring, the principle of “inheritance.”
+
+“Evolution,” “photosynthesis,” and “metamorphosis” are different processes.
 
 
 205.
@@ -5167,7 +5575,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Promotes” means encourages. A free press encourages citizen engagement.
+
+“Undermines” and “restricts” are the opposite. “Obliges” means forces.
 
 
 206.
@@ -5192,7 +5602,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Echo” means reflect. The swirls reflect his troubled state of mind.
+
+“Mask,” “distort,” and “trivialize” do not fit.
 
 
 207.
@@ -5217,7 +5629,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Personify” means represent. The Magna Carta still represents democracy and law.
+
+“Evade,” “repudiate,” and “undermine” are negative.
 
 
 208.
@@ -5242,7 +5656,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Reinforce” means strengthen. Atticus, a moral compass, supports the theme of justice.
+
+“Deflect,” “deprecate,” and “contradict” are the opposite.
 
 
 209.
@@ -5267,7 +5683,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Facilitates” means helps. Sharp hearing helps cats hunt.
+
+“Deters,” “undermines,” and “impedes” mean hinder.
 
 
 210.
@@ -5292,7 +5710,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Resonate” means have a deep effect on people. Her works are praised for powerful messages.
+
+“Circumvent,” “confuse,” and “conflict” do not fit.
 
 
 211.
@@ -5317,7 +5737,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Undermined” means weakened. The violence weakened the ideals it claimed to protect.
+
+“Corroborated,” “disseminated,” and “idolized” do not fit.
 
 
 212.
@@ -5342,7 +5764,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Fuels” means drives. Achilles’ anger propels the plot.
+
+“Condenses,” “suspends,” and “meanders” do not mean drive.
 
 
 213.
@@ -5367,7 +5791,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Distorts” means bends out of normal shape. Cubism breaks objects into fragments.
+
+“Pacifies,” “parallels,” and “appropriates” do not fit.
 
 
 214.
@@ -5396,7 +5822,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Comprehend” means understand. Darcy says he understands her feelings.
+
+“Ignore,” “mimic,” and “dismiss” do not fit.
 
 
 215.
@@ -5418,7 +5846,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Corrodes” means slowly destroys. His ambition leads him to tyranny.
+
+“Fortifies,” “enriches,” and “synchronizes” are positive.
 
 
 216.
@@ -5440,7 +5870,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Curtails” means limits. Critics say consensus slows meaningful action.
+
+“Invigorates” and “intensifies” mean strengthen. “Mediates” means help settle.
 
 
 217.
@@ -5465,7 +5897,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Transmute” means change into another form. Plants change light into food.
+
+“Refract,” “reverberate,” and “resonate” are about light or sound, not change.
 
 
 218.
@@ -5490,7 +5924,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Elucidates” means explains clearly. The novel explores teen angst.
+
+“Quenches” and “assuages” mean ease. “Repudiates” means rejects.
 
 
 219.
@@ -5515,7 +5951,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Regulate” means control. The brain and spinal cord coordinate body functions.
+
+“Congest,” “replicate,” and “obfuscate” do not fit.
 
 
 220.
@@ -5537,7 +5975,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Predicates” means asserts or is based on. The theory asserts an immaterial reality exists.
+
+“Attenuates” means weakens. “Circumvents” and “inhibits” do not fit.
 
 
 221.
@@ -5562,7 +6002,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Varied” means different. Globalization helps some countries and hurts others.
+
+“Uniform” is the opposite. “Nonexistent” and “negligible” contradict the effects described.
 
 
 222.
@@ -5587,7 +6029,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Recreating” means rebuilding. Scholars try to rebuild the authors’ original intent.
+
+“Transcribing” means copying. “Embellishing” and “transforming” would change the meaning.
 
 
 223.
@@ -5612,7 +6056,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Expertise” means great skill. They tracked stars and predicted eclipses.
+
+“Ineptitude,” “failure,” and “ignorance” are the opposite.
 
 
 224.
@@ -5637,7 +6083,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Augment” means increase. Testing and refining increases understanding.
+
+“Undermine,” “reject,” and “obscure” are negative.
 
 
 225.
@@ -5662,7 +6110,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Highlights” means shows clearly. Camouflage shows the octopus’s adaptation.
+
+“Impedes,” “jeopardizes,” and “reverses” are negative.
 
 
 226.
@@ -5687,7 +6137,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Influence” means affect. Education and wealth affect mobility.
+
+“Obscure,” “replicate,” and “counteract” do not fit.
 
 
 227.
@@ -5712,7 +6164,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Reflect” means show. The patterns show his emotions and style.
+
+“Suppress,” “imitate,” and “distort” do not fit.
 
 
 228.
@@ -5737,7 +6191,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Cultivate” means build up. Stores want to grow customer interest.
+
+“Alienate,” “disregard,” and “downplay” are negative.
 
 
 229.
@@ -5762,7 +6218,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Curtail” means reduce. Limits reduce reliance on devices.
+
+“Validate,” “perpetuate,” and “exaggerate” would increase reliance.
 
 
 230.
@@ -5787,7 +6245,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Mitigate” means reduce. Rules reduce the spread of invasive species.
+
+“Encourage” and “enhance” are the opposite. “Disregard” does not fit.
 
 
 231.
@@ -5812,7 +6272,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Alleviate” means ease. Mindfulness reduces anxiety.
+
+“Exacerbate” and “provoke” mean worsen. “Imitate” does not fit.
 
 
 232.
@@ -5837,7 +6299,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Optimize” means make the best use of. News groups adapt content for online platforms.
+
+“Withhold,” “degrade,” and “conceal” are negative.
 
 
 233.
@@ -5862,7 +6326,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Diminish” means reduce. Fewer cars reduce emissions.
+
+“Aggravate” and “escalate” mean increase. “Sustain” means keep.
 
 
 234.
@@ -5887,7 +6353,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Projection” means throwing outward. Artists express emotions onto the canvas.
+
+“Suppression,” “imitation,” and “segregation” do not fit expressive art.
 
 
 235.
@@ -5912,7 +6380,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Progressing” means moving forward. Each island brought the Allies closer to Japan.
+
+“Retrograding” means going backward. “Stagnating” means not moving. “Ricocheting” means bouncing.
 
 
 236.
@@ -5937,7 +6407,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Resonates” means connects deeply with readers. This makes her compelling.
+
+“Dwindles,” “fades,” and “disconcerts” would not make her compelling.
 
 
 237.
@@ -5962,7 +6434,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Escalates” means increases. His obsession drives him toward ruin.
+
+“Concedes” does not fit. “Backfires” and “diverges” cannot take “his downfall” as an object.
 
 
 238.
@@ -5987,7 +6461,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Audacity” means boldness. Taking the less traveled road is a bold, unconventional choice.
+
+“Ambiguity,” “conformity,” and “passivity” do not fit an unconventional choice.
 
 
 239.
@@ -6012,7 +6488,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Allowed” means enabled. Tools and social structure helped them adapt.
+
+“Required,” “deterred,” and “restricted” do not fit.
 
 
 240.
@@ -6037,7 +6515,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Succumbed” means gave way. Manual labor gave way to machines.
+
+“Disintegrated,” “escalated,” and “deviated” do not fit.
 
 
 241.
@@ -6062,7 +6542,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Struggle” fits the contrast between his survival instincts and his longing for the past.
+
+“Fascination,” “indifference,” and “disappointment” do not capture the conflict.
 
 
 242.
@@ -6087,7 +6569,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. She uses a wide spectrum of hues, so she has a “fascination with color.”
+
+Choices A, B, and C contradict her use of many colors.
 
 
 243.
@@ -6112,7 +6596,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Facilitated” means helped bring about. European powers competing for control helped the empire break up.
+
+“Overlooked,” “thwarted,” and “condemned” do not fit.
 
 
 244.
@@ -6137,7 +6623,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Collide” means meet and mix. Myth and reality come together.
+
+“Diverge,” “cease,” and “simplify” do not fit creatures coexisting with humans.
 
 
 245.
@@ -6162,7 +6650,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Expanding” means widening. A multiverse widens our view of reality.
+
+“Undermining,” “simplifying,” and “restricting” do not fit.
 
 
 246.
@@ -6187,7 +6677,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Integrated” means closely connected. The magic world is hidden but tied to ours.
+
+“Alienated,” “collided,” and “replaced” do not fit.
 
 
 247.
@@ -6212,7 +6704,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Crucial” means very important. The text lists many key roles NGOs play.
+
+“Limited,” “unimportant,” and “redundant” contradict the list.
 
 
 248.
@@ -6237,7 +6731,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Analyze” means examine closely. Complex layered meanings make the paintings hard to analyze.
+
+“Imitate,” “restore,” and “appraise” do not lead to different interpretations.
 
 
 249.
@@ -6262,7 +6758,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Excessive” means too much. Checks and balances prevent too much power in one place.
+
+“Moderate,” “insufficient,” and “balanced” would not need preventing.
 
 
 250.
@@ -6287,7 +6785,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Compare” fits. People compare their lives to others’, which causes feelings of inadequacy.
+
+“Relate,” “integrate,” and “disassociate” do not lead to that feeling.
 
 
 251.
@@ -6312,7 +6812,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Unearth” means uncover. Archaeologists reveal information about the past.
+
+“Discard,” “distort,” and “withhold” are negative.
 
 
 252.
@@ -6334,7 +6836,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Challenge” means question. Enlightenment thinkers questioned traditional beliefs.
+
+“Preserve” and “reinforce” are the opposite. “Undermine” is too negative for promoting reason.
 
 
 253.
@@ -6359,7 +6863,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Authority” means power. The system stops any branch from gaining too much power.
+
+“Cooperation,” “autonomy,” and “disparity” do not fit.
 
 
 254.
@@ -6384,7 +6890,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Transcend” means rise above. Researchers try to rise above their biases.
+
+“Reinforce” and “exploit” are the opposite. “Dismiss” is too simple.
 
 
 255.
@@ -6409,7 +6917,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Universal” means applying to everything. Scarcity applies to all goods.
+
+“Relative,” “subjective,” and “variable” contradict “all goods.”
 
 
 256.
@@ -6434,7 +6944,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Harmonize” means bring into balance. Yoga integrates body, mind, and spirit.
+
+“Proliferate,” “incite,” and “repel” do not fit.
 
 
 257.
@@ -6459,7 +6971,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Captures” means represents well. The theory shows how motivation changes.
+
+“Stagnates,” “rebukes,” and “contorts” do not fit.
 
 
 258.
@@ -6484,7 +6998,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Subvert” means undermine. Surrealists broke the rules of realistic art.
+
+“Stifle” does not fit. “Corroborate” and “indemnify” do not fit.
 
 
 259.
@@ -6509,7 +7025,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Effusive” means expressing feelings freely. This fits his sensuous imagery.
+
+“Austere,” “pragmatic,” and “mundane” contradict rich imagery.
 
 
 260.
@@ -6536,7 +7054,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Shows” here means appears or is displayed. She stands out like a white dove among crows.
+
+“Puts on” and “impersonates” do not fit. “Presents” is close but suggests a deliberate act.
 
 
 261.
@@ -6561,7 +7081,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Pulsating” means beating in pulses. The beam flashes like a lighthouse.
+
+“Stagnant,” “diffusive,” and “perpetual” do not describe flashes.
 
 
 262.
@@ -6586,7 +7108,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Inception” means beginning. Zero allowed the decimal system to begin.
+
+“Obliteration” and “encumbrance” are negative. “Derivation” means origin from something else.
 
 
 263.
@@ -6611,7 +7135,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Rationalization” means justifying something to remove the conflict.
+
+“Enlightenment,” “stagnation,” and “anarchy” do not fit.
 
 
 264.
@@ -6636,7 +7162,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Unprecedented” means never seen before. This fits a “Golden Age.”
+
+“Reductive,” “obsolete,” and “derivative” are negative.
 
 
 265.
@@ -6661,7 +7189,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Undermines” means weakens. Uncertainty contradicts the idea of exact paths.
+
+“Fulfills,” “magnifies,” and “glorifies” do not fit.
 
 
 266.
@@ -6686,7 +7216,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Emergence” means coming into being. Plate movement formed continents.
+
+“Dissolution,” “stagnation,” and “degradation” do not fit.
 
 
 267.
@@ -6711,7 +7243,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Unruffled” means calm. Victoria speaks of keeping her composure.
+
+“Indignant” and “resentful” mean angry. “Complacent” means smugly satisfied.
 
 
 268.
@@ -6736,7 +7270,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Allay” means calm. She sets fears aside to stay optimistic.
+
+“Succumb,” “exacerbate,” and “provoke” do not fit.
 
 
 269.
@@ -6761,7 +7297,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Commendable” means praiseworthy. William is in awe.
+
+“Haphazard,” “flippant,” and “lamentable” are negative.
 
 
 270.
@@ -6788,7 +7326,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Offshoot” here means offspring. Pearl is Hester’s child.
+
+“Extension,” “consequence,” and “byproduct” do not mean a child.
 
 
 271.
@@ -6813,7 +7353,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Bolster” means support. Friends support each other.
+
+“Undermine,” “disregard,” and “chastise” are negative.
 
 
 272.
@@ -6838,7 +7380,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Astounding” means amazing. George calls it exceptional.
+
+“Rudimentary,” “outdated,” and “negligible” are negative.
 
 
 273.
@@ -6863,7 +7407,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Captivated” means fascinated. The performance was breathtaking.
+
+“Repelled,” “bewildered,” and “unaffected” do not fit.
 
 
 274.
@@ -6888,7 +7434,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Revolutionized” means completely changed. The idea was groundbreaking.
+
+“Impeded,” “simplified,” and “circumvented” do not fit.
 
 
 275.
@@ -6913,7 +7461,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Enhances” means improves. Supporters say it helps the market regulate itself.
+
+“Suppresses,” “trivializes,” and “scandalizes” are negative.
 
 
 276.
@@ -6938,7 +7488,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Outlawed” means made illegal. The Act banned segregation.
+
+“Accelerated” and “tolerated” are the opposite. “Redefined” does not fit.
 
 
 277.
@@ -6963,7 +7515,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Reinforced” means supported. Kepler’s laws supported the heliocentric model.
+
+“Obscured” and “contradicted” are the opposite. “Surpassed” does not fit.
 
 
 278.
@@ -6988,7 +7542,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Complexity” fits the difficult decisions and complex relationships.
+
+“Simplicity,” “clarity,” and “familiarity” do not fit.
 
 
 279.
@@ -7013,7 +7569,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Extract” means draw out. Pandas get nutrients from bamboo.
+
+“Obfuscate,” “revel,” and “defile” do not fit.
 
 
 280.
@@ -7038,7 +7596,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Sanctions” means penalties. Shaming and exclusion are penalties.
+
+“Advancements,” “customs,” and “innovations” are not penalties.
 
 
 281.
@@ -7065,7 +7625,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Mode” means method or manner. She refers to the way he proposed.
+
+“Umbrage” means offense. “Iniquity” means wickedness. “Prospect” means possibility.
 
 
 282.
@@ -7090,7 +7652,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Regulations” means rules. This contrasts with an absolute right to bear arms.
+
+“Concessions,” “liberties,” and “allowances” do not contrast.
 
 
 283.
@@ -7115,7 +7679,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Analyzing” means examining. The next sentence says sociologists analyze structures.
+
+“Overlooking,” “eliminating,” and “controlling” do not fit.
 
 
 284.
@@ -7140,7 +7706,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Strength” fits the benefits that come from networks.
+
+“Deficiencies” and “impediments” are negative. “Resources” is redundant.
 
 
 285.
@@ -7165,7 +7733,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Viewed” fits. Race should be seen as a social construct.
+
+“Upheld,” “rejected,” and “applied” do not fit “as a social construct.”
 
 
 286.
@@ -7190,7 +7760,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Divides” means separates. Power is split into three branches.
+
+“Amalgamates” means combines. “Accumulates” and “galvanizes” do not fit.
 
 
 287.
@@ -7215,7 +7787,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Characterize” means define. The text calls them “defining elements.”
+
+“Unite,” “fragment,” and “differentiate” do not match “defining.”
 
 
 288.
@@ -7240,7 +7814,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Revolutionized” means greatly changed. This fits a big change in interaction.
+
+“Evolved” does not take an object this way. “Disrupted” is too negative. “Stagnated” is the opposite.
 
 
 289.
@@ -7265,7 +7841,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Impactful” means having a strong effect. The exchange enriched societies for centuries.
+
+“Insignificant,” “detrimental,” and “limited” are the opposite.
 
 
 290.
@@ -7290,7 +7868,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Detrimental” means harmful. Barriers cause misunderstandings and block access to services.
+
+“Trivial,” “beneficial,” and “supplementary” do not fit the harm described.
 
 
 291.
@@ -7315,7 +7895,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Solve” fits a mystery with plot twists.
+
+“Publish,” “write,” and “ignore” do not fit.
 
 
 292.
@@ -7340,7 +7922,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Profound” means deep. This depth draws viewers in.
+
+“Superficial,” “negligible,” and “insubstantial” are the opposite.
 
 
 293.
@@ -7365,7 +7949,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Acknowledges” means recognizes. He accepts internal problems but also stresses outside factors.
+
+“Discounts,” “dismisses,” and “downplays” contradict “also.”
 
 
 294.
@@ -7390,7 +7976,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Mitigate” means reduce. The programs reduce inequality.
+
+“Exacerbate” and “reinforce” mean increase. “Dismiss” does not fit.
 
 
 295.
@@ -7415,7 +8003,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Internalize” means absorb. Children absorb language patterns.
+
+“Disregard,” “impede,” and “regress” do not fit.
 
 
 296.
@@ -7440,7 +8030,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Stimulate” means boost. Governments used programs to revive economies.
+
+“Dismantle,” “ignore,” and “aggravate” do not fit.
 
 
 297.
@@ -7465,7 +8057,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Flourishing” means thriving. This fits a renewed interest in the arts.
+
+“Decline,” “stagnation,” and “suppression” are the opposite.
 
 
 298.
@@ -7490,7 +8084,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Curtail” means limit. Leaders limited military power to prevent conflict.
+
+“Enhance,” “promote,” and “expand” are the opposite.
 
 
 299.
@@ -7515,7 +8111,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Superiority” fits. Relativism says one culture should not impose its sense of being better.
+
+“Diversity,” “acceptance,” and “assimilation” do not fit “imposed.”
 
 
 300.
@@ -7540,7 +8138,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Venerative” means showing deep respect. They valued ancient texts.
+
+“Desultory” means unfocused. “Blasé” and “dismissive” mean uninterested.
 
 
 301.
@@ -7567,7 +8167,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Instituted” means started or established. A search had been started.
+
+“Terminated,” “modified,” and “replaced” do not fit.
 
 
 302.
@@ -7592,7 +8194,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Pioneering” means first and leading the way. Her work paved the way.
+
+“Perfunctory,” “meager,” and “ingrained” do not fit.
 
 
 303.
@@ -7617,7 +8221,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Depict” means show. The dance shows the food location.
+
+“Obscure,” “destroy,” and “ignore” do not fit.
 
 
 304.
@@ -7642,7 +8248,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Reconcile” means bring into agreement. This removes the discomfort.
+
+“Publicize,” “discard,” and “intensify” do not fit.
 
 
 305.
@@ -7667,7 +8275,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Depict” means portray. Perspective helped artists show realistic scenes.
+
+“Distort,” “suppress,” and “simplify” do not fit realism.
 
 
 306.
@@ -7692,7 +8302,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Manifest” means show. Symbols show ideas without stating them.
+
+“Obscure,” “dismiss,” and “contradict” do not fit.
 
 
 307.
@@ -7717,7 +8329,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Infer” means figure out from evidence. Historians deduce motives.
+
+“Disregard,” “impede,” and “refute” do not fit.
 
 
 308.
@@ -7742,7 +8356,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Express” means state. Voting shows preferences.
+
+“Suppress,” “dismiss,” and “confuse” do not fit.
 
 
 309.
@@ -7767,7 +8383,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Apprehend” means grasp or understand. Immersion reveals subtle details.
+
+“Overlook,” “distort,” and “contradict” do not fit.
 
 
 310.
@@ -7792,7 +8410,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Arduous” means difficult. Untangling complex matters is hard.
+
+“Dauntless” describes people. “Petty” means trivial. “Effortless” is the opposite.
 
 
 311.
@@ -7819,7 +8439,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Dispel” means drive away. She drives away negativity to stay calm.
+
+“Relish,” “exaggerate,” and “magnify” do not fit.
 
 
 312.
@@ -7844,7 +8466,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Artful” means skillful. Arthur praises her eloquence.
+
+“Timid,” “brash,” and “monotonous” are negative.
 
 
 313.
@@ -7869,7 +8493,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Duration” means length of time. They were apart for a long time.
+
+“Brevity” is the opposite. “Immediacy” and “resolution” do not fit.
 
 
 314.
@@ -7894,7 +8520,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Curved” fits. The columns are slightly curved so they look straight.
+
+“Illuminated,” “painted,” and “shortened” do not create that illusion.
 
 
 315.
@@ -7919,7 +8547,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Bequeathing” means passing on. Organisms pass traits to offspring.
+
+“Removing,” “amalgamating,” and “refurbishing” do not fit.
 
 
 316.
@@ -7944,7 +8574,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Blur” means make less distinct. His mixed techniques mix genres.
+
+“Erase” is too strong. “Reinforce” and “ignore” do not fit.
 
 
 317.
@@ -7969,7 +8601,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Refrain” means hold back. People hold back from helping.
+
+“Benefit,” “escalate,” and “cooperate” do not fit.
 
 
 318.
@@ -7994,7 +8628,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Interaction” means contact. This enables exchange.
+
+“Isolation,” “stagnation,” and “dissolution” block exchange.
 
 
 319.
@@ -8019,7 +8655,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Concentration” means gathering in one place. Some groups get more resources.
+
+“Equalization” and “homogenization” are the opposite. “Distribution” is too neutral.
 
 
 320.
@@ -8044,7 +8682,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Popularized” means made widely understood. His clear language reached the public.
+
+“Obscured,” “mystified,” and “belittled” are negative.
 
 
 321.
@@ -8069,7 +8709,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Forged” means shaped. Relativity shaped our view of reality.
+
+“Disintegrated,” “escalated,” and “unraveled” do not fit.
 
 
 322.
@@ -8094,7 +8736,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Jeopardized” means endangered. Deforestation threatens the balance.
+
+“Augmented,” “revitalized,” and “mitigated” are positive.
 
 
 323.
@@ -8119,7 +8763,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Encapsulated” means captured in brief form. David captures humanist beauty.
+
+“Negated,” “overshadowed,” and “dissolved” do not fit.
 
 
 324.
@@ -8146,7 +8792,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Colossal” means huge. Gatsby’s parties are extravagant.
+
+“Petite,” “subtle,” and “rustic” are the opposite.
 
 
 325.
@@ -8171,7 +8819,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Reciprocal” means each affects the other. Wealth gives access, and access builds wealth, worsening inequality.
+
+“Tortuous,” “tenuous,” and “oblique” do not fit.
 
 
 326.
@@ -8196,7 +8846,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Enigmatic” means mysterious. Dali’s surreal works invite interpretation.
+
+“Peremptory,” “anachronistic,” and “vivacious” do not fit.
 
 
 327.
@@ -8221,7 +8873,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Profound” means deep. The internet greatly changed communication.
+
+“Immaterial,” “questionable,” and “elusive” do not fit.
 
 
 328.
@@ -8246,7 +8900,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Enliven” means make vivid. Icons made sacred stories accessible.
+
+“Complicate,” “tarnish,” and “refute” are negative.
 
 
 329.
@@ -8271,7 +8927,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Tectonic” here means huge and fundamental. Technology dramatically reshaped society.
+
+“Perfunctory,” “vacuous,” and “coterminous” do not fit.
 
 
 330.
@@ -8296,7 +8954,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Succinct” means brief and clear. Critics praised its precision.
+
+“Prolific” means writing a lot. “Extraneous” means unneeded. “Terse” is brief but often rude, which does not fit praise.
 
 
 331.
@@ -8321,7 +8981,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Poignant” means deeply moving. His speeches evoked emotion.
+
+“Trivial,” “superficial,” and “indolent” are negative.
 
 
 332.
@@ -8346,7 +9008,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Detrimental” means harmful. She calls for reforms.
+
+“Fortuitous” and “beneficial” are positive. “Disinterested” means neutral.
 
 
 333.
@@ -8371,7 +9035,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Fulfillment” means satisfaction. It goes with “joy.”
+
+“Resignation,” “disappointment,” and “dissatisfaction” are negative.
 
 
 334.
@@ -8398,7 +9064,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Recognize” here means officially accept. Lincoln urges accepting and supporting the new government.
+
+“Identify,” “realize,” and “appreciate” do not mean official acceptance.
 
 
 335.
@@ -8423,7 +9091,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Supplying” means providing. An energy source provides for people’s needs.
+
+“Obtaining,” “exhausting,” and “donating” do not fit.
 
 
 336.
@@ -8448,7 +9118,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Utilized” means used. Earlier historians also used mirror metaphors.
+
+“Gathered” does not fit. “Celebrated” overstates it. “Eschewed” means avoided.
 
 
 337.
@@ -8473,7 +9145,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Traditional” methods contrast with the contemporary themes (“yet”).
+
+“Unrefined” is negative. “Sweeping” does not fit. “Innovative” removes the contrast.
 
 
 338.
@@ -8498,7 +9172,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Recharge” means regain energy. Tired workers rest.
+
+“Reserve” and “resurrect” do not fit. “Enliven” needs an object.
 
 
 339.
@@ -8523,7 +9199,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Definitive” means certain. Scientists do not expect proof, though life is possible.
+
+“Pedantic,” “erroneous,” and “variegated” do not fit.
 
 
 340.
@@ -8548,7 +9226,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Generating” means creating. His rigid materials create a sense of flowing fabric.
+
+“Withholding,” “destabilizing,” and “recalling” do not fit.
 
 
 341.
@@ -8573,7 +9253,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Phenomenon” means an observable trend. The data show a change over time.
+
+“Coincidence,” “event,” and “activity” do not describe a long trend.
 
 
 342.
@@ -8598,7 +9280,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Watch” alone is enough. The other choices are redundant.
+
+“Watch and observe,” “observe to see,” and “visually watch” repeat the same idea.
 
 
 343.
@@ -8623,7 +9307,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Guard” means protect. This contrasts with the surprising decision to give power back.
+
+“Value” is weaker. “Shirk” and “misuse” do not fit.
 
 
 344.
@@ -8645,7 +9331,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Formidable” means intimidating. Looking larger makes an animal more threatening.
+
+“Impassive,” “obsequious,” and “abrasive” do not fit.
 
 
 345.
@@ -8667,7 +9355,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Allegorical” means symbolic. The story represents self-discovery.
+
+“Apocryphal” means of doubtful truth. “Anecdotal” means based on stories. “Allusive” means making references.
 
 
 346.
@@ -8689,7 +9379,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Adaptable” fits. Not all trees can thrive everywhere.
+
+“Edible,” “visible,” and “portable” do not fit.
 
 
 347.
@@ -8711,7 +9403,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Exhibited” means showed. Faulkner’s novels showed world-building early.
+
+“Revisited” is wrong because it came before. “Renounced” is the opposite. “Corroborated” does not fit.
 
 
 348.
@@ -8733,7 +9427,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Irresistible” means too appealing to refuse. Good communication makes proposals compelling to clients.
+
+“Charismatic” describes people. “Attractive” and “fascinating” are weaker and less suited to persuasion.
 
 
 349.
@@ -8755,7 +9451,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Disputed” means challenged. Specialists argue the changes were intentional.
+
+“Corroborated” is the opposite. “Expounded” and “hyperbolized” do not fit.
 
 
 350.
@@ -8777,7 +9475,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Longevity” means long life. Tools from centuries ago are still used.
+
+“Meticulousness,” “notoriety,” and “validation” do not fit.
 
 
 351.
@@ -8799,7 +9499,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Engagement with” means responding to. She responded directly to Jean de Meun.
+
+“Denial of,” “obedience to,” and “fervor for” do not fit.
 
 
 352.
@@ -8821,7 +9523,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Derivative” means imitating another work. These shows used Weiner’s technique.
+
+“Multifaceted” and “needless” do not fit. “Identical” is too strong.
 
 
 353.
@@ -8843,7 +9547,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Galvanized” here means stimulated with electricity. Duchenne used electric current on facial muscles.
+
+“Surged” and “embalmed” do not fit. “Incited” means urged.
 
 
 354.
@@ -8865,7 +9571,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Occupation” here means obsession. He kept staring at the characters until it made him ill.
+
+“Invasion” and “tenure” do not fit. “Amusement” contradicts “perplexing.”
 
 
 355.
@@ -8890,7 +9598,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Fine” means handsome here, matching “remarkably handsome in his youth.”
+
+“Adequate,” “reasonable,” and “light” do not fit.
 
 
 356.
@@ -8915,7 +9625,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Commit” here means give or spend time.
+
+“Entrust” and “pledge” suggest a promise. “Institutionalize” does not fit.
 
 
 357.
@@ -8937,7 +9649,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Proponents” means supporters. Famous writers supported the farm.
+
+“Historians” does not fit. “Manipulators” and “detractors” are negative.
 
 
 358.
@@ -8959,7 +9673,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Convergence” means coming together. Her work blends European and American cultures.
+
+“Disclosure” does not fit. “Muddling” and “tumult” are negative.
 
 
 359.
@@ -8981,7 +9697,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Satisfying” fits his personal favoritism for the book.
+
+“Embellished,” “perplexing,” and “flamboyant colorful” do not show favoritism.
 
 
 360.
@@ -9003,7 +9721,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Ridiculed” means mocked. Two centuries ago, the idea was treated as absurd.
+
+“Disseminated” and “promulgated” mean spread. “Disbelieved” is close but weaker than the strong dismissal implied.
 
 
 361.
@@ -9025,7 +9745,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Uniform” means the same throughout, so ads need no tailoring.
+
+“Immense,” “vast,” and “uncomplicated” do not explain why no tailoring is needed.
 
 
 362.
@@ -9047,7 +9769,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Outlandish” means strange. His whims include buying books he never reads.
+
+“Legendary,” “indescribable,” and “magnified” do not fit.
 
 
 363.
@@ -9072,7 +9796,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Character” here means a reference or recommendation from the magistrate.
+
+“Idiosyncrasy,” “temperament,” and “personality” describe personal traits.
 
 
 364.
@@ -9094,7 +9820,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Flourish” means thrive. The factors that let the reef thrive are changing.
+
+“Diminish” and “succumb” are the opposite. “Extend” does not fit.
 
 
 365.
@@ -9116,7 +9844,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Issued” means officially given out. A bank issues credit cards.
+
+“Dispatched,” “consigned,” and “allocated” do not fit.
 
 
 366.
@@ -9138,7 +9868,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Endow” means give money to. Her estate funded charities.
+
+“Enforce,” “concede,” and “accord” do not fit.
 
 
 367.
@@ -9160,7 +9892,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Removing” here means moving furniture to her new house.
+
+“Detaching,” “dismissing,” and “separating” do not fit.
 
 
 368.
@@ -9182,7 +9916,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Reproachfully” means with disapproval. Poirot is offended at the suggestion.
+
+“Indifferently,” “dully,” and “compassionately” do not fit.
 
 
 369.
@@ -9204,7 +9940,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Concentration” means amount in a given space. Salt affects the levels of compounds.
+
+“Attentiveness,” “dedication,” and “centralization” do not fit.
 
 
 370.
@@ -9237,7 +9975,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “A void” means an empty space, matching “silent space between two worlds.”
+
+“Useless,” “forgotten,” and “incomplete” do not mean empty.
 
 
 371.
@@ -9262,7 +10002,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Antagonistic” means hostile. The text calls it vilifying, fractious, and adversarial.
+
+“Proactive,” “unbiased,” and “lackadaisical” do not fit.
 
 
 372.
@@ -9287,7 +10029,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Meager” means small. Eight votes contrasts with Roosevelt’s 88.
+
+“Tremendous,” “illustrious,” and “praiseworthy” are the opposite.
 
 
 373.
@@ -9312,7 +10056,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Disgruntled” means dissatisfied. It goes with “depressed.”
+
+“Deceitful,” “dynamic,” and “dominant” do not fit.
 
 
 374.
@@ -9337,7 +10083,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Scorn” means contempt. The paper was rejected by fifteen journals.
+
+“Jubilation” and “consideration” are positive. “Impatience” does not fit.
 
 
 375.
@@ -9362,7 +10110,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Refine” here means improve understanding.
+
+“Purify” and “filter” are too literal. “Explain” does not fit.
 
 
 376.
@@ -9387,7 +10137,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Undeniable” means certain. Eliot himself acknowledged the influence.
+
+“Tentative” and “possible” are too weak. “Incredible” does not fit.
 
 
 377.
@@ -9412,7 +10164,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Dissimilar” means different. Ads hide important differences.
+
+“Interchangeable” and “exchangeable” mean the same. “Vocal” does not fit.
 
 
 378.
@@ -9437,7 +10191,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Since speeding is a beloved tradition and they followed public demand, they “rejected” harsher penalties.
+
+“Endorsed,” “considered,” and “corroborated” contradict public demand.
 
 
 379.
@@ -9462,7 +10218,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Contain” means hold back. The movement aimed to restrain consumerism and make society more rational.
+
+“Elevate” and “enjoy” do not fit. “Compromise” does not fit.
 
 
 380.
@@ -9487,7 +10245,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Adept” means skilled. Whales navigate precisely.
+
+“Docile,” “advantageous,” and “precocious” do not describe skill.
 
 
 381.
@@ -9512,7 +10272,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Exerted” means applied. Constantinople had a powerful cultural pull.
+
+“Defended,” “restrained,” and “thwarted” do not fit.
 
 
 382.
@@ -9537,7 +10299,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Registering” means recording. The coils count each car.
+
+“Preparing,” “inscribing,” and “transmitting” do not fit.
 
 
 383.
@@ -9562,7 +10326,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Stirred” here means moved or inspired. It drove the community to yells and tears.
+
+“Forced,” “transformed,” and “disturbed” do not fit.
 
 
 384.
@@ -9587,7 +10353,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Incorporating” means including. Teachers add other subjects to their history lessons.
+
+“Vindicating,” “imprinting,” and “corroborating” do not fit.
 
 
 385.
@@ -9609,7 +10377,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Prevent” fits. The two-point belt often failed to stop internal injuries.
+
+“Disrupt,” “analyze,” and “benefit” do not fit.
 
 
 386.
@@ -9634,7 +10404,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Must” expresses necessity, which emphasizes how urgent protecting the planet is.
+
+“Can,” “will,” and “might” express ability, prediction, or possibility.
 
 
 387.
@@ -9659,7 +10431,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Obtrusive” means pushy and noticeable. “Conspicuous” fits the drunk man’s noticeable behavior.
+
+“Obvious” is close but weaker. “Deplorable” and “inevitable” do not fit.
 
 
 388.
@@ -9684,7 +10458,9 @@ Skill: Words in Context
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Robust” means thorough. A full understanding of environmental effects is needed.
+
+“Vigorous,” “sturdy,” and “tough” describe physical strength or effort.
 
 
 389.
@@ -9709,7 +10485,9 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Abstraction” here means being lost in thought. The donkey did not notice the command.
+
+“Generalization,” “hypothesis,” and “intention” do not fit.
 
 390.
 
@@ -9733,7 +10511,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Inclusivity” means making everyone feel included. Students who feel valued participate more.
+
+“Anonymity,” “homogeneity,” and “passivity” do not fit.
 
 
 391.
@@ -9758,7 +10538,9 @@ Skill: Words in Context
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Facilitated” means made possible. Their social structures supported burials and art.
+
+“Negated,” “undermined,” and “marginalized” are the opposite.
 
 392.
 
@@ -9782,6 +10564,8 @@ Skill: Words in Context
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Catalyzed” means sped up or caused. Rome’s strategies drove its rise.
+
+“Disrupted” and “inhibited” are the opposite. “Duplicated” means copied.
 
 `});
