@@ -112,7 +112,7 @@ SATLibrary.manifest([
   { file: 'bank-american-study-functions-function-notation.js', v: '5', added: '2026-11-08' },
   { file: 'bank-american-study-inferences.js', v: '4', added: '2026-11-08' },
   { file: 'bank-american-study-linear-equations.js', v: '6', added: '2026-11-08' },
-  { file: 'bank-american-study-linear-functions.js', v: '6', added: '2026-11-08' },
+  { file: 'bank-american-study-linear-functions.js', v: '7', added: '2026-11-08' },
   { file: 'bank-american-study-linear-inequalities.js', v: '5', added: '2026-11-08' },
   { file: 'bank-american-study-linear-system-of-equations.js', v: '5', added: '2026-11-08' },
   { file: 'bank-american-study-lines-angles.js', v: '4', added: '2026-11-08' },
