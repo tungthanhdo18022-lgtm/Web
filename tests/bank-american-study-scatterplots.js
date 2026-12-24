@@ -34,7 +34,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The points rise from left to right, so the slope is positive. The line crosses the y-axis below 0, so the y-intercept is negative: y = 1.41x − 560.
 
 
 2.
@@ -59,7 +59,7 @@ Skill: Scatterplots
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The slope is the change in temperature per unit of x. x is measured in millions of years, so the temperature changes about 0.19 °C per million years.
 
 
 3.
@@ -84,7 +84,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The points fall as time increases, so the slope is negative. Estimating from the graph, the trend starts near 400 miles and drops about 12 miles per hour of travel, so y = −12x + 400.
 
 
 4.
@@ -109,7 +109,7 @@ Skill: Scatterplots
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Estimate the slope from two points near the trend line: the cost rises about 75 dollars per hour.
 
 
 5.
@@ -136,7 +136,7 @@ Skill: Scatterplots
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. A point above the line of best fit has an actual value greater than predicted. Counting the points above the line gives 6.
 
 
 6.
@@ -161,7 +161,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The line rises from left to right (positive slope) and starts near 73% at x = 0. p(x) = 3x + 73 matches.
 
 
 7.
@@ -178,7 +178,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Compare each point with the line of best fit. A point below the line has an actual value less than predicted. Counting such points on the graph gives 4.
 
 
 8.
@@ -205,7 +205,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The population decreases over time, so the slope is negative. At x = 0 the line is near 13.8. y = 13.8 − 1.4x matches.
 
 
 9.
@@ -230,7 +230,9 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The points curve upward, growing faster over time: exponential growth with a factor a little more than 1. Starting near 16 and growing about 14% per year: y = 16(1.14)^x.
+
+A is negative. B decays. D grows far too fast.
 
 
 10.
@@ -255,7 +257,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The slope −1.71 means that for each 1-degree increase in latitude L, the predicted temperature T drops 1.71 °F.
 
 
 11.
@@ -280,7 +282,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Saint Paul Island is at (57.2, 35). Count the points that are both to the right of 57.2 and above 35 on the graph: 6.
 
 
 12.
@@ -305,7 +307,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Follow the curve to x = 20 hours. It levels off near 700 billion.
 
 
 13.
@@ -330,7 +332,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Extending the downward trend to a price of 295 dollars gives about 300 thousand printers, or 300,000.
 
 
 14.
@@ -355,7 +357,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The most accurate prediction is the point that lies on (or closest to) the line. That point has a total fat of about 60 g.
 
 
 15.
@@ -378,7 +380,7 @@ Skill: Scatterplots
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A circle (pie) graph shows each category as a percent of the whole.
 
 
 16.
@@ -395,7 +397,7 @@ Skill: Scatterplots
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. The point that lies closest to the line of best fit has x = 8.
 
 
 17.
@@ -420,7 +422,9 @@ Skill: Scatterplots
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The points rise in a straight-line pattern, so the model is linear with a positive slope. y = −374 + 0.7x is the only increasing linear choice.
+
+A and B are exponential. C has a negative slope.
 
 
 18.
@@ -445,7 +449,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Moving every point up 3 units moves the line of best fit up 3 units too, so its y-intercept increases by 3.
 
 
 19.
@@ -470,7 +474,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Spending everything on daffodils means 0 tulips: the point on the daffodil axis. From the graph, that is 60 daffodil bulbs. (Check: 60 × 0.50 = 30 dollars, the same as 20 tulips × 1.50.)
 
 
 20.
@@ -487,7 +491,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. Compare each point with the line of best fit. A point above the line has an actual value greater than predicted. Counting such points on the graph gives 4.
 
 
 21.
@@ -512,7 +516,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. At x = 0, 1, 2, 3 the points are about 1, 3, 9, 27: each value triples. y = 3^x.
 
 
 22.
@@ -537,7 +541,7 @@ Skill: Scatterplots
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The cost at A is greater than at B for 4 car models, read from the scatterplot.
 
 
 23.
@@ -562,7 +566,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Check each farm: crops ÷ animals must be between 1.5 and 2. From the graph, 3 farms meet this.
 
 
 24.
@@ -579,7 +583,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. Compare each point with the line of best fit. A point below the line has an actual value less than predicted. Counting such points on the graph gives 5.
 
 
 25.
@@ -604,7 +608,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The data form a U shape that crosses the y-axis near 12.5. All choices share 0.9x² − 6.5x, so the constant term must be 12.5.
 
 
 26.
@@ -629,7 +633,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Compare each point with the line of best fit. A point above the line has an actual value greater than predicted. Counting such points on the graph gives 4.
 
 
 27.
@@ -654,7 +658,9 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The amount starts at 100% and drops by about 32% each hour, keeping 68%. y = 100(0.68)^x.
+
+A and B start at 680%. D grows.
 
 
 28.
@@ -679,7 +685,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line underpredicts where the actual point is above the line. Of the choices, only 2007's point is above the line.
 
 
 29.
@@ -704,7 +710,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Compare each point's vertical distance from the line. The point (10, 6) is farthest from the line.
 
 
 30.
@@ -721,7 +727,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4. The line predicts more than the actual population where the point is below the line. Counting those years gives 4.
 
 
 31.
@@ -746,7 +752,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The points rise steeply, about 2 units of y per unit of x, and the line starts near 0. y = 2.15x + 0.2.
 
 
 32.
@@ -763,7 +769,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 6. Compare each point with the line of best fit. A point below the line has an actual value less than predicted. Counting such points on the graph gives 6.
 
 
 33.
@@ -780,7 +786,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. Compare each point with the line of best fit. A point above the line has an actual value greater than predicted. Counting such points on the graph gives 5.
 
 
 34.
@@ -803,7 +809,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The yield must increase up to a pH of 6.8 and then decrease. Scatterplot C rises to a peak at 6.8 and then falls.
 
 
 35.
@@ -820,7 +826,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 30. Read the point at x = 4 on the graph: y = 30 pounds.
 
 
 36.
@@ -845,7 +851,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Test a point: at x = 4 the data are near y = 4, and (1/4)(16) = 4. At x = 6, (1/4)(36) = 9, matching the graph.
 
 
 37.
@@ -862,7 +868,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 5. Compare each point with the line of best fit. A point below the line has an actual value less than predicted. Counting such points on the graph gives 5.
 
 
 38.
@@ -887,7 +893,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Participation falls about 2.5 percentage points per week across the leagues. Spread over the 108 players, that is roughly 2.5 players leaving each week.
 
 
 39.
@@ -904,7 +910,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3/4. The model overestimates where the actual point is below the curve. 9 of the 12 points are below the curve: 9/12 = 3/4.
 
 
 40.
@@ -929,7 +935,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Find the point farthest to the right (greatest body weight). Its brain weight is 140 grams.
 
 
 41.
@@ -954,6 +960,6 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The line falls from left to right (negative slope) and crosses the y-axis near 31. y = −12.4x + 31.
 
 `});
