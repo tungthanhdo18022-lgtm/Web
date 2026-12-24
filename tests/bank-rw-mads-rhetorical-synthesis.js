@@ -1041,7 +1041,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is an example of a nickname. A gives one: Tristan Otto, a Tyrannosaurus in Berlin.
+
+B and D speak generally or leave out the nickname. C gives no nickname.
 
 35.
 
@@ -1072,7 +1074,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a similarity. D says both contain vitamin C.
+
+A and C mention only one vegetable. B mentions neither.
 
 36.
 
@@ -1096,7 +1100,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a difference. D contrasts temperatures: the South Pole never goes above −12.3°C, while the North Pole goes above freezing.
+
+A gives only one side's numbers. B is a similarity. C isn't a clear difference.
 
 37.
 
@@ -1126,7 +1132,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the main ingredients plus the high output of Portland cement. C names limestone, clay, and gypsum and gives 80.5 million tons, 14.1 million more than in 2010.
+
+A and B leave out ingredients. D leaves out the output.
 
 38.
 
@@ -1154,7 +1162,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Scope means how much he made. A says Mater was one of more than two thousand works.
+
+B, C, and D focus on materials or the auction price.
 
 39.
 
@@ -1178,7 +1188,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience wants more innovation. C presents Mayo's theory as a way to increase innovation through more freedom and less repetition.
+
+A suggests his theory leads to little innovation. B and D bring up stress.
 
 40.
 
@@ -1204,7 +1216,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The audience already knows the MBC project, so it needs only a brief link to Walker before discussing his career.
+
+A and B focus on his death. D explains the project, which the audience already knows.
 
 41.
 
@@ -1238,7 +1252,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is a specific example of a municipal service. C names water treatment.
+
+A, B, and D give facts about Huazalingo but no example of a service.
 
 42.
 
@@ -1269,7 +1285,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to contrast subject matter. C contrasts a political scene with a tranquil, everyday one.
+
+A and B are about technique. D is about dates.
 
 43.
 
@@ -1302,7 +1320,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is a difference between the two genera. D contrasts the monogamous quail-plover with polyandrous Turnix birds.
+
+A, B, and C don't contrast the genera.
 
 44.
 
@@ -1334,7 +1354,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to explain the process. A says photosynthesis turns light energy into chemical energy and where it happens.
+
+B wrongly says chlorophyll makes glucose by itself. C is incomplete. D misstates the equation.
 
 45.
 
@@ -1358,7 +1380,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is a specific example. B names a show and describes it: a 10-hour real-time train ride.
+
+A, C, and D speak about the genre in general.
 
 46.
 
@@ -1382,7 +1406,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is both how rain forms and a main use. C explains droplets combining and falling, then names rain as a source of freshwater.
+
+A gives only the process. B and D give only uses.
 
 47.
 
@@ -1415,7 +1441,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is hydro power's variety and its impact. D lists the three types and describes the effects on ecosystems and communities.
+
+A and B don't show variety. C shows variety but no impact.
 
 48.
 
@@ -1449,7 +1477,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is the sequence from ocean to rain: evaporation, condensation into clouds, then precipitation.
+
+A, C, and D start from the wrong point or put the steps in the wrong order.
 
 49.
 
@@ -1483,7 +1513,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The audience already knows Olivia James, so the sentence introduces the song: its genre and the mood her vocals create.
+
+B doesn't name the artist. C focuses on awards. D focuses on the artist rather than the song.
 
 50.
 
@@ -1514,7 +1546,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is examples of methods' functions within different fields. C gives one function for each field.
+
+A gives only two. B gives only teaching. D gives no examples.
 
 51.
 
@@ -1544,7 +1578,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is to explain what a sky island is. C defines it and gives an example.
+
+A and B don't define it. D describes the Santa Catalinas without saying the term is being defined.
 
 52.
 
@@ -1570,7 +1606,7 @@ C. Titanic Disaster is one of the most famous tragedies in modern history, which
 
 D. Leonardo DiCaprio and Kate Winslet were the main actor and actress in The Titanic (1997).
 
-Answer: A
+Answer: B
 
 Domain: Expression of Ideas
 
@@ -1578,7 +1614,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The audience already knows about the sinking, so the sentence should introduce the 1997 film: its stars and its status as a classic.
+
+A (the old key) and C focus on the ship's sinking, which the audience already knows. D gives only the actors.
 
 53.
 
@@ -1602,7 +1640,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. For a beginner audience, C gives one clear difference: saltwater tanks need much more stable temperatures.
+
+A, B, and D talk about diet or plants, and A and D aren't fully supported.
 
 54.
 
@@ -1626,7 +1666,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. To specify the theory is to state what it says: mechanized manufacturing, including steam power and factories, drove the Industrial Revolution's economic boom.
+
+A doesn't connect to the theory. B names the theory without saying what it claims. D describes the limits of earlier production.
 
 55.
 
@@ -1650,7 +1692,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The goal is comparing thermal systems. D gives the Artemis Lander's wider range and says its system is more robust than the Selene Rover's.
+
+A ties the difference to mission length. B and C don't compare thermal systems.
 
 56.
 
@@ -1674,7 +1718,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is why reforestation matters in the Amazon. C names both reasons: biodiversity and carbon absorption.
+
+A focuses on deforestation. B is general. D focuses on organizations.
 
 57.
 
@@ -1698,7 +1744,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is why the wall was built: to defend against northern invasions.
+
+A, C, and D describe size, history, or design.
 
 58.
 
@@ -1722,7 +1770,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The goal is Agra's historical importance to the empire. B says it was the most renowned Mughal capital.
+
+A, C, and D are about the empire generally.
 
 59.
 
@@ -1754,7 +1804,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. An opening narrative sentence should tell what happened: in 1912 the Titanic sank on its maiden voyage, a famous tragedy.
+
+B is vague and ungrammatical. C doesn't mention the sinking. D focuses on its legacy.
 
 60.
 
@@ -1778,7 +1830,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is to begin a narrative about collecting Wolffia maculata. A sets the scene with date, place, and the specimen.
+
+B and C compare two samples. D is about the herbarium.
 
 61.
 
@@ -1802,7 +1856,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is the different years. C gives both: 1970 and 2011.
+
+A contrasts genres. B and D give no years.
 
 62.
 
@@ -1826,7 +1882,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The goal is Cowdrey's gold medals. C gives the number: thirteen.
+
+A is about Möller. B and D give no gold-medal count for him.
 
 63.
 
@@ -1856,7 +1914,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The goal is a definition plus examples. A defines the term and lists bulk carriers, cruise liners, and oil tankers.
+
+B, C, and D focus on capacity or Belgium.
 
 64.
 
@@ -1888,7 +1948,9 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A common concern about geothermal plants is the bad smell. D addresses it: filtration systems prevent the odor.
+
+A, B, and C aren't concerns; they're about location, fuel, or lifespan.
 
 65.
 
@@ -1918,5 +1980,7 @@ Skill: Rhetorical Synthesis
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. For someone unfamiliar with Egypt's dynasties, B explains who Narmer was: he unified Egypt around 3100 B.C. and became its first ruler.
+
+A covers the whole dynasty. C adds an unsupported claim about his tomb. D assumes background knowledge.
 `});
