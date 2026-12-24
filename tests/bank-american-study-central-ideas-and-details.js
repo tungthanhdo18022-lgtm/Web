@@ -35,7 +35,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Désirée senses “something in the air menacing her peace,” and then notices “an awful change in her husband’s manner”: he speaks “with averted eyes,” and the “old love-light” seems gone. The main idea is that she grows aware of a disturbing change in her husband.
+
+Choice A is wrong because the text says nothing about his health. Choice C is wrong because she “dared not ask him to explain,” and infidelity is never mentioned. Choice D is wrong because she expresses no regret about communication.
 
 
 2.
@@ -68,7 +70,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The ship is driven by a loud “blast,” and there is mist, snow, “wondrous cold,” floating ice “mast-high,” and a “dismal sheen.” These details describe harsh and dangerous conditions on a stormy voyage.
+
+Choice A contradicts the stormy, cold details. Choice C is wrong because the speaker is in the icy scene, not lamenting leaving it. Choice D is wrong because no safe arrival is described.
 
 
 3.
@@ -95,7 +99,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says “Everything was in confusion in the Oblonskys’ house” because the wife discovered the husband’s affair with the governess. So the household is in turmoil because of his indiscretion.
+
+Choice A is wrong because the family feels they have less in common than strangers in an inn. Choices C and D misread the “stray people,” who are only part of a comparison, not real people causing problems.
 
 
 4.
@@ -120,7 +126,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator directly describes Jordan as “a slender, small-breasted girl, with an erect carriage.”
+
+Choices A and D contradict this physical description. Choice C is wrong because her face is described as “discontented,” not cheerful.
 
 
 5.
@@ -145,7 +153,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Bernard is an “outsider” who “longed to belong,” but his differences “kept him perpetually on the fringes.” His main struggle is his inability to find a sense of belonging.
+
+Choice A is wrong because he wants to fit in, not to accept his individuality. Choices B and C mention power and challenging norms, which the passage does not discuss.
 
 
 6.
@@ -170,7 +180,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The fire “burned brightly,” the lights have a “soft radiance,” the chairs “embraced and caressed us,” and there was a “luxurious after-dinner atmosphere.” The room is luxurious and comfortable.
+
+Choices A, C, and D contradict these warm, bright, comfortable details.
 
 
 7.
@@ -195,7 +207,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Jim “couldn’t see no sense in the most of it,” which shows he is skeptical. But he “was satisfied, and said he would do it all just as I said,” which shows he is willing to follow Huck’s lead.
+
+Choice B is wrong because Jim does not show enthusiasm or add his own ideas. Choice C is wrong because he agrees to follow Huck’s plan. Choice D is wrong because he cares enough to insist on starting fresh.
 
 
 8.
@@ -220,7 +234,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says Mrs. Tulliver had a talent for “saying things which drove him in the opposite direction to the one she desired.” Her words push her husband away from what she wants.
+
+Choice A says the opposite. Choice C is not supported; she is not described as careful. Choice D is wrong because she “retained” this habit for thirteen years, so it has not changed.
 
 
 9.
@@ -254,7 +270,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The speaker lists ways others may hurt her (“shoot me with your words,” “cut me with your eyes”), but says “still, like air, I’ll rise.” The main idea is her refusal to be defeated by others’ hurtful words and actions.
+
+Choice A is wrong because she does not talk about striking back. Choice B is wrong because forgiveness is not mentioned. Choice D takes “rise” too literally; the poem is not about flying.
 
 
 10.
@@ -279,7 +297,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sound of Silas’s loom was “so unlike” the “natural cheerful trotting of the winnowing-machine” and “the simpler rhythm of the flail.” So it was distinctive because it differed from the sounds of other tools.
+
+Choice A is wrong because loudness is never mentioned. Choices B and D contradict the text, which says the loom sounded unlike the cheerful winnowing machine.
 
 
 11.
@@ -313,7 +333,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Gather ye rosebuds while ye may” means enjoy good things while you can, because “Old Time is still a-flying” and the flower “Tomorrow will be dying.” The speaker urges people to enjoy life while they can.
+
+Choice B is too narrow; the speaker does not just mourn time but gives advice. Choice C focuses only on beauty, missing the call to act. Choice D takes the rose literally.
 
 
 12.
@@ -338,7 +360,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tess “felt quite a gratitude towards her mother” for her many siblings and sees caring for them as “such a blessing.” Of the choices, this best fits Tess being content with her life and family.
+
+Choice A is not stated; the text does not compare their wisdom. Choice C contradicts her gratitude. Choice D is not supported; she is not described as indifferent.
 
 
 13.
@@ -363,7 +387,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Gatsby’s smile has “a quality of eternal reassurance” and shows “an irresistible prejudice in your favor.” This makes Nick feel comforted and accepted.
+
+Choices A, C, and D contradict the warm, reassuring description of the smile.
 
 
 14.
@@ -388,7 +414,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Ethan looks at Mattie “as he had never dared to look before” and feels “a pang of longing and regret.” Longing is desire, and regret is a kind of sadness (melancholy).
+
+Choice A leaves out the regret. Choices B and C describe negative feelings toward Mattie that the passage does not show.
 
 
 15.
@@ -422,7 +450,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Although the “radiance” of youth is gone, the speaker says “We will grieve not, rather find / Strength in what remains behind; / In the primal sympathy / Which having been must ever be.” The poem stresses something lasting and unchanging in human existence.
+
+Choice A is wrong because the loss is of childhood splendor, not a loved one. Choice B reverses the idea; the poem finds something eternal. Choice C is incomplete; the speaker does more than reminisce.
 
 
 16.
@@ -457,7 +487,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker says “Behold her” and “Oh, listen!”, calling attention to the girl reaping and singing alone. The speaker is captivated by what he sees and hears.
+
+Choice B is wrong because he says “Stop here, or gently pass,” not join her. Choice C is wrong because he does not teach her. Choice D is wrong because the valley “overflowing with the sound” is admired, not a complaint.
 
 
 17.
@@ -484,7 +516,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Oliver was “pragmatic” and liked predictability, but coastal life “started to have a calming effect on his restless spirit,” and each day “seemed to unwind a thread of serenity.” His peaceful time by the sea is changing his outlook.
+
+Choice A contradicts the calm he is finding. Choice B is not mentioned. Choice D is not mentioned; architecture is only his job.
 
 
 18.
@@ -511,7 +545,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Eli “found solace” in “the hushed whispers of the cosmos” and preferred to “retreat to the observation deck” rather than join the crew. He prefers the quiet of space to the crew’s activity.
+
+Choice A is too strong; the crew still invites him, so he is not described as alienated. Choice C is not supported. Choice D is wrong because he listens to them only “as though it was an obligation.”
 
 
 19.
@@ -538,7 +574,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Jane found letters from her late husband, and reading them made her walk “down memory lane, each word transporting her to different moments of their shared history.” The letters set off a journey into their past.
+
+Choice A is wrong because she reads and rereads the letters. Choice B is wrong because the text says “not nostalgia” brought her back. Choice D contradicts her eagerness to relive the memories.
 
 
 20.
@@ -572,7 +610,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sapling thrives when the soil is rich, and the human spirit grows by “seeking the light of knowledge and wisdom.” If this is withheld, the spirit “falters,” just as the sapling does in barren ground. Both need proper nourishment to flourish.
+
+Choice A mentions seasons, which the poem does not. Choice B takes the soil literally for the spirit. Choice D contradicts the poem, which says both falter without nourishment.
 
 
 21.
@@ -599,7 +639,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. To Lily, the night sky is “a grand stage where celestial stories unfolded.” This matches seeing it as a magnificent theater showing cosmic events.
+
+Choice B is not supported; it is a place of discovery, not escape. Choice C contradicts her enthusiasm. Choice D is wrong because the telescope is only her “bridge” to the stars.
 
 
 22.
@@ -626,7 +668,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Holden says “I felt so lonesome,” and complains that “people never notice” when he acts older. He feels lonely and misunderstood.
+
+Choice A contradicts his loneliness. Choice B is too strong; he is mostly sad, not resentful. Choice D is not supported; he does not express fear.
 
 
 23.
@@ -653,7 +697,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The injury “seemed to have reminded even his father that Gregor was a member of the family” who should not be treated “as an enemy,” and that family duty required patience. The family is starting to accept him despite his form.
+
+Choices A, C, and D contradict the change toward duty and patience.
 
 
 24.
@@ -680,7 +726,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Angel sees Tess as “an exceeding novel, fresh, and interesting specimen of womankind.” He finds her intriguing and unusual.
+
+Choice A is wrong because he willingly lets his mind be occupied with her. Choices C and D are wrong because she is new to him, “the merest stray phenomenon … as yet.”
 
 
 25.
@@ -707,7 +755,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says “She was thinking of the children.” Her main concern is the wellbeing of her children.
+
+Choice B misreads admiring the refrigerator as a desire to buy appliances. Choices C and D are not supported; she wants to be near her sister, not in a city.
 
 
 26.
@@ -734,7 +784,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator says that every symbol and combination of symbols led “into the center, the mystery and innermost heart of the world,” and was “a direct route into the interior of the cosmic mystery.”
+
+Choice A is the opposite: symbols led “not … to single examples, experiments, and proofs.” Choices C and D misuse details from the end of the passage.
 
 
 27.
@@ -763,7 +815,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. April is called “the cruellest month,” even though it brings new life (“breeding / Lilacs out of the dead land”). It mixes “memory and desire.” The speaker is exploring these contradictions.
+
+Choice A ignores the word “cruellest.” Choice B is not the focus. Choice C sees only the renewal and misses the cruelty and contradiction.
 
 
 28.
@@ -790,7 +844,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says many students, “initially skeptical, came to see the value in this unconventional approach, finding it beneficial.”
+
+Choices A, B, and C describe only their early skepticism or difficulties that the text does not mention; the text says they came to value the approach.
 
 
 29.
@@ -815,7 +871,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lister’s five-year study “revealed a significant decrease in heart disease risks among participants adhering to a plant-based diet.” This is the main point of the text.
+
+Choice A is only background. Choice C is not stated; the text does not say most preferred the diet. Choice D is too strong; the text says interest increased, not that the diets became popular because of her.
 
 
 30.
@@ -840,7 +898,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The team observed “dogs’ reactions,” noting “signs of excitement” or acting “more subdued.” They watched changes in behavior.
+
+Choices A, B, and D describe methods the text does not mention.
 
 
 31.
@@ -865,7 +925,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text calls Rhodes’s book “arguably his most influential endeavor,” says it “pioneered a new genre,” and says it still influences “the ways historians approach and write about ancient civilizations.” So the book has transformed historical writing.
+
+Choice B is only a detail. Choice C is not stated. Choice D is too broad; the text focuses on one book’s impact.
 
 
 32.
@@ -892,7 +954,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Cedric “understood their murmurs,” translated them “into enchanting stories,” and told them around the bonfire, “regaling his fellow townsmen.”
+
+Choice A contradicts his “deeper connection” to the trees. Choice B contradicts his evenings with the townsmen. Choice D contradicts “captivating tales.”
 
 
 33.
@@ -917,7 +981,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Thompson’s “Green Tower” combines ideas from “medieval castle architecture and modern-day skyscrapers,” such as ancient rainwater harvesting and modern solar panels. She blends traditional elements with eco-friendly methods.
+
+Choice A leaves out the historical elements. Choice C contradicts her “admiration for historical architecture.” Choice D is wrong because she does not limit herself to modern structures.
 
 
 34.
@@ -944,7 +1010,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mia is “a determined dreamer” whose soul is “brimming with melodies,” and composing songs is “like painting her life’s canvas.” Music is her main form of self-expression and motivation.
+
+Choices A and C are not mentioned. Choice D is wrong because the text focuses on her passion, not technique.
 
 
 35.
@@ -971,7 +1039,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Thomas’s past is “a mosaic of joy and melancholy.” He feels a mix of emotions when he remembers it.
+
+Choice A leaves out the joy and the “solace” he finds. Choices B and D are not supported.
 
 
 36.
@@ -996,7 +1066,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Cline’s nature-inspired symphony was played in a hospital, and patients reported “an enhanced sense of calm and a noticeable reduction in their anxiety levels.”
+
+Choices A, C, and D make claims that go beyond the text: hospitals worldwide, only her music, or patients becoming fans.
 
 
 37.
@@ -1030,7 +1102,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Hope “never stops – at all” and is “sweetest – in the Gale.” Only a very bad storm could “abash” it, and it “kept so many warm.” The poem shows hope’s power and resilience.
+
+Choice A contradicts “never stops.” Choice C contradicts “sweetest.” Choice D is not supported.
 
 
 38.
@@ -1055,7 +1129,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After the exhibition, most visitors felt “a profound and unexpected sense of urgency towards climate change issues,” stirred by Singh’s Arctic images.
+
+Choice A is only background. Choices B and D are not stated in the text.
 
 
 39.
@@ -1080,7 +1156,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Environmentalists are concerned because “excessive seaweed can create dead zones with reduced oxygen levels.”
+
+Choice A is not stated. Choice B goes too far; the text says the seaweed also provides habitat. Choice C is not mentioned.
 
 
 40.
@@ -1107,7 +1185,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Eleanor seeks “the truth hidden beneath layers of time” and “the unspoken tales that lay dormant.” She aims to uncover hidden stories in history.
+
+Choice A contradicts her focus on hidden tales. Choice C is not mentioned. Choice D is wrong because each artifact is “a clue” in a larger investigation.
 
 
 41.
@@ -1132,7 +1212,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Elizabeth, “feeling really anxious,” is “determined to go to her” before the carriage arrives, even though it is inconvenient. She cares about Catherine.
+
+Choice A contradicts her determination. Choice B ignores her anxiety. Choice D goes too far; she regrets Catherine’s imprudence but still cares.
 
 
 42.
@@ -1162,7 +1244,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Death is personified as kind: “He kindly stopped for me,” and the speaker rides calmly with him and “Immortality.” The speaker accepts death.
+
+Choices A and B are not the focus of these lines. Choice D contradicts the calm ride with Death.
 
 
 43.
@@ -1187,7 +1271,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. When Gatsby kisses Daisy, his mind would no longer “romp … like the mind of God,” and the moment is called “the incarnation.” He sees the relationship as divine.
+
+Choice A is not quite right; he waits but then acts. Choice C is not stated. Choice D contradicts the intense focus on her.
 
 
 44.
@@ -1212,7 +1298,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Nick says the party “assumed to itself the function of representing the staid nobility of the countryside.” It is trying to look sophisticated, which seems pretentious.
+
+Choice A contradicts “dignified homogeneity.” Choice B contradicts “homogeneity,” which means sameness. Choice D contradicts Nick feeling “ill-at-ease.”
 
 
 45.
@@ -1237,7 +1325,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. George prepares their beds and reminds Lennie, “You remember everything I told you, now? Don’t do no bad things.” He looks after Lennie and gives instructions.
+
+Choice A is too negative. Choice C contradicts his care. Choice D misses the warning tone.
 
 
 46.
@@ -1262,7 +1352,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Jim “came in a little later and laid down too, without saying anything,” after a tiring day.
+
+Choice A is not supported. Choice B contradicts “without saying anything.” Choice C contradicts “never making a fuss about nothing.”
 
 
 47.
@@ -1287,7 +1379,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says “Behind every exquisite thing that existed, there was something tragic” and “Worlds had to be in travail, that the meanest flower might blow.” Beauty exists because of some underlying tragedy.
+
+Choices A, B, and D contradict the stated link between beauty and tragedy.
 
 
 48.
@@ -1312,7 +1406,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Winston’s “heart sank as he thought of the enormous power arrayed against him.” He feels overwhelmed by the Party’s power.
+
+Choice A contradicts his fear of losing debates. Choices B and D contradict “They were wrong and he was right.”
 
 
 49.
@@ -1337,7 +1433,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says “there were frightful downpours that drowned the animals, flooded the houses, and kept the inhabitants indoors for weeks.”
+
+Choice A is only true during drizzle, not as the overall effect. Choice C is not mentioned. Choice D is too strong (“all the time”).
 
 
 50.
@@ -1362,7 +1460,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Gatsby “believed in the green light,” and the text says “tomorrow we will run faster, stretch out our arms farther.” He believes he can reach his dreams.
+
+Choice A is wrong because the dream “eluded us.” Choice B contradicts his hope. Choice D is not supported.
 
 
 51.
@@ -1387,7 +1487,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Scout says Jem’s change was “perplexing” (confusing) and that she “felt the distance between us growing” and was “struggling to keep up.” She feels confused and sad.
+
+Choice A misses her sadness. Choice C contradicts her concern. Choice D is too strong; she wants to be patient, not resentful.
 
 
 52.
@@ -1412,7 +1514,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The team played music and “observed the parrots’ behavior,” such as “feather ruffling, vocal mimicry, and rhythmic head bobbing.”
+
+Choices A, C, and D describe methods the text does not mention.
 
 
 53.
@@ -1439,7 +1543,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Jamal “found tranquility in the vast expanses of the Sahara” and returned to “the solitude of the desert” rather than socializing.
+
+Choice A is too strong. Choice C contradicts his attitude (“as if he was doing them a favor”). Choice D contradicts his “modest interest.”
 
 
 54.
@@ -1466,7 +1572,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Grace feels “a profound connection to the natural world,” and the forest is “her sanctuary, a place of comfort and reflection.”
+
+Choice A contradicts her “cherished” solitude. Choices B and C are not mentioned.
 
 
 55.
@@ -1491,7 +1599,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Surveys show that patrons “not only appreciate the excellent taste of the meals but also value the connection they feel to the local produce and community.”
+
+Choice A mentions service, which is not discussed. Choices C and D are not stated.
 
 
 56.
@@ -1516,7 +1626,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The 2019 remastered recordings revealed “the full depth of her musical genius,” brought her techniques “into a sharper focus,” and secured her place as a pioneer.
+
+Choice B is only background. Choice C is a detail. Choice D focuses on sound quality, not the main point about her recognition.
 
 
 57.
@@ -1541,7 +1653,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Biologists are concerned about “the global rise in ocean temperatures,” which “can result in coral bleaching.”
+
+Choices A, C, and D name causes the text does not mention.
 
 
 58.
@@ -1575,7 +1689,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The fireflies’ dance is “a ballet of light” that enhances “the tapestry of dusk,” and without it the night would be “a void of romance.” They add beauty and life to the night.
+
+Choice A is too literal. Choice B misses the point about beauty. Choice C focuses only on brightness.
 
 
 59.
@@ -1600,7 +1716,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Banks’s book is called her “most impactful work,” presents an “avant-garde approach,” and “has played a significant role in shaping the modern discourse on poetry.”
+
+Choice A is a minor detail about the title. Choices B and D are not stated.
 
 
 60.
@@ -1627,7 +1745,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Lorna feels “exhilaration and apprehension” (nervousness), but the g-forces remind her of “the countless simulations she had undergone,” so she is prepared.
+
+Choices A and D contradict the text: she has been in spacecraft and the g-forces are “familiar.” Choice B is not supported.
 
 
 61.
@@ -1652,7 +1772,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Logging, agriculture, and mining are causing deforestation, which threatens “its rich biodiversity” and “climate stability.”
+
+Choice A goes too far. Choice B names local communities, which are not mentioned. Choice D mentions tourism, which is not mentioned.
 
 
 62.
@@ -1686,7 +1808,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speaker sees “a host, of golden daffodils” “fluttering and dancing in the breeze,” stretching in a “never-ending line.” He reflects on the joy and beauty of nature.
+
+Choice A takes the star comparison literally. Choice B takes “dancing” literally. Choice C misreads “crowd,” which means the daffodils.
 
 
 63.
@@ -1711,7 +1835,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Hall found “a notable decrease in reported stress levels and an increase in overall job satisfaction,” but recommends more research. So early findings suggest possible benefits.
+
+Choice A is too strong (“conclusively,” “completely”). Choices B and C contradict the findings.
 
 
 64.
@@ -1738,7 +1864,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Clarissa feels “invisible; unseen; unknown,” and “not even Clarissa any more” but only “Mrs. Richard Dalloway.” She feels cut off from her own identity.
+
+Choice A is not stated. Choice B misreads the name, which shows loss of identity, not pride. Choice D contradicts “no more having of children.”
 
 
 65.
@@ -1765,7 +1893,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Jekyll says he discovered “that man is not truly one, but truly two.” In the story, these two sides are the good Dr. Jekyll and the evil Mr. Hyde, so his realization is that humans combine good and evil.
+
+Choice A says humans are only good, which contradicts “truly two.” Choice C is not his realization. Choice D is too extreme; he does not say all humans are doomed.
 
 
 66.
@@ -1796,7 +1926,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The speaker says “what I assume you shall assume, / For every atom belonging to me as good belongs to you.” This shows that the speaker and the reader, and all beings, share the same parts and are connected.
+
+Choice A lists details but misses the deeper point. Choice C misreads the atoms line, which is about sharing, not ownership. Choice D contradicts the idea that every atom belongs equally to all.
 
 
 67.
@@ -1828,7 +1960,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A book is compared to a ship (“frigate”) and horses (“coursers”) that take us “lands away.” Even “the poorest” can make this trip “Without oppress of toll,” and the “chariot” is “frugal.” So reading is a cheap way to escape.
+
+Choice A takes travel literally. Choice C is not the poem’s point. Choice D goes too far; the poem says reading is cheap, not that it should be free.
 
 
 68.
@@ -1855,7 +1989,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The past “weighed heavy on her, like a suffocating blanket,” and her choices “would forever haunt her.” She is troubled and burdened.
+
+Choice A contradicts the heavy, haunted mood. Choice B is wrong because she is haunted, not proud. Choice D is wrong because she clearly cares.
 
 
 69.
@@ -1882,7 +2018,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Scout calls Atticus “my guiding light, my moral compass” and says she wants “to follow in his footsteps.” She admires him and is inspired by him.
+
+Choices A, B, and D contradict her strong admiration.
 
 
 70.
@@ -1909,7 +2047,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Dorian picks up the book, sits in an armchair, and “began to turn over the leaves.” He starts reading it.
+
+Choices A, B, and C contradict the fact that he takes up the book and begins reading.
 
 
 71.
@@ -1939,7 +2079,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Others may write her down with “lies” or tread her “in the very dirt,” but “still, like dust, I’ll rise.” The speaker affirms that she will overcome adversity.
+
+Choices A and B are not what the lines are about. Choice C is too specific; the lines do not mention gender.
 
 
 72.
@@ -1966,7 +2108,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says that nothing can cure sorrow, and “All we can do is see it through to the end and learn something from it.” Sorrow is something to live through and learn from.
+
+Choices A and C contradict “No truth, no sincerity, no strength, no kindness can cure that sorrow.” Choice B is wrong because we can “see it through to the end.”
 
 
 73.
@@ -1991,7 +2135,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Dorothea’s acts were “the mixed result of young and noble impulse struggling amidst the conditions of an imperfect social state.” Her actions come from good intentions limited by society.
+
+Choice A is wrong because her impulses are struggling against society, not conforming. Choice C ignores “noble.” Choice D is wrong because her acts come from impulse, not pure reasoning.
 
 
 74.
@@ -2016,7 +2162,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Siddhartha “was silent” and “dwelt long on the words which Govinda had spoken,” asking himself questions. He is thinking deeply about Govinda’s words.
+
+Choice A contradicts “silent.” Choice C is wrong because he considers the words for a long time. Choice D is not supported.
 
 
 75.
@@ -2043,7 +2191,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Anna “sent him a note asking him to come to her.”
+
+Choice A goes too far; she has “a bad cold.” Choice B contradicts her asking him to come. Choice D is wrong because she is in bed and he is in the drawing-room.
 
 
 76.
@@ -2070,7 +2220,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. They say “there warn’t no home like a raft”; other places are “cramped up and smothery,” but on a raft “You feel mighty free and easy and comfortable.” The raft is a roomy, freeing home.
+
+Choice A contradicts “comfortable.” Choice C is wrong because a raft is not luxurious. Choice D is wrong because speed is not mentioned.
 
 
 77.
@@ -2097,7 +2249,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Haley is “excessively perturbed and vexed” and “never could comprehend” such a household. He is disturbed and confused.
+
+Choice A describes Tom, not Haley. Choices B and D contradict “perturbed and vexed.”
 
 
 78.
@@ -2124,7 +2278,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. He realizes the gold fishes were “the endless measurements of the same and the same and the same” and form “a vicious circle” and “a perfect circle.” They stand for the repeating, cyclical nature of time.
+
+Choice A is not mentioned. Choice C misreads “the great invention of our time,” which is said with irony. Choice D focuses on a detail and misses the main realization.
 
 
 79.
@@ -2151,7 +2307,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. William is “a walking contradiction — a man of God who questioned everything, even his own faith.”
+
+Choices A, B, and C describe other details but are not what the text calls his contradiction.
 
 
 80.
@@ -2178,7 +2336,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrator says it is “better … to perish in that howling infinite” than be safely dashed on land, and asks who would “craven crawl to land.” He urges facing danger boldly, even if it means death.
+
+Choice A contradicts “even if that were safety!” Choices B and D contradict his call to “Take heart.”
 
 
 81.
@@ -2205,7 +2365,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The narrator discovers “that man is not truly one, but truly two.” Humanity has a dual nature.
+
+Choice A misreads the idea as about realities. Choice C is wrong because he uses both the moral and intellectual sides. Choice D is not stated.
 
 
 82.
@@ -2232,7 +2394,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Janie wants “to find her own voice and forge her own path, to live life on her terms.” Her goal is to discover her own identity and independence.
+
+Choice A is not mentioned. Choice B focuses on rebelling, but her goal is finding herself. Choice D is wrong because she does not want to be defined by others’ opinions.
 
 
 83.
@@ -2259,7 +2423,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Raskolnikov argues “One death, and a hundred lives in exchange.” He is weighing whether it is right to take one life to save many.
+
+Choice A is about stealing, which is not mentioned. Choice B is close, but the passage is specifically about one death for many lives. Choice D misreads the argument.
 
 
 84.
@@ -2286,7 +2452,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Meursault thinks that “Maman was buried now, that I was going back to work, and that, really, nothing had changed.”
+
+Choices A and B contradict “nothing had changed.” Choice C is not stated; he shows no clear relief.
 
 
 85.
@@ -2313,7 +2481,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Ralph feels “the weight of responsibility,” knows “he needed to maintain order,” and finds it “a daunting task.”
+
+Choices A, B, and D are not mentioned in the passage.
 
 
 86.
@@ -2340,7 +2510,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Holden thinks the world is “full of phonies, people pretending to be something they were not.” He sees people as fake and insincere.
+
+Choices A, C, and D contradict his distrust of others.
 
 
 87.
@@ -2367,7 +2539,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After she throws off the letter, she “no longer bore that burning stigma” and “felt born anew.” She feels relief.
+
+Choice B is not supported. Choice C goes beyond the text. Choice D contradicts “felt born anew.”
 
 
 88.
@@ -2398,7 +2572,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker is “sorry I could not travel both” and “long I stood / And looked down one as far as I could,” wondering where it leads.
+
+Choice B ignores the regret. Choice C goes further than these lines, which do not describe the impact on his journey. Choice D is too general for these lines.
 
 
 89.
@@ -2432,7 +2608,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hope “perches in the soul” and “never stops at all.” It is a constant, lasting presence.
+
+Choice B is a literal summary that misses the meaning. Choice C is a supporting detail. Choice D takes the bird literally.
 
 
 90.
@@ -2457,7 +2635,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Miss Maudie says mockingbirds “don’t do one thing but make music for us to enjoy” and don’t eat gardens or nest in corncribs. They give joy and cause no harm.
+
+Choices B and D give reasons the text does not mention. Choice C is wrong because Miss Maudie explains the reason; it is not just because Atticus said so.
 
 
 91.
@@ -2484,7 +2664,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “No man is an island” and “Every man is a piece of the continent.” If one piece is lost, “Europe is the less.” All people are connected.
+
+Choices A, B, and D contradict the idea that no one stands alone.
 
 
 92.
@@ -2511,7 +2693,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Jane asks, “Do you think, because I am poor, obscure, plain, and little, I am soulless and heartless?” and says they are “equal.” She feels she is being treated unfairly because of her low status.
+
+Choice B contradicts her anger. Choice C misreads her point; she says wealth and beauty would have changed how he treats her. Choice D contradicts how much she cares.
 
 
 93.
@@ -2538,7 +2722,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Marilla had planned to teach Anne the childish prayer, but “it suddenly occurred to her” that the prayer “was entirely unsuited” to Anne. She now doubts her plan.
+
+Choices A and D contradict her realization. Choice B is not stated.
 
 
 94.
@@ -2565,7 +2751,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Huck found life with the widow “rough” because she was so “dismal regular and decent,” so he “lit out” and was “free and satisfied.” He found her rules confining and wanted freedom.
+
+Choices A and D contradict his leaving. Choice C is wrong because he clearly dislikes the lifestyle.
 
 
 95.
@@ -2592,7 +2780,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Gregor has a “dome-like brown belly” and legs that are “pitifully thin compared to the rest of his bulk.”
+
+Choice A contradicts his “hard, as it were armor-plated, back.” Choices C and D contradict the insect description.
 
 
 96.
@@ -2619,7 +2809,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Hester wonders whether there was “a defect of truth, courage, and loyalty on her own part,” which shows guilt. She “owed a debt to Dimmesdale” and wanted “to pay it.”
+
+Choices B, C, and D contradict her sense of duty to him.
 
 
 97.
@@ -2646,7 +2838,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Tess is “sensitive as gossamer” and “blank as snow” (innocent), and a “coarse pattern” was traced on her. She is innocent and treated harshly.
+
+Choice A is not stated. Choice B contradicts “blank as snow as yet.” Choice D contradicts the idea that the harm was done to her.
 
 
 98.
@@ -2673,7 +2867,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If Orr asks to be grounded for being crazy, the asking proves he is sane, so he must keep flying. The rule traps anyone trying to escape danger.
+
+Choice A is the opposite. Choice C is wrong because the rule applies to everyone. Choice D is not supported.
 
 
 99.
@@ -2698,7 +2894,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Goodall believed studying chimps “could provide valuable insights into human behavior and evolution,” and her research “helped to transform our understanding” and confirmed her hypothesis.
+
+Choice A is not stated. Choice C is not mentioned. Choice D is a detail, not the main idea.
 
 
 100.
@@ -2725,7 +2923,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Raskolnikov “had reached the end of his tether” and felt “it was not possible to endure this torture.” His desperation is unbearable.
+
+Choices A and C are not mentioned. Choice D misreads his statement about bowing to humanity’s suffering.
 
 
 101.
@@ -2750,7 +2950,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Mary “began to take pleasure in the secret garden” and “was growing more and more fond of it each day.”
+
+Choice A contradicts “she quite liked being noticed.” Choice B is wrong because the garden frees her from others’ expectations. Choice D contradicts her getting used to her new surroundings.
 
 
 102.
@@ -2777,7 +2979,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The crowd answers with “some agreeing and others dissenting,” shouting both “Copperfield!” and “No, not Copperfield!”
+
+Choices A and B describe only one side. Choice D contradicts the loud response.
 
 
 103.
@@ -2804,7 +3008,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tom fears Maggie would “feel he had acted unworthily”; her reproach is “the unendurable thing.” He worries about how Maggie will judge him.
+
+Choice A is wrong because parting is less bad than her reproach. Choices B and C misread the text, which says he might have chosen “the easier part” without her.
 
 
 104.
@@ -2831,7 +3037,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The tourist follows the park because it “lay in the direction he wished to go” and later heads for the hedge (purposeful). But he walks on despite finding the park odd, relies on his “stranger’s ignorance,” and loses his way again (not logical).
+
+Choice A is wrong because the text never says the area is empty. Choices B and D describe qualities (badly maintained, menacing) that the text does not mention.
 
 
 105.
@@ -2858,7 +3066,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Farfrae “had been so quick in his movements as to give old-fashioned people in authority no chance of the initiative.” He thinks ahead more than the other leaders.
+
+Choice B is not supported. Choices C and D are not stated.
 
 
 106.
@@ -2880,7 +3090,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says geomagnetic storms begin on the sun when sunspots create a burst of radiation; these bursts are CMEs, and the 1989 CME caused “the resulting geomagnetic storm.” CMEs cause geomagnetic storms.
+
+Choices A, B, and C contain claims the text does not support.
 
 
 107.
@@ -2902,7 +3114,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Higher Theory of Mind scores went with more refusal to perform, and “this trend held among the youngest participants”: 3- and 4-year-olds with more developed Theory of Mind avoided performing. So Theory of Mind predicts performance anxiety better than age alone.
+
+Choice A is wrong because the change begins at age 4, before puberty. Choice B reverses the relationship. Choice D claims a cause that the study does not show.
 
 
 108.
@@ -2924,7 +3138,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes the Paris Agreement’s goals and how leaders stressed its importance, and ends by calling it “a key milestone in global efforts to address climate change.”
+
+Choice A is not mentioned. Choices B and D are details.
 
 
 109.
@@ -2946,7 +3162,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The people concluded the phonograph was “a mechanical trick that could not be compared with something so moving, so human, and so full of everyday truth as a band of musicians.”
+
+Choice A is not mentioned. Choice B describes an effect, not why interest was lost. Choice D is wrong because people did observe it closely.
 
 
 110.
@@ -2971,7 +3189,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The author says “all branches of knowledge are connected together,” that sciences “complete, correct, and balance each other,” and that each tells “a different tale” when seen as part of a whole.
+
+Choice A contradicts this. Choice C contradicts his warning not to “unsettle the boundary lines.” Choice D is a related point, not the main idea.
 
 
 111.
@@ -2996,7 +3216,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Coral bleaching happens when corals lose their algae “due to increasing seawater temperatures.”
+
+Choice A is something that could reduce stress, not the cause. Choice C is a result. Choice D contradicts the loss of algae.
 
 
 112.
@@ -3021,7 +3243,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text ends with its main point: ecosystem management means protecting “economic and social well-being while protecting local ecosystems.”
+
+Choice A is a definition from the start. Choices B and D are supporting points.
 
 
 113.
@@ -3066,7 +3290,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Death “kindly stopped,” drove slowly with “no haste,” and the speaker “put away” labor and leisure. The ride passes scenes of life and heads toward eternity. Death is a gentle, timeless journey away from life’s cares.
+
+Choice A contradicts “kindly” and “Civility.” Choice B is not supported. Choice D leaves out the gentle journey.
 
 
 114.
@@ -3106,7 +3332,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The speaker seeks “a now that can breed / futures / like bread in our children’s mouths.” What people do in the present matters for the future.
+
+Choice B is too extreme. Choice C mentions parents’ advice, which the poem does not. Choice D is not supported.
 
 
 115.
@@ -3131,7 +3359,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The cerebellum has long been known for motor control, but research “now suggests that the cerebellum regulates emotion and social behavior” and connects to a reward center. Scientists are finding new functions.
+
+Choice A reverses the point. Choice B is wrong because the pathway itself is new. Choice C mentions technology, which the text does not.
 
 
 116.
@@ -3156,7 +3386,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. White works “at the intersection of two-dimensional and three-dimensional expression,” and the text gives two installations that achieve this “2D and 3D synthesis.”
+
+Choices B, C, and D make claims the text does not support.
 
 
 117.
@@ -3181,7 +3413,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The white hypothesis says fungi moved to land “as a reaction to icy climate.” It focuses on a type of environment, cold climate.
+
+Choice A describes the green and brown hypotheses. Choices B and C are not stated.
 
 
 118.
@@ -3206,7 +3440,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says that “the repetition of a single element creates a whole that’s more impactful than its unremarkable constituents.”
+
+Choices B and D are partly true but miss the main point about repetition. Choice C is not stated.
 
 
 119.
@@ -3231,7 +3467,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Keynes is called “the most influential economist of the early 1900s,” and his ideas “became the economic norm.”
+
+Choice A goes too far. Choice C focuses on his life rather than his ideas. Choice D is too strong (“proved,” “most efficient”).
 
 
 120.
@@ -3256,7 +3494,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Rudin’s simple models come from “digging through layers of complexity,” considering “hundreds of factors.” Simple models depend on complex information.
+
+Choice A is not stated. Choice B is not the main idea. Choice C is not supported.
 
 
 121.
@@ -3281,7 +3521,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The weirs “depended on the water’s continuous motion to sweep fish into traps,” while dams stopped the flow.
+
+Choice A is wrong because weirs did change the landscape. Choice B describes dams. Choice D is not mentioned.
 
 
 122.
@@ -3306,7 +3548,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Life may renew the Autumn time, / But nevermore the May!” Autumn can come again, but youth (May) cannot be renewed or extended.
+
+Choice A contradicts youth being “A shifting shadow.” Choice C contradicts “fade away.” Choice D is not the difference between youth and autumn.
 
 
 123.
@@ -3331,7 +3575,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Mr. Lorry tells Miss Manette to treat him like “a speaking machine,” but he “seemed wilfully to mistake the word”: he deliberately avoids her question. He claims not to care but makes purposeful choices.
+
+Choice B is wrong because his misunderstanding is on purpose (“wilfully”). Choice C is not supported. Choice D is wrong because she is not rude.
 
 
 124.
@@ -3356,7 +3602,9 @@ Skill: Central Ideas and Details
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says the gap between “wealthy tourists and service workers earning a modest wage may lend itself to divisions and social friction.” Workers might come to resent visitors.
+
+Choices A, B, and C are not stated in the text.
 
 
 125.
@@ -3381,6 +3629,8 @@ Skill: Central Ideas and Details
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says scientists believed the Southern Ocean absorbs a lot of CO₂, but “researchers had yet to sample vast areas, especially during stormy autumn and winter seasons.” Sending the saildrone in winter fills that gap in the data.
+
+Choice A is wrong because the mission was to measure, not to prove an earlier estimate. Choice B is only a side point; the goal was data, not testing the drone. Choice D is wrong because scientists already assumed the ocean plays a big role; the question was how much it absorbs.
 
 `});
