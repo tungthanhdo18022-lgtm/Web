@@ -34,7 +34,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Accordingly” signals a result. Einstein’s ideas, such as mass-energy equivalence, led to later technologies like nuclear power and GPS.
+
+Choices A and D signal contrast, but nothing is contradicted. Choice B signals a summary, but the sentence adds a new point.
 
 
 2.
@@ -59,7 +61,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The empire was huge and stable, yet it still fell. “Nevertheless” signals this contrast.
+
+Choice A signals a result. Choice C adds a similar point. Choice D compares two different things.
 
 
 3.
@@ -84,7 +88,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Jazz musicians thrived, and at the same time Harlem Renaissance writers were active. “Simultaneously” shows these happened together.
+
+Choices A and D signal contrast. Choice C wrongly says the writers’ work was caused by the music.
 
 
 4.
@@ -109,7 +115,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says social media raised concerns about mental health. The studies about anxiety and self-esteem are an example of those concerns.
+
+Choices B and D signal contrast. Choice C adds a new point, but the sentence gives an example.
 
 
 5.
@@ -134,7 +142,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Organisms with good traits survive and reproduce more, so the traits become more common. “Therefore” signals this result.
+
+Choices B and C signal contrast. Choice D signals events happening at the same time.
 
 
 6.
@@ -159,7 +169,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. After listing benefits, the text turns to negative effects. “However” signals the contrast.
+
+Choice A adds a similar point. Choice B signals a conclusion. Choice C signals a result.
 
 
 7.
@@ -184,7 +196,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Because the brain is so complex, its study continues to uncover new insights. “As such” links the brain’s nature to this ongoing study.
+
+Choices A, C, and D signal contrast or comparison, which does not fit.
 
 
 8.
@@ -209,7 +223,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes the ceiling and then another work in the chapel, The Last Judgment. “In addition” adds this second item.
+
+Choice A refers to time order, which is not the point. Choice C signals contrast. Choice D signals a result.
 
 
 9.
@@ -234,7 +250,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because designers must write and explain ideas clearly, they need to be skilled writers and speakers. “Consequently” signals this result.
+
+Choice A signals similarity. Choices B and D signal contrast.
 
 
 10.
@@ -259,7 +277,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The first sentence says records can reduce errors. The hospital’s 55% drop strongly supports this. “In fact” introduces the stronger evidence.
+
+Choice A signals similarity. Choice B signals contrast. Choice C does not fit; the hospital is evidence, not a case being described.
 
 
 11.
@@ -284,7 +304,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because she worried that plain data would be dull, she used colorful circular graphs. “Therefore” signals her response.
+
+Choices B and C signal contrast. Choice D adds a similar point.
 
 
 12.
@@ -309,7 +331,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says students are speaking out. The NYU petition is an example of this.
+
+Choices A and B signal contrast. Choice D adds a new point instead of an example.
 
 
 13.
@@ -334,7 +358,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Trees beautify cities, and they also provide environmental benefits. “In addition” adds this second benefit.
+
+Choices A, B, and C signal contrast.
 
 
 14.
@@ -359,7 +385,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Many expected a slow recovery, but Europe grew rapidly. “However” signals this contrast.
+
+Choice A signals emphasis. Choice B signals a result. Choice C signals similarity.
 
 
 15.
@@ -384,7 +412,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Some studies show harm, while others show benefits. “In contrast” signals the opposing findings.
+
+Choice A means “in any case,” which ignores the contrast. Choice B signals similarity. Choice D signals a result.
 
 
 16.
@@ -409,7 +439,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Many see flexible work as positive, while some argue it is harmful. “On the other hand” introduces this opposing view.
+
+Choices B and C signal a result. Choice D adds a similar point.
 
 
 17.
@@ -434,7 +466,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The internet changed how people get news, and because of this, traditional media struggled. “As a result” signals the cause and effect.
+
+Choices A and C signal contrast. Choice B adds a point without the cause-and-effect link.
 
 
 18.
@@ -459,7 +493,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Identity marketing is said to work, but new evidence suggests it may be less effective. “However” signals this contrast.
+
+Choice A (“despite all that”) is not as natural after a single claim. Choice B adds a similar point. Choice C signals a result.
 
 
 19.
@@ -484,7 +520,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence defines HIIT. The second gives a specific workout as an example.
+
+Choices A and B signal contrast. Choice D dismisses what came before.
 
 
 20.
@@ -509,7 +547,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Adjaye was fascinated by Yoruba sculptures. The sentence focuses on one specific headwear among them. “In particular” narrows to that example.
+
+Choice A signals contrast. Choice B signals a result. Choice D adds a separate point.
 
 
 21.
@@ -534,7 +574,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because dissatisfaction with the state of the world is growing, Mitchell believes NASA can raise awareness. “Therefore” signals this conclusion.
+
+Choices B and D signal contrast. Choice C introduces an example, which this is not.
 
 
 22.
@@ -559,7 +601,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says reporters use social media to foster conversation. The Help Me Investigate project is an example.
+
+Choice B signals a result. Choice C signals contrast. Choice D dismisses what came before.
 
 
 23.
@@ -584,7 +628,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says mudskippers have special adaptations. Bimodal respiration is one specific adaptation. “In particular” narrows to it.
+
+Choices B and D signal contrast. Choice C signals similarity.
 
 
 24.
@@ -609,7 +655,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Transcribing is easy, but the ingredients and measurements can be puzzling. “On the other hand” signals the contrast.
+
+Choice A adds a similar point. Choice B signals a result. Choice D signals a summary.
 
 
 25.
@@ -634,7 +682,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Critics say technology hurts thinking, but others say it helps. “However” signals this contrast.
+
+Choice A signals similarity. Choices C and D signal a result.
 
 
 26.
@@ -659,7 +709,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says not all mammals are fast. Sloths are an example.
+
+Choice B refers to time. Choice C adds a separate point. Choice D signals a result.
 
 
 27.
@@ -684,7 +736,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Bee populations are falling, and research is growing to address this. “In response” links the problem to the reaction.
+
+Choice A signals events at the same time. Choice B introduces an example. Choice C starts a list.
 
 
 28.
@@ -709,7 +763,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Brainstorming is encouraged, but structure is also important. “Nevertheless” signals this qualification.
+
+Choices B and C add a similar point without the contrast. Choice D signals a direct opposite, which is too strong.
 
 
 29.
@@ -734,7 +790,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Despite the many challenges, progress is being made. “Nevertheless” signals this contrast.
+
+Choice A restates. Choice B signals similarity. Choice D signals a result.
 
 
 30.
@@ -759,7 +817,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text adds a second finding about signal transduction: disruptions can cause disease. “In addition” adds this finding.
+
+Choice B signals contrast. Choice C signals similarity. Choice D wrongly makes the finding a result of the first.
 
 
 31.
@@ -784,7 +844,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Because the circadian rhythm depends on outside cues, crossing time zones disrupts it, causing jet lag. “As such” links the rule to this case.
+
+Choices A and D signal contrast. Choice C signals similarity.
 
 
 32.
@@ -809,7 +871,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text adds another achievement of Curie’s, her discoveries of polonium and radium. “Moreover” adds it.
+
+Choice A signals contrast. Choice C refers to time. Choice D suggests chance.
 
 
 33.
@@ -834,7 +898,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The printing press transformed information, and digital media brought a similar change. “Likewise” signals the similarity.
+
+Choice B signals contrast. Choice C adds a new point. Choice D introduces an example.
 
 
 34.
@@ -859,7 +925,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Williams usually uses a full orchestra, but for Jaws he used a two-note motif. “Nevertheless” signals this contrast.
+
+Choice B signals a result. Choice C signals similarity. Choice D adds a similar point.
 
 
 35.
@@ -884,7 +952,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence sums up the benefits of sonification for education and research. “All told” means “overall.”
+
+Choice A refers to order. Choice B signals contrast. Choice C signals a result.
 
 
 36.
@@ -909,7 +979,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The evidence suggests European dogs came from Asia, but older remains show European dogs were there first. “However” signals the contrast.
+
+Choice A signals similarity. Choice B signals a result. Choice C signals a summary.
 
 
 37.
@@ -934,7 +1006,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Darwin made major discoveries, but he still faced opposition. “Still” signals this contrast.
+
+Choices A and C add or emphasize. Choice B signals a result.
 
 
 38.
@@ -959,7 +1033,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because the Coriolis effect shapes winds, it is important for weather forecasting. “Therefore” signals this result.
+
+Choices B and D signal contrast. Choice C signals events at the same time.
 
 
 39.
@@ -984,7 +1060,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text describes a growing shift to digital. “Increasingly” shows businesses are investing more over time.
+
+Choice B signals contrast. Choices C and D add or compare.
 
 
 40.
@@ -1009,7 +1087,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Williams places Winston’s story against society, and he does the same with Julia’s story. “Similarly” signals the parallel.
+
+Choice A narrows to an example. Choice B signals contrast. Choice D signals a result.
 
 
 41.
@@ -1034,7 +1114,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. King usually focuses on suspense, but in The Body he focused on character. “Nevertheless” signals the contrast.
+
+Choice B signals a result. Choices C and D signal similarity or addition.
 
 
 42.
@@ -1059,7 +1141,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Professionals value mental health, yet resources for it are lacking. “Nevertheless” signals this contrast.
+
+Choice A signals a result. Choice B signals similarity. Choice D restates.
 
 
 43.
@@ -1084,7 +1168,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text adds another achievement of Newton’s, calculus. “Moreover” adds it.
+
+Choices A, B, and D signal contrast.
 
 
 44.
@@ -1109,7 +1195,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The New Deal tried to end the Depression, yet it took World War II to end it. “Nonetheless” signals this contrast.
+
+Choice A adds a similar point. Choices C and D signal a result.
 
 
 45.
@@ -1134,7 +1222,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says some plants use odor. The Rafflesia is an example.
+
+Choice B signals contrast. Choice C adds a point. Choice D signals a result.
 
 
 46.
@@ -1159,7 +1249,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Some say social media harms communication, while others say it helps. “However” signals the contrast.
+
+Choice A signals similarity. Choices C and D signal a result.
 
 
 47.
@@ -1184,7 +1276,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because the CMB is a snapshot of the early universe, measuring it reveals information about that time. “Hence” signals the result.
+
+Choice B signals events at the same time. Choices C and D signal contrast.
 
 
 48.
@@ -1209,7 +1303,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence gives an overview of photosynthesis. The second explains its specific steps. “Specifically” introduces the details.
+
+Choices B and D signal contrast. Choice C signals a result.
 
 
 49.
@@ -1234,7 +1330,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The theory was revolutionary, yet it took years to be accepted. “Nevertheless” signals this contrast.
+
+Choice A signals a result. Choice B compares two different things. Choice D adds a similar point.
 
 
 50.
@@ -1259,7 +1357,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After earlier studies with new technology, the text turns to a more recent step, the Cassini mission. “Recently” fits the time order.
+
+Choice A signals a result. Choice B refers to the past. Choice D offers another option.
 
 
 51.
@@ -1284,7 +1384,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The telephone changed communication, and the smartphone changed it again. “Similarly” signals the parallel.
+
+Choices B and C signal contrast. Choice D signals a result.
 
 
 52.
@@ -1309,7 +1411,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes a growing shift. “Increasingly” shows more people turning to functional training over time.
+
+Choices A and C signal an option or contrast. Choice D adds a separate point.
 
 
 53.
@@ -1334,7 +1438,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The Wright brothers changed transportation, yet they faced many challenges. “Yet” signals the contrast.
+
+Choices A and C add or emphasize. Choice B signals a result.
 
 
 54.
@@ -1359,7 +1465,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. When scientific methods rose, alchemy’s influence faded as a result. “Consequently” signals cause and effect.
+
+Choices A and D signal contrast. Choice B signals events at the same time.
 
 
 55.
@@ -1384,7 +1492,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the Renaissance had innovations. Leonardo is an example.
+
+Choice B signals contrast. Choice C signals a result. Choice D adds a separate point.
 
 
 56.
@@ -1409,7 +1519,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. After the Supreme Court ruling, Montgomery’s buses were desegregated. “Subsequently” signals the next event in time.
+
+Choice A signals contrast. Choice C refers to the beginning. Choice D adds a point.
 
 
 57.
@@ -1434,7 +1546,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence describes books before the printing press. “Previously” signals the earlier time.
+
+Choice A refers to later events. Choice B offers an option. Choice C only expresses interest.
 
 
 58.
@@ -1459,7 +1573,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because Yeats was fascinated by mysticism, his poems are full of spirituality and symbolism. “Consequently” signals this result.
+
+Choices A and C signal contrast. Choice B signals similarity.
 
 
 59.
@@ -1484,7 +1600,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Mukerjee rejected capitalism, and he likewise rejected Marxism. “Similarly” signals the parallel.
+
+Choices A and B signal contrast. Choice D signals a conclusion.
 
 
 60.
@@ -1509,7 +1627,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Recycling is one approach, and upcycling is another. “Alternatively” introduces a second option.
+
+Choice A signals contrast. Choice C introduces an example. Choice D emphasizes.
 
 
 61.
@@ -1534,7 +1654,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After years of work, by 1905 they had a practical airplane. “Finally” signals the end of the process.
+
+Choice A signals contrast. Choices B and D signal similarity or addition.
 
 
 62.
@@ -1559,7 +1681,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Curie was working in an ideal city for research, but she felt the need to return to Poland. “However” signals this contrast.
+
+Choices B and D signal a result. Choice C emphasizes.
 
 
 63.
@@ -1584,7 +1708,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Entrepreneurs hoped for instant success, but the real profits came from long-term growth. “However” signals the contrast.
+
+Choice B signals similarity. Choice C signals a result. Choice D emphasizes.
 
 
 64.
@@ -1609,7 +1735,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text adds a further development: criticism about the authenticity of endorsements. “Moreover” adds it.
+
+Choices A and C signal contrast. Choice B signals similarity.
 
 
 65.
@@ -1634,7 +1762,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The ordinance requires recycling, and it also includes penalties. “Furthermore” adds this detail.
+
+Choice A signals a result. Choice B signals contrast. Choice C signals similarity.
 
 
 66.
@@ -1659,7 +1789,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Social media creates opportunities, but there are concerns about mental health. “However” signals the contrast.
+
+Choice A signals a result. Choice B narrows to an example. Choice D adds a similar point.
 
 
 67.
@@ -1684,7 +1816,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The gig economy is growing, yet there are concerns about it. “Nonetheless” signals the contrast.
+
+Choice A adds a similar point. Choice C is too strong. Choice D signals a result.
 
 
 68.
@@ -1709,7 +1843,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Some scientists inspire interest, and in certain cases, such as Carson, they shape policy. “In some cases” introduces this narrower example.
+
+Choice A signals contrast. Choices B and C signal a summary.
 
 
 69.
@@ -1734,7 +1870,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. He did not want to copy English bands. Instead, he blended rock with local sounds. “Instead” signals the replacement.
+
+Choice A signals similarity. Choice C adds a point. Choice D dismisses what came before.
 
 
 70.
@@ -1759,7 +1897,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Onshore divers work inland, while offshore divers work in oceans. “On the other hand” signals the contrast.
+
+Choice A dismisses what came before. Choice B signals similarity. Choice D signals a result.
 
 
 71.
@@ -1784,7 +1924,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The hall is uncomfortable, yet millions have visited. “Yet” signals this surprising contrast.
+
+Choice A emphasizes. Choice B signals a result. Choice C adds a point.
 
 
 72.
@@ -1809,7 +1951,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because the anodes absorbed ions more efficiently, the batteries charged faster. “As a result” signals cause and effect.
+
+Choice A signals contrast. Choices B and D signal similarity.
 
 
 73.
@@ -1834,7 +1978,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Consumers pay more believing organic food is healthier, but evidence shows little benefit. “However” signals the contrast.
+
+Choice A signals a result. Choice B adds a similar point. Choice D refers to time.
 
 
 74.
@@ -1859,7 +2005,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Fire’s shape on Earth depends on gravity, but in space it behaves differently. “However” signals the contrast.
+
+Choice A adds a similar point. Choice C signals a result. Choice D refers to time.
 
 
 75.
@@ -1884,7 +2032,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Thawing usually starts in late summer, but in 2012 it happened by mid-July. “However” signals this unusual case.
+
+Choice A introduces a typical example, but 2012 was unusual. Choice C signals a result. Choice D adds a similar point.
 
 
 76.
@@ -1909,7 +2059,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Otters keep urchins in check, so without otters, kelp forests become urchin barrens. “Hence” signals this result.
+
+Choices A and B signal contrast. Choice D signals similarity.
 
 
 77.
@@ -1934,7 +2086,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says many factors cause the shortage. The next sentence names one specific factor, retirement. “Specifically” introduces the detail.
+
+Choice A adds a separate point. Choice B needs a matching “on the other hand.” Choice C signals contrast.
 
 
 78.
@@ -1959,7 +2113,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because rail networks expanded, large-scale transport became possible. “As a result” signals the effect.
+
+Choice A signals contrast. Choices B and C introduce examples or details.
 
 
 79.
@@ -1984,7 +2140,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text adds a second strength of Lahiri’s writing, her use of personal experience. “Additionally” adds it.
+
+Choice A signals contrast. Choice C signals a result. Choice D suggests a surprise.
 
 
 80.
@@ -2009,7 +2167,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pollution was severe, yet serious efforts to address it came only much later. “Nevertheless” signals the contrast.
+
+Choice A signals a result. Choice C adds a point. Choice D introduces an example.
 
 
 81.
@@ -2034,7 +2194,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because the islands hold unique species, conservationists are working to protect them. “Accordingly” signals this response.
+
+Choice B introduces an example. Choice C signals contrast. Choice D starts a list.
 
 
 82.
@@ -2059,7 +2221,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text adds another provision of the law, funding for research. “Additionally” adds it.
+
+Choice A signals a result. Choice B signals replacement. Choice D starts a list.
 
 
 83.
@@ -2084,7 +2248,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Tarantino is known for non-linear stories, but Jackie Brown was linear. “However” signals the contrast.
+
+Choice A signals a result. Choices C and D add or compare.
 
 
 84.
@@ -2109,7 +2275,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Telecommuting has benefits, but it also has drawbacks. “However” signals the contrast.
+
+Choice B signals similarity. Choice C signals a result. Choice D restates.
 
 
 85.
@@ -2134,7 +2302,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because energy cannot be created or destroyed, engineers must account for this. “Therefore” signals the result.
+
+Choices B and D signal contrast. Choice C signals events at the same time.
 
 
 86.
@@ -2159,7 +2329,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says not all birds build nests. The emperor penguin is an example.
+
+Choice A adds a point. Choice B signals contrast. Choice D signals a result.
 
 
 87.
@@ -2184,7 +2356,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Rather than hiding the disaster, the company admitted it. “Conversely” signals the contrast with what one might expect.
+
+Choice A refers to time. Choice B adds a point. Choice C signals a result.
 
 
 88.
@@ -2209,7 +2383,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text adds another benefit of reading, empathy. “Besides” adds it.
+
+Choice A introduces an example. Choices B and C signal contrast.
 
 
 89.
@@ -2234,7 +2410,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The first sentence says Hardy’s work reflects social changes. The second names specific themes. “Specifically” introduces the details.
+
+Choices B, C, and D signal contrast.
 
 
 90.
@@ -2259,7 +2437,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Socrates was executed, yet his teachings live on. “Nevertheless” signals this contrast.
+
+Choice A adds a point. Choices B and C signal a result.
 
 
 91.
@@ -2284,7 +2464,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says there are exceptions. Bacteria using bacteriochlorophyll are a specific exception.
+
+Choices B and D signal contrast. Choice C adds a point.
 
 
 92.
@@ -2309,7 +2491,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Analysts warn of job losses, while supporters predict new jobs. “Conversely” signals the opposing view.
+
+Choices A and C add a similar point. Choice D refers to time.
 
 
 93.
@@ -2334,7 +2518,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Kahlo became very influential, yet she struggled for recognition while alive. “Still” signals the contrast.
+
+Choices A and B add or emphasize. Choice C signals a result.
 
 
 94.
@@ -2359,7 +2545,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Goodall values her observations, and she even finds them as fulfilling as publishing. “In fact” strengthens the point.
+
+Choices A and C signal a result. Choice B adds a separate point.
 
 
 95.
@@ -2384,7 +2572,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because koalas are threatened, conservation efforts have grown. “Consequently” signals this result.
+
+Choice A introduces an example. Choice B adds a point. Choice D refers to the past.
 
 
 96.
@@ -2409,7 +2599,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text adds another feature of the treaty, emissions trading. “Moreover” adds it.
+
+Choice A offers an option. Choice C signals a result. Choice D refers to the past.
 
 
 97.
@@ -2434,7 +2626,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes a growing shift. “Increasingly” shows holistic approaches gaining ground over time.
+
+Choice A adds a point. Choices C and D signal contrast.
 
 
 98.
@@ -2459,7 +2653,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Biologists assumed newcomers would struggle, but a recent study shows they can thrive. “However” signals the contrast.
+
+Choices B and D add a point. Choice C signals a result.
 
 
 99.
@@ -2484,7 +2680,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For shared desks a clean desk makes sense, but for personal desks clutter may be fine. “On the other hand” signals the contrasting case.
+
+Choice B signals similarity. Choice C signals a result. Choice D signals a concession.
 
 
 100.
@@ -2509,7 +2707,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text adds another point about the word: it also revealed his method. “Furthermore” adds it.
+
+Choice A signals contrast. Choice B signals a result. Choice C introduces an example.
 
 
 101.
@@ -2534,7 +2734,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says people make irrational decisions. The retirement-savings studies are an example.
+
+Choice A signals contrast. Choice B signals a result. Choice D adds a point.
 
 
 102.
@@ -2559,7 +2761,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because funding was cut, staffing fell. “Consequently” signals this result.
+
+Choices A and C signal contrast. Choice B refers to the past.
 
 
 103.
@@ -2584,7 +2788,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. He painted the first sections during the day, but the final section at night. “However” signals the contrast.
+
+Choices A and D add a similar point. Choice C is a conjunction and cannot start a sentence followed by a comma this way.
 
 
 104.
@@ -2609,7 +2815,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Waterfronts are prized now, but not long ago they were undesirable. “Nevertheless” signals the contrast.
+
+Choice A signals replacement. Choice C introduces an example. Choice D dismisses what came before.
 
 
 105.
@@ -2634,7 +2842,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Stakeholders wanted one of two approaches, but Bunch rejected both. “However” signals the contrast.
+
+Choice A signals a result. Choices C and D add a similar point.
 
 
 106.
@@ -2659,7 +2869,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The DWP wanted to use employees’ ideas, so it created Idea Street for that purpose. “To that end” links the goal to the action.
+
+Choice A signals contrast. Choice C signals events at the same time. Choice D adds a separate point.
 
 
 107.
@@ -2684,7 +2896,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Because the best moves were saved for the “breaks,” the style was called “breaking.” “For this reason” gives the cause.
+
+Choice A introduces a case. Choice C restates. Choice D emphasizes.
 
 
 108.
@@ -2709,7 +2923,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Online learning is popular, yet concerns remain about its quality. “Nevertheless” signals the contrast.
+
+Choices A and B add a similar point. Choice C signals a result.
 
 
 109.
@@ -2734,7 +2950,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because the pandemic changed daily life, people had to adapt. “Consequently” signals the result.
+
+Choices A and C signal contrast. Choice B adds a point.
 
 
 110.
@@ -2759,7 +2977,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text adds another trend that supports electric vehicles, government incentives. “Moreover” adds it.
+
+Choice A wrongly says the incentives are caused by popularity. Choices B and D signal contrast.
 
 
 111.
@@ -2784,7 +3004,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Because the brain is so complex, scientists are still working to understand it. “Consequently” signals the result.
+
+Choices A and C signal contrast. Choice B adds a point.
 
 
 112.
@@ -2809,7 +3031,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Early steam engines had limits, yet engineers later built better ones. “Yet” signals the turn.
+
+Choice A adds a point. Choice B implies something continues in spite of the problem, but here the problem was solved. Choice C signals a result.
 
 
 113.
@@ -2834,7 +3058,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Experts expected failure, but the film succeeded. “In contrast” signals the opposite outcome.
+
+Choice B signals a result. Choice C introduces an example. Choice D expresses surprise but does not clearly mark the logical contrast between prediction and outcome.
 
 
 114.
@@ -2859,7 +3085,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A colon introduces the list of goals. No transition word is needed because the list does not contrast with or follow from anything.
+
+Choices A, B, and C add transitions (contrast or result) that do not fit.
 
 
 115.
@@ -2884,7 +3112,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Trade jobs are secure, and other factors will also keep them available. “Furthermore” adds a supporting point.
+
+Choices B and C signal contrast. Choice D signals a result.
 
 
 116.
@@ -2909,7 +3139,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Hansberry urged artists to lead, but some were hesitant. “On the other hand” signals the contrast.
+
+Choice A emphasizes. Choice C adds a point. Choice D signals a result.
 
 
 117.
@@ -2934,7 +3166,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Seuss was experienced, but this project was still a challenge. “However” signals the contrast.
+
+Choice B introduces an example. Choice C adds a point. Choice D dismisses what came before.
 
 
 118.
@@ -2959,7 +3193,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text adds another influence on Whitney’s paintings, music. “Additionally” adds it.
+
+Choice A signals contrast. Choice B signals a result. Choice D signals a summary.
 
 
 119.
@@ -2984,7 +3220,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The traditional method molds parts separately, while a 3-D printer builds objects in layers. “In contrast” signals the difference.
+
+Choice B signals events at the same time. Choice C adds a point. Choice D restates.
 
 
 120.
@@ -3009,7 +3247,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The theremin was not invented for film; rather, it was meant to replace the violin. “Rather” corrects the earlier idea.
+
+Choice A introduces an example. Choice C introduces a specific name. Choice D signals contrast with the wrong meaning.
 
 
 121.
@@ -3034,7 +3274,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The delegates had long debates. Freedom of speech is an example of a contested point.
+
+Choices A and C signal contrast. Choice D adds a separate point.
 
 
 122.
@@ -3059,7 +3301,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text moves from 1791 to the present-day plaque and view. “Today” signals the time shift.
+
+Choice A adds a point. Choice B suggests the plaque was expected. Choice C implies shortly after 1791.
 
 
 123.
@@ -3084,7 +3328,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Some say trees cost too much, but a study shows they pay off. “However” signals the contrast.
+
+Choice A introduces an example. Choice B offers an option. Choice D gives a reason.
 
 
 124.
@@ -3109,7 +3355,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Unhappy workers cost companies money, so psychologists look for ways to engage them. “To minimize such losses” gives the purpose.
+
+Choices B, C, and D introduce reasons or contrasts that do not fit.
 
 
 125.
@@ -3134,7 +3382,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Students worry they lack skills, but they already have a valuable one, English. “However” signals the contrast.
+
+Choices A and C signal a result. Choice D adds a point.
 
 
 126.
@@ -3159,7 +3409,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Crafting helps the brain, and knitting, a type of crafting, also helps by activating many brain areas. “Likewise” signals the similar benefit.
+
+Choices A and B signal contrast. Choice C wrongly says knitting’s effect is caused by Mayo’s finding.
 
 
 127.
@@ -3184,7 +3436,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text adds another trait of Simone’s, her strong will. “Moreover” adds it.
+
+Choice A signals a result. Choice B refers to time. Choice D signals contrast.
 
 
 128.
@@ -3209,7 +3463,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. She wanted to improve her daily tasks, and in particular she wanted to handle schedule changes. “In particular” narrows to that goal.
+
+Choices B and C signal contrast. Choice D signals similarity.
 
 
 129.
@@ -3234,7 +3490,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ordinary cosmic rays come from inside the galaxy, while UHECRs come from outside. “On the other hand” signals the contrast.
+
+Choice A signals contrast in a different sense. Choice C emphasizes. Choice D signals a result.
 
 
 130.
@@ -3259,7 +3517,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says open space is scarce in cities. New York is an example.
+
+Choice A signals similarity. Choice B signals contrast. Choice C adds a point.
 
 
 131.
@@ -3284,7 +3544,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Many retailers struggled, but some companies adapted. “On the other hand” signals the contrast.
+
+Choices A and D add a similar point. Choice B signals a result.
 
 
 132.
@@ -3309,7 +3571,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Smartphones are widely used, yet there are concerns about them. “Nevertheless” signals the contrast.
+
+Choice B adds a point. Choice C signals a result. Choice D signals similarity.
 
 
 133.
@@ -3334,7 +3598,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text mentions concern about plastic waste. Ocean pollution is an example.
+
+Choice A signals a result. Choice B signals similarity. Choice C signals contrast.
 
 
 134.
@@ -3359,7 +3625,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text adds a second benefit of online tools, new business opportunities. “Furthermore” adds it.
+
+Choices A and C signal contrast. Choice D narrows to an example.
 
 
 135.
@@ -3384,7 +3652,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After many setbacks and adjustments, Curiosity finally found signs of water. “Eventually” signals the end of the process.
+
+Choice A signals a result. Choices B and D add a point.
 
 
 136.
@@ -3409,7 +3679,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text gives Carson’s general idea, then her specific argument about pesticides. “Specifically” introduces the detail.
+
+Choice A signals similarity. Choice B ends a list. Choice C signals a result.
 
 
 137.
@@ -3434,7 +3706,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. People believed in “bad air,” yet the true causes were found only later. “Nevertheless” signals the contrast.
+
+Choice A signals similarity. Choice C gives a reason. Choice D emphasizes.
 
 
 138.
@@ -3459,7 +3733,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The painting invites viewers to finish it, and more importantly, it makes them reflect on the lack of Black subjects. “More than that, though” adds a bigger point.
+
+Choice B restates. Choice C signals contradiction. Choice D signals a conclusion.
 
 
 139.
@@ -3484,7 +3760,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. By extending “papers” to letters, Field made postal policy a constitutional principle. “Thus” signals the result.
+
+Choice A adds a point. Choice C signals contrast. Choice D signals events at the same time.
 
 
 140.
@@ -3509,7 +3787,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says experts are needed for wind farms, then names one specific need, engineers for turbines. “Specifically” narrows to it.
+
+Choices A and B signal contrast. Choice C ends a list.
 
 
 141.
@@ -3534,7 +3814,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Elephants were classified into two species, but new studies show more. “However” signals the contrast.
+
+Choice A adds a point. Choices B and C signal a result.
 
 
 142.
@@ -3559,7 +3841,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. While each dog searched, the researchers recorded its reactions at the same time. “Meanwhile” signals this.
+
+Choice A signals a result. Choice B signals contrast. Choice C introduces an example.
 
 
 143.
@@ -3584,7 +3868,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text adds another drawback of digitizing, that humans read tone better. “Furthermore” adds it.
+
+Choice A restates. Choice B signals contrast. Choice C signals a result.
 
 
 144.
@@ -3609,7 +3895,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Robots have created many jobs, and in fact companies have benefited. “Indeed” strengthens the point.
+
+Choice B signals events at the same time. Choices C and D signal contrast.
 
 
 145.
@@ -3634,7 +3922,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text adds another case where formal attire is required, uniforms. “Furthermore” adds it.
+
+Choices A and D signal contrast. Choice C introduces a side note.
 
 
 146.
@@ -3659,7 +3949,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the finding could improve plans. The relocation plan is an example.
+
+Choice B signals contrast. Choice C signals events at the same time. Choice D signals a result.
 
 
 147.
@@ -3684,7 +3976,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because no decryption method worked, most cryptologists concluded the manuscript may not be in code. “Therefore” signals this conclusion.
+
+Choices A and B offer options or replacements. Choice D signals similarity.
 
 
 148.
@@ -3709,7 +4003,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text describes a statistical approach, then one specific study using it. “In one recent analysis” introduces the example.
+
+Choices A, B, and C suggest a different or rejected approach, but Montemurro used this one.
 
 
 149.
@@ -3734,7 +4030,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says participation can be frustrating. Curtis’s ketchup meetings are an example.
+
+Choices B and C signal contrast or comparison. Choice D adds a point.
 
 
 150.
@@ -3759,7 +4057,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text describes ocean power systems in general. TidGen is an example.
+
+Choice A adds a point. Choice C needs a matching “on the other hand.” Choice D signals contrast.
 
 
 151.
@@ -3786,7 +4086,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because White sailed into a war, he could not return until 1590. “As a result” signals the effect.
+
+Choices B and D signal contrast. Choice C signals events at the same time.
 
 
 152.
@@ -3811,7 +4113,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The restaurant gets good reviews, but some complain about prices. “However” signals the contrast.
+
+Choices B and C add or compare. Choice D signals a result.
 
 
 153.
@@ -3836,7 +4140,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Profits have fallen, yet the company is trying to turn things around. “Nonetheless” signals the effort despite the decline.
+
+Choices B and C add a point. Choice D restates.
 
 
 154.
@@ -3861,7 +4167,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The first sentence says the line is fine. The second gives a specific detail: one play can decide it. “Specifically” introduces the detail.
+
+Choice A signals a result. Choice B signals contrast. Choice D adds a separate point.
 
 
 155.
@@ -3886,7 +4194,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because more people eat plant-based diets, more alternatives have appeared. “Consequently” signals the result.
+
+Choices A, B, and D signal contrast.
 
 
 156.
@@ -3911,7 +4221,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text adds another FAO effort, new technologies. “Furthermore” adds it.
+
+Choices B, C, and D signal contrast.
 
 
 157.
@@ -3936,7 +4248,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because the reef is suffering, scientists are working to help it. “Therefore” signals the response.
+
+Choice B signals contrast. Choice C adds a point. Choice D signals events at the same time.
 
 
 158.
@@ -3963,7 +4277,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because superconductors work at higher temperatures, new uses became possible. “Consequently” signals the result.
+
+Choice B adds a point. Choices C and D signal contrast.
 
 
 159.
@@ -3988,7 +4304,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says they adapted cymbals, then explains exactly how. “Specifically” introduces the details.
+
+Choice A signals a result. Choice B signals events at the same time. Choice D signals replacement.
 
 
 160.
@@ -4013,7 +4331,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The second sentence restates the research question in clearer terms. “In other words” signals the restatement.
+
+Choices B and C signal contrast. Choice D signals a result.
 
 
 161.
@@ -4038,7 +4358,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. E-books keep improving, yet readers should not abandon print. “Nonetheless” signals the contrast.
+
+Choice B signals a result. Choice C introduces an example. Choice D adds a point.
 
 
 162.
@@ -4063,7 +4385,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Beef-and-onion flavoring has 12 ingredients, while strawberry has 49. “On the other hand” signals the contrast.
+
+Choices B and D signal a result. Choice C narrows to a detail.
 
 
 163.
@@ -4090,7 +4414,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Realism helps a movie, but you should not give up drama. “Yet” signals the contrast.
+
+Choice B signals a result. Choice C signals similarity. Choice D narrows to a detail.
 
 
 164.
@@ -4115,7 +4441,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Wright’s designs are inviting, but he would not have been so influential if he had stopped there. “Though” signals the contrast.
+
+Choice B needs two contrasting cases. Choice C signals a result. Choice D restates.
 
 
 165.
@@ -4140,7 +4468,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text lists steps in order, and this is the last one. “Finally” signals the last step.
+
+Choice A signals a summary. Choice C signals a result. Choice D signals contrast.
 
 
 166.
@@ -4165,7 +4495,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Other architects rely on environmental research, while Adjaye focuses on history and people. “By contrast” signals the difference.
+
+Choice B signals a result. Choice C narrows to an example. Choice D adds a point.
 
 
 167.
@@ -4190,7 +4522,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text adds a second benefit of seeing distant galaxies, tracking change over time. “Furthermore” adds it.
+
+Choices A, B, and D signal contrast or dismissal.
 
 
 168.
@@ -4215,7 +4549,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Many prefer cities, yet some prefer rural areas. “Nevertheless” signals the contrast.
+
+Choice A signals a result. Choice B signals similarity. Choice C signals events at the same time.
 
 
 169.
@@ -4240,7 +4576,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says Huxley criticized social norms, then explains his specific argument. “More specifically” introduces the detail.
+
+Choices A and C signal a result. Choice B signals a summary.
 
 
 170.
@@ -4265,7 +4603,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Many expected a slow recovery, but Europe grew rapidly. “However” signals the contrast.
+
+Choice A emphasizes. Choice B signals a result. Choice C signals similarity.
 
 
 171.
@@ -4290,7 +4630,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Few believed in the iPhone, yet it became hugely popular. “Yet” signals the contrast.
+
+Choice A emphasizes. Choice B signals a result. Choice C signals similarity.
 
 
 172.
@@ -4315,7 +4657,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The piece appears in dozens of films; in fact, it appears in so many that a critic joked it should be banned. “In fact” strengthens the point.
+
+Choice B signals contrast. Choice C adds a separate point. Choice D signals events at the same time.
 
 
 173.
@@ -4340,7 +4684,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Although Giazotto long claimed it was a tribute, he finally admitted he wrote it. “While” signals this contrast.
+
+Choices A and D signal cause. Choice B signals time.
 
 
 174.
@@ -4365,7 +4711,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text contrasts ancient times with the present. “Nowadays” signals the shift to today.
+
+Choice A signals a result. Choice B compares. Choice C signals contrast without the time shift.
 
 
 175.
@@ -4390,7 +4738,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. After eating, getting sick, and napping, he still finished fourth. “Somehow” shows this was surprising.
+
+Choice A adds a point. Choices B and D signal a result.
 
 
 176.
@@ -4415,7 +4765,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. They do not use oxygen tanks; instead, they train to hold their breath. “Instead” signals the replacement.
+
+Choice A introduces an example. Choice B signals similarity. Choice D signals contrast.
 
 
 177.
@@ -4440,7 +4792,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Young eaters were thrilled, but traditionalists feared the change. “However” signals the contrast.
+
+Choices A and B introduce details or examples. Choice D emphasizes.
 
 
 178.
@@ -4465,7 +4819,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says people sort waste. Paper, glass, and garbage bins are an example.
+
+Choice A dismisses what came before. Choice B signals contrast. Choice C adds a point.
 
 
 179.
@@ -4490,7 +4846,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Professors were once respected, but their position has changed. “However” signals the contrast.
+
+Choices A and C signal a result. Choice D is not a sentence transition.
 
 
 180.
@@ -4515,7 +4873,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Judo has spread worldwide; in fact, France has four times as many players as Japan. “In fact” strengthens the point.
+
+Choice A signals similarity. Choice C signals contrast. Choice D signals a result.
 
 
 181.
@@ -4540,7 +4900,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The UN estimates 4,000 deaths, but a new book suggests nearly a million. “However” signals the contrast.
+
+Choices A and B add or emphasize. Choice D signals a result.
 
 
 182.
@@ -4565,7 +4927,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because she could not build a career in the US, she went to Europe. “Therefore” signals the result.
+
+Choice B suggests an option. Choice C introduces an example. Choice D adds a point.
 
 
 183.
@@ -4590,7 +4954,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. He thought he had reached great speeds, but in Quebec his idea changed. “Though” signals this contrast.
+
+Choice A signals contrast but needs a comma pairing. Choices B and C signal a result.
 
 
 184.
@@ -4615,7 +4981,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Selective logging is one sustainable practice, and agroforestry is a similar one. “Similarly” signals the parallel.
+
+Choices B and C signal contrast. Choice D adds a point, but it misses the similarity between the two practices.
 
 
 185.
@@ -4640,7 +5008,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After hardships and strong leadership, Washington finally won at Yorktown. “Ultimately” signals the final result.
+
+Choices B and D signal contrast. Choice C signals similarity.
 
 
 186.
@@ -4665,7 +5035,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Elvis was criticized, yet his influence continues today. “Nonetheless” signals the contrast.
+
+Choice B signals similarity. Choice C introduces an example. Choice D signals a result.
 
 
 187.
@@ -4690,7 +5062,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Her work with Babbage on the Analytical Engine led her to write the first algorithm. “As a result” signals the effect.
+
+Choices B, C, and D signal contrast.
 
 
 188.
@@ -4715,7 +5089,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The printing press transformed information, and the internet did so again. “Similarly” signals the parallel.
+
+Choice C, “Likewise,” has the same meaning and would also work; the key accepts “Similarly.” Choices B and D signal contrast.
 
 
 189.
@@ -4740,7 +5116,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After the Roadster in 2010, Tesla unveiled the Model S in 2012. “Subsequently” signals the next event.
+
+Choices B and C signal contrast. Choice D signals events at the same time.
 
 
 190.
@@ -4765,7 +5143,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says the show tackled social issues. Showing a pregnant woman is an example.
+
+Choices B, C, and D signal contrast.
 
 
 191.
@@ -4790,7 +5170,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because the show was so popular, television sales rose. “Consequently” signals the result.
+
+Choices B and D signal contrast. Choice C signals similarity.
 
 
 192.
@@ -4815,7 +5197,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The blobs were thrown into the air, and afterward they fell back as solids. “Subsequently” signals the next step.
+
+Choice A signals a result. Choice B signals events at the same time. Choice D adds a point.
 
 
 193.
@@ -4840,7 +5224,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because krill are their main food, finding krill is a matter of survival. “Consequently” signals the result.
+
+Choice B introduces an example. Choice C adds a point. Choice D offers an option.
 
 
 194.
@@ -4865,7 +5251,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The phrase “because these words do not have concrete, universal definitions” gives the reason they cannot be broken down. No comma is needed before “because” here.
+
+Choice A creates a comma splice. Choices B and C add “and” or “but,” which wrongly treat the reason as a separate idea.
 
 
 195.
@@ -4890,7 +5278,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Travel was slow before 1800, and then the Industrial Revolution changed it. “Then” signals the next stage in time.
+
+Choice A signals contrast. Choice B dismisses what came before. Choice C signals a result.
 
 
 196.
@@ -4915,7 +5305,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lean had many famous films, but his real triumph was Brief Encounter. “However” signals the contrast.
+
+Choice A signals replacement. Choice C cannot start a sentence followed by a comma this way. Choice D emphasizes.
 
 
 197.
@@ -4940,7 +5332,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The elevated lines helped, but they still had problems. “Still” signals this contrast.
+
+Choice A needs a matching “on the other hand.” Choice B signals a result. Choice D expresses hope.
 
 
 198.
@@ -4965,7 +5359,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Thoreau inspired Gandhi, and later King used similar techniques. “Subsequently” signals the next event.
+
+Choice A signals a conclusion. Choice C introduces an example. Choice D signals contrast.
 
 
 199.
@@ -4990,7 +5386,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Contact dermatitis” means a skin rash. The second sentence restates this in plain words.
+
+Choice B signals similarity. Choices C and D signal contrast.
 
 
 200.
@@ -5015,7 +5413,9 @@ Skill: Transitions
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. It seems hard to know how ill a dead person was, but a new study suggests it may soon be possible. “However” signals the contrast.
+
+Choice A is a conjunction that does not fit. Choices B and C signal a result.
 
 
 201.
@@ -5040,7 +5440,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text adds another concern about GM crops, environmental risks. “Additionally” adds it.
+
+Choice A signals contrast. Choice C compares. Choice D introduces an example.
 
 
 202.
@@ -5065,7 +5467,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Cells expand when stimulated, but they relax when the environment stabilizes. “By contrast” signals the opposite process.
+
+Choices A and C introduce examples or details. Choice D restates.
 
 
 203.
@@ -5090,7 +5494,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because soursop has health benefits, doctors recommend it. “Thus” signals the result.
+
+Choice B signals replacement. Choice C adds a point. Choice D introduces an example.
 
 
 204.
@@ -5115,7 +5521,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because e-waste is growing, one solution could be renewable parts. “Therefore” signals the logical response.
+
+Choice B adds a point. Choices C and D signal contrast.
 
 
 205.
@@ -5140,7 +5548,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Because a straight tail would not move them, bacteria evolved corkscrew propellers. “Because” gives the cause.
+
+Choices A and B signal contrast. Choice D signals a condition.
 
 
 206.
@@ -5165,7 +5575,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Because Shakespeare depended on the Tudors, he had to portray Richard badly. “Hence” signals the result.
+
+Choices B and C signal contrast. Choice D adds a point.
 
 
 207.
@@ -5190,7 +5602,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 26% of women work part time, while only 13% of men do. “In contrast” signals the difference.
+
+Choice A signals similarity. Choice C signals a result. Choice D signals contrast with the wrong meaning.
 
 
 208.
@@ -5215,7 +5629,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Because governments saw the need for cooperation, they met at a conference. “Accordingly” signals the action that follows.
+
+Choices A and D signal contrast. Choice C adds a point.
 
 
 209.
@@ -5240,7 +5656,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Pääbo shaped all of paleogenetics; indeed, his work spans all three known human species. “Indeed” strengthens the point.
+
+Choices B and D signal contrast. Choice C signals a result.
 
 
 210.
@@ -5265,7 +5683,9 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says illusions reveal how we perceive things. The waterfall example illustrates this.
+
+Choices A and C signal contrast. Choice B signals a result.
 
 
 211.
@@ -5290,7 +5710,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. After practical tips, the text says what should ideally happen: nap policies should be part of a wider discussion. “Ideally” fits.
+
+Choice B signals contrast. Choice C signals a result. Choice D offers an option.
 
 
 212.
@@ -5315,7 +5737,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says microalgae could greatly increase food, and in fact researchers estimate 10 million more people could be fed. “In fact” strengthens the point.
+
+Choice A signals contrast. Choice C signals a result. Choice D refers to time.
 
 
 213.
@@ -5340,7 +5764,9 @@ Skill: Transitions
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Joel said he did not care about finishing school, yet he later earned his degree. “Nonetheless” signals the contrast.
+
+Choice A suggests it was expected. Choice B signals events at the same time. Choice C signals a result.
 
 214.
 
@@ -5364,6 +5790,8 @@ Skill: Transitions
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The greenhouse was warmer, yet the subnivium inside was colder. This is surprising, so “counterintuitively” fits.
+
+Choice A signals similarity. Choice B signals a result. Choice C ends a list.
 
 `});
