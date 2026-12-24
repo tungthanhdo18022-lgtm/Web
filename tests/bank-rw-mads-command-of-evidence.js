@@ -1532,7 +1532,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis is that humor helps people persist on tedious tasks. Students spending much more time on a persistence task after watching a comedy clip supports it directly.
+
+A uses music, not humor. C and D don't measure persistence.
 
 55.
 
@@ -1564,7 +1566,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A full move to the mesophotic zone (30-150 m) would be hardest for a coral that now lives farthest from it. Plerogyra discus reaches only 15 meters, the shallowest maximum depth.
+
+A misreads the data: Agaricia undata already reaches 80 m. C and D describe corals that come closer to 30 m.
 
 56.
 
@@ -1588,7 +1592,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Net CO2 rises if less CO2 is absorbed and more is released. Early melt that reduces plant growth (less absorption) and raises soil respiration (more release) produces exactly that.
+
+A lowers net CO2. B raises both sides, so the net is unclear. C reduces both.
 
 57.
 
@@ -1618,7 +1624,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The intense exam is rewarded by higher pay at the top level: executive pastry chefs ($60,480) earn about $9,500, roughly $10,000, more than regular pastry chefs ($50,978).
+
+A's gap is actually about $11,600. B and D state figures without showing a payoff.
 
 58.
 
@@ -1642,7 +1650,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. John says snails change color to hide from predators. If the snails are immune to those predators, they'd have no reason to hide, which undermines his explanation.
+
+A is about another ecosystem. B and D don't challenge the reason for the color change.
 
 59.
 
@@ -1666,7 +1676,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The scientists say consistent, patterned beats show purposeful drumming. Seventy sequences with the same speed and spacing show that consistency.
+
+A and B are about pitch and beak strength. D contradicts the drumming.
 
 60.
 
@@ -1692,7 +1704,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text credits the speech for 38 more calls. But the group that did not hear the speech also rose (about 30 to 42), so part of the increase may have nothing to do with the speech.
+
+A, B, and C fit the claim or don't weaken it.
 
 61.
 
@@ -1716,7 +1730,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The last sentence says the speaker wants the land to fight back. A tells the country to die \"clawing and striking... cursing your captor.\"
+
+B and C ask it to suffer or stay blind. D is about humans poisoning themselves.
 
 62.
 
@@ -1740,7 +1756,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis says classical music produces the best growth. Heavy-metal plants growing more robustly than the classical-music plants contradicts it.
+
+A and C support or don't challenge it. D compares only heavy metal with silence.
 
 63.
 
@@ -1764,7 +1782,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is about a deep, sincere connection to the forests. Calling the woods what she \"cherish[es] most\" and saying their felling causes \"unbearable pain\" shows it most strongly.
+
+A, C, and D express fondness but not the same depth of attachment.
 
 64.
 
@@ -1796,7 +1816,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The mesophotic zone is 30 to 150 meters deep. Agaricia undata already lives down to 80 meters, well inside that zone, so it is best suited to move there fully.
+
+B, C, and D describe corals that don't reach 30 meters at all.
 
 65.
 
@@ -1820,7 +1842,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Schmidt says silver nanoparticles can be non-toxic for treatments. Minimal disruption at normal medical concentrations supports that.
+
+B, C, and D point toward reactivity or toxicity.
 
 66.
 
@@ -1844,7 +1868,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The hypothesis is that artificial light disrupts the moth's natural night activity. A shows a clear drop in nighttime pollination under bright light.
+
+B is about the low-light group only. C is a weaker \"could indicate.\" D is about larval growth.
 
 67.
 
@@ -1868,7 +1894,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The challenge is crediting a feature to one substrate when several are similar. \"Ste\" resembles Hawaiian noho, but Portuguese ficar and Spanish estar are similar too, so its source is unclear.
+
+C and D each credit a feature to a single source. B is about code-switching.
 
 68.
 
@@ -1900,7 +1928,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Smaller wings mean lower fitness. May is cooler (high 73°F) than July (87°F), and female wing size was smaller in May (2.27 vs 2.31).
+
+B compares males and females. C's 2.31 is a female value. D shows temperatures only.
 
 69.
 
@@ -1932,7 +1962,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student says tilling helps crops in general. Daigh's study (2,400 with tilling vs 3,900 without) shows lower yields with tilling, which weakens that.
+
+A supports the claim. C and D misstate the data: Rashid's study also found gains, and Ndoli found an increase.
 
 70.
 
@@ -1950,7 +1982,7 @@ C. barred flagtail population reached its highest level in October, of 2001, whe
 
 D. Indo-Pacific sergeant population ranged from a low of 2 individuals in January of 2001 to a high of 28 individuals in October of 2001.
 
-Answer: C
+Answer: D
 
 Domain: Information and Ideas
 
@@ -1958,7 +1990,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The example must show large changes in one species over time. The Indo-Pacific sergeant went from very few fish in January to 28 in October.
+
+C gives only one month's count for the flagtail, so it doesn't show variation. A is false: the rockskipper barely changed. B compares two species.
 
 71.
 
@@ -1982,7 +2016,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If two predators stop attacking when they hear the sounds, the sounds are clearly aimed at predators.
+
+A, C, and D don't show any effect on predators.
 
 72.
 
@@ -2006,7 +2042,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that Tobar uses journalism methods in fiction. A: for a novel he interviewed people and researched like a reporter.
+
+B is about his career path. C is the reverse (fiction methods in nonfiction). D is a character's habit.
 
 73.
 
@@ -2030,7 +2068,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The archaeologist argues the notches were made for counting. If Neanderthal decorative art also uses unevenly spaced parallel lines, the notches may be decoration.
+
+A and C support counting or neutral points. B is a different artifact.
 
 74.
 
@@ -2056,7 +2096,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The point is that stronger winds made the forecast too low. The West's bar shows about 150 thousand more MWh than predicted.
+
+B and C say winds were weak. D gives the Midwest's figure (about 180).
 
 75.
 
@@ -2082,7 +2124,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Gorner's area is 41, larger than Fiescher (30) and Unteraar (22).
+
+B, C, and D misread the bars.
 
 76.
 
@@ -2106,7 +2150,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. If the body formed farther out as a planet and was then pulled closer by gravity, it can be a planet without breaking either theory.
+
+A, C, and D don't explain how a large planet got so close.
 
 77.
 
@@ -2132,7 +2178,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The conclusion is that more sites could use excess heat at the maximum temperature. Sites that can meet 0% of needs drop from 81% now to 8%.
+
+A, B, and C misread the groups.
 
 78.
 
@@ -2156,7 +2204,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The student says IGF-1 variations must explain size differences. If other genes also affect size, IGF-1 variations alone can't account for all of it.
+
+A supports the student. B is about other species. D doesn't show other causes.
 
 79.
 
@@ -2180,7 +2230,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The student says Aristotle wants near-absolute obedience and no ignored minor infractions. B: \"Transgression creeps in unperceived,\" like small expenses that drain a fortune.
+
+A, C, and D are about oligarchies, rivals, and corruption.
 
 80.
 
@@ -2211,7 +2263,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Species with the display (horned lark, cuckoo) have short incubation (12, 14 days) and multiple broods (3, 2); those without have long incubation and one brood. Parental incubators are mixed in both groups.
+
+B, C, and D don't match this pattern.
 
 81.
 
@@ -2235,7 +2289,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. If scallops also collect many other artificial particles, it would be hard to measure Toxicosinensis alone, which weakens using them for testing.
+
+A and D support the new approach. B is unclear about testing.
 
 82.
 
@@ -2266,7 +2322,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that some lakes at these latitudes saw less ice. Kalmarinjarvi had 198 days in 1980-81 and 152 in 2005-06.
+
+B and C compare lakes. D shows an increase.
 
 83.
 
@@ -2290,7 +2348,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is about trusting that what you love will return. \"Though flown... will return\" shows that faith.
+
+A describes the bird leaving. C and D express faith but not the return.
 
 84.
 
@@ -2316,7 +2376,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph shows actual cost dropping far below the Moore's Law line after 2008.
+
+C is about the number of genomes. A and D aren't shown in the graph.
 
 85.
 
@@ -2340,7 +2402,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Past accuracy for leads over 5% would support the prediction, not weaken it.
+
+A (sampling bias), B (shifting opinion), and C (runoff below 55%) each weaken the conclusion.
 
 86.
 
@@ -2364,7 +2428,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The hypothesis is that birds eat plastic because of its smell. If plastic gives off DMS at levels birds can detect, that supports it.
+
+A is about looks. B and C point the other way.
 
 87.
 
@@ -2388,7 +2454,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The hypothesis predicts intermediate-headed fish detect large-vortex obstructions better than narrow-headed fish. The narrow-headed sturgeon bumping into obstacles more often supports it.
+
+B studies only one fish. C compares fish of the same species. D is about catching prey.
 
 88.
 
@@ -2412,7 +2480,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The conclusion compares a female sample with a male sample by oxygen-18. That only works if sex doesn't affect oxygen-18 uptake.
+
+D would weaken it; A and B don't address the comparison.
 
 89.
 
@@ -2436,7 +2506,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Sawayama \"incorporates pop melodies into the hyperpop sound\": different from the typical style but still hyperpop.
+
+C says she rejects it outright. A and D aren't stated.
 
 90.
 
@@ -2460,7 +2532,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The conclusion is that head shape may affect telling speech from nonspeech. Shorter-headed dogs showing less difference between speech and scrambled sound supports it.
+
+B and D are about telling languages apart. C compares different conditions.
 
 91.
 
@@ -2492,7 +2566,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The mesophotic zone is 30 to 150 meters deep. Agaricia undata already lives down to 80 meters, well inside that zone, so it is best suited to move there fully.
+
+B, C, and D describe corals that don't reach 30 meters.
 
 92.
 
@@ -2516,7 +2592,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is exceptional biodiversity. If up to 90% of its species are found nowhere else, that shows it.
+
+B and C are about temperature and coffee. D is about extinction.
 
 93.
 
@@ -2542,7 +2620,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. To argue the policy should stay, show that ending it worsened traffic. Delays on the treated road rose almost 50% in the morning and nearly doubled in the evening.
+
+A shows a decrease. C is about other roads. D is London.
 
 94.
 
@@ -2566,7 +2646,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The father's advice is to fight often. B: \"Fight duels at the drop of a hat.\"
+
+A, C, and D aren't the father's advice.
 
 95.
 
@@ -2590,7 +2672,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim: by day she fights her thoughts, but her desire surfaces. D: with the first dream \"I run, I run, I am gathered to thy heart.\"
+
+A is the daytime struggle. B and C set up the night but don't show the desire.
 
 96.
 
@@ -2614,7 +2698,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The proposal is that birds survived because of high metabolism. If many high-metabolism dinosaurs died out, metabolism alone didn't ensure survival.
+
+A, B, and C don't contradict it.
 
 97.
 
@@ -2638,7 +2724,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Better task performance shows better concentration. The music group solved complex math problems more accurately than the silent group.
+
+A, B, and C don't compare performance.
 
 98.
 
@@ -2662,7 +2750,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The finding is that most metal-poor stars were enriched by multiple supernovae. B explains it: the first stars formed in clusters, so several exploded nearby.
+
+A, C, and D are about methods or star mass.
 
 99.
 
