@@ -34,7 +34,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “the Milky Way,” which is singular. So it needs the singular subject pronoun “it”: “the Milky Way is a barred spiral galaxy, and it contains over 100 billion stars”.
+
+Choice A, “itself,” is reflexive and cannot be a subject here. Choice C is plural. Choice D, “one,” would suggest a different galaxy.
 
 2.
 
@@ -58,7 +60,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “These magnificent trees,” which is plural, so the verb must be plural. Choice B gives that form.
+
+Choice A is singular. Choices C and D change the tense; “has supported” is also singular. The sentence uses the present tense (“are considered”), so “support” fits.
 
 3.
 
@@ -82,7 +86,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “plants,” which is plural. So it needs the plural possessive “their”: the bacteria help the plants’ growth.
+
+Choice B, “your,” does not refer to plants. Choice C is singular. Choice D, “they,” is not possessive.
 
 4.
 
@@ -106,7 +112,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase “Celebrated as one of the most influential contributions to aviation history” must describe the word right after the comma. The thing celebrated is the aircraft, the VS-300, so it must come next.
+
+Choices A and B put “Sikorsky” or “in 1939” after the phrase, so the phrase seems to describe the person or the date. Choice C is not a grammatical sentence.
 
 5.
 
@@ -130,7 +138,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “a rich legacy,” which is singular, so the verb must be singular: “continues to fascinate”. Choice B gives that form.
+
+Choice A is plural and adds a needless comma. Choice C adds an incorrect dash. Choice D, “fascinating,” is not a verb that can complete the clause.
 
 6.
 
@@ -154,7 +164,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. This sentence is inverted. The real subject comes after the verb: “the creation of the Julian calendar,” which is singular. The passage is in the past tense, so “was” is correct.
+
+Choices B and D are plural. Choice C is present tense, but the passage describes past events.
 
 7.
 
@@ -178,7 +190,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The phrase “often considered the world’s first computer programmer” is an interruption that starts with a dash, so it must also end with a dash.
+
+Choice B uses the wrong word, “programming.” Choices C and D close the interruption with a comma or semicolon, which does not match the opening dash.
 
 8.
 
@@ -202,7 +216,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the reef,” which is singular and described in the present tense, so the verb must be the singular present “is home to”. Choice A gives that form.
+
+Choices C and D are plural. Choice B, “has been,” changes the tense without reason; the passage uses the present (“plays”).
 
 9.
 
@@ -226,7 +242,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “An English-born entrepreneur” describes Fred Harvey. It is set off by commas, so a comma must close it before the verb “decided.”
+
+Choice A adds “He,” creating a second subject. Choices B and C put a colon or semicolon between the subject and its verb.
 
 10.
 
@@ -250,7 +268,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The pronoun refers to “Galaxies,” which is plural. So it needs a plural subject pronoun: “They come in a variety of shapes”.
+
+Choices A and B are singular. Choice D, “Them,” cannot be a subject.
 
 11.
 
@@ -274,7 +294,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence needs a main verb for the subject “Her dynamic leadership style and unyielding commitment to excellence.” “Helped” is a past-tense verb that completes the sentence: her style and commitment helped redefine coaching roles.
+
+Choices A, C, and D use “helping,” “that helped,” or “to help,” which leave the sentence without a main verb.
 
 12.
 
@@ -298,7 +320,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “A comparison,” which is singular (the phrase “of animals classified by the ESA and the IUCN” only describes it), so the verb must be singular: “reveals”. Choice C gives that form.
+
+Choices A and D are plural forms. Choice B, “revealing,” is not a main verb.
 
 13.
 
@@ -322,7 +346,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The opening phrase “Writing in the New Yorker magazine” must describe a person who writes. Choice A puts Cunningham, the writer, right after the comma.
+
+In choice B, an article cannot be “writing.” In choices C and D, the words after the comma are “it” and “the effort,” which did not write anything.
 
 14.
 
@@ -346,7 +372,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence starts with “While,” which makes the first part a dependent clause. A comma alone should join it to the main clause “they have not been found.”
+
+Choices A and B add “but” or “and while,” which is wrong after “While.” Choice D uses a semicolon, which cannot follow a dependent clause.
 
 15.
 
@@ -370,7 +398,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “these tools,” which is plural, so “they” is needed. The first part says these tools “will foster,” so the future tense “will also allow” matches.
+
+Choices A and B use the singular “it.” Choice C uses a different tense, “have also allowed,” which does not match “will foster.”
 
 16.
 
@@ -394,7 +424,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The opening phrase “While studying the asthma-linked virus in mice” must describe the people doing the studying. Only choice B puts “researchers” right after the comma.
+
+Choices A, C, and D place “some interesting observations,” “pet-related bacteria,” or “household dust” after the comma, and none of these could study a virus.
 
 17.
 
@@ -418,7 +450,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “data,” which the text treats as plural (“data have been recorded”). “They’re” (they are) fits: “they are nearly impossible to change.”
+
+Choices A and D are singular. Choice C, “their,” is possessive and has no noun to go with.
 
 18.
 
@@ -442,7 +476,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “the Internet,” which is singular (the phrase between the commas just describes it), so the verb must be singular and present, matching the present tense of the passage (“includes,” “has redefined”). Choice D gives that form.
+
+Choice A is past tense. Choices B and C, “having” and “to have,” are not main verbs.
 
 19.
 
@@ -466,7 +502,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “Photo 51,” which is singular. So it needs “it was”.
+
+Choices B and D are plural. Choice C, “one,” would suggest a different photo.
 
 20.
 
@@ -490,7 +528,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “Her determination and perseverance.” “Helped” is the past-tense verb that completes the sentence: they helped inspire a new generation.
+
+Choice B adds an unneeded comma between the verb and its object. Choice C is not a main verb. Choice D is singular, but the subject is plural.
 
 21.
 
@@ -514,7 +554,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “knowledge,” which is singular. So it needs the singular possessive “its”: the printing press increased knowledge’s accessibility.
+
+Choice B is plural. Choice C, “one’s,” refers to a person. Choice D is not possessive.
 
 22.
 
@@ -538,7 +580,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “its expressiveness and level of detail.” The other verb in the sentence, “echoed,” is in the simple past, so the parallel verb should also be simple past: “reflected.”
+
+Choices A, C, and D use different tenses that do not match “echoed.”
 
 23.
 
@@ -562,7 +606,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “many different kinds of wildlife,” which is plural, so the verb must be plural and active: the wildlife lives in the ponds. Choice B gives that form.
+
+Choice A is singular. Choice C is passive and reverses the meaning. Choice D changes the tense; the passage is in the present.
 
 24.
 
@@ -586,7 +632,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence needs a main verb for the subject “This cutting-edge field.” “Presents” is a singular present-tense verb, matching the present tense of the passage.
+
+Choice A, “to present,” and choice C, “presenting,” are not main verbs. Choice B is past tense, but the passage is in the present.
 
 25.
 
@@ -610,7 +658,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Since its launch in 1990” describes an action that started in the past and continues now. That calls for the present perfect: “has revolutionized.”
+
+Choice C, the simple past, does not fit “since.” Choices B and D are not main verbs.
 
 26.
 
@@ -634,7 +684,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “when thawed and ______” must be parallel: “thawed” and “regrown” are both past participles. A comma then closes the phrase before the verb “underwent.”
+
+Choices A and D are not parallel with “thawed.” Choice B, “regrew,” is an active verb that does not fit after “when thawed and.”
 
 27.
 
@@ -658,7 +710,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence is inverted. The subject comes after the verb: “Nightingale’s promotion of statistical analysis,” which is singular. The text uses the present tense (“is widely known”), so “is” fits.
+
+Choices A and B are plural. Choice D changes the tense without reason.
 
 28.
 
@@ -682,7 +736,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Clearly showing that the majority of casualties were caused by infectious disease” is a modifying phrase. A comma correctly joins it to the main clause.
+
+Choice A joins two independent clauses with only a comma (a comma splice). Choices B and C use a semicolon, but what follows is not an independent clause.
 
 29.
 
@@ -706,7 +762,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The opening phrase “Recognizing these problems” must describe people who can recognize. Choice C puts “archaeologists and restoration officials” right after the comma.
+
+Choices A, B, and D put “modern technology,” “utilization,” or “utilizing” after the comma, and none of these can recognize problems.
 
 30.
 
@@ -730,7 +788,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “Marie Curie’s groundbreaking research.” The clause “for which she became...” only describes it. The sentence needs a past-tense main verb: “revolutionized.”
+
+Choices B and D are not main verbs. Choice C is present tense, but her research is in the past.
 
 31.
 
@@ -754,7 +814,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Attracting visitors from all over” is a modifying phrase that describes the result of the tower’s fame. A comma correctly attaches it to the main clause.
+
+Choice A creates a comma splice. Choice C uses “its,” which makes no sense. Choice D uses a colon, but what follows does not explain “an Italian icon.”
 
 32.
 
@@ -778,7 +840,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence needs a subject and verb: “it is considered a seminal work.” “It’s” means “it is.”
+
+Choice A, “its,” is possessive. Choices C and D are plural, but The Well-Tempered Clavier is one work.
 
 33.
 
@@ -802,7 +866,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “half of the lake,” which is singular (half of one lake), so the verb must be singular past tense: “was teeming”. Choice A gives that form.
+
+Choices B and D are plural. Choice C is present tense, but the experiment happened in the past (“confirmed”).
 
 34.
 
@@ -826,7 +892,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “The statue’s torch,” which is singular. So it needs a subject and verb, “it was”.
+
+Choice B is plural. Choices C and D use “its,” which is possessive and cannot be a subject.
 
 35.
 
@@ -850,7 +918,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “two iconic bronze sculptures,” which is plural. So it needs the plural “they were”.
+
+Choices A and C are singular. Choice D, “some,” suggests only part of the two works.
 
 36.
 
@@ -874,7 +944,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “His improvisational jazz trumpet and distinctive raspy voice.” The phrase “combined with his unique interpretations of the melody” starts with a comma, so it must end with one. Then comes the main verb “helped.”
+
+Choices B, C, and D leave the sentence without a main verb.
 
 37.
 
@@ -898,7 +970,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “the society’s minute details,” which is plural. So it needs the plural “them”.
+
+Choice B, “him,” refers to a man. Choices C and D are singular.
 
 38.
 
@@ -922,7 +996,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “A recent study.” “Reveals” is a singular present-tense verb.
+
+Choices B, C, and D are not main verbs, so they leave the sentence incomplete.
 
 39.
 
@@ -946,7 +1022,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “residents,” which is plural. So it needs the plural “they”.
+
+Choices A and D do not refer to residents. Choice C is singular.
 
 40.
 
@@ -970,7 +1048,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “His detailed analysis of distant galaxies.” “Supported” is a past-tense verb, matching the past tense of the passage (“made”).
+
+Choices B, C, and D are not main verbs.
 
 41.
 
@@ -994,7 +1074,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The pronoun refers to “John Lennon and Paul McCartney,” which is plural. So it needs the plural possessive “Their”: their work together.
+
+Choice A, “They’re,” means “they are.” Choices B and D are singular.
 
 42.
 
@@ -1018,7 +1100,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “two critically acclaimed works,” which is plural. So it needs the plural “they were”.
+
+Choices B and C are singular. Choice D, “some,” suggests only part of the two works.
 
 43.
 
@@ -1042,7 +1126,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “the same scenes,” which is plural. So it needs the plural possessive “their”: the light on the scenes’ surfaces.
+
+Choice A refers to Monet, but the surfaces belong to the scenes. Choice C is singular. Choice D, “her,” refers to a woman.
 
 44.
 
@@ -1066,7 +1152,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Transforms” must be parallel to “absorbs,” the other verb for the subject “chlorophyll.” Both are singular present tense.
+
+Choices B and C use different tenses. Choice D, “transforming,” is not parallel with “absorbs.”
 
 45.
 
@@ -1090,7 +1178,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “Sigmund Freud,” which is singular. So it needs the possessive “His”: his work.
+
+Choice A means “he is.” Choices C and D are not possessive.
 
 46.
 
@@ -1114,7 +1204,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “a method,” which is singular (the pronoun “that” refers back to it), so the verb must be singular: “functions”. Choice A gives that form.
+
+Choices B, C, and D are plural forms.
 
 47.
 
@@ -1138,7 +1230,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence needs a main verb for the subject “His innovations.” “Paved” is the past-tense verb that completes it.
+
+Choices A, B, and C are not main verbs.
 
 48.
 
@@ -1162,7 +1256,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence compares the memory of goldfish with the memory of dolphins. The phrase “unlike the short-term memory capabilities of goldfish” must be followed by something similar: “dolphins’ memory capability.”
+
+Choice B is close but less parallel. Choice C compares memory with “dolphins” (animals). Choice D compares memory with “long-term memory” in general.
 
 49.
 
@@ -1186,7 +1282,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “Les Demoiselles d’Avignon,” which is singular (the phrase between commas describes it), so the verb must be singular: “marks”. Choice A gives that form.
+
+Choices B, C, and D are plural forms.
 
 50.
 
@@ -1210,7 +1308,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “the investment,” which is singular. So it needs the singular “it enables”.
+
+Choices A and B are plural. Choice C, “any of them,” does not refer to anything in the text.
 
 51.
 
@@ -1234,7 +1334,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Showcasing the butterfly’s remarkable endurance” is a modifying phrase that describes the trip. It must be an -ing form after the comma.
+
+Choices A and C are verbs that create a comma splice or an error. Choice D, “to showcase,” suggests the butterflies travel in order to showcase their skills.
 
 52.
 
@@ -1258,7 +1360,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “The fact,” which is singular (the clause “that most trade jobs must be performed...” describes it), so the verb must be singular: “makes”. Choice D gives that form.
+
+Choices A, B, and C are plural forms.
 
 53.
 
@@ -1282,7 +1386,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “AI,” which is singular. So it needs the singular possessive “its”: AI’s ethical implications.
+
+Choice A means “it is.” Choices B and C are plural.
 
 54.
 
@@ -1306,7 +1412,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase “In analyzing the scientific contributions of Marie Curie” must describe people who analyze. Choice D puts “many biographers” right after the comma.
+
+Choices A, B, and C put “the focus,” “Curie’s personal challenges,” or “there” after the comma, which cannot analyze anything.
 
 55.
 
@@ -1330,7 +1438,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence needs a main verb for the subject “Their groundbreaking design.” The clause “that incorporated a three-axis control system and innovative control mechanisms” only describes it. The sentence still needs a main verb: “helped.”
+
+Choices A, B, and D leave the sentence without a main verb.
 
 56.
 
@@ -1354,7 +1464,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “his buildings,” which is plural. So it needs the plural “them”.
+
+Choices B, C, and D are singular.
 
 57.
 
@@ -1378,7 +1490,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “the discovery of penicillin,” which is singular, so the verb must be singular: “has revolutionized”. Choice B gives that form.
+
+Choices A, C, and D are plural forms.
 
 58.
 
@@ -1402,7 +1516,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “Sergei Prokofiev and Dmitri Shostakovich,” which is plural. So it needs the plural possessive “Their”: their compositions.
+
+Choice A means “they are.” Choices B and C are singular.
 
 59.
 
@@ -1426,7 +1542,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence compares “the relatively shallow root systems of most lawn grasses” with something similar. Choice C compares them with “the root systems of desert plants.”
+
+Choices A and D compare root systems with desert plants (choice A also uses the singular “its”). Choice B compares them with “a significant advantage.”
 
 60.
 
@@ -1450,7 +1568,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A model “predicts” what will happen, so the future tense “will be” fits: the rate of erosion will be three times faster.
+
+Choices A, B, and C are not main verbs, so the clause after “predicts that” would have no verb.
 
 61.
 
@@ -1474,7 +1594,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “residents,” which is plural. So it needs the plural “they”.
+
+Choices A, C, and D are singular.
 
 62.
 
@@ -1498,7 +1620,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “a recent publication,” which is singular, so the verb must be singular: “highlights”. Choice A gives that form.
+
+Choice B is plural. Choices C and D are not main verbs.
 
 63.
 
@@ -1522,7 +1646,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “Jacques Cousteau,” which is singular. So it needs the possessive “his”: his achievements.
+
+Choice A means “he is.” Choice C means “it is.” Choice D refers to a thing, not a person.
 
 64.
 
@@ -1546,7 +1672,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence needs a main verb for the subject “Its vast seed storage facilities.” “Safeguard” is the plural present-tense verb that completes it.
+
+Choices A, C, and D are not main verbs.
 
 65.
 
@@ -1570,7 +1698,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “a traditional landscape photograph,” which is singular. So it needs the singular “it”.
+
+Choices A and C are plural. Choice B, “one,” would suggest a different photograph.
 
 66.
 
@@ -1594,7 +1724,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Tesla used electromagnetic induction for a purpose: to design power systems. “To design” shows that purpose.
+
+Choices A, B, and C are main verbs, which would give “harnessed” a second verb with no connection.
 
 67.
 
@@ -1618,7 +1750,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The opening phrase “In examining the novels of Korean author Han Kang” must describe people who examine. Choice A puts “many readers” right after the comma.
+
+Choices B, C, and D put “Kang’s vivid imagery,” “there,” or “the concentration” after the comma, which cannot examine anything.
 
 68.
 
@@ -1642,7 +1776,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Earth’s” shows that the plates belong to Earth. “Plates” is a plain plural; nothing belongs to the plates here.
+
+Choice A wrongly makes Earth plural. Choice C wrongly makes “plate” possessive. Choice D has no possessive and makes “plate” singular.
 
 69.
 
@@ -1666,7 +1802,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “patrons,” which is plural. So it needs the plural “they”.
+
+Choice A does not refer to the patrons. Choices C and D are singular.
 
 70.
 
@@ -1690,7 +1828,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Producing a visible glow” is a modifying phrase that describes the result of the reaction.
+
+Choices A and B are main verbs that do not fit after “reacts with oxygen.” Choice D, “to produce,” suggests the chemicals react on purpose.
 
 71.
 
@@ -1714,7 +1854,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The pronoun refers to “city dwellers,” which is plural. So it needs the plural “they”.
+
+Choices A and B do not refer to city dwellers. Choice D is singular.
 
 72.
 
@@ -1738,7 +1880,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Twain uses local color and dialect for a purpose: to depict society. “To depict” shows that purpose.
+
+Choices A, B, and C are main verbs, which would give “incorporates” a second verb with no connection.
 
 73.
 
@@ -1762,7 +1906,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the revolutionary invention of the printing press,” which is singular, so the verb must be singular: “has transformed”. Choice A gives that form.
+
+Choices B, C, and D are plural forms.
 
 74.
 
@@ -1786,7 +1932,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The opening phrase “upon analyzing the score’s stylistic elements” must describe the person who analyzed the score. Choice A puts “musicologist Rita Goldberg” right after the comma.
+
+Choices B and D put Michael Haydn or “it” after the comma. Choice C puts “Goldberg’s suggestion,” which cannot analyze anything.
 
 75.
 
@@ -1810,7 +1958,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “which,” which is singular because it refers to “the Model T”, so the verb must be singular and past tense: “was a cheaper, simpler version”. Choice C gives that form.
+
+Choices A, B, and D are plural.
 
 76.
 
@@ -1834,7 +1984,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the new traffic light system,” which is singular, so the verb must be singular: “allows”. Choice A gives that form.
+
+Choice B is plural. Choices C and D are not main verbs.
 
 77.
 
@@ -1858,7 +2010,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “Lina Bo Bardi and Charlotte Perriand,” which is plural. So it needs the plural “They”.
+
+Choice B means “They are,” which does not fit before “worked.” Choices C and D are singular and refer to a man.
 
 78.
 
@@ -1882,7 +2036,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “His innovative playing techniques.” “Had” is the past-tense verb that matches “influenced” later in the sentence.
+
+Choices B, C, and D are not main verbs.
 
 79.
 
@@ -1906,7 +2062,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Beethoven uses these musical features for a purpose: to communicate his struggles. “To communicate” shows that purpose.
+
+Choices A, B, and C are main verbs, which would give “uses” a second verb with no connection.
 
 80.
 
@@ -1930,7 +2088,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The pronoun refers to “Alfred Hitchcock and Cary Grant,” which is plural. So it needs the plural possessive “Their”: their collaborations.
+
+Choice A means “They are.” Choices B and D are singular.
 
 81.
 
@@ -1954,7 +2114,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “a revered tradition,” which is singular (the pronoun “that” refers to it), so the verb must be singular: “passes”. Choice B gives that form.
+
+Choices A, C, and D are plural forms.
 
 82.
 
@@ -1978,7 +2140,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a subject and verb: “it is no definitive proof of this theory.” “It’s” means “it is.”
+
+Choices B and D are possessive and have no noun to go with. Choice C, “they’re,” is plural, but the theory is singular.
 
 83.
 
@@ -2002,7 +2166,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Sharing body heat and reducing exposure to the wind” is a modifying phrase. “Sharing” must be parallel to “reducing.”
+
+Choices A and B are main verbs that create a comma splice. Choice D, “to share,” is not parallel with “reducing.”
 
 84.
 
@@ -2026,7 +2192,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “These cultural sites,” which is plural. The sentence needs “they are,” written as “they’re”: they are also the heritage of human civilization.
+
+Choices A and D are singular. Choice C, “their,” is possessive and has no noun to go with.
 
 85.
 
@@ -2050,7 +2218,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence needs a main verb for the subject “the theory of evolution.” Everything between the commas (“which postulates...”) only describes the theory. “Reshaped” is the past-tense main verb, matching the past event.
+
+Choices A and D are not main verbs. Choice C is present tense, but the next sentence (“has influenced”) treats the change as already done.
 
 86.
 
@@ -2074,7 +2244,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “the Tyrannosaurus rex,” which is singular (the phrases between the commas only describe it), so the verb must be singular and present: “is”. Choice B gives that form.
+
+Choices A and D are plural. Choice C is past and plural.
 
 87.
 
@@ -2098,7 +2270,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The clause “that highlights the artistic achievements...” is essential; it tells which exhibition. Essential clauses use “that” without a comma.
+
+Choices A and D add a comma after the pronoun, which splits it from its verb. Choice C, “which” without a comma, is not standard for an essential clause.
 
 88.
 
@@ -2122,7 +2296,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “two of her most famous paintings,” which is plural. So it needs the plural “they were”.
+
+Choices A and D are singular. Choice C, “others,” would suggest different paintings.
 
 89.
 
@@ -2146,7 +2322,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject “Her extraordinary talent and dedication” is plural. The word “today” shows the present tense, so “continue to” fits.
+
+Choices A and B are past tense, and choice B adds an incorrect comma. Choice C is not a main verb.
 
 90.
 
@@ -2170,7 +2348,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “users,” which is plural. So it needs the plural “them”.
+
+Choices A and C are singular. Choice B, “us,” does not refer to the users.
 
 91.
 
@@ -2194,7 +2374,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Fell” must be parallel to “drifted,” the other past-tense verb in the same clause: some of the soot drifted over Greenland and then fell onto the ice.
+
+Choices B and C are present and future tense. Choice D, “had fallen,” suggests it fell before it drifted.
 
 92.
 
@@ -2218,7 +2400,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “students,” which is plural, so the verb must be plural: “have scored”. Choice B gives that form.
+
+Choices A and C are singular. Choice D is not a main verb.
 
 93.
 
@@ -2242,7 +2426,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject “computer programming” is singular, and the sentence continues with “and is becoming an essential competency.” The first verb should match: “is becoming.”
+
+Choice B is past tense. Choice C does not match the parallel “is becoming.” Choice D is not a main verb.
 
 94.
 
@@ -2266,7 +2452,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “Sir Isaac Newton’s laws of motion.” The clause between the commas only describes them. “Laid” is a past-tense verb that works with the plural subject.
+
+Choice B, “has laid,” is singular. Choices C and D are not main verbs.
 
 95.
 
@@ -2290,7 +2478,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “philosophy,” which is singular, so the verb must be singular present: “teaches”. Choice B gives that form.
+
+Choices A and D are not main verbs. Choice C, “to teach,” is not a main verb either.
 
 96.
 
@@ -2314,7 +2504,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Treatment outcomes” is a normal compound noun (outcomes of treatment), so “treatment” needs no apostrophe. Only “patient’s” shows possession.
+
+Choices A and B add an extra possessive to “treatment.” Choice D drops the apostrophe from “patients” and wrongly adds one to “treatment.”
 
 97.
 
@@ -2338,7 +2530,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence means “I heard a visitor remark.” After “overheard,” the plain verb “remark” is used, and a comma comes before the quotation.
+
+Choice A makes “remark” a noun with the wrong possessive. Choice B uses the plural “visitors” after “a.” Choice C, “remarked,” does not follow “overheard a” correctly.
 
 98.
 
@@ -2362,7 +2556,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The phrase “while waiting for service” describes the patrons, the subject of the main clause. “Waiting” fits after “while.”
+
+Choices A and C add a subject and verb, which do not fit before “patrons can enjoy” without more punctuation. Choice B, “awaiting,” needs an object and does not fit with “for.”
 
 99.
 
@@ -2386,7 +2582,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The opening phrase “By combining their knowledge of chemistry and their innate sense of taste” must describe the word that comes right after the comma. Only choice C puts “flavorists,” the people doing the combining there.
+
+Choices A, B, and D put “appealing flavors,” “the flavors,” or “it” after the comma, which cannot combine knowledge.
 
 100.
 
@@ -2410,7 +2608,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a subject and verb: “it is also enjoyed by audiences.” “It’s” means “it is.”
+
+Choices B and C are plural, but jazz is singular. Choice D, “its,” is possessive.
 
 101.
 
@@ -2434,7 +2634,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject of this verb is “these insects,” which is plural, and the passage uses the present tense (“have relied”). So the plural present “play” fits.
+
+Choice B is past tense. Choices C and D are not main verbs.
 
 102.
 
@@ -2458,7 +2660,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “the plant,” which is singular. So it needs a singular subject: “it attracts”.
+
+Choice B is plural. Choices C and D are possessive and cannot be subjects.
 
 103.
 
@@ -2482,7 +2686,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “photosynthesis,” which is singular, so the verb must be singular present: “transforms”. Choice B gives that form.
+
+Choices A and D are not main verbs. Choice C is past tense, but the passage describes an ongoing process.
 
 104.
 
@@ -2506,7 +2712,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “The Great Barrier Reef,” which is singular. So it needs a singular subject: “could it be damaged”.
+
+Choice B is plural. Choices C and D are possessive and cannot be subjects.
 
 105.
 
@@ -2530,7 +2738,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. People turn to music for a purpose: to alleviate stress. “To alleviate” shows that purpose and matches “promote,” which also follows “to.”
+
+Choices A, B, and D do not show purpose and do not fit the structure “turn to music ___ stress and promote relaxation.”
 
 106.
 
@@ -2554,7 +2764,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “Austen’s characters,” which is plural. So it needs the plural “they”.
+
+Choice B is singular. Choice C, “he,” refers to one man. Choice D, “ones,” is not used as a subject this way.
 
 107.
 
@@ -2578,7 +2790,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “Recruiters,” which is plural (the phrase between the commas only describes Amanda Ericson as an example), so the verb must be plural: “use”. Choice A gives that form.
+
+Choices B, C, and D are singular.
 
 108.
 
@@ -2602,7 +2816,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The passage uses the past tense: a study in 2007 “demonstrated” the source. “It was not until 2007 that” matches that tense.
+
+Choice A is present tense. Choices B and C add tenses that do not fit a simple past event.
 
 109.
 
@@ -2626,7 +2842,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase “In her career” must describe the word that comes right after the comma. Only choice D puts “Mink,” the person who had the career there.
+
+Choices A, B, and C put “championed,” “women’s rights,” or “championing” after the comma, and none of these had a career.
 
 110.
 
@@ -2650,7 +2868,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase “Rooted in Arabic folklore” must describe the word that comes right after the comma. Only choice D puts “rai music,” the thing rooted in folklore there.
+
+Choices A, B, and C put other things after the comma (“Spanish folk undertones,” “the production,” “the fusion”), which makes the phrase describe the wrong noun.
 
 111.
 
@@ -2674,7 +2894,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The opening phrase “after examining early artistic and philosophical works” must describe the word that comes right after the comma. Only choice A puts “researcher Charles Homer,” the person who examined the works there.
+
+Choices B, C, and D put “Homer’s argument,” “the argument,” or “its origins” after the comma, and none of these can examine anything.
 
 112.
 
@@ -2698,7 +2920,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. A model or prediction tells what will happen, so the clause after “that” needs a future main verb: “will be.”
+
+Choices with “to be,” “being,” or “to have been” are not main verbs, so the clause would have no verb.
 
 113.
 
@@ -2722,7 +2946,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the canopy,” which is singular (the phrase “formed by towering trees” only describes it), so the verb must be singular: “shelters”. Choice A gives that form.
+
+Choice B is plural. Choices C and D are not main verbs.
 
 114.
 
@@ -2746,7 +2972,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The pronoun refers to “Ada Lovelace and Grace Hopper,” which is plural. So it needs the plural possessive “their”.
+
+Choice A is singular. Choice B means “she is.” Choice D means “they are.”
 
 115.
 
@@ -2770,7 +2998,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “Hans Christian Andersen’s Fairy Tales,” which is the title of one collection, so it is singular, so the verb must be singular: “imparts”. Choice A gives that form.
+
+Choices B, C, and D are plural.
 
 116.
 
@@ -2794,7 +3024,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The opening phrase “When assessing the artistic contributions of Bob Dylan” must describe the word that comes right after the comma. Only choice C puts “many music critics,” the people doing the assessing there.
+
+Choices A, B, and D put “there,” “Dylan’s songwriting techniques,” or “the focus” after the comma, and none of these can assess.
 
 117.
 
@@ -2818,7 +3050,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A model or prediction tells what will happen, so the clause after “that” needs a future main verb: “will be.”
+
+Choices with “to be,” “being,” or “to have been” are not main verbs, so the clause would have no verb.
 
 118.
 
@@ -2842,7 +3076,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “the launch of the Hubble Space Telescope,” which is singular, so the verb must be singular: “has expanded”. Choice C gives that form.
+
+Choices A, B, and D are plural.
 
 119.
 
@@ -2866,7 +3102,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the presence,” which is singular (the phrase “of apex predators such as wolves or big cats” only describes it), so the verb must be singular: “plays”. Choice A gives that form.
+
+Choice B is plural. Choices C and D are not main verbs.
 
 120.
 
@@ -2890,7 +3128,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence needs a main verb for the subject “His mathematical formalism.” “Provided” is the past-tense verb, matching the past tense of the passage.
+
+Choices A, B, and D are not main verbs.
 
 121.
 
@@ -2914,7 +3154,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the lighthouses,” which is plural, so the verb must be plural: “emit”. Choice A gives that form.
+
+Choice B is singular. Choices C and D are not main verbs.
 
 122.
 
@@ -2938,7 +3180,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “Marie Curie and her husband Pierre,” which is plural. So it needs the plural possessive “Their”.
+
+Choice A is singular. Choices B and C mean “she is” and “they are.”
 
 123.
 
@@ -2962,7 +3206,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence compares “the fast-paced, active lifestyle of a cheetah” with something similar. Choice C compares it with “a turtle’s lifestyle.”
+
+Choices A and D compare a lifestyle with turtles (animals). Choice B compares it with “a significant advantage.”
 
 124.
 
@@ -2986,7 +3232,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “two seminal paintings,” which is plural. So it needs the plural “they were”.
+
+Choices A and B are singular. Choice C, “some,” suggests only part of the two paintings.
 
 125.
 
@@ -3010,7 +3258,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “her mastery of complex mathematical calculations and her contributions to the Apollo moon landing missions.” “Helped” is the main verb that completes the sentence.
+
+Choices B, C, and D use “helping,” “that helped,” or “to help,” which leave the sentence without a main verb.
 
 126.
 
@@ -3034,7 +3284,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “a traditional Bordeaux wine,” which is singular. So it needs the singular “it”.
+
+Choices A and C are plural. Choice B, “one,” would suggest a different wine.
 
 127.
 
@@ -3058,7 +3310,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The pronoun refers to “The Wright brothers, Orville and Wilbur,” which is plural. So it needs the plural possessive “their”.
+
+Choices A and B are singular. Choice D means “they are.”
 
 128.
 
@@ -3082,7 +3336,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The clause “that aims to implement solar panels...” is essential; it tells what kind of initiative. Essential clauses use “that” with no comma.
+
+Choices A and D leave out the needed relative pronoun, so “aims” has no subject. Choice C adds a comma before “that.”
 
 129.
 
@@ -3106,7 +3362,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “that,” which is plural because it refers to “thick skins”, so the verb must be plural: “prevent”. Choice B gives that form.
+
+Choice A is singular. Choices C and D are not main verbs.
 
 130.
 
@@ -3130,7 +3388,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “which,” which is singular because it refers to “the invention of photography”, so the verb must be singular: “has changed”. Choice A gives that form.
+
+Choices B, C, and D are plural.
 
 131.
 
@@ -3154,7 +3414,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “C.S. Lewis and J.R.R. Tolkien,” which is plural. So it needs the plural possessive “Their”.
+
+Choices B and D are singular. Choice C means “They are.”
 
 132.
 
@@ -3178,7 +3440,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The opening phrase “In interpreting the paintings of Italian artist Caravaggio” must describe the word that comes right after the comma. Only choice A puts “many art historians,” the people doing the interpreting there.
+
+Choices B, C, and D put “Caravaggio’s religious themes,” “there,” or “the focus” after the comma.
 
 133.
 
@@ -3202,7 +3466,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “The sculptures created by Michelangelo,” which is plural. So it needs the plural “them”: he gave his sculptures a sense of movement.
+
+Choices B and C are singular. Choice D, “these,” is unclear here.
 
 134.
 
@@ -3226,7 +3492,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “the newly installed water fountains,” which is plural, so the verb must be plural: “offer”. Choice B gives that form.
+
+Choice A is singular. Choices C and D are not main verbs.
 
 135.
 
@@ -3250,7 +3518,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “The delicate balance,” which is singular (the phrase “of marine ecosystems” only describes it), so the verb must be singular: “depends”. Choice A gives that form.
+
+Choices B, C, and D are plural.
 
 136.
 
@@ -3274,7 +3544,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “which,” which is singular because it refers to “the safety elevator”, so the verb must be singular and past tense: “was a safer, more reliable alternative”. Choice D gives that form.
+
+Choices A, B, and C are plural.
 
 137.
 
@@ -3298,7 +3570,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “designated bike lanes,” which is plural, so the verb must be plural: “provide”. Choice B gives that form.
+
+Choice A is singular. Choices C and D are not main verbs.
 
 138.
 
@@ -3322,7 +3596,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Verne combined science and fantasy for a purpose: to weave a thrilling tale. “To weave” shows that purpose.
+
+Choices A, B, and D are main verbs, which would give “combined” a second verb with no connection.
 
 139.
 
@@ -3346,7 +3622,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “Simone’s unease,” which is singular (the phrase “about playing a more vocal part” only describes it), so the verb must be singular past: “was”. Choice D gives that form.
+
+Choices A, B, and C are plural.
 
 140.
 
@@ -3370,7 +3648,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A model or prediction tells what will happen, so the clause after “that” needs a future main verb: “will be.”
+
+Choices with “to be,” “being,” or “to have been” are not main verbs, so the clause would have no verb.
 
 141.
 
@@ -3394,7 +3674,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Jobs” must be plural because the verb that follows, “are,” is plural. Choice B is the only option that uses “jobs that” with no comma between them.
+
+Choices A and D use the singular “job,” which does not match “are.” Choice C puts a comma between “jobs” and “that,” splitting an essential clause.
 
 142.
 
@@ -3418,7 +3700,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “A form of election fraud...” renames “votes” (buying votes). An appositive like this is set off with just a comma.
+
+Choices B, C, and D add extra words (“being,” “that is,” “which it is”) that make the sentence wordy or ungrammatical.
 
 143.
 
@@ -3442,7 +3726,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “That are less physically demanding” is an essential clause that tells which jobs. It needs no comma, and “jobs” must be plural to match “are.”
+
+Choices B and C add unneeded commas. Choice D uses the singular “job.”
 
 144.
 
@@ -3458,7 +3744,7 @@ C. bearing
 
 D. bears
 
-Answer: D
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -3466,7 +3752,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The main clause is complete: “an imposing array of heraldry flags flies overhead.” What follows the comma, “each flag bearing a coat of arms,” is a phrase that adds detail, so it needs the -ing form “bearing.”
+
+Choices A, B, and D are main verbs. With any of them, the part after the comma becomes a second independent clause joined by only a comma (a comma splice).
 
 145.
 
@@ -3490,7 +3778,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The opening phrase “By listening to the patterns” must describe the word that comes right after the comma. Only choice C puts “he,” the researcher who listened there.
+
+Choices A, B, and D put “one of his findings,” “malfunctions,” or “it” after the comma, which cannot listen.
 
 146.
 
@@ -3514,7 +3804,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “Examination,” which is singular (the phrase “of fulgurites around buried power systems” only describes it), so the verb must be singular: “is helping”. Choice D gives that form.
+
+Choices A, B, and C are plural.
 
 147.
 
@@ -3538,7 +3830,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “it,” which is singular and refers to traditional folk music, described in the present tense, so the verb must be singular present: “plays”. Choice A gives that form.
+
+Choice B is past tense. Choices C and D are not main verbs.
 
 148.
 
@@ -3562,7 +3856,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject “Smudges” is plural, and the passage uses the present tense (“makes flaws appear”). So the plural present “swirl” fits.
+
+Choices B, C, and D change the tense without reason.
 
 149.
 
@@ -3586,7 +3882,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The sentence is in the present tense (“can be placed,” “can be located”), so “are” fits: where they are most needed.
+
+Choices A and B are past tenses. Choice D, “are being,” is not used for a lasting fact like this.
 
 150.
 
@@ -3610,7 +3908,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The clause “that develops innovative technologies...” is essential; it tells what the nonprofit does. Essential clauses use “that” without commas.
+
+Choices A and D add a comma after the pronoun. Choice B, “which” without a comma, is not standard for an essential clause.
 
 151.
 
@@ -3634,7 +3934,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “a new species of dinosaur,” which is singular. So it needs the singular “it was”.
+
+Choices B, C, and D are plural.
 
 152.
 
@@ -3658,7 +3960,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject “His groundbreaking research and tireless advocacy” is plural (two things joined by “and”). So the plural “have helped” is correct.
+
+Choice B is singular and adds a comma. Choice C is not a main verb. Choice D is singular.
 
 153.
 
@@ -3679,7 +3983,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The overall health that penicillin improved belongs to people. “People’s” makes that clear.
+
+Choices A and B have no clear noun to refer to. Choice D, “Fleming’s,” suggests only one man’s health improved.
 
 154.
 
@@ -3703,7 +4009,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs “there is”: “there is still much we don’t know.” “There’s” is the contraction.
+
+Choice B, “their’s,” is not a word. Choice C means “they are.” Choice D is possessive.
 
 155.
 
@@ -3727,7 +4035,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The structure is “possible for machines to create art.” After “it was possible for,” the verb takes the “to” form.
+
+Choices A, C, and D do not fit this structure.
 
 156.
 
@@ -3751,7 +4061,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “Leonardo da Vinci,” which is singular and a man. So it needs the subject pronoun “he”.
+
+Choices A and B are plural (and A is possessive). Choice C refers to a thing.
 
 157.
 
@@ -3775,7 +4087,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “This language.” “Allowed” is the past-tense verb, matching the past event.
+
+Choice C is present tense, but the passage describes the past (“transforming the landscape”). Choices B and D are not main verbs.
 
 158.
 
@@ -3799,7 +4113,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “the name Garry Kasparov,” which is singular (the phrase “out of countless chess champions” only adds detail), so the verb must be singular: “stands”. Choice C gives that form.
+
+Choices A, B, and D are plural.
 
 159.
 
@@ -3823,7 +4139,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase “by encountering alternative ways of living through literature” must describe the word that comes right after the comma. Only choice D puts “readers,” the people doing the encountering there.
+
+Choices A, B, and C put “greater possibilities” or “there” after the comma, which cannot encounter anything.
 
 160.
 
@@ -3847,7 +4165,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “much of the slender 53-inch curve,” which is singular (“much” refers to an amount of one curve), so the verb must be singular: “appears”. Choice A gives that form.
+
+Choices B, C, and D are plural.
 
 161.
 
@@ -3871,7 +4191,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “global literature,” which is singular. So it needs the singular “it also serves”.
+
+Choices A and D are plural. Choice C, “serve,” does not agree with “it.”
 
 162.
 
@@ -3895,7 +4217,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The sentence begins with “Though,” so the first part is a dependent clause. A comma alone joins it to the main clause “doing so is a worthwhile investment.”
+
+Choice A adds “but,” which is wrong after “Though.” Choices B and C use a semicolon, which cannot follow a dependent clause.
 
 163.
 
@@ -3919,7 +4243,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Create” must be parallel to “alter”: the fences would alter water flow and create a barrier. Both follow “would.”
+
+Choices A, C, and D are not parallel with “alter.”
 
 164.
 
@@ -3943,7 +4269,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject “it” refers to the situation of prey becoming scarce, and the passage is in the present tense (“becomes”). So “forces” fits.
+
+Choices B and C are not main verbs. Choice D is past tense.
 
 165.
 
@@ -3967,7 +4295,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject is “Online job boards,” which is plural, so the verb must be plural: “allow”. Choice D gives that form.
+
+Choice A is singular. Choices B and C are not main verbs.
 
 166.
 
@@ -3991,7 +4321,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence lists three actions in the past tense: “photographed,” “poured,” and “pasted.” “Poured” keeps the list parallel.
+
+Choices B, C, and D are not parallel with the other past-tense verbs.
 
 167.
 
@@ -4015,7 +4347,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “Winston Smith,” which is singular and a man. So it needs “he is,” written as “he’s”: he’s crushed by the system.
+
+Choice B is plural. Choice C refers to a thing. Choice D is possessive.
 
 168.
 
@@ -4039,7 +4373,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Because consumers reap...” is a dependent clause, so a comma alone should join it to the main clause “farmers and businesses should continue.”
+
+Choice A adds “therefore,” which is not needed after “Because.” Choice C scrambles the order. Choice D uses a colon after a dependent clause.
 
 169.
 
@@ -4063,7 +4399,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The structure is “not only improving... but also enabling.” “Enabling” must match “improving.”
+
+Choices A, C, and D do not match “improving.”
 
 170.
 
@@ -4087,7 +4425,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The pronoun refers to “blockchain,” which is singular. So it needs the singular “It”.
+
+Choices A and D suggest only one or some blockchains. Choice B is plural.
 
 171.
 
@@ -4111,7 +4451,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The main clause is complete. “Marking a turning point” is a phrase that adds detail, so it needs the -ing form.
+
+Choices B and C are main verbs that create a comma splice. Choice D, “to mark,” suggests the discovery happened in order to mark a turning point.
 
 172.
 
@@ -4135,7 +4477,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “Her work,” which is singular. So it needs the singular possessive “its”: its depiction.
+
+Choice A means “it is.” Choices B and C are plural.
 
 173.
 
@@ -4159,7 +4503,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “The World Wide Web,” which is singular (the phrase between the commas only describes it), so the verb must be singular present perfect: “has revolutionized,” which matches “has reshaped” in the next sentence. Choice A gives that form.
+
+Choices B and D are not main verbs. Choice C is simple past, which does not match the next sentence.
 
 174.
 
@@ -4183,7 +4529,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The verb must be parallel with “to perform” later in the sentence: they “were able to investigate” and “to perform” tests.
+
+Choices A, B, and C do not connect with “and to perform,” so the sentence would not be parallel.
 
 175.
 
@@ -4207,7 +4555,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “the Hope Diamond,” which is singular. So it needs the singular possessive “its”: its tales of a curse.
+
+Choice A means “they are.” Choice B is plural. Choice C means “it is.”
 
 176.
 
@@ -4231,7 +4581,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The clause “they also are a symbol of technological advancement” is complete. “Offering a convenient and efficient mode of transport” is a phrase that adds detail, so it uses the -ing form.
+
+Choices B and C are main verbs that create a comma splice. Choice D, “to offer,” suggests a purpose that does not fit.
 
 177.
 
@@ -4255,7 +4607,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun refers to “The Great Wall of China,” which is singular. So it needs the singular possessive “its”: its grand scale.
+
+Choice A does not fit after “experience.” Choice B means “it is.” Choice C means “they are.”
 
 178.
 
@@ -4279,7 +4633,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The blank must complete “fast life” and then begin the main clause with “a cohort.” Choice C is the only option that keeps these words in the right order and in the right form. (Strictly, a comma would be the best mark after this opening phrase, but none of the other choices works at all.)
+
+Choice A puts “a” in the wrong place. Choice B uses a semicolon after a phrase. Choice D ends the sentence before the main clause, leaving a fragment.
 
 179.
 
@@ -4303,7 +4659,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The pronoun refers to “the movie,” which is singular and a thing. So it needs the possessive “its”: its plot twists.
+
+Choice A, “her’s,” is not a word. Choice B refers to a man. Choice D is plural.
 
 180.
 
@@ -4327,7 +4685,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The countries look to renewable energy for a purpose: to reduce their reliance on fossil fuels. “To reduce” shows that purpose.
+
+Choices A, B, and D do not show purpose.
 
 181.
 
@@ -4351,7 +4711,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs “there are” to introduce “an almost infinite number of possible games.”
+
+Choice B means “it is.” Choice C means “they are.” Choice D is possessive.
 
 182.
 
@@ -4375,7 +4737,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “Wolfgang Amadeus Mozart.” The phrase between the commas only describes him. “Composed” is the past-tense verb, matching the next sentence.
+
+Choice C, “has composed,” does not fit a person who lived in the past. Choices B and D are not main verbs.
 
 183.
 
@@ -4399,7 +4763,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “All these inventions,” which is plural and describe a past result, so the verb must be a past-tense verb: “spawned”. Choice B gives that form.
+
+Choices A and C are singular. Choice D is not a main verb.
 
 184.
 
@@ -4423,7 +4789,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The clause that follows tells which one is meant, so it is essential. An essential clause uses “that” with no comma before or after it.
+
+Choices A and D add a comma after the pronoun. Choice C uses “which” without a comma, which is not standard for an essential clause.
 
 185.
 
@@ -4447,7 +4815,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “Greta Thunberg,” which is one woman. So it needs “she was”.
+
+Choices B and D are plural. Choice C refers to a thing.
 
 186.
 
@@ -4471,7 +4841,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The subject “Her exceptional knowledge of the game and commitment to fairness” is plural. “Worked” is a past-tense verb that fits both the subject and the time (2010).
+
+Choice A is singular. Choice B adds an incorrect comma. Choice C is not a main verb.
 
 187.
 
@@ -4487,7 +4859,7 @@ C. one's
 
 D. them
 
-Answer: B
+Answer: A
 
 Domain: Standard English Conventions
 
@@ -4495,7 +4867,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The steam engine helped factories increase production, so the economic potential that changed belongs to the factories. “Factories” is plural, so the plural possessive “their” is correct.
+
+Choice B, “its,” would refer to a single thing, but the noun right before it is the plural “factories.” Choice C refers to a person. Choice D is not possessive.
 
 188.
 
@@ -4519,7 +4893,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “Scout Finch,” which is a girl (the text says “her understanding”). So it needs “she”.
+
+Choice B is plural. Choice C refers to a thing. Choice D refers to a man.
 
 189.
 
@@ -4543,7 +4919,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the ancient city of Sepphoris,” which is singular, so the verb must be singular past tense: “was” (it was vibrant during the time of Jesus). Choice A gives that form.
+
+Choices B and C are not main verbs. Choice D is present tense, which does not fit the past.
 
 190.
 
@@ -4567,7 +4945,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “bats,” which is plural. So it needs “They are,” written as “They’re”.
+
+Choice B is possessive. Choices C and D are singular.
 
 191.
 
@@ -4591,7 +4971,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence needs a main verb for the subject “This marvel of human ingenuity, the Panama Canal.” “Provided” is the past-tense verb, matching “completed in 1914.”
+
+Choice A is present tense. Choices C and D are not main verbs.
 
 192.
 
@@ -4615,7 +4997,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the Hubble Space Telescope,” which is singular, so the verb must be singular present: “remains,” matching “today”. Choice A gives that form.
+
+Choices B, C, and D are plural.
 
 193.
 
@@ -4639,7 +5023,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “He” is Lucas, who was developing the trilogy, and he encouraged Chiang (the art director) to take risks.
+
+Choice B uses “they,” which has no plural person to refer to. Choices C and D make Lucas encourage himself or make a thing do the encouraging.
 
 194.
 
@@ -4663,7 +5049,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Two independent clauses, “Professor Elizabeth Catlos believed...” and “she asked her student...,” are joined by a comma and “and.”
+
+Choice A runs the clauses together with no punctuation. Choice B uses a semicolon with “and.” Choice C leaves “asked” without a subject.
 
 195.
 
@@ -4687,7 +5075,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “Any New York City construction project,” which is singular, so the verb must be singular present: “is”. Choice C gives that form.
+
+Choices A, B, and D are plural.
 
 196.
 
@@ -4711,7 +5101,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The opening phrase “after viewing its trailer millions of times, buying advance tickets, and tweeting” must describe the word that comes right after the comma. Only choice C puts “moviegoers,” the people who did those things there.
+
+Choices A, B, and D put “Black Panther,” “theaters,” or “around the world” after the dash, and none of these could view or tweet.
 
 197.
 
@@ -4735,7 +5127,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “The technique worked” is a complete clause. “Yielding numerous grains of zircon” is a phrase that tells the result, so a comma and the -ing form fit.
+
+Choice A uses a semicolon before a phrase. Choice B creates a comma splice. Choice D uses “and” with an -ing phrase, which is not parallel.
 
 198.
 
@@ -4759,7 +5153,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Butler uses the story for a purpose: to tell a commentary. “To tell” shows that purpose.
+
+Choices A, B, and C are main verbs, which would give “employs” a second verb with no connection.
 
 199.
 
@@ -4783,7 +5179,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence needs a main verb for the subject “People in ancient Egypt.” Only “have used” is a verb that can complete the sentence.
+
+Choices A, C, and D are not main verbs, so the sentence would have no verb.
 
 200.
 
@@ -4807,7 +5205,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “the improvements,” which is plural (the phrase “in forecasting made possible by dual-polarization radar” only describes them), so the verb must be plural present: “have”. Choice B gives that form.
+
+Choice A is singular. Choice C is not a verb form. Choice D changes the tense.
 
 201.
 
@@ -4831,7 +5231,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. This is a list of three actions: “coordinate,” “schedule,” and “manage.” The last item needs “and.”
+
+Choice A has no “and.” Choices B and D are not parallel with the other verbs.
 
 202.
 
@@ -4855,7 +5257,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “the film’s historical consultant” is the subject of the second clause, and “defended” is its verb.
+
+Choices A, B, and D leave the subject without a main verb.
 
 203.
 
@@ -4879,7 +5283,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The opening says “As the examples of plumbing, pipefitting, and steamfitting demonstrate.” The examples demonstrate something about skilled-trade jobs, and choice B states it as a complete, grammatical clause.
+
+Choice A is about compensation. Choice C has an error (“no one predict”). Choice D is about government policy.
 
 204.
 
@@ -4903,7 +5309,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Families” is plural and not possessive. A colon introduces the explanation of how the women supported their families.
+
+Choice A is singular and uses a semicolon. Choice C adds an apostrophe. Choice D has no punctuation between two independent clauses.
 
 205.
 
@@ -4927,7 +5335,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject of this verb is “which,” referring to “employee absenteeism,” which is singular. The sentence is in the present tense (“can increase”), so “is” fits.
+
+Choices B and D are plural. Choice C, “is being,” is not used for a general fact.
 
 206.
 
@@ -4951,7 +5361,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In “There ___ a number of steps,” the subject is “a number of steps,” which is plural. The passage is in the present tense, so “are” fits.
+
+Choices A and D are past tense. Choice B is singular.
 
 207.
 
@@ -4975,7 +5387,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “The advent,” which is singular (the phrase “of streaming platforms” only describes it), so the verb must be a main verb such as “has drastically transformed”. Choice A gives that form.
+
+Choices B and D are not main verbs. Choice C is simple past, but the change continues today, as the present tense (“We no longer rely”) shows.
 
 208.
 
@@ -4999,7 +5413,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The comparison “some fruits do not respond as well to 1-MCP as others do” uses the present tense to match “do not respond.” A comma then separates the clause from “and some even respond.”
+
+Choices A, C, and D use tenses that do not match “do not respond.”
 
 209.
 
@@ -5023,7 +5439,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Including an eagle symbolizing the United States” adds an example of what dominated the mural. The phrase uses the -ing form “including.”
+
+Choices B, C, and D are main verbs that do not fit after “being oppressed and.”
 
 210.
 
@@ -5047,7 +5465,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Placed high on buttresses” describes the statues. A past participle, “placed,” is used because the statues are placed by someone.
+
+Choice A, “placing,” would mean the statues do the placing. Choices B and C give the statues an action they cannot perform.
 
 211.
 
@@ -5073,7 +5493,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The opening phrase “Approaching a doorway” must describe the word that comes right after the comma. Only choice B puts “lion,” the dancer that approaches the doorway there.
+
+Choices A, C, and D put “lion’s teeth,” “envelope,” or “teeth” after the comma, which would mean those things approach the doorway.
 
 212.
 
@@ -5097,7 +5519,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “researchers,” which is plural and describe a completed past action, so the verb must be the past tense “relied”. Choice B gives that form.
+
+Choices A and D are singular. Choice C is future tense, but the study already happened.
 
 213.
 
@@ -5121,7 +5545,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Can pollute waterways” keeps the general present meaning of the passage (“If it is improperly introduced”). “Waterways” is a plain plural, not a possessive.
+
+Choices B and D add an incorrect apostrophe. Choice C changes the tense.
 
 214.
 
@@ -5145,7 +5571,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The sentence needs a main verb for the subject “Their invention of the airplane.” “Revolutionized” is the past-tense verb, matching the past event.
+
+Choice A is present tense. Choices C and D are not main verbs.
 
 215.
 
@@ -5169,7 +5597,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “A practice that developed as a means...” describes agriculture, which developed in the past. The past tense “developed” matches the rest of the passage.
+
+Choice A is not a main verb. Choice C is present tense. Choice D is not a main verb.
 
 216.
 
@@ -5193,7 +5623,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “Their ability,” which is singular (the phrase “to thrive out of the water as well as in it” only describes it), so the verb must be singular present: “stems”. Choice B gives that form.
+
+Choices A and D are plural. Choice C is past tense, but the passage is in the present.
 
 217.
 
@@ -5217,7 +5649,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The suits are designed to look as if someone is inside them now. The present tense “is” matches “has been assembled” and “is empty.”
+
+Choices B, C, and D use past tenses that do not fit the present illusion.
 
 218.
 
@@ -5241,7 +5675,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The structure is “had twelve million people fearing that...” After “had,” the -ing form “fearing” describes what the people were doing.
+
+Choices A and B add extra words that make the structure awkward. Choice D, “to fear,” is not used after “had people” in this way.
 
 219.
 
@@ -5265,7 +5701,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The clause that follows tells which one is meant, so it is essential. An essential clause uses “that” with no comma before or after it.
+
+Choices A and C leave out the needed pronoun, so “focuses” has no subject. Choice D adds a comma before “that.”
 
 220.
 
@@ -5289,7 +5727,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “two iconic modernist buildings,” which is plural. So it needs the plural “they were”.
+
+Choices A and C are singular. Choice D, “some,” suggests only part of the two buildings.
 
 221.
 
@@ -5313,7 +5753,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The plural subject “Her keen attention to detail and unbiased decision-making” needs the verb “contributed,” followed directly by “to redefine.”
+
+Choices A and B add commas that wrongly separate the verb from what follows. Choice C is not a main verb.
 
 222.
 
@@ -5337,7 +5779,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The pronoun refers to “the telescope,” which is singular. So it needs the singular “it”.
+
+Choices A and D are plural. Choice B, “one,” would suggest a different telescope.
 
 223.
 
@@ -5361,7 +5805,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The main clause is complete: “The novel is considered a classic.” “Depicting a humorous and romantic portrait” is a phrase that adds detail.
+
+Choices A and D create a comma splice. Choice B, “to depict,” suggests a purpose that does not fit.
 
 224.
 
@@ -5385,7 +5831,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “Antoine Lavoisier,” which is one man. So it needs the possessive “his”: his work.
+
+Choice A means “he is.” Choices C and D are plural.
 
 225.
 
@@ -5409,7 +5857,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Maximize” must be parallel with “capture”: the blades were designed to capture wind and maximize energy. Both follow “to.”
+
+Choices B, C, and D are not parallel with “capture.”
 
 226.
 
@@ -5433,7 +5883,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “If these pine trees were planted near other species...” introduces an indirect question that Dr. Smith wanted to investigate. Indirect questions use normal word order and end with a period, not a question mark.
+
+Choices A and C use question word order. Choice D ends with a question mark.
 
 227.
 
@@ -5457,7 +5909,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “Identifying,” which is singular (an -ing phrase acts as one action), so the verb must be singular: “helps”. Choice B gives that form.
+
+Choices A, C, and D are plural.
 
 228.
 
@@ -5481,7 +5935,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The second clause, “a 2014 study... found that car traffic was down less than 3 percent,” explains the first clause. A colon introduces such an explanation.
+
+Choice A uses “as” after a semicolon awkwardly. Choice C creates a comma splice. Choice D starts a new sentence with “As,” which makes a fragment.
 
 229.
 
@@ -5505,7 +5961,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “Her accurate calculations.” “Provided” is the past-tense verb.
+
+Choices B, C, and D are not main verbs.
 
 230.
 
@@ -5529,7 +5987,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Denounce” must be parallel with “promote”: the stage could be used to promote the struggle and denounce discrimination.
+
+Choices A, C, and D are not parallel with “promote.”
 
 231.
 
@@ -5553,7 +6013,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The colon introduces an explanation of the health concern. What follows the colon is a complete clause: “some studies do show a relationship.”
+
+Choice A creates a comma splice. Choice B uses a semicolon before a phrase. Choice D creates a fragment.
 
 232.
 
@@ -5577,7 +6039,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “Leonardo da Vinci’s detailed anatomical drawings.” The phrase between the commas only adds detail. “Advanced” is the past-tense verb.
+
+Choice C is present tense. Choices B and D are not main verbs.
 
 233.
 
@@ -5601,7 +6065,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “Beethoven,” which is one man and the person who composed. So it needs the subject pronoun “he”.
+
+Choice A refers to a thing. Choice C, “him,” cannot be a subject. Choice D, “one,” does not refer to Beethoven.
 
 234.
 
@@ -5625,7 +6091,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “The human brain,” which is singular. So it needs “It is,” written as “It’s”: it’s divided into regions.
+
+Choice A, “There’s,” does not fit “divided.” Choice C is plural. Choice D is possessive.
 
 235.
 
@@ -5649,7 +6117,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the Hubble Space Telescope,” which is singular and still working, so the verb must be the present perfect “has provided”. Choice A gives that form.
+
+Choices B and D are not main verbs. Choice C is simple past, which does not fit an ongoing activity.
 
 236.
 
@@ -5665,7 +6135,7 @@ C. pollination,
 
 D. pollination;
 
-Answer: A
+Answer: C
 
 Domain: Standard English Conventions
 
@@ -5673,7 +6143,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase “including honeybee pollination” starts with a comma, so it must also end with a comma before the sentence continues with “to increase crop output.”
+
+Choice A closes the phrase with a dash, which does not match the opening comma. Choice B adds “this is” and creates errors. Choice D uses a semicolon before a phrase.
 
 237.
 
@@ -5697,7 +6169,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “Vincent van Gogh,” which is one man. So it needs the possessive “his”: his art.
+
+Choice B refers to a woman. Choice C is unclear for a known man. Choice D is plural.
 
 238.
 
@@ -5721,7 +6195,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “many bird species,” which is plural, so the verb must be plural present: “adjust”. Choice C gives that form.
+
+Choice B is past tense, but the passage says researchers are monitoring now. Choices A and D are not main verbs.
 
 239.
 
@@ -5745,7 +6221,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “An expensive proposition when there is a shortage of bees” renames the whole idea of renting hives. A comma correctly attaches this phrase.
+
+Choice A has a confusing order. Choice B creates a comma splice. Choice D uses a semicolon before a phrase.
 
 240.
 
@@ -5769,7 +6247,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “the average American,” which is singular, so the verb must be singular present: “spends”. Choice C gives that form.
+
+Choices A and B are plural. Choice D is passive and plural.
 
 241.
 
@@ -5793,7 +6273,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Which holds that evolution stops in an unchanging environment” describes the traditional view. “Which” correctly starts this nonessential clause after a comma.
+
+Choice A, “holding,” is less clear. Choices C and D create comma splices.
 
 242.
 
@@ -5817,7 +6299,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The clause that follows tells which one is meant, so it is essential. An essential clause uses “that” with no comma before or after it.
+
+Choice A leaves out the pronoun, so “aims” has no subject. Choice C runs words together. Choice D adds a comma before “that.”
 
 243.
 
@@ -5841,7 +6325,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “The invention,” which is singular, so the verb must be a past-tense verb: “represented”. Choice A gives that form.
+
+Choice D is plural. Choices B and C are not main verbs.
 
 244.
 
@@ -5865,7 +6351,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The pronoun refers to “his lords,” which is plural. So it needs the plural possessive “their”: the lords’ loyalty.
+
+Choice B refers to one man (the king), but the loyalty belongs to the lords. Choice C refers to a woman. Choice D refers to a thing.
 
 245.
 
@@ -5889,7 +6377,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “Their innovative style,” which is singular (the phrase “coupled with profound lyricism” only adds detail), so the verb must be singular: “has enabled”. Choice C gives that form.
+
+Choices A, B, and D are plural.
 
 246.
 
@@ -5913,7 +6403,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The opening phrase “By using advanced underwater recording devices and analyzing the whales’ vocalizations” must describe the word that comes right after the comma. Only choice C puts “researchers,” the people using the devices there.
+
+Choices A, B, and D put “communication patterns,” “humpback whales,” or “the impact” after the comma, and none of these could use devices.
 
 247.
 
@@ -5937,7 +6429,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject of this verb is “that,” which refers to “a division of labor and resources,” a singular noun. So “is” is correct.
+
+Choices B and C are plural. Choice D changes the tense.
 
 248.
 
@@ -5961,7 +6455,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The opening phrase “By demonstrating the role of microorganisms in the spread of diseases” must describe the word that comes right after the comma. Only choice B puts “Pasteur,” the person doing the demonstrating there.
+
+Choices A, C, and D put “the understanding,” “the medical community,” or “the prevention” after the comma.
 
 249.
 
@@ -5985,7 +6481,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Two independent clauses are joined correctly with a comma and “and.”
+
+Choice A creates a fragment. Choice B creates a comma splice. Choice C uses a semicolon before a phrase.
 
 250.
 
@@ -6009,7 +6507,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Creating thousands of new varieties” is a phrase that tells the result of the cross-breeding.
+
+Choices B and C are main verbs that would need a conjunction. Choice A, “to create,” states a purpose, while the sentence reports what actually resulted, so “creating” fits better.
 
 251.
 
@@ -6033,7 +6533,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Influenced by the sensationalized news coverage afterward” describes “some.” It is set off by commas, and the verb “remembered” follows.
+
+Choice A adds “being,” which leaves no main verb. Choice B adds “they,” which repeats the subject. Choice D leaves out the needed comma.
 
 252.
 
@@ -6057,7 +6559,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “One of the 58 fresh water bodies...” renames Lake 227. An appositive like this is set off with a comma.
+
+Choice A creates a comma splice. Choices B and C start a new sentence with a fragment.
 
 253.
 
@@ -6081,7 +6585,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Throughout history” shows an action that started long ago and continues now, so the present perfect “have used” fits.
+
+Choice B, simple past, does not fit “throughout history” and the present tense that follows. Choices C and D are not main verbs.
 
 254.
 
@@ -6105,7 +6611,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs “there is”: “there is no definitive evidence.” “There’s” is the contraction.
+
+Choice B is a possessive pronoun. Choice C means “it is,” which does not fit before “no definitive evidence to support it.” Choice D is possessive.
 
 255.
 
@@ -6129,7 +6637,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Some theories” means certain theories, which fits the idea that the cause is still a mystery.
+
+Choices B, C, and D are possessive forms that do not fit before “theories.”
 
 256.
 
@@ -6153,7 +6663,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence needs a main verb for the subject “Mark Twain’s classic novels.” “Offered” is the past-tense verb.
+
+Choice C is singular. Choices B and D are not main verbs.
 
 257.
 
@@ -6177,7 +6689,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Who developed the technology of moveable type in his workshop” describes the publisher, Gutenberg.
+
+Choice A creates a fragment. Choice B creates a comma splice. Choice C runs the noun and verb together without a needed pronoun.
 
 258.
 
@@ -6201,7 +6715,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The Newport Apples is a band name used with a plural meaning (“players”). So the verb and pronoun must be plural: “were unique for their.”
+
+Choices A, C, and D use the singular “was” or “its,” which do not match.
 
 259.
 
@@ -6225,7 +6741,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. This is a list of three actions after “by”: “strengthening,” “encouraging,” and “hosting.” All need the -ing form.
+
+Choices A, B, and D are not parallel with the other -ing verbs.
 
 260.
 
@@ -6249,7 +6767,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Playing mostly new songs” is a phrase that adds detail to the main clause.
+
+Choice B makes a second clause with no connection. Choice C adds an incorrect comma. Choice D creates a comma splice.
 
 261.
 
@@ -6273,7 +6793,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “the impulse,” which is singular and a general fact, so the verb must be singular present: “lies” (meaning “is located”). Choice B gives that form.
+
+Choices A and C are past tenses. Choice D is not a main verb.
 
 262.
 
@@ -6297,7 +6819,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The phrase that begins with a dash (“which was hailed...”) must also end with a dash. Then the main verb “was” follows.
+
+Choices A, B, and D do not close the phrase with a matching dash.
 
 263.
 
@@ -6321,7 +6845,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “all Lennon–McCartney compositions,” which is plural, so the verb must be plural, with a plural pronoun: “were known for their”. Choice A gives that form.
+
+Choices B, C, and D use a singular verb or pronoun.
 
 264.
 
@@ -6345,7 +6871,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase “Using cues from the Earth’s magnetic field” must describe the word that comes right after the comma. Only choice D puts “leatherback sea turtles,” which use the cues there.
+
+Choices A, B, and C put “in midsummer,” “midsummer,” or “it” after the comma, and none of these can use cues.
 
 265.
 
@@ -6371,7 +6899,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The study ended in the past, and someone ended it, so the passive past “was terminated” fits.
+
+Choice A, “has ended,” does not fit a past event. Choices C and D are not correct past forms.
 
 266.
 
@@ -6395,7 +6925,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Meteorite impacts” is a compound noun: the first noun describes the second. No apostrophe is needed.
+
+Choice A makes “meteorites” plural with no apostrophe, which is not standard. Choices C and D add apostrophes that are not needed.
 
 267.
 
@@ -6419,7 +6951,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The question was whether one kind of current, DC or AC, was best. With “or,” the verb agrees with the nearer singular noun, so “was” is correct.
+
+Choice B is plural. Choices C and D do not fit the past tense.
 
 268.
 
@@ -6443,7 +6977,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Ingesting nearly 8,000 pounds of food every day” is a phrase that adds detail to the main clause.
+
+Choices B and D create comma splices. Choice C, “to ingest,” suggests purpose.
 
 269.
 
@@ -6467,7 +7003,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The mold produced the substance before Fleming noticed it. An action before another past action takes the past perfect: “had produced.”
+
+Choice A, “has produced,” does not fit the past. Choice B suggests the mold was still producing it. Choice D is future tense.
 
 270.
 
@@ -6491,7 +7029,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Despite her remarkable achievements” suggests a contrast: she achieved great things, yet she faced obstacles. “Faced” is the main verb.
+
+Choice A, “overcame,” does not contrast with her achievements. Choices B and D are not main verbs.
 
 271.
 
@@ -6515,7 +7055,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The fleas belong to many rats, so “rats’” is a plural possessive. “Fleas” is a plain plural.
+
+Choices A and C use the singular “rat’s.” Choice B uses the singular “flea,” but “which spread” refers to many fleas.
 
 272.
 
@@ -6539,7 +7081,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase “Known as a trendy social event in the mid-19th century” must describe the word that comes right after the comma. Only choice D puts “quilting bees,” the thing known as a social event there.
+
+Choices A, B, and C put “the diary,” “a midwife,” or “Martha Ballard” after the comma, but none of these was a social event.
 
 273.
 
@@ -6563,7 +7107,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “That was founded in 2005 and has sought to improve the lives of Haiti’s poor” uses two parallel verbs (“was founded” and “has sought”) for the organization.
+
+Choice A is awkward and unclear. Choice B changes the meaning to ending lives. Choice D is wordy and adds a new subject.
 
 274.
 
@@ -6587,7 +7133,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Less than” is the standard way to compare with a number here, and “than” (not “then”) is used for comparisons. (Strictly, “fewer than” is preferred for countable vultures, but it is not offered; choice A is the only correct form among the choices.)
+
+Choice B uses “as” instead of “than.” Choice C uses “then,” which is about time. Choice D, “few than,” is not standard.
 
 275.
 
@@ -6611,7 +7159,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The past participle of “mislead” is “misled,” and “competitors” are countable, so “many” is correct.
+
+Choice A, “misleaded,” is not a word. Choice B splits the word incorrectly. Choice D uses “much,” which is for uncountable nouns.
 
 276.
 
@@ -6635,7 +7185,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The main clause is complete. “Suggesting that humans may do the same” is a phrase that adds the meaning of the finding.
+
+Choices B and D create comma splices. Choice C, “suggests,” has no subject.
 
 277.
 
@@ -6659,7 +7211,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The subject is “yerba mate,” which is singular, and the benefits are presented as a general fact, so the verb must be singular present: “has”. Choice B gives that form.
+
+Choice A is past tense. Choice C is plural. Choice D is future tense.
 
 278.
 
@@ -6683,7 +7237,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The phrase “both financial constraints and ___” needs two parallel nouns. “An increased emphasis on marketing” is a noun phrase like “financial constraints.”
+
+Choices A and C are full clauses. Choice D, “increasing the emphasis,” is not parallel with the noun phrase.
 
 279.
 
@@ -6707,7 +7263,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The sentence compares “expressions that indicate happiness” with “those that indicate fear or anger.” The structures match.
+
+Choice B uses a different structure. Choices C and D are ungrammatical.
 
 280.
 
@@ -6731,7 +7289,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Mixed-use” is a compound adjective joined by a hyphen, and “by” follows with no extra punctuation.
+
+Choice A uses “mixed-used,” which is not standard. Choices C and D add commas or a colon that split the phrase.
 
 281.
 
@@ -6755,7 +7315,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The structure “Just as X, so too can Y” is standard for a comparison: just as writers convey the message, so too can they have the written copy ready.
+
+Choices B, C, and D do not complete the “Just as... so too” structure.
 
 282.
 
@@ -6779,7 +7341,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “some of the most elegant prose,” which is singular because “prose” cannot be counted, so the verb must be singular: “comes”. Choice C gives that form.
+
+Choices A and B are plural. Choice D, “is coming,” does not fit a general fact.
 
 283.
 
@@ -6803,7 +7367,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. A creative writer is a writer who uses creativity. Such a writer “knows how” to put the final touches on a speech.
+
+Choices B and C use “created writer,” which makes no sense. Choice A uses “whether,” which does not fit before “to put.”
 
 284.
 
@@ -6827,7 +7393,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says there are larger rewards than personal fame, then explains that fame is hard to get. Starting a new sentence with “Fame” makes this clear.
+
+Choice B is unclear about what “which” refers to. Choice C joins with “and,” which hides the contrast. Choice D uses “but,” which does not fit the logic.
 
 285.
 
@@ -6851,7 +7419,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “Pastoral poetry,” and its verb is “flourished.” The long phrase “with pleasant country landscapes... as its key characters” is set off by commas, so a comma must close it before the verb.
+
+Choice B adds “it,” a second subject. Choice C uses a semicolon between the subject and verb. Choice D adds a colon and “it.”
 
 286.
 
@@ -6875,7 +7445,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The bodies belong to many performers, so “performers’” is a plural possessive. “Bodies” is a plain plural; nothing belongs to the bodies.
+
+Choice A uses the singular “performer’s” and an extra possessive. Choice B adds an extra apostrophe to “bodies.” Choice D leaves out the apostrophe on “performers.”
 
 287.
 
@@ -6899,7 +7471,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “Some critics,” which is plural and the passage is in the present tense (“has been,” “object”), so the verb must be plural present: “think”. Choice A gives that form.
+
+Choice B is past tense. Choice C is not a main verb. Choice D adds “would,” which does not fit a current opinion.
 
 288.
 
@@ -6923,7 +7497,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The dash introduces a list of examples of other fields’ scholars: “ecologists, sociologists, epidemiologists, and political scientists.” “Ecologists” matches the other people in the list.
+
+Choices A and D use field names (“ecology”), not people. Choice B adds “or,” which breaks the list.
 
 289.
 
@@ -6947,7 +7523,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “which,” which is singular because it refers to the one work, Chart of Biography, so the verb must be singular present: “depicts”. Choice A gives that form.
+
+Choices B, C, and D are plural.
 
 290.
 
@@ -6971,7 +7549,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “the organization,” which is singular, so the verb must be singular present: “is dedicated”. Choice A gives that form.
+
+Choices B, C, and D are plural.
 
 291.
 
@@ -6995,7 +7575,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. “Women working full time in management...” is the subject, and its verb is “had.” “Working” describes which women.
+
+Choices B and C add a second verb, leaving the sentence ungrammatical. Choice D adds an unneeded pronoun.
 
 292.
 
@@ -7019,7 +7601,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “The solution,” which is singular (the long phrase “of practical problems... numerous others” only describes it), so the verb must be singular present: “depends on”. Choice C gives that form.
+
+Choice A is not a main verb. Choice B is plural. Choice D is past tense.
 
 293.
 
@@ -7043,7 +7627,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. “Where tectonic activity has created a unique and dangerous environment” describes the Rim of Fire. After the closing quotation mark, a comma and “where” correctly start this clause.
+
+Choice A creates a comma splice. Choice B uses “being,” which is ungrammatical. Choice D begins a new sentence that does not connect well.
 
 294.
 
@@ -7067,7 +7653,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The subject is “One of the greatest minds,” which is singular, so the verb must be a singular main verb, “has thrown”. Choice C gives that form.
+
+Choices A, B, and D are not main verbs.
 
 295.
 
@@ -7091,7 +7679,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The two complete clauses are joined with a semicolon, and “however” is followed by a comma. “Only one of them receives the medication” is a complete clause.
+
+Choices A and B use “which,” which makes the second part a fragment. Choice C joins two clauses with commas only.
 
 296.
 
@@ -7115,7 +7705,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The alphabet came about once in the past. The simple past “arose” fits.
+
+Choice A, “has arisen,” is used for recent or ongoing events. Choice B, “had arisen,” needs another past event to come before. Choice C is present tense.
 
 297.
 
@@ -7139,7 +7731,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “The method,” which is singular (the clause between the commas only describes it), so the verb must be singular present: “helps”. Choice A gives that form.
+
+Choices B, C, and D are plural.
 
 298.
 
@@ -7163,7 +7757,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The three items in this list all have the subject Melville: “worked,” “suffered,” and “achieved.” They must be parallel active verbs.
+
+Choices A and D switch to the passive voice. Choice B switches to “achieving.”
 
 299.
 
@@ -7187,7 +7783,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “That are smaller than a grain of pollen and blown long distances by the wind” clearly describes the spores, with both details in order.
+
+Choices A, B, and C place the descriptions so that the wind seems to be smaller than pollen or the grain is blown.
 
 300.
 
@@ -7211,7 +7809,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The pronoun “this” alone is unclear; it could mean clearing, the habitat, or the butterfly. “This threat” makes it clear that the threat to the habitat has declined.
+
+Choices A, B, and C use pronouns with no clear meaning.
 
 301.
 
@@ -7235,7 +7835,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Many of its members” is plural, so the nouns they became must also be plural: “scholars or bureaucrats.”
+
+Choices A, B, and C use a singular noun for a group of people.
 
 302.
 
@@ -7259,7 +7861,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The events belong to the story, so “story’s” is a singular possessive. “Events” is a plain plural.
+
+Choice A has no apostrophe. Choice C uses plural possessives that are wrong. Choice D adds an apostrophe to “events.”
 
 303.
 
@@ -7283,7 +7887,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “Jane and Maria Porter,” which is plural. So it needs the plural “They were”.
+
+Choices A and C are singular. Choice D suggests only some of the two sisters.
 
 304.
 
@@ -7307,7 +7913,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The blank describes the adjective “guilty,” so it needs an adverb. “Presumably” is an adverb meaning “supposedly.”
+
+Choices A and D are adjectives. Choice B is a noun.
 
 305.
 
@@ -7331,7 +7939,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The opening phrase “Smaller than our Sun” must describe the word that comes right after the comma. Only choice D puts “the red dwarf star HD260655,” the thing smaller than the Sun there.
+
+Choices A, B, and C put “there,” “only 33 light years,” or “our Solar System” after the comma, and none of these is smaller than the Sun.
 
 306.
 
@@ -7355,7 +7965,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The list after “by” must be parallel: “limiting,” “encouraging,” and “increasing.”
+
+Choices A, C, and D are not parallel with the other -ing verbs.
 
 307.
 
@@ -7379,7 +7991,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The techniques belong to the paintings, so “paintings’” is a plural possessive. “Techniques” is a plain plural that matches “are.”
+
+Choices B and C add extra apostrophes. Choice D uses the singular “technique,” which does not match “are.”
 
 308.
 
@@ -7403,7 +8017,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. “Origins” is a plain plural (no apostrophe). The rooms belong to writers, so “writers’ rooms” is correct.
+
+Choice A makes “writer’s” singular. Choice C adds an apostrophe to “origins.” Choice D puts the apostrophe on “rooms.”
 
 309.
 
@@ -7427,7 +8043,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The lifestyles belong to the followers, so “followers’” is a plural possessive. “Lifestyles” is a plain plural.
+
+Choice B has no apostrophe. Choices C and D add an apostrophe to “lifestyle.”
 
 310.
 
@@ -7451,7 +8069,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The emotions belong to the characters, so “characters’” is a plural possessive. “Emotions” is a plain plural that matches “are.”
+
+Choice B has no apostrophe. Choices C and D add an apostrophe to “emotion.”
 
 311.
 
@@ -7475,7 +8095,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The features belong to the subjects, so “subjects’” is a plural possessive. “Features” is a plain plural that matches “are.”
+
+Choices B and D add an apostrophe to “feature.” Choice C has no apostrophe.
 
 312.
 
@@ -7499,7 +8121,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The vast expanse belongs to one ocean, so “ocean’s” is singular possessive. The water cycle belongs to Earth, so “Earth’s” is also singular possessive.
+
+Choices B, C, and D misplace or leave out the apostrophes.
 
 313.
 
@@ -7523,7 +8147,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The subject is “His dynamic stage presence and his unique blending of various musical styles.” The phrase “ranging from blues to gospel” is set off by commas, and then the main verb “helped” follows.
+
+Choices B, C, and D leave the sentence without a main verb.
 
 314.
 
@@ -7547,7 +8173,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The DNA structures belong to the bacteria strains, so “strains’” is a plural possessive. “DNA structures” is a plain plural.
+
+Choice A adds an apostrophe to “structures.” Choice B uses singular possessives. Choice C has no apostrophe.
 
 315.
 
@@ -7571,7 +8199,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The erosion belongs to the one river, so “river’s” is singular possessive. The crust belongs to Earth, so “Earth’s” is also singular possessive.
+
+Choices A, C, and D misplace or leave out the apostrophes.
 
 316.
 
@@ -7595,7 +8225,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The songs belong to the album, so “album’s” is singular possessive. “Songs” is a plain plural.
+
+Choice A adds an apostrophe to “songs.” Choices B and C misplace the apostrophes.
 
 317.
 
@@ -7619,7 +8251,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The signs belong to the protesters, so “protesters’” is a plural possessive. “Signs” is a plain plural.
+
+Choice A adds an apostrophe to “signs.” Choices B and C misplace or leave out the apostrophe.
 
 318.
 
@@ -7643,7 +8277,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. “Stages” is a plain plural. The construction belongs to the tower, so the possessive pronoun “its” (no apostrophe) is correct.
+
+Choices A and C use “it’s,” which means “it is.” Choice B adds wrong apostrophes.
 
 319.
 
@@ -7668,7 +8304,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The resolution belongs to one camera, so “camera’s” is correct. The possessive pronoun is “its,” not “it’s.”
+
+Choices A and C use “it’s,” which means “it is.” Choice D adds an apostrophe to “its.”
 
 320.
 
@@ -7692,7 +8330,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The success belongs to the protein receptors (plural), so “receptors’” is correct. “Endorphins” and “regions” are plain plurals.
+
+Choice B uses the singular “receptor’s.” Choices C and D add apostrophes to plain plurals.
 
 321.
 
@@ -7716,7 +8356,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The first sentence ends after “this assumption.” The next sentence begins with the phrase “Using ice-penetrating radar...,” which describes the researchers.
+
+Choice A runs the sentences together. Choice C creates a comma splice later in the sentence. Choice D creates an awkward and ungrammatical sentence.
 
 322.
 
@@ -7740,7 +8382,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The pronoun refers to “the lemur,” which is singular. So it needs “it is,” written as “it’s”: it’s frequently mistaken.
+
+Choice A is possessive. Choice C is not a word. Choice D is plural.
 
 323.
 
@@ -7764,7 +8408,9 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The identities belong to the communities, so “communities’” is a plural possessive. “Identities” is a plain plural.
+
+Choice A puts the apostrophe on “identities.” Choice B has no apostrophe. Choice C adds an extra apostrophe.
 
 324.
 
@@ -7788,6 +8434,8 @@ Skill: Form, Structure, and Sense
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The cost savings were largest in assembly, which happens after design and prototyping. So the costs of design, engineering, and prototyping were affected less by automation than assembly costs were.
+
+Choice A talks about labor costs, which the text does not mention. Choices B and C are about consumers and models, which the text does not discuss.
 
 `});
