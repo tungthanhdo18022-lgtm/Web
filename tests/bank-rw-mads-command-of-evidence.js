@@ -32,7 +32,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis says classical music gives the best growth. If heavy metal plants grew the most robust roots and greatest biomass, that directly contradicts it.
+
+A and C fit or don't affect the hypothesis. D compares heavy metal with silence only, saying nothing against classical music.
 
 2.
 
@@ -56,7 +58,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis says more green space means less stress. If the typical area (less greenery) shows no difference in stress from the green area, more greenery isn't making a difference.
+
+A and B support the hypothesis. D is about community belonging, not stress or mental health.
 
 3.
 
@@ -80,7 +84,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is about characters changing because of the war. In D, Pierre realizes that contentment comes from simple things, not from \"the frenzy of battle\": a change in outlook caused by the war.
+
+A is about love; B and C are general statements with no personal change.
 
 4.
 
@@ -104,7 +110,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim names three values: efficiency, subtlety, and customer satisfaction. Keiko takes care not to cause discomfort (customer satisfaction) by not watching too closely (subtlety) and moves her hands swiftly (efficiency).
+
+B, C, and D describe the store's atmosphere or her feelings, not those three values.
 
 5.
 
@@ -128,7 +136,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The geologists predict that faster sea-level rise will increase erosion, and they know sediment accumulation strengthens land. If faster rise lets more sediment settle on the shore, the land could build up instead.
+
+B supports the conclusion. C says salinity has no effect. D: the text says wetlands don't help land, so more wetlands wouldn't weaken it.
 
 6.
 
@@ -152,7 +162,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim stresses vivid descriptions of the garden's flora and the fleeting beauty of life. C describes light on a pebble, a snail shell, and a raindrop so intense \"one expected them to burst and disappear\": vivid and fleeting.
+
+A, B, and D are about wind, the city, or voices, not the garden's details and impermanence.
 
 7.
 
@@ -176,7 +188,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis is that swept-back wings keep planes more stable in turbulence, and stability was measured by pitch and roll deviations. Less deviation for swept-back wings supports it directly.
+
+A and C favor straight wings or show no difference. D is about looks.
 
 8.
 
@@ -200,7 +214,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is about fear and fascination. \"It is dangerous\" shows fear, and \"I can't keep away from it\" shows fascination.
+
+B, C, and D describe the bees or the speaker's plans but don't show both feelings together.
 
 9.
 
@@ -224,7 +240,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The researchers measured completion time and counted quicker completion as better performance. So the Mozart group finishing significantly faster supports their claim.
+
+A uses errors, which weren't the measure. B is about atmosphere. D is a control detail.
 
 10.
 
@@ -248,7 +266,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The question is about Nowruz as a celebration of springtime and renewal. Cleaning homes and planting seeds are rituals of renewal tied to spring.
+
+B is about the holiday's long history. C is about feasting and gifts. D is about identity, not spring.
 
 11.
 
@@ -272,7 +292,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The planner claims the paths reduce traffic and \"significantly improve community health.\" More physical activity and less obesity-related illness supports the health part.
+
+A and C are about money and tourism. D is about public transport.
 
 12.
 
@@ -296,7 +318,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The analyst says Catlett weaves together different artistic heritages. C describes her fusing African sculpture with European classical traditions.
+
+A and B mention only one tradition each. D is about a single medium.
 
 13.
 
@@ -320,7 +344,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim stresses hope, resistance, and the certainty of change. \"All these walls oppression builds / Will have to go!\" shows all three.
+
+A shows oppression without hope. C and D express hope or action but not the inevitable end of oppression.
 
 14.
 
@@ -346,7 +372,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text's point is that cable news audiences increased in 2022. Fox News rising from 1.9 million in 2021 to 2.1 million in 2022 shows an increase.
+
+A and B show decreases. D is about 2020, not 2022.
 
 15.
 
@@ -379,7 +407,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The trend viewed \"most negatively by far\" has the highest Negative value: fewer children raised by two married parents, at 49%.
+
+The other trends have 36%, 29%, and 9% negative.
 
 16.
 
@@ -410,7 +440,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Optimistic is 26% and \"neither\" is 29%: nearly equal. C states this correctly.
+
+A says 40% were hopeful, but 40% were pessimistic. B says nearly half were hopeful. D says the rest split evenly into halves.
 
 17.
 
@@ -434,7 +466,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The underlined claim is that her study examines how melting ice caps relate to polar bears' habitats. A mentions both ice-cap loss and polar bear data.
+
+B, C, and D praise her work in general terms but don't mention ice and polar bears.
 
 18.
 
@@ -458,7 +492,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The hypothesis is that telecommuting increases productivity. Full-time telecommuters producing more high-quality work supports it most directly.
+
+A and B favor office work. D favors the hybrid group, not full telecommuting.
 
 19.
 
@@ -482,7 +518,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The argument says to keep the seminars even though companies that hold them have more accidents. B explains the gap: those companies are in more dangerous industries, so the seminars aren't the cause.
+
+C and D undercut the value of seminars. A shows no effect, which doesn't support continuing them.
 
 20.
 
@@ -514,7 +552,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Life is supported within about 89 km. Vulcan's orbit runs from 50 to 75 km, entirely inside that zone.
+
+Atlas (105-155) and Hera (145-155) are outside. Caelum reaches 90 km, slightly beyond 89.
 
 21.
 
@@ -538,7 +578,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The claim is about the father's dedication and care for the lawn. \"Shaving this lawn as if it were a priest's chin\" and working on it all season show that care.
+
+A and B describe mowing without showing care. D is about Jim.
 
 22.
 
@@ -562,7 +604,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The team concluded neither bacterium likely played a role in multicellularity, which is linked to S. rosetta forming colonies. If neither bacterium caused colony formation, that fits the conclusion.
+
+B, C, and D each show at least one bacterium causing colonies, which would contradict it.
 
 23.
 
@@ -594,7 +638,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The journalist claims the UN counted people beyond city limits. Bogotá's UN figure (10,574,000) is much larger than its city-proper figure (7,963,000), suggesting it includes more people.
+
+B and D are about area, not the UN estimates. C compares two cities' city-proper figures.
 
 24.
 
@@ -638,7 +684,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The blank must show that home brings no relief. The father eats stale food alone and his \"sullen children\" won't share with him: he is lonely even at home.
+
+A mentions a wife, who isn't in the poem. C and D go beyond the lines.
 
 25.
 
@@ -676,7 +724,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Table 1 lists results for different match ratios ($1, $2, $3). Table 2 lists maximum matching amounts instead.
+
+B (control) appears in both tables. C applies to both. D (limits) is Table 2's information.
 
 26.
 
@@ -700,7 +750,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The view is that farmers themselves moved west to Britain, based on Y chromosomes. Maternal DNA showing local British ancestry would contradict that.
+
+A is about wheat. C supports the method. D compares farming skill, which is irrelevant.
 
 27.
 
@@ -724,7 +776,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Erickson's ages come from counting growth rings, which assumes one ring per year. If rings formed randomly, his counts wouldn't show age or growth rate.
+
+A, B, and C don't challenge the ring method.
 
 28.
 
@@ -748,7 +802,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Curiosity's key evidence is mudstone, which forms in calm, still water. If the rock is actually sandstone, that evidence of a calm lake disappears.
+
+A and B support the finding. D is less direct, since the mudstone would still suggest calm water.
 
 29.
 
@@ -772,7 +828,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is about the narrator's emotional attachment to the forests. \"My favourites... It makes my heart bleed to see one of those cut down\" shows that attachment.
+
+A is about her family. C describes the region without personal feeling. D is about fires.
 
 30.
 
@@ -796,7 +854,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Núñez claims the front/back time axis isn't universal. If Yupno speakers' gestures for the future depend on whether they face uphill or downhill, they're using terrain, not a fixed front/back line.
+
+A, C, and D don't show a departure from the linear axis.
 
 31.
 
@@ -828,7 +888,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. With a 220 mm aperture she can see a star if its minimum aperture is at most 220 mm. Three stars need 203, 35, and 152 mm, but VFTS 621 needs 305 mm: most but not all.
+
+B, C, and D use distance, mass, or a different aperture, not the 220 mm cutoff.
 
 32.
 
@@ -859,7 +921,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that discoveries continued \"into the 2000s.\" The Dooyork Hoard was discovered in 2001.
+
+C is false (1868 and 1945). B and D don't show a 2000s discovery.
 
 33.
 
@@ -883,7 +947,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Chen found the move is stressful at first but leads to community and satisfaction. B: the journey \"can be jarring, but it's where growth and understanding blossom.\"
+
+A focuses on missing the city. C and D don't mention the hard start.
 
 34.
 
@@ -907,7 +973,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Khalil says water vapor indicates potential habitability. Finding water vapor on a planet that is in the habitable zone links the two.
+
+A is about carbon dioxide. D says water vapor appears regardless of habitability, which would weaken it.
 
 35.
 
@@ -938,7 +1006,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The example must show a peaking plant producing more power than some run-of-river plants. Great Falls (peaking) produces 124,392 MWh/yr, more than Scanlon (7,511) and Kansas River (15,345).
+
+B is about generators. C is false. D compares two run-of-river plants.
 
 36.
 
@@ -962,7 +1032,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that people spend more time with art in the museum than online. About three minutes in person versus one minute online supports it directly.
+
+A says the opposite. B is about appearance. C is about brochures, not viewing the art.
 
 37.
 
@@ -986,7 +1058,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is about adjusting to a new environment. The speaker used to libraries and lecture halls now feels \"thrown into this wild land.\"
+
+B, C, and D are about friendship, destruction, and endurance.
 
 38.
 
@@ -1012,7 +1086,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The point is that deaths alone understate dangerous encounters. In 2021 there were 9 deaths but 64 non-fatal attacks.
+
+A, B, and D talk about deaths or don't stress the large number of non-fatal attacks.
 
 39.
 
@@ -1038,7 +1114,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Base pairs make up genes (sub-sequences of base pairs). Genes lie on chromosome arms, and arms are parts of whole chromosomes.
+
+A, B, and D put the units in the wrong order.
 
 40.
 
@@ -1062,7 +1140,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The paragraph says Whitney uses color as the subject itself, not as decoration. C: he needed color in the right scale and space \"so the color didn't just stay decorative.\"
+
+A is about shape; B is about New York; D is about music.
 
 41.
 
@@ -1086,7 +1166,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Margulis's evidence largely comes from lab animals, but her conclusion is about mice generally. If captive mice parent differently than wild mice, the conclusion may not apply in nature.
+
+B, C, and D don't question how far the lab results apply.
 
 42.
 
@@ -1110,7 +1192,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. P. flavigula's bark gleaning lowers vigilance, so it should rely more on other species. If it regularly joins multispecies flocks while M. fusca doesn't, that supports the hypothesis.
+
+B shows the opposite reaction. C compares only bark gleaners. D is about call sounds.
 
 43.
 
@@ -1134,7 +1218,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The text says Isolde's identity and powers are tied to the lunar cycles. D: each phase holds \"echoes of my own essence; its cycles chart... my innermost powers.\"
+
+A, B, and C each mention one phase without tying her identity to the full cycle.
 
 44.
 
@@ -1158,7 +1244,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The hypothesis predicts fewer sounds the farther a language is from Africa. Eastern Europe is closer to Africa than East Asia and has more sounds, which fits.
+
+A and C show the reverse. D shows a difference with no distance difference.
 
 45.
 
@@ -1191,7 +1279,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that improved attitudes are seen as the top benefit. For the general public, attitudes ranks 4, better than the other four services (7, 8, 12, 15).
+
+A and C compare groups, not services. B is false: raw materials (15) ranks lower than attitudes (4).
 
 46.
 
@@ -1215,7 +1305,9 @@ Skill: Command of Evidence
 
 Difficulty: Easy
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The claim is that harsh conditions affected the soldiers' collective mood. D: the sun \"dulled their minds and bodies and presently they were silent.\"
+
+A describes scenery; B and C describe travel but not mood.
 
 47.
 
@@ -1239,7 +1331,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Needing less adjustment to fit the database's categories depends on category consistency. A higher consistency rating for Towmend's study supports the conclusion.
+
+B is about detail, not categories. A and C describe one study only.
 
 48.
 
@@ -1265,7 +1359,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The claim is that smaller areas had less delay than big cities but delay still rose. Allentown (20 to 34) was always below New York (42 to 62), and both rose.
+
+B is false. C is false (44). D doesn't show congestion rising.
 
 49.
 
@@ -1289,7 +1385,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Lower heart rate means relaxation, so lower heart rates during the lullaby directly support the claim.
+
+A suggests irregularity, not calm. B is parents' choices. D is a control detail.
 
 50.
 
@@ -1313,7 +1411,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Clark's conclusion rests on variation among sites not increasing. If variation is much greater now than 7,000 years ago, the neutral model's prediction holds instead.
+
+B, C, and D involve single species or local events, not overall site variation.
 
 51.
 
@@ -1344,7 +1444,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. On the 23rd and 24th, Newark (28, 32) and New York (6, 7) had high readings, while Washington had 0. That shows the pollution stayed local.
+
+A: Washington had some carbon monoxide (4, 2). B and C: Philadelphia was also elevated then.
 
 52.
 
@@ -1378,7 +1480,9 @@ Skill: Command of Evidence
 
 Difficulty: Hard
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The claim is that charitable giving raises productivity. But high-productivity workers mostly declined (-5%, -9%, -1%) under charitable incentives, which weakens it.
+
+A, C, and D show productivity gains, which support the claim.
 
 53.
 
@@ -1402,7 +1506,9 @@ Skill: Command of Evidence
 
 Difficulty: Medium
 
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The argument says moralizing content doesn't prove people valued morals. If the moral was just one pious stanza added to a sensational story of crime, buyers likely wanted the sensation.
+
+A, C, and D don't show why people bought broadsides despite the moral.
 
 54.
 
