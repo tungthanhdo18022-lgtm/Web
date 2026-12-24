@@ -21,7 +21,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Not white: 0.5. More than two doors: 0.7. Independent: 0.5 × 0.7 = 0.35.
 
 
 2.
@@ -31,7 +31,7 @@ Answer: 0.4
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.4. 8th grade: 100 boys, 120 girls. 7th grade: 5k boys, 4k girls. Equal totals: 100 + 5k = 120 + 4k, so k = 20: 80 seventh-grade girls. Girls total 200, so 80/200 = 0.4.
 
 
 3.
@@ -49,7 +49,7 @@ Answer: 23/60
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 23/60. At least 10 years old: 30 + 30 = 60 participants. Of these, group A has 14 + 9 = 23. Probability = 23/60.
 
 
 4.
@@ -59,7 +59,7 @@ Answer: 80
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 80. Like: (3/5)(240) = 144. No response: (1/15)(240) = 16. Don't like: 240 − 144 − 16 = 80.
 
 
 5.
@@ -73,7 +73,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. P(room C) = 1 − 0.48 − 0.16 = 0.36. 0.36 × 325 = 117.
 
 
 6.
@@ -94,7 +94,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At least 18: 24 + 28 + 21 = 73%. Greater than 65: 21%. 21/73 ≈ 0.29.
 
 
 7.
@@ -115,7 +115,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. At least 10 years: 35 + 35 = 70. Group A among them: 19 + 11 = 30. 30/70 = 3/7.
 
 
 8.
@@ -129,6 +129,6 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Probability
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 12 bass singers out of 48: 12/48.
 
 `});

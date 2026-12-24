@@ -17,7 +17,7 @@ Answer: 202.8
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 202.8. 33.8 × 6 = 202.8 feet.
 
 
 2.
@@ -27,7 +27,7 @@ Answer: 0.16
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.16. 1 square meter = 3.28² ≈ 10.76 square feet. 102/10.76 ≈ 9.48 square meters per hour. ÷ 60 ≈ 0.16 per minute.
 
 
 3.
@@ -37,7 +37,7 @@ Answer: 29.8
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 29.8. 1 square nautical mile = 1.852² ≈ 3.430 square km. 102.22/3.430 ≈ 29.8.
 
 
 4.
@@ -51,7 +51,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. 3,442 × 40 = 137,680 ≈ 140,000 pounds.
 
 
 5.
@@ -65,7 +65,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. 260/3.28² ≈ 24.17 square meters per hour. ÷ 60 ≈ 0.40 per minute.
 
 
 6.
@@ -79,6 +79,6 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Unit Conversion
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. A change of 1 kelvin is a change of 1.8°F. 9.60 × 1.8 = 17.28.
 
 `});

@@ -21,7 +21,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. sin α = √3/2 gives α = 60° or 120°. cos β = √2/2 gives β = 45° or 315°. Possible sums: 105°, 165°, 375°, 435°. 110° is not one of them.
 
 
 2.
@@ -35,7 +35,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. cos(78° − 3x) = sin(90° − (78° − 3x)) = sin(3x + 12°) = √3/2.
 
 
 3.
@@ -49,7 +49,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. sin C = AB/BC = 3/x = k, so x = 3/k. AC = √(BC² − AB²) = √((3/k)² − 9).
 
 
 4.
@@ -61,7 +61,7 @@ Answer: 0
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0. The figure shows a right angle at A, so x + y = 90 and cos x = sin y. The difference is 0.
 
 
 5.
@@ -75,7 +75,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. tan A = √3, so A = 60° = D. DF is next to angle D, and DE is the hypotenuse: DE = 125/cos 60° = 250.
 
 
 6.
@@ -89,7 +89,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. tan N = LM/MN = 4/3, so LM = 24. LN = √(18² + 24²) = 30.
 
 
 7.
@@ -103,7 +103,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. From 0° to 90°, sin increases and cos decreases, and they are equal at 45°. So sin θ ≤ cos θ for 0° ≤ θ ≤ 45°.
 
 
 8.
@@ -122,7 +122,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. On a unit circle, the distance traveled equals the angle in radians. One full turn (2π) plus a third-quadrant angle (between π and 3π/2) gives 3π < D < 7π/2. Only III is true.
 
 
 9.
@@ -136,7 +136,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. sin θ = sin(180° − θ). 180° − (2x − y + 68°) = y − 2x + 112°.
 
 
 10.
@@ -146,7 +146,7 @@ Answer: -0.71
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -0.71. a = cos(3π/4) = −√2/2 ≈ −0.71.
 
 
 11.
@@ -158,7 +158,7 @@ Answer: 0.316
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.316. A, B, C all lie on the front face. With A at (0, 4), B at (4, 2), C at (4, 0): AB = (4, −2) and AC = (4, −4). sin = |4(−4) − (−2)(4)|/(√20 × √32) = 8/√640 ≈ 0.316.
 
 
 12.
@@ -174,7 +174,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Horizontal distances: 8/tan 39° ≈ 9.88 km and 8/tan 27° ≈ 15.70 km. Difference ≈ 5.82 km.
 
 
 13.
@@ -188,7 +188,7 @@ Answer: D
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. cos P = 7/25, so PQ : QR : PR = 7 : 24 : 25. QR = 24 parts = 30, so one part is 1.25. PR = 25 × 1.25 = 31.25.
 
 
 14.
@@ -198,7 +198,7 @@ Answer: 242
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 242. XY = 22 tan 39°. Area = (1/2)(22)(22 tan 39°) = 242 tan 39°.
 
 
 15.
@@ -212,7 +212,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 272π/3 = 90π + 2π/3, which is 45 full turns plus 2π/3. a = cos(2π/3) = −1/2.
 
 
 16.
@@ -226,7 +226,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The right angle is at C, so tan B = AC/BC = 1/8. BC = 8 × 21.7 = 173.6.
 
 
 17.
@@ -240,7 +240,7 @@ Answer: C
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. cos A = 3/5 gives sides AB : BC : AC = 3 : 4 : 5. BC = 4 parts = 260, so one part is 65 and AB = 195.
 
 
 18.
@@ -254,7 +254,7 @@ Answer: B
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. R and S are complementary, so cos S = sin R = 3√17/13.
 
 
 19.
@@ -268,7 +268,7 @@ Answer: A
 Domain: Geometry and Trigonometry
 Skill: Trigonometry
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. With sides 5 : 12 : 13, the right angle is at B. cos C = BC/AC = 12/13 = b/14, so b = 168/13.
 
 
 

@@ -33,7 +33,7 @@ Answer: 58
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 58. The remainder when dividing by x + 3 is P(−3) = 5(9) + 9 + 4 = 58.
 
 
 3.
@@ -47,7 +47,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Test x = 2: 32 + 8 + 8 − 24 + 8 = 32 ≠ 0, so x − 2 is not a factor.
+
+x = 1 and x = −2 give 0, and the polynomial equals (x − 1)²(x + 2)(x² + 4), so A, B, C are factors.
 
 
 4.
@@ -61,7 +63,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² + 32x − 324 has two real roots (discriminant 1,024 + 1,296 > 0), and neither is −18. With x + 18, that makes three distinct intercepts.
+
+A: (x − 18)(x + 18)² has 2. B: x² + 18 has no real roots, so 1. C: x² + 32x + 324 has no real roots, so 1.
 
 
 5.
@@ -77,7 +81,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The graph crosses the x-axis at 0 and 4 and just touches it at −5, so (x + 5) is squared. B is the only choice with roots 0, 4 and a double root at −5.
 
 
 6.
@@ -93,7 +97,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The intercepts are −2, 0, 1. The graph touches (does not cross) at −2, so (x + 2) is squared: f(x) = −2x(x − 1)(x + 2)².
 
 
 7.
@@ -115,7 +119,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The table gives f(−2) = −2, f(−1) = 3, f(0) = 2, f(1) = 7, f(2) = 30. So the graph rises to a high point near x = −1 (about 3 to 4), dips to 2 at x = 0, then rises steeply. Graph D matches.
 
 
 8.
@@ -129,7 +133,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. f has zeros −6, −5, −1. g(x) = f(x − 5) shifts them right 5: −1, 0, 4. Sum = 3.
 
 
 9.
@@ -140,7 +144,7 @@ Answer: 2458
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2458. Let u = z¹⁹. A remainder of 17 means 39u² + bu + 63 is divisible by qu + r, so 39u² + bu + 63 = (qu + r)(su + t) with qs = 39 and rt = 63. b = qt + rs is largest with q = 39, t = 63, r = s = 1: b = 2,457 + 1 = 2,458.
 
 
 10.
@@ -156,7 +160,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 3x² + 20x − 63 = (3x − 7)(x + 9). So 3x − 7 is a factor, but x − 9 is not.
 
 
 11.
@@ -167,7 +171,7 @@ Answer: 21
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 21. The solutions are 0, 11/2, and u/2. Their sum: 11/2 + u/2 = 16, so u = 21.
 
 
 12.
@@ -177,7 +181,7 @@ Answer: 3.75
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 3.75. The solutions are −5 and ±√(8k − 3). Product: −5 × (−(8k − 3)) = 5(8k − 3) = 135. So 8k − 3 = 27 and k = 3.75.
 
 
 13.
@@ -197,7 +201,7 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. p(−10) = 0, so x = −10 is a zero and (x + 10) is a factor.
 
 
 14.
@@ -207,7 +211,7 @@ Answer: 8
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 8. 2x³ + 42x² + 208x = 2x(x² + 21x + 104) = 2x(x + 8)(x + 13). The smallest positive b is 8.
 
 
 15.
@@ -223,7 +227,7 @@ Answer: A
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. c is the y-intercept (the value at x = 0). The graph crosses the y-axis near −120.
 
 
 16.
@@ -237,7 +241,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x − 3b is a factor when x = 3b gives 0. C: 27b² − 33b + 6b = 27b(b − 1) = 0 when b = 1 ✓.
+
+A and B give positive values (72b² + 102b and 9b²). D gives 9b(2b − 1), which needs b = 1/2, not an integer.
 
 
 17.
@@ -253,7 +259,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. C has zeros −1 and 5, and f(0) = (−1/10)(1)(25) = −5/2 ✓.
 
 
 18.
@@ -270,7 +276,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The zeros are a (positive), −b and −c (both negative), and the leading coefficient is +1. Graph C: rises to the right, with two negative zeros and one positive zero.
 
 
 19.
@@ -284,7 +290,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. 4x³(7x² + 6x) = 28x⁵ + 24x⁴. −x²(7x² + 6x) = −7x⁴ − 6x³. 3(7x² + 6x) = 21x² + 18x. Total: 28x⁵ + 17x⁴ − 6x³ + 21x² + 18x.
 
 
 20.
@@ -299,7 +305,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Divisible by x + 1 means P(−1) = 0: −2 − k − 4 − 5 = 0, so k = −11.
 
 
 21.
@@ -314,7 +320,7 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (x − b)(x + b) = x² − b², so c = b² must be a perfect square. 729 = 27².
 
 
 22.
@@ -325,7 +331,7 @@ Answer: 61
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 61. Let u = z⁹: 26u² + bu + 35 = (qu + r)(su + t), with qs = 26, rt = 35, and b = qt + rs. The smallest is q = 1, t = 35, r = 1, s = 26 (or the reverse): b = 35 + 26 = 61.
 
 
 23.
@@ -336,7 +342,7 @@ Answer: 7 | -7 | -25
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 7. (x + 25)² = 0 gives x = −25, and (x² − 49)² = 0 gives x = ±7. Any of 7, −7, −25 is accepted.
 
 
 24.
@@ -347,7 +353,7 @@ Answer: 2381
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2381. Let u = z⁷: 34u² + bu + 70 = (qu + r)(su + t) with qs = 34, rt = 70, and b = qt + rs. Largest: q = 34, t = 70, r = s = 1: b = 2,380 + 1 = 2,381.
 
 
 25.
@@ -363,7 +369,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 4x² + 31x − 45 = (4x − 5)(x + 9). So 4x − 5 is a factor and x − 9 is not.
 
 
 26.
@@ -374,7 +380,7 @@ Answer: 4061
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 4061. Let u = z⁷: 58u² + bu + 70 = (qu + r)(su + t), and b = qt + rs. Largest: q = 58, t = 70, r = s = 1: b = 4,060 + 1 = 4,061.
 
 
 27.
@@ -388,7 +394,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 8(x² + 4) = 8x² + 32. Add: x³ + 14x² − 8x + 32.
 
 
 28.
@@ -402,7 +408,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. f(−2) = 0 means k = 2. f(0) = (−5)(−8)(2) = 80.
 
 
 29.
@@ -414,7 +420,7 @@ Answer: 12
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 12. (x + 4)(3x² − rx + 48) = 3x³ + (12 − r)x² + (48 − 4r)x + 192. To get 3x³ + 192, 12 − r = 0, so r = 12.
 
 
 30.
@@ -424,7 +430,7 @@ Answer: -384
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is -384. b = 9(4) + (−28)(15) = 36 − 420 = −384.
 
 
 31.
@@ -438,7 +444,9 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. x + 5b is a factor when x = −5b gives 0. C: 75b² − 170b + 20b = 75b(b − 2) = 0 when b = 2 ✓.
+
+A gives 75b², B gives 75b² − 50b (b = 2/3), D gives 75b² − 200b (b = 8/3).
 
 
 32.
@@ -452,7 +460,9 @@ Answer: D
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x² + 4x − 4 = 0 gives x = −2 ± 2√2, two roots different from −2. With x + 2 there are three distinct intercepts.
+
+A and C have only 2 and −2 or just −2. B has only −2.
 
 
 33.
@@ -467,6 +477,6 @@ Answer: C
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. (x − b)(x + b) = x² − b², so c must be a perfect square: 625 = 25².
 
 `});
