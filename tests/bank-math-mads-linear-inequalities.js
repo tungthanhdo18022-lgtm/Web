@@ -220,7 +220,7 @@ Answer: A
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The maximum is 2m + 15, so y can be at most that: y ≤ 2m + 15.
 
 
 14.
@@ -234,7 +234,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The speed was between 180 and 190 mph: 180 ≤ s ≤ 190.
 
 
 15.
@@ -248,7 +248,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Every recorded height is between the minimum 42 and the maximum 57.
 
 
 16.
@@ -262,7 +262,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Taking the bus takes w + 5 minutes. Walking (20 minutes) is faster when w + 5 > 20.
 
 
 17.
@@ -276,7 +276,7 @@ Answer: D
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. x + 0.1s must be between 5x and 9x. Subtract x: 4x ≤ 0.1s ≤ 8x. Divide by 0.1: (4/0.1)x ≤ s ≤ (8/0.1)x.
 
 
 18.
@@ -286,6 +286,6 @@ Answer: 110
 Domain: Algebra
 Skill: Linear Inequalities
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 110. Chocolate earns more, so make as many as possible: 30 chocolate. Then 40 − 30 = 10 vanilla. Profit: 30(3) + 10(2) = 110 dollars.
 
 `});

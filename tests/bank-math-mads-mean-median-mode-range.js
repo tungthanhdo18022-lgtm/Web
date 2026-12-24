@@ -25,7 +25,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. I: with m > 185, the mean rises, but the median of B (130, 136, 136, 185, m) is still 136, the same as A's. False. II: adding a value usually changes the standard deviation. False.
 
 
 2.
@@ -35,7 +35,7 @@ Answer: 11
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 11. With t = 11 the list is 4, 5, 8, 8, 11, 12: median 8, mean 48/6 = 8, and range 8 < 10.
 
 
 3.
@@ -47,7 +47,7 @@ Answer: 52
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 52. The 9 integers sum to 9 × 42 = 378. The 10 integers must sum to a multiple of 10 greater than 420: 430 needs 52, and 440 would need 62 (too big). So the tenth integer is 52, the largest.
 
 
 4.
@@ -61,7 +61,9 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The new salary (44,000) is above the mean (41,824), so the mean must go up.
+
+The new median would be between the 4th and 5th values; it can be less than or equal to 46,200, so C and D need not be true.
 
 
 5.
@@ -71,7 +73,7 @@ Answer: 99
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 99. Needed total: 10 × 81 = 810. Current total: 9 × 79 = 711. Tenth score: 810 − 711 = 99.
 
 
 6.
@@ -89,7 +91,7 @@ Answer: D
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The two distributions have the same shape, but B is shifted 2 units right. The spread is the same, but the means differ by 2.
 
 
 7.
@@ -105,7 +107,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Removing the outlier 30 lowers the mean and shrinks the spread. The median: 15 values had median 23; with 14 values the 7th and 8th values are both 23, so it stays 23.
 
 
 8.
@@ -122,7 +124,9 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The middle line of each box is the median: 25 for group 1 and 24 for group 2.
+
+Box plots don't show the means.
 
 
 9.
@@ -139,7 +143,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. For 10 consecutive integers the mean and median are both the average of the 5th and 6th values, a number ending in .5. So I is false and II is true. No value repeats, so there is no mode of 0.
 
 
 10.
@@ -155,7 +159,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The lowest and highest heights are farthest from the mean. Removing them makes the data less spread out, so the standard deviation decreases.
 
 
 11.
@@ -179,7 +183,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The median is the average of the 30th and 31st values. Group A: 11 + 15 = 26 values are below 3, and 42 are at most 3, so both are 3. Group B: 8 + 13 = 21 and 32, so both are 3. Equal.
 
 
 12.
@@ -195,7 +199,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Median of A: (6 + 6)/2 = 6. Median of B: 109.
 
 
 13.
@@ -219,7 +223,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Ordered: 19.5, 21.9, 25.9, 27.9, 30.1, 35.5, 36.4. The median is 27.9. 27.9 − 26.95 = 0.95.
 
 
 14.
@@ -230,7 +234,7 @@ Answer: 2
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 2. Median = (2 + a)/2 (the 5th and 6th values). Mean = (21 + a)/10. (2 + a)/2 + (21 + a)/10 = 4.3. Multiply by 10: 10 + 5a + 21 + a = 43, so a = 2.
 
 
 15.
@@ -244,7 +248,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Sum = 4 × 15.5 = 62, so a + b = 45. In order 2, 15, a, b the median is (15 + a)/2 = 16, so a = 17 and b = 28. b − a = 11.
 
 
 16.
@@ -260,7 +264,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Removing the tallest pyramid changes the mean, range, and standard deviation. The median stays in the 30–45 group and may not change at all.
 
 
 17.
@@ -272,7 +276,7 @@ Answer: 0.1
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 0.1. X sums to 10 × 1.9 = 19. Y sums to 19 + 2 + 3 = 24, with mean 24/12 = 2. Difference: 2 − 1.9 = 0.1.
 
 
 18.
@@ -280,11 +284,11 @@ Explanation: Answer key only; the source PDF does not include an explanation for
 ![Dot plot|260](tests/images/bank-math-mads-mean-median-mode-range/fig-8.svg)
 
 The dot plot below shows the weights, in pounds, of all 12 dogs in a dog park. When one dog leaves the park, the mean weight of the remaining dogs becomes less than the mean weight of the initial 12 dogs in the park. Of the weights of dogs in the dot plot below, what is a possible weight, in pounds, for the dog that left the park?
-Answer: 50
+Answer: 50, 70, 130
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 50. From the dot plot the weights sum to 540, so the mean is 540/12 = 45. The mean drops only if the dog that leaves weighs more than 45. So 50, 70, or 130 pounds works; any of these is accepted.
 
 
 19.
@@ -306,7 +310,7 @@ Answer: 14
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 14. The largest value with a nonzero frequency is 14 (13 has frequency 0).
 
 
 20.
@@ -323,7 +327,7 @@ Answer: A
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Adding or subtracting the same number shifts the data without changing the spread. Multiplying by 5 stretches the spread, so only III changes the standard deviation.
 
 
 21.
@@ -339,7 +343,7 @@ Answer: B
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. From the dot plot, the 14 games total 104 points. A record needs an average of at least 8 over 16 games: 128 points. 128 − 104 = 24 over 2 games, an average of 12.
 
 
 22.
@@ -349,7 +353,7 @@ Answer: 103
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 103. Total: 175 × 167 = 29,225. Semi-volatile: 50 × 327 = 16,350. Volatile: (29,225 − 16,350)/125 = 103.
 
 
 23.
@@ -362,7 +366,7 @@ Answer: 18
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 18. 5 values in order; the middle one is 18.
 
 
 24.
@@ -374,7 +378,7 @@ Answer: 84
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: The correct answer is 84. The left end of the box plot's whisker is the minimum: 84.
 
 
 25.
@@ -395,6 +399,8 @@ Answer: C
 Domain: Problem-Solving and Data Analysis
 Skill: Mean, Median, Mode & Range
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The smallest value that appears is 13.
+
+8 and 1 are frequencies, not values.
 
 `});

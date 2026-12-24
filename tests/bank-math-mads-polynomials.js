@@ -23,7 +23,7 @@ Answer: B
 Domain: Advanced Math
 Skill: Polynomials
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. 4x² + 20x − 75 = (2x − 5)(2x + 15). So 2x − 5 is a factor. x − 3 is not: at x = 3 the value is 36 + 60 − 75 = 21 ≠ 0.
 
 
 2.
