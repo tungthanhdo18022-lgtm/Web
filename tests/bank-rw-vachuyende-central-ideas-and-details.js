@@ -23,7 +23,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text describes a long study linking moth color and weather to moth behavior (which flowers they visit).
+
+A focuses on partnership. B and D make comparisons the text doesn't make.
 
 2.
 
@@ -38,7 +40,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says each method has benefits, and conflicting results mean at least one study missed a factor. So each method has limits that can affect reliability.
+
+A favors one method. B says results are irreconcilable. D says both studies are flawed, but the text says \"at least one.\"
 
 3.
 
@@ -53,7 +57,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Owners believe breeds have distinct temperaments, but the study shows behavior varies widely within breeds.
+
+A and D are details. C isn't discussed.
 
 4.
 
@@ -68,7 +74,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author says the late dating is possible, but its supporters haven't given reasons to prefer it over evidence for an earlier date.
+
+A and B misstate the argument. C overstates.
 
 5.
 
@@ -83,7 +91,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Bolivar spread the document and revised it, so he helped shape and promote it.
+
+A and B aren't stated. D isn't the focus.
 
 6.
 
@@ -100,7 +110,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Styles is rich and involved in politics, and the Governor \"brightened at once\" when Styles came. He is influential and reassuring.
+
+A, B, and C aren't supported.
 
 7.
 
@@ -115,7 +127,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text says forgery requires technical skill, and van Meegeren's aging techniques show this.
+
+A, B, and D are details or unsupported.
 
 8.
 
@@ -130,7 +144,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The text compares orangutan regional behaviors to human cultural practices.
+
+A, B, and D aren't stated.
 
 9.
 
@@ -147,7 +163,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Lady Middleton has elegance her husband lacks, but lacks his frankness and warmth. They have different virtues.
+
+A, C, and D aren't supported.
 
 10.
 
@@ -164,7 +182,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Carrie feels shame at being seen as a wage-seeker and pretends to be on an errand.
+
+A, B, and C aren't the focus.
 
 11.
 
@@ -181,7 +201,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The narrator laughs, but Dupin seriously continues explaining the search.
+
+A, B, and D aren't supported.
 
 12.
 
@@ -196,7 +218,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text says AI boosts productivity but raises concerns about jobs and inequality.
+
+B and C are parts. D says concerns outweigh benefits, which isn't stated.
 
 13.
 
@@ -211,7 +235,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Gene editing offers medical promise but raises ethical issues and risks.
+
+B, C, and D are narrower or unsupported.
 
 14.
 
@@ -226,7 +252,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The text stresses that biodiversity conservation is vital for climate and ecological balance.
+
+B, C, and D are parts.
 
 15.
 
@@ -243,7 +271,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The author argues that flat maps make students think about the world in misleading ways.
+
+A, B, and C are parts or unsupported.
 
 16.
 
@@ -258,7 +288,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Kennedy's surrealistic plays mark a departure from naturalism.
+
+A and B are background. C contradicts the text.
 
 17.
 
@@ -273,7 +305,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The problem is too much contradictory evidence, so strong cases exist for both authors.
+
+B and D aren't stated. C contradicts \"not from a lack of evidence.\"
 
 18.
 
@@ -288,7 +322,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Animals use several methods (clocks, sun, stars, magnetism), and navigation is still not fully understood.
+
+A, C, and D aren't stated.
 
 19.
 
@@ -303,7 +339,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. The guidance followed studies comparing Japanese industries to global standards.
+
+A, B, and C aren't stated.
 
 20.
 
@@ -318,7 +356,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Deregulation led to restructuring and mergers in the travel industry, which is consolidation.
+
+A, B, and C aren't stated.
 
 21.
 
@@ -333,7 +373,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Seamstresses were unhappy they couldn't make clothes for all women.
+
+B, C, and D aren't stated as their complaint.
 
 22.
 
@@ -348,7 +390,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Market-exchange means freely switching partners. Replacing a food-service provider several times fits.
+
+A and B show long-term ties. C replaces a supplier with in-house work.
 
 23.
 
@@ -363,7 +407,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Proximity alone can't explain the difference, so other factors matter.
+
+A, B, and D aren't stated.
 
 24.
 
@@ -378,7 +424,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both are described as feathered.
+
+B: Anchiornis had wings. C and D aren't stated.
 
 25.
 
@@ -393,7 +441,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Both made contributions to cryptology.
+
+A, B, and C aren't stated.
 
 26.
 
@@ -408,7 +458,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The vocal alteration prompts reflection on digital technology in modern life.
+
+A is too negative. B and D aren't stated.
 
 27.
 
@@ -423,7 +475,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. They met during a 1960 touring performance of A Raisin in the Sun.
+
+A, B, and C aren't stated.
 
 28.
 
@@ -438,7 +492,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Some scholars think the Maya adopted zero from the Olmec.
+
+B, C, and D aren't stated.
 
 29.
 
@@ -453,7 +509,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both words came into English through Spanish from Indigenous languages.
+
+B, C, and D aren't stated.
 
 30.
 
@@ -468,7 +526,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Daniels had to analyze poor-quality films to document the routines, which suggests reliable records didn't exist.
+
+B, C, and D aren't supported.
 
 31.
 
@@ -483,7 +543,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Whig materials said women's attendance \"elevated the moral stature of the party.\"
+
+A, B, and C overstate or misstate the claims.
 
 32.
 
@@ -498,7 +560,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Degraded regions have fewer salmon.
+
+A, C, and D aren't stated.
 
 33.
 
@@ -513,7 +577,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. In constant lab conditions, the diatoms kept their regular burrowing schedule for weeks, like in nature.
+
+A and D contradict the text. B understates the duration.
 
 34.
 
@@ -528,7 +594,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Indirect purchases don't directly contribute to the final product.
+
+A, B, and C aren't the distinguishing feature.
 
 35.
 
@@ -543,7 +611,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. The text says the scientific community largely agrees it came from Mars.
+
+A, C, and D aren't stated.
 
 36.
 
@@ -558,7 +628,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Proximity alone can't explain the difference.
+
+A, B, and D aren't stated.
 
 37.
 
@@ -573,7 +645,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. Both are described as feathered.
+
+B: Anchiornis had wings. C and D aren't stated.
 
 38.
 
@@ -588,7 +662,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Blue whales are much bigger and eat up to 45,000 kg per day, much more than pygmy right whales.
+
+A, B, and C aren't supported.
 
 39.
 
@@ -605,7 +681,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. It is \"easier to make up your mind that your neighbour is good for nothing\" than to revise that opinion.
+
+A, C, and D aren't supported.
 
 40.
 
@@ -620,7 +698,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. hDNA allows comparing historical and present-day data, a unique benefit.
+
+A, B, and C aren't stated.
 
 41.
 
@@ -635,7 +715,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. They concluded small app changes could cut plastic waste by millions of tons.
+
+A, B, and C aren't stated.
 
 42.
 
@@ -650,7 +732,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. \"Cocoa\" traces to Nahuatl, \"alpaca\" to Quechua.
+
+A, C, and D aren't stated.
 
 43.
 
@@ -667,7 +751,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Residents point to the Turkíns as the most accomplished family, which gives them special status.
+
+A, B, and C aren't supported.
 
 44.
 
@@ -684,7 +770,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. The parlor is her classroom, and she checks whether guests have left so she can use it.
+
+A, B, and D aren't supported.
 
 45.
 
@@ -699,7 +787,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Both words came into English through Spanish from Indigenous languages.
+
+A, C, and D aren't stated.
 
 46.
 
@@ -714,7 +804,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Mica already had low friction, and adding water lowered it to nearly undetectable levels.
+
+A, C, and D aren't stated.
 
 47.
 
@@ -729,7 +821,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. The data include only customer-facing places, so not all amenities are captured.
+
+B, C, and D aren't stated.
 
 48.
 
@@ -744,7 +838,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Fernandez-Duque found that lunar intensity is positively associated with the monkeys' foraging.
+
+A is the explanation, not the finding. B is the other team's finding. D isn't stated.
 
 49.
 
@@ -759,7 +855,9 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Specimens offer valuable data, but some are stored in ways that damage DNA.
+
+A, B, and D aren't supported.
 
 50.
 
@@ -774,7 +872,9 @@ Answer: B
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice B is correct. Leszek's existence is disputed, unlike that of Władysław I Herman.
+
+A, C, and D aren't supported.
 
 51.
 
@@ -789,7 +889,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Easy
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. They are prehistoric species known only from fossils, so they're extinct.
+
+A, B, and C aren't supported.
 
 52.
 
@@ -808,7 +910,9 @@ Answer: A
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice A is correct. He stopped writing plays and became a patron instead.
+
+B, C, and D aren't stated.
 
 53.
 
@@ -823,7 +927,9 @@ Answer: D
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Medium
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice D is correct. Blue whales are much bigger and eat up to 45,000 kg per day, much more than humpbacks.
+
+A, B, and C aren't supported.
 
 54.
 
@@ -840,6 +946,8 @@ Answer: C
 Domain: Information and Ideas
 Skill: Central Ideas and Details
 Difficulty: Hard
-Explanation: Answer key only; the source PDF does not include an explanation for this question.
+Explanation: Choice C is correct. Past the viaduct, the Seine spreads out \"as though it had regained space and liberty\" and becomes peaceful, so it was confined in Paris.
+
+A, B, and D aren't stated.
 
 `});
