@@ -120,7 +120,7 @@ SATLibrary.manifest([
   { file: 'bank-american-study-percent-ratio-proportion.js', v: '7', added: '2026-11-08' },
   { file: 'bank-american-study-polynomials.js', v: '6', added: '2026-11-08' },
   { file: 'bank-american-study-probability.js', v: '5', added: '2026-11-08' },
-  { file: 'bank-american-study-quadratics.js', v: '6', added: '2026-11-08' },
+  { file: 'bank-american-study-quadratics.js', v: '7', added: '2026-11-08' },
   { file: 'bank-american-study-research-organizing.js', v: '3', added: '2026-11-08' },
   { file: 'bank-american-study-rhetorical-synthesis.js', v: '8', added: '2026-11-08' },
   { file: 'bank-american-study-scatterplots.js', v: '5', added: '2026-11-08' },
