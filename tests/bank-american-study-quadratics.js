@@ -206,9 +206,7 @@ Explanation: The correct answer is 1. Divide by x (x > 0): x²(x² − 10) = −
 
 9.
 
-$10x + 5 = 75$
-$x + y^2 = 43$
-The solution to the given system of equations is $(x, y)$. If $y > 0$, what is the value of $y$?
+$10x + 5 = 75$ $x + y^2 = 43$ The solution to the given system of equations is $(x, y)$. If $y > 0$, what is the value of $y$?
 
 A. $\sqrt{35}$
 
@@ -303,9 +301,7 @@ Explanation: Choice A is correct. g(4) = 16a + 12 = −20, so a = −2. g(3) = �
 
 13.
 
-$2x^2 − y = 293$
-$3x = y − 6$
-When graphed on the $xy$-plane, the graphs of the equations in the system intersect at the point $(x, y)$. What is a possible value of $x$?
+$2x^2 − y = 293$ $3x = y − 6$ When graphed on the $xy$-plane, the graphs of the equations in the system intersect at the point $(x, y)$. What is a possible value of $x$?
 
 A. −28.5
 
@@ -353,9 +349,7 @@ Explanation: Choice C is correct. The solution is where the line meets the parab
 
 15.
 
-$y = x^2 − 6x + 9$
-$y = 2x − 7$
-The coordinate point $(x, y)$ satisfies the given system of equations. What is the value of $x + y$?
+$y = x^2 − 6x + 9$ $y = 2x − 7$ The coordinate point $(x, y)$ satisfies the given system of equations. What is the value of $x + y$?
 
 A. 1
 
@@ -930,7 +924,7 @@ Explanation: Choice B is correct. f(−2) = 4 − 12 − 5 = −13, f(−1) = 1 
 
 40.
 
-P(x) = x^{2} − 11x + k In the function above, k is a constant. If^2 is a zero of the function, what is the value of k?
+$P(x) = x^{2} − 11x + k$ In the function above, k is a constant. If 2 is a zero of the function, what is the value of k?
 
 A. -18
 
@@ -978,7 +972,7 @@ Explanation: Choice C is correct. The line crosses the parabola at two points, s
 
 42.
 
-4x^{2} + 3x − 1 = 0 What are the solutions to the equation above?
+$4x^{2} + 3x − 1 = 0$ What are the solutions to the equation above?
 
 A. x = $\frac{−3 ± 5}{8}$
 
@@ -1024,7 +1018,7 @@ Explanation: Choice A is correct. The roots are a and b. A parabola is symmetric
 
 44.
 
-For the function g defined by g(x) = x^{2} + 2x + b, what must b represent?
+For the function g defined by g(x) = x<sup>2</sup> + 2x + b, what must b represent?
 
 A. The minimum value of g
 
@@ -1212,7 +1206,7 @@ Explanation: Choice A is correct. The vertex form −5(x − 125)² + 28,125 sho
 
 52.
 
-The function f is defined by f(x) = x^{2}, and the function g is defined by g(x) = x^{2} + 3. Which of the following translations of the graph of f in the xy-plane results in the graph of g?
+The function f is defined by f(x) = x<sup>2</sup>, and the function g is defined by g(x) = x<sup>2</sup> + 3. Which of the following translations of the graph of f in the xy-plane results in the graph of g?
 
 A. A translation 3 units downward
 
@@ -1235,7 +1229,7 @@ Explanation: Choice B is correct. Adding 3 to every output moves the graph 3 uni
 
 53.
 
-If t > 0 and (3t)^{2} − 5(3t) − 14 = 0, what is the value of t?
+If t > 0 and (3t)<sup>2</sup> − 5(3t) − 14 = 0, what is the value of t?
 
 Answer: 7/3
 
@@ -1250,7 +1244,7 @@ Explanation: The correct answer is 7/3. Let u = 3t: u² − 5u − 14 = 0, so (u
 
 54.
 
-y = −16t^{2} + 64t + 80 The equation above gives the height of an object above the ground, y, in feet, t seconds after it is launched from a platform. How many seconds after it is launched does the object reach the ground?
+$y = −16t^{2} + 64t + 80$ The equation above gives the height of an object above the ground, y, in feet, t seconds after it is launched from a platform. How many seconds after it is launched does the object reach the ground?
 
 Answer: 5
 
@@ -1265,7 +1259,7 @@ Explanation: The correct answer is 5. Set y = 0: −16(t² − 4t − 5) = 0, so
 
 55.
 
-x − y = 1; x + y = x^{2} − 3
+x − y = 1; x + y = x<sup>2</sup> − 3
 Which ordered pair is a solution to the system of equations above?
 
 A. (1 + √3, √3)
@@ -1314,7 +1308,7 @@ Explanation: Choice A is correct. f(91) = 110 means an input of 91 km/hr gives a
 
 57.
 
-If (2x + 3)(x + 2) = ax^{2} + bx + c for all x, what is the value of a + b + c?
+If (2x + 3)(x + 2) = ax<sup>2</sup> + bx + c for all x, what is the value of a + b + c?
 
 Answer: 15
 
@@ -1358,13 +1352,13 @@ Explanation: Choice D is correct. f(x) + 2 moves the whole graph up 2 units, wit
 
 Which of the following is an equation of the quadratic function graphed in the xy-plane above?
 
-A. y = −(x − 3)^{2} − 1
+A. $y = −(x − 3)^{2} − 1$
 
-B. y = −(x + 3)^{2} − 1
+B. $y = −(x + 3)^{2} − 1$
 
-C. y = (x + 3)^{2} + 1
+C. $y = (x + 3)^{2} + 1$
 
-D. y = (x − 3)^{2} + 1
+D. $y = (x − 3)^{2} + 1$
 
 Answer: A
 
@@ -1418,7 +1412,7 @@ Explanation: The correct answer is 1440. Cut the price by d dollars: price 18 �
 62.
 
 y = 2x + a
-y = x^{2} + a
+$y = x^{2} + a$
 In the system of equations above, a is a positive constant. If the system is graphed in the xy-plane, which of the following ordered pairs represents a point where the two graphs intersect?
 
 A. (0, a)
@@ -1716,13 +1710,13 @@ Explanation: Choice D is correct. Complete the square: −16(t² − 6t) + 52 = 
 
 The table shows output values, m(x), of quadratic function m for corresponding input values x. If a is a positive constant, which of the following can define the function m?
 
-A. m(x) = −a(x − 1)^{2} + 6
+A. $m(x) = −a(x − 1)^{2} + 6$
 
-B. m(x) = −a(x + 1)^{2} + 6
+B. $m(x) = −a(x + 1)^{2} + 6$
 
-C. m(x) = a(x − 1)^{2} + 6
+C. $m(x) = a(x − 1)^{2} + 6$
 
-D. m(x) = a(x + 1)^{2} + 6
+D. $m(x) = a(x + 1)^{2} + 6$
 
 Answer: C
 
@@ -1737,7 +1731,7 @@ Explanation: Choice C is correct. m(−1) = m(3) = 8, so the axis of symmetry is
 
 76.
 
-If x^{2} + y^{2} = 15 and if x^{2} − y^{2} = 10, what is the value of x^{4} − y^{4}?
+If x<sup>2</sup> + y<sup>2</sup> = 15 and if x<sup>2</sup> − y<sup>2</sup> = 10, what is the value of x<sup>4</sup> − y<sup>4</sup>?
 
 Answer: 150
 
@@ -1752,15 +1746,15 @@ Explanation: The correct answer is 150. x⁴ − y⁴ = (x² + y²)(x² − y²)
 
 77.
 
-y = 2x^{2} − 12x + 22 In which of the following equivalent forms of the given equation do the coordinates of the vertex of its graph in the xy-plane appear as constants or coefficients?
+$y = 2x^{2} − 12x + 22$ In which of the following equivalent forms of the given equation do the coordinates of the vertex of its graph in the xy-plane appear as constants or coefficients?
 
-A. y = 2(x^{2} − 6x + 11)
+A. $y = 2(x^{2} − 6x + 11)$
 
-B. y = 2(x^{2} − 6x) + 22
+B. $y = 2(x^{2} − 6x) + 22$
 
-C. $\frac{1}{2}$y − 2 = (x − 3)^{2}
+C. $\frac{1}{2}y − 2 = (x − 3)^{2}$
 
-D. y − 4 = 2(x − 3)^{2}
+D. $y − 4 = 2(x − 3)^{2}$
 
 Answer: D
 
@@ -1775,7 +1769,7 @@ Explanation: Choice D is correct. Complete the square: 2(x² − 6x + 9) + 22 �
 
 78.
 
-In the xy-plane, the point (−2, 6) lies on the graph of the function g(x) = 2x^{2} + kx + 18. What is the value of k?
+In the xy-plane, the point (−2, 6) lies on the graph of the function g(x) = 2x<sup>2</sup> + kx + 18. What is the value of k?
 
 Answer: 10
 
@@ -1790,7 +1784,7 @@ Explanation: The correct answer is 10. g(−2) = 8 − 2k + 18 = 6, so 2k = 20 a
 
 79.
 
-x = y^{2}; 6x + 9 = −3(2y − 3)
+x = y<sup>2</sup>; 6x + 9 = −3(2y − 3)
 If (x, y) is a solution to the system of equations above and y < 0, what is the value of xy?
 
 A. −2
@@ -1816,13 +1810,13 @@ Explanation: Choice B is correct. The second equation: 6x + 9 = −6y + 9, so x 
 
 g(x) = (x − 10)(x + 4) Which of the following is an equivalent of the function g shown above in which the minimum value of g appears as a constant or coefficient?
 
-A. g(x) = (x + 3)^{2} − 31
+A. $g(x) = (x + 3)^{2} − 31$
 
-B. g(x) = (x − 3)^{2} − 49
+B. $g(x) = (x − 3)^{2} − 49$
 
-C. g(x) = x^{2} − 6x − 40
+C. $g(x) = x^{2} − 6x − 40$
 
-D. g(x) = x^{2} − 40
+D. $g(x) = x^{2} − 40$
 
 Answer: B
 
@@ -1837,7 +1831,7 @@ Explanation: Choice B is correct. The zeros are 10 and −4, so the vertex is at
 
 81.
 
-4x^{2} − 5x = k In the equation above, k is a constant. If the equation has two real solutions, which of the following could be the value of k?
+$4x^{2} − 5x = k$ In the equation above, k is a constant. If the equation has two real solutions, which of the following could be the value of k?
 
 A. −4
 
@@ -1877,7 +1871,7 @@ Explanation: The correct answer is 5. The parabola has vertex (3, 14) and passes
 
 83.
 
-2x^{2} − 5x + c = 0 In the equation above, c is a constant. If the equation has no real solutions, which of the following could be the value of c?
+$2x^{2} − 5x + c = 0$ In the equation above, c is a constant. If the equation has no real solutions, which of the following could be the value of c?
 
 A. −4
 
@@ -2108,7 +2102,7 @@ Explanation: The correct answer is 26. B is the remainder when x² − 6x + 10 i
 94.
 
 y = 8
-y =− 2 (x − 10) ^{2} + 6
+$y =− 2 (x − 10) ^{2} + 6$
 If the given equations are graphed in the xy − plane, at how many points do the graphs intersect?
 
 A. Zero
@@ -2132,7 +2126,7 @@ Explanation: Choice A is correct. The parabola opens downward with maximum value
 
 95.
 
-x^{2} − 6x + c = 0 In the equation above, c is a constant such that^0 ≤ c ≤ 9. Which of the following is the greater of the two solutions to the equation, in terms of c?
+$x^{2} − 6x + c = 0$ In the equation above, c is a constant such that 0 ≤ c ≤ 9. Which of the following is the greater of the two solutions to the equation, in terms of c?
 
 A. $\frac{6−\sqrt{36−4c}}{2}$
 
@@ -2183,7 +2177,7 @@ Explanation: Choice C is correct. y = 0 when x = −3 or x = 2. At x = 0 the exp
 
 97.
 
-(x − 3) ^{2} = 81 What is the sum of the solutions to the given equation?
+$(x − 3) ^{2} = 81$ What is the sum of the solutions to the given equation?
 
 A. 0
 
@@ -2231,7 +2225,7 @@ Explanation: Choice A is correct. y = (x − 1)(x + b) has zeros 1 and −b. The
 
 99.
 
-x^{2} − 2x − 10 = 0 A positive value x that satisfies the equation above can be written in the form x = a + a√c, where a and c are integers. What is the value of c?
+$x^{2} − 2x − 10 = 0$ A positive value x that satisfies the equation above can be written in the form x = a + a√c, where a and c are integers. What is the value of c?
 
 Answer: 11
 
@@ -2269,7 +2263,7 @@ Explanation: Choice D is correct. Factor out x + 6: (x + 6)(x − k) = 0. The so
 
 101.
 
-The graph of the equation y = 2 (x + r) ^{2} − s in the xy-plane is a parabola, where r and s are constants. What is the vertex of this parabola?
+The graph of the equation y = 2 (x + r) <sup>2</sup> − s in the xy-plane is a parabola, where r and s are constants. What is the vertex of this parabola?
 
 A. (− 2r, − s)
 
@@ -2292,7 +2286,7 @@ Explanation: Choice B is correct. y = 2(x + r)² − s = 2(x − (−r))² + (�
 
 102.
 
-The expression x^{2} + 6x + 13 can be written in the form a^{2} + b^{2}, where a is an expression and b is a constant. Which of the following gives an expression for a and the value of b?
+The expression x<sup>2</sup> + 6x + 13 can be written in the form a<sup>2</sup> + b<sup>2</sup>, where a is an expression and b is a constant. Which of the following gives an expression for a and the value of b?
 
 A. a = x + 3, b = 2
 
@@ -2315,7 +2309,7 @@ Explanation: Choice A is correct. Complete the square: x² + 6x + 9 + 4 = (x + 3
 
 103.
 
-x^{2} + 4x + c = 0 In the quadratic equation above, c is a constant. For which of the following values of c does the equation have two different integer solutions?
+$x^{2} + 4x + c = 0$ In the quadratic equation above, c is a constant. For which of the following values of c does the equation have two different integer solutions?
 
 A. 3
 
@@ -2375,7 +2369,7 @@ Explanation: Choice A is correct. f has zeros at −1 and 1 and f(0) = −4, so 
 
 105.
 
-f(x) = 3x^{2} + 4x − c In the given quadratic function f, c is a constant and f(2) = 12. What is the value of c?
+$f(x) = 3x^{2} + 4x − c$ In the given quadratic function f, c is a constant and f(2) = 12. What is the value of c?
 
 A. 8
 
@@ -2400,13 +2394,13 @@ Explanation: Choice A is correct. f(2) = 12 + 8 − c = 12, so c = 8.
 
 Which of the following functions has a maximum value of m, where m is a positive constant?
 
-A. f(x) = mx^{2}
+A. $f(x) = mx^{2}$
 
-B. f(x) = −mx^{2}
+B. $f(x) = −mx^{2}$
 
-C. f(x) = −x^{2} + m
+C. $f(x) = −x^{2} + m$
 
-D. f(x) = −(x + m)^{2}
+D. $f(x) = −(x + m)^{2}$
 
 Answer: C
 
@@ -2425,7 +2419,7 @@ A opens upward. B has maximum 0. D has maximum 0.
 
 ![Figure|260](tests/images/bank-american-study-quadratics/fig-b004935-0-math-m1-q10-field.svg)
 
-Some football field surfaces in the United States are higher in the center than at the sides, as represented in the figure above, so that water drains from the field. The height difference, f(x), in feet, between the left side and a point x feet from the left side is represented by the function f(x) = −0.00026(x − 80)^{2} + 1.666. In the xy-plane, which of the following is the best interpretation of f(40) = 1.25 in this context?
+Some football field surfaces in the United States are higher in the center than at the sides, as represented in the figure above, so that water drains from the field. The height difference, f(x), in feet, between the left side and a point x feet from the left side is represented by the function f(x) = −0.00026(x − 80)<sup>2</sup> + 1.666. In the xy-plane, which of the following is the best interpretation of f(40) = 1.25 in this context?
 
 A. The surface 40 feet from the left side is approximately 1.25 feet higher than the surface at the left side.
 
@@ -2456,13 +2450,13 @@ Explanation: Choice A is correct. f(x) is the height difference between the poin
 
 The average amount spent, in dollars, by each attendee at a conference from 2008 to 2010 is shown in the table. Which of the following quadratic functions best models the average amount spent f(x), by attendees at the conference from 2008 to 2010, where x is the number of years after 2008?
 
-A. f(x) = 10(x − 1)^{2} − 56
+A. $f(x) = 10(x − 1)^{2} − 56$
 
-B. f(x) = 10(x − 1)^{2} + 56
+B. $f(x) = 10(x − 1)^{2} + 56$
 
-C. f(x) = 10(x + 1)^{2} − 56
+C. $f(x) = 10(x + 1)^{2} − 56$
 
-D. f(x) = 10(x + 1)^{2} + 56
+D. $f(x) = 10(x + 1)^{2} + 56$
 
 Answer: B
 
@@ -2479,13 +2473,13 @@ Explanation: Choice B is correct. x = 0, 1, 2 give 66, 56, 66, so the vertex is 
 
 Which quadratic equation has exactly one distinct real solution?
 
-A. x^{2} + 2 = 0
+A. $x^{2} + 2 = 0$
 
-B. x^{2} + x = 0
+B. $x^{2} + x = 0$
 
-C. x^{2} + x + 1 = 0
+C. $x^{2} + x + 1 = 0$
 
-D. x^{2} + 2x + 1 = 0
+D. $x^{2} + 2x + 1 = 0$
 
 Answer: D
 
@@ -2539,9 +2533,7 @@ Explanation: The correct answer is 9. (x − a)(x − b) = x² − (a + b)x + ab
 
 112.
 
-$f(x) = x^{2} − 6x − 475$
-$g(x) = 3 − 4x$
-Given the definitions of the functions above, if $f(2a) = 3g(a)$, which of the following could be the value of $a$?
+$f(x) = x^{2} − 6x − 475$ $g(x) = 3 − 4x$ Given the definitions of the functions above, if $f(2a) = 3g(a)$, which of the following could be the value of $a$?
 
 A. -9
 
@@ -2564,9 +2556,7 @@ Explanation: Choice B is correct. f(2a) = 4a² − 12a − 475 and 3g(a) = 9 −
 
 113.
 
-$y = x^{2} + k$
-$2x + y = 5$
-When the equations above are graphed in the xy-plane, they intersect in exactly one point. What is the value of $k$?
+$y = x^{2} + k$ $2x + y = 5$ When the equations above are graphed in the xy-plane, they intersect in exactly one point. What is the value of $k$?
 
 A. 6
 
@@ -2589,7 +2579,7 @@ Explanation: Choice A is correct. Substitute y = 5 − 2x: x² + 2x + (k − 5) 
 
 114.
 
-If t^{2} = 5t and t = 2x − 1, what is one possible value of x?
+If t<sup>2</sup> = 5t and t = 2x − 1, what is one possible value of x?
 
 Answer: 3, 0.5
 
@@ -2623,13 +2613,13 @@ Explanation: The correct answer is 9. x² − 9 = (x − 3)(x + 3) and 4x − 12
 
 The figure above shows the graph of quadratic function y = g(x) in the xy-plane. If this graph were shifted up one unit, it would coincide with the function y = h(x) (not shown). Which of the following is the equation that defines h(x)?
 
-A. h(x) = (x − 2)^{2} + 1
+A. $h(x) = (x − 2)^{2} + 1$
 
-B. h(x) = (x + 2)^{2} + 1
+B. $h(x) = (x + 2)^{2} + 1$
 
-C. h(x) = (x − 1)^{2} + 1
+C. $h(x) = (x − 1)^{2} + 1$
 
-D. h(x) = x^{2} + 3
+D. $h(x) = x^{2} + 3$
 
 Answer: A
 
@@ -2644,7 +2634,7 @@ Explanation: Choice A is correct. The graph of g has vertex (2, 0), so g(x) = (x
 
 117.
 
-The equation t^{2} + 5t = 14 has solutions t = a and t = b. If a < b, what is the value of b − a?
+The equation t<sup>2</sup> + 5t = 14 has solutions t = a and t = b. If a < b, what is the value of b − a?
 
 Answer: 9
 
@@ -2659,7 +2649,7 @@ Explanation: The correct answer is 9. t² + 5t − 14 = (t + 7)(t − 2) = 0, so
 
 118.
 
-If 18 − 2k^{2} = 16k, and k < 0, what is the value of k^{2}?
+If 18 − 2k<sup>2</sup> = 16k, and k < 0, what is the value of k<sup>2</sup>?
 
 A. 1
 
@@ -2684,13 +2674,13 @@ Explanation: Choice D is correct. Rewrite: 2k² + 16k − 18 = 0, so k² + 8k �
 
 Which of the following expressions cannot have a positive value for any real value of x?
 
-A. 1 −|4 + x^{2}|
+A. $1 −|4 + x^{2}|$
 
-B. 4 −|1 + x^{2}|
+B. $4 −|1 + x^{2}|$
 
-C. 1 −|4 − x^{2}|
+C. $1 −|4 − x^{2}|$
 
-D. 4 −|1 − x^{2}|
+D. $4 −|1 − x^{2}|$
 
 Answer: A
 
@@ -2707,7 +2697,7 @@ The others can be positive, for example at x = 0 (B, D) or x = 2 (C).
 
 120.
 
-If x > 0 and x^{2} − 12 = 4x, what is the value of x?
+If x > 0 and x<sup>2</sup> − 12 = 4x, what is the value of x?
 
 Answer: 6
 
@@ -2745,7 +2735,7 @@ Explanation: Choice D is correct. p(−1) = p(7), so the axis of symmetry is hal
 
 122.
 
-If (3x + a)(4x + b) = 12x^{2} + cx + 3 for all values of x, and a and b are negative integers, what are the two possible values for c?
+If (3x + a)(4x + b) = 12x<sup>2</sup> + cx + 3 for all values of x, and a and b are negative integers, what are the two possible values for c?
 
 A. -15 and -13
 
@@ -2768,7 +2758,7 @@ Explanation: Choice A is correct. ab = 3 with negative integers: (a, b) = (−1,
 
 123.
 
-2x^{2} (4x^{2} − 5) = 18 If x > 0, what is the solution to the equation above?
+$2x^{2} (4x^{2} − 5) = 18$ If x > 0, what is the solution to the equation above?
 
 Answer: 3/2
 
@@ -2783,7 +2773,7 @@ Explanation: The correct answer is 3/2. 8x⁴ − 10x² − 18 = 0, so 4x⁴ −
 
 124.
 
-If f(x) = x^{2} + c, and f(2) = 9, what is the value of f(4)?
+If f(x) = x<sup>2</sup> + c, and f(2) = 9, what is the value of f(4)?
 
 A. 5
 
@@ -2808,13 +2798,13 @@ Explanation: Choice C is correct. f(2) = 4 + c = 9, so c = 5. f(4) = 16 + 5 = 21
 
 Which equation below represents a parabola in the xy-plane that passes through the origin and the point (4,0)?
 
-A. y = 2x^{2} + 4
+A. $y = 2x^{2} + 4$
 
-B. y =− 4x^{2} + 4
+B. $y =− 4x^{2} + 4$
 
-C. y = x^{2} − 16
+C. $y = x^{2} − 16$
 
-D. y = 2x^{2} − 8x
+D. $y = 2x^{2} − 8x$
 
 Answer: D
 
@@ -2830,7 +2820,7 @@ Explanation: Choice D is correct. y = 2x² − 8x = 2x(x − 4) is 0 at x = 0 an
 126.
 
 y = a
-y = b x^{2} + 5
+$y = b x^{2} + 5$
 In the system of equations above, a and b are constants. For which of the following values of a and b does the system of equations have no real solutions?
 
 A. a = 2, b = 4
@@ -2919,7 +2909,7 @@ Explanation: Choice C is correct. −6x + 10 = x² − 7x + 10, so x² − x = 0
 
 130.
 
-Which of the following is the simplified form of (3x^{2} − 4x + 2) − (4x^{2} − 3x − 1)?
+Which of the following is the simplified form of (3x<sup>2</sup> − 4x + 2) − (4x<sup>2</sup> − 3x − 1)?
 
 A. − $x^{2}$ − x + 3
 
@@ -3395,7 +3385,7 @@ Explanation: Choice D is correct. x² + 4x − 2 = 0. Complete the square: (x + 
 
 153.
 
-What is the sum of all values of r that satisfy the equation 3r^{2} − 12r + 7 = 0?
+What is the sum of all values of r that satisfy the equation 3r<sup>2</sup> − 12r + 7 = 0?
 
 A. −4
 

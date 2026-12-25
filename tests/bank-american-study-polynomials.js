@@ -564,7 +564,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. x^(5/2) means the square root of x⁵: √(x⁵).
+Explanation: Choice C is correct. x<sup>5/2</sup> means the square root of x⁵: √(x⁵).
 
 
 26.
@@ -679,13 +679,13 @@ Explanation: Choice C is correct. P(2) = 16 − 40 − 10 + 6 + 4k = −28 + 4k.
 
 What is the sum of $(3x^{5} + 4x^{2} + 8)$ and $(12x^{3} − 2x^{2} + 6)$?
 
-A. 15x^{8} + 2x^{2} + 14
+A. $15x^{8} + 2x^{2} + 14$
 
-B. 3x^{5} + 12x^{3} + 2x^{2} + 14
+B. $3x^{5} + 12x^{3} + 2x^{2} + 14$
 
-C. 3x^{5} + 12x^{3} + 6x^{2} + 14
+C. $3x^{5} + 12x^{3} + 6x^{2} + 14$
 
-D. 3x^{5} + 12x^{3} − 2x + 14
+D. $3x^{5} + 12x^{3} − 2x + 14$
 
 Answer: B
 
@@ -700,7 +700,7 @@ Explanation: Choice B is correct. Add like terms: 3x⁵ + 12x³ + (4 − 2)x² +
 
 32.
 
-(2x − 1)(x + 2) ^{2} = 0 
+$(2x − 1)(x + 2) ^{2} = 0$
 
 What is the solution to the equation above?
 
@@ -748,7 +748,7 @@ Explanation: Choice D is correct. Common denominator 6x²: 4/(6x²) − 1/(6x²)
 
 34.
 
-In the xy − plane, the graph of the equation y = 9x − 8 intersects the graph of the equation y = x^{2} at two points. What is the sum of the x -coordinates of the two points?
+In the xy − plane, the graph of the equation y = 9x − 8 intersects the graph of the equation y = x<sup>2</sup> at two points. What is the sum of the x -coordinates of the two points?
 
 A. -9
 
@@ -771,15 +771,15 @@ Explanation: Choice D is correct. Set x² = 9x − 8: x² − 9x + 8 = 0, so (x 
 
 35.
 
-Which of the following expressions is equivalent to $(−4x^{3})$^{$\frac{2}{3}$}
+Which of the following expressions is equivalent to $(−4x^{3})$<sup>2/3</sup>
 
-A. − 2x^{3}·∛2
+A. − 2x<sup>3</sup>·∛2
 
-B. − x^{3}·∛16
+B. − x<sup>3</sup>·∛16
 
-C. 2x^{2}·∛2
+C. 2x<sup>2</sup>·∛2
 
-D. 2x^{3}·∛16
+D. 2x<sup>3</sup>·∛16
 
 Answer: C
 
@@ -789,20 +789,20 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. (−4x³)^(2/3) = ((−4x³)²)^(1/3) = (16x⁶)^(1/3) = x² · ∛16 = x² · 2∛2 = 2x²∛2.
+Explanation: Choice C is correct. (−4x³)<sup>2/3</sup> = ((−4x³)²)<sup>1/3</sup> = (16x⁶)<sup>1/3</sup> = x² · ∛16 = x² · 2∛2 = 2x²∛2.
 
 
 36.
 
 (3x + 2)(2x + 3) Which of the following is equivalent to the expression above?
 
-A. 3x^{2} + 10x + 5
+A. $3x^{2} + 10x + 5$
 
-B. 5x^{2} + 13x + 5
+B. $5x^{2} + 13x + 5$
 
-C. 6x^{2} + 13x + 6
+C. $6x^{2} + 13x + 6$
 
-D. 6x^{2} + 15x + 9
+D. $6x^{2} + 15x + 9$
 
 Answer: C
 
@@ -817,15 +817,15 @@ Explanation: Choice C is correct. FOIL: 6x² + 9x + 4x + 6 = 6x² + 13x + 6.
 
 37.
 
-(3x + 2) ^{2} −$(6x^{2} + 5x)$ Which of the following is equivalent to the expression above?
+$(3x + 2) ^{2} −(6x^{2} + 5x)$ Which of the following is equivalent to the expression above?
 
-A. 15x^{2} + 17x + 4
+A. $15x^{2} + 17x + 4$
 
-B. 15x^{2} + 7x + 4
+B. $15x^{2} + 7x + 4$
 
-C. 3x^{2} + 17x + 4
+C. $3x^{2} + 17x + 4$
 
-D. 3x^{2} + 7x + 4
+D. $3x^{2} + 7x + 4$
 
 Answer: D
 
@@ -886,7 +886,7 @@ Explanation: Choice B is correct. Factor out x(2x − 3)(x + 1): what remains is
 
 40.
 
-f(x) = x^{3} + 3x^{2} − 6x − 1 For the function f defined above, what is the value of f(−1)?
+$f(x) = x^{3} + 3x^{2} − 6x − 1$ For the function f defined above, what is the value of f(−1)?
 
 A. −11
 
@@ -909,15 +909,15 @@ Explanation: Choice C is correct. f(−1) = −1 + 3 + 6 − 1 = 7.
 
 41.
 
-Which of the following is equivalent to the sum of 3x^{4} + 2x^{3} and 4x^{4} + 7x^{3}?
+Which of the following is equivalent to the sum of 3x<sup>4</sup> + 2x<sup>3</sup> and 4x<sup>4</sup> + 7x<sup>3</sup>?
 
-A. 16x^{4}
+A. $16x^{4}$
 
-B. 7x^{8} + 9x^{6}
+B. $7x^{8} + 9x^{6}$
 
-C. 12x^{4} + 14x^{3}
+C. $12x^{4} + 14x^{3}$
 
-D. 7x^{4} + 9x^{3}
+D. $7x^{4} + 9x^{3}$
 
 Answer: D
 
@@ -932,7 +932,7 @@ Explanation: Choice D is correct. (3 + 4)x⁴ + (2 + 7)x³ = 7x⁴ + 9x³.
 
 42.
 
-h(x) = x^{3} + ax^{2} + bx + c The function h is defined above, where a, b, and c are integer constants. If the zeros of the function are -5,6 and 7, what is the value of c?
+$h(x) = x^{3} + ax^{2} + bx + c$ The function h is defined above, where a, b, and c are integer constants. If the zeros of the function are -5,6 and 7, what is the value of c?
 
 Answer: 210
 
@@ -949,13 +949,13 @@ Explanation: The correct answer is 210. h(x) = (x + 5)(x − 6)(x − 7). The co
 
 $\frac{x^{4}−16}{x−2}$ Which of the following is equivalent to the expression above, where x > 2?
 
-A. x^{3} − 8
+A. $x^{3} − 8$
 
-B. x^{3} + 8
+B. $x^{3} + 8$
 
-C. (x − 2)(x^{2} − 4)
+C. $(x − 2)(x^{2} − 4)$
 
-D. (x + 2)(x^{2} + 4)
+D. $(x + 2)(x^{2} + 4)$
 
 Answer: D
 
@@ -970,15 +970,15 @@ Explanation: Choice D is correct. x⁴ − 16 = (x² − 4)(x² + 4) = (x − 2)
 
 44.
 
-Which of the following expressions is equivalent to 2(x^{2} − 1) + 3(x^{2} + 2)?
+Which of the following expressions is equivalent to 2(x<sup>2</sup> − 1) + 3(x<sup>2</sup> + 2)?
 
-A. 2x^{2} − 6
+A. $2x^{2} − 6$
 
-B. 5x^{2} + 3
+B. $5x^{2} + 3$
 
-C. 5x^{2} + 4
+C. $5x^{2} + 4$
 
-D. 6x^{2} − 2
+D. $6x^{2} − 2$
 
 Answer: C
 
@@ -1079,7 +1079,7 @@ Explanation: Choice A is correct. x² − 3² = (x − 3)(x + 3). Cancel x − 3
 
 49.
 
-In the xy-plane, the graph of f(x) = x^{2} is intersected by five lines parallel to the x-axis. What is the sum of the x-coordinates of the points of intersection of the five lines with the graph of f?
+In the xy-plane, the graph of f(x) = x<sup>2</sup> is intersected by five lines parallel to the x-axis. What is the sum of the x-coordinates of the points of intersection of the five lines with the graph of f?
 
 Answer: 0
 
@@ -1094,7 +1094,7 @@ Explanation: The correct answer is 0. The graph of y = x² is symmetric about th
 
 50.
 
-2x^{2} − 3x − 4 = 0 What is the sum of the two solutions to the equations above?
+$2x^{2} − 3x − 4 = 0$ What is the sum of the two solutions to the equations above?
 
 Answer: 3/2
 
@@ -1111,7 +1111,7 @@ Explanation: The correct answer is 3/2. For ax² + bx + c = 0, the sum of the so
 
 ![Figure|260](tests/images/bank-american-study-polynomials/fig-b004247-0-pt33-math-m1-q07.svg)
 
-The graph of y = (x + k)^{2}, where k is a constant, is shown. What is the value of k?
+The graph of y = (x + k)<sup>2</sup>, where k is a constant, is shown. What is the value of k?
 
 A. −3
 
@@ -1134,7 +1134,7 @@ Explanation: Choice C is correct. The vertex of y = (x + k)² is at x = −k. Th
 
 52.
 
-(x^{3} + 2a) + (x^{3} + 2b) = cx^{3} + 12 In the equation above, a, b, and c are constants. If the equation is true for all values of x, what is the value of a + b + c?
+$(x^{3} + 2a) + (x^{3} + 2b) = cx^{3} + 12$ In the equation above, a, b, and c are constants. If the equation is true for all values of x, what is the value of a + b + c?
 
 Answer: 8
 
@@ -1149,7 +1149,7 @@ Explanation: The correct answer is 8. Left side: 2x³ + 2a + 2b. Matching terms:
 
 53.
 
-If 8(x − 1)^{2} = 80(x − 1), what is a possible value of x − 1?
+If 8(x − 1)<sup>2</sup> = 80(x − 1), what is a possible value of x − 1?
 
 Answer: 10, 0
 
@@ -1281,13 +1281,13 @@ Explanation: Choice D is correct. Distribute the minus: 3x²y + 5x − 3x²y² +
 
 Which of the following is equivalent to 4x 3 + 8x 2?
 
-A. 12x^{5}
+A. $12x^{5}$
 
-B. 12x^{2} (2x + 1)
+B. $12x^{2} (2x + 1)$
 
-C. 4x^{2} (x + 2)
+C. $4x^{2} (x + 2)$
 
-D. x^{2} (12 + x)
+D. $x^{2} (12 + x)$
 
 Answer: C
 
@@ -1302,7 +1302,7 @@ Explanation: Choice C is correct. Factor out 4x²: 4x³ + 8x² = 4x²(x + 2).
 
 60.
 
-x^{2} − 6x + 7 = 0 What is the sum of the solutions to the equation above?
+$x^{2} − 6x + 7 = 0$ What is the sum of the solutions to the equation above?
 
 Answer: 6
 
@@ -1317,7 +1317,7 @@ Explanation: The correct answer is 6. The sum of the solutions is −b/a = 6/1 =
 
 61.
 
-$(6x^{4} + 5x^{3})$ −$(4x^{3} + 3x^{2})$ −$(2x^{2} + x)$ If the given expression is rewritten in the form 6x^{4} + x^{3} + ax^{2} − x, where a is a constant, what is the value of a?
+$(6x^{4} + 5x^{3}) −(4x^{3} + 3x^{2}) −(2x^{2} + x)$ If the given expression is rewritten in the form 6x<sup>4</sup> + x<sup>3</sup> + ax<sup>2</sup> − x, where a is a constant, what is the value of a?
 
 A. 5
 
@@ -1340,7 +1340,7 @@ Explanation: Choice D is correct. The x² terms are −3x² and −2x², which a
 
 62.
 
-x^{2}(x + 3)(x − b) = 0 In the given equation, b is a positive constant. The sum of the solutions of the equation is 5. What is the value of b?
+$x^{2}(x + 3)(x − b) = 0$ In the given equation, b is a positive constant. The sum of the solutions of the equation is 5. What is the value of b?
 
 Answer: 8
 
@@ -1370,9 +1370,7 @@ Explanation: The correct answer is 4. Move everything to one side: (x − 5)(x +
 
 64.
 
-f(x) = x^{5} + ax^{4} + bx^{3}
-g(x) = x^{5} + sx^{4} + tx^{3}
-In the polynomial functions f and g above, a, b, s, and t are constants. If the polynomial h(x) = f(x) + g(x) is divisible by x^{4}, which of the following must be true?
+$f(x) = x^{5} + ax^{4} + bx^{3}$ $g(x) = x^{5} + sx^{4} + tx^{3}$ In the polynomial functions f and g above, a, b, s, and t are constants. If the polynomial h(x) = f(x) + g(x) is divisible by x<sup>4</sup>, which of the following must be true?
 
 A. a = s = 0
 
@@ -1468,9 +1466,7 @@ Explanation: Choice B is correct. The graph touches the x-axis at x = 1 without 
 
 68.
 
-$f(x) = 4x^{2} − 7x + 3$
-$g(x) = 2x^{2} − 5x − 4$
-If $h(x) = f(x) − g(x)$, which of the following is equivalent to $2h(x)$?
+$f(x) = 4x^{2} − 7x + 3$ $g(x) = 2x^{2} − 5x − 4$ If $h(x) = f(x) − g(x)$, which of the following is equivalent to $2h(x)$?
 
 A. $4x^{2} − 4x + 14$
 
@@ -1493,9 +1489,7 @@ Explanation: Choice A is correct. h(x) = (4x² − 7x + 3) − (2x² − 5x − 
 
 69.
 
-f(x) = x^{3} + 2x^{2} − 16x − 32
-g(x) = x^{2} + 6x + 8
-When y = f(x) and y = g(x) are graphed together on the xy-plane, the graph of y = f(x) passes through both x-intercepts of the graph of y = g(x). Which of the following ordered pairs (x, y) is the third x-intercept of y = f(x)?
+$f(x) = x^{3} + 2x^{2} − 16x − 32$ $g(x) = x^{2} + 6x + 8$ When y = f(x) and y = g(x) are graphed together on the xy-plane, the graph of y = f(x) passes through both x-intercepts of the graph of y = g(x). Which of the following ordered pairs (x, y) is the third x-intercept of y = f(x)?
 
 A. (2,0)
 
@@ -1518,7 +1512,7 @@ Explanation: Choice B is correct. Factor f by grouping: x²(x + 2) − 16(x + 2)
 
 70.
 
-If x = a^{2} − b^{2} and y = 2a − 2b, where a ≠ b, which of the following is equal to $\frac{10x}{y}$?
+If x = a<sup>2</sup> − b<sup>2</sup> and y = 2a − 2b, where a ≠ b, which of the following is equal to $\frac{10x}{y}$?
 
 A. 5
 
@@ -1541,7 +1535,7 @@ Explanation: Choice D is correct. 10x/y = 10(a − b)(a + b) / [2(a − b)] = 5(
 
 71.
 
-If the function f(x) = x^{3} − x^{2} + p x − 3 has a zero at x = 1, what is the value of p?
+If the function f(x) = x<sup>3</sup> − x<sup>2</sup> + p x − 3 has a zero at x = 1, what is the value of p?
 
 A. 3
 
@@ -1612,7 +1606,7 @@ Explanation: Choice A is correct. Numerator: 1 + 1/(x + 1) = (x + 2)/(x + 1). De
 
 74.
 
-2x^{3} − 3x^{2} + 4x − 6 = 0 For what real value of x is the equation above true?
+$2x^{3} − 3x^{2} + 4x − 6 = 0$ For what real value of x is the equation above true?
 
 Answer: 3/2
 
@@ -1645,7 +1639,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. y³/y⁻² = y⁵, and x^(−1/3) = 1/∛x. Result: y⁵/∛x.
+Explanation: Choice C is correct. y³/y⁻² = y⁵, and x<sup>−1/3</sup> = 1/∛x. Result: y⁵/∛x.
 
 
 76.
@@ -1762,7 +1756,7 @@ Skill: Polynomials
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. Take the square root of each factor: √16 = 4, (x⁹)^(1/2) = x^(9/2), (y³)^(1/2) = y^(3/2).
+Explanation: Choice B is correct. Take the square root of each factor: √16 = 4, (x⁹)<sup>1/2</sup> = x<sup>9/2</sup>, (y³)<sup>1/2</sup> = y<sup>3/2</sup>.
 
 
 81.

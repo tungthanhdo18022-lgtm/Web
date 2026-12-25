@@ -32,7 +32,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. A 0.1% decrease each year leaves 100% − 0.1% = 99.9% of the height, so the factor is 1 − 0.001. The model is M(1 − 0.001)^x.
+Explanation: Choice C is correct. A 0.1% decrease each year leaves 100% − 0.1% = 99.9% of the height, so the factor is 1 − 0.001. The model is M(1 − 0.001)<sup>x</sup>.
 
 Choices A and D keep only 0.1% or 0.001 of the height each year. Choice B uses 0.1 as the factor, which is a 90% decrease.
 
@@ -59,7 +59,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. y days = 24y hours, so substitute x = 24y: the exponent becomes 24y/6 = 4y. So f = 2,260(1.05)^(4y).
+Explanation: Choice B is correct. y days = 24y hours, so substitute x = 24y: the exponent becomes 24y/6 = 4y. So f = 2,260(1.05)<sup>4y</sup>.
 
 Choice C keeps the exponent for hours. Choices A and D multiply by 24 in the wrong place.
 
@@ -113,7 +113,7 @@ Skill: Exponential Functions
 
 Difficulty: Hard
 
-Explanation: Choice C is correct. p(t) = 80(1 + a)^t with 0 < a < 1 is exponential growth with a growth factor of 1 + a. The population grows by 100a percent each year.
+Explanation: Choice C is correct. p(t) = 80(1 + a)<sup>t</sup> with 0 < a < 1 is exponential growth with a growth factor of 1 + a. The population grows by 100a percent each year.
 
 Choice D describes decay, but 1 + a > 1. Choices A and B misread the constants.
 
@@ -146,7 +146,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. Start value l = 800 at t = 0. Each hour, 960 ÷ 800 = 1.2 and 1,152 ÷ 960 = 1.2, so the growth is 20% per hour: l = 800(1.20)^t.
+Explanation: Choice D is correct. Start value l = 800 at t = 0. Each hour, 960 ÷ 800 = 1.2 and 1,152 ÷ 960 = 1.2, so the growth is 20% per hour: l = 800(1.20)<sup>t</sup>.
 
 Choice B leaves out the starting value. Choices A and C swap the roles of 800 and 0.20.
 
@@ -164,7 +164,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: The correct answer is 5730. The amount is half the original when (0.5)^(t/5,730) = 0.5, so t/5,730 = 1 and t = 5,730 years (the half-life).
+Explanation: The correct answer is 5730. The amount is half the original when (0.5)<sup>t/5,730</sup> = 0.5, so t/5,730 = 1 and t = 5,730 years (the half-life).
 
 
 7.
@@ -187,7 +187,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. At t = 0 (the year 2000), P(0) = 40,000(1.04)^0 = 40,000. So 40,000 is the population in 2000.
+Explanation: Choice C is correct. At t = 0 (the year 2000), P(0) = 40,000(1.04)<sup>0</sup> = 40,000. So 40,000 is the population in 2000.
 
 The yearly growth rate comes from 1.04, not from 40,000 (B).
 
@@ -212,7 +212,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. Growth of 3.5% per year gives a factor of 1 + 0.035 = 1.035, so p(t) = 215,000(1.035)^t.
+Explanation: Choice B is correct. Growth of 3.5% per year gives a factor of 1 + 0.035 = 1.035, so p(t) = 215,000(1.035)<sup>t</sup>.
 
 Choice A would shrink the population. Choices C and D use 35% and 350% growth.
 
@@ -229,7 +229,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: The correct answer is 0. 100(1.05)^t = 100 gives (1.05)^t = 1, so t = 0.
+Explanation: The correct answer is 0. 100(1.05)<sup>t</sup> = 100 gives (1.05)<sup>t</sup> = 1, so t = 0.
 
 
 10.
@@ -279,7 +279,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. At t = 0, V(0) = 25(0.88)^0 = 25. So 25 million dollars is the value when the equipment is new.
+Explanation: Choice D is correct. At t = 0, V(0) = 25(0.88)<sup>0</sup> = 25. So 25 million dollars is the value when the equipment is new.
 
 Choice B would be V(1), which is less than 25.
 
@@ -304,7 +304,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. An increase of 125% means each year’s number is 100% + 125% = 225% of the previous year’s, so the factor is 2.25. H(t) = 20(2.25)^t.
+Explanation: Choice A is correct. An increase of 125% means each year’s number is 100% + 125% = 225% of the previous year’s, so the factor is 2.25. H(t) = 20(2.25)<sup>t</sup>.
 
 Choice B is only a 25% increase.
 
@@ -323,7 +323,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: The correct answer is 3. y = 3^x − 5 + 7 = 3^x + 2. At x = 0: y = 1 + 2 = 3.
+Explanation: The correct answer is 3. y = 3<sup>x</sup> − 5 + 7 = 3<sup>x</sup> + 2. At x = 0: y = 1 + 2 = 3.
 
 
 14.
@@ -348,7 +348,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. The graph rises from left to right, so the base must be greater than 1 (1.3). It crosses the y-axis below 5, near 3, so y = 3(1.3)^x.
+Explanation: Choice D is correct. The graph rises from left to right, so the base must be greater than 1 (1.3). It crosses the y-axis below 5, near 3, so y = 3(1.3)<sup>x</sup>.
 
 Choices A and C use 0.7, which gives a decreasing graph. Choice B has a y-intercept of 5.
 
@@ -373,7 +373,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. Start at 100 and multiply by 1/2 every 8 days. The number of halvings after t days is t/8, so y = 100(1/2)^(t/8).
+Explanation: Choice C is correct. Start at 100 and multiply by 1/2 every 8 days. The number of halvings after t days is t/8, so y = 100(1/2)<sup>t/8</sup>.
 
 Choice B halves the amount 8 times each day.
 
@@ -398,7 +398,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. (5^b)^(3a) = 5^(3ab) = 25 = 5², so 3ab = 2 and ab = 2/3. Then 36ab = 24.
+Explanation: Choice D is correct. (5<sup>b</sup>)<sup>3a</sup> = 5<sup>3ab</sup> = 25 = 5², so 3ab = 2 and ab = 2/3. Then 36ab = 24.
 
 
 17.
@@ -423,7 +423,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice B is correct. f(0) = 3(4)^0 = 3, so the y-intercept is (0, 3).
+Explanation: Choice B is correct. f(0) = 3(4)<sup>0</sup> = 3, so the y-intercept is (0, 3).
 
 Choice A forgets the coefficient. Choice D is f(1).
 
@@ -471,7 +471,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. 27^x = 3 means 3^(3x) = 3^1, so x = 1/3. 4^(x+y) = 16 = 4² gives x + y = 2, so y = 2 − 1/3 = 5/3.
+Explanation: Choice C is correct. 27<sup>x</sup> = 3 means 3<sup>3x</sup> = 3<sup>1</sup>, so x = 1/3. 4<sup>x+y</sup> = 16 = 4² gives x + y = 2, so y = 2 − 1/3 = 5/3.
 
 
 20.
@@ -496,7 +496,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. Linear model: 2,000 + 5(30) = 2,150. Exponential model: 2,000(1.01)^5 ≈ 2,102. The difference is about 48.
+Explanation: Choice D is correct. Linear model: 2,000 + 5(30) = 2,150. Exponential model: 2,000(1.01)<sup>5</sup> ≈ 2,102. The difference is about 48.
 
 
 21.
@@ -521,7 +521,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. At t = 0 (1990), w = 15.61(1.17)^0 = 15.61. So it is the average number per person in 1990.
+Explanation: Choice C is correct. At t = 0 (1990), w = 15.61(1.17)<sup>0</sup> = 15.61. So it is the average number per person in 1990.
 
 The yearly percent change comes from 1.17 (17%), not 15.61 (B, D).
 
@@ -602,7 +602,7 @@ Explanation: Choice A is correct. The exponent t/2 increases by 1 every 2 days, 
 25.
 
 𝑃 = 2,000𝑥
-𝑃 = 500 (2 ^{𝑥})
+$P = 500 (2 ^{x})$
 A website administrator is considering using one of the two models above to predict the total number of purchases, 𝑃, made 𝑥 weeks after the website’s advertising campaign begins. How many more purchases are predicted by the exponential model than by the linear model 5 weeks after the advertising campaign begins?
 
 A. 6,000
@@ -621,7 +621,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. At x = 5: exponential 500(2^5) = 16,000 and linear 2,000(5) = 10,000. 16,000 − 10,000 = 6,000.
+Explanation: Choice A is correct. At x = 5: exponential 500(2<sup>5</sup>) = 16,000 and linear 2,000(5) = 10,000. 16,000 − 10,000 = 6,000.
 
 Choice D is just the exponential value.
 
@@ -648,7 +648,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. 2(5^x) is always positive, so the graph never reaches y = 0. It has no x-intercepts.
+Explanation: Choice A is correct. 2(5<sup>x</sup>) is always positive, so the graph never reaches y = 0. It has no x-intercepts.
 
 
 27.
@@ -680,13 +680,13 @@ Choice C is the percent that remains, not the percent lost.
 
 There were no jackrabbits in Australia before 1788 when 24 jackrabbits were introduced. By 1920 the population of jackrabbits had reached 10 billion. If the population had grown exponentially, this would correspond to a 16.2% increase, on average, in the population each year. Which of the following functions best models the population p(t) of jackrabbits t years after 1788?
 
-A. p(t) = 1.162(24)^{t}
+A. $p(t) = 1.162(24)^{t}$
 
-B. p(t) = 24(2)^{1.162t}
+B. $p(t) = 24(2)^{1.162t}$
 
-C. p(t) = 24(1.162)^{t}
+C. $p(t) = 24(1.162)^{t}$
 
-D. p(t) = (24 • 1.162)^{t}
+D. $p(t) = (24 \cdot  1.162)^{t}$
 
 Answer: C
 
@@ -696,7 +696,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. Start at 24 and multiply by 1.162 each year (a 16.2% increase): p(t) = 24(1.162)^t.
+Explanation: Choice C is correct. Start at 24 and multiply by 1.162 each year (a 16.2% increase): p(t) = 24(1.162)<sup>t</sup>.
 
 Choice A swaps the start value and the base.
 
@@ -721,7 +721,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. The graph of g(x) = 4^x always curves upward, so a straight line can meet it at most twice. A, B, and C are all possible (for example y = −1, y = 1, and the line through (0, 1) and (1, 4)). Exactly three points is impossible.
+Explanation: Choice D is correct. The graph of g(x) = 4<sup>x</sup> always curves upward, so a straight line can meet it at most twice. A, B, and C are all possible (for example y = −1, y = 1, and the line through (0, 1) and (1, 4)). Exactly three points is impossible.
 
 
 30.
@@ -732,9 +732,9 @@ A. y = 0.99x + 1.65
 
 B. y = 1.01x + 1.65
 
-C. y = 1.65(0.99)^{x}
+C. $y = 1.65(0.99)^{x}$
 
-D. y = 1.65(1.01)^{x}
+D. $y = 1.65(1.01)^{x}$
 
 Answer: C
 
@@ -744,7 +744,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. A 1% monthly decrease multiplies the price by 0.99 each month: y = 1.65(0.99)^x.
+Explanation: Choice C is correct. A 1% monthly decrease multiplies the price by 0.99 each month: y = 1.65(0.99)<sup>x</sup>.
 
 Choices A and B are linear. Choice D is a 1% increase.
 
@@ -786,7 +786,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: The correct answer is 3200. From day 1 to day 6 there are 5 doublings: 100 × 2^5 = 3,200.
+Explanation: The correct answer is 3200. From day 1 to day 6 there are 5 doublings: 100 × 2<sup>5</sup> = 3,200.
 
 
 33.
@@ -853,7 +853,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. g(2) = 2^(2+3) = 2^5 = 32.
+Explanation: Choice D is correct. g(2) = 2<sup>2+3</sup> = 2<sup>5</sup> = 32.
 
 Choice B is 2 × 5. Choice C is 5².
 
@@ -940,13 +940,13 @@ Explanation: Choice B is correct. Each year the budget is 99% of the year before
 
 Banerji currently owns 6,500 baseball cards. He is gradually selling his collection and estimates that the number of cards he owns will decrease by 20 percent every 6 months. Which of the following expressions best models Banerji's estimate of the number of baseball cards he will own m months from now?
 
-A. 6,500(0.2)^{\frac{m}{6}}
+A. $6,500(0.2)^{\frac{m}{6}}$
 
-B. 6,500(0.2)^{6m}
+B. $6,500(0.2)^{6m}$
 
-C. 6,500(0.8)^{\frac{m}{6}}
+C. $6,500(0.8)^{\frac{m}{6}}$
 
-D. 6,500(0.8)^{6m}
+D. $6,500(0.8)^{6m}$
 
 Answer: C
 
@@ -956,7 +956,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. A 20% drop keeps 80% each period. Each period is 6 months, so after m months there are m/6 periods: 6,500(0.8)^(m/6).
+Explanation: Choice C is correct. A 20% drop keeps 80% each period. Each period is 6 months, so after m months there are m/6 periods: 6,500(0.8)<sup>m/6</sup>.
 
 Choices A and B keep only 20%. Choice D has 6m periods instead of m/6.
 
@@ -969,7 +969,7 @@ Choices A and B keep only 20%. Choice D has 6m periods instead of m/6.
 | 1 | 0.8 |
 | 2 | 0.4 |
 
-The given table shows several values of x and the corresponding values of f(x). If f(x) = a(b)^{x}, where a and b are constants, what is the value of a?
+The given table shows several values of x and the corresponding values of f(x). If f(x) = a(b)<sup>x</sup>, where a and b are constants, what is the value of a?
 
 Answer: 1.6
 
@@ -979,7 +979,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: The correct answer is 1.6. f(0) = a(b)^0 = a, and the table gives f(0) = 1.6.
+Explanation: The correct answer is 1.6. f(0) = a(b)<sup>0</sup> = a, and the table gives f(0) = 1.6.
 
 
 41.
@@ -1018,13 +1018,13 @@ Explanation: Choice A is correct. f(0) is the y-value where the graph crosses th
 
 For an exponential function f, the table shows several values of x and their corresponding values of f(x). Which of the following could define f?
 
-A. f(x) = 15^{x}
+A. $f(x) = 15^{x}$
 
-B. f(x) = 5(3^{x})
+B. $f(x) = 5(3^{x})$
 
-C. f(x) = 5^{3x}
+C. $f(x) = 5^{3x}$
 
-D. f(x) = 3^{5x}
+D. $f(x) = 3^{5x}$
 
 Answer: B
 
@@ -1034,7 +1034,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. f(0) = 5, and each step multiplies by 3 (15/5 = 45/15 = 3). So f(x) = 5(3^x).
+Explanation: Choice B is correct. f(0) = 5, and each step multiplies by 3 (15/5 = 45/15 = 3). So f(x) = 5(3<sup>x</sup>).
 
 Choice A gives f(0) = 1. Choices C and D grow much faster.
 
@@ -1045,13 +1045,13 @@ Choice A gives f(0) = 1. Choices C and D grow much faster.
 
 What is an equation of the graph shown?
 
-A. y = −3^{x} + 3
+A. $y = −3^{x} + 3$
 
-B. y = −0.5^{−x} + 3
+B. $y = −0.5^{−x} + 3$
 
-C. y = (0.5)^{−x} + 2
+C. $y = (0.5)^{−x} + 2$
 
-D. y = 2^{x} + 1
+D. $y = 2^{x} + 1$
 
 Answer: B
 
@@ -1061,7 +1061,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. The graph decreases toward the horizontal asymptote y = 3 on the left and crosses the y-axis at y = 2. y = −(0.5)^(−x) + 3 = −2^x + 3 has asymptote 3, y-intercept −1 + 3 = 2, and decreases.
+Explanation: Choice B is correct. The graph decreases toward the horizontal asymptote y = 3 on the left and crosses the y-axis at y = 2. y = −(0.5)<sup>−x</sup> + 3 = −2<sup>x</sup> + 3 has asymptote 3, y-intercept −1 + 3 = 2, and decreases.
 
 Choice A has the same shape but its y-intercept is also 2 with base 3; check another point: at x = 1, the graph is at 1 (−2 + 3), not 0 (−3 + 3). Choices C and D increase.
 
@@ -1070,13 +1070,13 @@ Choice A has the same shape but its y-intercept is also 2 with base 3; check ano
 
 Light intensity below the surface of a lake, P(x), expressed as a percentage of the intensity at the surface, can be modeled with an exponential function, where x is the depth, in meters, below the surface. For every 5 meters the depth increases, the light intensity decreases by 60%. Which function best models this situation?
 
-A. P(x) = 100(0.4)^{\frac{x}{5}}
+A. $P(x) = 100(0.4)^{\frac{x}{5}}$
 
-B. P(x) = 100(0.6)^{\frac{x}{5}}
+B. $P(x) = 100(0.6)^{\frac{x}{5}}$
 
-C. P(x) = 100(1.4)^{\frac{x}{5}}
+C. $P(x) = 100(1.4)^{\frac{x}{5}}$
 
-D. P(x) = 100(1.6)^{\frac{x}{5}}
+D. $P(x) = 100(1.6)^{\frac{x}{5}}$
 
 Answer: A
 
@@ -1086,7 +1086,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. A 60% decrease keeps 40% every 5 meters, and P(0) = 100%. So P(x) = 100(0.4)^(x/5).
+Explanation: Choice A is correct. A 60% decrease keeps 40% every 5 meters, and P(0) = 100%. So P(x) = 100(0.4)<sup>x/5</sup>.
 
 Choice B keeps 60%, which is a 40% decrease.
 
@@ -1118,7 +1118,7 @@ A fixed dollar amount (A, B) or a percent of the original value (D) gives a line
 
 46.
 
-d(t) = 10(2)^{\frac{t}{20}} The given function models the number of DNA fragments produced in a solution, where t represents the time, in minutes, and t ≤ 800. Which of the following is the best interpretation of the number 10 in this context?
+$d(t) = 10(2)^{\frac{t}{20}}$ The given function models the number of DNA fragments produced in a solution, where t represents the time, in minutes, and t ≤ 800. Which of the following is the best interpretation of the number 10 in this context?
 
 A. There are 10 DNA fragments in the solution at t = 0
 
@@ -1136,7 +1136,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. d(0) = 10(2)^0 = 10, so there are 10 fragments at t = 0.
+Explanation: Choice A is correct. d(0) = 10(2)<sup>0</sup> = 10, so there are 10 fragments at t = 0.
 
 
 47.
@@ -1159,7 +1159,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. t years = 10d, so substitute t = 10d: f = 25(1.09)^(10d).
+Explanation: Choice D is correct. t years = 10d, so substitute t = 10d: f = 25(1.09)<sup>10d</sup>.
 
 Choice C divides by 10 instead of multiplying.
 
@@ -1176,7 +1176,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: The correct answer is 3. Left side: 8^(x²) × 4^(2x) = 2^(3x²) × 2^(4x) = 2^(3x² + 4x). Right side: (2^(ax + b))^x = 2^(ax² + bx). Matching the x² terms gives a = 3.
+Explanation: The correct answer is 3. Left side: 8<sup>x²</sup> × 4<sup>2x</sup> = 2<sup>3x²</sup> × 2<sup>4x</sup> = 2<sup>3x² + 4x</sup>. Right side: (2<sup>ax + b</sup>)<sup>x</sup> = 2<sup>ax² + bx</sup>. Matching the x² terms gives a = 3.
 
 
 49.
@@ -1201,7 +1201,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. The curve increases from left to right, so the base is greater than 1 (1.3). Its y-intercept is about 3, not 5, so y = 3(1.3)^x.
+Explanation: Choice D is correct. The curve increases from left to right, so the base is greater than 1 (1.3). Its y-intercept is about 3, not 5, so y = 3(1.3)<sup>x</sup>.
 
 Choices A and C decrease. Choice B starts at 5.
 
@@ -1237,13 +1237,13 @@ Choice A is 2,034. Choice C describes linear growth.
 
 What is an equation of the graph shown?
 
-A. 𝑦 = ($\frac{1}{4}$) ^{𝑥}
+A. $y = (\frac{1}{4}) ^{x}$
 
-B. 𝑦 = ($\frac{1}{4}$) ^{𝑥} + 1
+B. $y = (\frac{1}{4}) ^{x} + 1$
 
-C. 𝑦 = ($\frac{5}{4}$) ^{𝑥}
+C. $y = (\frac{5}{4}) ^{x}$
 
-D. 𝑦 = ($\frac{5}{4}$) ^{𝑥} + 1
+D. $y = (\frac{5}{4}) ^{x} + 1$
 
 Answer: B
 
@@ -1253,14 +1253,14 @@ Skill: Exponential Functions
 
 Difficulty: Hard
 
-Explanation: Choice B is correct. The graph decreases and levels off at y = 1, and it crosses the y-axis at 2. y = (1/4)^x + 1 decreases (base < 1), has asymptote y = 1, and gives 1 + 1 = 2 at x = 0.
+Explanation: Choice B is correct. The graph decreases and levels off at y = 1, and it crosses the y-axis at 2. y = (1/4)<sup>x</sup> + 1 decreases (base < 1), has asymptote y = 1, and gives 1 + 1 = 2 at x = 0.
 
 Choice A has its asymptote at y = 0. Choices C and D increase.
 
 
 52.
 
-(√8)^{𝑎} = 4^{$\frac{𝑏}{3}$} If 𝑎 and 𝑏 are positive numbers in the equation above, what is the value of $\frac{𝑎}{𝑏}$?
+$(√8)^{a} = 4^{\frac{b}{3}}$ If 𝑎 and 𝑏 are positive numbers in the equation above, what is the value of $\frac{𝑎}{𝑏}$?
 
 A. $\frac{4}{9}$
 
@@ -1278,12 +1278,12 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. (√8)^a = 2^(3a/2) and 4^(b/3) = 2^(2b/3). So 3a/2 = 2b/3, which gives 9a = 4b and a/b = 4/9.
+Explanation: Choice A is correct. (√8)<sup>a</sup> = 2<sup>3a/2</sup> and 4<sup>b/3</sup> = 2<sup>2b/3</sup>. So 3a/2 = 2b/3, which gives 9a = 4b and a/b = 4/9.
 
 
 53.
 
-𝐻 (𝑛) = 1000 (1 − 0.05) ^{𝑛} As a beam of X-ray photons passes through a metal block, the metal absorbs several of the photons. The function 𝐻, defined by the equation shown, models the relationship between the predicted number of photons, 𝐻 (𝑛), remaining in a beam and the number of blocks of metal, 𝑛, the beam has passed through. Based on this model, the percentage of photons remaining after passing through 1 metal block is 𝑝%. What is the value of 𝑝?
+𝐻 (𝑛) = 1000 (1 − 0.05) <sup>𝑛</sup> As a beam of X-ray photons passes through a metal block, the metal absorbs several of the photons. The function 𝐻, defined by the equation shown, models the relationship between the predicted number of photons, 𝐻 (𝑛), remaining in a beam and the number of blocks of metal, 𝑛, the beam has passed through. Based on this model, the percentage of photons remaining after passing through 1 metal block is 𝑝%. What is the value of 𝑝?
 
 Answer: 95
 
@@ -1300,7 +1300,7 @@ Explanation: The correct answer is 95. After 1 block, H(1) = 1,000(0.95) = 950, 
 
 ![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004644-0-pt38-math-m1-q13.svg)
 
-The graph of 𝑦 = 2^{𝑥} − 𝑎 is shown, where 𝑎 is a constant. What is the value of 𝑎?
+The graph of 𝑦 = 2<sup>𝑥</sup> − 𝑎 is shown, where 𝑎 is a constant. What is the value of 𝑎?
 
 A. 4
 
@@ -1323,7 +1323,7 @@ Explanation: Choice A is correct. The graph levels off at y = −4 on the left, 
 
 55.
 
-𝑏 (𝑡) = 100 (1.11) ^{𝑡} The given function 𝑏 models the number of flour beetles in the certain area, where 𝑡 represents the number of days after June 1. Which of the following is the best interpretation of the number 1.11 in this context?
+$b (t) = 100 (1.11) ^{t}$ The given function 𝑏 models the number of flour beetles in the certain area, where 𝑡 represents the number of days after June 1. Which of the following is the best interpretation of the number 1.11 in this context?
 
 A. The model predicts that there were approximately 1.11 flour beetles in this area on June 1.
 
@@ -1348,7 +1348,7 @@ Choice B describes adding 1.11 each day, which is linear. Choice A is 100.
 
 56.
 
-($\sqrt{𝑥^{3}}$)^{𝑎}, where 𝑥 ≥ 0 In the given expression, 𝑎 is a constant. The expression is equivalent to 𝑥^{6}, where 𝑥 ≥ 0. What is the value of 𝑎?
+($\sqrt{𝑥^{3}}$)<sup>𝑎</sup>, where 𝑥 ≥ 0 In the given expression, 𝑎 is a constant. The expression is equivalent to 𝑥<sup>6</sup>, where 𝑥 ≥ 0. What is the value of 𝑎?
 
 Answer: 4
 
@@ -1358,7 +1358,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: The correct answer is 4. √(x³) = x^(3/2), so (x^(3/2))^a = x^(3a/2) = x^6. 3a/2 = 6, so a = 4.
+Explanation: The correct answer is 4. √(x³) = x<sup>3/2</sup>, so (x<sup>3/2</sup>)<sup>a</sup> = x<sup>3a/2</sup> = x<sup>6</sup>. 3a/2 = 6, so a = 4.
 
 
 57.
@@ -1390,13 +1390,13 @@ Choices A and B are linear. Choice C is growth.
 
 A group of students participated in a study. It was determined that for each hour of experience performing a certain task, the time necessary for each student to complete the task decreased by 5%. Wendy took 30 minutes to complete the task with no experience. Which function models the amount of time 𝑇, in minutes, it will take Wendy to complete the task after 𝑥 hours of experience?
 
-A. 𝑇 = 30 (0.05) ^{𝑥}
+A. $T = 30 (0.05) ^{x}$
 
-B. 𝑇 = 30 (0.50) ^{𝑥}
+B. $T = 30 (0.50) ^{x}$
 
-C. 𝑇 = 30 (0.95) ^{𝑥}
+C. $T = 30 (0.95) ^{x}$
 
-D. 𝑇 = 95 (0.30) ^{𝑥}
+D. $T = 95 (0.30) ^{x}$
 
 Answer: C
 
@@ -1406,14 +1406,14 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. A 5% decrease each hour keeps 95%, starting from 30 minutes: T = 30(0.95)^x.
+Explanation: Choice C is correct. A 5% decrease each hour keeps 95%, starting from 30 minutes: T = 30(0.95)<sup>x</sup>.
 
 Choice A keeps only 5%.
 
 
 59.
 
-The function 𝑓 is defined by 𝑓 (𝑥) =− 3^{𝑥}. Which of the following is the graph of 𝑦 = 𝑓 (𝑥) in the 𝑥𝑦 -plane?
+The function 𝑓 is defined by 𝑓 (𝑥) =− 3<sup>𝑥</sup>. Which of the following is the graph of 𝑦 = 𝑓 (𝑥) in the 𝑥𝑦 -plane?
 
 A. ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004736-0-pt40-math-m1-q07-choice-a.svg)
 
@@ -1431,14 +1431,14 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. f(x) = −3^x is the graph of 3^x flipped over the x-axis. It passes through (0, −1), stays below the x-axis, approaches 0 on the left, and falls steeply on the right. Graph C shows this.
+Explanation: Choice C is correct. f(x) = −3<sup>x</sup> is the graph of 3<sup>x</sup> flipped over the x-axis. It passes through (0, −1), stays below the x-axis, approaches 0 on the left, and falls steeply on the right. Graph C shows this.
 
 
 60.
 
 ![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004744-0-pt40-math-m1-q15.svg)
 
-The graph of the exponential equation 𝑦 = (1.495) ^{𝑥} + 𝑘 is shown in the 𝑥𝑦 -plane, where 𝑘 is a constant. What is the value of 𝑘?
+The graph of the exponential equation 𝑦 = (1.495) <sup>𝑥</sup> + 𝑘 is shown in the 𝑥𝑦 -plane, where 𝑘 is a constant. What is the value of 𝑘?
 
 Answer: 5
 
@@ -1453,7 +1453,7 @@ Explanation: The correct answer is 5. The graph levels off at y = 5 on the left 
 
 61.
 
-For the function 𝑔 defined by 𝑔 (𝑥) = 3 (6) ^{𝑥}, what is the value of 𝑔 (4)?
+For the function 𝑔 defined by 𝑔 (𝑥) = 3 (6) <sup>𝑥</sup>, what is the value of 𝑔 (4)?
 
 Answer: 3888
 
@@ -1463,14 +1463,14 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: The correct answer is 3888. g(4) = 3(6^4) = 3(1,296) = 3,888.
+Explanation: The correct answer is 3888. g(4) = 3(6<sup>4</sup>) = 3(1,296) = 3,888.
 
 
 62.
 
 ![Figure|260](tests/images/bank-american-study-exponential-functions/fig-b004769-0-pt40-math-m2-q18.svg)
 
-An equation of the graph shown is 𝑝 = 18.5 ($\frac{1}{2}$)^{$\frac{ℎ}{𝑐}$}, where 𝑐 is a constant. Which of the following is closest to the value of 𝑐?
+An equation of the graph shown is 𝑝 = 18.5 ($\frac{1}{2}$)<sup>ℎ/𝑐</sup>, where 𝑐 is a constant. Which of the following is closest to the value of 𝑐?
 
 A. 4,000
 
@@ -1488,7 +1488,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. c is the number of feet over which the pressure halves. From the graph, the pressure falls to about half every 14,500 ft or so, for example from about 3.5 at 35,000 ft to about 1.7 at 50,000 ft. With c = 14,500, 18.5(1/2)^(35,000/14,500) ≈ 3.5, which matches the graph.
+Explanation: Choice C is correct. c is the number of feet over which the pressure halves. From the graph, the pressure falls to about half every 14,500 ft or so, for example from about 3.5 at 35,000 ft to about 1.7 at 50,000 ft. With c = 14,500, 18.5(1/2)<sup>35,000/14,500</sup> ≈ 3.5, which matches the graph.
 
 The other values give pressures that are far from the plotted points.
 
@@ -1503,7 +1503,7 @@ The other values give pressures that are far from the plotted points.
 
 ![Graph|260](tests/images/bank-american-study-exponential-functions/fig-b004828-3-math-m1-q01-graph-d.svg)
 
-What is the graph of the equation of y = 3^{x}?
+What is the graph of the equation of y = 3<sup>x</sup>?
 
 A. Graph A
 
@@ -1521,7 +1521,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. y = 3^x passes through (0, 1) and (1, 3), increases, and approaches 0 on the left. Graph A shows this.
+Explanation: Choice A is correct. y = 3<sup>x</sup> passes through (0, 1) and (1, 3), increases, and approaches 0 on the left. Graph A shows this.
 
 
 64.
@@ -1576,13 +1576,13 @@ Explanation: Choice A is correct. Gaining the same 2 pounds each day is a consta
 
 A function f has the property that if point (a, b) is on the graph of the equation y = f(x) in the xy-plane, then the point (a + 1, $\frac{1}{2}$b) is also on the graph. Which of the following could define f?
 
-A. f(x) = $\frac{1}{2}$($\frac{1}{2}$)^{x}
+A. $f(x) = \frac{1}{2}(\frac{1}{2})^{x}$
 
-B. f(x) = 12($\frac{1}{3}$)^{x}
+B. $f(x) = 12(\frac{1}{3})^{x}$
 
-C. f(x) = 12(3)^{x}
+C. $f(x) = 12(3)^{x}$
 
-D. f(x) = $\frac{1}{3}$(12)^{x}
+D. $f(x) = \frac{1}{3}(12)^{x}$
 
 Answer: A
 
@@ -1592,7 +1592,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. Moving 1 to the right multiplies y by 1/2, so the base is 1/2. Only f(x) = (1/2)(1/2)^x has base 1/2.
+Explanation: Choice A is correct. Moving 1 to the right multiplies y by 1/2, so the base is 1/2. Only f(x) = (1/2)(1/2)<sup>x</sup> has base 1/2.
 
 Choice B multiplies by 1/3. Choices C and D grow.
 
@@ -1603,13 +1603,13 @@ Choice B multiplies by 1/3. Choices C and D grow.
 
 What is an equation of the graph shown?
 
-A. y = 0.5^{x}
+A. $y = 0.5^{x}$
 
-B. y = 1^{x}
+B. $y = 1^{x}$
 
-C. y = 1.5^{x}
+C. $y = 1.5^{x}$
 
-D. y = 2^{x}
+D. $y = 2^{x}$
 
 Answer: A
 
@@ -1619,14 +1619,14 @@ Skill: Exponential Functions
 
 Difficulty: Hard
 
-Explanation: Choice A is correct. The graph decreases from left to right and passes through (0, 1), so the base is between 0 and 1. That is y = 0.5^x.
+Explanation: Choice A is correct. The graph decreases from left to right and passes through (0, 1), so the base is between 0 and 1. That is y = 0.5<sup>x</sup>.
 
-y = 1^x is a flat line (B). Choices C and D increase.
+y = 1<sup>x</sup> is a flat line (B). Choices C and D increase.
 
 
 68.
 
-g(n) = 12,000(0.66)^{\frac{n}{12}}
+$g(n) = 12,000(0.66)^{\frac{n}{12}}$
 The function g above can be used to determine the value, in dollars, of a piece of equipment after n months. If the value of the equipment decreases each year by x% of its value the preceding year, what is the value of x?
 
 Answer: 34
@@ -1657,7 +1657,7 @@ Explanation: The correct answer is 115. 1977 is 2 years after 1975: 136(0.92)² 
 
 70.
 
-The number of employees in Jorge's business can be modeled by the equation E(t) = 4(1.2)^{t}, where t is the number of years since the business opened. Which of the following is the best interpretation of the number 4 in this context?
+The number of employees in Jorge's business can be modeled by the equation E(t) = 4(1.2)<sup>t</sup>, where t is the number of years since the business opened. Which of the following is the best interpretation of the number 4 in this context?
 
 A. The increase in the number of employees each year
 
@@ -1675,7 +1675,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. At t = 0, E = 4(1.2)^0 = 4. So 4 is the number of employees when the business opened.
+Explanation: Choice C is correct. At t = 0, E = 4(1.2)<sup>0</sup> = 4. So 4 is the number of employees when the business opened.
 
 The 20% yearly increase comes from 1.2 (A, D).
 
@@ -1699,11 +1699,11 @@ Explanation: The correct answer is 0.96. Withdrawing 4% each year leaves 96%, so
 
 If a − 3b = 5, what is the value of $\frac{3^{a}}{27^{b}}$?
 
-A. 3^{−5}
+A. $3^{−5}$
 
-B. 27^{−5}
+B. $27^{−5}$
 
-C. 3^{5}
+C. $3^{5}$
 
 D. The value cannot be determined from the information given.
 
@@ -1715,20 +1715,20 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. 3^a ÷ 27^b = 3^a ÷ 3^(3b) = 3^(a − 3b) = 3^5.
+Explanation: Choice C is correct. 3<sup>a</sup> ÷ 27<sup>b</sup> = 3<sup>a</sup> ÷ 3<sup>3b</sup> = 3<sup>a − 3b</sup> = 3<sup>5</sup>.
 
 
 73.
 
-If m = 2^{k}, which of the following is equivalent to $(\frac{8}{m})^{2}$?
+If m = 2<sup>k</sup>, which of the following is equivalent to $(\frac{8}{m})^{2}$?
 
-A. 2^{6−2k}
+A. $2^{6−2k}$
 
-B. 2^{2k−6}
+B. $2^{2k−6}$
 
-C. 2^{$\frac{6}{k}$}
+C. $2^{\frac{6}{k}}$
 
-D. 2^{$\frac{k}{6}$}
+D. $2^{\frac{k}{6}}$
 
 Answer: A
 
@@ -1738,7 +1738,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. (8/m)² = (2³ ÷ 2^k)² = (2^(3 − k))² = 2^(6 − 2k).
+Explanation: Choice A is correct. (8/m)² = (2³ ÷ 2<sup>k</sup>)² = (2<sup>3 − k</sup>)² = 2<sup>6 − 2k</sup>.
 
 Choice B has the sign reversed.
 
@@ -1824,7 +1824,7 @@ Skill: Exponential Functions
 
 Difficulty: Hard
 
-Explanation: Choice D is correct. The curve rises from left to right, so the base is greater than 1 (1.3). It crosses the y-axis near 3, so y = 3(1.3)^x.
+Explanation: Choice D is correct. The curve rises from left to right, so the base is greater than 1 (1.3). It crosses the y-axis near 3, so y = 3(1.3)<sup>x</sup>.
 
 Choices A and C decrease. Choice B starts at 5.
 
@@ -1841,7 +1841,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: The correct answer is 6. At x = 0: y = 300^0 + 5 = 1 + 5 = 6.
+Explanation: The correct answer is 6. At x = 0: y = 300<sup>0</sup> + 5 = 1 + 5 = 6.
 
 
 78.
@@ -1866,7 +1866,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. The graph crosses the y-axis at 180 and rises from left to right. So the coefficient is 180 and the base is greater than 1: 180(1.03)^(0.2x).
+Explanation: Choice C is correct. The graph crosses the y-axis at 180 and rises from left to right. So the coefficient is 180 and the base is greater than 1: 180(1.03)<sup>0.2x</sup>.
 
 Choices A and D start at 400. Choice B would decrease.
 
@@ -1914,7 +1914,7 @@ Skill: Exponential Functions
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. 27^(x−1) ÷ 81^y = 3^(3x − 3) ÷ 3^(4y) = 3^(3x − 3 − 4y) = 3². So 3x − 4y = 5, and 6x − 8y = 2(5) = 10.
+Explanation: Choice D is correct. 27<sup>x−1</sup> ÷ 81<sup>y</sup> = 3<sup>3x − 3</sup> ÷ 3<sup>4y</sup> = 3<sup>3x − 3 − 4y</sup> = 3². So 3x − 4y = 5, and 6x − 8y = 2(5) = 10.
 
 
 81.
@@ -1937,7 +1937,7 @@ Skill: Exponential Functions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. m months is m/12 years, so substitute t = m/12: p = 1.23(1.32)^(m/12).
+Explanation: Choice C is correct. m months is m/12 years, so substitute t = m/12: p = 1.23(1.32)<sup>m/12</sup>.
 
 Choice A multiplies by 12 instead of dividing.
 

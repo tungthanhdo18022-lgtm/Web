@@ -144,7 +144,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: The correct answer is 10/3. p^(2/3) = p^(t/5), so 2/3 = t/5 and t = 10/3.
+Explanation: The correct answer is 10/3. p<sup>2/3</sup> = p<sup>t/5</sup>, so 2/3 = t/5 and t = 10/3.
 
 
 7.
@@ -232,7 +232,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Choice C is correct. A power of 3/2 means the square root of the cube: (x² − 4)^(3/2) = √((x² − 4)³).
+Explanation: Choice C is correct. A power of 3/2 means the square root of the cube: (x² − 4)<sup>3/2</sup> = √((x² − 4)³).
 
 Choices A and B wrongly distribute the power. Choice D is a power of 2/3.
 
@@ -366,20 +366,20 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: The correct answer is 3. (x + y)^(3/2) = 27 = 9^(3/2), so x + y = 9 and (x + y)^(1/2) = 3.
+Explanation: The correct answer is 3. (x + y)<sup>3/2</sup> = 27 = 9<sup>3/2</sup>, so x + y = 9 and (x + y)<sup>1/2</sup> = 3.
 
 
 17.
 
 Which of the following is equivalent to $\sqrt[4]{x^2 + 8x + 16}$ where x > 0?
 
-A. (x + 4)^{4}
+A. $(x + 4)^{4}$
 
-B. (x + 4)^{2}
+B. $(x + 4)^{2}$
 
 C. (x + 4)
 
-D. (x + 4)^{\frac{1}{2}}
+D. $(x + 4)^{\frac{1}{2}}$
 
 Answer: D
 
@@ -389,7 +389,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Choice D is correct. x² + 8x + 16 = (x + 4)². The fourth root of (x + 4)² is (x + 4)^(2/4) = (x + 4)^(1/2).
+Explanation: Choice D is correct. x² + 8x + 16 = (x + 4)². The fourth root of (x + 4)² is (x + 4)<sup>2/4</sup> = (x + 4)<sup>1/2</sup>.
 
 
 18.
@@ -475,7 +475,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. √(x⁴y) = x²√y and (xy^(1/4))² = x²√y. So 2x²√y = 8, giving x²√y = 4. Square both sides: x⁴y = 16.
+Explanation: Choice A is correct. √(x⁴y) = x²√y and (xy<sup>1/4</sup>)² = x²√y. So 2x²√y = 8, giving x²√y = 4. Square both sides: x⁴y = 16.
 
 
 22.
@@ -524,13 +524,13 @@ Explanation: The correct answer is 16. Square both sides: x = 16.
 
 Which expression is equivalent to $\sqrt[5]{x^{3}} \cdot \sqrt[5]{x}$, where x > 0?
 
-A. x^{\frac{4}{5}}
+A. $x^{\frac{4}{5}}$
 
-B. x^{\frac{5}{4}}
+B. $x^{\frac{5}{4}}$
 
-C. x^{\frac{3}{25}}
+C. $x^{\frac{3}{25}}$
 
-D. x^{\frac{25}{3}}
+D. $x^{\frac{25}{3}}$
 
 Answer: A
 
@@ -540,14 +540,14 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Choice A is correct. x^(3/5) × x^(1/5) = x^(4/5).
+Explanation: Choice A is correct. x<sup>3/5</sup> × x<sup>1/5</sup> = x<sup>4/5</sup>.
 
 Choice C multiplies the exponents.
 
 
 25.
 
-x^{2} − 5x + 3 = 0 The solutions to the equation above can be written in the form $\frac{5 \pm \sqrt{k}}{2}$, where k is a constant. What is the value of k?
+$x^{2} − 5x + 3 = 0$ The solutions to the equation above can be written in the form $\frac{5 \pm \sqrt{k}}{2}$, where k is a constant. What is the value of k?
 
 Answer: 13
 
@@ -580,7 +580,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Choice D is correct. 5 × 5^(1/3) = 5^(1 + 1/3) = 5^(4/3).
+Explanation: Choice D is correct. 5 × 5<sup>1/3</sup> = 5<sup>1 + 1/3</sup> = 5<sup>4/3</sup>.
 
 
 27.
@@ -623,7 +623,7 @@ Explanation: Choice A is correct. √((x + 2)²) = |x + 2|, which equals x + 2 o
 
 29.
 
-Which of the following is equivalent to √(𝑥^{2} + 6𝑥 + 9) for all positive values of 𝑥?
+Which of the following is equivalent to √(𝑥<sup>2</sup> + 6𝑥 + 9) for all positive values of 𝑥?
 
 A. 𝑥 + 3
 
@@ -648,13 +648,13 @@ Explanation: Choice A is correct. x² + 6x + 9 = (x + 3)², and x + 3 > 0, so th
 
 Which of the following is equivalent to $\sqrt{16a^{16}}$?
 
-A. 4a^{4}
+A. $4a^{4}$
 
-B. 4a^{8}
+B. $4a^{8}$
 
-C. 8a^{4}
+C. $8a^{4}$
 
-D. 8a^{8}
+D. $8a^{8}$
 
 Answer: B
 
@@ -828,7 +828,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Choice D is correct. p^(1/3) × p^(1/2) = p^(5/6) = ⁶√(p⁵). So the expression is 3·⁶√(p⁵).
+Explanation: Choice D is correct. p<sup>1/3</sup> × p<sup>1/2</sup> = p<sup>5/6</sup> = ⁶√(p⁵). So the expression is 3·⁶√(p⁵).
 
 Choice B puts the 3 inside the root.
 
@@ -852,11 +852,11 @@ Skill: Exponents & Radicals
 
 Difficulty: Hard
 
-Explanation: Choice D is correct. m/12 = (d/93)^(3/2). Raise both sides to the 2/3 power: (m/12)^(2/3) = d/93, so d = 93(m/12)^(2/3).
+Explanation: Choice D is correct. m/12 = (d/93)<sup>3/2</sup>. Raise both sides to the 2/3 power: (m/12)<sup>2/3</sup> = d/93, so d = 93(m/12)<sup>2/3</sup>.
 
 40.
 
-√(𝑥)^4 = 25 What are all possible solutions to the given equation?
+$√(x)^4 = 25$ What are all possible solutions to the given equation?
 
 A. −5 only
 
@@ -880,7 +880,7 @@ Choice C ignores that √x is undefined for x = −5.
 
 41.
 
-4^{4x} = 64a^{4} In the equation above, x and a are positive numbers. If 2^{2x} = na, what is the value of n?
+$4^{4x} = 64a^{4}$ In the equation above, x and a are positive numbers. If 2<sup>2x</sup> = na, what is the value of n?
 
 A. 2
 
@@ -898,11 +898,11 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. 4^(4x) = (2^(2x))⁴. So (2^(2x))⁴ = 64a⁴, and taking fourth roots gives 2^(2x) = 64^(1/4)·a = 2√2·a = √8·a. So n = √8.
+Explanation: Choice C is correct. 4<sup>4x</sup> = (2<sup>2x</sup>)⁴. So (2<sup>2x</sup>)⁴ = 64a⁴, and taking fourth roots gives 2<sup>2x</sup> = 64<sup>1/4</sup>·a = 2√2·a = √8·a. So n = √8.
 
 42.
 
-If 4(2^{y−2}) = 32^x, what is the value of $\frac{y}{x}$?
+If 4(2<sup>y−2</sup>) = 32<sup>x</sup>, what is the value of $\frac{y}{x}$?
 
 Answer: 5
 
@@ -912,7 +912,7 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: The correct answer is 5. 4 × 2^(y−2) = 2² × 2^(y−2) = 2^y, and 32^x = 2^(5x). So y = 5x and y/x = 5.
+Explanation: The correct answer is 5. 4 × 2<sup>y−2</sup> = 2² × 2<sup>y−2</sup> = 2<sup>y</sup>, and 32<sup>x</sup> = 2<sup>5x</sup>. So y = 5x and y/x = 5.
 
 43.
 
@@ -948,6 +948,6 @@ Skill: Exponents & Radicals
 
 Difficulty: Medium
 
-Explanation: Choice B is correct. x^(24a) = x^8, so 24a = 8 and a = 1/3.
+Explanation: Choice B is correct. x<sup>24a</sup> = x<sup>8</sup>, so 24a = 8 and a = 1/3.
 
 `});

@@ -32,7 +32,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. Add exponents of like bases: a^(6+2) b^(7+1) c^(−2+5) = a⁸b⁸c³.
+Explanation: Choice C is correct. Add exponents of like bases: a<sup>6+2</sup> b<sup>7+1</sup> c<sup>−2+5</sup> = a⁸b⁸c³.
 
 Choice A multiplies exponents. Choice B adds 7 + 5.
 
@@ -100,7 +100,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. Numerator: a⁻⁶b⁵c^(1/2). Divide by a⁶b⁻⁵c^(1/2): a^(−12)b^(10)c⁰ = b¹⁰/a¹².
+Explanation: Choice C is correct. Numerator: a⁻⁶b⁵c<sup>1/2</sup>. Divide by a⁶b⁻⁵c<sup>1/2</sup>: a<sup>−12</sup>b<sup>10</sup>c⁰ = b¹⁰/a¹².
 
 
 5.
@@ -123,7 +123,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Choice D is correct. a^(3+4) b^(−2+4) c = a⁷b²c.
+Explanation: Choice D is correct. a<sup>3+4</sup> b<sup>−2+4</sup> c = a⁷b²c.
 
 Choices A and C multiply exponents.
 
@@ -173,7 +173,7 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. g^(4/5) × g^(2/5) = g^(6/5) = ⁵√(g⁶), so the expression is 2·⁵√(g⁶).
+Explanation: Choice C is correct. g<sup>4/5</sup> × g<sup>2/5</sup> = g<sup>6/5</sup> = ⁵√(g⁶), so the expression is 2·⁵√(g⁶).
 
 Choice B puts the 2 inside the root.
 
@@ -317,7 +317,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. 2a²/(3a³) = (2/3)a^(2−3) = (2/3)a⁻¹.
+Explanation: Choice A is correct. 2a²/(3a³) = (2/3)a<sup>2−3</sup> = (2/3)a⁻¹.
 
 
 14.
@@ -627,7 +627,7 @@ Explanation: Choice D is correct. Distribute: 2y²(3y) + 2y²(1) = 6y³ + 2y².
 
 $K = \frac{1}{2}mv^{2}$ The formula above expresses the kinetic energy K of an object in terms of the object's mass m and speed v. Which of the following expresses the mass of the object in terms of its speed and kinetic energy?
 
-A. m = 2Kv^{2}
+A. $m = 2Kv^{2}$
 
 B. m = $\frac{Kv^{2}}{2}$
 
@@ -652,7 +652,7 @@ If y > 5, which of the following is equivalent to $\frac{1}{\frac{1}{y−4}+\fra
 
 A. 2y − 7
 
-B. y^{2} − 7y + 12
+B. $y^{2} − 7y + 12$
 
 C. $\frac{y^{2}−7y+12}{2y−7}$
 
@@ -904,7 +904,7 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Choice A is correct. (p^(1/4))^(3/4) = p^(3/16). Then p^(3/16) × p^(3/16) = p^(6/16) = p^(3/8) = ⁸√(p³).
+Explanation: Choice A is correct. (p<sup>1/4</sup>)<sup>3/4</sup> = p<sup>3/16</sup>. Then p<sup>3/16</sup> × p<sup>3/16</sup> = p<sup>6/16</sup> = p<sup>3/8</sup> = ⁸√(p³).
 
 
 39.
@@ -1051,7 +1051,7 @@ Explanation: Choice B is correct. Fixed 2.50 dollars plus 0.30 dollars per addit
 
 45.
 
-Which of the following expressions is equivalent to (16x^{2})$^{\frac{1}{2}}$?
+Which of the following expressions is equivalent to (16x<sup>2</sup>)$^{\frac{1}{2}}$?
 
 A. 4| x |
 
@@ -1069,7 +1069,7 @@ Skill: Expressions
 
 Difficulty: Easy
 
-Explanation: Choice A is correct. (16x²)^(1/2) = √16 × √(x²) = 4|x|.
+Explanation: Choice A is correct. (16x²)<sup>1/2</sup> = √16 × √(x²) = 4|x|.
 
 
 46.
@@ -1132,7 +1132,7 @@ Skill: Expressions
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. Add exponents: k^(−2+3) n^(1+6) r^(5+2) = kn⁷r⁷.
+Explanation: Choice C is correct. Add exponents: k<sup>−2+3</sup> n<sup>1+6</sup> r<sup>5+2</sup> = kn⁷r⁷.
 
 
 49.

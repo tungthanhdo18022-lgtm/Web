@@ -524,7 +524,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Medium
 
-Explanation: The correct answer is 5. For f(x) = ab^x, f(0) = a. The graph crosses the y-axis at 5, so a = 5.
+Explanation: The correct answer is 5. For f(x) = ab<sup>x</sup>, f(0) = a. The graph crosses the y-axis at 5, so a = 5.
 
 
 23.
@@ -827,7 +827,7 @@ Explanation: The correct answer is 1/2. The y-intercept is 2. The graph passes t
 
 37.
 
-The function f is defined by the equation f(x) = 2^{x}. What is the value of f(1)?
+The function f is defined by the equation f(x) = 2<sup>x</sup>. What is the value of f(1)?
 
 A. 0
 
@@ -845,7 +845,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. f(1) = 2^1 = 2.
+Explanation: Choice C is correct. f(1) = 2<sup>1</sup> = 2.
 
 
 38.
@@ -1035,7 +1035,7 @@ Skill: Functions & Function Notation
 
 Difficulty: Easy
 
-Explanation: Choice C is correct. 1/144 = 12^(−2), so 12^(−x) = 12^(−2) and x = 2.
+Explanation: Choice C is correct. 1/144 = 12<sup>−2</sup>, so 12<sup>−x</sup> = 12<sup>−2</sup> and x = 2.
 
 
 46.
@@ -1538,13 +1538,13 @@ Explanation: Choice D is correct. 3(second) − 4 = 20, so the second term is 8.
 
 If f(x) = 2 − 2x, which of the following is equivalent to f(− 2x)?
 
-A. 2 − 2x^{2}
+A. $2 − 2x^{2}$
 
 B. 2 − 4x
 
 C. 2 + 4x
 
-D. 2 + 2x^{2}
+D. $2 + 2x^{2}$
 
 Answer: C
 

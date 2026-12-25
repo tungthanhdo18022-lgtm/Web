@@ -230,7 +230,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. The points curve upward, growing faster over time: exponential growth with a factor a little more than 1. Starting near 16 and growing about 14% per year: y = 16(1.14)^x.
+Explanation: Choice C is correct. The points curve upward, growing faster over time: exponential growth with a factor a little more than 1. Starting near 16 and growing about 14% per year: y = 16(1.14)<sup>x</sup>.
 
 A is negative. B decays. D grows far too fast.
 
@@ -506,7 +506,7 @@ B. y = 2x
 
 C. y = 3 − x
 
-D. y = 3^x
+D. $y = 3^x$
 
 Answer: D
 
@@ -516,7 +516,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Choice D is correct. At x = 0, 1, 2, 3 the points are about 1, 3, 9, 27: each value triples. y = 3^x.
+Explanation: Choice D is correct. At x = 0, 1, 2, 3 the points are about 1, 3, 9, 27: each value triples. y = 3<sup>x</sup>.
 
 
 22.
@@ -642,13 +642,13 @@ Explanation: Choice B is correct. Compare each point with the line of best fit. 
 
 The radioactive decay of a sample of fluorine-18 was measured. The scatterplot shows the amount, by percent of initial mass, of fluorine-18 remaining each hour. Which of the following functions best models the relationship between the amount of fluorine-18 remaining, y%, and the number of hours, x, since measurements began?
 
-A. y = 680(0.10)^{2x}
+A. $y = 680(0.10)^{2x}$
 
-B. y = 680(1.10)^{2x}
+B. $y = 680(1.10)^{2x}$
 
-C. y = 100(0.68)^{x}
+C. $y = 100(0.68)^{x}$
 
-D. y = 100(1.68)^{x}
+D. $y = 100(1.68)^{x}$
 
 Answer: C
 
@@ -658,7 +658,7 @@ Skill: Scatterplots
 
 Difficulty: Medium
 
-Explanation: Choice C is correct. The amount starts at 100% and drops by about 32% each hour, keeping 68%. y = 100(0.68)^x.
+Explanation: Choice C is correct. The amount starts at 100% and drops by about 32% each hour, keeping 68%. y = 100(0.68)<sup>x</sup>.
 
 A and B start at 680%. D grows.
 
@@ -835,13 +835,13 @@ Explanation: The correct answer is 30. Read the point at x = 4 on the graph: y =
 
 Which equation is the most appropriate quadratic model for the data shown in the scatterplot?
 
-A. y = 4x^{2}
+A. $y = 4x^{2}$
 
-B. y = 2x^{2}
+B. $y = 2x^{2}$
 
-C. y = $\frac{1}{2}$x^{2}
+C. $y = \frac{1}{2}x^{2}$
 
-D. y = $\frac{1}{4}$x^{2}
+D. $y = \frac{1}{4}x^{2}$
 
 Answer: D
 

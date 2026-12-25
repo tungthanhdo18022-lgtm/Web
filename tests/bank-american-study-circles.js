@@ -600,13 +600,13 @@ Choice D uses the wrong radius.
 
 Which of the following is an equation of the circle in the xy-plane that passes through the origin and has center (5, 12)?
 
-A. x^{2} + y^{2} = 169
+A. $x^{2} + y^{2} = 169$
 
-B. (x − 5)^{2} + (y − 12)^{2} = 13
+B. $(x − 5)^{2} + (y − 12)^{2} = 13$
 
-C. (x + 5)^{2} + (y + 12)^{2} = 169
+C. $(x + 5)^{2} + (y + 12)^{2} = 169$
 
-D. (x − 5)^{2} + (y − 12)^{2} = 169
+D. $(x − 5)^{2} + (y − 12)^{2} = 169$
 
 Answer: D
 
@@ -665,7 +665,7 @@ Choices C and D forget to halve the coefficients.
 
 28.
 
-Circle: A x^{2} + (y − 3)^{2} = 4 Circle: B x^{2} + (y − 6)^{2} = 4 If the given equations are graphed in the xy-plane, what statement is true?
+Circle: A x<sup>2</sup> + (y − 3)<sup>2</sup> = 4 Circle: B x<sup>2</sup> + (y − 6)<sup>2</sup> = 4 If the given equations are graphed in the xy-plane, what statement is true?
 
 A. The center of circle B is 3 units to the right of the center of circle A.
 
@@ -815,7 +815,7 @@ Choice C is the whole circumference.
 
 34.
 
-Circle A: 𝑥 ^{2} + 𝑦 ^{2} = 4 Circle B: 2𝑥 ^{2} + 2𝑦 ^{2} = 8 Which statement accurately compares the graphs of the given equations in the 𝑥𝑦 − plane?
+Circle A: 𝑥 <sup>2</sup> + 𝑦 <sup>2</sup> = 4 Circle B: 2𝑥 <sup>2</sup> + 2𝑦 <sup>2</sup> = 8 Which statement accurately compares the graphs of the given equations in the 𝑥𝑦 − plane?
 
 A. The graph of circle 𝐵 is the same as the graph of circle 𝐴
 
@@ -838,7 +838,7 @@ Explanation: Choice A is correct. Dividing 2x² + 2y² = 8 by 2 gives x² + y² 
 
 35.
 
-𝑥 ^{2} − 8𝑥 + 𝑦 ^{2} − 10𝑦 = 40 In the 𝑥𝑦 -plane, the graph of the given equation is a circle. What is the radius of this circle?
+$x ^{2} − 8x + y ^{2} − 10y = 40$ In the 𝑥𝑦 -plane, the graph of the given equation is a circle. What is the radius of this circle?
 
 Answer: 9
 
@@ -853,7 +853,7 @@ Explanation: The correct answer is 9. (x − 4)² + (y − 5)² = 40 + 16 + 25 =
 
 36.
 
-𝑥 ^{2} + 𝑦 ^{2} + 6𝑥 + 2𝑦 − 6 = 0 In the 𝑥𝑦 -plane, the graph of the given equation is a circle. What is the length of the radius of the circle?
+$x ^{2} + y ^{2} + 6x + 2y − 6 = 0$ In the 𝑥𝑦 -plane, the graph of the given equation is a circle. What is the length of the radius of the circle?
 
 Answer: 4
 
@@ -895,13 +895,13 @@ Explanation: Choice C is correct. A tangent line is perpendicular to the radius 
 
 A circle has center C at (1, 1) and radius 2. Which of the following is an equation of this circle?
 
-A. (x + 1)^{2} + (y + 1)^{2} = 2
+A. $(x + 1)^{2} + (y + 1)^{2} = 2$
 
-B. (x + 1)^{2} + (y + 1)^{2} = 4
+B. $(x + 1)^{2} + (y + 1)^{2} = 4$
 
-C. (x − 1)^{2} + (y − 1)^{2} = 2
+C. $(x − 1)^{2} + (y − 1)^{2} = 2$
 
-D. (x − 1)^{2} + (y − 1)^{2} = 4
+D. $(x − 1)^{2} + (y − 1)^{2} = 4$
 
 Answer: D
 
@@ -943,7 +943,7 @@ Choice C forgets to square.
 
 40.
 
-In the xy-plane, what is the x-coordinate of the center of the circle with equation x^{2} − 6x + y^{2} + 2y = −1?
+In the xy-plane, what is the x-coordinate of the center of the circle with equation x<sup>2</sup> − 6x + y<sup>2</sup> + 2y = −1?
 
 Answer: 3
 
@@ -1000,9 +1000,7 @@ Explanation: Choice C is correct. The minor arc AB is 360° − 240° = 120°. T
 
 43.
 
-$y = 3x − 4$
-$2x + y = 1$
-When graphed in the xy-plane, the lines described by the equations above each include a diameter of a circle. If the circle includes the point (-2, -5), which of the following is the equation of the circle?
+$y = 3x − 4$ $2x + y = 1$ When graphed in the xy-plane, the lines described by the equations above each include a diameter of a circle. If the circle includes the point (-2, -5), which of the following is the equation of the circle?
 
 A. $(x + 2)^{2} + (y + 5)^{2} = 25$
 
@@ -1274,7 +1272,7 @@ Explanation: The correct answer is 24. The shaded sector has a 120° central ang
 
 55.
 
-x^{2} + y^{2} − 5 x − 3 y = $\frac{33}{2}$ When graphed in the xy - plane, the given equation is a circle with radius r. What is the value of r?
+$x^{2} + y^{2} − 5 x − 3 y = \frac{33}{2}$ When graphed in the xy - plane, the given equation is a circle with radius r. What is the value of r?
 
 Answer: 5
 

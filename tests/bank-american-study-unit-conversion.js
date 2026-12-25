@@ -380,7 +380,7 @@ Explanation: The correct answer is 216. 3 cars per hour × 24 hours × 3 days = 
 
 18.
 
-The density of water at a certain temperature is 1.0 gram per cubic centimeter (g/cm^{3}). What is this density in grams per cubic millimeter (g/mm^{3})? (1g/mm^{3} = 1,000g/cm^{3})
+The density of water at a certain temperature is 1.0 gram per cubic centimeter (g/cm<sup>3</sup>). What is this density in grams per cubic millimeter (g/mm<sup>3</sup>)? (1g/mm<sup>3</sup> = 1,000g/cm<sup>3</sup>)
 
 A. 1,000
 

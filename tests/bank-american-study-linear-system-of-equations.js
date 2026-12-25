@@ -109,9 +109,7 @@ Explanation: Choice D is correct. y = 8x + 1 and y = 8x + 13 have the same slope
 
 5.
 
-$y = −\frac{1}{5}x + 7$
-$y = −\frac{1}{5}x − 3$
-How many solutions does the given system of equations have?
+$y = −\frac{1}{5}x + 7$ $y = −\frac{1}{5}x − 3$ How many solutions does the given system of equations have?
 
 A. Zero
 
@@ -157,9 +155,7 @@ Explanation: Choice A is correct. Substitute y = −x² − 4x: 3x + 4(−x² �
 
 7.
 
-$4x + 2y = 12$
-$−4x − y = −4$
-What is the solution $(x, y)$ to the given system of equations?
+$4x + 2y = 12$ $−4x − y = −4$ What is the solution $(x, y)$ to the given system of equations?
 
 A. (−1, 8)
 
@@ -182,9 +178,7 @@ Explanation: Choice A is correct. Add the equations: y = 8. Then 4x + 16 = 12, s
 
 8.
 
-$−s − t = 25$
-$4t = s$
-What is the solution $(s, t)$ to the given system of equations?
+$−s − t = 25$ $4t = s$ What is the solution $(s, t)$ to the given system of equations?
 
 A. (−30, −5)
 
@@ -207,9 +201,7 @@ Explanation: Choice C is correct. Substitute s = 4t: −4t − t = 25, so t = �
 
 9.
 
-$2x + 4y = 6$
-$x + 3y = 12$
-The solution to the given system of equations is $(x, y)$. What is the value of $x + y$?
+$2x + 4y = 6$ $x + 3y = 12$ The solution to the given system of equations is $(x, y)$. What is the value of $x + y$?
 
 Answer: -6
 
@@ -1577,9 +1569,7 @@ Explanation: The correct answer is 13. t + f = 20 and 3t + 5f = 86. 3(20 − f) 
 
 71.
 
-m^{2} + 5 = x
-9y^{2} = x − 5
-Based on the system of equations above, what is the value of |$\frac{m}{y}$|?
+$m^{2} + 5 = x$ $9y^{2} = x − 5$ Based on the system of equations above, what is the value of |$\frac{m}{y}$|?
 
 Answer: 3
 

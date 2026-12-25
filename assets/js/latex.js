@@ -195,6 +195,16 @@
       var lines = par.split('\n');
       // a first line that is only inline math, followed by the sentence on the next line
       if (lines.length > 1 && /^\s*\$(?!\$)[^$]+\$\s*$/.test(lines[0]) && /^\s*[A-Z]/.test(lines[1])) par = lines[0].trim() + ' ' + lines.slice(1).join('\n');
+      // several given equations/expressions, each alone on its own line
+      // (e.g. "$f(x)=...$" / "$g(x)=...$"), then the stem: join them on one
+      // line so leadingMath() shows them as one left-aligned system instead
+      // of the paragraph re-flow gluing them into a single run of text.
+      lines = par.split('\n');
+      var run = 0;
+      while (run < lines.length && /^\s*\$(?!\$)[^$]+\$\s*$/.test(lines[run])) run++;
+      if (run >= 2 && (run === lines.length || /^\s*[A-Z(“"]/.test(lines[run]))) {
+        par = lines.slice(0, run).map(function (l) { return l.trim(); }).join(' ') + (run < lines.length ? ' ' + lines.slice(run).join('\n') : '');
+      }
       par = leadingMath(par);
       return par.split('\n\n').map(statements).join('\n\n');
     }).join('\n\n');

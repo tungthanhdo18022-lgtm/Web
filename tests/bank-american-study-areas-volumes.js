@@ -342,7 +342,7 @@ Choice D divides by 4 instead of 4³.
 
 ![Figure|260](tests/images/bank-american-study-areas-volumes/fig-b003398-0-pt19-math-m2-q19.svg)
 
-The figure above represents a rectangular painting with a frame that is 2 inches wide. The expression 2𝑥^{2} −(𝑥 − 4)(2𝑥 − 4) represents the area of the frame, in square inches. What does the quantity (𝑥 − 4)(2𝑥 − 4) in the expression represent?
+The figure above represents a rectangular painting with a frame that is 2 inches wide. The expression 2𝑥<sup>2</sup> −(𝑥 − 4)(2𝑥 − 4) represents the area of the frame, in square inches. What does the quantity (𝑥 − 4)(2𝑥 − 4) in the expression represent?
 
 A. The width of the painting, in inches
 
@@ -382,7 +382,7 @@ Explanation: The correct answer is 7500. V = 75 × 20 × 5 = 7,500 cubic feet.
 
 17.
 
-A room in the shape of a right rectangular prism is 3 meters high and 1.5 times as long as it is wide. If the volume of the room is 4.5𝑥^{2} cubic meters, what could 𝑥 represent?
+A room in the shape of a right rectangular prism is 3 meters high and 1.5 times as long as it is wide. If the volume of the room is 4.5𝑥<sup>2</sup> cubic meters, what could 𝑥 represent?
 
 A. The length of the room, in meters
 

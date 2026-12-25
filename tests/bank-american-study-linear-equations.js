@@ -260,9 +260,7 @@ Explanation: The correct answer is 160. d + n = 400 and 0.10d + 0.05n = 32. Mult
 
 13.
 
-$12x − 43y = 8y + 144$
-$py = 0.8x − 1.2$
-In the given systems of equations, $p$ is a constant. If the system has no solution, what is the value of $p$?
+$12x − 43y = 8y + 144$ $py = 0.8x − 1.2$ In the given systems of equations, $p$ is a constant. If the system has no solution, what is the value of $p$?
 
 Answer: 3.4
 

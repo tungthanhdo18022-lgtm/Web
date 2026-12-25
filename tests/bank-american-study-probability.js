@@ -702,7 +702,7 @@ Explanation: Choice C is correct. An odd sum needs one odd and one even number. 
 
 27.
 
-When a basketball player takes a free throw, the probability that she will make it is p, where 0 < p < 1, and the probability that she will miss it is q, where q = 1 − p. When she takes two consecutive free throws, the probability that she will make both is p^2, and the probability that she will make one and miss one is 2 pq. Whenever Kia takes two free throws, she has a 0.64 probability of making both of them. What is the probability that she will miss both free throws?
+When a basketball player takes a free throw, the probability that she will make it is p, where 0 < p < 1, and the probability that she will miss it is q, where q = 1 − p. When she takes two consecutive free throws, the probability that she will make both is p<sup>2</sup>, and the probability that she will make one and miss one is 2 pq. Whenever Kia takes two free throws, she has a 0.64 probability of making both of them. What is the probability that she will miss both free throws?
 
 Answer: 0.04
 
