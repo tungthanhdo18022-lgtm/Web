@@ -9,6 +9,7 @@
  * Script Properties:
  *   PRIVATE_KEY_JWK   site RSA private key (JSON from tools/premium/keygen.mjs). Never commit it.
  *   HOOK_TOKEN        secret in the SePay webhook URL (?hook=...). Created by the menu.
+ *   MAX_DEVICES       optional, default 2
  *   PLANS             optional JSON, default {"1m":{"months":1,"price":99000},"3m":{"months":3,"price":279000}}
  *   BANK_ACCOUNT, BANK_NAME   optional; returned to the page for the VietQR code
  *
@@ -26,19 +27,21 @@
  * Another device of the same account: the page reads the account's code from the student's own Firestore profile
  * (readable only by that student) and calls `activate` with it. This script needs no extra Google permission.
  *   update   {}                                         -> {version}
- * A code works on at most MAX_DEVICES (2) devices, enforced here (never by the page).
+ * A code works on at most MAX_DEVICES (default 2) devices, enforced here (never by the page).
  * Errors: {ok:false, error: not_found|revoked|expired|device_limit|device_removed|remove_limit|other_account|sign_in|bad_device|bad_plan|server_key|bad_request|rate_limited}
  * Every action is rate limited (LIMITS). Apps Script never sees the caller's IP and cannot answer HTTP 429, so the
  * counters are per device key / account and the reply is {ok:false, error:'rate_limited'}.
- * The page also sends deviceFp, a hint of the physical machine. When both slots are taken and the new browser runs on a
- * machine that already holds one, it REPLACES that slot (never adds one), at most REBINDS_PER_30_DAYS times.
+ * A "device" is the physical machine (since 3.1.2): the page also sends deviceFp, a hint of it. While a slot is free a new
+ * browser simply takes it. When all slots are taken, a browser on an already registered machine replaces that machine's
+ * slot, and a new machine may replace the older of two browsers of ONE machine. Never more slots; at most
+ * REBINDS_PER_30_DAYS times (the fingerprint comes from the page, so it can be faked).
+ * `key` also registers an unknown device when a slot is free (3.1.1), so a new Premium test opens by itself.
  * SePay webhook: POST /exec?hook=<HOOK_TOKEN> with SePay's JSON payload.
  */
 
-var VERSION = '3.2.0';
-var MAX_DEVICES = 2;              // one code = at most 2 devices. A constant on purpose: it cannot be raised by editing a sheet or a property.
+var VERSION = '3.2.1';
 var REMOVALS_PER_30_DAYS = 3;     // how often a code may free a device slot itself (more: ask the owner → menu "Reset thiết bị")
-var REBINDS_PER_30_DAYS = 3;      // how often a new browser on an already registered machine may take over that machine's slot
+var REBINDS_PER_30_DAYS = 5;      // how often a new browser on an already registered machine may take over that machine's slot
 var MAX_BODY = 20000;             // characters; a real request is under 3 KB
 // [max requests, window in seconds] per device key; order / key / activate are also counted per account.
 var LIMITS = {
@@ -140,9 +143,18 @@ function normCode(c) {
 
 function findCode(code) { return findRow('Codes', code, normCode); }
 
-/* ---- device registry. Cell DEVICES = "id~name~lastSeenMs~fp,…" (old cells: no fp, or bare ids). */
-function cleanName(s) { return String(s || '').replace(/[,~|\r\n]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 40); }
+/* ---- device registry. Cell DEVICES = "id|name|fp|lastSeenMs,…" (3.1.2 cells have no lastSeenMs, older ones hold bare ids; both still parse). */
+function cleanName(s) { return String(s || '').replace(/[,|\r\n]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 40); }
 function cleanFp(s) { s = String(s || '').toLowerCase(); return /^[0-9a-f]{4,32}$/.test(s) ? s : ''; }
+function maxDevices() { var n = Math.floor(+prop('MAX_DEVICES')); return n >= 1 ? n : 2; }
+/* The older slot of a machine that holds two (two browsers), or -1. */
+function duplicateSlot(list) {
+  var best = -1;
+  for (var i = 0; i < list.length; i++) for (var j = 0; j < list.length; j++) {
+    if (i !== j && list[i].fp && list[i].fp === list[j].fp && list[i].name === list[j].name && list[i].seen <= list[j].seen && (best < 0 || list[i].seen < list[best].seen)) best = i;
+  }
+  return best;
+}
 /* The slot already held by this physical machine (same fingerprint AND same device name), oldest use first. */
 function sameMachine(list, fp, name) {
   var best = -1;
@@ -151,17 +163,18 @@ function sameMachine(list, fp, name) {
 }
 function parseDevices(cell) {
   return String(cell || '').split(',').map(function (t) { return t.trim(); }).filter(String).map(function (t) {
-    var p = t.split('~');
-    return { id: p[0], name: p[1] || '', seen: +p[2] || 0, fp: cleanFp(p[3]) };
-  });
+    var p = t.split('|');
+    return { id: p[0].trim(), name: p[1] || '', fp: cleanFp(p[2]), seen: +p[3] || 0 };
+  }).filter(function (d) { return !!d.id; });
 }
-function serializeDevices(list) { return list.map(function (d) { return d.id + '~' + cleanName(d.name) + '~' + (d.seen || 0) + (d.fp ? '~' + d.fp : ''); }).join(','); }
+function serializeDevices(list) { return list.map(function (d) { return d.id + '|' + cleanName(d.name) + '|' + (d.fp || '') + '|' + (d.seen || 0); }).join(','); }
 function deviceIndex(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return i; return -1; }
 
 /* Validates code + account + device.
    mode 'bind'  : a new device may take a free slot (activate). Never more than MAX_DEVICES.
    mode 'touch' : the device must already be registered (check); refreshes its last-seen time now and then.
-   mode 'none'  : the device must already be registered (key). */
+   mode 'free'  : like bind, but only into a free slot, never replacing one (key).
+   mode 'none'  : the device must already be registered (key, first try). */
 function license(b, dev, mode) {
   var code = normCode(b.code);
   if (!code) fail('not_found', 'This code does not exist.');
@@ -178,10 +191,11 @@ function license(b, dev, mode) {
   var devices = parseDevices(v[5]);
   var i = deviceIndex(devices, dev), name = cleanName(b.deviceName), fp = cleanFp(b.deviceFp), now = Date.now();
   if (i < 0) {
-    if (mode !== 'bind') fail('device_removed', 'This device is no longer registered for your Premium.');
-    if (devices.length >= MAX_DEVICES) {
+    if (mode !== 'bind' && mode !== 'free') fail('device_removed', 'This device is no longer registered for your Premium.');
+    if (devices.length >= maxDevices()) {
       var same = sameMachine(devices, fp, name), rebinds = recentRemovals(v[11]);
-      if (same < 0 || rebinds.length >= REBINDS_PER_30_DAYS) fail('device_limit', 'This code is already used on ' + MAX_DEVICES + ' devices.');
+      if (same < 0) same = duplicateSlot(devices);
+      if (mode !== 'bind' || same < 0 || devices.length > maxDevices() || rebinds.length >= REBINDS_PER_30_DAYS) fail('device_limit', 'This code is already used on ' + maxDevices() + ' devices.');
       log('rebind', code + ' ' + devices[same].id + ' -> ' + dev + ' ' + name);
       devices.splice(same, 1);
       rebinds.push(now);
@@ -190,7 +204,7 @@ function license(b, dev, mode) {
     }
     devices.push({ id: dev, name: name, seen: now, fp: fp });
     sh.getRange(rec.row, 6).setValue(serializeDevices(devices));
-  } else if (mode === 'bind' || (mode === 'touch' && (now - devices[i].seen > 6 * 3600e3 || (fp && !devices[i].fp)))) {
+  } else if (mode === 'bind' || (mode === 'touch' && (now - devices[i].seen > 6 * 3600e3 || (fp && devices[i].fp !== fp)))) {
     if (name) devices[i].name = name;
     if (fp) devices[i].fp = fp;
     devices[i].seen = now;
@@ -225,6 +239,8 @@ function ownedCode(b) {
   if (String(rec.values[6] || 'active').toLowerCase() === 'revoked') fail('revoked', 'This code has been disabled.');
   var owner = String(rec.values[3] || '');
   if (!owner || owner !== String(b.account)) fail('other_account', 'This code belongs to another account.');
+  var expires = rec.values[2] ? new Date(rec.values[2]) : null;
+  if (expires && !isNaN(expires) && expires.getTime() < Date.now()) fail('expired', 'This code has expired.');
   return rec;
 }
 
@@ -237,7 +253,7 @@ function devicesReply(rec, dev) {
   var fresh = findCode(normCode(rec.values[0]));
   var list = parseDevices(fresh.values[5]);
   return {
-    max: MAX_DEVICES,
+    max: maxDevices(),
     removalsLeft: Math.max(0, REMOVALS_PER_30_DAYS - recentRemovals(fresh.values[10]).length),
     devices: list.map(function (d) { return { id: d.id, name: d.name, seen: d.seen, current: d.id === dev }; })
   };
@@ -266,7 +282,10 @@ function removeDevice(b, dev) {
 
 /* Unwrap the file key with the site private key, re-wrap it for this device. */
 function testKey(b, dev) {
-  license(b, dev, 'none');
+  try { license(b, dev, 'none'); } catch (x) {
+    if (x.apiError !== 'device_removed') throw x;
+    withLock(function () { return license(b, dev, 'free'); });
+  }
   if (!b.wk) fail('bad_request', 'Missing wrapped key.');
   var jwkText = prop('PRIVATE_KEY_JWK');
   if (!jwkText) fail('server_key', 'The server is missing PRIVATE_KEY_JWK.');

@@ -211,9 +211,28 @@ console.log('Premium server 3.2: order ownership, rate limits, slot takeover, fr
   ok(dev(dk3, 'MacBook', 'aaaa1111').ok, 'a new browser on the MacBook takes over the MacBook slot');
   ok(mr[5].split(',').length === 2, 'and there are still 2 slots');
   ok(post({ action: 'check', code: mine.code, account: 'v1', deviceKey: dk1 }).error === 'device_removed', 'the old key is cut off');
-  ok(dev(dk1, 'MacBook', 'aaaa1111').ok && dev(dk3, 'MacBook', 'aaaa1111').ok, 'takeovers 2 and 3');
-  ok(dev(dk1, 'MacBook', 'aaaa1111').error === 'device_limit', 'a 4th takeover within 30 days is refused, so it cannot be used to share');
-  ok(dev(dk1, 'MacBook', '~,evil').error === 'device_limit', 'a malformed fingerprint matches nothing');
+  for (const k of [dk1, dk3, dk1, dk3]) ok(dev(k, 'MacBook', 'aaaa1111').ok, 'takeovers 2 to 5');
+  ok(dev(dk1, 'MacBook', 'aaaa1111').error === 'device_limit', 'a 6th takeover within 30 days is refused, so it cannot be used to share');
+  ok(dev(dk1, 'MacBook', '|,evil').error === 'device_limit', 'a malformed fingerprint matches nothing');
+  // --- rows written by the live 3.1.2 server
+  sim.clearCache(); mr[11] = '';
+  const idOf = (k) => sim.ctx.deviceIdOf(k);
+  mr[5] = idOf(dk1) + '|MacBook|oldfp,' + idOf(dk2) + '|iPhone|bbbb2222'; mr.length = 10;
+  ok(post({ action: 'check', code: mine.code, account: 'v1', deviceKey: dk1, deviceName: 'MacBook', deviceFp: 'aaaa1111' }).ok, 'a 3.1.2 device keeps working');
+  ok(/^k_[^|]+\|MacBook\|aaaa1111\|\d+,k_[^|]+\|iPhone\|bbbb2222\|0$/.test(mr[5]), 'and its row is upgraded with the new fingerprint: ' + mr[5]);
+  ok(post({ action: 'devices', code: mine.code, account: 'v1', deviceKey: dk1 }).devices.map((d) => d.name).join() === 'MacBook,iPhone', 'device names are read from 3.1.2 rows');
+  // two browsers of one Mac fill both slots; the phone may still join
+  mr[5] = ''; mr[11] = '';
+  ok(dev(dk1, 'MacBook', 'aaaa1111').ok && dev(dk2, 'MacBook', 'aaaa1111').ok, 'Chrome and Safari on one Mac both work while a slot is free');
+  mr[5] = mr[5].replace(/\|\d+,/, '|1,');
+  ok(dev(dk3, 'iPhone', 'bbbb2222').ok && mr[5].split(',').length === 2 && mr[5].indexOf(idOf(dk1)) < 0, 'then the iPhone replaces the older Mac browser');
+  // key registers into a free slot only
+  const wk = crypto.publicEncrypt({ key: kp.publicKey, oaepHash: 'sha256' }, crypto.randomBytes(32)).toString('base64');
+  const key = (k) => post({ action: 'key', code: mine.code, account: 'v1', deviceKey: k, id: 't', wk, deviceName: 'MacBook', deviceFp: 'aaaa1111' });
+  ok(key(dk1).error === 'device_limit', 'key never replaces a slot');
+  mr[5] = mr[5].split(',')[0]; ok(key(dk1).wrapped && mr[5].split(',').length === 2, 'key registers the device when a slot is free (3.1.1)');
+  sim.props.MAX_DEVICES = '3'; ok(dev(await F.dk(), 'Windows PC', 'dddd4444').ok, 'the MAX_DEVICES property still works'); delete sim.props.MAX_DEVICES;
+  const ex = mr[2]; mr[2] = new Date(Date.now() - 1000).toISOString(); ok(post({ action: 'devices', code: mine.code, account: 'v1', deviceKey: dk1 }).error === 'expired', 'an expired code lists nothing'); mr[2] = ex;
   // --- rate limits
   sim.clearCache();
   let lim = null, n = 0; for (; n < 40 && lim !== 'rate_limited'; n++) lim = post({ action: 'activate', code: 'TUNN-AAAA-BBBB-CC' + (10 + n), account: 'g1', deviceKey: dk2 }).error;
